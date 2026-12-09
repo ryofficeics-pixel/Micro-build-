@@ -1,0 +1,180 @@
+id = "episode-006"
+title = "Why Rollers Beat Sliding"
+slug = "rollers"
+status = "test-production"
+learning_objective = "Rolling on rollers has much less friction than sliding, so heavy loads move with less push."
+claim_check = "Qualitative: rolling resistance is typically much lower than sliding friction for the same load."
+characters = ["Max", "Luna", "Bob"]
+sky = "day"
+tts_provider = "piper"
+tts_voice = "narrator"
+
+[[scene]]
+id = "s1-hook"
+title = "Hook: it won't slide"
+start_frame = 0
+frames = 150
+location = "Build Yard — roller demo"
+camera = "front medium, push-in"
+characters = ["Max", "Bob"]
+action = "Max pushes a heavy block; it barely moves."
+props = ["heavy block", "rollers"]
+lighting = "warm daylight"
+sfx = []
+transition = "hard cut"
+
+[[scene]]
+id = "s2-plan"
+title = "Rollers under it"
+start_frame = 150
+frames = 450
+location = "Build Yard — roller demo"
+camera = "medium front, push-in"
+characters = ["Luna", "Max"]
+action = "Luna slides rollers under the block."
+props = ["heavy block", "rollers"]
+lighting = "warm daylight"
+sfx = []
+transition = "hard cut"
+
+[[scene]]
+id = "s3-build"
+title = "Roll it"
+start_frame = 600
+frames = 360
+location = "Build Yard — roller demo"
+camera = "side tracking"
+characters = ["Max", "Luna", "Bob"]
+action = "Bob pushes the block along the rollers."
+props = ["heavy block", "rollers"]
+lighting = "warm daylight"
+sfx = []
+transition = "hard cut"
+
+[[scene]]
+id = "s4-result"
+title = "Easy for anyone"
+start_frame = 960
+frames = 240
+location = "Build Yard — roller demo"
+camera = "side tracking, low"
+characters = ["Max", "Luna", "Bob"]
+action = "Max pushes the block alone; crew cheers."
+props = ["heavy block", "rollers"]
+lighting = "golden hour"
+sfx = []
+transition = "hard cut"
+
+[[scene]]
+id = "s5-end"
+title = "Brand end card"
+start_frame = 1200
+frames = 150
+location = "Build Yard — roller demo"
+camera = "front wide"
+characters = ["Max", "Luna", "Bob"]
+action = "Crew waves; end card."
+props = ["heavy block", "rollers"]
+lighting = "golden hour"
+sfx = []
+transition = "hard cut"
+
+[[line]]
+id = "n1"
+at = 0.4
+until = 4.8
+text = "A heavy block. Max pushes, but it won't slide."
+
+[[line]]
+id = "n2"
+at = 5.3
+until = 10.6
+text = "Luna's idea: put *rollers* underneath."
+
+[[line]]
+id = "n3"
+at = 10.7
+until = 15.2
+text = "Sliding rubs, and the *friction* holds it back."
+
+[[line]]
+id = "n4"
+at = 15.5
+until = 19.6
+text = "Rolling rubs far less, so it glides."
+
+[[line]]
+id = "n5"
+at = 20.5
+until = 25.0
+text = "So Bob moves the block on rollers."
+
+[[line]]
+id = "n6"
+at = 25.5
+until = 31.8
+text = "As the rollers turn, the block moves, and the *friction* drops a lot."
+
+[[line]]
+id = "n7"
+at = 32.5
+until = 36.4
+text = "Now Max can push it alone."
+
+[[line]]
+id = "n8"
+at = 36.8
+until = 40.2
+text = "Rolling beats *sliding*."
+
+[[line]]
+id = "n9"
+at = 40.4
+until = 44.6
+text = "Small shapes, *big strength*. That's MICRO BUILD."
+
+[[sfx]]
+at = 1.2
+kind = "tap"
+dur = 0.3
+[[sfx]]
+at = 2.8
+kind = "creak"
+dur = 1.0
+[[sfx]]
+at = 7.5
+kind = "ding"
+dur = 0.8
+[[sfx]]
+at = 12.0
+kind = "creak"
+dur = 2.0
+[[sfx]]
+at = 18.0
+kind = "thud"
+dur = 0.5
+[[sfx]]
+at = 21.0
+kind = "clank"
+dur = 0.6
+[[sfx]]
+at = 26.0
+kind = "creak"
+dur = 5.0
+[[sfx]]
+at = 33.0
+kind = "creak"
+dur = 2.5
+[[sfx]]
+at = 38.3
+kind = "chime"
+dur = 1.2
+[[sfx]]
+at = 41.0
+kind = "chime"
+dur = 2.0
+
+[music]
+bpm = 104
+key = "C"
+style = "playful-light"

@@ -1,0 +1,107 @@
+{
+ "provider": "piper",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "0.1-provisional",
+ "approved": false,
+ "lines": [
+  {
+   "id": "n1",
+   "text": "A tall, thin tower. One small push.",
+   "raw": "A tall, thin tower. One small push.",
+   "at": 0.4,
+   "dur": 3.426,
+   "end": 3.826,
+   "until": 4.8,
+   "length_scale": 1.0,
+   "provider": "piper"
+  },
+  {
+   "id": "n2",
+   "text": "Down it goes! What makes a tower stable?",
+   "raw": "Down it goes! What makes a tower *stable*?",
+   "at": 5.3,
+   "dur": 3.215,
+   "end": 8.515,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "piper"
+  },
+  {
+   "id": "n3",
+   "text": "Luna's clue: a wide base.",
+   "raw": "Luna's clue: a wide *base*.",
+   "at": 10.7,
+   "dur": 2.319,
+   "end": 13.019,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "piper"
+  },
+  {
+   "id": "n4",
+   "text": "Push the wide one, and it barely moves.",
+   "raw": "Push the wide one, and it barely moves.",
+   "at": 15.5,
+   "dur": 2.77,
+   "end": 18.27,
+   "until": 19.6,
+   "length_scale": 1.0,
+   "provider": "piper"
+  },
+  {
+   "id": "n5",
+   "text": "So Bob extends the outriggers to widen the base.",
+   "raw": "So Bob extends the *outriggers* to widen the base.",
+   "at": 20.5,
+   "dur": 3.509,
+   "end": 24.009,
+   "until": 25.0,
+   "length_scale": 1.0,
+   "provider": "piper"
+  },
+  {
+   "id": "n6",
+   "text": "A wide base keeps the center of gravity over its feet.",
+   "raw": "A wide base keeps the center of *gravity* over its feet.",
+   "at": 25.5,
+   "dur": 3.628,
+   "end": 29.128,
+   "until": 31.8,
+   "length_scale": 1.0,
+   "provider": "piper"
+  },
+  {
+   "id": "n7",
+   "text": "Now Max pushes again: it holds.",
+   "raw": "Now Max pushes again: it *holds*.",
+   "at": 32.5,
+   "dur": 2.791,
+   "end": 35.291,
+   "until": 36.4,
+   "length_scale": 1.0,
+   "provider": "piper"
+  },
+  {
+   "id": "n8",
+   "text": "Wide base, steady tower.",
+   "raw": "Wide base, steady tower.",
+   "at": 36.8,
+   "dur": 2.071,
+   "end": 38.871,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "piper"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 4.104,
+   "end": 44.504,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "piper"
+  }
+ ]
+}

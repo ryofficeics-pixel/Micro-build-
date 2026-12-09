@@ -1,0 +1,184 @@
+id = "episode-004"
+title = "Why Ramps Make Heavy Work Easier"
+slug = "ramp"
+status = "test-production"
+learning_objective = "A longer, gentler ramp needs less pushing force to raise a load, because the work is spread over more distance."
+claim_check = "Qualitative: an ideal frictionless ramp trades force for distance (same height gained)."
+characters = ["Max", "Luna", "Bob"]
+sky = "day"
+tts_provider = "piper"
+tts_voice = "narrator"
+
+[[scene]]
+id = "s1-hook"
+title = "Hook: too high to lift"
+start_frame = 0
+frames = 150
+location = "Build Yard — ramp demo"
+camera = "front medium, push-in"
+characters = ["Max", "Bob"]
+action = "Max can't lift a heavy crate onto the platform."
+props = ["ramp", "crate", "platform"]
+lighting = "warm daylight"
+sfx = []
+transition = "hard cut"
+
+[[scene]]
+id = "s2-plan"
+title = "Steep vs gentle"
+start_frame = 150
+frames = 450
+location = "Build Yard — ramp demo"
+camera = "side tracking, two ramps"
+characters = ["Luna", "Max"]
+action = "Luna pushes a block up a steep ramp (hard) then a long gentle ramp (easy)."
+props = ["ramp", "crate", "platform"]
+lighting = "warm daylight"
+sfx = []
+transition = "hard cut"
+
+[[scene]]
+id = "s3-build"
+title = "Long ramp"
+start_frame = 600
+frames = 360
+location = "Build Yard — ramp demo"
+camera = "side tracking dolly"
+characters = ["Max", "Luna", "Bob"]
+action = "Bob pushes the crate up the long ramp onto the platform."
+props = ["ramp", "crate", "platform"]
+lighting = "warm daylight"
+sfx = []
+transition = "hard cut"
+
+[[scene]]
+id = "s4-result"
+title = "Anyone can do it"
+start_frame = 960
+frames = 240
+location = "Build Yard — ramp demo"
+camera = "side tracking"
+characters = ["Max", "Luna", "Bob"]
+action = "Max pushes a second crate up the ramp alone."
+props = ["ramp", "crate", "platform"]
+lighting = "golden hour"
+sfx = []
+transition = "hard cut"
+
+[[scene]]
+id = "s5-end"
+title = "Brand end card"
+start_frame = 1200
+frames = 150
+location = "Build Yard — ramp demo"
+camera = "front wide"
+characters = ["Max", "Luna", "Bob"]
+action = "Crew waves; end card."
+props = ["ramp", "crate", "platform"]
+lighting = "golden hour"
+sfx = []
+transition = "hard cut"
+
+[[line]]
+id = "n1"
+at = 0.4
+until = 4.8
+text = "A heavy crate. A high platform. Max can't lift it."
+
+[[line]]
+id = "n2"
+at = 5.3
+until = 10.6
+text = "Luna's idea: a *ramp*, a gentle slope."
+
+[[line]]
+id = "n3"
+at = 10.7
+until = 15.2
+text = "A steep ramp? Still hard to push."
+
+[[line]]
+id = "n4"
+at = 15.5
+until = 19.6
+text = "A long, gentle ramp? Much *easier*."
+
+[[line]]
+id = "n5"
+at = 20.5
+until = 25.0
+text = "So Bob pushes the crate up a long ramp."
+
+[[line]]
+id = "n6"
+at = 25.5
+until = 31.8
+text = "A longer path means less *force*: the work is spread over more distance."
+
+[[line]]
+id = "n7"
+at = 32.5
+until = 36.4
+text = "Up it goes, nice and steady."
+
+[[line]]
+id = "n8"
+at = 36.8
+until = 40.2
+text = "Longer slope, less *effort*."
+
+[[line]]
+id = "n9"
+at = 40.4
+until = 44.6
+text = "Small shapes, *big strength*. That's MICRO BUILD."
+
+[[sfx]]
+at = 1.2
+kind = "tap"
+dur = 0.3
+[[sfx]]
+at = 2.8
+kind = "creak"
+dur = 1.0
+[[sfx]]
+at = 7.5
+kind = "ding"
+dur = 0.8
+[[sfx]]
+at = 11.5
+kind = "thud"
+dur = 0.4
+[[sfx]]
+at = 16.0
+kind = "chime"
+dur = 0.8
+[[sfx]]
+at = 21.0
+kind = "clank"
+dur = 0.6
+[[sfx]]
+at = 24.0
+kind = "creak"
+dur = 4.0
+[[sfx]]
+at = 30.0
+kind = "creak"
+dur = 3.0
+[[sfx]]
+at = 33.0
+kind = "thud"
+dur = 0.6
+[[sfx]]
+at = 38.3
+kind = "chime"
+dur = 1.2
+[[sfx]]
+at = 41.0
+kind = "chime"
+dur = 2.0
+
+[music]
+bpm = 104
+key = "C"
+style = "playful-light"

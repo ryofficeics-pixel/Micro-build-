@@ -1,0 +1,184 @@
+id = "episode-003"
+title = "Why Wide Bases Stand Tall"
+slug = "wide-base"
+status = "test-production"
+learning_objective = "A wider base keeps the centre of gravity over the support, so a tall structure resists tipping."
+claim_check = "Qualitative: a body tips when its centre of gravity moves beyond the edge of its base."
+characters = ["Max", "Luna", "Bob"]
+sky = "day"
+tts_provider = "piper"
+tts_voice = "narrator"
+
+[[scene]]
+id = "s1-hook"
+title = "Hook: the tall thin tower"
+start_frame = 0
+frames = 150
+location = "Build Yard — tower demo"
+camera = "front medium, push-in"
+characters = ["Max", "Bob"]
+action = "Max nudges a tall thin tower; it tips over."
+props = ["tower blocks", "outriggers"]
+lighting = "warm daylight"
+sfx = []
+transition = "hard cut"
+
+[[scene]]
+id = "s2-plan"
+title = "Narrow vs wide"
+start_frame = 150
+frames = 450
+location = "Build Yard — tower demo"
+camera = "medium front two towers"
+characters = ["Luna", "Max"]
+action = "Luna points at a wide-base tower; Max pushes it and it only wobbles."
+props = ["tower blocks", "outriggers"]
+lighting = "warm daylight"
+sfx = []
+transition = "hard cut"
+
+[[scene]]
+id = "s3-build"
+title = "Outriggers"
+start_frame = 600
+frames = 360
+location = "Build Yard — tower demo"
+camera = "wide, push-in on Bob"
+characters = ["Max", "Luna", "Bob"]
+action = "Bob extends outriggers to widen the tower base."
+props = ["tower blocks", "outriggers"]
+lighting = "warm daylight"
+sfx = []
+transition = "hard cut"
+
+[[scene]]
+id = "s4-result"
+title = "Firm test"
+start_frame = 960
+frames = 240
+location = "Build Yard — tower demo"
+camera = "low front, slow push"
+characters = ["Max", "Luna", "Bob"]
+action = "Max pushes the widened tower; it holds; crew cheers."
+props = ["tower blocks", "outriggers"]
+lighting = "golden hour"
+sfx = []
+transition = "hard cut"
+
+[[scene]]
+id = "s5-end"
+title = "Brand end card"
+start_frame = 1200
+frames = 150
+location = "Build Yard — tower demo"
+camera = "front wide"
+characters = ["Max", "Luna", "Bob"]
+action = "Crew waves; end card."
+props = ["tower blocks", "outriggers"]
+lighting = "golden hour"
+sfx = []
+transition = "hard cut"
+
+[[line]]
+id = "n1"
+at = 0.4
+until = 4.8
+text = "A tall, thin tower. One small push."
+
+[[line]]
+id = "n2"
+at = 5.3
+until = 10.6
+text = "Down it goes! What makes a tower *stable*?"
+
+[[line]]
+id = "n3"
+at = 10.7
+until = 15.2
+text = "Luna's clue: a wide *base*."
+
+[[line]]
+id = "n4"
+at = 15.5
+until = 19.6
+text = "Push the wide one, and it barely moves."
+
+[[line]]
+id = "n5"
+at = 20.5
+until = 25.0
+text = "So Bob extends the *outriggers* to widen the base."
+
+[[line]]
+id = "n6"
+at = 25.5
+until = 31.8
+text = "A wide base keeps the center of *gravity* over its feet."
+
+[[line]]
+id = "n7"
+at = 32.5
+until = 36.4
+text = "Now Max pushes again: it *holds*."
+
+[[line]]
+id = "n8"
+at = 36.8
+until = 40.2
+text = "Wide base, steady tower."
+
+[[line]]
+id = "n9"
+at = 40.4
+until = 44.6
+text = "Small shapes, *big strength*. That's MICRO BUILD."
+
+[[sfx]]
+at = 1.2
+kind = "tap"
+dur = 0.3
+[[sfx]]
+at = 3.0
+kind = "thud"
+dur = 0.7
+[[sfx]]
+at = 12.5
+kind = "ding"
+dur = 0.8
+[[sfx]]
+at = 17.2
+kind = "thud"
+dur = 0.4
+[[sfx]]
+at = 21.0
+kind = "clank"
+dur = 0.6
+[[sfx]]
+at = 23.0
+kind = "clank"
+dur = 0.6
+[[sfx]]
+at = 28.0
+kind = "chime"
+dur = 1.0
+[[sfx]]
+at = 33.0
+kind = "tap"
+dur = 0.3
+[[sfx]]
+at = 34.6
+kind = "thud"
+dur = 0.4
+[[sfx]]
+at = 38.3
+kind = "chime"
+dur = 1.2
+[[sfx]]
+at = 41.0
+kind = "chime"
+dur = 2.0
+
+[music]
+bpm = 104
+key = "C"
+style = "playful-light"

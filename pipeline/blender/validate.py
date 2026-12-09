@@ -55,7 +55,7 @@ def validate_scene(ctx, sample_every=15):
             vis[a["mb_character"]].append(0 <= v.x <= 1 and 0 <= v.y <= 1 and v.z > 0)
             # ground contact: lowest foot point vs surface under it
             lowest = min((a.matrix_world @ a.pose.bones[b].head).z for b in ("foot.L", "foot.R"))
-            surf = _ray_down(s, a.matrix_world.translation.x, a.matrix_world.translation.y, z0=lowest + 3.0)
+            surf = _ray_down(s, a.matrix_world.translation.x, a.matrix_world.translation.y, z0=lowest + 0.6)
             if surf is not None:
                 gap = (lowest - 0.0) - surf       # foot bone head sits ~0.02 above sole
                 if gap > 0.16 or gap < -0.08:

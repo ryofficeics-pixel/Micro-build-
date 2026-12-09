@@ -1,0 +1,107 @@
+{
+ "provider": "piper",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "0.1-provisional",
+ "approved": false,
+ "lines": [
+  {
+   "id": "n1",
+   "text": "A heavy block. Max pushes, but it won't slide.",
+   "raw": "A heavy block. Max pushes, but it won't slide.",
+   "at": 0.4,
+   "dur": 3.957,
+   "end": 4.357,
+   "until": 4.8,
+   "length_scale": 1.0,
+   "provider": "piper"
+  },
+  {
+   "id": "n2",
+   "text": "Luna's idea: put rollers underneath.",
+   "raw": "Luna's idea: put *rollers* underneath.",
+   "at": 5.3,
+   "dur": 2.932,
+   "end": 8.232,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "piper"
+  },
+  {
+   "id": "n3",
+   "text": "Sliding rubs, and the friction holds it back.",
+   "raw": "Sliding rubs, and the *friction* holds it back.",
+   "at": 10.7,
+   "dur": 3.033,
+   "end": 13.733,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "piper"
+  },
+  {
+   "id": "n4",
+   "text": "Rolling rubs far less, so it glides.",
+   "raw": "Rolling rubs far less, so it glides.",
+   "at": 15.5,
+   "dur": 2.785,
+   "end": 18.285,
+   "until": 19.6,
+   "length_scale": 1.0,
+   "provider": "piper"
+  },
+  {
+   "id": "n5",
+   "text": "So Bob moves the block on rollers.",
+   "raw": "So Bob moves the block on rollers.",
+   "at": 20.5,
+   "dur": 2.573,
+   "end": 23.073,
+   "until": 25.0,
+   "length_scale": 1.0,
+   "provider": "piper"
+  },
+  {
+   "id": "n6",
+   "text": "As the rollers turn, the block moves, and the friction drops a lot.",
+   "raw": "As the rollers turn, the block moves, and the *friction* drops a lot.",
+   "at": 25.5,
+   "dur": 4.221,
+   "end": 29.721,
+   "until": 31.8,
+   "length_scale": 1.0,
+   "provider": "piper"
+  },
+  {
+   "id": "n7",
+   "text": "Now Max can push it alone.",
+   "raw": "Now Max can push it alone.",
+   "at": 32.5,
+   "dur": 2.163,
+   "end": 34.663,
+   "until": 36.4,
+   "length_scale": 1.0,
+   "provider": "piper"
+  },
+  {
+   "id": "n8",
+   "text": "Rolling beats sliding.",
+   "raw": "Rolling beats *sliding*.",
+   "at": 36.8,
+   "dur": 1.494,
+   "end": 38.294,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "piper"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 4.145,
+   "end": 44.545,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "piper"
+  }
+ ]
+}

@@ -1,0 +1,184 @@
+id = "episode-005"
+title = "Why Pulleys Make Lifting Easy"
+slug = "pulley"
+status = "test-production"
+learning_objective = "A pulley changes the direction of a pull, so a person can lift a load high by pulling down on a rope."
+claim_check = "Qualitative: a fixed pulley redirects force (it does not reduce it); pulling down uses body weight and position."
+characters = ["Max", "Luna", "Bob"]
+sky = "day"
+tts_provider = "piper"
+tts_voice = "narrator"
+
+[[scene]]
+id = "s1-hook"
+title = "Hook: too high to reach"
+start_frame = 0
+frames = 150
+location = "Build Yard — pulley gantry"
+camera = "front medium, tilt up"
+characters = ["Max", "Bob"]
+action = "Max can't lift a bucket of bricks up high by hand."
+props = ["gantry", "pulley", "rope", "bucket"]
+lighting = "warm daylight"
+sfx = []
+transition = "hard cut"
+
+[[scene]]
+id = "s2-plan"
+title = "Pull down, lift up"
+start_frame = 150
+frames = 450
+location = "Build Yard — pulley gantry"
+camera = "medium front, push-in"
+characters = ["Luna", "Max"]
+action = "Luna pulls the rope down; the bucket rises."
+props = ["gantry", "pulley", "rope", "bucket"]
+lighting = "warm daylight"
+sfx = []
+transition = "hard cut"
+
+[[scene]]
+id = "s3-build"
+title = "Hoist"
+start_frame = 600
+frames = 360
+location = "Build Yard — pulley gantry"
+camera = "wide, push-in on Bob"
+characters = ["Max", "Luna", "Bob"]
+action = "Bob hoists a heavy bucket by pulling down."
+props = ["gantry", "pulley", "rope", "bucket"]
+lighting = "warm daylight"
+sfx = []
+transition = "hard cut"
+
+[[scene]]
+id = "s4-result"
+title = "Easy for anyone"
+start_frame = 960
+frames = 240
+location = "Build Yard — pulley gantry"
+camera = "low front, slow push"
+characters = ["Max", "Luna", "Bob"]
+action = "Max hoists the bucket alone; crew cheers."
+props = ["gantry", "pulley", "rope", "bucket"]
+lighting = "golden hour"
+sfx = []
+transition = "hard cut"
+
+[[scene]]
+id = "s5-end"
+title = "Brand end card"
+start_frame = 1200
+frames = 150
+location = "Build Yard — pulley gantry"
+camera = "front wide"
+characters = ["Max", "Luna", "Bob"]
+action = "Crew waves; end card."
+props = ["gantry", "pulley", "rope", "bucket"]
+lighting = "golden hour"
+sfx = []
+transition = "hard cut"
+
+[[line]]
+id = "n1"
+at = 0.4
+until = 4.8
+text = "A bucket of bricks. A tall wall. Max can't lift it."
+
+[[line]]
+id = "n2"
+at = 5.3
+until = 10.6
+text = "Luna's idea: a *pulley*, a wheel for a rope."
+
+[[line]]
+id = "n3"
+at = 10.7
+until = 15.2
+text = "Pull *down* on one side of the rope."
+
+[[line]]
+id = "n4"
+at = 15.5
+until = 19.6
+text = "The other side goes *up*, carrying the load."
+
+[[line]]
+id = "n5"
+at = 20.5
+until = 25.0
+text = "So Bob hangs a pulley and pulls the rope."
+
+[[line]]
+id = "n6"
+at = 25.5
+until = 31.8
+text = "The pulley turns your pull downward, so you can use your body *weight*."
+
+[[line]]
+id = "n7"
+at = 32.5
+until = 36.4
+text = "Pull by pull, up it goes."
+
+[[line]]
+id = "n8"
+at = 36.8
+until = 40.2
+text = "Pull down, lift *up*."
+
+[[line]]
+id = "n9"
+at = 40.4
+until = 44.6
+text = "Small shapes, *big strength*. That's MICRO BUILD."
+
+[[sfx]]
+at = 1.2
+kind = "tap"
+dur = 0.3
+[[sfx]]
+at = 2.8
+kind = "creak"
+dur = 1.0
+[[sfx]]
+at = 7.5
+kind = "ding"
+dur = 0.8
+[[sfx]]
+at = 11.0
+kind = "creak"
+dur = 3.0
+[[sfx]]
+at = 16.5
+kind = "creak"
+dur = 2.5
+[[sfx]]
+at = 21.0
+kind = "clank"
+dur = 0.6
+[[sfx]]
+at = 26.0
+kind = "creak"
+dur = 5.0
+[[sfx]]
+at = 32.6
+kind = "creak"
+dur = 2.5
+[[sfx]]
+at = 34.8
+kind = "thud"
+dur = 0.5
+[[sfx]]
+at = 38.3
+kind = "chime"
+dur = 1.2
+[[sfx]]
+at = 41.0
+kind = "chime"
+dur = 2.0
+
+[music]
+bpm = 104
+key = "C"
+style = "playful-light"
