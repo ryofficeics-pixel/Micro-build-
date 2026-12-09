@@ -1,0 +1,180 @@
+id = "episode-002"
+title = "Why Levers Lift Big Loads"
+slug = "lever"
+status = "test-production"
+learning_objective = "A lever with the pivot near the load lets a small push on a long arm lift a heavy load."
+claim_check = "Qualitative: force x distance balances on each side of the fulcrum (ideal, frictionless lever)."
+characters = ["Max", "Luna", "Bob"]
+sky = "day"
+tts_provider = "piper"
+tts_voice = "narrator"
+
+[[scene]]
+id = "s1-hook"
+title = "Hook: the rock won't budge"
+start_frame = 0
+frames = 150
+location = "Build Yard — lever demo"
+camera = "front medium, slow push-in"
+characters = ["Max", "Bob"]
+action = "Max strains to lift a big rock by hand; it doesn't move."
+props = ["lever plank", "fulcrum", "rock"]
+lighting = "warm daylight"
+sfx = []
+transition = "hard cut"
+
+[[scene]]
+id = "s2-plan"
+title = "Two mini levers"
+start_frame = 150
+frames = 450
+location = "Build Yard — lever demo"
+camera = "medium front, drift between levers"
+characters = ["Luna", "Max"]
+action = "Luna shows a lever with the pivot in the middle (stuck) and one with the pivot near the rock (lifts)."
+props = ["lever plank", "fulcrum", "rock"]
+lighting = "warm daylight"
+sfx = []
+transition = "hard cut"
+
+[[scene]]
+id = "s3-build"
+title = "Big lever"
+start_frame = 600
+frames = 360
+location = "Build Yard — lever demo"
+camera = "wide, push-in on Bob"
+characters = ["Max", "Luna", "Bob"]
+action = "Bob pushes the long end of a big lever; the rock rises."
+props = ["lever plank", "fulcrum", "rock"]
+lighting = "warm daylight"
+sfx = []
+transition = "hard cut"
+
+[[scene]]
+id = "s4-result"
+title = "One hand lifts"
+start_frame = 960
+frames = 240
+location = "Build Yard — lever demo"
+camera = "low front, slow push"
+characters = ["Max", "Luna", "Bob"]
+action = "Bob lifts the rock with one hand; crew cheers."
+props = ["lever plank", "fulcrum", "rock"]
+lighting = "golden hour"
+sfx = []
+transition = "hard cut"
+
+[[scene]]
+id = "s5-end"
+title = "Brand end card"
+start_frame = 1200
+frames = 150
+location = "Build Yard — lever demo"
+camera = "front wide"
+characters = ["Max", "Luna", "Bob"]
+action = "Crew waves; end card."
+props = ["lever plank", "fulcrum", "rock"]
+lighting = "golden hour"
+sfx = []
+transition = "hard cut"
+
+[[line]]
+id = "n1"
+at = 0.4
+until = 4.8
+text = "One big rock. Max pulls, but it won't budge."
+
+[[line]]
+id = "n2"
+at = 5.3
+until = 10.6
+text = "A *lever* can help: a plank on a pivot called a fulcrum."
+
+[[line]]
+id = "n3"
+at = 10.7
+until = 15.2
+text = "Put the pivot in the middle, and it's hard work."
+
+[[line]]
+id = "n4"
+at = 15.5
+until = 19.6
+text = "Move the pivot close to the rock, and it *lifts*."
+
+[[line]]
+id = "n5"
+at = 20.5
+until = 25.0
+text = "So Bob pushes the long end of a big lever."
+
+[[line]]
+id = "n6"
+at = 25.5
+until = 31.8
+text = "A long push makes a short lift, so a small *force* moves a big load."
+
+[[line]]
+id = "n7"
+at = 32.5
+until = 36.4
+text = "Now one hand can lift the rock."
+
+[[line]]
+id = "n8"
+at = 36.8
+until = 40.2
+text = "Longer arm, less *effort*."
+
+[[line]]
+id = "n9"
+at = 40.4
+until = 44.6
+text = "Small shapes, *big strength*. That's MICRO BUILD."
+
+[[sfx]]
+at = 1.0
+kind = "tap"
+dur = 0.3
+[[sfx]]
+at = 2.6
+kind = "creak"
+dur = 1.5
+[[sfx]]
+at = 5.4
+kind = "tap"
+dur = 0.2
+[[sfx]]
+at = 12.0
+kind = "clank"
+dur = 0.5
+[[sfx]]
+at = 18.0
+kind = "ding"
+dur = 0.8
+[[sfx]]
+at = 21.0
+kind = "creak"
+dur = 2.5
+[[sfx]]
+at = 26.0
+kind = "thud"
+dur = 0.6
+[[sfx]]
+at = 33.5
+kind = "creak"
+dur = 1.5
+[[sfx]]
+at = 38.3
+kind = "chime"
+dur = 1.2
+[[sfx]]
+at = 41.0
+kind = "chime"
+dur = 2.0
+
+[music]
+bpm = 104
+key = "C"
+style = "playful-light"

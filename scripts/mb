@@ -6,6 +6,9 @@ import argparse, json, os, shutil, subprocess, sys, time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+_VPY = ROOT / '.venv' / 'bin' / 'python'
+if _VPY.exists() and Path(sys.prefix).resolve() != (ROOT / '.venv').resolve() and not os.environ.get('MB_NO_REEXEC'):
+    os.execv(str(_VPY), [str(_VPY), __file__, *sys.argv[1:]])   # run under the project venv (piper, bpy)
 sys.path.insert(0, str(ROOT))
 from pipeline.common.config import (episode_dir, episode_config, validate_episode, pipeline_config, mode_config)
 from pipeline.common.state import Stages, hash_inputs

@@ -1,0 +1,107 @@
+{
+ "provider": "piper",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "0.1-provisional",
+ "approved": false,
+ "lines": [
+  {
+   "id": "n1",
+   "text": "One big rock. Max pulls, but it won't budge.",
+   "raw": "One big rock. Max pulls, but it won't budge.",
+   "at": 0.4,
+   "dur": 3.793,
+   "end": 4.193,
+   "until": 4.8,
+   "length_scale": 1.0,
+   "provider": "piper"
+  },
+  {
+   "id": "n2",
+   "text": "A lever can help: a plank on a pivot called a fulcrum.",
+   "raw": "A *lever* can help: a plank on a pivot called a fulcrum.",
+   "at": 5.3,
+   "dur": 3.519,
+   "end": 8.819,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "piper"
+  },
+  {
+   "id": "n3",
+   "text": "Put the pivot in the middle, and it's hard work.",
+   "raw": "Put the pivot in the middle, and it's hard work.",
+   "at": 10.7,
+   "dur": 2.696,
+   "end": 13.396,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "piper"
+  },
+  {
+   "id": "n4",
+   "text": "Move the pivot close to the rock, and it lifts.",
+   "raw": "Move the pivot close to the rock, and it *lifts*.",
+   "at": 15.5,
+   "dur": 3.059,
+   "end": 18.559,
+   "until": 19.6,
+   "length_scale": 1.0,
+   "provider": "piper"
+  },
+  {
+   "id": "n5",
+   "text": "So Bob pushes the long end of a big lever.",
+   "raw": "So Bob pushes the long end of a big lever.",
+   "at": 20.5,
+   "dur": 3.111,
+   "end": 23.611,
+   "until": 25.0,
+   "length_scale": 1.0,
+   "provider": "piper"
+  },
+  {
+   "id": "n6",
+   "text": "A long push makes a short lift, so a small force moves a big load.",
+   "raw": "A long push makes a short lift, so a small *force* moves a big load.",
+   "at": 25.5,
+   "dur": 4.83,
+   "end": 30.33,
+   "until": 31.8,
+   "length_scale": 1.0,
+   "provider": "piper"
+  },
+  {
+   "id": "n7",
+   "text": "Now one hand can lift the rock.",
+   "raw": "Now one hand can lift the rock.",
+   "at": 32.5,
+   "dur": 2.424,
+   "end": 34.924,
+   "until": 36.4,
+   "length_scale": 1.0,
+   "provider": "piper"
+  },
+  {
+   "id": "n8",
+   "text": "Longer arm, less effort.",
+   "raw": "Longer arm, less *effort*.",
+   "at": 36.8,
+   "dur": 2.092,
+   "end": 38.892,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "piper"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 4.087,
+   "end": 44.487,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "piper"
+  }
+ ]
+}
