@@ -1,0 +1,580 @@
+{
+ "episode": "episode-001",
+ "video": "/home/user/Micro-build-/episodes/episode-001/final/episode-001_A.mp4",
+ "complete": true,
+ "fail_count": 0,
+ "warn_count": 1,
+ "results": [
+  {
+   "name": "video.frames",
+   "passed": true,
+   "message": "1350 frames (required 1350)",
+   "severity": "FAIL",
+   "value": 1350,
+   "level": "PASS"
+  },
+  {
+   "name": "video.duration",
+   "passed": true,
+   "message": "45.000s (required 45s \u00b10.017)",
+   "severity": "FAIL",
+   "value": 45.0,
+   "level": "PASS"
+  },
+  {
+   "name": "video.resolution",
+   "passed": true,
+   "message": "1080x1920 (required 1080x1920)",
+   "severity": "FAIL",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "video.fps",
+   "passed": true,
+   "message": "30 fps (required 30)",
+   "severity": "FAIL",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "video.aspect",
+   "passed": true,
+   "message": "1080:1920 SAR 1:1 (required 9:16, square pixels)",
+   "severity": "FAIL",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "video.codec",
+   "passed": true,
+   "message": "h264/yuv420p (required h264/yuv420p)",
+   "severity": "FAIL",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "video.decode",
+   "passed": true,
+   "message": "decodes cleanly",
+   "severity": "FAIL",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "video.black_frames",
+   "passed": true,
+   "message": "no black gaps",
+   "severity": "FAIL",
+   "value": [],
+   "level": "PASS"
+  },
+  {
+   "name": "video.freeze",
+   "passed": true,
+   "message": "no frozen segments",
+   "severity": "WARN",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "visual.blank_frames",
+   "passed": true,
+   "message": "no blank/flat frames",
+   "severity": "FAIL",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "visual.character.s1-hook.Max",
+   "passed": true,
+   "message": "Max vest colour (#F07832) visible in 2/5 sampled frames",
+   "severity": "WARN",
+   "value": 0.4,
+   "level": "PASS"
+  },
+  {
+   "name": "visual.character.s1-hook.Bob",
+   "passed": true,
+   "message": "Bob vest colour (#4C9B58) visible in 5/5 sampled frames",
+   "severity": "WARN",
+   "value": 1.0,
+   "level": "PASS"
+  },
+  {
+   "name": "visual.character.s2-plan.Luna",
+   "passed": true,
+   "message": "Luna vest colour (#347FB7) visible in 15/15 sampled frames",
+   "severity": "WARN",
+   "value": 1.0,
+   "level": "PASS"
+  },
+  {
+   "name": "visual.character.s2-plan.Max",
+   "passed": true,
+   "message": "Max vest colour (#F07832) visible in 15/15 sampled frames",
+   "severity": "WARN",
+   "value": 1.0,
+   "level": "PASS"
+  },
+  {
+   "name": "visual.character.s3-build.Max",
+   "passed": true,
+   "message": "Max vest colour (#F07832) visible in 12/12 sampled frames",
+   "severity": "WARN",
+   "value": 1.0,
+   "level": "PASS"
+  },
+  {
+   "name": "visual.character.s3-build.Luna",
+   "passed": true,
+   "message": "Luna vest colour (#347FB7) visible in 12/12 sampled frames",
+   "severity": "WARN",
+   "value": 1.0,
+   "level": "PASS"
+  },
+  {
+   "name": "visual.character.s3-build.Bob",
+   "passed": true,
+   "message": "Bob vest colour (#4C9B58) visible in 12/12 sampled frames",
+   "severity": "WARN",
+   "value": 1.0,
+   "level": "PASS"
+  },
+  {
+   "name": "visual.character.s4-result.Max",
+   "passed": true,
+   "message": "Max vest colour (#F07832) visible in 8/8 sampled frames",
+   "severity": "WARN",
+   "value": 1.0,
+   "level": "PASS"
+  },
+  {
+   "name": "visual.character.s4-result.Luna",
+   "passed": true,
+   "message": "Luna vest colour (#347FB7) visible in 8/8 sampled frames",
+   "severity": "WARN",
+   "value": 1.0,
+   "level": "PASS"
+  },
+  {
+   "name": "visual.character.s4-result.Bob",
+   "passed": true,
+   "message": "Bob vest colour (#4C9B58) visible in 8/8 sampled frames",
+   "severity": "WARN",
+   "value": 1.0,
+   "level": "PASS"
+  },
+  {
+   "name": "visual.character.s5-end.Max",
+   "passed": true,
+   "message": "Max vest colour (#F07832) visible in 5/5 sampled frames",
+   "severity": "WARN",
+   "value": 1.0,
+   "level": "PASS"
+  },
+  {
+   "name": "visual.character.s5-end.Luna",
+   "passed": true,
+   "message": "Luna vest colour (#347FB7) visible in 5/5 sampled frames",
+   "severity": "WARN",
+   "value": 1.0,
+   "level": "PASS"
+  },
+  {
+   "name": "visual.character.s5-end.Bob",
+   "passed": true,
+   "message": "Bob vest colour (#4C9B58) visible in 5/5 sampled frames",
+   "severity": "WARN",
+   "value": 1.0,
+   "level": "PASS"
+  },
+  {
+   "name": "audio.present",
+   "passed": true,
+   "message": "aac 48000 Hz 2ch",
+   "severity": "FAIL",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "audio.duration",
+   "passed": true,
+   "message": "audio 45.000s vs video 45s",
+   "severity": "FAIL",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "audio.sample_rate",
+   "passed": true,
+   "message": "48000 Hz",
+   "severity": "FAIL",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "audio.loudness",
+   "passed": true,
+   "message": "integrated -15.8 LUFS (target -16.0 \u00b11.5); re-run mix",
+   "severity": "FAIL",
+   "value": -15.8,
+   "level": "PASS"
+  },
+  {
+   "name": "audio.true_peak",
+   "passed": true,
+   "message": "true peak -4.4 dBTP (limit -1.5); clipping risk",
+   "severity": "FAIL",
+   "value": -4.4,
+   "level": "PASS"
+  },
+  {
+   "name": "audio.clipping",
+   "passed": true,
+   "message": "0 clipped samples",
+   "severity": "FAIL",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "audio.clean_ending",
+   "passed": true,
+   "message": "audio fades out cleanly",
+   "severity": "FAIL",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "audio.sync.n1",
+   "passed": "True",
+   "message": "speech onset 0.43s vs cue 0.40s (tol 0.15s)",
+   "severity": "FAIL",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "audio.fit.n1",
+   "passed": true,
+   "message": "line ends 4.64s, window closes 4.80s",
+   "severity": "FAIL",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "audio.music_under_voice.n1",
+   "passed": "True",
+   "message": "narration -18.5 dB vs music -19.3 dB (-10 dB sidechain duck); need \u22658 dB margin",
+   "severity": "WARN",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "audio.sync.n2",
+   "passed": "True",
+   "message": "speech onset 5.33s vs cue 5.30s (tol 0.15s)",
+   "severity": "FAIL",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "audio.fit.n2",
+   "passed": true,
+   "message": "line ends 10.21s, window closes 10.60s",
+   "severity": "FAIL",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "audio.music_under_voice.n2",
+   "passed": "True",
+   "message": "narration -18.2 dB vs music -19.0 dB (-10 dB sidechain duck); need \u22658 dB margin",
+   "severity": "WARN",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "audio.sync.n3",
+   "passed": "True",
+   "message": "speech onset 10.73s vs cue 10.70s (tol 0.15s)",
+   "severity": "FAIL",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "audio.fit.n3",
+   "passed": true,
+   "message": "line ends 15.17s, window closes 15.20s",
+   "severity": "FAIL",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "audio.music_under_voice.n3",
+   "passed": "True",
+   "message": "narration -17.4 dB vs music -18.9 dB (-10 dB sidechain duck); need \u22658 dB margin",
+   "severity": "WARN",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "audio.sync.n4",
+   "passed": "True",
+   "message": "speech onset 15.53s vs cue 15.50s (tol 0.15s)",
+   "severity": "FAIL",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "audio.fit.n4",
+   "passed": true,
+   "message": "line ends 18.26s, window closes 19.60s",
+   "severity": "FAIL",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "audio.music_under_voice.n4",
+   "passed": "True",
+   "message": "narration -17.0 dB vs music -19.1 dB (-10 dB sidechain duck); need \u22658 dB margin",
+   "severity": "WARN",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "audio.sync.n5",
+   "passed": "True",
+   "message": "speech onset 20.53s vs cue 20.50s (tol 0.15s)",
+   "severity": "FAIL",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "audio.fit.n5",
+   "passed": true,
+   "message": "line ends 24.85s, window closes 25.00s",
+   "severity": "FAIL",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "audio.music_under_voice.n5",
+   "passed": "True",
+   "message": "narration -17.6 dB vs music -18.9 dB (-10 dB sidechain duck); need \u22658 dB margin",
+   "severity": "WARN",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "audio.sync.n6",
+   "passed": "True",
+   "message": "speech onset 25.53s vs cue 25.50s (tol 0.15s)",
+   "severity": "FAIL",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "audio.fit.n6",
+   "passed": true,
+   "message": "line ends 30.64s, window closes 31.80s",
+   "severity": "FAIL",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "audio.music_under_voice.n6",
+   "passed": "True",
+   "message": "narration -16.6 dB vs music -19.0 dB (-10 dB sidechain duck); need \u22658 dB margin",
+   "severity": "WARN",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "audio.sync.n7",
+   "passed": "True",
+   "message": "speech onset 32.53s vs cue 32.50s (tol 0.15s)",
+   "severity": "FAIL",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "audio.fit.n7",
+   "passed": true,
+   "message": "line ends 35.97s, window closes 36.40s",
+   "severity": "FAIL",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "audio.music_under_voice.n7",
+   "passed": "True",
+   "message": "narration -19.1 dB vs music -19.1 dB (-10 dB sidechain duck); need \u22658 dB margin",
+   "severity": "WARN",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "audio.sync.n8",
+   "passed": "True",
+   "message": "speech onset 36.83s vs cue 36.80s (tol 0.15s)",
+   "severity": "FAIL",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "audio.fit.n8",
+   "passed": true,
+   "message": "line ends 40.03s, window closes 40.20s",
+   "severity": "FAIL",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "audio.music_under_voice.n8",
+   "passed": "True",
+   "message": "narration -17.0 dB vs music -18.6 dB (-10 dB sidechain duck); need \u22658 dB margin",
+   "severity": "WARN",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "audio.sync.n9",
+   "passed": "True",
+   "message": "speech onset 40.43s vs cue 40.40s (tol 0.15s)",
+   "severity": "FAIL",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "audio.fit.n9",
+   "passed": true,
+   "message": "line ends 44.40s, window closes 44.60s",
+   "severity": "FAIL",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "audio.music_under_voice.n9",
+   "passed": "True",
+   "message": "narration -16.8 dB vs music -19.9 dB (-10 dB sidechain duck); need \u22658 dB margin",
+   "severity": "WARN",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "audio.dead_air",
+   "passed": true,
+   "message": "longest narration gap 2.24s (max 2.5s)",
+   "severity": "WARN",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "audio.opening_hook",
+   "passed": true,
+   "message": "first narration at 0.4s (hook needs \u22641.0s)",
+   "severity": "WARN",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "audio.voice_profile",
+   "passed": true,
+   "message": "profile MB-VOICE-001 v0.1-provisional provider=piper approved=False",
+   "severity": "INFO",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "audio.voice_approved",
+   "passed": false,
+   "message": "narrator voice is PROVISIONAL (not the specified Asian-woman voice): audition a cloud voice, then set approved=true in config/voice_profile.toml",
+   "severity": "WARN",
+   "value": null,
+   "level": "WARN"
+  },
+  {
+   "name": "audio.voice_consistency",
+   "passed": true,
+   "message": "F0 \u03940.0% centroid \u03940.0% vs baseline (limits 12% / 18%)",
+   "severity": "FAIL",
+   "value": {
+    "f0_median": 204.25531914893617,
+    "centroid_median": 1598.945885840375
+   },
+   "level": "PASS"
+  },
+  {
+   "name": "editorial.pacing",
+   "passed": true,
+   "message": "2.43 words/s while speaking (profile 2.2-2.9); 89 words",
+   "severity": "WARN",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "editorial.learning_objective",
+   "passed": true,
+   "message": "learning objective + claim check present",
+   "severity": "FAIL",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "editorial.ending",
+   "passed": true,
+   "message": "takeaway ends at 44.401s",
+   "severity": "WARN",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "editorial.status",
+   "passed": false,
+   "message": "episode status is 'test-production' (prototype characters, provisional voice): not a release candidate",
+   "severity": "INFO",
+   "value": null,
+   "level": "INFO"
+  },
+  {
+   "name": "scene.scene_01",
+   "passed": true,
+   "message": "geometry/camera/ground-contact checks clean",
+   "severity": "FAIL",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "scene.scene_02",
+   "passed": true,
+   "message": "geometry/camera/ground-contact checks clean",
+   "severity": "FAIL",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "scene.scene_03",
+   "passed": true,
+   "message": "geometry/camera/ground-contact checks clean",
+   "severity": "FAIL",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "scene.scene_04",
+   "passed": true,
+   "message": "geometry/camera/ground-contact checks clean",
+   "severity": "FAIL",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "scene.scene_05",
+   "passed": true,
+   "message": "geometry/camera/ground-contact checks clean",
+   "severity": "FAIL",
+   "value": null,
+   "level": "PASS"
+  }
+ ]
+}

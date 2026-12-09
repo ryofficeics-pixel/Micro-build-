@@ -156,7 +156,7 @@ def check_audio(path: Path, ep: str) -> list[Result]:
     adur = float(s.get("duration", info["format"]["duration"]))
     out.append(Result("audio.present", True, f"{s['codec_name']} {s['sample_rate']} Hz {s['channels']}ch"))
     out.append(Result("audio.duration", abs(adur - o["duration_s"]) < 0.06, f"audio {adur:.3f}s vs video {o['duration_s']}s"))
-    out.append(Result("audio.sample_rate", int(s["sample_rate"]) == a["audio_sample_rate"], f"{s['sample_rate']} Hz"))
+    out.append(Result("audio.sample_rate", int(s["sample_rate"]) == pipeline_config()["output"]["audio_sample_rate"], f"{s['sample_rate']} Hz"))
     r = _run(["ffmpeg", "-v", "info", "-i", path, "-af", "ebur128=peak=true", "-vn", "-f", "null", "-"])
     m = re.findall(r"I:\s+(-?[\d.]+) LUFS", r.stderr)
     tp = re.findall(r"Peak:\s+(-?[\d.]+) dBFS", r.stderr)

@@ -61,7 +61,7 @@ def build(ep: str, end_card=True):
     timing = json.loads((d / "voice" / "timing.json").read_text())["lines"]
     caps = []
     for ln in timing:
-        raw = next(l["raw"] for l in cfg["line"] if l["id"] == ln["id"])
+        raw = ln["raw"]
         caps += chunks(raw, ln["at"], ln["dur"])
     # open-mark continuity across chunks: re-open highlight if a chunk starts inside a *...*
     fixed, state = [], False
