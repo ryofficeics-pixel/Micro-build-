@@ -1,0 +1,77 @@
+# QC report — episode-005
+
+**Result: PASS — episode may be marked complete**  (0 fail, 2 warn)
+
+| level | check | detail |
+|---|---|---|
+| PASS | `video.frames` | 1350 frames (required 1350) |
+| PASS | `video.duration` | 45.000s (required 45s ±0.017) |
+| PASS | `video.resolution` | 1080x1920 (required 1080x1920) |
+| PASS | `video.fps` | 30 fps (required 30) |
+| PASS | `video.aspect` | 1080:1920 SAR 1:1 (required 9:16, square pixels) |
+| PASS | `video.codec` | h264/yuv420p (required h264/yuv420p) |
+| PASS | `video.decode` | decodes cleanly |
+| PASS | `video.black_frames` | no black gaps |
+| PASS | `video.freeze` | no frozen segments |
+| PASS | `visual.blank_frames` | no blank/flat frames |
+| PASS | `visual.character.s1-hook.Max` | Max vest colour (#F07832) visible in 5/5 sampled frames |
+| PASS | `visual.character.s1-hook.Bob` | Bob vest colour (#4C9B58) visible in 5/5 sampled frames |
+| PASS | `visual.character.s2-plan.Luna` | Luna vest colour (#347FB7) visible in 15/15 sampled frames |
+| PASS | `visual.character.s2-plan.Max` | Max vest colour (#F07832) visible in 15/15 sampled frames |
+| PASS | `visual.character.s3-build.Max` | Max vest colour (#F07832) visible in 12/12 sampled frames |
+| PASS | `visual.character.s3-build.Luna` | Luna vest colour (#347FB7) visible in 12/12 sampled frames |
+| PASS | `visual.character.s3-build.Bob` | Bob vest colour (#4C9B58) visible in 12/12 sampled frames |
+| PASS | `visual.character.s4-result.Max` | Max vest colour (#F07832) visible in 8/8 sampled frames |
+| PASS | `visual.character.s4-result.Luna` | Luna vest colour (#347FB7) visible in 8/8 sampled frames |
+| PASS | `visual.character.s4-result.Bob` | Bob vest colour (#4C9B58) visible in 8/8 sampled frames |
+| PASS | `visual.character.s5-end.Max` | Max vest colour (#F07832) visible in 5/5 sampled frames |
+| PASS | `visual.character.s5-end.Luna` | Luna vest colour (#347FB7) visible in 5/5 sampled frames |
+| PASS | `visual.character.s5-end.Bob` | Bob vest colour (#4C9B58) visible in 5/5 sampled frames |
+| PASS | `audio.present` | aac 48000 Hz 2ch |
+| PASS | `audio.duration` | audio 45.000s vs video 45s |
+| PASS | `audio.sample_rate` | 48000 Hz |
+| PASS | `audio.loudness` | integrated -15.9 LUFS (target -16.0 ±1.5); re-run mix |
+| PASS | `audio.true_peak` | true peak -3.8 dBTP (limit -1.5); clipping risk |
+| PASS | `audio.clipping` | 0 clipped samples |
+| PASS | `audio.clean_ending` | audio fades out cleanly |
+| PASS | `audio.sync.n1` | speech onset 0.43s vs cue 0.40s (tol 0.15s) |
+| PASS | `audio.fit.n1` | line ends 4.79s, window closes 4.80s |
+| PASS | `audio.music_under_voice.n1` | narration -19.2 dB vs music -19.0 dB (-10 dB sidechain duck); need ≥8 dB margin |
+| PASS | `audio.sync.n2` | speech onset 5.36s vs cue 5.30s (tol 0.15s) |
+| PASS | `audio.fit.n2` | line ends 8.46s, window closes 10.60s |
+| PASS | `audio.music_under_voice.n2` | narration -17.5 dB vs music -19.2 dB (-10 dB sidechain duck); need ≥8 dB margin |
+| PASS | `audio.sync.n3` | speech onset 10.73s vs cue 10.70s (tol 0.15s) |
+| PASS | `audio.fit.n3` | line ends 13.18s, window closes 15.20s |
+| PASS | `audio.music_under_voice.n3` | narration -17.6 dB vs music -19.1 dB (-10 dB sidechain duck); need ≥8 dB margin |
+| PASS | `audio.sync.n4` | speech onset 15.53s vs cue 15.50s (tol 0.15s) |
+| PASS | `audio.fit.n4` | line ends 18.30s, window closes 19.60s |
+| PASS | `audio.music_under_voice.n4` | narration -17.9 dB vs music -19.1 dB (-10 dB sidechain duck); need ≥8 dB margin |
+| PASS | `audio.sync.n5` | speech onset 20.53s vs cue 20.50s (tol 0.15s) |
+| PASS | `audio.fit.n5` | line ends 23.66s, window closes 25.00s |
+| PASS | `audio.music_under_voice.n5` | narration -16.9 dB vs music -18.7 dB (-10 dB sidechain duck); need ≥8 dB margin |
+| PASS | `audio.sync.n6` | speech onset 25.53s vs cue 25.50s (tol 0.15s) |
+| PASS | `audio.fit.n6` | line ends 29.49s, window closes 31.80s |
+| PASS | `audio.music_under_voice.n6` | narration -18.1 dB vs music -19.2 dB (-10 dB sidechain duck); need ≥8 dB margin |
+| PASS | `audio.sync.n7` | speech onset 32.53s vs cue 32.50s (tol 0.15s) |
+| PASS | `audio.fit.n7` | line ends 34.68s, window closes 36.40s |
+| PASS | `audio.music_under_voice.n7` | narration -17.3 dB vs music -19.3 dB (-10 dB sidechain duck); need ≥8 dB margin |
+| PASS | `audio.sync.n8` | speech onset 36.83s vs cue 36.80s (tol 0.15s) |
+| PASS | `audio.fit.n8` | line ends 38.48s, window closes 40.20s |
+| PASS | `audio.music_under_voice.n8` | narration -17.6 dB vs music -18.6 dB (-10 dB sidechain duck); need ≥8 dB margin |
+| PASS | `audio.sync.n9` | speech onset 40.44s vs cue 40.40s (tol 0.15s) |
+| PASS | `audio.fit.n9` | line ends 44.42s, window closes 44.60s |
+| PASS | `audio.music_under_voice.n9` | narration -16.7 dB vs music -19.9 dB (-10 dB sidechain duck); need ≥8 dB margin |
+| WARN | `audio.dead_air` | longest narration gap 3.01s (max 2.5s) |
+| PASS | `audio.opening_hook` | first narration at 0.4s (hook needs ≤1.0s) |
+| PASS | `audio.voice_profile` | profile MB-VOICE-001 v0.1-provisional provider=piper approved=False |
+| WARN | `audio.voice_approved` | narrator voice is PROVISIONAL (not the specified Asian-woman voice): audition a cloud voice, then set approved=true in config/voice_profile.toml |
+| PASS | `audio.voice_consistency` | F0 Δ0.0% centroid Δ4.8% vs baseline (limits 12% / 18%) |
+| PASS | `editorial.pacing` | 2.69 words/s while speaking (profile 2.2-2.9); 75 words |
+| PASS | `editorial.learning_objective` | learning objective + claim check present |
+| PASS | `editorial.ending` | takeaway ends at 44.422s |
+| INFO | `editorial.status` | episode status is 'test-production' (prototype characters, provisional voice): not a release candidate |
+| PASS | `scene.scene_01` | geometry/camera/ground-contact checks clean |
+| PASS | `scene.scene_02` | geometry/camera/ground-contact checks clean |
+| PASS | `scene.scene_03` | geometry/camera/ground-contact checks clean |
+| PASS | `scene.scene_04` | geometry/camera/ground-contact checks clean |
+| PASS | `scene.scene_05` | geometry/camera/ground-contact checks clean |
