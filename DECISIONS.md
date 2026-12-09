@@ -9,3 +9,4 @@
 - D-008 One `characters/library_lineup.blend` (gitignored, regenerated) instead of per-character .blend.
 - D-009 Generated frames/video/models/.venv never committed.
 - D-010 Dir `pipeline/qc` (renamed from quality-control for import safety).
+- D-011 Blender MCP adopted per master prompt as interactive layer (.mcp.json, telemetry off, pinned 2.5.2); headless bpy stays authoritative.
