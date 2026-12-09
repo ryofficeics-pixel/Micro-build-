@@ -1,0 +1,41 @@
+id = "__ID__"
+title = "__TITLE__"
+slug = "change-me"
+status = "draft"
+learning_objective = "ONE sentence."
+claim_check = "Qualitative statement; verify any factual claim."
+characters = ["Max", "Luna", "Bob"]
+sky = "day"
+tts_provider = "piper"
+tts_voice = "narrator"
+
+# Scenes must tile frames 0..1350 exactly (45 s @ 30 fps).
+[[scene]]
+id = "s1"
+title = "Scene 1"
+start_frame = 0
+frames = 1350
+location = "Active Construction Zone"
+camera = "describe"
+characters = ["Max"]
+action = "describe"
+props = []
+lighting = "warm daylight"
+sfx = []
+transition = "hard cut"
+
+# Narration (seconds). *word* = caption highlight. Keep ~2.2 wps (Piper) per window.
+[[line]]
+at = 0.4
+until = 4.8
+text = "Replace with narration."
+
+[[sfx]]
+at = 1.0
+kind = "tap"
+dur = 0.3
+
+[music]
+bpm = 104
+key = "C"
+style = "playful-light"

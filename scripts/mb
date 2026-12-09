@@ -1,0 +1,206 @@
+#!/usr/bin/env python3
+"""MICRO BUILD production CLI. Every stage is resumable and config-driven (config/*.toml, episodes/<id>/episode.toml).
+   scripts/mb --help"""
+from __future__ import annotations
+import argparse, json, os, shutil, subprocess, sys, time
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+from pipeline.common.config import (episode_dir, episode_config, validate_episode, pipeline_config, mode_config)
+from pipeline.common.state import Stages, hash_inputs
+
+
+def bpy_python() -> str:
+    """Interpreter that has `bpy` (headless Blender wheel). MB_PYTHON overrides; default repo .venv."""
+    p = os.environ.get("MB_PYTHON") or str(ROOT / ".venv" / "bin" / "python")
+    if not Path(p).exists():
+        sys.exit(f"python with bpy not found at {p}. Create it: python3 -m venv .venv && .venv/bin/pip install -r requirements.txt (or set MB_PYTHON)")
+    return p
+
+
+def sh(cmd, **kw):
+    print("$", " ".join(map(str, cmd)), flush=True)
+    r = subprocess.run([str(c) for c in cmd], **kw)
+    if r.returncode:
+        sys.exit(f"command failed with exit code {r.returncode}")
+
+
+# ------------------------------------------------------------------ commands
+def cmd_init(a):
+    dst = ROOT / "episodes" / a.episode
+    if dst.exists():
+        sys.exit(f"{dst} already exists (refusing to overwrite)")
+    shutil.copytree(ROOT / "templates" / "episode-template", dst)
+    for sub in ("voice", "scenes", "renders", "final", "qc"):
+        (dst / sub).mkdir(exist_ok=True)
+    t = dst / "episode.toml"
+    t.write_text(t.read_text().replace("__ID__", a.episode).replace("__TITLE__", a.title or a.episode))
+    print(f"created {dst}. Next: edit episode.toml (scenes tile 0..1350, narration lines), write scenes.py, then scripts/mb run {a.episode}")
+
+
+def cmd_validate(a):
+    errs = validate_episode(episode_config(a.episode))
+    print("OK: scenes tile exactly 1350 frames (45.0 s @ 30 fps)" if not errs else "\n".join(errs))
+    sys.exit(1 if errs else 0)
+
+
+def cmd_script(a):
+    cfg = episode_config(a.episode)
+    d = episode_dir(a.episode)
+    L = [f"# Script — {cfg['title']}", "", f"**Learning objective:** {cfg['learning_objective']}", f"**Claim check:** {cfg['claim_check']}", "",
+         "| Time | Narration |", "|---|---|"]
+    for l in cfg["line"]:
+        L.append(f"| {l['at']:.1f}–{l['until']:.1f}s | {l['text'].replace('*','')} |")
+    (d / "script.md").write_text("\n".join(L) + "\n")
+    c = [f"# Concept — {cfg['title']}", "", f"- Slug: `{cfg['slug']}`", f"- Objective: {cfg['learning_objective']}", f"- Claim check: {cfg['claim_check']}",
+         f"- Characters: {', '.join(cfg['characters'])}", f"- Status: {cfg['status']}"]
+    (d / "concept.md").write_text("\n".join(c) + "\n")
+    print("wrote script.md, concept.md")
+
+
+def cmd_storyboard(a):
+    cfg = episode_config(a.episode)
+    fps = pipeline_config()["output"]["fps"]
+    L = [f"# Storyboard — {cfg['title']}", ""]
+    for i, s in enumerate(cfg["scene"], 1):
+        t0, t1 = s["start_frame"] / fps, (s["start_frame"] + s["frames"]) / fps
+        vo = "; ".join(l["text"].replace("*", "") for l in cfg["line"] if t0 <= l["at"] < t1) or "—"
+        L += [f"## Scene {i} — {s['title']}  ({t0:.1f}–{t1:.1f}s, {s['frames']} frames)", "",
+              f"- **Camera:** {s['camera']}", f"- **Characters:** {', '.join(s['characters'])}", f"- **Action:** {s['action']}",
+              f"- **Environment:** {s['location']}", f"- **Props:** {', '.join(s['props'])}", f"- **Lighting:** {s['lighting']}",
+              f"- **VO:** {vo}", f"- **SFX:** {', '.join(s.get('sfx', []))}", f"- **Transition:** {s['transition']}", ""]
+    (episode_dir(a.episode) / "storyboard.md").write_text("\n".join(L))
+    print("wrote storyboard.md")
+
+
+def cmd_assets(a):
+    sh([bpy_python(), ROOT / "pipeline" / "blender" / "build_assets.py"])
+
+
+def cmd_fetch_voice(a):
+    from pipeline.voice.tts import load_profile
+    v = load_profile()["provider"]["piper"]["voice"]
+    lang, rest = v.split("_", 1)[0], v
+    name = v.split("-")[1]; q = v.split("-")[2]
+    base = f"https://huggingface.co/rhasspy/piper-voices/resolve/main/en/{v.split('-')[0]}/{name}/{q}/{v}"
+    dst = ROOT / "models" / "piper"; dst.mkdir(parents=True, exist_ok=True)
+    for ext in (".onnx", ".onnx.json"):
+        if not (dst / (v + ext)).exists():
+            sh(["curl", "-fsSL", "-o", dst / (v + ext), base + ext])
+    print("voice ready:", dst / (v + ".onnx"))
+
+
+def cmd_voice(a):
+    from pipeline.voice import narrate
+    from pipeline.audio import synth
+    r = narrate.build(a.episode, force=a.force)
+    synth.build(a.episode)
+    for l in r["lines"]:
+        print(f"  {l['id']}: {l['at']:.2f}-{l['end']:.2f}s (window ≤{l['until']}s) scale {l['length_scale']}")
+
+
+def cmd_scenes(a):
+    cfg = episode_config(a.episode)
+    d = episode_dir(a.episode)
+    st = Stages(d)
+    n = len(cfg["scene"])
+    for i in ([a.scene] if a.scene else range(1, n + 1)):
+        out = d / "scenes" / f"scene_{i:02d}.blend"
+        key = hash_inputs([d / "scenes.py", d / "episode.toml"] + list((ROOT / "pipeline" / "blender").glob("*.py")) +
+                          list((ROOT / "pipeline" / "animation").glob("*.py")) + [ROOT / "characters" / c / "spec.toml" for c in ("max", "luna", "bob")])
+        if not a.force and st.is_done(f"scene{i}", key, [out]):
+            print(f"scene {i}: up to date (skipped)")
+            continue
+        sh([bpy_python(), ROOT / "pipeline" / "blender" / "build_scene.py", "--episode", a.episode, "--scene", i])
+        st.mark(f"scene{i}", key)
+
+
+def cmd_render(a):
+    cfg = episode_config(a.episode)
+    d = episode_dir(a.episode)
+    n = len(cfg["scene"])
+    for i in ([a.scene] if a.scene else range(1, n + 1)):
+        blend = d / "scenes" / f"scene_{i:02d}.blend"
+        if not blend.exists():
+            sys.exit(f"{blend} missing: run scripts/mb scenes {a.episode}")
+        cmd = [bpy_python(), ROOT / "pipeline" / "rendering" / "render.py", "--blend", blend,
+               "--out", d / "renders" / a.mode / f"scene_{i:02d}", "--mode", a.mode]
+        if a.every > 1:
+            cmd += ["--every", a.every]
+        sh(cmd)
+
+
+def cmd_subtitles(a):
+    from pipeline.editing import subtitles
+    caps = subtitles.build(a.episode)
+    print(f"wrote {len(caps)} captions -> episodes/{a.episode}/final/captions.{{ass,srt}}")
+
+
+def cmd_assemble(a):
+    from pipeline.editing import assemble
+    out = assemble.assemble(a.episode, a.mode)
+    print("assembled:", out)
+
+
+def cmd_qc(a):
+    from pipeline.qc import qc
+    video = Path(a.video) if a.video else episode_dir(a.episode) / "final" / f"{a.episode}_{a.mode}.mp4"
+    if a.set_voice_baseline:
+        fp = qc.voice_fingerprint(episode_dir(a.episode) / "voice" / "narration.wav")
+        (ROOT / "config" / "voice_fingerprint.json").write_text(json.dumps(fp, indent=1))
+        print("voice baseline saved:", fp)
+    rep = qc.run_all(a.episode, video)
+    for r in rep["results"]:
+        if r["level"] != "PASS":
+            print(f"  [{r['level']}] {r['name']}: {r['message']}")
+    print(f"QC: {'PASS' if rep['complete'] else 'FAIL'}  ({rep['fail_count']} fail, {rep['warn_count']} warn) -> episodes/{a.episode}/qc/qc_report.md")
+    sys.exit(0 if rep["complete"] else 2)
+
+
+def cmd_run(a):
+    ns = lambda **k: argparse.Namespace(episode=a.episode, **k)
+    cmd_validate(ns()) if False else None
+    errs = validate_episode(episode_config(a.episode))
+    if errs:
+        sys.exit("\n".join(errs))
+    cmd_script(ns()); cmd_storyboard(ns())
+    cmd_voice(ns(force=False))
+    cmd_scenes(ns(scene=None, force=False))
+    cmd_render(ns(scene=None, mode=a.mode, every=1))
+    cmd_assemble(ns(mode=a.mode))
+    cmd_qc(ns(mode=a.mode, video=None, set_voice_baseline=False))
+
+
+def main():
+    ap = argparse.ArgumentParser(prog="mb", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    sp = ap.add_subparsers(dest="cmd", required=True)
+
+    def add(name, fn, help_, ep=True, **args):
+        p = sp.add_parser(name, help=help_)
+        if ep:
+            p.add_argument("episode")
+        p.set_defaults(fn=fn)
+        return p
+
+    p = add("init-episode", cmd_init, "create episodes/<id> from templates", ep=False); p.add_argument("episode"); p.add_argument("--title")
+    add("validate", cmd_validate, "check scenes tile exactly 1350 frames")
+    add("script", cmd_script, "write script.md/concept.md from episode.toml")
+    add("storyboard", cmd_storyboard, "write storyboard.md from episode.toml")
+    add("assets", cmd_assets, "build + validate permanent character library", ep=False)
+    add("fetch-voice", cmd_fetch_voice, "download the local Piper voice model (~63 MB)", ep=False)
+    p = add("voice", cmd_voice, "TTS narration fitted to cue windows + SFX/music stems"); p.add_argument("--force", action="store_true")
+    p = add("scenes", cmd_scenes, "build Blender scenes (+ validation)"); p.add_argument("--scene", type=int); p.add_argument("--force", action="store_true")
+    p = add("render", cmd_render, "render frames (resumable)"); p.add_argument("--mode", default="A", choices=list(pipeline_config()["modes"]))
+    p.add_argument("--scene", type=int); p.add_argument("--every", type=int, default=1)
+    add("subtitles", cmd_subtitles, "generate captions (ASS+SRT)")
+    p = add("assemble", cmd_assemble, "frames+audio+captions -> final mp4"); p.add_argument("--mode", default="A")
+    p = add("qc", cmd_qc, "run all QC checks, write qc/qc_report.{json,md}"); p.add_argument("--mode", default="A"); p.add_argument("--video")
+    p.add_argument("--set-voice-baseline", action="store_true")
+    p = add("run", cmd_run, "full pipeline, resumable"); p.add_argument("--mode", default="A", choices=list(pipeline_config()["modes"]))
+    a = ap.parse_args()
+    a.fn(a)
+
+
+if __name__ == "__main__":
+    main()
