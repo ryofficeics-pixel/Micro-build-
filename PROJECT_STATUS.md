@@ -7,6 +7,18 @@
   - Output: `episodes/episode-001/final/episode-001_A.mp4` (gitignored, 29.5 MB) + captions.srt/ass; QC: `episodes/episode-001/qc/qc_report.md`.
 - Measured: 1350 f, 45.000 s, 1080×1920, 30 fps, −15.8 LUFS, −4.4 dBTP, narration sync ≤0.15 s.
 
+## Episodes (Mode A, all QC PASS, 0 fail; warns: provisional voice; ep3/5/6 also narration dead-air >2.5 s)
+| ep | title | output |
+|---|---|---|
+| 001 | Why Bridges Love Triangles | episodes/episode-001/final/episode-001_A.mp4 |
+| 002 | Why Levers Lift Big Loads | episodes/episode-002/final/episode-002_A.mp4 |
+| 003 | Why Wide Bases Stand Tall | episodes/episode-003/final/episode-003_A.mp4 |
+| 004 | Why Ramps Make Heavy Work Easier | episodes/episode-004/final/episode-004_A.mp4 |
+| 005 | Why Pulleys Make Lifting Easy | episodes/episode-005/final/episode-005_A.mp4 |
+| 006 | Why Rollers Beat Sliding | episodes/episode-006/final/episode-006_A.mp4 |
+All include narration (Piper, provisional voice), SFX, music, captions, end card. Videos are gitignored (regenerate: `scripts/mb run episode-00N --mode A`; frames resumable).
+Blender MCP: `.mcp.json` (pinned, telemetry off); connected in-session, not used in the render path.
+
 ## Not done / limits
 - Characters are PROTOTYPES (not approved art); rigid-skin rig, talk = jaw flap not lip-sync.
 - Narrator voice PROVISIONAL (Piper en_US-amy): not Asian-woman/mid-30s. ElevenLabs/Azure adapters mock-tested only; need keys + audition.
