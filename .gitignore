@@ -1,0 +1,19 @@
+# generated / heavy — rebuilt by scripts/mb
+*.blend
+*.blend1
+episodes/*/renders/
+episodes/*/final/
+episodes/*/voice/*.wav
+episodes/*/scenes/*.blend
+episodes/*/.state/
+characters/*/*.blend
+assets/audio/generated/
+.venv*/
+__pycache__/
+*.pyc
+.pytest_cache/
+models/
+.env
+characters/library_lineup.blend
+characters/*/validation.json
+characters/*/*.png

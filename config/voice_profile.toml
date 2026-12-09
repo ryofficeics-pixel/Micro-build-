@@ -1,0 +1,48 @@
+# PERMANENT narrator voice profile. Changing identity fields requires a version bump + DECISIONS.md entry.
+[profile]
+id = "MB-VOICE-001"
+version = "0.1-provisional"
+approved = false                       # no voice has been human-approved yet (see docs/voice-bible.md)
+role = "Main narrator"
+gender = "female"
+ethnicity_target = "Asian woman"
+perceived_age = "mid-30s"
+language = "English (clear international)"
+delivery = "calm, gentle, warm, patient, slightly expressive; caring teacher; never theatrical or childish"
+avoid = ["robotic", "cartoonish", "excessive excitement", "strong regional accent", "long pauses"]
+speaking_rate_wps = [2.2, 2.9]         # words per second window used by QC pacing check
+
+[provider]
+active = "piper"                       # piper | elevenlabs | azure
+fallback_policy = "report"             # never silently substitute an unrelated voice: fail & report
+
+# ---- Local provider (free, offline). NOT a match for the target identity (US-English female). ----
+[provider.piper]
+voice = "en_US-amy-medium"
+model_dir = "models/piper"
+length_scale = 1.0                     # >1 = slower; Piper is already unhurried (~2.3 wps)
+noise_scale = 0.55
+noise_w_scale = 0.7
+identity_match = "partial"             # female, calm, clear — but NOT Asian-accented; provisional only
+license_note = "Piper engine GPL-3.0; amy voice trained on Hi-Fi TTS (CC BY 4.0 per upstream; verify before commercial release)"
+sample_rate = 22050
+
+# ---- Cloud candidates (require credentials; adapters implemented, NOT live-tested here) ----
+[provider.elevenlabs]
+voice_id_env = "ELEVENLABS_VOICE_ID"   # choose an Asian-English female voice from the voice library, then lock the id
+api_key_env = "ELEVENLABS_API_KEY"
+model = "eleven_multilingual_v2"
+stability = 0.55
+similarity_boost = 0.8
+identity_match = "depends on chosen library voice (audition required)"
+
+[provider.azure]
+region_env = "AZURE_SPEECH_REGION"
+api_key_env = "AZURE_SPEECH_KEY"
+voice = "en-SG-LunaNeural"             # Singapore-English female neural voice: candidate to audition (alt: en-HK-YanNeural)
+style_note = "use plain prosody; rate -4% for a calmer read"
+identity_match = "candidate — audition required"
+
+# ---- Fixed audio chain applied identically to every episode (ffmpeg filter graph) ----
+[processing]
+chain = "highpass=f=80,equalizer=f=250:t=q:w=1.0:g=1.5,equalizer=f=3500:t=q:w=1.2:g=1.5,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120:makeup=2,alimiter=limit=0.9"

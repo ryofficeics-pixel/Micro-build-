@@ -1,0 +1,5 @@
+# Pinned, tested on Python 3.13 / Linux x86_64. Blender runs headless via the bpy wheel.
+bpy==5.3.1
+numpy==2.5.5
+piper-tts==1.9.0
+pytest==9.1.1

@@ -1,0 +1,47 @@
+# Single source of truth for production numbers. Nothing here is hardcoded elsewhere.
+[output]
+width = 1080
+height = 1920
+fps = 30
+duration_s = 45
+frames = 1350            # must equal fps * duration_s (validated)
+video_codec = "h264"
+pix_fmt = "yuv420p"
+audio_sample_rate = 48000
+
+[modes.A]                # LOCAL LIGHTWEIGHT (CPU, no GPU)
+name = "local-lightweight"
+engine = "CYCLES"        # Eevee needs a GPU/EGL; Cycles-CPU + denoise is the reliable CPU path
+render_scale = 0.5       # render at 540x960, Lanczos-upscale to 1080x1920 in assembly
+samples = 12
+denoise = true
+light_bounces = 3
+
+[modes.B]                # HIGH QUALITY (GPU or cloud)
+name = "high-quality"
+engine = "CYCLES"
+render_scale = 1.0
+samples = 128
+denoise = true
+light_bounces = 8
+
+[modes.preview]
+name = "preview"
+engine = "CYCLES"
+render_scale = 0.25
+samples = 4
+denoise = true
+light_bounces = 2
+
+[audio]
+target_lufs = -16.0       # short-form platforms
+true_peak_db = -1.5
+music_gain_db = -20.0     # music bed under narration (further ducked by sidechain)
+duck_db = 10.0
+
+[qc]
+black_frame_max_s = 0.25
+freeze_max_s = 2.5
+min_narration_lufs = -26.0
+max_narration_lufs = -12.0
+sync_tolerance_s = 0.15

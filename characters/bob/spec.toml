@@ -1,0 +1,44 @@
+# Source of truth: references/bible/BOB.md (v1.0, LOCKED).
+id = "MB-CHAR-003"
+name = "Bob"
+bible_version = "1.0"
+role = "Machinery operator"
+unit_px = 1000.0
+
+[proportions_px]
+total_height = 1240
+head_height = 475
+head_width = 575
+torso_height = 340
+leg_height = 325
+shoulder_width = 465
+torso_width = 415
+hip_width = 330
+eye_diameter = 110
+eye_spacing = 148
+nose_width = 58
+mouth_width = 150
+hand_length = 115
+boot_length = 185
+
+[colors]
+hat = "#F5B82E"
+hat_shadow = "#C88717"
+vest = "#4C9B58"
+vest_highlight = "#7DC477"
+vest_trim = "#2D6D3B"
+shirt = "#46513A"
+trousers = "#59604B"
+boots = "#49362D"
+skin = "#C98760"
+hair = "#3C2B25"
+eyes = "#71834A"
+tool_belt = "#6B4934"
+device = "#303A40"
+
+[style]
+face = "round"
+hair = "short-tousled"
+build = 1.0
+vest_strips = "2v1h"
+prop = "toolbelt_remote"
