@@ -1,0 +1,11 @@
+# Decisions
+- D-001 Duration 45 s/1350 f (master prompt) overrides bible's 20–30 s guidance.
+- D-002 Headless bpy wheel is the only render-path tool (see docs/tool-evaluation.md).
+- D-003 Cycles CPU+OIDN; Eevee unavailable without GPU/EGL. Mode A 540×960 @12 spp → Lanczos 1080×1920. Mode B full-res 128 spp needs GPU/cloud.
+- D-004 Characters procedural from `characters/*/spec.toml` (bible hex/proportions). Head/hat/neck height gap in bible resolved by keeping total height; flagged for art review.
+- D-005 TTS: Piper `en_US-amy-medium` (MIT-compatible usage). `hfc_female` rejected (CC BY-NC-SA). Voice does NOT meet "Asian female, mid-30s" → profile `approved=false`; alternatives: Azure en-SG-LunaNeural / en-HK-YanNeural, ElevenLabs library voice (need credentials + audition). Never silently swapped.
+- D-006 Rigid-skinned prototype rig; tagged `mb_status=PROTOTYPE-NOT-APPROVED`. Not production characters.
+- D-007 SFX/music procedural numpy (no licensing, deterministic).
+- D-008 One `characters/library_lineup.blend` (gitignored, regenerated) instead of per-character .blend.
+- D-009 Generated frames/video/models/.venv never committed.
+- D-010 Dir `pipeline/qc` (renamed from quality-control for import safety).

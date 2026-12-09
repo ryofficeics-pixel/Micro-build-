@@ -1,0 +1,191 @@
+id = "episode-001"
+title = "Why Bridges Love Triangles"
+slug = "triangles-truss-bridge"
+status = "test-production"             # test episode on PROTOTYPE character models (see DECISIONS D-006)
+learning_objective = "A triangle can't change shape without changing a side's length, so triangulated frames (trusses) resist bending."
+claim_check = "Qualitative statement only; trusses carry load mainly as tension/compression in members. Not presented as a universal rule."
+characters = ["Max", "Luna", "Bob"]
+sky = "day"
+tts_provider = "piper"
+tts_voice = "narrator"
+
+# ---- scenes (global frames at 30 fps; must tile 0..1350 exactly) --------------------------------
+[[scene]]
+id = "s1-hook"
+title = "Hook: the sagging plank"
+start_frame = 0
+frames = 150
+location = "Active Construction Zone — ravine crossing, plank bridge"
+camera = "3/4 side, push-in, low"
+characters = ["Max", "Bob"]
+action = "Dump truck crosses a single timber plank; plank sags visibly. Max and Bob watch, worried."
+props = ["plank", "dump truck", "ravine", "cones"]
+lighting = "warm daylight, soft shadows"
+sfx = ["engine", "creak"]
+transition = "hard cut"
+
+[[scene]]
+id = "s2-plan"
+title = "Planning area: rectangle vs triangle"
+start_frame = 150
+frames = 450
+location = "Engineering Planning Area — plan table"
+camera = "medium front, slow push-in then drift to two-shot"
+characters = ["Luna", "Max"]
+action = "Luna presses a hinged rectangle (folds sideways) then a triangle (holds shape). Max reacts."
+props = ["plan table", "rectangle frame model", "triangle frame model", "blueprint", "tablet"]
+lighting = "neutral soft daylight"
+sfx = ["tap", "fold", "ding"]
+transition = "hard cut"
+
+[[scene]]
+id = "s3-build"
+title = "Build: crane places truss"
+start_frame = 600
+frames = 360
+location = "Active Construction Zone — ravine crossing"
+camera = "wide dolly + orbit around the ravine"
+characters = ["Max", "Luna", "Bob"]
+action = "Bob operates the crane to place two truss sides then the deck; Max signals, Luna checks the tablet."
+props = ["mobile crane", "truss sides x2", "deck", "cones"]
+lighting = "warm daylight"
+sfx = ["crane", "thud", "clank"]
+transition = "hard cut (time jump to golden hour)"
+
+[[scene]]
+id = "s4-result"
+title = "Reveal: truck crosses the truss bridge"
+start_frame = 960
+frames = 240
+location = "Completed Project Environment — truss bridge"
+camera = "low side tracking, crane-up to wide"
+characters = ["Max", "Luna", "Bob"]
+action = "Same dump truck crosses the finished truss bridge with no visible sag; crew cheers."
+props = ["truss bridge", "dump truck"]
+lighting = "golden hour"
+sfx = ["engine", "cheer-chime"]
+transition = "hard cut"
+
+[[scene]]
+id = "s5-end"
+title = "Takeaway: crew hero shot"
+start_frame = 1200
+frames = 150
+location = "Completed Project Environment"
+camera = "front low, slow push-in"
+characters = ["Max", "Luna", "Bob"]
+action = "Crew poses in front of the bridge; end card added in post."
+props = ["truss bridge"]
+lighting = "golden hour"
+sfx = ["chime"]
+transition = "fade to black last 8 frames"
+
+# ---- narration (seconds from episode start). *word* = caption highlight ------------------------
+[[line]]
+id = "n1"
+at = 0.4
+until = 4.8
+text = "One *plank*. One heavy truck. Watch what happens."
+
+[[line]]
+id = "n2"
+at = 5.3
+until = 10.6
+text = "A flat beam *bends* under a load. How can a bridge stay strong?"
+
+[[line]]
+id = "n3"
+at = 10.7
+until = 15.2
+text = "Luna's secret: the *triangle*. Push a rectangle, and it folds."
+
+[[line]]
+id = "n4"
+at = 15.5
+until = 19.6
+text = "Push on a triangle, and it holds its *shape*."
+
+[[line]]
+id = "n5"
+at = 20.5
+until = 25.0
+text = "So Max and Bob build a *truss*: a bridge made of triangles."
+
+[[line]]
+id = "n6"
+at = 25.5
+until = 31.8
+text = "Each beam is mostly pushed or pulled, not bent, so the *load* spreads out."
+
+[[line]]
+id = "n7"
+at = 32.5
+until = 36.4
+text = "Now the same truck rolls across, steady and *safe*."
+
+[[line]]
+id = "n8"
+at = 36.8
+until = 40.2
+text = "Same truck, same load, almost no *sag*."
+
+[[line]]
+id = "n9"
+at = 40.4
+until = 44.6
+text = "Small shapes, *big strength*. That's MICRO BUILD."
+
+# ---- sound design cues (seconds) -----------------------------------------------------------------
+[[sfx]]
+at = 1.0
+kind = "engine"
+dur = 3.4
+[[sfx]]
+at = 2.4
+kind = "creak"
+dur = 1.8
+[[sfx]]
+at = 12.6
+kind = "fold"
+dur = 0.5
+[[sfx]]
+at = 16.4
+kind = "tap"
+dur = 0.2
+[[sfx]]
+at = 18.4
+kind = "ding"
+dur = 0.8
+[[sfx]]
+at = 20.1
+kind = "crane"
+dur = 11.0
+[[sfx]]
+at = 24.6
+kind = "thud"
+dur = 0.6
+[[sfx]]
+at = 29.2
+kind = "thud"
+dur = 0.6
+[[sfx]]
+at = 31.6
+kind = "clank"
+dur = 0.5
+[[sfx]]
+at = 33.0
+kind = "engine"
+dur = 5.4
+[[sfx]]
+at = 38.3
+kind = "chime"
+dur = 1.2
+[[sfx]]
+at = 41.0
+kind = "chime"
+dur = 2.0
+
+[music]
+bpm = 104
+key = "C"
+style = "playful-light"
