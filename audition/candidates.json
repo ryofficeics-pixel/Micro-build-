@@ -1,0 +1,47 @@
+{
+ "A": {
+  "label": "Singaporean-English accent, cheerful, medium pace",
+  "instruct": "Female narrator, around 35 years old, medium-pitched feminine voice, smooth and soft with a slightly bright texture, clear articulation, natural conversational rhythm with gentle pauses, warm and patient like a caring teacher, genuinely happy to teach but never over-excited, not breathy, not childish, not an advertisement or news voice. Fluent Singaporean-English accent with subtle Asian warmth. Cheerful and friendly, medium speaking pace.",
+  "seed": 1234,
+  "sr": 24000,
+  "audio_s": 19.76,
+  "gen_s": 81.4,
+  "engine": "Qwen3-TTS-12Hz-1.7B-VoiceDesign"
+ },
+ "B": {
+  "label": "Hong Kong-English accent, calm, slightly slower",
+  "instruct": "Female narrator, around 35 years old, medium-pitched feminine voice, smooth and soft with a slightly bright texture, clear articulation, natural conversational rhythm with gentle pauses, warm and patient like a caring teacher, genuinely happy to teach but never over-excited, not breathy, not childish, not an advertisement or news voice. Fluent Hong Kong-English accent. Calm and reassuring, slightly slow and unhurried speaking pace.",
+  "seed": 1234,
+  "sr": 24000,
+  "audio_s": 21.52,
+  "gen_s": 64.6,
+  "engine": "Qwen3-TTS-12Hz-1.7B-VoiceDesign"
+ },
+ "C": {
+  "label": "Neutral international English, subtle East-Asian warmth, bright",
+  "instruct": "Female narrator, around 35 years old, medium-pitched feminine voice, smooth and soft with a slightly bright texture, clear articulation, natural conversational rhythm with gentle pauses, warm and patient like a caring teacher, genuinely happy to teach but never over-excited, not breathy, not childish, not an advertisement or news voice. Neutral international English accent with a subtle East-Asian warmth. Bright, happy, and gently playful when introducing discoveries. Medium pace.",
+  "seed": 1234,
+  "sr": 24000,
+  "audio_s": 19.6,
+  "gen_s": 55.0,
+  "engine": "Qwen3-TTS-12Hz-1.7B-VoiceDesign"
+ },
+ "D": {
+  "label": "Neutral international English, subtle East-Asian warmth, lower pitch, soothing",
+  "instruct": "Female narrator, around 35 years old, medium-pitched feminine voice, smooth and soft with a slightly bright texture, clear articulation, natural conversational rhythm with gentle pauses, warm and patient like a caring teacher, genuinely happy to teach but never over-excited, not breathy, not childish, not an advertisement or news voice. Neutral international English accent with subtle East-Asian warmth. Slightly lower pitch, soothing and calming, relaxed pace, soft smile in the voice.",
+  "seed": 1234,
+  "sr": 24000,
+  "audio_s": 19.84,
+  "gen_s": 55.4,
+  "engine": "Qwen3-TTS-12Hz-1.7B-VoiceDesign"
+ },
+ "E": {
+  "label": "Malaysian-English accent, enthusiastic teacher",
+  "instruct": "Female narrator, around 35 years old, medium-pitched feminine voice, smooth and soft with a slightly bright texture, clear articulation, natural conversational rhythm with gentle pauses, warm and patient like a caring teacher, genuinely happy to teach but never over-excited, not breathy, not childish, not an advertisement or news voice. Fluent Malaysian-English accent. Naturally enthusiastic about teaching, expressive with slightly playful emphasis, medium-fast pace.",
+  "seed": 1234,
+  "sr": 24000,
+  "audio_s": 21.04,
+  "gen_s": 56.2,
+  "engine": "Qwen3-TTS-12Hz-1.7B-VoiceDesign"
+ }
+}
