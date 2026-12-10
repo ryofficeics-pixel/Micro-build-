@@ -3,14 +3,22 @@
  "voice_profile": "MB-VOICE-001",
  "profile_version": "1.0",
  "approved": true,
+ "hook": {
+  "text": "Why are bridges full of triangles?",
+  "raw": "Why are bridges full of triangles?",
+  "at": 0.15,
+  "dur": 1.834,
+  "end": 1.984,
+  "provider": "qwen3"
+ },
  "lines": [
   {
    "id": "n1",
    "text": "One plank. One heavy truck. Watch what happens.",
    "raw": "One *plank*. One heavy truck. Watch what happens.",
    "at": 0.4,
-   "dur": 3.026,
-   "end": 3.426,
+   "dur": 3.036,
+   "end": 3.436,
    "until": 5.0,
    "length_scale": 1.0,
    "provider": "qwen3"
@@ -20,8 +28,8 @@
    "text": "A flat beam bends under a load. How can a bridge stay strong?",
    "raw": "A flat beam *bends* under a load. How can a bridge stay strong?",
    "at": 5.3,
-   "dur": 4.07,
-   "end": 9.37,
+   "dur": 4.099,
+   "end": 9.399,
    "until": 10.6,
    "length_scale": 1.0,
    "provider": "qwen3"
@@ -31,8 +39,8 @@
    "text": "Luna's secret: the triangle. Push a rectangle, and it folds.",
    "raw": "Luna's secret: the *triangle*. Push a rectangle, and it folds.",
    "at": 10.7,
-   "dur": 4.332,
-   "end": 15.032,
+   "dur": 4.346,
+   "end": 15.046,
    "until": 15.2,
    "length_scale": 1.0,
    "provider": "qwen3"
@@ -42,8 +50,8 @@
    "text": "Push on a triangle, and it holds its shape.",
    "raw": "Push on a triangle, and it holds its *shape*.",
    "at": 15.5,
-   "dur": 2.458,
-   "end": 17.958,
+   "dur": 2.471,
+   "end": 17.971,
    "until": 20.2,
    "length_scale": 1.0,
    "provider": "qwen3"
@@ -53,8 +61,8 @@
    "text": "So Max and Bob build a truss: a bridge made of triangles.",
    "raw": "So Max and Bob build a *truss*: a bridge made of triangles.",
    "at": 20.5,
-   "dur": 4.078,
-   "end": 24.578,
+   "dur": 4.06,
+   "end": 24.56,
    "until": 25.2,
    "length_scale": 1.0,
    "provider": "qwen3"
@@ -64,8 +72,8 @@
    "text": "Each beam is mostly pushed or pulled, not bent, so the load spreads out.",
    "raw": "Each beam is mostly pushed or pulled, not bent, so the *load* spreads out.",
    "at": 25.5,
-   "dur": 4.951,
-   "end": 30.451,
+   "dur": 4.968,
+   "end": 30.468,
    "until": 32.2,
    "length_scale": 1.0,
    "provider": "qwen3"
@@ -75,8 +83,8 @@
    "text": "Now the same truck rolls across, steady and safe.",
    "raw": "Now the same truck rolls across, steady and *safe*.",
    "at": 32.5,
-   "dur": 3.497,
-   "end": 35.997,
+   "dur": 3.524,
+   "end": 36.024,
    "until": 36.5,
    "length_scale": 1.0,
    "provider": "qwen3"
@@ -86,8 +94,8 @@
    "text": "Same truck, same load, almost no sag.",
    "raw": "Same truck, same load, almost no *sag*.",
    "at": 36.8,
-   "dur": 3.2,
-   "end": 40.0,
+   "dur": 3.189,
+   "end": 39.989,
    "until": 40.2,
    "length_scale": 1.0,
    "provider": "qwen3"
@@ -97,8 +105,8 @@
    "text": "Small shapes, big strength. That's MICRO BUILD.",
    "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
    "at": 40.4,
-   "dur": 3.344,
-   "end": 43.744,
+   "dur": 3.284,
+   "end": 43.684,
    "until": 44.6,
    "length_scale": 1.0,
    "provider": "qwen3"
