@@ -3,6 +3,14 @@
  "voice_profile": "MB-VOICE-001",
  "profile_version": "1.0",
  "approved": true,
+ "hook": {
+  "text": "Why do posts need wide feet?",
+  "raw": "Why do posts need wide feet?",
+  "at": 0.15,
+  "dur": 1.869,
+  "end": 2.019,
+  "provider": "qwen3"
+ },
  "lines": [
   {
    "id": "n1",
