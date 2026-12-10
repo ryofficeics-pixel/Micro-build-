@@ -1,0 +1,107 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "lines": [
+  {
+   "id": "n1",
+   "text": "Soft ground. Bob sets a post, and it sinks.",
+   "raw": "Soft ground. Bob sets a post, and it sinks.",
+   "at": 0.4,
+   "dur": 2.815,
+   "end": 3.215,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "Luna knows why: the weight presses on a tiny spot.",
+   "raw": "Luna knows why: the weight presses on a tiny spot.",
+   "at": 5.3,
+   "dur": 3.323,
+   "end": 8.623,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Spread it over a wide footing,",
+   "raw": "Spread it over a wide *footing*,",
+   "at": 10.7,
+   "dur": 1.515,
+   "end": 12.215,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "and the soft ground can push back.",
+   "raw": "and the soft ground can push back.",
+   "at": 15.5,
+   "dur": 1.959,
+   "end": 17.459,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Bob sets a wide pad under the next post.",
+   "raw": "Bob sets a wide pad under the next post.",
+   "at": 20.5,
+   "dur": 2.66,
+   "end": 23.16,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "Same load, same ground, but this post stays up.",
+   "raw": "Same load, same ground, but this post stays up.",
+   "at": 25.5,
+   "dur": 2.946,
+   "end": 28.446,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "Footings spread the weight.",
+   "raw": "Footings spread the weight.",
+   "at": 32.5,
+   "dur": 1.468,
+   "end": 33.968,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Wide feet, strong buildings.",
+   "raw": "Wide feet, strong buildings.",
+   "at": 36.8,
+   "dur": 2.1,
+   "end": 38.9,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}
