@@ -3,6 +3,14 @@
  "voice_profile": "MB-VOICE-001",
  "profile_version": "1.0",
  "approved": true,
+ "hook": {
+  "text": "Can gears trade speed for strength?",
+  "raw": "Can gears trade speed for strength?",
+  "at": 0.15,
+  "dur": 1.84,
+  "end": 1.99,
+  "provider": "qwen3"
+ },
  "lines": [
   {
    "id": "n1",
