@@ -3,6 +3,14 @@
  "voice_profile": "MB-VOICE-001",
  "profile_version": "1.0",
  "approved": true,
+ "hook": {
+  "text": "Can wind really light a lamp?",
+  "raw": "Can wind really light a lamp?",
+  "at": 0.15,
+  "dur": 1.572,
+  "end": 1.722,
+  "provider": "qwen3"
+ },
  "lines": [
   {
    "id": "n1",

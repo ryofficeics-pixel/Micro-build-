@@ -4,8 +4,8 @@
 
 | level | check | detail |
 |---|---|---|
-| PASS | `video.frames` | 1350 frames (required 1350) |
-| PASS | `video.duration` | 45.000s (required 45s ±0.017) |
+| PASS | `video.frames` | 1440 frames (required 1440 = 1350 body + 90 hook) |
+| PASS | `video.duration` | 48.000s (required 48.0s ±0.017) |
 | PASS | `video.resolution` | 1080x1920 (required 1080x1920) |
 | PASS | `video.fps` | 30 fps (required 30) |
 | PASS | `video.aspect` | 1080:1920 SAR 1:1 (required 9:16, square pixels) |
@@ -30,10 +30,10 @@
 | PASS | `visual.character.s5-end.Luna` | Luna vest colour (#347FB7) visible in 5/5 sampled frames |
 | PASS | `visual.character.s5-end.Bob` | Bob vest colour (#4C9B58) visible in 5/5 sampled frames |
 | PASS | `audio.present` | aac 48000 Hz 2ch |
-| PASS | `audio.duration` | audio 45.000s vs video 45s |
+| PASS | `audio.duration` | audio 48.000s vs video 48.0s |
 | PASS | `audio.sample_rate` | 48000 Hz |
 | PASS | `audio.loudness` | integrated -15.9 LUFS (target -16.0 ±1.5); re-run mix |
-| PASS | `audio.true_peak` | true peak -4.4 dBTP (limit -1.5); clipping risk |
+| PASS | `audio.true_peak` | true peak -4.3 dBTP (limit -1.5); clipping risk |
 | PASS | `audio.clipping` | 0 clipped samples |
 | PASS | `audio.clean_ending` | audio fades out cleanly |
 | PASS | `audio.sync.n1` | speech onset 0.44s vs cue 0.40s (tol 0.15s) |
@@ -43,46 +43,49 @@
 | PASS | `audio.line_silence.n1` | longest silence inside line 0.25s (max 1.2s) |
 | PASS | `audio.sync.n2` | speech onset 5.36s vs cue 5.30s (tol 0.15s) |
 | PASS | `audio.fit.n2` | line ends 7.48s, window closes 10.60s |
-| PASS | `audio.music_under_voice.n2` | narration -20.0 dB vs music-in-mix -49.1 dB (stem -20 dB gain, -10 dB duck); need ≥8 dB margin |
+| PASS | `audio.music_under_voice.n2` | narration -20.0 dB vs music-in-mix -48.9 dB (stem -20 dB gain, -10 dB duck); need ≥8 dB margin |
 | PASS | `audio.voice_pace.n2` | 7 words in 2.18s = 3.21 w/s (expect 1.2-5.0: truncated/empty/garbled narration otherwise) |
 | PASS | `audio.line_silence.n2` | longest silence inside line 0.05s (max 1.2s) |
 | PASS | `audio.sync.n3` | speech onset 10.75s vs cue 10.70s (tol 0.15s) |
 | PASS | `audio.fit.n3` | line ends 12.78s, window closes 15.20s |
-| PASS | `audio.music_under_voice.n3` | narration -20.0 dB vs music-in-mix -48.9 dB (stem -20 dB gain, -10 dB duck); need ≥8 dB margin |
+| PASS | `audio.music_under_voice.n3` | narration -20.0 dB vs music-in-mix -48.8 dB (stem -20 dB gain, -10 dB duck); need ≥8 dB margin |
 | PASS | `audio.voice_pace.n3` | 7 words in 2.08s = 3.37 w/s (expect 1.2-5.0: truncated/empty/garbled narration otherwise) |
 | PASS | `audio.line_silence.n3` | longest silence inside line 0.05s (max 1.2s) |
 | PASS | `audio.sync.n4` | speech onset 15.55s vs cue 15.50s (tol 0.15s) |
 | PASS | `audio.fit.n4` | line ends 17.61s, window closes 20.20s |
-| PASS | `audio.music_under_voice.n4` | narration -20.0 dB vs music-in-mix -48.9 dB (stem -20 dB gain, -10 dB duck); need ≥8 dB margin |
+| PASS | `audio.music_under_voice.n4` | narration -20.0 dB vs music-in-mix -49.1 dB (stem -20 dB gain, -10 dB duck); need ≥8 dB margin |
 | PASS | `audio.voice_pace.n4` | 6 words in 2.10s = 2.85 w/s (expect 1.2-5.0: truncated/empty/garbled narration otherwise) |
 | PASS | `audio.line_silence.n4` | longest silence inside line 0.05s (max 1.2s) |
 | PASS | `audio.sync.n5` | speech onset 20.51s vs cue 20.50s (tol 0.15s) |
 | PASS | `audio.fit.n5` | line ends 22.50s, window closes 25.20s |
-| PASS | `audio.music_under_voice.n5` | narration -20.4 dB vs music-in-mix -49.0 dB (stem -20 dB gain, -10 dB duck); need ≥8 dB margin |
+| PASS | `audio.music_under_voice.n5` | narration -20.4 dB vs music-in-mix -49.1 dB (stem -20 dB gain, -10 dB duck); need ≥8 dB margin |
 | PASS | `audio.voice_pace.n5` | 5 words in 2.00s = 2.50 w/s (expect 1.2-5.0: truncated/empty/garbled narration otherwise) |
 | PASS | `audio.line_silence.n5` | longest silence inside line 0.05s (max 1.2s) |
 | PASS | `audio.sync.n6` | speech onset 25.56s vs cue 25.50s (tol 0.15s) |
 | PASS | `audio.fit.n6` | line ends 29.27s, window closes 32.20s |
-| PASS | `audio.music_under_voice.n6` | narration -20.0 dB vs music-in-mix -49.1 dB (stem -20 dB gain, -10 dB duck); need ≥8 dB margin |
+| PASS | `audio.music_under_voice.n6` | narration -20.0 dB vs music-in-mix -49.4 dB (stem -20 dB gain, -10 dB duck); need ≥8 dB margin |
 | PASS | `audio.voice_pace.n6` | 11 words in 3.77s = 2.92 w/s (expect 1.2-5.0: truncated/empty/garbled narration otherwise) |
 | PASS | `audio.line_silence.n6` | longest silence inside line 0.25s (max 1.2s) |
 | PASS | `audio.sync.n7` | speech onset 32.56s vs cue 32.50s (tol 0.15s) |
 | PASS | `audio.fit.n7` | line ends 35.21s, window closes 36.50s |
-| PASS | `audio.music_under_voice.n7` | narration -22.0 dB vs music-in-mix -49.1 dB (stem -20 dB gain, -10 dB duck); need ≥8 dB margin |
+| PASS | `audio.music_under_voice.n7` | narration -22.0 dB vs music-in-mix -49.0 dB (stem -20 dB gain, -10 dB duck); need ≥8 dB margin |
 | PASS | `audio.voice_pace.n7` | 6 words in 2.71s = 2.21 w/s (expect 1.2-5.0: truncated/empty/garbled narration otherwise) |
 | PASS | `audio.line_silence.n7` | longest silence inside line 0.35s (max 1.2s) |
 | PASS | `audio.sync.n8` | speech onset 36.85s vs cue 36.80s (tol 0.15s) |
 | PASS | `audio.fit.n8` | line ends 38.37s, window closes 40.20s |
-| PASS | `audio.music_under_voice.n8` | narration -20.0 dB vs music-in-mix -48.6 dB (stem -20 dB gain, -10 dB duck); need ≥8 dB margin |
+| PASS | `audio.music_under_voice.n8` | narration -20.0 dB vs music-in-mix -49.6 dB (stem -20 dB gain, -10 dB duck); need ≥8 dB margin |
 | PASS | `audio.voice_pace.n8` | 4 words in 1.57s = 2.55 w/s (expect 1.2-5.0: truncated/empty/garbled narration otherwise) |
 | PASS | `audio.line_silence.n8` | longest silence inside line 0.00s (max 1.2s) |
 | PASS | `audio.sync.n9` | speech onset 40.41s vs cue 40.40s (tol 0.15s) |
 | PASS | `audio.fit.n9` | line ends 43.68s, window closes 44.60s |
-| PASS | `audio.music_under_voice.n9` | narration -20.0 dB vs music-in-mix -49.4 dB (stem -20 dB gain, -10 dB duck); need ≥8 dB margin |
+| PASS | `audio.music_under_voice.n9` | narration -20.0 dB vs music-in-mix -49.1 dB (stem -20 dB gain, -10 dB duck); need ≥8 dB margin |
 | PASS | `audio.voice_pace.n9` | 7 words in 3.28s = 2.13 w/s (expect 1.2-5.0: truncated/empty/garbled narration otherwise) |
 | PASS | `audio.line_silence.n9` | longest silence inside line 0.55s (max 1.2s) |
 | WARN | `audio.dead_air` | longest narration gap 3.23s (max 2.5s) |
 | PASS | `audio.opening_hook` | first narration at 0.4s (hook needs ≤1.0s) |
+| PASS | `hook.present` | hook 'Can wind really light a lamp?' |
+| PASS | `hook.fit` | hook voice 0.15-1.72s inside 3.0s hook; 6 words (max 8) |
+| PASS | `hook.audible` | hook mix RMS -18.2 dB, peak 0.48 |
 | PASS | `audio.voice_profile` | profile MB-VOICE-001 v1.0 provider=qwen3 approved=True |
 | PASS | `audio.voice_consistency` | F0 Δ0.4% centroid Δ1.3% vs baseline (limits 12% / 18%) |
 | PASS | `editorial.pacing` | 2.78 words/s while speaking (profile 2.2-2.9); 62 words |
