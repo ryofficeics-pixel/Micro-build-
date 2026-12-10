@@ -63,12 +63,29 @@ def trim_silence(x: np.ndarray, thr=0.004, pad=0.03) -> np.ndarray:
     return x[a:b]
 
 
+def trim_speech(x: np.ndarray, rel=0.06, win=0.02, pad=0.04, tail_thr=0.004) -> np.ndarray:
+    """Onset = first 20 ms frame whose peak exceeds `rel` x the line's peak (skips low pre-speech breath/hum);
+    end = last sample above tail_thr (keeps soft word endings). Used for providers without rate control (qwen3)."""
+    n = int(win * SR)
+    if len(x) < 2 * n:
+        return trim_silence(x)
+    pk = float(np.max(np.abs(x))) or 1.0
+    fr = np.array([np.abs(x[i:i + n]).max() for i in range(0, len(x) - n, n)])
+    on = np.where(fr > rel * pk)[0]
+    if not len(on):
+        return trim_silence(x)
+    a = max(0, on[0] * n - int(pad * SR))
+    idx = np.where(np.abs(x) > tail_thr)[0]
+    b = min(len(x), idx[-1] + int(0.03 * SR)) if len(idx) else len(x)
+    return x[a:b]
+
+
 def fit_line(provider: TTSProvider, text: str, out: Path, window: float, base_scale: float):
     """Return (duration, length_scale). Speeds up (down to MIN_SCALE_FACTOR*base) only if the line overflows.
     Providers without rate control (supports_rate=False, e.g. qwen3) are NEVER sped up: the line must fit its window as spoken."""
     if not getattr(provider, "supports_rate", True):
         provider.synth(text, out, 1.0)
-        dur = len(trim_silence(read_wav(out))) / SR
+        dur = len(trim_speech(read_wav(out))) / SR
         if dur > window:
             raise TTSError(f"line needs {dur:.2f}s but its window is {window:.2f}s (narration is not sped up): shorten the text or "
                            f"widen [at, until] in episode.toml: '{text[:50]}…'")
@@ -114,7 +131,7 @@ def build(ep: str, provider: TTSProvider | None = None, force=False) -> dict:
             dur, scale = fit_line(provider, text, wav, until - ln["at"], base_scale)
             m = {"key": key, "dur": dur, "length_scale": scale}
             meta.write_text(json.dumps(m))
-        x = finish_line(trim_silence(read_wav(wav))) if not getattr(provider, "supports_rate", True) else trim_silence(read_wav(wav))
+        x = finish_line(trim_speech(read_wav(wav))) if not getattr(provider, "supports_rate", True) else trim_silence(read_wav(wav))
         a = int(ln["at"] * SR)
         total[a:a + len(x)] += x[: len(total) - a]
         timing.append({"id": ln["id"], "text": clean(ln["text"]), "raw": ln["text"], "at": ln["at"],

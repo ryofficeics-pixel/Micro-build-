@@ -69,3 +69,11 @@ def test_seed_is_deterministic_per_text():
     assert tts.QwenProvider._seed("a line", 1234, 0) == tts.QwenProvider._seed("a line", 1234, 0)
     assert tts.QwenProvider._seed("a line", 1234, 0) != tts.QwenProvider._seed("a line", 1234, 1)
     assert tts.QwenProvider._seed("a line", 1234, 0) != tts.QwenProvider._seed("other", 1234, 0)
+
+
+def test_trim_speech_skips_low_pre_speech_noise():
+    sr = narrate.SR
+    noise = 0.005 * np.ones(int(0.4 * sr), dtype=np.float32)
+    speech = (0.3 * np.sin(np.linspace(0, 2000, sr))).astype(np.float32)
+    y = narrate.trim_speech(np.concatenate([np.zeros(int(0.1 * sr), np.float32), noise, speech]))
+    assert len(y) / sr < 1.1          # the 0.4 s hum is dropped (only a short pad remains)
