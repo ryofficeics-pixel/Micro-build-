@@ -1,0 +1,107 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "lines": [
+  {
+   "id": "n1",
+   "text": "Two posts, far apart. Are these marks level?",
+   "raw": "Two posts, far apart. Are these marks level?",
+   "at": 0.4,
+   "dur": 3.186,
+   "end": 3.586,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "Luna fills a clear tube with water.",
+   "raw": "Luna fills a clear tube with water.",
+   "at": 5.3,
+   "dur": 2.242,
+   "end": 7.542,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Pour into one side, and it flows to the other.",
+   "raw": "Pour into one side, and it flows to the other.",
+   "at": 10.7,
+   "dur": 2.278,
+   "end": 12.978,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "Soon both sides settle at the same height.",
+   "raw": "Soon both sides settle at the same height.",
+   "at": 15.5,
+   "dur": 2.378,
+   "end": 17.878,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Connected water always finds one level.",
+   "raw": "Connected water always finds one level.",
+   "at": 20.5,
+   "dur": 2.339,
+   "end": 22.839,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "Bob stretches a long tube between the posts and marks the water line.",
+   "raw": "Bob stretches a long tube between the posts and marks the water line.",
+   "at": 25.5,
+   "dur": 3.395,
+   "end": 28.895,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "Now a beam sits perfectly level.",
+   "raw": "Now a beam sits perfectly level.",
+   "at": 32.5,
+   "dur": 2.011,
+   "end": 34.511,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Water makes a simple level.",
+   "raw": "Water makes a simple *level*.",
+   "at": 36.8,
+   "dur": 1.46,
+   "end": 38.26,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}
