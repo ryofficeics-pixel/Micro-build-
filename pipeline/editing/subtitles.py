@@ -2,7 +2,7 @@
 from __future__ import annotations
 import json, re
 from pathlib import Path
-from pipeline.common.config import episode_dir, episode_config
+from pipeline.common.config import episode_dir, episode_config, totals
 
 YELLOW = "&H002EB8F5"     # ASS BGR for #F5B82E (construction yellow)
 FONT = "DejaVu Sans"
@@ -55,14 +55,31 @@ def _ass_text(s: str) -> str:
     return "".join(parts)
 
 
+def _wrap(raw: str, width=16) -> str:
+    """Greedy line-wrap for the big hook text (ASS \\N breaks), balanced to avoid one-word orphans."""
+    words, lines, cur = raw.split(), [], ""
+    total = len(raw)
+    n = max(1, -(-total // width))
+    target = total / n
+    for w in words:
+        if cur and len(cur) + 1 + len(w) > max(target, 1) + 3:
+            lines.append(cur); cur = w
+        else:
+            cur = f"{cur} {w}".strip()
+    lines.append(cur)
+    return "\\N".join(lines)
+
+
 def build(ep: str, end_card=True):
     cfg = episode_config(ep)
     d = episode_dir(ep)
-    timing = json.loads((d / "voice" / "timing.json").read_text())["lines"]
+    tj = json.loads((d / "voice" / "timing.json").read_text())
+    timing = tj["lines"]
+    H = totals()["hook_s"] if tj.get("hook") else 0.0      # body is delayed by the hook on the final timeline
     caps = []
     for ln in timing:
         raw = ln["raw"]
-        caps += chunks(raw, ln["at"], ln["dur"])
+        caps += chunks(raw, ln["at"] + H, ln["dur"])
     # open-mark continuity across chunks: re-open highlight if a chunk starts inside a *...*
     fixed, state = [], False
     for a, b, tx in caps:
@@ -77,13 +94,18 @@ def build(ep: str, end_card=True):
            "Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding",
            f"Style: Cap,{FONT},84,&H00FFFFFF,&H00FFFFFF,&H00201810,&H80000000,-1,0,0,0,100,100,0,0,1,7,3,2,80,80,400,1",
            f"Style: Brand,{FONT},120,&H00FFFFFF,&H00FFFFFF,&H00201810,&H80000000,-1,0,0,0,100,100,2,0,1,8,3,5,60,60,0,1",
+           f"Style: Hook,{FONT},118,&H00FFFFFF,&H00FFFFFF,&H00201810,&H80000000,-1,0,0,0,100,100,1,0,1,9,4,5,70,70,0,1",
            f"Style: Tag,{FONT},52,{YELLOW},{YELLOW},&H00201810,&H80000000,-1,0,0,0,100,100,2,0,1,5,2,5,60,60,0,1",
            "", "[Events]", "Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text"]
     for a, b, tx in caps:
         ass.append(f"Dialogue: 0,{_ts_ass(a)},{_ts_ass(b)},Cap,,0,0,0,,{_ass_text(tx.upper())}")
+    if tj.get("hook"):
+        hk = tj["hook"]
+        ass.append(f"Dialogue: 2,{_ts_ass(0.0)},{_ts_ass(H)},Hook,,0,0,0,,{{\\pos(540,780)\\fad(120,200)\\fscx70\\fscy70\\t(0,260,\\fscx100\\fscy100)}}{_ass_text(_wrap(hk['raw']).upper())}")
+        caps = [(0.0, H, hk["raw"])] + caps          # hook also in the SRT
     if end_card:
-        ass.append(f"Dialogue: 1,{_ts_ass(41.0)},{_ts_ass(44.75)},Brand,,0,0,0,,{{\\pos(540,820)\\fad(250,300)}}MICRO BUILD")
-        ass.append(f"Dialogue: 1,{_ts_ass(41.4)},{_ts_ass(44.75)},Tag,,0,0,0,,{{\\pos(540,930)\\fad(250,300)}}TINY WORKERS. MASSIVE CREATIONS.")
+        ass.append(f"Dialogue: 1,{_ts_ass(41.0 + H)},{_ts_ass(44.75 + H)},Brand,,0,0,0,,{{\\pos(540,820)\\fad(250,300)}}MICRO BUILD")
+        ass.append(f"Dialogue: 1,{_ts_ass(41.4 + H)},{_ts_ass(44.75 + H)},Tag,,0,0,0,,{{\\pos(540,930)\\fad(250,300)}}TINY WORKERS. MASSIVE CREATIONS.")
     (d / "final").mkdir(exist_ok=True)
     (d / "final" / "captions.ass").write_text("\n".join(ass) + "\n", encoding="utf-8")
     srt = []

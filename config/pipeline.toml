@@ -4,7 +4,8 @@ width = 1080
 height = 1920
 fps = 30
 duration_s = 45
-frames = 1350            # must equal fps * duration_s (validated)
+frames = 1350            # BODY frames: must equal fps * duration_s (validated); scenes tile exactly this
+hook_s = 3.0             # hook-question intro prepended in post (no 3D render); final export = duration_s + hook_s
 video_codec = "h264"
 pix_fmt = "yuv420p"
 audio_sample_rate = 48000

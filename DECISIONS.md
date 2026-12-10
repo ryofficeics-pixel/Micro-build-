@@ -11,3 +11,4 @@
 - D-010 Dir `pipeline/qc` (renamed from quality-control for import safety).
 - D-011 Blender MCP adopted per master prompt as interactive layer (.mcp.json, telemetry off, pinned 2.5.2); headless bpy stays authoritative.
 - D-012 Narrator = Qwen3-TTS 1.7B Base clone of operator-approved audition Candidate D (free, local, Apache-2.0). No speed control → narration never sped up; windows may extend to next line. Rollback: provider.active="piper". Episodes no longer pin a provider.
+- D-013 Hook question (2026-12): every export opens with a 3.0 s hook (`hook = "..."`, narrator voice, big caption, frame 0 held with slow push-in; no extra 3D render). Body keeps the 1350-frame/45 s contract (scene tiling and narration timings unchanged); final = 1440 f / 48.0 s (`pipeline.toml hook_s`). Music covers hook+body; narration/SFX are delayed by `hook_s` in the mix. Chosen by user over squeezing the hook into 45 s.

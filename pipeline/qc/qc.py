@@ -6,7 +6,7 @@ from dataclasses import dataclass, asdict
 from fractions import Fraction
 from pathlib import Path
 import numpy as np
-from pipeline.common.config import pipeline_config, episode_dir, episode_config, character_spec
+from pipeline.common.config import pipeline_config, episode_dir, episode_config, character_spec, totals
 
 
 @dataclass
@@ -38,6 +38,7 @@ def probe(path: Path, count_frames=True) -> dict:
 # ------------------------------------------------------------------ VIDEO
 def check_video(path: Path) -> list[Result]:
     o = pipeline_config()["output"]
+    T = totals(o)      # final export = hook + body
     out = []
     try:
         info = probe(path)
@@ -47,11 +48,11 @@ def check_video(path: Path) -> list[Result]:
     if not v:
         return [Result("video.stream", False, "no video stream in file")]
     nb = int(v.get("nb_read_frames", 0))
-    out.append(Result("video.frames", nb == o["frames"], f"{nb} frames (required {o['frames']})" + ("" if nb == o["frames"] else
-                f". Check missing/extra frames in renders; the assembler pins -frames:v {o['frames']}."), value=nb))
+    out.append(Result("video.frames", nb == T["total_frames"], f"{nb} frames (required {T['total_frames']} = {T['body_frames']} body + {T['hook_frames']} hook)" + ("" if nb == T["total_frames"] else
+                f". Check missing/extra frames in renders; the assembler pins -frames:v {T['total_frames']}."), value=nb))
     dur = float(info["format"]["duration"])
-    out.append(Result("video.duration", abs(dur - o["duration_s"]) <= 1 / o["fps"] / 2 + 1e-3,
-                      f"{dur:.3f}s (required {o['duration_s']}s ±{1/o['fps']/2:.3f})", value=dur))
+    out.append(Result("video.duration", abs(dur - T["total_s"]) <= 1 / o["fps"] / 2 + 1e-3,
+                      f"{dur:.3f}s (required {T['total_s']}s ±{1/o['fps']/2:.3f})", value=dur))
     out.append(Result("video.resolution", (v["width"], v["height"]) == (o["width"], o["height"]),
                       f"{v['width']}x{v['height']} (required {o['width']}x{o['height']})"))
     fr = Fraction(v["r_frame_rate"])
@@ -79,7 +80,7 @@ def check_black_and_freeze(path: Path) -> list[Result]:
     bad = []
     for m in re.finditer(r"black_start:([\d.]+) black_end:([\d.]+)", log):
         a, b = float(m.group(1)), float(m.group(2))
-        fade_zone = a >= o["duration_s"] - 0.4            # intentional fade-to-black tail
+        fade_zone = a >= totals(o)["total_s"] - 0.4            # intentional fade-to-black tail
         if b - a >= q["black_frame_max_s"] and not fade_zone:
             bad.append((a, b))
     out.append(Result("video.black_frames", not bad, "no black gaps" if not bad else
@@ -108,14 +109,15 @@ def check_visual(path: Path, ep: str) -> list[Result]:
     frames = sample_frames(path, 1.0)
     if not frames:
         return [Result("visual.sample", False, "could not sample frames")]
-    blank = [round(t, 1) for t, im in frames if im.std() < 6 and t < 44.5]
+    blank = [round(t, 1) for t, im in frames if im.std() < 6 and t < totals()["total_s"] - 0.5]
     out.append(Result("visual.blank_frames", not blank, "no blank/flat frames" if not blank else
                       f"flat/blank frames at t={blank}s: check camera or scene contents"))
     # character presence heuristic: expected vest hue visible when the scene lists the character
     cfg = episode_config(ep)
     fps = pipeline_config()["output"]["fps"]
+    H = totals()["hook_s"]
     for sc in cfg["scene"]:
-        t0, t1 = sc["start_frame"] / fps, (sc["start_frame"] + sc["frames"]) / fps
+        t0, t1 = sc["start_frame"] / fps + H, (sc["start_frame"] + sc["frames"]) / fps + H
         for nm in sc.get("characters", []):
             hexv = character_spec(nm)["colors"]["vest"].lstrip("#")
             r, g, b = [int(hexv[i:i + 2], 16) / 255 for i in (0, 2, 4)]
@@ -135,6 +137,12 @@ def check_visual(path: Path, ep: str) -> list[Result]:
 
 
 # ------------------------------------------------------------------ AUDIO
+def _wav_from_video(path: Path):
+    with tempfile.TemporaryDirectory() as td:
+        _run(["ffmpeg", "-v", "error", "-i", path, "-vn", "-ac", "1", "-ar", "48000", f"{td}/h.wav"])
+        return _wav(Path(td) / "h.wav")
+
+
 def _wav(p: Path):
     with wave.open(str(p), "rb") as w:
         x = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32) / 32768
@@ -155,7 +163,7 @@ def check_audio(path: Path, ep: str) -> list[Result]:
         return [Result("audio.present", False, "no audio stream: run scripts/mb voice && scripts/mb assemble")]
     adur = float(s.get("duration", info["format"]["duration"]))
     out.append(Result("audio.present", True, f"{s['codec_name']} {s['sample_rate']} Hz {s['channels']}ch"))
-    out.append(Result("audio.duration", abs(adur - o["duration_s"]) < 0.06, f"audio {adur:.3f}s vs video {o['duration_s']}s"))
+    out.append(Result("audio.duration", abs(adur - totals(o)["total_s"]) < 0.06, f"audio {adur:.3f}s vs video {totals(o)['total_s']}s"))
     out.append(Result("audio.sample_rate", int(s["sample_rate"]) == pipeline_config()["output"]["audio_sample_rate"], f"{s['sample_rate']} Hz"))
     r = _run(["ffmpeg", "-v", "info", "-i", path, "-af", "ebur128=peak=true", "-vn", "-f", "null", "-"])
     m = re.findall(r"I:\s+(-?[\d.]+) LUFS", r.stderr)
@@ -180,6 +188,7 @@ def check_audio(path: Path, ep: str) -> list[Result]:
     tj = json.loads((vd / "timing.json").read_text())
     narr, nsr = _wav(vd / "narration.wav")
     music, _ = _wav(vd / "music.wav")
+    H = totals()["hook_s"]        # music.wav covers hook + body; narration.wav/timing lines are body-timeline
     q = pipeline_config()["qc"]
     for ln in tj["lines"]:
         a0, a1 = int(ln["at"] * nsr), int(ln["end"] * nsr)
@@ -192,7 +201,7 @@ def check_audio(path: Path, ep: str) -> list[Result]:
                           f"line ends {ln['end']:.2f}s, window closes {ln['until']:.2f}s"))
         # music stem is mixed at music_gain_db and ducked by duck_db under speech (assemble.mix_audio): compare levels as mixed
         nl = _rms_db(seg)
-        ml = _rms_db(music[a0:a1]) + a.get("music_gain_db", 0.0) - a.get("duck_db", 10.0)
+        ml = _rms_db(music[a0 + int(H * nsr):a1 + int(H * nsr)]) + a.get("music_gain_db", 0.0) - a.get("duck_db", 10.0)
         out.append(Result(f"audio.music_under_voice.{ln['id']}", nl - ml >= 8.0,
                           f"narration {nl:.1f} dB vs music-in-mix {ml:.1f} dB (stem {a.get('music_gain_db', 0.0):+.0f} dB gain, -{a.get('duck_db', 10.0):.0f} dB duck); need ≥8 dB margin", "WARN"))
         # voice-over integrity: every sentence present, plausible pace, no unexpected silence inside the line
@@ -215,6 +224,16 @@ def check_audio(path: Path, ep: str) -> list[Result]:
     gaps = [(b["at"] - a["end"]) for a, b in zip(tj["lines"], tj["lines"][1:])]
     out.append(Result("audio.dead_air", max(gaps) <= 2.5, f"longest narration gap {max(gaps):.2f}s (max 2.5s)", "WARN"))
     out.append(Result("audio.opening_hook", tj["lines"][0]["at"] <= 1.0, f"first narration at {tj['lines'][0]['at']}s (hook needs ≤1.0s)", "WARN"))
+    # hook (first seconds of the export): question text present, voiced, fits, and audible in the final mix
+    hk = tj.get("hook")
+    out.append(Result("hook.present", bool(hk) and H > 0, f"hook '{hk['text']}'" if hk else f"no hook question (episode.toml `hook = ...`; then scripts/mb voice + assemble)"))
+    if hk:
+        out.append(Result("hook.fit", hk["end"] <= H - 0.25 and len(hk["text"].split()) <= 8,
+                          f"hook voice {hk['at']:.2f}-{hk['end']:.2f}s inside {H}s hook; {len(hk['text'].split())} words (max 8)"))
+        mixed, msr = _wav_from_video(path)
+        seg = mixed[:int(H * msr)]
+        out.append(Result("hook.audible", _rms_db(seg) > -40.0 and float(np.max(np.abs(seg))) > 0.05,
+                          f"hook mix RMS {_rms_db(seg):.1f} dB, peak {float(np.max(np.abs(seg))):.2f}"))
     # voice identity: provider/profile recorded; approval state surfaced
     out.append(Result("audio.voice_profile", True,
                       f"profile {tj['voice_profile']} v{tj['profile_version']} provider={tj['provider']} approved={tj['approved']}",

@@ -7,6 +7,12 @@ def test_output_contract():
     assert (o["width"], o["height"], o["fps"], o["duration_s"], o["frames"]) == (1080, 1920, 30, 45, 1350)
 
 
+def test_hook_totals():
+    t = C.totals()
+    assert (t["hook_s"], t["hook_frames"], t["total_s"], t["total_frames"]) == (3.0, 90, 48.0, 1440)
+    assert t["body_frames"] == 1350 and C.totals({"fps": 30, "duration_s": 45, "frames": 1350})["total_frames"] == 1350
+
+
 def test_modes_exist():
     for m in ("A", "B", "preview"):
         assert C.mode_config(m)["render_scale"] > 0

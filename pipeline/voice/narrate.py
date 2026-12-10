@@ -4,7 +4,7 @@ from __future__ import annotations
 import hashlib, json, re, subprocess, wave
 from pathlib import Path
 import numpy as np
-from pipeline.common.config import pipeline_config, episode_dir, episode_config
+from pipeline.common.config import pipeline_config, episode_dir, episode_config, totals
 from pipeline.voice.tts import TTSProvider, TTSError, get_provider, load_profile, wav_duration
 
 SR = 48000
@@ -105,6 +105,33 @@ def fit_line(provider: TTSProvider, text: str, out: Path, window: float, base_sc
     raise TTSError(f"could not converge on a rate for '{text[:40]}…'")
 
 
+HOOK_AT = 0.15          # s into the final export (hook voice starts almost immediately: first frame must already ask)
+
+
+def build_hook(cfg: dict, provider: TTSProvider, vdir: Path, base_scale: float, pron: dict, force=False) -> dict | None:
+    """Synthesize the 2-3 s hook question with the narrator voice. Lives on the FINAL timeline (0..hook_s); the body
+    narration is delayed by hook_s in the mix. Returns {text, at, dur, end} or None when the episode has no hook."""
+    t = totals()
+    text_raw = cfg.get("hook")
+    if not text_raw or t["hook_s"] <= 0:
+        return None
+    text = pronounce(clean(text_raw), pron)
+    wav, meta = vdir / "hook_line.wav", vdir / "hook_line.json"
+    key = hashlib.sha256((provider.fingerprint(base_scale) + text + "|hook-v1").encode()).hexdigest()[:12]
+    if not force and wav.exists() and meta.exists() and json.loads(meta.read_text()).get("key") == key:
+        pass
+    else:
+        provider.synth(text, wav, 1.0 if not getattr(provider, "supports_rate", True) else base_scale)
+        meta.write_text(json.dumps({"key": key}))
+    x = finish_line(trim_speech(read_wav(wav)))
+    dur = len(x) / SR
+    limit = t["hook_s"] - HOOK_AT - 0.25
+    if dur > limit:
+        raise TTSError(f"hook '{text_raw}' needs {dur:.2f}s but only {limit:.2f}s fit in the {t['hook_s']}s hook: shorten the question")
+    write_wav(vdir / "hook.wav", x)
+    return {"text": clean(text_raw), "raw": text_raw, "at": HOOK_AT, "dur": round(dur, 3), "end": round(HOOK_AT + dur, 3), "provider": provider.name}
+
+
 def build(ep: str, provider: TTSProvider | None = None, force=False) -> dict:
     cfg = episode_config(ep)
     out_cfg = pipeline_config()["output"]
@@ -140,7 +167,8 @@ def build(ep: str, provider: TTSProvider | None = None, force=False) -> dict:
     peak = float(np.max(np.abs(total)) or 1.0)
     total = total * (0.9 / peak) if peak > 0.9 else total
     write_wav(vdir / "narration.wav", total)
+    hook = build_hook(cfg, provider, vdir, base_scale, pron, force)
     (vdir / "timing.json").write_text(json.dumps({"provider": provider.name, "voice_profile": prof["profile"]["id"],
                                                   "profile_version": prof["profile"]["version"], "approved": prof["profile"]["approved"],
-                                                  "lines": timing}, indent=1))
-    return {"lines": timing}
+                                                  "hook": hook, "lines": timing}, indent=1))
+    return {"lines": timing, "hook": hook}

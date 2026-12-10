@@ -21,6 +21,15 @@ def pipeline_config() -> dict:
     return cfg
 
 
+def totals(o: dict | None = None) -> dict:
+    """Body (scene-tiled) vs final (hook + body) numbers. hook_s absent/0 => identical to the body contract."""
+    o = o or pipeline_config()["output"]
+    hook = float(o.get("hook_s", 0.0))
+    hf = round(hook * o["fps"])
+    return {"hook_s": hook, "hook_frames": hf, "body_s": o["duration_s"], "body_frames": o["frames"],
+            "total_s": o["duration_s"] + hook, "total_frames": o["frames"] + hf}
+
+
 def mode_config(mode: str) -> dict:
     cfg = pipeline_config()
     if mode not in cfg["modes"]:

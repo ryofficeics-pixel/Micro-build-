@@ -3,7 +3,7 @@ Stems are written separately so QC/mixing can verify narration intelligibility."
 from __future__ import annotations
 import math
 import numpy as np
-from pipeline.common.config import pipeline_config, episode_config, episode_dir
+from pipeline.common.config import pipeline_config, episode_config, episode_dir, totals
 from pipeline.voice.narrate import write_wav, SR
 
 
@@ -92,11 +92,11 @@ def _pluck(f, dur, amp=1.0):
     return (x * np.exp(-t * 4.5) * _env(len(t), 0.004, 0.05) * amp).astype(np.float32)
 
 
-def build_music(cfg: dict) -> np.ndarray:
+def build_music(cfg: dict, total_s: float | None = None) -> np.ndarray:
     """Playful light marimba/pad loop in C major: C - Am - F - G, 4 beats per chord, gentle arpeggio + bass."""
     m = cfg.get("music", {})
     bpm = m.get("bpm", 104)
-    total_s = pipeline_config()["output"]["duration_s"]
+    total_s = total_s if total_s is not None else pipeline_config()["output"]["duration_s"]
     n = int(total_s * SR)
     out = np.zeros(n, dtype=np.float32)
     beat = 60.0 / bpm
@@ -133,4 +133,4 @@ def build(ep: str):
     d = episode_dir(ep) / "voice"
     d.mkdir(exist_ok=True)
     write_wav(d / "sfx.wav", np.clip(build_sfx(cfg), -1, 1) * 0.8)
-    write_wav(d / "music.wav", np.clip(build_music(cfg), -1, 1))
+    write_wav(d / "music.wav", np.clip(build_music(cfg, totals()["total_s"]), -1, 1))   # covers hook + body

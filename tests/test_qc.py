@@ -5,7 +5,7 @@ import pytest
 from pipeline.qc import qc
 
 
-def mk(path, dur=45, size="1080x1920", fps=30, extra_vf="", audio=True):
+def mk(path, dur=48, size="1080x1920", fps=30, extra_vf="", audio=True):
     cmd = ["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", f"testsrc2=size={size}:rate={fps}:duration={dur}"]
     if audio:
         cmd += ["-f", "lavfi", "-i", f"sine=frequency=300:duration={dur}:sample_rate=48000"]
@@ -29,13 +29,13 @@ def by(res, name):
 def test_good_video_passes_all_video_checks(good):
     res = qc.check_video(good)
     assert all(r.passed for r in res), [(r.name, r.message) for r in res if not r.passed]
-    assert by(res, "video.frames").value == 1350
+    assert by(res, "video.frames").value == 1440      # 1350 body + 90 hook
 
 
 def test_wrong_duration_fails(tmp_path):
-    res = qc.check_video(mk(tmp_path / "s.mp4", dur=44))
+    res = qc.check_video(mk(tmp_path / "s.mp4", dur=47))
     assert not by(res, "video.duration").passed and not by(res, "video.frames").passed
-    assert "1350" in by(res, "video.frames").message
+    assert "1440" in by(res, "video.frames").message
 
 
 def test_wrong_resolution_fails(tmp_path):
@@ -52,7 +52,7 @@ def test_black_gap_detected_but_fade_tail_ignored(tmp_path, good):
     bad = mk(tmp_path / "b.mp4", extra_vf="drawbox=enable='between(t,10,11)':x=0:y=0:w=iw:h=ih:color=black:t=fill")
     r = by(qc.check_black_and_freeze(bad), "video.black_frames")
     assert not r.passed and "10." in r.message
-    tail = mk(tmp_path / "t.mp4", extra_vf="fade=t=out:st=44.5:d=0.5")
+    tail = mk(tmp_path / "t.mp4", extra_vf="fade=t=out:st=47.5:d=0.5")
     assert by(qc.check_black_and_freeze(tail), "video.black_frames").passed
     assert by(qc.check_black_and_freeze(good), "video.black_frames").passed
 

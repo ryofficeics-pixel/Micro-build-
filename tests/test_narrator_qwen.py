@@ -77,3 +77,30 @@ def test_trim_speech_skips_low_pre_speech_noise():
     speech = (0.3 * np.sin(np.linspace(0, 2000, sr))).astype(np.float32)
     y = narrate.trim_speech(np.concatenate([np.zeros(int(0.1 * sr), np.float32), noise, speech]))
     assert len(y) / sr < 1.1          # the 0.4 s hum is dropped (only a short pad remains)
+
+
+def test_hook_too_long_is_rejected(tmp_path):
+    import pytest
+    from pipeline.voice import narrate
+    from pipeline.voice.tts import TTSError
+
+    class Fake:
+        name = "fake"; supports_rate = False
+        def fingerprint(self, s): return "fp"
+        def synth(self, text, out, scale):
+            narrate.write_wav(out, (0.3 * np.sin(np.linspace(0, 3000, int(narrate.SR * 3.0)))).astype(np.float32))
+    with pytest.raises(TTSError):
+        narrate.build_hook({"hook": "Why is this hook far too long?"}, Fake(), tmp_path, 1.0, {})
+
+
+def test_hook_ok_and_none(tmp_path):
+    from pipeline.voice import narrate
+
+    class Fake:
+        name = "fake"; supports_rate = False
+        def fingerprint(self, s): return "fp"
+        def synth(self, text, out, scale):
+            narrate.write_wav(out, (0.3 * np.sin(np.linspace(0, 1500, int(narrate.SR * 1.8)))).astype(np.float32))
+    h = narrate.build_hook({"hook": "Why do arches hold?"}, Fake(), tmp_path, 1.0, {})
+    assert h["at"] == 0.15 and 1.7 < h["dur"] < 1.9 and h["end"] <= 2.75 and (tmp_path / "hook.wav").exists()
+    assert narrate.build_hook({}, Fake(), tmp_path, 1.0, {}) is None
