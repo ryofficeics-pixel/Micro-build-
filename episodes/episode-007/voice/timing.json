@@ -1,0 +1,107 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "lines": [
+  {
+   "id": "n1",
+   "text": "A gap between two piers. How do we span it?",
+   "raw": "A gap between two piers. How do we span it?",
+   "at": 0.4,
+   "dur": 2.93,
+   "end": 3.33,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "Luna builds an arch of blocks over a wooden form.",
+   "raw": "Luna builds an *arch* of blocks over a wooden form.",
+   "at": 5.3,
+   "dur": 3.169,
+   "end": 8.469,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Each block leans on its neighbor.",
+   "raw": "Each block leans on its neighbor.",
+   "at": 10.7,
+   "dur": 1.655,
+   "end": 12.355,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "Together, they send the weight down into the piers.",
+   "raw": "Together, they send the weight down into the piers.",
+   "at": 15.5,
+   "dur": 2.813,
+   "end": 18.313,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "The last block, the keystone, locks it in.",
+   "raw": "The last block, the *keystone*, locks it in.",
+   "at": 20.5,
+   "dur": 3.486,
+   "end": 23.986,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "Bob slides out the wooden form, and the arch stands.",
+   "raw": "Bob slides out the wooden form, and the arch stands.",
+   "at": 25.5,
+   "dur": 3.135,
+   "end": 28.635,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "Now it can even carry a load.",
+   "raw": "Now it can even carry a load.",
+   "at": 32.5,
+   "dur": 1.717,
+   "end": 34.217,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "An arch turns weight into squeezing.",
+   "raw": "An arch turns weight into *squeezing*.",
+   "at": 36.8,
+   "dur": 2.052,
+   "end": 38.852,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.344,
+   "end": 43.744,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}
