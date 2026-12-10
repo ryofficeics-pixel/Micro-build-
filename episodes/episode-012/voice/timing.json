@@ -1,0 +1,107 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "lines": [
+  {
+   "id": "n1",
+   "text": "A plain concrete beam takes a load, and cracks.",
+   "raw": "A plain concrete beam takes a load, and cracks.",
+   "at": 0.4,
+   "dur": 2.96,
+   "end": 3.36,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "Luna explains: concrete is great at being squeezed.",
+   "raw": "Luna explains: concrete is great at being *squeezed*.",
+   "at": 5.3,
+   "dur": 3.534,
+   "end": 8.834,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "But it's weak when it's stretched.",
+   "raw": "But it's weak when it's *stretched*.",
+   "at": 10.7,
+   "dur": 1.468,
+   "end": 12.168,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "Under a load, a beam's bottom stretches.",
+   "raw": "Under a load, a beam's bottom stretches.",
+   "at": 15.5,
+   "dur": 2.48,
+   "end": 17.98,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "So Bob lays steel bars near the bottom.",
+   "raw": "So Bob lays steel bars near the bottom.",
+   "at": 20.5,
+   "dur": 2.134,
+   "end": 22.634,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "Concrete is cast around them, and the steel takes the stretch.",
+   "raw": "Concrete is cast around them, and the steel takes the stretch.",
+   "at": 25.5,
+   "dur": 3.16,
+   "end": 28.66,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "Now the beam holds the load.",
+   "raw": "Now the beam holds the load.",
+   "at": 32.5,
+   "dur": 1.64,
+   "end": 34.14,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Steel and concrete, a great team.",
+   "raw": "Steel and concrete, a great team.",
+   "at": 36.8,
+   "dur": 2.08,
+   "end": 38.88,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}
