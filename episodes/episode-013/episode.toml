@@ -7,6 +7,7 @@ claim_check = "Qualitative: in connected vessels open to air, still water settle
 characters = ["Max", "Luna", "Bob"]
 sky = "day"
 tts_voice = "narrator"
+hook = "How can water show what's level?"
 
 [[scene]]
 id = "s1-hook"

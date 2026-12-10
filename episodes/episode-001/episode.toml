@@ -7,6 +7,7 @@ claim_check = "Qualitative statement only; trusses carry load mainly as tension/
 characters = ["Max", "Luna", "Bob"]
 sky = "day"
 tts_voice = "narrator"
+hook = "Why are bridges full of triangles?"
 
 # ---- scenes (global frames at 30 fps; must tile 0..1350 exactly) --------------------------------
 [[scene]]

@@ -7,6 +7,7 @@ claim_check = "Qualitative: bending stiffness grows strongly with section depth;
 characters = ["Max", "Luna", "Bob"]
 sky = "day"
 tts_voice = "narrator"
+hook = "Can folding paper make it stronger?"
 
 [[scene]]
 id = "s1-hook"

@@ -7,6 +7,7 @@ claim_check = "Qualitative: arches carry load mainly by compression and pass it 
 characters = ["Max", "Luna", "Bob"]
 sky = "day"
 tts_voice = "narrator"
+hook = "Why do arches hold so much?"
 
 [[scene]]
 id = "s1-hook"

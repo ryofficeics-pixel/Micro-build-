@@ -7,6 +7,7 @@ claim_check = "Qualitative: gravity pulls a hanging weight straight down, giving
 characters = ["Max", "Luna", "Bob"]
 sky = "day"
 tts_voice = "narrator"
+hook = "Is this wall really straight?"
 
 [[scene]]
 id = "s1-hook"

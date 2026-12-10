@@ -7,6 +7,7 @@ claim_check = "Qualitative: balance depends on weight and distance from the pivo
 characters = ["Max", "Luna", "Bob"]
 sky = "day"
 tts_voice = "narrator"
+hook = "Why doesn't a crane tip over?"
 
 [[scene]]
 id = "s1-hook"

@@ -7,6 +7,7 @@ claim_check = "Qualitative: bearing pressure equals load divided by contact area
 characters = ["Max", "Luna", "Bob"]
 sky = "day"
 tts_voice = "narrator"
+hook = "Why do posts need wide feet?"
 
 [[scene]]
 id = "s1-hook"

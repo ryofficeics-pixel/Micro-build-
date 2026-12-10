@@ -7,6 +7,7 @@ claim_check = "Qualitative: a screw is an inclined plane wrapped in a helix; sma
 characters = ["Max", "Luna", "Bob"]
 sky = "day"
 tts_voice = "narrator"
+hook = "Is a screw secretly a ramp?"
 
 [[scene]]
 id = "s1-hook"

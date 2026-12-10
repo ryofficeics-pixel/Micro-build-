@@ -7,6 +7,7 @@ claim_check = "Qualitative: a gear with twice the teeth turns at half the speed 
 characters = ["Max", "Luna", "Bob"]
 sky = "day"
 tts_voice = "narrator"
+hook = "Can gears trade speed for strength?"
 
 [[scene]]
 id = "s1-hook"

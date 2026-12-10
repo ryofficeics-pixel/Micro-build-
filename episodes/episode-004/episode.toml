@@ -7,6 +7,7 @@ claim_check = "Qualitative: an ideal frictionless ramp trades force for distance
 characters = ["Max", "Luna", "Bob"]
 sky = "day"
 tts_voice = "narrator"
+hook = "Why do ramps make lifting easy?"
 
 [[scene]]
 id = "s1-hook"

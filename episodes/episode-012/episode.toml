@@ -7,6 +7,7 @@ claim_check = "Qualitative: concrete is strong in compression, weak in tension; 
 characters = ["Max", "Luna", "Bob"]
 sky = "day"
 tts_voice = "narrator"
+hook = "Why does concrete need steel inside?"
 
 [[scene]]
 id = "s1-hook"

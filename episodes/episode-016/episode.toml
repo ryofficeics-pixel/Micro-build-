@@ -7,6 +7,7 @@ claim_check = "Qualitative: a wedge is a simple machine that redirects an input 
 characters = ["Max", "Luna", "Bob"]
 sky = "day"
 tts_voice = "narrator"
+hook = "How does a wedge split wood?"
 
 [[scene]]
 id = "s1-hook"

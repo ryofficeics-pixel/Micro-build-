@@ -7,6 +7,7 @@ claim_check = "Qualitative: a body tips when its centre of gravity moves beyond 
 characters = ["Max", "Luna", "Bob"]
 sky = "day"
 tts_voice = "narrator"
+hook = "Why do towers need wide bases?"
 
 [[scene]]
 id = "s1-hook"

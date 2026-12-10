@@ -7,6 +7,7 @@ claim_check = "Qualitative recap of earlier episodes; no new quantitative claims
 characters = ["Max", "Luna", "Bob"]
 sky = "day"
 tts_voice = "narrator"
+hook = "Can we build a whole gateway?"
 
 [[scene]]
 id = "s1-hook"

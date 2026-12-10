@@ -7,6 +7,7 @@ claim_check = "Qualitative: an object tips over when its center of gravity moves
 characters = ["Max", "Luna", "Bob"]
 sky = "day"
 tts_voice = "narrator"
+hook = "Why does heavy go on bottom?"
 
 [[scene]]
 id = "s1-hook"

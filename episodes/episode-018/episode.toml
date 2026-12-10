@@ -7,6 +7,7 @@ claim_check = "Qualitative: roofs need a fall so water drains; standing water ad
 characters = ["Max", "Luna", "Bob"]
 sky = "day"
 tts_voice = "narrator"
+hook = "Why do most roofs slope?"
 
 [[scene]]
 id = "s1-hook"
