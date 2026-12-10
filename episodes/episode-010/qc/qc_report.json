@@ -8,17 +8,17 @@
   {
    "name": "video.frames",
    "passed": true,
-   "message": "1350 frames (required 1350)",
+   "message": "1440 frames (required 1440 = 1350 body + 90 hook)",
    "severity": "FAIL",
-   "value": 1350,
+   "value": 1440,
    "level": "PASS"
   },
   {
    "name": "video.duration",
    "passed": true,
-   "message": "45.000s (required 45s \u00b10.017)",
+   "message": "48.000s (required 48.0s \u00b10.017)",
    "severity": "FAIL",
-   "value": 45.0,
+   "value": 48.0,
    "level": "PASS"
   },
   {
@@ -216,7 +216,7 @@
   {
    "name": "audio.duration",
    "passed": true,
-   "message": "audio 45.000s vs video 45s",
+   "message": "audio 48.000s vs video 48.0s",
    "severity": "FAIL",
    "value": null,
    "level": "PASS"
@@ -232,17 +232,17 @@
   {
    "name": "audio.loudness",
    "passed": true,
-   "message": "integrated -15.7 LUFS (target -16.0 \u00b11.5); re-run mix",
+   "message": "integrated -15.6 LUFS (target -16.0 \u00b11.5); re-run mix",
    "severity": "FAIL",
-   "value": -15.7,
+   "value": -15.6,
    "level": "PASS"
   },
   {
    "name": "audio.true_peak",
    "passed": true,
-   "message": "true peak -4.3 dBTP (limit -1.5); clipping risk",
+   "message": "true peak -4.1 dBTP (limit -1.5); clipping risk",
    "severity": "FAIL",
-   "value": -4.3,
+   "value": -4.1,
    "level": "PASS"
   },
   {
@@ -280,7 +280,7 @@
   {
    "name": "audio.music_under_voice.n1",
    "passed": "True",
-   "message": "narration -23.1 dB vs music-in-mix -49.2 dB (stem -20 dB gain, -10 dB duck); need \u22658 dB margin",
+   "message": "narration -23.1 dB vs music-in-mix -49.1 dB (stem -20 dB gain, -10 dB duck); need \u22658 dB margin",
    "severity": "WARN",
    "value": null,
    "level": "PASS"
@@ -320,7 +320,7 @@
   {
    "name": "audio.music_under_voice.n2",
    "passed": "True",
-   "message": "narration -20.0 dB vs music-in-mix -49.3 dB (stem -20 dB gain, -10 dB duck); need \u22658 dB margin",
+   "message": "narration -20.0 dB vs music-in-mix -49.1 dB (stem -20 dB gain, -10 dB duck); need \u22658 dB margin",
    "severity": "WARN",
    "value": null,
    "level": "PASS"
@@ -400,7 +400,7 @@
   {
    "name": "audio.music_under_voice.n4",
    "passed": "True",
-   "message": "narration -20.0 dB vs music-in-mix -48.8 dB (stem -20 dB gain, -10 dB duck); need \u22658 dB margin",
+   "message": "narration -20.0 dB vs music-in-mix -49.1 dB (stem -20 dB gain, -10 dB duck); need \u22658 dB margin",
    "severity": "WARN",
    "value": null,
    "level": "PASS"
@@ -440,7 +440,7 @@
   {
    "name": "audio.music_under_voice.n5",
    "passed": "True",
-   "message": "narration -20.0 dB vs music-in-mix -48.8 dB (stem -20 dB gain, -10 dB duck); need \u22658 dB margin",
+   "message": "narration -20.0 dB vs music-in-mix -50.1 dB (stem -20 dB gain, -10 dB duck); need \u22658 dB margin",
    "severity": "WARN",
    "value": null,
    "level": "PASS"
@@ -480,7 +480,7 @@
   {
    "name": "audio.music_under_voice.n6",
    "passed": "True",
-   "message": "narration -20.0 dB vs music-in-mix -48.9 dB (stem -20 dB gain, -10 dB duck); need \u22658 dB margin",
+   "message": "narration -20.0 dB vs music-in-mix -49.1 dB (stem -20 dB gain, -10 dB duck); need \u22658 dB margin",
    "severity": "WARN",
    "value": null,
    "level": "PASS"
@@ -520,7 +520,7 @@
   {
    "name": "audio.music_under_voice.n7",
    "passed": "True",
-   "message": "narration -20.0 dB vs music-in-mix -49.7 dB (stem -20 dB gain, -10 dB duck); need \u22658 dB margin",
+   "message": "narration -20.0 dB vs music-in-mix -48.9 dB (stem -20 dB gain, -10 dB duck); need \u22658 dB margin",
    "severity": "WARN",
    "value": null,
    "level": "PASS"
@@ -560,7 +560,7 @@
   {
    "name": "audio.music_under_voice.n8",
    "passed": "True",
-   "message": "narration -20.0 dB vs music-in-mix -48.3 dB (stem -20 dB gain, -10 dB duck); need \u22658 dB margin",
+   "message": "narration -20.0 dB vs music-in-mix -49.4 dB (stem -20 dB gain, -10 dB duck); need \u22658 dB margin",
    "severity": "WARN",
    "value": null,
    "level": "PASS"
@@ -600,7 +600,7 @@
   {
    "name": "audio.music_under_voice.n9",
    "passed": "True",
-   "message": "narration -20.0 dB vs music-in-mix -49.4 dB (stem -20 dB gain, -10 dB duck); need \u22658 dB margin",
+   "message": "narration -20.0 dB vs music-in-mix -49.1 dB (stem -20 dB gain, -10 dB duck); need \u22658 dB margin",
    "severity": "WARN",
    "value": null,
    "level": "PASS"
@@ -634,6 +634,30 @@
    "passed": true,
    "message": "first narration at 0.4s (hook needs \u22641.0s)",
    "severity": "WARN",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "hook.present",
+   "passed": true,
+   "message": "hook 'Is this wall really straight?'",
+   "severity": "FAIL",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "hook.fit",
+   "passed": true,
+   "message": "hook voice 0.15-1.56s inside 3.0s hook; 5 words (max 8)",
+   "severity": "FAIL",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "hook.audible",
+   "passed": true,
+   "message": "hook mix RMS -19.1 dB, peak 0.60",
+   "severity": "FAIL",
    "value": null,
    "level": "PASS"
   },
