@@ -7,7 +7,7 @@
   - Output: `episodes/episode-001/final/episode-001_A.mp4` (gitignored, 29.5 MB) + captions.srt/ass; QC: `episodes/episode-001/qc/qc_report.md`.
 - Measured: 1350 f, 45.000 s, 1080×1920, 30 fps, −15.8 LUFS, −4.4 dBTP, narration sync ≤0.15 s.
 
-## Episodes (Mode A, all QC PASS, 0 fail; warns: provisional voice; ep3/5/6 also narration dead-air >2.5 s)
+## Episodes (Mode A; 001-006 re-voiced with narrator MB-VOICE-002, QC PASS 0 fail)
 | ep | title | output |
 |---|---|---|
 | 001 | Why Bridges Love Triangles | episodes/episode-001/final/episode-001_A.mp4 |
@@ -16,6 +16,20 @@
 | 004 | Why Ramps Make Heavy Work Easier | episodes/episode-004/final/episode-004_A.mp4 |
 | 005 | Why Pulleys Make Lifting Easy | episodes/episode-005/final/episode-005_A.mp4 |
 | 006 | Why Rollers Beat Sliding | episodes/episode-006/final/episode-006_A.mp4 |
+| 007 | The Arch That Holds | scenes built; render in progress |
+| 008 | Gears Trade Speed for Force | scenes built; queued |
+| 009 | The Crane That Needs a Counterweight | scenes built; queued |
+| 010 | Straight Up with a Plumb Line | scenes built; queued |
+| 011 | Can Wind Light a Lamp? | scenes built; queued |
+| 012 | Why Concrete Needs Steel | scenes built; queued |
+| 013 | Water Always Finds Its Level | scenes built; queued |
+| 014 | Why Posts Need Wide Feet | scenes built; queued |
+| 015 | The Paper-Thin Bridge | scenes built; queued |
+| 016 | How a Wedge Splits a Block | scenes built; queued |
+| 017 | A Screw Is a Twisted Ramp | scenes built; queued |
+| 018 | Why Roofs Slope | scenes built; queued |
+| 019 | Heavy Goes on the Bottom | scenes built; queued |
+| 020 | The Biggest Build Yet (season finale) | scenes built; queued |
 All include narration (Piper, provisional voice), SFX, music, captions, end card. Videos are gitignored (regenerate: `scripts/mb run episode-00N --mode A`; frames resumable).
 Blender MCP: `.mcp.json` (pinned, telemetry off); connected in-session, not used in the render path.
 
