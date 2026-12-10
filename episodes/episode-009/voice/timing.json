@@ -3,6 +3,14 @@
  "voice_profile": "MB-VOICE-001",
  "profile_version": "1.0",
  "approved": true,
+ "hook": {
+  "text": "Why doesn't a crane tip over?",
+  "raw": "Why doesn't a crane tip over?",
+  "at": 0.15,
+  "dur": 1.601,
+  "end": 1.751,
+  "provider": "qwen3"
+ },
  "lines": [
   {
    "id": "n1",
