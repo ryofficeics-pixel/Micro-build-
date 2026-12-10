@@ -3,14 +3,22 @@
  "voice_profile": "MB-VOICE-001",
  "profile_version": "1.0",
  "approved": true,
+ "hook": {
+  "text": "Why do arches hold so much?",
+  "raw": "Why do arches hold so much?",
+  "at": 0.15,
+  "dur": 1.72,
+  "end": 1.87,
+  "provider": "qwen3"
+ },
  "lines": [
   {
    "id": "n1",
    "text": "A gap between two piers. How do we span it?",
    "raw": "A gap between two piers. How do we span it?",
    "at": 0.4,
-   "dur": 2.93,
-   "end": 3.33,
+   "dur": 2.959,
+   "end": 3.359,
    "until": 5.0,
    "length_scale": 1.0,
    "provider": "qwen3"
@@ -20,8 +28,8 @@
    "text": "Luna builds an arch of blocks over a wooden form.",
    "raw": "Luna builds an *arch* of blocks over a wooden form.",
    "at": 5.3,
-   "dur": 3.169,
-   "end": 8.469,
+   "dur": 3.18,
+   "end": 8.48,
    "until": 10.6,
    "length_scale": 1.0,
    "provider": "qwen3"
@@ -31,8 +39,8 @@
    "text": "Each block leans on its neighbor.",
    "raw": "Each block leans on its neighbor.",
    "at": 10.7,
-   "dur": 1.655,
-   "end": 12.355,
+   "dur": 1.663,
+   "end": 12.363,
    "until": 15.2,
    "length_scale": 1.0,
    "provider": "qwen3"
@@ -42,8 +50,8 @@
    "text": "Together, they send the weight down into the piers.",
    "raw": "Together, they send the weight down into the piers.",
    "at": 15.5,
-   "dur": 2.813,
-   "end": 18.313,
+   "dur": 2.833,
+   "end": 18.333,
    "until": 20.2,
    "length_scale": 1.0,
    "provider": "qwen3"
@@ -53,8 +61,8 @@
    "text": "The last block, the keystone, locks it in.",
    "raw": "The last block, the *keystone*, locks it in.",
    "at": 20.5,
-   "dur": 3.486,
-   "end": 23.986,
+   "dur": 3.156,
+   "end": 23.656,
    "until": 25.2,
    "length_scale": 1.0,
    "provider": "qwen3"
@@ -64,8 +72,8 @@
    "text": "Bob slides out the wooden form, and the arch stands.",
    "raw": "Bob slides out the wooden form, and the arch stands.",
    "at": 25.5,
-   "dur": 3.135,
-   "end": 28.635,
+   "dur": 3.143,
+   "end": 28.643,
    "until": 32.2,
    "length_scale": 1.0,
    "provider": "qwen3"
@@ -75,8 +83,8 @@
    "text": "Now it can even carry a load.",
    "raw": "Now it can even carry a load.",
    "at": 32.5,
-   "dur": 1.717,
-   "end": 34.217,
+   "dur": 1.74,
+   "end": 34.24,
    "until": 36.5,
    "length_scale": 1.0,
    "provider": "qwen3"
@@ -86,8 +94,8 @@
    "text": "An arch turns weight into squeezing.",
    "raw": "An arch turns weight into *squeezing*.",
    "at": 36.8,
-   "dur": 2.052,
-   "end": 38.852,
+   "dur": 2.08,
+   "end": 38.88,
    "until": 40.2,
    "length_scale": 1.0,
    "provider": "qwen3"
@@ -97,8 +105,8 @@
    "text": "Small shapes, big strength. That's MICRO BUILD.",
    "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
    "at": 40.4,
-   "dur": 3.344,
-   "end": 43.744,
+   "dur": 3.284,
+   "end": 43.684,
    "until": 44.6,
    "length_scale": 1.0,
    "provider": "qwen3"
