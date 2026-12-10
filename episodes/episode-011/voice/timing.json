@@ -1,0 +1,107 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "lines": [
+  {
+   "id": "n1",
+   "text": "No power at this corner. Can the wind help?",
+   "raw": "No power at this corner. Can the wind help?",
+   "at": 0.4,
+   "dur": 2.608,
+   "end": 3.008,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "Luna sets up a small wind turbine.",
+   "raw": "Luna sets up a small *wind turbine*.",
+   "at": 5.3,
+   "dur": 2.184,
+   "end": 7.484,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Moving air pushes on the angled blades.",
+   "raw": "Moving air pushes on the angled blades.",
+   "at": 10.7,
+   "dur": 2.08,
+   "end": 12.78,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "The blades spin a shaft inside.",
+   "raw": "The blades spin a shaft inside.",
+   "at": 15.5,
+   "dur": 2.105,
+   "end": 17.605,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "That shaft turns a generator.",
+   "raw": "That shaft turns a *generator*.",
+   "at": 20.5,
+   "dur": 2.004,
+   "end": 22.504,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "The generator turns spinning into electricity, and the lamp lights up.",
+   "raw": "The generator turns spinning into *electricity*, and the lamp lights up.",
+   "at": 25.5,
+   "dur": 3.771,
+   "end": 29.271,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "More wind, more spin, more power.",
+   "raw": "More wind, more spin, more power.",
+   "at": 32.5,
+   "dur": 2.713,
+   "end": 35.213,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Wind is clean energy.",
+   "raw": "Wind is clean energy.",
+   "at": 36.8,
+   "dur": 1.571,
+   "end": 38.371,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}
