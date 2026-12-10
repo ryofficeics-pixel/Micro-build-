@@ -1,0 +1,179 @@
+id = "episode-008"
+title = "Gears Trade Speed for Force"
+slug = "gears"
+status = "test-production"
+learning_objective = "Meshed gears of different sizes trade speed for turning force: the gear with more teeth turns slower."
+claim_check = "Qualitative: a gear with twice the teeth turns at half the speed when meshed, ideal-case."
+characters = ["Max", "Luna", "Bob"]
+sky = "day"
+tts_voice = "narrator"
+
+[[scene]]
+id = "s1-hook"
+title = "Hook"
+start_frame = 0
+frames = 150
+location = "Build Yard — gear demo"
+camera = "front medium, push-in"
+characters = ["Max", "Luna", "Bob"]
+action = "Bob turns a small gear; a big gear follows."
+props = ["small gear", "big gear", "timber board"]
+lighting = "warm daylight"
+sfx = []
+transition = "hard cut"
+
+[[scene]]
+id = "s2-plan"
+title = "Idea"
+start_frame = 150
+frames = 450
+location = "Build Yard — gear demo"
+camera = "medium front"
+characters = ["Luna", "Max", "Bob"]
+action = "Luna counts teeth: eight and sixteen."
+props = ["small gear", "big gear", "timber board"]
+lighting = "warm daylight"
+sfx = []
+transition = "hard cut"
+
+[[scene]]
+id = "s3-build"
+title = "Build"
+start_frame = 600
+frames = 360
+location = "Build Yard — gear demo"
+camera = "side tracking"
+characters = ["Bob", "Luna", "Max"]
+action = "Big gear drives the small gear."
+props = ["small gear", "big gear", "timber board"]
+lighting = "warm daylight"
+sfx = []
+transition = "hard cut"
+
+[[scene]]
+id = "s4-result"
+title = "Result"
+start_frame = 960
+frames = 240
+location = "Build Yard — gear demo"
+camera = "low wide"
+characters = ["Max", "Luna", "Bob"]
+action = "Crew cheers as the gears spin."
+props = ["small gear", "big gear", "timber board"]
+lighting = "golden hour"
+sfx = []
+transition = "hard cut"
+
+[[scene]]
+id = "s5-end"
+title = "Brand end card"
+start_frame = 1200
+frames = 150
+location = "Build Yard — gear demo"
+camera = "front wide"
+characters = ["Max", "Luna", "Bob"]
+action = "Crew waves; end card."
+props = ["small gear", "big gear", "timber board"]
+lighting = "golden hour"
+sfx = []
+transition = "hard cut"
+
+[[line]]
+id = "n1"
+at = 0.4
+until = 4.8
+text = "Bob turns a small gear, and a big gear follows."
+
+[[line]]
+id = "n2"
+at = 5.3
+until = 10.6
+text = "Luna counts the teeth: eight on one, sixteen on the other."
+
+[[line]]
+id = "n3"
+at = 10.7
+until = 15.2
+text = "One turn of the small gear moves only half the big one."
+
+[[line]]
+id = "n4"
+at = 15.5
+until = 19.6
+text = "So the big gear turns slower, but with more force."
+
+[[line]]
+id = "n5"
+at = 20.5
+until = 25.0
+text = "Now Bob turns the big gear instead."
+
+[[line]]
+id = "n6"
+at = 25.5
+until = 31.8
+text = "Each turn makes the small gear spin twice as fast."
+
+[[line]]
+id = "n7"
+at = 32.5
+until = 36.4
+text = "Gears can trade *speed* for *force*."
+
+[[line]]
+id = "n8"
+at = 36.8
+until = 40.2
+text = "Meshing teeth keep them in step."
+
+[[line]]
+id = "n9"
+at = 40.4
+until = 44.6
+text = "Small shapes, *big strength*. That's MICRO BUILD."
+
+[[sfx]]
+at = 1.2
+kind = "clank"
+dur = 0.4
+[[sfx]]
+at = 6.0
+kind = "ding"
+dur = 0.8
+[[sfx]]
+at = 9.0
+kind = "ding"
+dur = 0.8
+[[sfx]]
+at = 12.0
+kind = "clank"
+dur = 0.5
+[[sfx]]
+at = 14.0
+kind = "clank"
+dur = 0.5
+[[sfx]]
+at = 22.0
+kind = "clank"
+dur = 0.5
+[[sfx]]
+at = 27.0
+kind = "clank"
+dur = 0.5
+[[sfx]]
+at = 30.0
+kind = "clank"
+dur = 0.5
+[[sfx]]
+at = 38.3
+kind = "chime"
+dur = 1.2
+[[sfx]]
+at = 41.0
+kind = "chime"
+dur = 2.0
+
+[music]
+bpm = 104
+key = "C"
+style = "playful-light"

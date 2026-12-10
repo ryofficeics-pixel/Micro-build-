@@ -1,0 +1,179 @@
+id = "episode-007"
+title = "The Arch That Holds"
+slug = "arches"
+status = "test-production"
+learning_objective = "An arch turns the load into squeezing between its blocks, so it can span a gap and hold itself up."
+claim_check = "Qualitative: arches carry load mainly by compression and pass it to strong supports."
+characters = ["Max", "Luna", "Bob"]
+sky = "day"
+tts_voice = "narrator"
+
+[[scene]]
+id = "s1-hook"
+title = "Hook"
+start_frame = 0
+frames = 150
+location = "Build Yard — arch demo"
+camera = "front medium, push-in"
+characters = ["Max", "Luna", "Bob"]
+action = "Max studies the gap between two piers."
+props = ["arch blocks", "timber form", "piers"]
+lighting = "warm daylight"
+sfx = []
+transition = "hard cut"
+
+[[scene]]
+id = "s2-plan"
+title = "Idea"
+start_frame = 150
+frames = 450
+location = "Build Yard — arch demo"
+camera = "medium front"
+characters = ["Luna", "Max", "Bob"]
+action = "Luna lays blocks over a timber form."
+props = ["arch blocks", "timber form", "piers"]
+lighting = "warm daylight"
+sfx = []
+transition = "hard cut"
+
+[[scene]]
+id = "s3-build"
+title = "Build"
+start_frame = 600
+frames = 360
+location = "Build Yard — arch demo"
+camera = "side tracking"
+characters = ["Luna", "Max", "Bob"]
+action = "Keystone drops in; the form is removed."
+props = ["arch blocks", "timber form", "piers"]
+lighting = "warm daylight"
+sfx = []
+transition = "hard cut"
+
+[[scene]]
+id = "s4-result"
+title = "Result"
+start_frame = 960
+frames = 240
+location = "Build Yard — arch demo"
+camera = "low wide"
+characters = ["Max", "Luna", "Bob"]
+action = "A load sits on the arch; crew cheers."
+props = ["arch blocks", "timber form", "piers"]
+lighting = "golden hour"
+sfx = []
+transition = "hard cut"
+
+[[scene]]
+id = "s5-end"
+title = "Brand end card"
+start_frame = 1200
+frames = 150
+location = "Build Yard — arch demo"
+camera = "front wide"
+characters = ["Max", "Luna", "Bob"]
+action = "Crew waves; end card."
+props = ["arch blocks", "timber form", "piers"]
+lighting = "golden hour"
+sfx = []
+transition = "hard cut"
+
+[[line]]
+id = "n1"
+at = 0.4
+until = 4.8
+text = "A gap between two piers. How do we span it?"
+
+[[line]]
+id = "n2"
+at = 5.3
+until = 10.6
+text = "Luna builds an *arch* of blocks over a wooden form."
+
+[[line]]
+id = "n3"
+at = 10.7
+until = 15.2
+text = "Each block leans on its neighbor."
+
+[[line]]
+id = "n4"
+at = 15.5
+until = 19.6
+text = "Together, they send the weight down into the piers."
+
+[[line]]
+id = "n5"
+at = 20.5
+until = 25.0
+text = "The last block, the *keystone*, locks it in."
+
+[[line]]
+id = "n6"
+at = 25.5
+until = 31.8
+text = "Bob slides out the wooden form, and the arch stands."
+
+[[line]]
+id = "n7"
+at = 32.5
+until = 36.4
+text = "Now it can even carry a load."
+
+[[line]]
+id = "n8"
+at = 36.8
+until = 40.2
+text = "An arch turns weight into *squeezing*."
+
+[[line]]
+id = "n9"
+at = 40.4
+until = 44.6
+text = "Small shapes, *big strength*. That's MICRO BUILD."
+
+[[sfx]]
+at = 1.2
+kind = "tap"
+dur = 0.3
+[[sfx]]
+at = 8.0
+kind = "thud"
+dur = 0.4
+[[sfx]]
+at = 11.5
+kind = "thud"
+dur = 0.4
+[[sfx]]
+at = 14.0
+kind = "thud"
+dur = 0.4
+[[sfx]]
+at = 17.5
+kind = "thud"
+dur = 0.4
+[[sfx]]
+at = 22.0
+kind = "clank"
+dur = 0.6
+[[sfx]]
+at = 28.0
+kind = "creak"
+dur = 2.5
+[[sfx]]
+at = 33.5
+kind = "thud"
+dur = 0.6
+[[sfx]]
+at = 38.3
+kind = "chime"
+dur = 1.2
+[[sfx]]
+at = 41.0
+kind = "chime"
+dur = 2.0
+
+[music]
+bpm = 104
+key = "C"
+style = "playful-light"
