@@ -3,6 +3,14 @@
  "voice_profile": "MB-VOICE-001",
  "profile_version": "1.0",
  "approved": true,
+ "hook": {
+  "text": "Can folding paper make it stronger?",
+  "raw": "Can folding paper make it stronger?",
+  "at": 0.15,
+  "dur": 1.694,
+  "end": 1.844,
+  "provider": "qwen3"
+ },
  "lines": [
   {
    "id": "n1",
