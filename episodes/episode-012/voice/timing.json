@@ -3,6 +3,14 @@
  "voice_profile": "MB-VOICE-001",
  "profile_version": "1.0",
  "approved": true,
+ "hook": {
+  "text": "Why does concrete need steel inside?",
+  "raw": "Why does concrete need steel inside?",
+  "at": 0.15,
+  "dur": 2.058,
+  "end": 2.208,
+  "provider": "qwen3"
+ },
  "lines": [
   {
    "id": "n1",
