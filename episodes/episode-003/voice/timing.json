@@ -3,14 +3,22 @@
  "voice_profile": "MB-VOICE-001",
  "profile_version": "1.0",
  "approved": true,
+ "hook": {
+  "text": "Why do towers need wide bases?",
+  "raw": "Why do towers need wide bases?",
+  "at": 0.15,
+  "dur": 1.991,
+  "end": 2.141,
+  "provider": "qwen3"
+ },
  "lines": [
   {
    "id": "n1",
    "text": "A tall, thin tower. One small push.",
    "raw": "A tall, thin tower. One small push.",
    "at": 0.4,
-   "dur": 3.632,
-   "end": 4.032,
+   "dur": 3.652,
+   "end": 4.052,
    "until": 5.0,
    "length_scale": 1.0,
    "provider": "qwen3"
@@ -20,8 +28,8 @@
    "text": "Down it goes! What makes a tower stable?",
    "raw": "Down it goes! What makes a tower *stable*?",
    "at": 5.3,
-   "dur": 2.7,
-   "end": 8.0,
+   "dur": 2.721,
+   "end": 8.021,
    "until": 10.6,
    "length_scale": 1.0,
    "provider": "qwen3"
@@ -31,8 +39,8 @@
    "text": "Luna's clue: a wide base.",
    "raw": "Luna's clue: a wide *base*.",
    "at": 10.7,
-   "dur": 2.106,
-   "end": 12.806,
+   "dur": 2.119,
+   "end": 12.819,
    "until": 15.2,
    "length_scale": 1.0,
    "provider": "qwen3"
@@ -42,8 +50,8 @@
    "text": "Push the wide one, and it barely moves.",
    "raw": "Push the wide one, and it barely moves.",
    "at": 15.5,
-   "dur": 2.173,
-   "end": 17.673,
+   "dur": 2.202,
+   "end": 17.702,
    "until": 20.2,
    "length_scale": 1.0,
    "provider": "qwen3"
@@ -53,8 +61,8 @@
    "text": "So Bob extends the outriggers to widen the base.",
    "raw": "So Bob extends the *outriggers* to widen the base.",
    "at": 20.5,
-   "dur": 2.907,
-   "end": 23.407,
+   "dur": 2.66,
+   "end": 23.16,
    "until": 25.2,
    "length_scale": 1.0,
    "provider": "qwen3"
@@ -64,8 +72,8 @@
    "text": "A wide base keeps the center of gravity over its feet.",
    "raw": "A wide base keeps the center of *gravity* over its feet.",
    "at": 25.5,
-   "dur": 3.037,
-   "end": 28.537,
+   "dur": 3.058,
+   "end": 28.558,
    "until": 32.2,
    "length_scale": 1.0,
    "provider": "qwen3"
@@ -75,8 +83,8 @@
    "text": "Now Max pushes again: it holds.",
    "raw": "Now Max pushes again: it *holds*.",
    "at": 32.5,
-   "dur": 2.078,
-   "end": 34.578,
+   "dur": 2.1,
+   "end": 34.6,
    "until": 36.5,
    "length_scale": 1.0,
    "provider": "qwen3"
@@ -86,8 +94,8 @@
    "text": "Wide base, steady tower.",
    "raw": "Wide base, steady tower.",
    "at": 36.8,
-   "dur": 1.91,
-   "end": 38.71,
+   "dur": 1.932,
+   "end": 38.732,
    "until": 40.2,
    "length_scale": 1.0,
    "provider": "qwen3"
@@ -97,8 +105,8 @@
    "text": "Small shapes, big strength. That's MICRO BUILD.",
    "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
    "at": 40.4,
-   "dur": 3.344,
-   "end": 43.744,
+   "dur": 3.284,
+   "end": 43.684,
    "until": 44.6,
    "length_scale": 1.0,
    "provider": "qwen3"
