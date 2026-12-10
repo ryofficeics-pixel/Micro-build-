@@ -1,0 +1,107 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "lines": [
+  {
+   "id": "n1",
+   "text": "Is this wall straight? It's hard to tell by eye.",
+   "raw": "Is this wall straight? It's hard to tell by eye.",
+   "at": 0.4,
+   "dur": 2.985,
+   "end": 3.385,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "Luna hangs a plumb line, a weight on a string.",
+   "raw": "Luna hangs a *plumb line*, a weight on a string.",
+   "at": 5.3,
+   "dur": 2.763,
+   "end": 8.063,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Gravity pulls it straight down.",
+   "raw": "Gravity pulls it straight down.",
+   "at": 10.7,
+   "dur": 1.563,
+   "end": 12.263,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "So the string shows true vertical.",
+   "raw": "So the string shows true *vertical*.",
+   "at": 15.5,
+   "dur": 2.045,
+   "end": 17.545,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "The wall leans away from the line.",
+   "raw": "The wall leans away from the line.",
+   "at": 20.5,
+   "dur": 1.878,
+   "end": 22.378,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "Bob eases the wall upright until it matches.",
+   "raw": "Bob eases the wall upright until it matches.",
+   "at": 25.5,
+   "dur": 2.544,
+   "end": 28.044,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "Now the wall and the line agree.",
+   "raw": "Now the wall and the line agree.",
+   "at": 32.5,
+   "dur": 1.891,
+   "end": 34.391,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Gravity never leans.",
+   "raw": "Gravity never leans.",
+   "at": 36.8,
+   "dur": 1.345,
+   "end": 38.145,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}
