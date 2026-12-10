@@ -1,0 +1,107 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "lines": [
+  {
+   "id": "n1",
+   "text": "A thin sheet can't even hold a small block.",
+   "raw": "A thin sheet can't even hold a small block.",
+   "at": 0.4,
+   "dur": 2.424,
+   "end": 2.824,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "Max is puzzled. Luna takes a new sheet and folds it.",
+   "raw": "Max is puzzled. Luna takes a new sheet and folds it.",
+   "at": 5.3,
+   "dur": 3.406,
+   "end": 8.706,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Up, down, up, down, like a zigzag.",
+   "raw": "Up, down, up, down, like a zigzag.",
+   "at": 10.7,
+   "dur": 3.3,
+   "end": 14.0,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "Now it's deeper, so it's much harder to bend.",
+   "raw": "Now it's deeper, so it's much harder to bend.",
+   "at": 15.5,
+   "dur": 2.831,
+   "end": 18.331,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Same material, new shape.",
+   "raw": "Same material, new shape.",
+   "at": 20.5,
+   "dur": 1.729,
+   "end": 22.229,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "Bob sets the block on the folded sheet, and it holds.",
+   "raw": "Bob sets the block on the folded sheet, and it holds.",
+   "at": 25.5,
+   "dur": 2.373,
+   "end": 27.873,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "Even a heavier block stays up.",
+   "raw": "Even a heavier block stays up.",
+   "at": 32.5,
+   "dur": 1.712,
+   "end": 34.212,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Folding adds stiffness.",
+   "raw": "Folding adds *stiffness*.",
+   "at": 36.8,
+   "dur": 1.492,
+   "end": 38.292,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}
