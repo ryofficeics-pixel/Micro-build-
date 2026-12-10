@@ -1,0 +1,107 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "lines": [
+  {
+   "id": "n1",
+   "text": "A heavy load hangs, and the crane starts to tip.",
+   "raw": "A heavy load hangs, and the crane starts to tip.",
+   "at": 0.4,
+   "dur": 2.5,
+   "end": 2.9,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "Luna spots the problem: nothing balances the load.",
+   "raw": "Luna spots the problem: nothing balances the load.",
+   "at": 5.3,
+   "dur": 3.345,
+   "end": 8.645,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "A counterweight goes on the other side.",
+   "raw": "A counterweight goes on the other side.",
+   "at": 10.7,
+   "dur": 2.092,
+   "end": 12.792,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "Weight on both sides of the pivot balances out.",
+   "raw": "Weight on both sides of the pivot balances out.",
+   "at": 15.5,
+   "dur": 2.486,
+   "end": 17.986,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "The crane arm comes level.",
+   "raw": "The crane arm comes level.",
+   "at": 20.5,
+   "dur": 1.415,
+   "end": 21.915,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "Now Bob can lift the load, and the crane stays steady.",
+   "raw": "Now Bob can lift the load, and the crane stays steady.",
+   "at": 25.5,
+   "dur": 2.81,
+   "end": 28.31,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "Balance keeps a crane safe.",
+   "raw": "Balance keeps a crane safe.",
+   "at": 32.5,
+   "dur": 1.52,
+   "end": 34.02,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Heavy needs a counterweight.",
+   "raw": "Heavy needs a counterweight.",
+   "at": 36.8,
+   "dur": 1.381,
+   "end": 38.181,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}
