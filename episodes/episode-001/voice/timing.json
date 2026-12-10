@@ -1,107 +1,107 @@
 {
- "provider": "piper",
+ "provider": "qwen3",
  "voice_profile": "MB-VOICE-001",
- "profile_version": "0.1-provisional",
- "approved": false,
+ "profile_version": "1.0",
+ "approved": true,
  "lines": [
   {
    "id": "n1",
    "text": "One plank. One heavy truck. Watch what happens.",
    "raw": "One *plank*. One heavy truck. Watch what happens.",
    "at": 0.4,
-   "dur": 4.243,
-   "end": 4.643,
-   "until": 4.8,
+   "dur": 3.026,
+   "end": 3.426,
+   "until": 5.0,
    "length_scale": 1.0,
-   "provider": "piper"
+   "provider": "qwen3"
   },
   {
    "id": "n2",
    "text": "A flat beam bends under a load. How can a bridge stay strong?",
    "raw": "A flat beam *bends* under a load. How can a bridge stay strong?",
    "at": 5.3,
-   "dur": 4.905,
-   "end": 10.205,
+   "dur": 4.07,
+   "end": 9.37,
    "until": 10.6,
    "length_scale": 1.0,
-   "provider": "piper"
+   "provider": "qwen3"
   },
   {
    "id": "n3",
    "text": "Luna's secret: the triangle. Push a rectangle, and it folds.",
    "raw": "Luna's secret: the *triangle*. Push a rectangle, and it folds.",
    "at": 10.7,
-   "dur": 4.47,
-   "end": 15.17,
+   "dur": 4.332,
+   "end": 15.032,
    "until": 15.2,
-   "length_scale": 0.925,
-   "provider": "piper"
+   "length_scale": 1.0,
+   "provider": "qwen3"
   },
   {
    "id": "n4",
    "text": "Push on a triangle, and it holds its shape.",
    "raw": "Push on a triangle, and it holds its *shape*.",
    "at": 15.5,
-   "dur": 2.761,
-   "end": 18.261,
-   "until": 19.6,
+   "dur": 2.458,
+   "end": 17.958,
+   "until": 20.2,
    "length_scale": 1.0,
-   "provider": "piper"
+   "provider": "qwen3"
   },
   {
    "id": "n5",
    "text": "So Max and Bob build a truss: a bridge made of triangles.",
    "raw": "So Max and Bob build a *truss*: a bridge made of triangles.",
    "at": 20.5,
-   "dur": 4.349,
-   "end": 24.849,
-   "until": 25.0,
+   "dur": 4.078,
+   "end": 24.578,
+   "until": 25.2,
    "length_scale": 1.0,
-   "provider": "piper"
+   "provider": "qwen3"
   },
   {
    "id": "n6",
    "text": "Each beam is mostly pushed or pulled, not bent, so the load spreads out.",
    "raw": "Each beam is mostly pushed or pulled, not bent, so the *load* spreads out.",
    "at": 25.5,
-   "dur": 5.142,
-   "end": 30.642,
-   "until": 31.8,
+   "dur": 4.951,
+   "end": 30.451,
+   "until": 32.2,
    "length_scale": 1.0,
-   "provider": "piper"
+   "provider": "qwen3"
   },
   {
    "id": "n7",
    "text": "Now the same truck rolls across, steady and safe.",
    "raw": "Now the same truck rolls across, steady and *safe*.",
    "at": 32.5,
-   "dur": 3.469,
-   "end": 35.969,
-   "until": 36.4,
+   "dur": 3.497,
+   "end": 35.997,
+   "until": 36.5,
    "length_scale": 1.0,
-   "provider": "piper"
+   "provider": "qwen3"
   },
   {
    "id": "n8",
    "text": "Same truck, same load, almost no sag.",
    "raw": "Same truck, same load, almost no *sag*.",
    "at": 36.8,
-   "dur": 3.232,
-   "end": 40.032,
+   "dur": 3.2,
+   "end": 40.0,
    "until": 40.2,
    "length_scale": 1.0,
-   "provider": "piper"
+   "provider": "qwen3"
   },
   {
    "id": "n9",
    "text": "Small shapes, big strength. That's MICRO BUILD.",
    "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
    "at": 40.4,
-   "dur": 4.001,
-   "end": 44.401,
+   "dur": 3.344,
+   "end": 43.744,
    "until": 44.6,
    "length_scale": 1.0,
-   "provider": "piper"
+   "provider": "qwen3"
   }
  ]
 }

@@ -23,7 +23,7 @@ def pronounce(text: str, table: dict | None = None) -> str:
     return text
 
 
-def finish_line(x: np.ndarray, target_rms=0.07, max_gain_db=6.0, fade_s=0.012) -> np.ndarray:
+def finish_line(x: np.ndarray, target_rms=0.10, max_gain_db=6.0, fade_s=0.012) -> np.ndarray:
     """Per-line polish: gentle level match (so lines sit at one loudness), short fades (no clicks / abrupt cut-offs)."""
     rms = float(np.sqrt(np.mean(x ** 2))) + 1e-9
     g = float(np.clip(target_rms / rms, 10 ** (-max_gain_db / 20), 10 ** (max_gain_db / 20)))
