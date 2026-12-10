@@ -10,3 +10,4 @@
 - D-009 Generated frames/video/models/.venv never committed.
 - D-010 Dir `pipeline/qc` (renamed from quality-control for import safety).
 - D-011 Blender MCP adopted per master prompt as interactive layer (.mcp.json, telemetry off, pinned 2.5.2); headless bpy stays authoritative.
+- D-012 Narrator = Qwen3-TTS 1.7B Base clone of operator-approved audition Candidate D (free, local, Apache-2.0). No speed control → narration never sped up; windows may extend to next line. Rollback: provider.active="piper". Episodes no longer pin a provider.

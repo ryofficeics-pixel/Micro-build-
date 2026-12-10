@@ -82,7 +82,7 @@
 | WARN | `audio.dead_air` | longest narration gap 2.54s (max 2.5s) |
 | PASS | `audio.opening_hook` | first narration at 0.4s (hook needs ≤1.0s) |
 | PASS | `audio.voice_profile` | profile MB-VOICE-001 v1.0 provider=qwen3 approved=True |
-| PASS | `audio.voice_consistency` | F0 Δ4.9% centroid Δ15.7% vs baseline (limits 12% / 18%) |
+| PASS | `audio.voice_consistency` | F0 Δ0.0% centroid Δ0.0% vs baseline (limits 12% / 18%) |
 | PASS | `editorial.pacing` | 2.70 words/s while speaking (profile 2.2-2.9); 89 words |
 | PASS | `editorial.learning_objective` | learning objective + claim check present |
 | PASS | `editorial.ending` | takeaway ends at 43.744s |

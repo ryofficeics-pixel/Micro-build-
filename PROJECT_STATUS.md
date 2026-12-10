@@ -36,3 +36,6 @@ scripts/mb init-episode episode-002 --title "..."
 # edit episodes/episode-002/{episode.toml,scenes.py}
 scripts/mb run episode-002 --mode A
 ```
+
+## Voice
+Narrator MB-VOICE-002 (Qwen3-TTS clone of Candidate D) active; see docs/VOICE_SYSTEM.md. Eps 1-6 re-voiced, assembled, QC PASS. Awaiting operator confirmation of the clone sound.

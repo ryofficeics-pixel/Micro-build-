@@ -632,7 +632,7 @@
   {
    "name": "audio.voice_consistency",
    "passed": true,
-   "message": "F0 \u03944.9% centroid \u039415.7% vs baseline (limits 12% / 18%)",
+   "message": "F0 \u03940.0% centroid \u03940.0% vs baseline (limits 12% / 18%)",
    "severity": "FAIL",
    "value": {
     "f0_median": 214.28571428571428,

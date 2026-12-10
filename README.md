@@ -8,4 +8,5 @@ scripts/mb qc episode-002
 ```
 Stages: `validate script storyboard assets fetch-voice voice scenes render subtitles assemble qc`.
 Docs: ARCHITECTURE.md, DECISIONS.md, PROJECT_STATUS.md, docs/*.
+Voice: docs/VOICE_SYSTEM.md, docs/NARRATOR_PROFILE.md, docs/TTS_DEPLOYMENT.md, docs/VOICE_QUALITY_TESTS.md.
 Status: pipeline works; characters are PROTOTYPES; narrator voice provisional.

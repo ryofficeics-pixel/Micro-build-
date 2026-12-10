@@ -3,7 +3,7 @@
  "video": "/home/user/Micro-build-/episodes/episode-004/final/episode-004_A.mp4",
  "complete": true,
  "fail_count": 0,
- "warn_count": 1,
+ "warn_count": 3,
  "results": [
   {
    "name": "video.frames",
@@ -224,9 +224,9 @@
   {
    "name": "audio.true_peak",
    "passed": true,
-   "message": "true peak -4.2 dBTP (limit -1.5); clipping risk",
+   "message": "true peak -4.4 dBTP (limit -1.5); clipping risk",
    "severity": "FAIL",
-   "value": -4.2,
+   "value": -4.4,
    "level": "PASS"
   },
   {
@@ -256,7 +256,7 @@
   {
    "name": "audio.fit.n1",
    "passed": true,
-   "message": "line ends 4.74s, window closes 4.80s",
+   "message": "line ends 3.61s, window closes 5.00s",
    "severity": "FAIL",
    "value": null,
    "level": "PASS"
@@ -264,7 +264,23 @@
   {
    "name": "audio.music_under_voice.n1",
    "passed": "True",
-   "message": "narration -18.3 dB vs music -19.0 dB (-10 dB sidechain duck); need \u22658 dB margin",
+   "message": "narration -20.9 dB vs music -19.2 dB (-10 dB sidechain duck); need \u22658 dB margin",
+   "severity": "WARN",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "audio.voice_pace.n1",
+   "passed": true,
+   "message": "10 words in 3.21s = 3.11 w/s (expect 1.2-5.0: truncated/empty/garbled narration otherwise)",
+   "severity": "FAIL",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "audio.line_silence.n1",
+   "passed": true,
+   "message": "longest silence inside line 0.30s (max 1.2s)",
    "severity": "WARN",
    "value": null,
    "level": "PASS"
@@ -272,7 +288,7 @@
   {
    "name": "audio.sync.n2",
    "passed": "True",
-   "message": "speech onset 5.36s vs cue 5.30s (tol 0.15s)",
+   "message": "speech onset 5.33s vs cue 5.30s (tol 0.15s)",
    "severity": "FAIL",
    "value": null,
    "level": "PASS"
@@ -280,7 +296,7 @@
   {
    "name": "audio.fit.n2",
    "passed": true,
-   "message": "line ends 8.51s, window closes 10.60s",
+   "message": "line ends 9.27s, window closes 10.60s",
    "severity": "FAIL",
    "value": null,
    "level": "PASS"
@@ -288,7 +304,23 @@
   {
    "name": "audio.music_under_voice.n2",
    "passed": "True",
-   "message": "narration -15.7 dB vs music -19.2 dB (-10 dB sidechain duck); need \u22658 dB margin",
+   "message": "narration -20.1 dB vs music -19.2 dB (-10 dB sidechain duck); need \u22658 dB margin",
+   "severity": "WARN",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "audio.voice_pace.n2",
+   "passed": true,
+   "message": "7 words in 3.97s = 1.76 w/s (expect 1.2-5.0: truncated/empty/garbled narration otherwise)",
+   "severity": "FAIL",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "audio.line_silence.n2",
+   "passed": true,
+   "message": "longest silence inside line 0.20s (max 1.2s)",
    "severity": "WARN",
    "value": null,
    "level": "PASS"
@@ -304,15 +336,31 @@
   {
    "name": "audio.fit.n3",
    "passed": true,
-   "message": "line ends 13.73s, window closes 15.20s",
+   "message": "line ends 12.96s, window closes 15.20s",
    "severity": "FAIL",
    "value": null,
    "level": "PASS"
   },
   {
    "name": "audio.music_under_voice.n3",
-   "passed": "True",
-   "message": "narration -17.1 dB vs music -19.2 dB (-10 dB sidechain duck); need \u22658 dB margin",
+   "passed": "False",
+   "message": "narration -24.5 dB vs music -19.0 dB (-10 dB sidechain duck); need \u22658 dB margin",
+   "severity": "WARN",
+   "value": null,
+   "level": "WARN"
+  },
+  {
+   "name": "audio.voice_pace.n3",
+   "passed": true,
+   "message": "7 words in 2.26s = 3.10 w/s (expect 1.2-5.0: truncated/empty/garbled narration otherwise)",
+   "severity": "FAIL",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "audio.line_silence.n3",
+   "passed": true,
+   "message": "longest silence inside line 0.45s (max 1.2s)",
    "severity": "WARN",
    "value": null,
    "level": "PASS"
@@ -328,7 +376,7 @@
   {
    "name": "audio.fit.n4",
    "passed": true,
-   "message": "line ends 18.73s, window closes 19.60s",
+   "message": "line ends 18.35s, window closes 20.20s",
    "severity": "FAIL",
    "value": null,
    "level": "PASS"
@@ -336,7 +384,23 @@
   {
    "name": "audio.music_under_voice.n4",
    "passed": "True",
-   "message": "narration -17.8 dB vs music -18.7 dB (-10 dB sidechain duck); need \u22658 dB margin",
+   "message": "narration -20.3 dB vs music -19.1 dB (-10 dB sidechain duck); need \u22658 dB margin",
+   "severity": "WARN",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "audio.voice_pace.n4",
+   "passed": true,
+   "message": "6 words in 2.85s = 2.11 w/s (expect 1.2-5.0: truncated/empty/garbled narration otherwise)",
+   "severity": "FAIL",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "audio.line_silence.n4",
+   "passed": true,
+   "message": "longest silence inside line 0.60s (max 1.2s)",
    "severity": "WARN",
    "value": null,
    "level": "PASS"
@@ -352,7 +416,7 @@
   {
    "name": "audio.fit.n5",
    "passed": true,
-   "message": "line ends 23.40s, window closes 25.00s",
+   "message": "line ends 22.82s, window closes 25.20s",
    "severity": "FAIL",
    "value": null,
    "level": "PASS"
@@ -360,7 +424,23 @@
   {
    "name": "audio.music_under_voice.n5",
    "passed": "True",
-   "message": "narration -17.2 dB vs music -18.6 dB (-10 dB sidechain duck); need \u22658 dB margin",
+   "message": "narration -20.0 dB vs music -19.0 dB (-10 dB sidechain duck); need \u22658 dB margin",
+   "severity": "WARN",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "audio.voice_pace.n5",
+   "passed": true,
+   "message": "9 words in 2.32s = 3.88 w/s (expect 1.2-5.0: truncated/empty/garbled narration otherwise)",
+   "severity": "FAIL",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "audio.line_silence.n5",
+   "passed": true,
+   "message": "longest silence inside line 0.05s (max 1.2s)",
    "severity": "WARN",
    "value": null,
    "level": "PASS"
@@ -376,7 +456,7 @@
   {
    "name": "audio.fit.n6",
    "passed": true,
-   "message": "line ends 30.54s, window closes 31.80s",
+   "message": "line ends 29.30s, window closes 32.20s",
    "severity": "FAIL",
    "value": null,
    "level": "PASS"
@@ -384,7 +464,23 @@
   {
    "name": "audio.music_under_voice.n6",
    "passed": "True",
-   "message": "narration -17.2 dB vs music -19.0 dB (-10 dB sidechain duck); need \u22658 dB margin",
+   "message": "narration -20.0 dB vs music -19.1 dB (-10 dB sidechain duck); need \u22658 dB margin",
+   "severity": "WARN",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "audio.voice_pace.n6",
+   "passed": true,
+   "message": "13 words in 3.80s = 3.42 w/s (expect 1.2-5.0: truncated/empty/garbled narration otherwise)",
+   "severity": "FAIL",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "audio.line_silence.n6",
+   "passed": true,
+   "message": "longest silence inside line 0.05s (max 1.2s)",
    "severity": "WARN",
    "value": null,
    "level": "PASS"
@@ -400,15 +496,31 @@
   {
    "name": "audio.fit.n7",
    "passed": true,
-   "message": "line ends 34.66s, window closes 36.40s",
+   "message": "line ends 34.85s, window closes 36.50s",
    "severity": "FAIL",
    "value": null,
    "level": "PASS"
   },
   {
    "name": "audio.music_under_voice.n7",
-   "passed": "True",
-   "message": "narration -18.8 dB vs music -19.5 dB (-10 dB sidechain duck); need \u22658 dB margin",
+   "passed": "False",
+   "message": "narration -21.2 dB vs music -19.0 dB (-10 dB sidechain duck); need \u22658 dB margin",
+   "severity": "WARN",
+   "value": null,
+   "level": "WARN"
+  },
+  {
+   "name": "audio.voice_pace.n7",
+   "passed": true,
+   "message": "6 words in 2.35s = 2.55 w/s (expect 1.2-5.0: truncated/empty/garbled narration otherwise)",
+   "severity": "FAIL",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "audio.line_silence.n7",
+   "passed": true,
+   "message": "longest silence inside line 0.35s (max 1.2s)",
    "severity": "WARN",
    "value": null,
    "level": "PASS"
@@ -424,7 +536,7 @@
   {
    "name": "audio.fit.n8",
    "passed": true,
-   "message": "line ends 38.92s, window closes 40.20s",
+   "message": "line ends 38.80s, window closes 40.20s",
    "severity": "FAIL",
    "value": null,
    "level": "PASS"
@@ -432,7 +544,23 @@
   {
    "name": "audio.music_under_voice.n8",
    "passed": "True",
-   "message": "narration -18.3 dB vs music -18.9 dB (-10 dB sidechain duck); need \u22658 dB margin",
+   "message": "narration -20.0 dB vs music -18.7 dB (-10 dB sidechain duck); need \u22658 dB margin",
+   "severity": "WARN",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "audio.voice_pace.n8",
+   "passed": true,
+   "message": "4 words in 2.00s = 2.00 w/s (expect 1.2-5.0: truncated/empty/garbled narration otherwise)",
+   "severity": "FAIL",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "audio.line_silence.n8",
+   "passed": true,
+   "message": "longest silence inside line 0.25s (max 1.2s)",
    "severity": "WARN",
    "value": null,
    "level": "PASS"
@@ -448,7 +576,7 @@
   {
    "name": "audio.fit.n9",
    "passed": true,
-   "message": "line ends 44.45s, window closes 44.60s",
+   "message": "line ends 43.74s, window closes 44.60s",
    "severity": "FAIL",
    "value": null,
    "level": "PASS"
@@ -456,18 +584,34 @@
   {
    "name": "audio.music_under_voice.n9",
    "passed": "True",
-   "message": "narration -17.1 dB vs music -20.0 dB (-10 dB sidechain duck); need \u22658 dB margin",
+   "message": "narration -20.0 dB vs music -19.5 dB (-10 dB sidechain duck); need \u22658 dB margin",
+   "severity": "WARN",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "audio.voice_pace.n9",
+   "passed": true,
+   "message": "7 words in 3.34s = 2.09 w/s (expect 1.2-5.0: truncated/empty/garbled narration otherwise)",
+   "severity": "FAIL",
+   "value": null,
+   "level": "PASS"
+  },
+  {
+   "name": "audio.line_silence.n9",
+   "passed": true,
+   "message": "longest silence inside line 0.50s (max 1.2s)",
    "severity": "WARN",
    "value": null,
    "level": "PASS"
   },
   {
    "name": "audio.dead_air",
-   "passed": true,
-   "message": "longest narration gap 2.19s (max 2.5s)",
+   "passed": false,
+   "message": "longest narration gap 3.20s (max 2.5s)",
    "severity": "WARN",
    "value": null,
-   "level": "PASS"
+   "level": "WARN"
   },
   {
    "name": "audio.opening_hook",
@@ -480,34 +624,26 @@
   {
    "name": "audio.voice_profile",
    "passed": true,
-   "message": "profile MB-VOICE-001 v0.1-provisional provider=piper approved=False",
+   "message": "profile MB-VOICE-001 v1.0 provider=qwen3 approved=True",
    "severity": "INFO",
    "value": null,
    "level": "PASS"
   },
   {
-   "name": "audio.voice_approved",
-   "passed": false,
-   "message": "narrator voice is PROVISIONAL (not the specified Asian-woman voice): audition a cloud voice, then set approved=true in config/voice_profile.toml",
-   "severity": "WARN",
-   "value": null,
-   "level": "WARN"
-  },
-  {
    "name": "audio.voice_consistency",
    "passed": true,
-   "message": "F0 \u03940.4% centroid \u03941.1% vs baseline (limits 12% / 18%)",
+   "message": "F0 \u03943.0% centroid \u03943.0% vs baseline (limits 12% / 18%)",
    "severity": "FAIL",
    "value": {
-    "f0_median": 205.12820512820514,
-    "centroid_median": 1615.9681933583563
+    "f0_median": 207.7922077922078,
+    "centroid_median": 1306.7184728096481
    },
    "level": "PASS"
   },
   {
    "name": "editorial.pacing",
    "passed": true,
-   "message": "2.29 words/s while speaking (profile 2.2-2.9); 69 words",
+   "message": "2.64 words/s while speaking (profile 2.2-2.9); 69 words",
    "severity": "WARN",
    "value": null,
    "level": "PASS"
@@ -523,7 +659,7 @@
   {
    "name": "editorial.ending",
    "passed": true,
-   "message": "takeaway ends at 44.455s",
+   "message": "takeaway ends at 43.744s",
    "severity": "WARN",
    "value": null,
    "level": "PASS"

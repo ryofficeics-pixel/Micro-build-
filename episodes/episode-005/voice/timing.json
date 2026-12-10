@@ -1,107 +1,107 @@
 {
- "provider": "piper",
+ "provider": "qwen3",
  "voice_profile": "MB-VOICE-001",
- "profile_version": "0.1-provisional",
- "approved": false,
+ "profile_version": "1.0",
+ "approved": true,
  "lines": [
   {
    "id": "n1",
    "text": "A bucket of bricks. A tall wall. Max can't lift it.",
    "raw": "A bucket of bricks. A tall wall. Max can't lift it.",
    "at": 0.4,
-   "dur": 4.388,
-   "end": 4.788,
-   "until": 4.8,
-   "length_scale": 0.9119,
-   "provider": "piper"
+   "dur": 3.159,
+   "end": 3.559,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
   },
   {
    "id": "n2",
    "text": "Luna's idea: a pulley, a wheel for a rope.",
    "raw": "Luna's idea: a *pulley*, a wheel for a rope.",
    "at": 5.3,
-   "dur": 3.165,
-   "end": 8.465,
+   "dur": 3.206,
+   "end": 8.506,
    "until": 10.6,
    "length_scale": 1.0,
-   "provider": "piper"
+   "provider": "qwen3"
   },
   {
    "id": "n3",
    "text": "Pull down on one side of the rope.",
    "raw": "Pull *down* on one side of the rope.",
    "at": 10.7,
-   "dur": 2.477,
-   "end": 13.177,
+   "dur": 1.638,
+   "end": 12.338,
    "until": 15.2,
    "length_scale": 1.0,
-   "provider": "piper"
+   "provider": "qwen3"
   },
   {
    "id": "n4",
    "text": "The other side goes up, carrying the load.",
    "raw": "The other side goes *up*, carrying the load.",
    "at": 15.5,
-   "dur": 2.795,
-   "end": 18.295,
-   "until": 19.6,
+   "dur": 2.349,
+   "end": 17.849,
+   "until": 20.2,
    "length_scale": 1.0,
-   "provider": "piper"
+   "provider": "qwen3"
   },
   {
    "id": "n5",
    "text": "So Bob hangs a pulley and pulls the rope.",
    "raw": "So Bob hangs a pulley and pulls the rope.",
    "at": 20.5,
-   "dur": 3.163,
-   "end": 23.663,
-   "until": 25.0,
+   "dur": 2.455,
+   "end": 22.955,
+   "until": 25.2,
    "length_scale": 1.0,
-   "provider": "piper"
+   "provider": "qwen3"
   },
   {
    "id": "n6",
    "text": "The pulley turns your pull downward, so you can use your body weight.",
    "raw": "The pulley turns your pull downward, so you can use your body *weight*.",
    "at": 25.5,
-   "dur": 3.989,
-   "end": 29.489,
-   "until": 31.8,
+   "dur": 3.475,
+   "end": 28.975,
+   "until": 32.2,
    "length_scale": 1.0,
-   "provider": "piper"
+   "provider": "qwen3"
   },
   {
    "id": "n7",
    "text": "Pull by pull, up it goes.",
    "raw": "Pull by pull, up it goes.",
    "at": 32.5,
-   "dur": 2.183,
-   "end": 34.683,
-   "until": 36.4,
+   "dur": 1.502,
+   "end": 34.002,
+   "until": 36.5,
    "length_scale": 1.0,
-   "provider": "piper"
+   "provider": "qwen3"
   },
   {
    "id": "n8",
    "text": "Pull down, lift up.",
    "raw": "Pull down, lift *up*.",
    "at": 36.8,
-   "dur": 1.68,
-   "end": 38.48,
+   "dur": 1.735,
+   "end": 38.535,
    "until": 40.2,
    "length_scale": 1.0,
-   "provider": "piper"
+   "provider": "qwen3"
   },
   {
    "id": "n9",
    "text": "Small shapes, big strength. That's MICRO BUILD.",
    "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
    "at": 40.4,
-   "dur": 4.022,
-   "end": 44.422,
+   "dur": 3.344,
+   "end": 43.744,
    "until": 44.6,
    "length_scale": 1.0,
-   "provider": "piper"
+   "provider": "qwen3"
   }
  ]
 }

@@ -1,107 +1,107 @@
 {
- "provider": "piper",
+ "provider": "qwen3",
  "voice_profile": "MB-VOICE-001",
- "profile_version": "0.1-provisional",
- "approved": false,
+ "profile_version": "1.0",
+ "approved": true,
  "lines": [
   {
    "id": "n1",
    "text": "A heavy crate. A high platform. Max can't lift it.",
    "raw": "A heavy crate. A high platform. Max can't lift it.",
    "at": 0.4,
-   "dur": 4.342,
-   "end": 4.742,
-   "until": 4.8,
-   "length_scale": 0.9121,
-   "provider": "piper"
+   "dur": 3.214,
+   "end": 3.614,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
   },
   {
    "id": "n2",
    "text": "Luna's idea: a ramp, a gentle slope.",
    "raw": "Luna's idea: a *ramp*, a gentle slope.",
    "at": 5.3,
-   "dur": 3.214,
-   "end": 8.514,
+   "dur": 3.967,
+   "end": 9.267,
    "until": 10.6,
    "length_scale": 1.0,
-   "provider": "piper"
+   "provider": "qwen3"
   },
   {
    "id": "n3",
    "text": "A steep ramp? Still hard to push.",
    "raw": "A steep ramp? Still hard to push.",
    "at": 10.7,
-   "dur": 3.033,
-   "end": 13.733,
+   "dur": 2.257,
+   "end": 12.957,
    "until": 15.2,
    "length_scale": 1.0,
-   "provider": "piper"
+   "provider": "qwen3"
   },
   {
    "id": "n4",
    "text": "A long, gentle ramp? Much easier.",
    "raw": "A long, gentle ramp? Much *easier*.",
    "at": 15.5,
-   "dur": 3.235,
-   "end": 18.735,
-   "until": 19.6,
+   "dur": 2.847,
+   "end": 18.347,
+   "until": 20.2,
    "length_scale": 1.0,
-   "provider": "piper"
+   "provider": "qwen3"
   },
   {
    "id": "n5",
    "text": "So Bob pushes the crate up a long ramp.",
    "raw": "So Bob pushes the crate up a long ramp.",
    "at": 20.5,
-   "dur": 2.903,
-   "end": 23.403,
-   "until": 25.0,
+   "dur": 2.32,
+   "end": 22.82,
+   "until": 25.2,
    "length_scale": 1.0,
-   "provider": "piper"
+   "provider": "qwen3"
   },
   {
    "id": "n6",
    "text": "A longer path means less force: the work is spread over more distance.",
    "raw": "A longer path means less *force*: the work is spread over more distance.",
    "at": 25.5,
-   "dur": 5.043,
-   "end": 30.543,
-   "until": 31.8,
+   "dur": 3.797,
+   "end": 29.297,
+   "until": 32.2,
    "length_scale": 1.0,
-   "provider": "piper"
+   "provider": "qwen3"
   },
   {
    "id": "n7",
    "text": "Up it goes, nice and steady.",
    "raw": "Up it goes, nice and steady.",
    "at": 32.5,
-   "dur": 2.158,
-   "end": 34.658,
-   "until": 36.4,
+   "dur": 2.355,
+   "end": 34.855,
+   "until": 36.5,
    "length_scale": 1.0,
-   "provider": "piper"
+   "provider": "qwen3"
   },
   {
    "id": "n8",
    "text": "Longer slope, less effort.",
    "raw": "Longer slope, less *effort*.",
    "at": 36.8,
-   "dur": 2.118,
-   "end": 38.918,
+   "dur": 1.996,
+   "end": 38.796,
    "until": 40.2,
    "length_scale": 1.0,
-   "provider": "piper"
+   "provider": "qwen3"
   },
   {
    "id": "n9",
    "text": "Small shapes, big strength. That's MICRO BUILD.",
    "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
    "at": 40.4,
-   "dur": 4.055,
-   "end": 44.455,
+   "dur": 3.344,
+   "end": 43.744,
    "until": 44.6,
    "length_scale": 1.0,
-   "provider": "piper"
+   "provider": "qwen3"
   }
  ]
 }

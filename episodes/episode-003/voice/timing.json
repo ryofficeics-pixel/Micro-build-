@@ -1,107 +1,107 @@
 {
- "provider": "piper",
+ "provider": "qwen3",
  "voice_profile": "MB-VOICE-001",
- "profile_version": "0.1-provisional",
- "approved": false,
+ "profile_version": "1.0",
+ "approved": true,
  "lines": [
   {
    "id": "n1",
    "text": "A tall, thin tower. One small push.",
    "raw": "A tall, thin tower. One small push.",
    "at": 0.4,
-   "dur": 3.426,
-   "end": 3.826,
-   "until": 4.8,
+   "dur": 3.632,
+   "end": 4.032,
+   "until": 5.0,
    "length_scale": 1.0,
-   "provider": "piper"
+   "provider": "qwen3"
   },
   {
    "id": "n2",
    "text": "Down it goes! What makes a tower stable?",
    "raw": "Down it goes! What makes a tower *stable*?",
    "at": 5.3,
-   "dur": 3.215,
-   "end": 8.515,
+   "dur": 2.7,
+   "end": 8.0,
    "until": 10.6,
    "length_scale": 1.0,
-   "provider": "piper"
+   "provider": "qwen3"
   },
   {
    "id": "n3",
    "text": "Luna's clue: a wide base.",
    "raw": "Luna's clue: a wide *base*.",
    "at": 10.7,
-   "dur": 2.319,
-   "end": 13.019,
+   "dur": 2.106,
+   "end": 12.806,
    "until": 15.2,
    "length_scale": 1.0,
-   "provider": "piper"
+   "provider": "qwen3"
   },
   {
    "id": "n4",
    "text": "Push the wide one, and it barely moves.",
    "raw": "Push the wide one, and it barely moves.",
    "at": 15.5,
-   "dur": 2.77,
-   "end": 18.27,
-   "until": 19.6,
+   "dur": 2.173,
+   "end": 17.673,
+   "until": 20.2,
    "length_scale": 1.0,
-   "provider": "piper"
+   "provider": "qwen3"
   },
   {
    "id": "n5",
    "text": "So Bob extends the outriggers to widen the base.",
    "raw": "So Bob extends the *outriggers* to widen the base.",
    "at": 20.5,
-   "dur": 3.509,
-   "end": 24.009,
-   "until": 25.0,
+   "dur": 2.907,
+   "end": 23.407,
+   "until": 25.2,
    "length_scale": 1.0,
-   "provider": "piper"
+   "provider": "qwen3"
   },
   {
    "id": "n6",
    "text": "A wide base keeps the center of gravity over its feet.",
    "raw": "A wide base keeps the center of *gravity* over its feet.",
    "at": 25.5,
-   "dur": 3.628,
-   "end": 29.128,
-   "until": 31.8,
+   "dur": 3.037,
+   "end": 28.537,
+   "until": 32.2,
    "length_scale": 1.0,
-   "provider": "piper"
+   "provider": "qwen3"
   },
   {
    "id": "n7",
    "text": "Now Max pushes again: it holds.",
    "raw": "Now Max pushes again: it *holds*.",
    "at": 32.5,
-   "dur": 2.791,
-   "end": 35.291,
-   "until": 36.4,
+   "dur": 2.078,
+   "end": 34.578,
+   "until": 36.5,
    "length_scale": 1.0,
-   "provider": "piper"
+   "provider": "qwen3"
   },
   {
    "id": "n8",
    "text": "Wide base, steady tower.",
    "raw": "Wide base, steady tower.",
    "at": 36.8,
-   "dur": 2.071,
-   "end": 38.871,
+   "dur": 1.91,
+   "end": 38.71,
    "until": 40.2,
    "length_scale": 1.0,
-   "provider": "piper"
+   "provider": "qwen3"
   },
   {
    "id": "n9",
    "text": "Small shapes, big strength. That's MICRO BUILD.",
    "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
    "at": 40.4,
-   "dur": 4.104,
-   "end": 44.504,
+   "dur": 3.344,
+   "end": 43.744,
    "until": 44.6,
    "length_scale": 1.0,
-   "provider": "piper"
+   "provider": "qwen3"
   }
  ]
 }
