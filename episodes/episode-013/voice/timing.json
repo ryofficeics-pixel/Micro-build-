@@ -3,6 +3,14 @@
  "voice_profile": "MB-VOICE-001",
  "profile_version": "1.0",
  "approved": true,
+ "hook": {
+  "text": "How can water show what's level?",
+  "raw": "How can water show what's level?",
+  "at": 0.15,
+  "dur": 1.748,
+  "end": 1.898,
+  "provider": "qwen3"
+ },
  "lines": [
   {
    "id": "n1",
