@@ -3,14 +3,22 @@
  "voice_profile": "MB-VOICE-001",
  "profile_version": "1.0",
  "approved": true,
+ "hook": {
+  "text": "Can small pushes lift huge loads?",
+  "raw": "Can small pushes lift huge loads?",
+  "at": 0.15,
+  "dur": 2.142,
+  "end": 2.292,
+  "provider": "qwen3"
+ },
  "lines": [
   {
    "id": "n1",
    "text": "One big rock. Max pulls, but it won't budge.",
    "raw": "One big rock. Max pulls, but it won't budge.",
    "at": 0.4,
-   "dur": 3.463,
-   "end": 3.863,
+   "dur": 3.482,
+   "end": 3.882,
    "until": 5.0,
    "length_scale": 1.0,
    "provider": "qwen3"
@@ -20,8 +28,8 @@
    "text": "A lever can help: a plank on a pivot called a fulcrum.",
    "raw": "A *lever* can help: a plank on a pivot called a fulcrum.",
    "at": 5.3,
-   "dur": 3.276,
-   "end": 8.576,
+   "dur": 3.304,
+   "end": 8.604,
    "until": 10.6,
    "length_scale": 1.0,
    "provider": "qwen3"
@@ -31,8 +39,8 @@
    "text": "Put the pivot in the middle, and it's hard work.",
    "raw": "Put the pivot in the middle, and it's hard work.",
    "at": 10.7,
-   "dur": 2.508,
-   "end": 13.208,
+   "dur": 2.494,
+   "end": 13.194,
    "until": 15.2,
    "length_scale": 1.0,
    "provider": "qwen3"
@@ -42,8 +50,8 @@
    "text": "Move the pivot close to the rock, and it lifts.",
    "raw": "Move the pivot close to the rock, and it *lifts*.",
    "at": 15.5,
-   "dur": 2.808,
-   "end": 18.308,
+   "dur": 2.83,
+   "end": 18.33,
    "until": 20.2,
    "length_scale": 1.0,
    "provider": "qwen3"
@@ -53,8 +61,8 @@
    "text": "So Bob pushes the long end of a big lever.",
    "raw": "So Bob pushes the long end of a big lever.",
    "at": 20.5,
-   "dur": 2.806,
-   "end": 23.306,
+   "dur": 2.764,
+   "end": 23.264,
    "until": 25.2,
    "length_scale": 1.0,
    "provider": "qwen3"
@@ -64,8 +72,8 @@
    "text": "A long push makes a short lift, so a small force moves a big load.",
    "raw": "A long push makes a short lift, so a small *force* moves a big load.",
    "at": 25.5,
-   "dur": 4.113,
-   "end": 29.613,
+   "dur": 4.14,
+   "end": 29.64,
    "until": 32.2,
    "length_scale": 1.0,
    "provider": "qwen3"
@@ -75,8 +83,8 @@
    "text": "Now one hand can lift the rock.",
    "raw": "Now one hand can lift the rock.",
    "at": 32.5,
-   "dur": 1.827,
-   "end": 34.327,
+   "dur": 1.84,
+   "end": 34.34,
    "until": 36.5,
    "length_scale": 1.0,
    "provider": "qwen3"
@@ -86,8 +94,8 @@
    "text": "Longer arm, less effort.",
    "raw": "Longer arm, less *effort*.",
    "at": 36.8,
-   "dur": 2.389,
-   "end": 39.189,
+   "dur": 2.396,
+   "end": 39.196,
    "until": 40.2,
    "length_scale": 1.0,
    "provider": "qwen3"
@@ -97,8 +105,8 @@
    "text": "Small shapes, big strength. That's MICRO BUILD.",
    "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
    "at": 40.4,
-   "dur": 3.344,
-   "end": 43.744,
+   "dur": 3.284,
+   "end": 43.684,
    "until": 44.6,
    "length_scale": 1.0,
    "provider": "qwen3"
