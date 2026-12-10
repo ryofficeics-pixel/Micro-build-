@@ -1,0 +1,171 @@
+id = "episode-014"
+title = "Why Posts Need Wide Feet"
+slug = "footings"
+status = "test-production"
+learning_objective = "A wide footing spreads a post's weight over more ground, so soft soil can hold it without sinking."
+claim_check = "Qualitative: bearing pressure equals load divided by contact area; footings enlarge the area."
+characters = ["Max", "Luna", "Bob"]
+sky = "day"
+tts_voice = "narrator"
+
+[[scene]]
+id = "s1-hook"
+title = "Hook"
+start_frame = 0
+frames = 150
+location = "Build Yard — soft ground test"
+camera = "front medium, push-in"
+characters = ["Bob", "Max", "Luna"]
+action = "A bare post sinks into soft soil."
+props = ["posts", "concrete footing", "soft soil", "test loads"]
+lighting = "warm daylight"
+sfx = []
+transition = "hard cut"
+
+[[scene]]
+id = "s2-plan"
+title = "Idea"
+start_frame = 150
+frames = 450
+location = "Build Yard — soft ground test"
+camera = "medium front"
+characters = ["Luna", "Max", "Bob"]
+action = "Luna explains; a wide pad is placed."
+props = ["posts", "concrete footing", "soft soil", "test loads"]
+lighting = "warm daylight"
+sfx = []
+transition = "hard cut"
+
+[[scene]]
+id = "s3-build"
+title = "Build"
+start_frame = 600
+frames = 360
+location = "Build Yard — soft ground test"
+camera = "side tracking"
+characters = ["Bob", "Luna", "Max"]
+action = "Same load on the footed post stays up."
+props = ["posts", "concrete footing", "soft soil", "test loads"]
+lighting = "warm daylight"
+sfx = []
+transition = "hard cut"
+
+[[scene]]
+id = "s4-result"
+title = "Result"
+start_frame = 960
+frames = 240
+location = "Build Yard — soft ground test"
+camera = "low wide"
+characters = ["Max", "Luna", "Bob"]
+action = "Comparison; cheers."
+props = ["posts", "concrete footing", "soft soil", "test loads"]
+lighting = "golden hour"
+sfx = []
+transition = "hard cut"
+
+[[scene]]
+id = "s5-end"
+title = "Brand end card"
+start_frame = 1200
+frames = 150
+location = "Build Yard — soft ground test"
+camera = "front wide"
+characters = ["Max", "Luna", "Bob"]
+action = "Crew waves; end card."
+props = ["posts", "concrete footing", "soft soil", "test loads"]
+lighting = "golden hour"
+sfx = []
+transition = "hard cut"
+
+[[line]]
+id = "n1"
+at = 0.4
+until = 4.8
+text = "Soft ground. Bob sets a post, and it sinks."
+
+[[line]]
+id = "n2"
+at = 5.3
+until = 10.6
+text = "Luna knows why: the weight presses on a tiny spot."
+
+[[line]]
+id = "n3"
+at = 10.7
+until = 15.2
+text = "Spread it over a wide *footing*,"
+
+[[line]]
+id = "n4"
+at = 15.5
+until = 19.6
+text = "and the soft ground can push back."
+
+[[line]]
+id = "n5"
+at = 20.5
+until = 25.0
+text = "Bob sets a wide pad under the next post."
+
+[[line]]
+id = "n6"
+at = 25.5
+until = 31.8
+text = "Same load, same ground, but this post stays up."
+
+[[line]]
+id = "n7"
+at = 32.5
+until = 36.4
+text = "Footings spread the weight."
+
+[[line]]
+id = "n8"
+at = 36.8
+until = 40.2
+text = "Wide feet, strong buildings."
+
+[[line]]
+id = "n9"
+at = 40.4
+until = 44.6
+text = "Small shapes, *big strength*. That's MICRO BUILD."
+
+[[sfx]]
+at = 1.5
+kind = "thud"
+dur = 0.5
+[[sfx]]
+at = 2.5
+kind = "fold"
+dur = 1.8
+[[sfx]]
+at = 16.0
+kind = "thud"
+dur = 0.6
+[[sfx]]
+at = 21.0
+kind = "thud"
+dur = 0.5
+[[sfx]]
+at = 25.8
+kind = "thud"
+dur = 0.6
+[[sfx]]
+at = 28.0
+kind = "ding"
+dur = 0.8
+[[sfx]]
+at = 38.3
+kind = "chime"
+dur = 1.2
+[[sfx]]
+at = 41.0
+kind = "chime"
+dur = 2.0
+
+[music]
+bpm = 104
+key = "C"
+style = "playful-light"

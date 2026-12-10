@@ -1,0 +1,179 @@
+id = "episode-012"
+title = "Why Concrete Needs Steel"
+slug = "rebar"
+status = "test-production"
+learning_objective = "Concrete resists squeezing well but cracks when stretched; steel bars near the bottom of a beam carry the stretch."
+claim_check = "Qualitative: concrete is strong in compression, weak in tension; reinforcing steel carries tensile forces in bending."
+characters = ["Max", "Luna", "Bob"]
+sky = "day"
+tts_voice = "narrator"
+
+[[scene]]
+id = "s1-hook"
+title = "Hook"
+start_frame = 0
+frames = 150
+location = "Build Yard — beam test"
+camera = "front medium, push-in"
+characters = ["Max", "Luna", "Bob"]
+action = "A plain beam cracks under a load."
+props = ["concrete beams", "steel bars", "supports", "test load"]
+lighting = "warm daylight"
+sfx = []
+transition = "hard cut"
+
+[[scene]]
+id = "s2-plan"
+title = "Idea"
+start_frame = 150
+frames = 450
+location = "Build Yard — beam test"
+camera = "medium front"
+characters = ["Luna", "Max", "Bob"]
+action = "Steel bars laid; concrete cast around them."
+props = ["concrete beams", "steel bars", "supports", "test load"]
+lighting = "warm daylight"
+sfx = []
+transition = "hard cut"
+
+[[scene]]
+id = "s3-build"
+title = "Build"
+start_frame = 600
+frames = 360
+location = "Build Yard — beam test"
+camera = "side tracking"
+characters = ["Bob", "Luna", "Max"]
+action = "Reinforced beam holds the load."
+props = ["concrete beams", "steel bars", "supports", "test load"]
+lighting = "warm daylight"
+sfx = []
+transition = "hard cut"
+
+[[scene]]
+id = "s4-result"
+title = "Result"
+start_frame = 960
+frames = 240
+location = "Build Yard — beam test"
+camera = "low wide"
+characters = ["Max", "Luna", "Bob"]
+action = "Side-by-side comparison; cheers."
+props = ["concrete beams", "steel bars", "supports", "test load"]
+lighting = "golden hour"
+sfx = []
+transition = "hard cut"
+
+[[scene]]
+id = "s5-end"
+title = "Brand end card"
+start_frame = 1200
+frames = 150
+location = "Build Yard — beam test"
+camera = "front wide"
+characters = ["Max", "Luna", "Bob"]
+action = "Crew waves; end card."
+props = ["concrete beams", "steel bars", "supports", "test load"]
+lighting = "golden hour"
+sfx = []
+transition = "hard cut"
+
+[[line]]
+id = "n1"
+at = 0.4
+until = 4.8
+text = "A plain concrete beam takes a load, and cracks."
+
+[[line]]
+id = "n2"
+at = 5.3
+until = 10.6
+text = "Luna explains: concrete is great at being *squeezed*."
+
+[[line]]
+id = "n3"
+at = 10.7
+until = 15.2
+text = "But it's weak when it's *stretched*."
+
+[[line]]
+id = "n4"
+at = 15.5
+until = 19.6
+text = "Under a load, a beam's bottom stretches."
+
+[[line]]
+id = "n5"
+at = 20.5
+until = 25.0
+text = "So Bob lays steel bars near the bottom."
+
+[[line]]
+id = "n6"
+at = 25.5
+until = 31.8
+text = "Concrete is cast around them, and the steel takes the stretch."
+
+[[line]]
+id = "n7"
+at = 32.5
+until = 36.4
+text = "Now the beam holds the load."
+
+[[line]]
+id = "n8"
+at = 36.8
+until = 40.2
+text = "Steel and concrete, a great team."
+
+[[line]]
+id = "n9"
+at = 40.4
+until = 44.6
+text = "Small shapes, *big strength*. That's MICRO BUILD."
+
+[[sfx]]
+at = 2.2
+kind = "thud"
+dur = 0.6
+[[sfx]]
+at = 2.7
+kind = "creak"
+dur = 0.8
+[[sfx]]
+at = 14.0
+kind = "clank"
+dur = 0.4
+[[sfx]]
+at = 14.7
+kind = "clank"
+dur = 0.4
+[[sfx]]
+at = 15.4
+kind = "clank"
+dur = 0.4
+[[sfx]]
+at = 18.0
+kind = "fold"
+dur = 1.5
+[[sfx]]
+at = 25.8
+kind = "thud"
+dur = 0.5
+[[sfx]]
+at = 28.0
+kind = "ding"
+dur = 0.8
+[[sfx]]
+at = 38.3
+kind = "chime"
+dur = 1.2
+[[sfx]]
+at = 41.0
+kind = "chime"
+dur = 2.0
+
+[music]
+bpm = 104
+key = "C"
+style = "playful-light"

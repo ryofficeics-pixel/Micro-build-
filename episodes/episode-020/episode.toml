@@ -1,0 +1,199 @@
+id = "episode-020"
+title = "The Biggest Build Yet"
+slug = "biggest-build"
+status = "test-production"
+learning_objective = "Big builds combine many simple ideas: footings, piers, an arch, a balanced crane, heavy-low stacking and a plumb line."
+claim_check = "Qualitative recap of earlier episodes; no new quantitative claims."
+characters = ["Max", "Luna", "Bob"]
+sky = "day"
+tts_voice = "narrator"
+
+[[scene]]
+id = "s1-hook"
+title = "Hook"
+start_frame = 0
+frames = 150
+location = "Build Yard — city gateway"
+camera = "front medium, push-in"
+characters = ["Max", "Luna", "Bob"]
+action = "Site set out; footings placed."
+props = ["footings", "piers", "arch blocks", "mini crane", "tower blocks", "plumb line", "flag"]
+lighting = "warm daylight"
+sfx = []
+transition = "hard cut"
+
+[[scene]]
+id = "s2-plan"
+title = "Idea"
+start_frame = 150
+frames = 450
+location = "Build Yard — city gateway"
+camera = "medium front"
+characters = ["Luna", "Max", "Bob"]
+action = "Piers and arch built; keystone last."
+props = ["footings", "piers", "arch blocks", "mini crane", "tower blocks", "plumb line", "flag"]
+lighting = "warm daylight"
+sfx = []
+transition = "hard cut"
+
+[[scene]]
+id = "s3-build"
+title = "Build"
+start_frame = 600
+frames = 360
+location = "Build Yard — city gateway"
+camera = "side tracking"
+characters = ["Bob", "Luna", "Max"]
+action = "Crane lowers tower blocks; plumb check."
+props = ["footings", "piers", "arch blocks", "mini crane", "tower blocks", "plumb line", "flag"]
+lighting = "warm daylight"
+sfx = []
+transition = "hard cut"
+
+[[scene]]
+id = "s4-result"
+title = "Result"
+start_frame = 960
+frames = 240
+location = "Build Yard — city gateway"
+camera = "low wide"
+characters = ["Max", "Luna", "Bob"]
+action = "Flag raised; golden reveal."
+props = ["footings", "piers", "arch blocks", "mini crane", "tower blocks", "plumb line", "flag"]
+lighting = "golden hour"
+sfx = []
+transition = "hard cut"
+
+[[scene]]
+id = "s5-end"
+title = "Brand end card"
+start_frame = 1200
+frames = 150
+location = "Build Yard — city gateway"
+camera = "front wide"
+characters = ["Max", "Luna", "Bob"]
+action = "Crew waves; end card."
+props = ["footings", "piers", "arch blocks", "mini crane", "tower blocks", "plumb line", "flag"]
+lighting = "golden hour"
+sfx = []
+transition = "hard cut"
+
+[[line]]
+id = "n1"
+at = 0.4
+until = 4.8
+text = "Our biggest build yet: a mini city gateway!"
+
+[[line]]
+id = "n2"
+at = 5.3
+until = 10.6
+text = "First, wide footings, then two strong piers."
+
+[[line]]
+id = "n3"
+at = 10.7
+until = 15.2
+text = "Next, an arch, locked by its keystone."
+
+[[line]]
+id = "n4"
+at = 15.5
+until = 19.6
+text = "The crane's counterweight keeps it steady."
+
+[[line]]
+id = "n5"
+at = 20.5
+until = 25.0
+text = "Heavy blocks go low, lighter ones high."
+
+[[line]]
+id = "n6"
+at = 25.5
+until = 31.8
+text = "A plumb line checks that the tower stands straight."
+
+[[line]]
+id = "n7"
+at = 32.5
+until = 36.4
+text = "Every lesson, working together."
+
+[[line]]
+id = "n8"
+at = 36.8
+until = 40.2
+text = "Our team did it!"
+
+[[line]]
+id = "n9"
+at = 40.4
+until = 44.6
+text = "Small shapes, *big strength*. That's MICRO BUILD."
+
+[[sfx]]
+at = 1.5
+kind = "thud"
+dur = 0.5
+[[sfx]]
+at = 2.2
+kind = "thud"
+dur = 0.5
+[[sfx]]
+at = 6.5
+kind = "thud"
+dur = 0.5
+[[sfx]]
+at = 7.3
+kind = "thud"
+dur = 0.5
+[[sfx]]
+at = 11.0
+kind = "thud"
+dur = 0.3
+[[sfx]]
+at = 12.0
+kind = "thud"
+dur = 0.3
+[[sfx]]
+at = 13.0
+kind = "thud"
+dur = 0.3
+[[sfx]]
+at = 15.0
+kind = "clank"
+dur = 0.5
+[[sfx]]
+at = 16.0
+kind = "crane"
+dur = 3.0
+[[sfx]]
+at = 22.3
+kind = "thud"
+dur = 0.5
+[[sfx]]
+at = 24.6
+kind = "thud"
+dur = 0.5
+[[sfx]]
+at = 26.9
+kind = "thud"
+dur = 0.5
+[[sfx]]
+at = 32.5
+kind = "ding"
+dur = 0.8
+[[sfx]]
+at = 38.3
+kind = "chime"
+dur = 1.2
+[[sfx]]
+at = 41.0
+kind = "chime"
+dur = 2.0
+
+[music]
+bpm = 104
+key = "C"
+style = "playful-light"
