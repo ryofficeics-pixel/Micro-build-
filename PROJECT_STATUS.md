@@ -16,17 +16,17 @@
 | 004 | Why Ramps Make Heavy Work Easier | episodes/episode-004/final/episode-004_A.mp4 |
 | 005 | Why Pulleys Make Lifting Easy | episodes/episode-005/final/episode-005_A.mp4 |
 | 006 | Why Rollers Beat Sliding | episodes/episode-006/final/episode-006_A.mp4 |
-| 007 | The Arch That Holds | scenes built; render in progress |
-| 008 | Gears Trade Speed for Force | scenes built; queued |
-| 009 | The Crane That Needs a Counterweight | scenes built; queued |
-| 010 | Straight Up with a Plumb Line | scenes built; queued |
-| 011 | Can Wind Light a Lamp? | scenes built; queued |
-| 012 | Why Concrete Needs Steel | scenes built; queued |
-| 013 | Water Always Finds Its Level | scenes built; queued |
-| 014 | Why Posts Need Wide Feet | scenes built; queued |
-| 015 | The Paper-Thin Bridge | scenes built; queued |
-| 016 | How a Wedge Splits a Block | scenes built; queued |
-| 017 | A Screw Is a Twisted Ramp | scenes built; queued |
+| 007 | The Arch That Holds | episodes/episode-007/final/episode-007_A.mp4 (QC PASS) |
+| 008 | Gears Trade Speed for Force | episodes/episode-008/final/episode-008_A.mp4 (QC PASS) |
+| 009 | The Crane That Needs a Counterweight | episodes/episode-009/final/episode-009_A.mp4 (QC PASS) |
+| 010 | Straight Up with a Plumb Line | episodes/episode-010/final/episode-010_A.mp4 (QC PASS) |
+| 011 | Can Wind Light a Lamp? | episodes/episode-011/final/episode-011_A.mp4 (QC PASS) |
+| 012 | Why Concrete Needs Steel | episodes/episode-012/final/episode-012_A.mp4 (QC PASS) |
+| 013 | Water Always Finds Its Level | episodes/episode-013/final/episode-013_A.mp4 (QC PASS) |
+| 014 | Why Posts Need Wide Feet | episodes/episode-014/final/episode-014_A.mp4 (QC PASS) |
+| 015 | The Paper-Thin Bridge | episodes/episode-015/final/episode-015_A.mp4 (QC PASS) |
+| 016 | How a Wedge Splits a Block | episodes/episode-016/final/episode-016_A.mp4 (QC PASS) |
+| 017 | A Screw Is a Twisted Ramp | render paused at 149/1350 frames (resumable) |
 | 018 | Why Roofs Slope | scenes built; queued |
 | 019 | Heavy Goes on the Bottom | scenes built; queued |
 | 020 | The Biggest Build Yet (season finale) | scenes built; queued |
@@ -53,3 +53,7 @@ scripts/mb run episode-002 --mode A
 
 ## Voice
 Narrator MB-VOICE-002 (Qwen3-TTS clone of Candidate D) active; see docs/VOICE_SYSTEM.md. Eps 1-6 re-voiced, assembled, QC PASS. Awaiting operator confirmation of the clone sound.
+
+## Paused (graceful stop, 2026-12-10)
+Episodes 001-016 done (rendered, voiced, assembled, QC PASS). 017-020: scenes built, renders not finished.
+Resume: `for e in 017 018 019 020; do scripts/mb run episode-$e; done` (render is resumable; finished frames are kept).
