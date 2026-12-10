@@ -3,14 +3,22 @@
  "voice_profile": "MB-VOICE-001",
  "profile_version": "1.0",
  "approved": true,
+ "hook": {
+  "text": "Why do ramps make lifting easy?",
+  "raw": "Why do ramps make lifting easy?",
+  "at": 0.15,
+  "dur": 1.906,
+  "end": 2.056,
+  "provider": "qwen3"
+ },
  "lines": [
   {
    "id": "n1",
    "text": "A heavy crate. A high platform. Max can't lift it.",
    "raw": "A heavy crate. A high platform. Max can't lift it.",
    "at": 0.4,
-   "dur": 3.214,
-   "end": 3.614,
+   "dur": 3.228,
+   "end": 3.628,
    "until": 5.0,
    "length_scale": 1.0,
    "provider": "qwen3"
@@ -20,8 +28,8 @@
    "text": "Luna's idea: a ramp, a gentle slope.",
    "raw": "Luna's idea: a *ramp*, a gentle slope.",
    "at": 5.3,
-   "dur": 3.967,
-   "end": 9.267,
+   "dur": 3.98,
+   "end": 9.28,
    "until": 10.6,
    "length_scale": 1.0,
    "provider": "qwen3"
@@ -31,8 +39,8 @@
    "text": "A steep ramp? Still hard to push.",
    "raw": "A steep ramp? Still hard to push.",
    "at": 10.7,
-   "dur": 2.257,
-   "end": 12.957,
+   "dur": 2.28,
+   "end": 12.98,
    "until": 15.2,
    "length_scale": 1.0,
    "provider": "qwen3"
@@ -42,8 +50,8 @@
    "text": "A long, gentle ramp? Much easier.",
    "raw": "A long, gentle ramp? Much *easier*.",
    "at": 15.5,
-   "dur": 2.847,
-   "end": 18.347,
+   "dur": 2.862,
+   "end": 18.362,
    "until": 20.2,
    "length_scale": 1.0,
    "provider": "qwen3"
@@ -53,8 +61,8 @@
    "text": "So Bob pushes the crate up a long ramp.",
    "raw": "So Bob pushes the crate up a long ramp.",
    "at": 20.5,
-   "dur": 2.32,
-   "end": 22.82,
+   "dur": 2.283,
+   "end": 22.783,
    "until": 25.2,
    "length_scale": 1.0,
    "provider": "qwen3"
@@ -64,8 +72,8 @@
    "text": "A longer path means less force: the work is spread over more distance.",
    "raw": "A longer path means less *force*: the work is spread over more distance.",
    "at": 25.5,
-   "dur": 3.797,
-   "end": 29.297,
+   "dur": 3.818,
+   "end": 29.318,
    "until": 32.2,
    "length_scale": 1.0,
    "provider": "qwen3"
@@ -75,8 +83,8 @@
    "text": "Up it goes, nice and steady.",
    "raw": "Up it goes, nice and steady.",
    "at": 32.5,
-   "dur": 2.355,
-   "end": 34.855,
+   "dur": 2.375,
+   "end": 34.875,
    "until": 36.5,
    "length_scale": 1.0,
    "provider": "qwen3"
@@ -86,8 +94,8 @@
    "text": "Longer slope, less effort.",
    "raw": "Longer slope, less *effort*.",
    "at": 36.8,
-   "dur": 1.996,
-   "end": 38.796,
+   "dur": 1.998,
+   "end": 38.798,
    "until": 40.2,
    "length_scale": 1.0,
    "provider": "qwen3"
@@ -97,8 +105,8 @@
    "text": "Small shapes, big strength. That's MICRO BUILD.",
    "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
    "at": 40.4,
-   "dur": 3.344,
-   "end": 43.744,
+   "dur": 3.284,
+   "end": 43.684,
    "until": 44.6,
    "length_scale": 1.0,
    "provider": "qwen3"
