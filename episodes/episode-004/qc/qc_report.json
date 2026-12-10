@@ -3,7 +3,7 @@
  "video": "/home/user/Micro-build-/episodes/episode-004/final/episode-004_A.mp4",
  "complete": true,
  "fail_count": 0,
- "warn_count": 3,
+ "warn_count": 1,
  "results": [
   {
    "name": "video.frames",
@@ -264,7 +264,7 @@
   {
    "name": "audio.music_under_voice.n1",
    "passed": "True",
-   "message": "narration -20.9 dB vs music -19.2 dB (-10 dB sidechain duck); need \u22658 dB margin",
+   "message": "narration -20.9 dB vs music-in-mix -49.2 dB (stem -20 dB gain, -10 dB duck); need \u22658 dB margin",
    "severity": "WARN",
    "value": null,
    "level": "PASS"
@@ -304,7 +304,7 @@
   {
    "name": "audio.music_under_voice.n2",
    "passed": "True",
-   "message": "narration -20.1 dB vs music -19.2 dB (-10 dB sidechain duck); need \u22658 dB margin",
+   "message": "narration -20.1 dB vs music-in-mix -49.2 dB (stem -20 dB gain, -10 dB duck); need \u22658 dB margin",
    "severity": "WARN",
    "value": null,
    "level": "PASS"
@@ -343,11 +343,11 @@
   },
   {
    "name": "audio.music_under_voice.n3",
-   "passed": "False",
-   "message": "narration -24.5 dB vs music -19.0 dB (-10 dB sidechain duck); need \u22658 dB margin",
+   "passed": "True",
+   "message": "narration -24.5 dB vs music-in-mix -49.0 dB (stem -20 dB gain, -10 dB duck); need \u22658 dB margin",
    "severity": "WARN",
    "value": null,
-   "level": "WARN"
+   "level": "PASS"
   },
   {
    "name": "audio.voice_pace.n3",
@@ -384,7 +384,7 @@
   {
    "name": "audio.music_under_voice.n4",
    "passed": "True",
-   "message": "narration -20.3 dB vs music -19.1 dB (-10 dB sidechain duck); need \u22658 dB margin",
+   "message": "narration -20.3 dB vs music-in-mix -49.1 dB (stem -20 dB gain, -10 dB duck); need \u22658 dB margin",
    "severity": "WARN",
    "value": null,
    "level": "PASS"
@@ -424,7 +424,7 @@
   {
    "name": "audio.music_under_voice.n5",
    "passed": "True",
-   "message": "narration -20.0 dB vs music -19.0 dB (-10 dB sidechain duck); need \u22658 dB margin",
+   "message": "narration -20.0 dB vs music-in-mix -49.0 dB (stem -20 dB gain, -10 dB duck); need \u22658 dB margin",
    "severity": "WARN",
    "value": null,
    "level": "PASS"
@@ -464,7 +464,7 @@
   {
    "name": "audio.music_under_voice.n6",
    "passed": "True",
-   "message": "narration -20.0 dB vs music -19.1 dB (-10 dB sidechain duck); need \u22658 dB margin",
+   "message": "narration -20.0 dB vs music-in-mix -49.1 dB (stem -20 dB gain, -10 dB duck); need \u22658 dB margin",
    "severity": "WARN",
    "value": null,
    "level": "PASS"
@@ -503,11 +503,11 @@
   },
   {
    "name": "audio.music_under_voice.n7",
-   "passed": "False",
-   "message": "narration -21.2 dB vs music -19.0 dB (-10 dB sidechain duck); need \u22658 dB margin",
+   "passed": "True",
+   "message": "narration -21.2 dB vs music-in-mix -49.0 dB (stem -20 dB gain, -10 dB duck); need \u22658 dB margin",
    "severity": "WARN",
    "value": null,
-   "level": "WARN"
+   "level": "PASS"
   },
   {
    "name": "audio.voice_pace.n7",
@@ -544,7 +544,7 @@
   {
    "name": "audio.music_under_voice.n8",
    "passed": "True",
-   "message": "narration -20.0 dB vs music -18.7 dB (-10 dB sidechain duck); need \u22658 dB margin",
+   "message": "narration -20.0 dB vs music-in-mix -48.7 dB (stem -20 dB gain, -10 dB duck); need \u22658 dB margin",
    "severity": "WARN",
    "value": null,
    "level": "PASS"
@@ -584,7 +584,7 @@
   {
    "name": "audio.music_under_voice.n9",
    "passed": "True",
-   "message": "narration -20.0 dB vs music -19.5 dB (-10 dB sidechain duck); need \u22658 dB margin",
+   "message": "narration -20.0 dB vs music-in-mix -49.5 dB (stem -20 dB gain, -10 dB duck); need \u22658 dB margin",
    "severity": "WARN",
    "value": null,
    "level": "PASS"

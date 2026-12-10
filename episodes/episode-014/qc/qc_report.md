@@ -1,6 +1,6 @@
 # QC report — episode-014
 
-**Result: PASS — episode may be marked complete**  (0 fail, 4 warn)
+**Result: PASS — episode may be marked complete**  (0 fail, 1 warn)
 
 | level | check | detail |
 |---|---|---|
@@ -38,47 +38,47 @@
 | PASS | `audio.clean_ending` | audio fades out cleanly |
 | PASS | `audio.sync.n1` | speech onset 0.41s vs cue 0.40s (tol 0.15s) |
 | PASS | `audio.fit.n1` | line ends 3.21s, window closes 5.00s |
-| WARN | `audio.music_under_voice.n1` | narration -23.2 dB vs music -19.1 dB (-10 dB sidechain duck); need ≥8 dB margin |
+| PASS | `audio.music_under_voice.n1` | narration -23.2 dB vs music-in-mix -49.1 dB (stem -20 dB gain, -10 dB duck); need ≥8 dB margin |
 | PASS | `audio.voice_pace.n1` | 9 words in 2.81s = 3.20 w/s (expect 1.2-5.0: truncated/empty/garbled narration otherwise) |
 | PASS | `audio.line_silence.n1` | longest silence inside line 0.25s (max 1.2s) |
 | PASS | `audio.sync.n2` | speech onset 5.34s vs cue 5.30s (tol 0.15s) |
 | PASS | `audio.fit.n2` | line ends 8.62s, window closes 10.60s |
-| PASS | `audio.music_under_voice.n2` | narration -20.0 dB vs music -19.3 dB (-10 dB sidechain duck); need ≥8 dB margin |
+| PASS | `audio.music_under_voice.n2` | narration -20.0 dB vs music-in-mix -49.3 dB (stem -20 dB gain, -10 dB duck); need ≥8 dB margin |
 | PASS | `audio.voice_pace.n2` | 10 words in 3.32s = 3.01 w/s (expect 1.2-5.0: truncated/empty/garbled narration otherwise) |
 | PASS | `audio.line_silence.n2` | longest silence inside line 0.10s (max 1.2s) |
 | PASS | `audio.sync.n3` | speech onset 10.71s vs cue 10.70s (tol 0.15s) |
 | PASS | `audio.fit.n3` | line ends 12.21s, window closes 15.20s |
-| PASS | `audio.music_under_voice.n3` | narration -20.0 dB vs music -18.5 dB (-10 dB sidechain duck); need ≥8 dB margin |
+| PASS | `audio.music_under_voice.n3` | narration -20.0 dB vs music-in-mix -48.5 dB (stem -20 dB gain, -10 dB duck); need ≥8 dB margin |
 | PASS | `audio.voice_pace.n3` | 6 words in 1.51s = 3.96 w/s (expect 1.2-5.0: truncated/empty/garbled narration otherwise) |
 | PASS | `audio.line_silence.n3` | longest silence inside line 0.05s (max 1.2s) |
 | PASS | `audio.sync.n4` | speech onset 15.54s vs cue 15.50s (tol 0.15s) |
 | PASS | `audio.fit.n4` | line ends 17.46s, window closes 20.20s |
-| WARN | `audio.music_under_voice.n4` | narration -21.9 dB vs music -18.7 dB (-10 dB sidechain duck); need ≥8 dB margin |
+| PASS | `audio.music_under_voice.n4` | narration -21.9 dB vs music-in-mix -48.7 dB (stem -20 dB gain, -10 dB duck); need ≥8 dB margin |
 | PASS | `audio.voice_pace.n4` | 7 words in 1.96s = 3.57 w/s (expect 1.2-5.0: truncated/empty/garbled narration otherwise) |
 | PASS | `audio.line_silence.n4` | longest silence inside line 0.05s (max 1.2s) |
 | PASS | `audio.sync.n5` | speech onset 20.55s vs cue 20.50s (tol 0.15s) |
 | PASS | `audio.fit.n5` | line ends 23.16s, window closes 25.20s |
-| PASS | `audio.music_under_voice.n5` | narration -20.0 dB vs music -18.7 dB (-10 dB sidechain duck); need ≥8 dB margin |
+| PASS | `audio.music_under_voice.n5` | narration -20.0 dB vs music-in-mix -48.7 dB (stem -20 dB gain, -10 dB duck); need ≥8 dB margin |
 | PASS | `audio.voice_pace.n5` | 9 words in 2.66s = 3.38 w/s (expect 1.2-5.0: truncated/empty/garbled narration otherwise) |
 | PASS | `audio.line_silence.n5` | longest silence inside line 0.00s (max 1.2s) |
 | PASS | `audio.sync.n6` | speech onset 25.51s vs cue 25.50s (tol 0.15s) |
 | PASS | `audio.fit.n6` | line ends 28.45s, window closes 32.20s |
-| PASS | `audio.music_under_voice.n6` | narration -20.0 dB vs music -18.9 dB (-10 dB sidechain duck); need ≥8 dB margin |
+| PASS | `audio.music_under_voice.n6` | narration -20.0 dB vs music-in-mix -48.9 dB (stem -20 dB gain, -10 dB duck); need ≥8 dB margin |
 | PASS | `audio.voice_pace.n6` | 9 words in 2.95s = 3.05 w/s (expect 1.2-5.0: truncated/empty/garbled narration otherwise) |
 | PASS | `audio.line_silence.n6` | longest silence inside line 0.05s (max 1.2s) |
 | PASS | `audio.sync.n7` | speech onset 32.53s vs cue 32.50s (tol 0.15s) |
 | PASS | `audio.fit.n7` | line ends 33.97s, window closes 36.50s |
-| WARN | `audio.music_under_voice.n7` | narration -21.8 dB vs music -19.7 dB (-10 dB sidechain duck); need ≥8 dB margin |
+| PASS | `audio.music_under_voice.n7` | narration -21.8 dB vs music-in-mix -49.7 dB (stem -20 dB gain, -10 dB duck); need ≥8 dB margin |
 | PASS | `audio.voice_pace.n7` | 4 words in 1.47s = 2.72 w/s (expect 1.2-5.0: truncated/empty/garbled narration otherwise) |
 | PASS | `audio.line_silence.n7` | longest silence inside line 0.15s (max 1.2s) |
 | PASS | `audio.sync.n8` | speech onset 36.84s vs cue 36.80s (tol 0.15s) |
 | PASS | `audio.fit.n8` | line ends 38.90s, window closes 40.20s |
-| PASS | `audio.music_under_voice.n8` | narration -20.0 dB vs music -18.8 dB (-10 dB sidechain duck); need ≥8 dB margin |
+| PASS | `audio.music_under_voice.n8` | narration -20.0 dB vs music-in-mix -48.8 dB (stem -20 dB gain, -10 dB duck); need ≥8 dB margin |
 | PASS | `audio.voice_pace.n8` | 4 words in 2.10s = 1.90 w/s (expect 1.2-5.0: truncated/empty/garbled narration otherwise) |
 | PASS | `audio.line_silence.n8` | longest silence inside line 0.20s (max 1.2s) |
 | PASS | `audio.sync.n9` | speech onset 40.41s vs cue 40.40s (tol 0.15s) |
 | PASS | `audio.fit.n9` | line ends 43.68s, window closes 44.60s |
-| PASS | `audio.music_under_voice.n9` | narration -20.0 dB vs music -19.4 dB (-10 dB sidechain duck); need ≥8 dB margin |
+| PASS | `audio.music_under_voice.n9` | narration -20.0 dB vs music-in-mix -49.4 dB (stem -20 dB gain, -10 dB duck); need ≥8 dB margin |
 | PASS | `audio.voice_pace.n9` | 7 words in 3.28s = 2.13 w/s (expect 1.2-5.0: truncated/empty/garbled narration otherwise) |
 | PASS | `audio.line_silence.n9` | longest silence inside line 0.55s (max 1.2s) |
 | WARN | `audio.dead_air` | longest narration gap 4.05s (max 2.5s) |

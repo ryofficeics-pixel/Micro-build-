@@ -190,9 +190,11 @@ def check_audio(path: Path, ep: str) -> list[Result]:
                           f"speech onset {onset:.2f}s vs cue {ln['at']:.2f}s (tol {q['sync_tolerance_s']}s)"))
         out.append(Result(f"audio.fit.{ln['id']}", ln["end"] <= ln["until"] + 1e-6,
                           f"line ends {ln['end']:.2f}s, window closes {ln['until']:.2f}s"))
-        nl, ml = _rms_db(seg), _rms_db(music[a0:a1])
-        out.append(Result(f"audio.music_under_voice.{ln['id']}", nl - (ml - 10.0) >= 8.0,
-                          f"narration {nl:.1f} dB vs music {ml:.1f} dB (-10 dB sidechain duck); need ≥8 dB margin", "WARN"))
+        # music stem is mixed at music_gain_db and ducked by duck_db under speech (assemble.mix_audio): compare levels as mixed
+        nl = _rms_db(seg)
+        ml = _rms_db(music[a0:a1]) + a.get("music_gain_db", 0.0) - a.get("duck_db", 10.0)
+        out.append(Result(f"audio.music_under_voice.{ln['id']}", nl - ml >= 8.0,
+                          f"narration {nl:.1f} dB vs music-in-mix {ml:.1f} dB (stem {a.get('music_gain_db', 0.0):+.0f} dB gain, -{a.get('duck_db', 10.0):.0f} dB duck); need ≥8 dB margin", "WARN"))
         # voice-over integrity: every sentence present, plausible pace, no unexpected silence inside the line
         words = len(re.findall(r"[A-Za-z0-9']+", ln.get("text", "")))
         wps = words / max(ln["dur"], 1e-6)
