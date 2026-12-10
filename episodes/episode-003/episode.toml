@@ -6,7 +6,6 @@ learning_objective = "A wider base keeps the centre of gravity over the support,
 claim_check = "Qualitative: a body tips when its centre of gravity moves beyond the edge of its base."
 characters = ["Max", "Luna", "Bob"]
 sky = "day"
-tts_provider = "piper"
 tts_voice = "narrator"
 
 [[scene]]

@@ -6,7 +6,6 @@ learning_objective = "A pulley changes the direction of a pull, so a person can 
 claim_check = "Qualitative: a fixed pulley redirects force (it does not reduce it); pulling down uses body weight and position."
 characters = ["Max", "Luna", "Bob"]
 sky = "day"
-tts_provider = "piper"
 tts_voice = "narrator"
 
 [[scene]]

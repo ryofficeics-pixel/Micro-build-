@@ -1,20 +1,38 @@
 # PERMANENT narrator voice profile. Changing identity fields requires a version bump + DECISIONS.md entry.
 [profile]
 id = "MB-VOICE-001"
-version = "0.1-provisional"
-approved = false                       # no voice has been human-approved yet (see docs/voice-bible.md)
+version = "1.0"
+approved = true                        # operator approved audition candidate D on 2026-12-10 (docs/NARRATOR_PROFILE.md)
 role = "Main narrator"
 gender = "female"
 ethnicity_target = "Asian woman"
-perceived_age = "mid-30s"
-language = "English (clear international)"
-delivery = "calm, gentle, warm, patient, slightly expressive; caring teacher; never theatrical or childish"
+perceived_age = "30-40"
+language = "English (neutral international, subtle East-Asian warmth)"
+delivery = "cheerful, warm, gentle, calming, patient; caring teacher who enjoys teaching; never theatrical, childish, breathy or ad-like"
 avoid = ["robotic", "cartoonish", "excessive excitement", "strong regional accent", "long pauses"]
 speaking_rate_wps = [2.2, 2.9]         # words per second window used by QC pacing check
 
 [provider]
-active = "piper"                       # piper | elevenlabs | azure
+active = "qwen3"                       # qwen3 (free, local, permanent narrator) | piper (rollback) | elevenlabs | azure
 fallback_policy = "report"             # never silently substitute an unrelated voice: fail & report
+
+# ---- PERMANENT NARRATOR: Qwen3-TTS, free + local (CPU ok). Identity = clone prompt from assets/narrator/reference.wav ----
+[provider.qwen3]
+python = ".venv-tts/bin/python"        # separate venv (torch CPU + qwen-tts); create with scripts/setup_tts.sh
+hf_home = "models/hf"                  # cached weights (gitignored)
+design_model = "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign"     # used only to (re)create the reference clip
+clone_model = "Qwen/Qwen3-TTS-12Hz-1.7B-Base"             # used for all narration
+reference_audio = "assets/narrator/reference.wav"
+reference_text = "assets/narrator/reference.txt"
+design_file = "assets/narrator/design.json"               # voice-design description + seed (audition candidate D)
+language = "English"
+seed = 1234                            # per-line seed = hash(text) + seed -> reproducible
+retries = 3
+sample_rate = 24000
+threads = 4
+supports_speed_control = false         # delivery pace is fixed by the voice; narration is never sped up
+identity_match = "operator-approved audition candidate D (neutral international English, subtle East-Asian warmth, lower pitch, soothing)"
+license_note = "Qwen3-TTS code + weights: Apache-2.0 (free for commercial use). Voice is generated/cloned from a synthetic reference, not from a real person."
 
 # ---- Local provider (free, offline). NOT a match for the target identity (US-English female). ----
 [provider.piper]
@@ -46,3 +64,8 @@ identity_match = "candidate — audition required"
 # ---- Fixed audio chain applied identically to every episode (ffmpeg filter graph) ----
 [processing]
 chain = "highpass=f=80,equalizer=f=250:t=q:w=1.0:g=1.5,equalizer=f=3500:t=q:w=1.2:g=1.5,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120:makeup=2,alimiter=limit=0.9"
+
+
+# ---- Pronunciation dictionary: whole-word, case-insensitive replacements applied to TTS text only (captions keep original) ----
+[pronunciation]
+"MICRO BUILD" = "Micro Build"

@@ -18,6 +18,7 @@ def wav_duration(p: Path) -> float:
 
 class TTSProvider(ABC):
     name = "base"
+    supports_rate = True        # False => provider cannot time-stretch; narration is never sped up (see narrate.fit_line)
 
     @abstractmethod
     def fingerprint(self, length_scale: float) -> str:
@@ -133,7 +134,102 @@ class AzureProvider(_HTTPProvider):
         return wav_duration(out)
 
 
-PROVIDERS = {"piper": PiperProvider, "elevenlabs": ElevenLabsProvider, "azure": AzureProvider}
+class QwenProvider(TTSProvider):
+    """Qwen3-TTS (Apache-2.0, local CPU/GPU, zero API cost). The permanent narrator is a clone prompt built from a stored
+    reference clip that was itself produced by the VoiceDesign model (assets/narrator/). Inference runs in a persistent
+    worker process inside the TTS venv (.venv-tts) so the model loads once per build. Never changes speed (supports_rate=False)."""
+    name = "qwen3"
+    supports_rate = False
+
+    def __init__(self, cfg: dict):
+        self.cfg = cfg
+        self.proc = None
+        self.python = ROOT / cfg["python"]
+        self.ref_audio = ROOT / cfg["reference_audio"]
+        self.ref_text = ROOT / cfg["reference_text"]
+
+    def fingerprint(self, length_scale):
+        ref = hashlib.sha256(self.ref_audio.read_bytes()).hexdigest()[:10] if self.ref_audio.exists() else "noref"
+        return f"qwen3|{self.cfg['clone_model']}|{ref}|{self.cfg['seed']}|{self.cfg.get('language', 'English')}"
+
+    # -- worker lifecycle -------------------------------------------------------------------
+    def _start(self):
+        import subprocess, atexit
+        for f, what in ((self.python, "TTS venv python (run scripts/setup_tts.sh)"), (self.ref_audio, "narrator reference clip"), (self.ref_text, "reference text")):
+            if not f.exists():
+                raise TTSError(f"qwen3: missing {what}: {f}")
+        env = dict(os.environ, HF_HOME=str(ROOT / self.cfg.get("hf_home", "models/hf")), TOKENIZERS_PARALLELISM="false")
+        cfg = {"clone_model": self.cfg["clone_model"], "reference_audio": str(self.ref_audio), "reference_text": str(self.ref_text),
+               "language": self.cfg.get("language", "English"), "threads": self.cfg.get("threads", os.cpu_count() or 4)}
+        self.proc = subprocess.Popen([str(self.python), "-W", "ignore", str(ROOT / "pipeline" / "voice" / "qwen_worker.py"), json.dumps(cfg)],
+                                     stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, text=True, env=env, bufsize=1)
+        atexit.register(self.close)
+        while True:                                   # skip any stray non-JSON stdout (library banners)
+            line = self.proc.stdout.readline()
+            if not line:
+                raise TTSError("qwen3: worker exited during start-up (model missing? run scripts/setup_tts.sh; check RAM >= 8 GB)")
+            if line.startswith("{"):
+                if not json.loads(line).get("ready"):
+                    raise TTSError(f"qwen3: unexpected worker reply: {line[:120]}")
+                return
+
+    def close(self):
+        if self.proc and self.proc.poll() is None:
+            try:
+                self.proc.stdin.write(json.dumps({"cmd": "quit"}) + "\n"); self.proc.stdin.flush(); self.proc.wait(timeout=20)
+            except Exception:
+                self.proc.kill()
+        self.proc = None
+
+    def _request(self, req: dict) -> dict:
+        if self.proc is None or self.proc.poll() is not None:
+            self._start()
+        self.proc.stdin.write(json.dumps(req) + "\n"); self.proc.stdin.flush()
+        while True:
+            line = self.proc.stdout.readline()
+            if not line:
+                self.close()
+                raise TTSError("qwen3: worker died mid-synthesis (out of memory?)")
+            if line.startswith("{"):
+                return json.loads(line)
+
+    # -- synthesis with QC + retry ----------------------------------------------------------------
+    @staticmethod
+    def _seed(text: str, base: int, attempt: int) -> int:
+        return (int(hashlib.sha256(text.encode()).hexdigest()[:8], 16) + base + 7919 * attempt) % (2 ** 31)
+
+    def synth(self, text, out, length_scale=1.0):
+        import numpy as np
+        words = max(1, len(text.split()))
+        out.parent.mkdir(parents=True, exist_ok=True)
+        raw = out.with_suffix(".raw.wav")
+        last = "no attempt"
+        for attempt in range(self.cfg.get("retries", 3)):
+            r = self._request({"cmd": "synth", "text": text, "out": str(raw), "seed": self._seed(text, self.cfg["seed"], attempt)})
+            if not r.get("ok"):
+                last = r.get("error", "worker error"); continue
+            try:
+                with wave.open(str(raw), "rb") as w:
+                    sr = w.getframerate(); x = np.frombuffer(w.readframes(w.getnframes()), dtype="<i2").astype(np.float32) / 32768
+            except Exception as e:
+                last = f"cannot read worker output ({e})"; continue
+            dur = len(x) / sr
+            lo, hi = words / 5.0, words / 1.2 + 1.0          # plausible speech rate band (words/s 1.2..5)
+            if dur < 0.3 or float(np.max(np.abs(x))) < 0.02:
+                last = "empty/silent audio"; continue
+            if not (lo <= dur <= hi):
+                last = f"implausible duration {dur:.2f}s for {words} words"; continue
+            raw.replace(out)
+            return wav_duration(out)
+        raise TTSError(f"qwen3: synthesis failed after retries ({last}) for '{text[:50]}…'")
+
+    @staticmethod
+    def _pcm_to_wav(pcm: bytes, rate: int, out: Path):
+        with wave.open(str(out), "wb") as w:
+            w.setnchannels(1); w.setsampwidth(2); w.setframerate(rate); w.writeframes(pcm)
+
+
+PROVIDERS = {"piper": PiperProvider, "elevenlabs": ElevenLabsProvider, "azure": AzureProvider, "qwen3": QwenProvider}
 
 
 def load_profile() -> dict:

@@ -193,6 +193,22 @@ def check_audio(path: Path, ep: str) -> list[Result]:
         nl, ml = _rms_db(seg), _rms_db(music[a0:a1])
         out.append(Result(f"audio.music_under_voice.{ln['id']}", nl - (ml - 10.0) >= 8.0,
                           f"narration {nl:.1f} dB vs music {ml:.1f} dB (-10 dB sidechain duck); need ≥8 dB margin", "WARN"))
+        # voice-over integrity: every sentence present, plausible pace, no unexpected silence inside the line
+        words = len(re.findall(r"[A-Za-z0-9']+", ln.get("text", "")))
+        wps = words / max(ln["dur"], 1e-6)
+        out.append(Result(f"audio.voice_pace.{ln['id']}", 1.2 <= wps <= 5.0 and ln["dur"] > 0.3,
+                          f"{words} words in {ln['dur']:.2f}s = {wps:.2f} w/s (expect 1.2-5.0: truncated/empty/garbled narration otherwise)"))
+        env = np.abs(seg)
+        win = int(0.05 * nsr)
+        if len(env) > 4 * win:
+            fr = np.array([env[i:i + win].max() for i in range(0, len(env) - win, win)])
+            quiet = fr < 0.01
+            run = best = 0
+            for qv in quiet[1:-1] if len(quiet) > 2 else []:
+                run = run + 1 if qv else 0
+                best = max(best, run)
+            out.append(Result(f"audio.line_silence.{ln['id']}", best * 0.05 <= 1.2,
+                              f"longest silence inside line {best * 0.05:.2f}s (max 1.2s)", "WARN"))
     # dead air: gaps between consecutive lines
     gaps = [(b["at"] - a["end"]) for a, b in zip(tj["lines"], tj["lines"][1:])]
     out.append(Result("audio.dead_air", max(gaps) <= 2.5, f"longest narration gap {max(gaps):.2f}s (max 2.5s)", "WARN"))

@@ -15,6 +15,28 @@ def clean(text: str) -> str:
     return re.sub(r"\*", "", text)
 
 
+def pronounce(text: str, table: dict | None = None) -> str:
+    """Apply the narrator pronunciation dictionary (whole words, case-insensitive) to the text sent to the TTS only."""
+    table = load_profile().get("pronunciation", {}) if table is None else table
+    for k, v in table.items():
+        text = re.sub(rf"(?<!\w){re.escape(k)}(?!\w)", v, text, flags=re.I)
+    return text
+
+
+def finish_line(x: np.ndarray, target_rms=0.07, max_gain_db=6.0, fade_s=0.012) -> np.ndarray:
+    """Per-line polish: gentle level match (so lines sit at one loudness), short fades (no clicks / abrupt cut-offs)."""
+    rms = float(np.sqrt(np.mean(x ** 2))) + 1e-9
+    g = float(np.clip(target_rms / rms, 10 ** (-max_gain_db / 20), 10 ** (max_gain_db / 20)))
+    x = x * g
+    peak = float(np.max(np.abs(x)) or 1.0)
+    if peak > 0.95:
+        x = x * (0.95 / peak)
+    n = min(int(fade_s * SR), len(x) // 4)
+    if n > 0:
+        x = x.copy(); x[:n] *= np.linspace(0, 1, n); x[-n:] *= np.linspace(1, 0, n)
+    return x
+
+
 def read_wav(p: Path) -> np.ndarray:
     with wave.open(str(p), "rb") as w:
         assert w.getsampwidth() == 2 and w.getnchannels() == 1, f"{p}: expected mono 16-bit"
@@ -42,7 +64,15 @@ def trim_silence(x: np.ndarray, thr=0.004, pad=0.03) -> np.ndarray:
 
 
 def fit_line(provider: TTSProvider, text: str, out: Path, window: float, base_scale: float):
-    """Return (duration, length_scale). Speeds up (down to MIN_SCALE_FACTOR*base) only if the line overflows."""
+    """Return (duration, length_scale). Speeds up (down to MIN_SCALE_FACTOR*base) only if the line overflows.
+    Providers without rate control (supports_rate=False, e.g. qwen3) are NEVER sped up: the line must fit its window as spoken."""
+    if not getattr(provider, "supports_rate", True):
+        provider.synth(text, out, 1.0)
+        dur = len(trim_silence(read_wav(out))) / SR
+        if dur > window:
+            raise TTSError(f"line needs {dur:.2f}s but its window is {window:.2f}s (narration is not sped up): shorten the text or "
+                           f"widen [at, until] in episode.toml: '{text[:50]}…'")
+        return dur, 1.0
     scale = base_scale
     for _ in range(4):
         provider.synth(text, out, scale)
@@ -68,21 +98,27 @@ def build(ep: str, provider: TTSProvider | None = None, force=False) -> dict:
     base_scale = prof["provider"].get(provider.name, {}).get("length_scale", 1.0)
     total = np.zeros(int(out_cfg["duration_s"] * SR), dtype=np.float32)
     timing = []
-    for ln in cfg["line"]:
-        text = clean(ln["text"])
-        key = hashlib.sha256((provider.fingerprint(base_scale) + text + f"{ln['at']}-{ln['until']}").encode()).hexdigest()[:12]
+    lines = cfg["line"]
+    pron = load_profile().get("pronunciation", {})
+    for i, ln in enumerate(lines):
+        text = pronounce(clean(ln["text"]), pron)
+        until = ln["until"]
+        if not getattr(provider, "supports_rate", True):    # natural pace: may use the free gap before the next line / end card
+            nxt = lines[i + 1]["at"] if i + 1 < len(lines) else out_cfg["duration_s"] - 0.3
+            until = max(until, min(nxt - 0.3, out_cfg["duration_s"] - 0.3))
+        key = hashlib.sha256((provider.fingerprint(base_scale) + text + f"{ln['at']}-{until}|v2").encode()).hexdigest()[:12]
         wav, meta = vdir / f"{ln['id']}.wav", vdir / f"{ln['id']}.json"
         if not force and wav.exists() and meta.exists() and json.loads(meta.read_text()).get("key") == key:
             m = json.loads(meta.read_text())
         else:
-            dur, scale = fit_line(provider, text, wav, ln["until"] - ln["at"], base_scale)
+            dur, scale = fit_line(provider, text, wav, until - ln["at"], base_scale)
             m = {"key": key, "dur": dur, "length_scale": scale}
             meta.write_text(json.dumps(m))
-        x = trim_silence(read_wav(wav))
+        x = finish_line(trim_silence(read_wav(wav))) if not getattr(provider, "supports_rate", True) else trim_silence(read_wav(wav))
         a = int(ln["at"] * SR)
         total[a:a + len(x)] += x[: len(total) - a]
         timing.append({"id": ln["id"], "text": clean(ln["text"]), "raw": ln["text"], "at": ln["at"],
-                       "dur": round(len(x) / SR, 3), "end": round(ln["at"] + len(x) / SR, 3), "until": ln["until"],
+                       "dur": round(len(x) / SR, 3), "end": round(ln["at"] + len(x) / SR, 3), "until": round(until, 3),
                        "length_scale": round(m["length_scale"], 4), "provider": provider.name})
     peak = float(np.max(np.abs(total)) or 1.0)
     total = total * (0.9 / peak) if peak > 0.9 else total

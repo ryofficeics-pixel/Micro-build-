@@ -6,7 +6,6 @@ learning_objective = "A lever with the pivot near the load lets a small push on 
 claim_check = "Qualitative: force x distance balances on each side of the fulcrum (ideal, frictionless lever)."
 characters = ["Max", "Luna", "Bob"]
 sky = "day"
-tts_provider = "piper"
 tts_voice = "narrator"
 
 [[scene]]

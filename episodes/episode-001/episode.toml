@@ -6,7 +6,6 @@ learning_objective = "A triangle can't change shape without changing a side's le
 claim_check = "Qualitative statement only; trusses carry load mainly as tension/compression in members. Not presented as a universal rule."
 characters = ["Max", "Luna", "Bob"]
 sky = "day"
-tts_provider = "piper"
 tts_voice = "narrator"
 
 # ---- scenes (global frames at 30 fps; must tile 0..1350 exactly) --------------------------------

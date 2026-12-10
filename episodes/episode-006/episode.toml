@@ -6,7 +6,6 @@ learning_objective = "Rolling on rollers has much less friction than sliding, so
 claim_check = "Qualitative: rolling resistance is typically much lower than sliding friction for the same load."
 characters = ["Max", "Luna", "Bob"]
 sky = "day"
-tts_provider = "piper"
 tts_voice = "narrator"
 
 [[scene]]

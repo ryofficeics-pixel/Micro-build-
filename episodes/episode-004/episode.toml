@@ -6,7 +6,6 @@ learning_objective = "A longer, gentler ramp needs less pushing force to raise a
 claim_check = "Qualitative: an ideal frictionless ramp trades force for distance (same height gained)."
 characters = ["Max", "Luna", "Bob"]
 sky = "day"
-tts_provider = "piper"
 tts_voice = "narrator"
 
 [[scene]]
