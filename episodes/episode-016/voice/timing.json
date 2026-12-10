@@ -3,6 +3,14 @@
  "voice_profile": "MB-VOICE-001",
  "profile_version": "1.0",
  "approved": true,
+ "hook": {
+  "text": "How does a wedge split wood?",
+  "raw": "How does a wedge split wood?",
+  "at": 0.15,
+  "dur": 1.604,
+  "end": 1.754,
+  "provider": "qwen3"
+ },
  "lines": [
   {
    "id": "n1",

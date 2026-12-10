@@ -57,3 +57,7 @@ Narrator MB-VOICE-002 (Qwen3-TTS clone of Candidate D) active; see docs/VOICE_SY
 ## Paused (graceful stop, 2026-12-10)
 Episodes 001-016 done (rendered, voiced, assembled, QC PASS). 017-020: scenes built, renders not finished.
 Resume: `for e in 017 018 019 020; do scripts/mb run episode-$e; done` (render is resumable; finished frames are kept).
+
+## Hook intro (2026-12)
+- Episodes 001–016 re-voiced/re-assembled with a 3.0 s hook question: 1440 f / 48.0 s, QC PASS (0 fail) all 16. Body still 1350 f. See DECISIONS D-013.
+- Episodes 017–020 will include their hook when rendered (`episode.toml hook = ...` already set).
