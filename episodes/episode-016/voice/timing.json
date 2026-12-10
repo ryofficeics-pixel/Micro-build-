@@ -1,0 +1,107 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "lines": [
+  {
+   "id": "n1",
+   "text": "A big block needs splitting. Max pushes, nothing happens.",
+   "raw": "A big block needs splitting. Max pushes, nothing happens.",
+   "at": 0.4,
+   "dur": 4.153,
+   "end": 4.553,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "Luna brings a wedge: thin at the tip, thick at the top.",
+   "raw": "Luna brings a *wedge*: thin at the tip, thick at the top.",
+   "at": 5.3,
+   "dur": 3.656,
+   "end": 8.956,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Tap it down, and its sloped sides push outward.",
+   "raw": "Tap it down, and its sloped sides push outward.",
+   "at": 10.7,
+   "dur": 2.928,
+   "end": 13.628,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "A downward push becomes a sideways push.",
+   "raw": "A downward push becomes a sideways push.",
+   "at": 15.5,
+   "dur": 2.639,
+   "end": 18.139,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Bob taps the wedge, little by little.",
+   "raw": "Bob taps the wedge, little by little.",
+   "at": 20.5,
+   "dur": 2.015,
+   "end": 22.515,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "The wedge slides deeper, and the block splits apart.",
+   "raw": "The wedge slides deeper, and the block splits apart.",
+   "at": 25.5,
+   "dur": 2.98,
+   "end": 28.48,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "Axes and doorstops are wedges too.",
+   "raw": "Axes and doorstops are wedges too.",
+   "at": 32.5,
+   "dur": 2.027,
+   "end": 34.527,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Wedges push sideways.",
+   "raw": "Wedges push sideways.",
+   "at": 36.8,
+   "dur": 1.5,
+   "end": 38.3,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}
