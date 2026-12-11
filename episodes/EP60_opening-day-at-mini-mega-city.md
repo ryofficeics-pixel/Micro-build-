@@ -45,7 +45,7 @@ Stands alone: no prior episode needed.
 
 ## D. Continuity lock
 
-- **Location layout:** City gate and avenue.
+- **Location layout:** Mini Mega City avenue: gate with a ribbon at camera-left; a callback bridge with a visible finger joint, a green roof pavilion, a lit lighthouse, a railway viaduct in the background.
 - **Time and weather:** Day to dusk.
 - **Lighting direction:** Golden.
 - **Ground and background:** City.
@@ -65,11 +65,11 @@ Stands alone: no prior episode needed.
 
 | Scene | Time | Purpose | Visual action | Camera | Dialogue/VO | On-screen caption | SFX/Music | End state |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 0–5 s | Hook | A ribbon stretches across the gate of Mini Mega City; Max holds big scissors. | Wide. | **Max:** “Opening day!” | OPENING DAY | Fanfare. | Ribbon ready. |
-| 2 | 5–10 s | Explain | Luna reads her checklist; icons from past builds appear: bridge joint, roof garden, drainage. | Close-up. | **Luna:** “Every part must work together.” | TOGETHER | Chime. | Checklist shown. |
-| 3 | 10–15 s | Build | Bob switches on the city systems one by one: fountains, streetlights, a lift. | Wide. | **Bob:** “Systems on!” | ON | Switch. | Systems on. |
-| 4 | 15–20 s | Check | A small leak appears at a pipe; Bob tightens it and Luna nods. | Medium. | **Luna:** “Fixed.” | FIX | Drip. | Leak fixed. |
-| 5 | 20–25 s | Payoff | The ribbon is cut; the whole city lights up at dusk and the crew cheers. | Wide. | **Max:** “Welcome to Mini Mega City!” | WELCOME | Swell. | City lit. |
+| 1 | 0–5 s | Hook | At the gate of Mini Mega City a ribbon stretches across the avenue; Max, scissors raised, stands in front of it with Luna and Bob beside him; behind them the bridge, roof garden, lighthouse and viaduct are visible. | Wide, slow push-in. | **Max:** “Opening day!” | OPENING DAY | Fanfare. | Ribbon ready. |
+| 2 | 5–10 s | Explain | Luna holds up her checklist tablet; small glowing icons float above it: a bridge joint, a roof garden layer, a drain; she ticks each and then looks to Max. | Close-up. | **Luna:** “Every part must work together.” | TOGETHER | Chime. | Checklist shown. |
+| 3 | 10–15 s | Build | Bob flips switches along a control panel; fountains spring up, streetlights flick on in a line, and a small lift rises; each system is clearly visible in turn. | Wide. | **Bob:** “Systems on!” | ON | Switch clicks. | Systems on. |
+| 4 | 15–20 s | Check | A drip shows at a pipe fitting by the fountain; Bob tightens it with a wrench until it stops; Luna nods approvingly and ticks her list. | Medium. | **Luna:** “Fixed.” | FIX | Drip, tightening. | Leak fixed. |
+| 5 | 20–25 s | Payoff | Max snips the ribbon; the whole city lights up at dusk with warm windows and blue-white streetlights, the lighthouse beam sweeping behind; the crew cheers. | Wide pull-back. | **Max:** “Welcome to Mini Mega City!” | WELCOME | Swell. | City lit. |
 
 ## F. AI video prompts — one per scene
 
@@ -85,11 +85,11 @@ CHARACTER LOCKS (visible characters only: Max):
   Single character in shot; keep canonical proportions.
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
-OPENING FRAME: Gate.
-ACTION (chronological): A ribbon stretches across the gate of Mini Mega City; Max holds big scissors.
-CAMERA: Wide.
+OPENING FRAME: Wide: ribbon across the city gate; Max with giant scissors.
+ACTION (chronological): At the gate of Mini Mega City a ribbon stretches across the avenue; Max, scissors raised, stands in front of it with Luna and Bob beside him; behind them the bridge, roof garden, lighthouse and viaduct are visible.
+CAMERA: Wide, slow push-in.
 LIGHTING: Golden.
-CONTINUITY: First scene: establish the project and site geography exactly as follows: Site: City gate and avenue. Time/weather: Day to dusk. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+CONTINUITY: First scene: establish the project and site geography exactly as follows: Site: Mini Mega City avenue: gate with a ribbon at camera-left; a callback bridge with a visible finger joint, a green roof pavilion, a lit lighthouse, a railway viaduct in the background. Time/weather: Day to dusk. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
 ENDING FRAME: Ribbon ready.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look.
 ```
@@ -105,10 +105,10 @@ CHARACTER LOCKS (visible characters only: Luna):
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
 OPENING FRAME: Plan.
-ACTION (chronological): Luna reads her checklist; icons from past builds appear: bridge joint, roof garden, drainage.
+ACTION (chronological): Luna holds up her checklist tablet; small glowing icons float above it: a bridge joint, a roof garden layer, a drain; she ticks each and then looks to Max.
 CAMERA: Close-up.
 LIGHTING: Golden.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Ribbon ready. Site: City gate and avenue. Time/weather: Day to dusk. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Ribbon ready. Site: Mini Mega City avenue: gate with a ribbon at camera-left; a callback bridge with a visible finger joint, a green roof pavilion, a lit lighthouse, a railway viaduct in the background. Time/weather: Day to dusk. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
 ENDING FRAME: Checklist shown.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look.
 ```
@@ -124,10 +124,10 @@ CHARACTER LOCKS (visible characters only: Bob):
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
 OPENING FRAME: City.
-ACTION (chronological): Bob switches on the city systems one by one: fountains, streetlights, a lift.
+ACTION (chronological): Bob flips switches along a control panel; fountains spring up, streetlights flick on in a line, and a small lift rises; each system is clearly visible in turn.
 CAMERA: Wide.
 LIGHTING: Golden.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Checklist shown. Site: City gate and avenue. Time/weather: Day to dusk. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Checklist shown. Site: Mini Mega City avenue: gate with a ribbon at camera-left; a callback bridge with a visible finger joint, a green roof pavilion, a lit lighthouse, a railway viaduct in the background. Time/weather: Day to dusk. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
 ENDING FRAME: Systems on.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look.
 ```
@@ -144,10 +144,10 @@ CHARACTER LOCKS (visible characters only: Luna, Max):
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
 OPENING FRAME: City.
-ACTION (chronological): A small leak appears at a pipe; Bob tightens it and Luna nods.
+ACTION (chronological): A drip shows at a pipe fitting by the fountain; Bob tightens it with a wrench until it stops; Luna nods approvingly and ticks her list.
 CAMERA: Medium.
 LIGHTING: Golden.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Systems on. Site: City gate and avenue. Time/weather: Day to dusk. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Systems on. Site: Mini Mega City avenue: gate with a ribbon at camera-left; a callback bridge with a visible finger joint, a green roof pavilion, a lit lighthouse, a railway viaduct in the background. Time/weather: Day to dusk. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
 ENDING FRAME: Leak fixed.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look.
 ```
@@ -165,10 +165,10 @@ CHARACTER LOCKS (visible characters only: Max, Luna, Bob):
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
 OPENING FRAME: City.
-ACTION (chronological): The ribbon is cut; the whole city lights up at dusk and the crew cheers.
-CAMERA: Wide.
-LIGHTING: Dusk.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Leak fixed. Site: City gate and avenue. Time/weather: Day to dusk. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+ACTION (chronological): Max snips the ribbon; the whole city lights up at dusk with warm windows and blue-white streetlights, the lighthouse beam sweeping behind; the crew cheers.
+CAMERA: Wide pull-back.
+LIGHTING: Dusk glow.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Leak fixed. Site: Mini Mega City avenue: gate with a ribbon at camera-left; a callback bridge with a visible finger joint, a green roof pavilion, a lit lighthouse, a railway viaduct in the background. Time/weather: Day to dusk. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
 ENDING FRAME: City lit.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look.
 ```
@@ -190,8 +190,8 @@ NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no e
 **Sound effects by timestamp:**
 - 0–5 s: Fanfare.
 - 5–10 s: Chime.
-- 10–15 s: Switch.
-- 15–20 s: Drip.
+- 10–15 s: Switch clicks.
+- 15–20 s: Drip, tightening.
 - 20–25 s: Swell.
 
 **Music:** Grand. Duck music 6–8 dB under dialogue; swell only in the final 3 seconds (payoff).

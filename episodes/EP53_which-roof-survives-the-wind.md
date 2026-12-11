@@ -45,7 +45,7 @@ Stands alone: no prior episode needed.
 
 ## D. Continuity lock
 
-- **Location layout:** Three house models in a row; fan at camera-left.
+- **Location layout:** Wind-test yard: a large charcoal fan on a stand at camera-left blowing left→right; three small house models in a row on a table: flat-roof, gable and hip-roof; one roof has a loose tile on the gable model.
 - **Time and weather:** Day.
 - **Lighting direction:** Soft.
 - **Ground and background:** Yard.
@@ -54,22 +54,22 @@ Stands alone: no prior episode needed.
 - **Equipment used:** Fan, models.
 - **Screen direction / camera geography:** Wind left→right.
 - **Project condition before Scene 1:** Models in a row.
-- **After Scene 1:** Fan spinning, three models facing the wind.
-- **After Scene 2:** Streamlines over three roofs, Luna pointing.
-- **After Scene 3:** Tile fluttering on one roof.
-- **After Scene 4:** Tile strapped down.
-- **After Scene 5:** All roofs holding, crew cheering.
+- **After Scene 1:** Fan spinning, wind across three models, Max grinning.
+- **After Scene 2:** Streamlines visible over all three roofs, Luna pointing at the hip roof.
+- **After Scene 3:** Loose tile flapping on the gable roof, Bob pointing.
+- **After Scene 4:** Tile strapped down, fan stopped.
+- **After Scene 5:** All three roofs holding in the wind, crew cheering.
 - **Final project condition:** Models with straps.
 
 ## E. Scene-by-scene storyboard
 
 | Scene | Time | Purpose | Visual action | Camera | Dialogue/VO | On-screen caption | SFX/Music | End state |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 0–5 s | Hook | Max flips a big switch; a large fan roars to life and wind blows across three small house models in a row. | Medium. | **Max:** “Fan on! Let's see!” | WIND TEST | Fan roar. | Fan spinning, three models facing the wind. |
-| 2 | 5–10 s | Explain | Luna points at the three roof shapes: flat, sloped and hip; light streamlines flow over each. | Medium. | **Luna:** “Shape changes how wind flows.” | SHAPE MATTERS | Whoosh. | Streamlines over three roofs, Luna pointing. |
-| 3 | 10–15 s | Test | On one model a loose tile lifts and flutters in the wind; Bob steps forward and points. | Macro. | **Bob:** “That tile's loose!” | LIFT | Rattle. | Tile fluttering on one roof. |
-| 4 | 15–20 s | Fix | Luna and Bob switch off the fan, tie straps over the loose tile and secure it. | Medium. | **Luna:** “Fix it down well.” | FIX IT DOWN | Strap. | Tile strapped down. |
-| 5 | 20–25 s | Payoff | Fan back on; all three roofs hold. | Wide. | **Max:** “They all hold!” | HOLD | Swell. | All roofs holding, crew cheering. |
+| 1 | 0–5 s | Hook | Max flips the switch; the fan spools up and a steady wind sweeps across the three roofs, ruffling Max's vest. | Medium low shot from behind the fan toward the models, slow push-in. | **Max:** “Fan on! Let's see!” | WIND TEST | Fan spool-up, whooshing wind. | Fan spinning, wind across three models, Max grinning. |
+| 2 | 5–10 s | Explain | Luna points to each roof in turn; faint white streamlines flow over the flat, gable and hip roofs, bending differently around each shape. | Medium shot panning across the three roofs with streamlines. | **Luna:** “Shape changes how wind flows.” | SHAPE MATTERS | Whoosh, soft chimes. | Streamlines visible over all three roofs, Luna pointing at the hip roof. |
+| 3 | 10–15 s | Test | On the gable model a loose roof tile lifts and flutters. | Macro on the fluttering tile, quick cut to Bob pointing. | **Bob:** “That tile's loose!” | LIFT | Rattling tile, wind gust. | Loose tile flapping on the gable roof, Bob pointing. |
+| 4 | 15–20 s | Fix | Luna switches off the fan. | Medium close shot of their hands and the strap (hands kept simple). | **Luna:** “Fix it down well.” | FIX IT DOWN | Fan winding down, strap click. | Tile strapped down, fan stopped. |
+| 5 | 20–25 s | Payoff | Fan back on; all three roofs sit steady in the wind. | Wide pull-back, the three models in the foreground. | **Max:** “They all hold!” | HOLD | Warm swell, wind. | All three roofs holding in the wind, crew cheering. |
 
 ## F. AI video prompts — one per scene
 
@@ -85,12 +85,12 @@ CHARACTER LOCKS (visible characters only: Max):
   Single character in shot; keep canonical proportions.
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
-OPENING FRAME: Max by the fan.
-ACTION (chronological): Max flips a big switch; a large fan roars to life and wind blows across three small house models in a row.
-CAMERA: Medium.
+OPENING FRAME: Medium shot of Max standing beside the big fan with his hand on a large red-free toggle switch; three small house models on the table ahead.
+ACTION (chronological): Max flips the switch; the fan spools up and a steady wind sweeps across the three roofs, ruffling Max's vest. He grins, hands on hips.
+CAMERA: Medium low shot from behind the fan toward the models, slow push-in.
 LIGHTING: Soft.
-CONTINUITY: First scene: establish the project and site geography exactly as follows: Site: Three house models in a row; fan at camera-left. Time/weather: Day. Keep screen direction: Wind left→right. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: Fan spinning, three models facing the wind.
+CONTINUITY: First scene: establish the project and site geography exactly as follows: Site: Wind-test yard: a large charcoal fan on a stand at camera-left blowing left→right; three small house models in a row on a table: flat-roof, gable and hip-roof; one roof has a loose tile on the gable model. Time/weather: Day. Keep screen direction: Wind left→right. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+ENDING FRAME: Fan spinning, wind across three models, Max grinning.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No real damage to people.
 ```
 
@@ -104,12 +104,12 @@ CHARACTER LOCKS (visible characters only: Luna):
   Single character in shot; keep canonical proportions.
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
-OPENING FRAME: Fan spinning, three models facing the wind.
-ACTION (chronological): Luna points at the three roof shapes: flat, sloped and hip; light streamlines flow over each.
-CAMERA: Medium.
+OPENING FRAME: Fan spinning, wind across three models, Max grinning.
+ACTION (chronological): Luna points to each roof in turn; faint white streamlines flow over the flat, gable and hip roofs, bending differently around each shape.
+CAMERA: Medium shot panning across the three roofs with streamlines.
 LIGHTING: Soft.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Fan spinning, three models facing the wind. Site: Three house models in a row; fan at camera-left. Time/weather: Day. Keep screen direction: Wind left→right. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: Streamlines over three roofs, Luna pointing.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Fan spinning, wind across three models, Max grinning. Site: Wind-test yard: a large charcoal fan on a stand at camera-left blowing left→right; three small house models in a row on a table: flat-roof, gable and hip-roof; one roof has a loose tile on the gable model. Time/weather: Day. Keep screen direction: Wind left→right. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+ENDING FRAME: Streamlines visible over all three roofs, Luna pointing at the hip roof.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No real damage to people.
 ```
 
@@ -123,12 +123,12 @@ CHARACTER LOCKS (visible characters only: Bob):
   Single character in shot; keep canonical proportions.
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
-OPENING FRAME: Streamlines over three roofs, Luna pointing.
-ACTION (chronological): On one model a loose tile lifts and flutters in the wind; Bob steps forward and points.
-CAMERA: Macro.
+OPENING FRAME: Streamlines visible over all three roofs, Luna pointing at the hip roof.
+ACTION (chronological): On the gable model a loose roof tile lifts and flutters. Bob notices and points; the tile slides slightly out of place.
+CAMERA: Macro on the fluttering tile, quick cut to Bob pointing.
 LIGHTING: Soft.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Streamlines over three roofs, Luna pointing. Site: Three house models in a row; fan at camera-left. Time/weather: Day. Keep screen direction: Wind left→right. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: Tile fluttering on one roof.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Streamlines visible over all three roofs, Luna pointing at the hip roof. Site: Wind-test yard: a large charcoal fan on a stand at camera-left blowing left→right; three small house models in a row on a table: flat-roof, gable and hip-roof; one roof has a loose tile on the gable model. Time/weather: Day. Keep screen direction: Wind left→right. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+ENDING FRAME: Loose tile flapping on the gable roof, Bob pointing.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No real damage to people.
 ```
 
@@ -143,12 +143,12 @@ CHARACTER LOCKS (visible characters only: Luna, Bob):
   Height relationship (fixed): Max 100%, Luna 97.7%, Bob 95.4% — Max tallest, Bob shortest and stockiest; the differences are subtle.
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
-OPENING FRAME: Tile fluttering on one roof.
-ACTION (chronological): Luna and Bob switch off the fan, tie straps over the loose tile and secure it.
-CAMERA: Medium.
+OPENING FRAME: Loose tile flapping on the gable roof, Bob pointing.
+ACTION (chronological): Luna switches off the fan. Bob and Luna tie a small strap over the loose tile and press it down firmly.
+CAMERA: Medium close shot of their hands and the strap (hands kept simple).
 LIGHTING: Soft.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Tile fluttering on one roof. Site: Three house models in a row; fan at camera-left. Time/weather: Day. Keep screen direction: Wind left→right. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: Tile strapped down.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Loose tile flapping on the gable roof, Bob pointing. Site: Wind-test yard: a large charcoal fan on a stand at camera-left blowing left→right; three small house models in a row on a table: flat-roof, gable and hip-roof; one roof has a loose tile on the gable model. Time/weather: Day. Keep screen direction: Wind left→right. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+ENDING FRAME: Tile strapped down, fan stopped.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No real damage to people.
 ```
 
@@ -164,12 +164,12 @@ CHARACTER LOCKS (visible characters only: Max, Luna, Bob):
   Height relationship (fixed): Max 100%, Luna 97.7%, Bob 95.4% — Max tallest, Bob shortest and stockiest; the differences are subtle.
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
-OPENING FRAME: Tile strapped down.
-ACTION (chronological): Fan back on; all three roofs hold. The crew cheers as the wind blows past.
-CAMERA: Wide.
-LIGHTING: Warm.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Tile strapped down. Site: Three house models in a row; fan at camera-left. Time/weather: Day. Keep screen direction: Wind left→right. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: All roofs holding, crew cheering.
+OPENING FRAME: Tile strapped down, fan stopped.
+ACTION (chronological): Fan back on; all three roofs sit steady in the wind. Max and Bob high-five; Luna nods.
+CAMERA: Wide pull-back, the three models in the foreground.
+LIGHTING: Warm golden light.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Tile strapped down, fan stopped. Site: Wind-test yard: a large charcoal fan on a stand at camera-left blowing left→right; three small house models in a row on a table: flat-roof, gable and hip-roof; one roof has a loose tile on the gable model. Time/weather: Day. Keep screen direction: Wind left→right. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+ENDING FRAME: All three roofs holding in the wind, crew cheering.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No real damage to people.
 ```
 
@@ -188,11 +188,11 @@ NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no e
 **Pronunciation notes:** aerodynamic = AIR-oh-dy-NAM-ik.
 
 **Sound effects by timestamp:**
-- 0–5 s: Fan roar.
-- 5–10 s: Whoosh.
-- 10–15 s: Rattle.
-- 15–20 s: Strap.
-- 20–25 s: Swell.
+- 0–5 s: Fan spool-up, whooshing wind.
+- 5–10 s: Whoosh, soft chimes.
+- 10–15 s: Rattling tile, wind gust.
+- 15–20 s: Fan winding down, strap click.
+- 20–25 s: Warm swell, wind.
 
 **Music:** Breezy. Duck music 6–8 dB under dialogue; swell only in the final 3 seconds (payoff).
 

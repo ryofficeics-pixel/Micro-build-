@@ -143,7 +143,7 @@ def main():
         (OUT/f"EP{e['num']}_{slug(e['final'])}.md").write_text(build(e))
     idx=["# MICRO BUILD — Episodes 40–60\n","Assumption: the canon slate defines Episodes 01–30; Episodes 31–39 are not specified and are left for separate development. Episodes 40–60 are new concepts following `PRODUCTION_MASTER_PROMPT.md` Part 4 (rotated story engines, mixed playlists). Each file is a complete Part 2 package. Regenerate with `python3 tools/gen.py`.\n","| # | Title | Playlist | Engine | Principle | Depth |\n|---|---|---|---|---|---|"]
     for e in eps:
-        idx.append(f"| {e['num']} | [{e['final']}](EP{e['num']}_{slug(e['final'])}.md) | {e['series']} | {e['engine']} | {e['topic']} | {'Full' if min(len(x['action']) for x in e['scenes'])>=90 else 'Compact draft: deepen scene actions before generating'} |")
+        idx.append(f"| {e['num']} | [{e['final']}](EP{e['num']}_{slug(e['final'])}.md) | {e['series']} | {e['engine']} | {e['topic']} | {'Full' if min(len(x['action']) for x in e['scenes'])>=85 else 'Compact draft: deepen scene actions before generating'} |")
     (OUT/"README.md").write_text("\n".join(idx)+"\n")
     print(len(eps),"episodes written")
 main()

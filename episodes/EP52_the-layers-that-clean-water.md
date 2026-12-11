@@ -45,7 +45,7 @@ Stands alone: no prior episode needed.
 
 ## D. Continuity lock
 
-- **Location layout:** Plan table with a clear tube standing on a stand; muddy jar left, clear jar right.
+- **Location layout:** Plan table at Base Camp with a tall clear acrylic tube on a metal stand: bottom layer coarse gravel, middle coarse sand, top fine sand (three clearly distinct colours); muddy jar at camera-left, empty clear jar under the tube spout at camera-right.
 - **Time and weather:** Morning.
 - **Lighting direction:** Soft daylight.
 - **Ground and background:** Base Camp table.
@@ -54,10 +54,10 @@ Stands alone: no prior episode needed.
 - **Equipment used:** Clear tube, gravel, coarse sand, fine sand, jars.
 - **Screen direction / camera geography:** Left→right.
 - **Project condition before Scene 1:** Empty tube.
-- **After Scene 1:** Muddy water entering the top of the tube.
-- **After Scene 2:** Water passing the first layer, Luna pointing.
-- **After Scene 3:** Clearer water collecting in the jar.
-- **After Scene 4:** Luna's hand up, Max pulling back.
+- **After Scene 1:** Muddy water entering the top of the tube, Max watching.
+- **After Scene 2:** Water passing the gravel layer, Luna pointing.
+- **After Scene 3:** Jar half full of clearer water, Bob smiling.
+- **After Scene 4:** Luna's hand raised, Max's cup lowered.
 - **After Scene 5:** Two jars side by side, crew nodding.
 - **Final project condition:** Clear water in the right jar.
 
@@ -65,11 +65,11 @@ Stands alone: no prior episode needed.
 
 | Scene | Time | Purpose | Visual action | Camera | Dialogue/VO | On-screen caption | SFX/Music | End state |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 0–5 s | Hook | Max pours a jug of muddy brown water into the top of a tall clear tube standing on a stand. | Close. | **Max:** “Can we clean this?” | MUDDY | Pour. | Muddy water entering the top of the tube. |
-| 2 | 5–10 s | Explain | Luna points at three visible layers in the tube: gravel, coarse sand, fine sand. | Macro. | **Luna:** “Each layer catches smaller bits.” | LAYERS | Trickle. | Water passing the first layer, Luna pointing. |
-| 3 | 10–15 s | Show | Bob crouches and watches drops falling into a jar; the water turns lighter at each layer; the last drops are clearer. | Macro. | **Bob:** “It's getting clearer!” | CLEARER | Drip. | Clearer water collecting in the jar. |
-| 4 | 15–20 s | Caution | Max reaches for a clean cup to drink; Luna raises a hand and shakes her head; Max pulls his hand back. | Medium. | **Luna:** “Clearer isn't safe to drink.” | NOT SAFE YET | Chime. | Luna's hand up, Max pulling back. |
-| 5 | 20–25 s | Payoff | The crew compares the muddy jar and the clearer jar side by side on the table. | Wide. | **Max:** “Filtering is one step!” | ONE STEP | Swell. | Two jars side by side, crew nodding. |
+| 1 | 0–5 s | Hook | Max tips the jar and pours muddy water into the top of the tube; brown swirls hit the fine sand layer. | Close-up on the pour, then a pull-out to a medium of Max by the tube. | **Max:** “Can we clean this?” | MUDDY | Water pour, plink, light curious music. | Muddy water entering the top of the tube, Max watching. |
+| 2 | 5–10 s | Explain | Luna points at the three layers one by one: fine sand, coarse sand, gravel. | Macro shot sliding down the tube, then a medium on Luna. | **Luna:** “Each layer catches smaller bits.” | LAYERS | Slow trickle, gentle chimes. | Water passing the gravel layer, Luna pointing. |
+| 3 | 10–15 s | Show | Bob crouches by the spout. | Macro of drops falling into the jar, with a quick cut to Bob's face. | **Bob:** “It's getting clearer!” | CLEARER | Drip, drip, hopeful marimba. | Jar half full of clearer water, Bob smiling. |
+| 4 | 15–20 s | Caution | Max lifts a clean cup toward the jar to drink. | Medium two-shot, slight push-in on Luna's hand. | **Luna:** “Clearer isn't safe to drink.” | NOT SAFE YET | Comic stop sting. | Luna's hand raised, Max's cup lowered. |
+| 5 | 20–25 s | Payoff | The crew gathers around the table with the muddy jar and the clearer jar side by side; Luna holds up one finger to say filtering is one step. | Wide pull-back, both jars centred in the foreground. | **Max:** “Filtering is just one step!” | ONE STEP | Warm swell. | Two jars side by side, crew nodding. |
 
 ## F. AI video prompts — one per scene
 
@@ -85,12 +85,12 @@ CHARACTER LOCKS (visible characters only: Max):
   Single character in shot; keep canonical proportions.
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
-OPENING FRAME: Close on the muddy jar.
-ACTION (chronological): Max pours a jug of muddy brown water into the top of a tall clear tube standing on a stand.
-CAMERA: Close.
+OPENING FRAME: Close shot of a jar of muddy brown water held by Max, the clear tube behind him.
+ACTION (chronological): Max tips the jar and pours muddy water into the top of the tube; brown swirls hit the fine sand layer. He watches, hands on hips.
+CAMERA: Close-up on the pour, then a pull-out to a medium of Max by the tube.
 LIGHTING: Soft daylight.
-CONTINUITY: First scene: establish the project and site geography exactly as follows: Site: Plan table with a clear tube standing on a stand; muddy jar left, clear jar right. Time/weather: Morning. Keep screen direction: Left→right. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: Muddy water entering the top of the tube.
+CONTINUITY: First scene: establish the project and site geography exactly as follows: Site: Plan table at Base Camp with a tall clear acrylic tube on a metal stand: bottom layer coarse gravel, middle coarse sand, top fine sand (three clearly distinct colours); muddy jar at camera-left, empty clear jar under the tube spout at camera-right. Time/weather: Morning. Keep screen direction: Left→right. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+ENDING FRAME: Muddy water entering the top of the tube, Max watching.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No one drinking the water.
 ```
 
@@ -104,12 +104,12 @@ CHARACTER LOCKS (visible characters only: Luna):
   Single character in shot; keep canonical proportions.
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
-OPENING FRAME: Muddy water entering the top of the tube.
-ACTION (chronological): Luna points at three visible layers in the tube: gravel, coarse sand, fine sand. Muddy water seeps down through them.
-CAMERA: Macro.
+OPENING FRAME: Muddy water entering the top of the tube, Max watching.
+ACTION (chronological): Luna points at the three layers one by one: fine sand, coarse sand, gravel. A thin blue arrow follows the water down through each layer as it slows and clears slightly.
+CAMERA: Macro shot sliding down the tube, then a medium on Luna.
 LIGHTING: Soft daylight.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Muddy water entering the top of the tube. Site: Plan table with a clear tube standing on a stand; muddy jar left, clear jar right. Time/weather: Morning. Keep screen direction: Left→right. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: Water passing the first layer, Luna pointing.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Muddy water entering the top of the tube, Max watching. Site: Plan table at Base Camp with a tall clear acrylic tube on a metal stand: bottom layer coarse gravel, middle coarse sand, top fine sand (three clearly distinct colours); muddy jar at camera-left, empty clear jar under the tube spout at camera-right. Time/weather: Morning. Keep screen direction: Left→right. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+ENDING FRAME: Water passing the gravel layer, Luna pointing.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No one drinking the water.
 ```
 
@@ -123,12 +123,12 @@ CHARACTER LOCKS (visible characters only: Bob):
   Single character in shot; keep canonical proportions.
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
-OPENING FRAME: Water passing the first layer, Luna pointing.
-ACTION (chronological): Bob crouches and watches drops falling into a jar; the water turns lighter at each layer; the last drops are clearer.
-CAMERA: Macro.
+OPENING FRAME: Water passing the gravel layer, Luna pointing.
+ACTION (chronological): Bob crouches by the spout. The first drops are murky; the following drops are lighter; the last are nearly clear. He leans in with wide eyes.
+CAMERA: Macro of drops falling into the jar, with a quick cut to Bob's face.
 LIGHTING: Soft daylight.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Water passing the first layer, Luna pointing. Site: Plan table with a clear tube standing on a stand; muddy jar left, clear jar right. Time/weather: Morning. Keep screen direction: Left→right. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: Clearer water collecting in the jar.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Water passing the gravel layer, Luna pointing. Site: Plan table at Base Camp with a tall clear acrylic tube on a metal stand: bottom layer coarse gravel, middle coarse sand, top fine sand (three clearly distinct colours); muddy jar at camera-left, empty clear jar under the tube spout at camera-right. Time/weather: Morning. Keep screen direction: Left→right. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+ENDING FRAME: Jar half full of clearer water, Bob smiling.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No one drinking the water.
 ```
 
@@ -143,12 +143,12 @@ CHARACTER LOCKS (visible characters only: Luna, Max):
   Height relationship (fixed): Max 100%, Luna 97.7%, Bob 95.4% — Max tallest, Bob shortest and stockiest; the differences are subtle.
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
-OPENING FRAME: Clearer water collecting in the jar.
-ACTION (chronological): Max reaches for a clean cup to drink; Luna raises a hand and shakes her head; Max pulls his hand back.
-CAMERA: Medium.
+OPENING FRAME: Jar half full of clearer water, Bob smiling.
+ACTION (chronological): Max lifts a clean cup toward the jar to drink. Luna raises a hand to stop him; Max freezes, cup in mid-air, then lowers it with a sheepish smile.
+CAMERA: Medium two-shot, slight push-in on Luna's hand.
 LIGHTING: Soft daylight.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Clearer water collecting in the jar. Site: Plan table with a clear tube standing on a stand; muddy jar left, clear jar right. Time/weather: Morning. Keep screen direction: Left→right. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: Luna's hand up, Max pulling back.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Jar half full of clearer water, Bob smiling. Site: Plan table at Base Camp with a tall clear acrylic tube on a metal stand: bottom layer coarse gravel, middle coarse sand, top fine sand (three clearly distinct colours); muddy jar at camera-left, empty clear jar under the tube spout at camera-right. Time/weather: Morning. Keep screen direction: Left→right. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+ENDING FRAME: Luna's hand raised, Max's cup lowered.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No one drinking the water.
 ```
 
@@ -164,11 +164,11 @@ CHARACTER LOCKS (visible characters only: Max, Luna, Bob):
   Height relationship (fixed): Max 100%, Luna 97.7%, Bob 95.4% — Max tallest, Bob shortest and stockiest; the differences are subtle.
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
-OPENING FRAME: Luna's hand up, Max pulling back.
-ACTION (chronological): The crew compares the muddy jar and the clearer jar side by side on the table.
-CAMERA: Wide.
-LIGHTING: Warm.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Luna's hand up, Max pulling back. Site: Plan table with a clear tube standing on a stand; muddy jar left, clear jar right. Time/weather: Morning. Keep screen direction: Left→right. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+OPENING FRAME: Luna's hand raised, Max's cup lowered.
+ACTION (chronological): The crew gathers around the table with the muddy jar and the clearer jar side by side; Luna holds up one finger to say filtering is one step.
+CAMERA: Wide pull-back, both jars centred in the foreground.
+LIGHTING: Warm late-afternoon light.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Luna's hand raised, Max's cup lowered. Site: Plan table at Base Camp with a tall clear acrylic tube on a metal stand: bottom layer coarse gravel, middle coarse sand, top fine sand (three clearly distinct colours); muddy jar at camera-left, empty clear jar under the tube spout at camera-right. Time/weather: Morning. Keep screen direction: Left→right. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
 ENDING FRAME: Two jars side by side, crew nodding.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No one drinking the water.
 ```
@@ -183,16 +183,16 @@ NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no e
 | 0:05.5 | Luna | Each layer catches smaller bits. |
 | 0:10.5 | Bob | It's getting clearer! |
 | 0:15.5 | Luna | Clearer isn't safe to drink. |
-| 0:20.5 | Max | Filtering is one step! |
+| 0:20.5 | Max | Filtering is just one step! |
 
 **Pronunciation notes:** filtration = fil-TRAY-shun.
 
 **Sound effects by timestamp:**
-- 0–5 s: Pour.
-- 5–10 s: Trickle.
-- 10–15 s: Drip.
-- 15–20 s: Chime.
-- 20–25 s: Swell.
+- 0–5 s: Water pour, plink, light curious music.
+- 5–10 s: Slow trickle, gentle chimes.
+- 10–15 s: Drip, drip, hopeful marimba.
+- 15–20 s: Comic stop sting.
+- 20–25 s: Warm swell.
 
 **Music:** Light trickle melody. Duck music 6–8 dB under dialogue; swell only in the final 3 seconds (payoff).
 

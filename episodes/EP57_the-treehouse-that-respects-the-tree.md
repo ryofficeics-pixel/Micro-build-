@@ -45,7 +45,7 @@ Stands alone: no prior episode needed.
 
 ## D. Continuity lock
 
-- **Location layout:** Tree centre.
+- **Location layout:** Mature oak at centre; a low timber platform on four posts around it with a deliberate gap around the trunk; ladder at camera-left.
 - **Time and weather:** Day.
 - **Lighting direction:** Soft.
 - **Ground and background:** Garden.
@@ -54,7 +54,7 @@ Stands alone: no prior episode needed.
 - **Equipment used:** Timber, posts.
 - **Screen direction / camera geography:** Action reads left→right; camera stays on one side.
 - **Project condition before Scene 1:** Tree.
-- **After Scene 1:** Sketch complete.
+- **After Scene 1:** Sketch held up.
 - **After Scene 2:** Plan shown.
 - **After Scene 3:** Platform complete.
 - **After Scene 4:** Fixings approved.
@@ -65,11 +65,11 @@ Stands alone: no prior episode needed.
 
 | Scene | Time | Purpose | Visual action | Camera | Dialogue/VO | On-screen caption | SFX/Music | End state |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 0–5 s | Hook | Max sketches a treehouse on a notepad beside a large tree. | Medium. | **Max:** “Let's build a treehouse!” | TREEHOUSE | Birds. | Sketch complete. |
-| 2 | 5–10 s | Explain | Luna shows support posts and flexible fixings that let the tree move and grow. | Close-up. | **Luna:** “Leave room for the tree to grow.” | ROOM TO GROW | Chime. | Plan shown. |
-| 3 | 10–15 s | Build | Bob builds a low platform on posts around the tree trunk with a gap around it. | Medium. | **Bob:** “Posts up!” | BUILD | Hammer. | Platform complete. |
-| 4 | 15–20 s | Check | Luna checks the flexible fixings and the gap around the trunk. | Medium. | **Luna:** “Flexible fixings.” | FLEXIBLE | Chime. | Fixings approved. |
-| 5 | 20–25 s | Payoff | The crew sits in the finished low treehouse in golden light. | Wide. | **Max:** “Treehouse ready!” | DONE | Swell. | Treehouse complete. |
+| 1 | 0–5 s | Hook | Max stands beneath a mature oak with a small notepad, sketches quickly, then holds the sketch up beside the trunk and squints, comparing it to the tree. | Medium. | **Max:** “Let's build a treehouse!” | TREEHOUSE | Birdsong. | Sketch held up. |
+| 2 | 5–10 s | Explain | Luna crouches at the foot of the tree and points to a clear gap around the trunk and four posts on her tablet plan; a ghost platform rises around the tree with the gap kept open. | Close-up. | **Luna:** “Leave room for the tree to grow.” | ROOM TO GROW | Chime. | Plan shown. |
+| 3 | 10–15 s | Build | Bob sets four posts in the ground around the oak with a hand auger, then lays timber beams and planks into a low platform, leaving the gap around the trunk open and visible. | Medium. | **Bob:** “Posts up!” | BUILD | Hammering. | Platform complete. |
+| 4 | 15–20 s | Check | Luna checks the gap with her tablet and presses a flexible fixing against the trunk-side beam to show it can slide; she smiles and gives Bob a thumbs-up. | Medium. | **Luna:** “Flexible fixings.” | FLEXIBLE | Chime. | Fixings approved. |
+| 5 | 20–25 s | Payoff | The crew sits on the low platform under the leaves; Max waves, Luna's tablet on her knee, Bob's boots hanging over the edge; a bird lands on a branch above. | Wide pull-back. | **Max:** “Treehouse ready!” | DONE | Warm swell. | Treehouse complete. |
 
 ## F. AI video prompts — one per scene
 
@@ -85,12 +85,12 @@ CHARACTER LOCKS (visible characters only: Max):
   Single character in shot; keep canonical proportions.
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
-OPENING FRAME: Tree.
-ACTION (chronological): Max sketches a treehouse on a notepad beside a large tree.
+OPENING FRAME: Medium low shot: a large oak with a notepad in Max's hand.
+ACTION (chronological): Max stands beneath a mature oak with a small notepad, sketches quickly, then holds the sketch up beside the trunk and squints, comparing it to the tree. A light breeze moves the leaves.
 CAMERA: Medium.
 LIGHTING: Soft.
-CONTINUITY: First scene: establish the project and site geography exactly as follows: Site: Tree centre. Time/weather: Day. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: Sketch complete.
+CONTINUITY: First scene: establish the project and site geography exactly as follows: Site: Mature oak at centre; a low timber platform on four posts around it with a deliberate gap around the trunk; ladder at camera-left. Time/weather: Day. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+ENDING FRAME: Sketch held up.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No one climbing high.
 ```
 
@@ -105,10 +105,10 @@ CHARACTER LOCKS (visible characters only: Luna):
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
 OPENING FRAME: Plan.
-ACTION (chronological): Luna shows support posts and flexible fixings that let the tree move and grow.
+ACTION (chronological): Luna crouches at the foot of the tree and points to a clear gap around the trunk and four posts on her tablet plan; a ghost platform rises around the tree with the gap kept open.
 CAMERA: Close-up.
 LIGHTING: Soft.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Sketch complete. Site: Tree centre. Time/weather: Day. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Sketch held up. Site: Mature oak at centre; a low timber platform on four posts around it with a deliberate gap around the trunk; ladder at camera-left. Time/weather: Day. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
 ENDING FRAME: Plan shown.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No one climbing high.
 ```
@@ -124,10 +124,10 @@ CHARACTER LOCKS (visible characters only: Bob):
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
 OPENING FRAME: Site.
-ACTION (chronological): Bob builds a low platform on posts around the tree trunk with a gap around it.
+ACTION (chronological): Bob sets four posts in the ground around the oak with a hand auger, then lays timber beams and planks into a low platform, leaving the gap around the trunk open and visible.
 CAMERA: Medium.
 LIGHTING: Soft.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Plan shown. Site: Tree centre. Time/weather: Day. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Plan shown. Site: Mature oak at centre; a low timber platform on four posts around it with a deliberate gap around the trunk; ladder at camera-left. Time/weather: Day. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
 ENDING FRAME: Platform complete.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No one climbing high.
 ```
@@ -144,10 +144,10 @@ CHARACTER LOCKS (visible characters only: Luna, Max):
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
 OPENING FRAME: Fix.
-ACTION (chronological): Luna checks the flexible fixings and the gap around the trunk.
+ACTION (chronological): Luna checks the gap with her tablet and presses a flexible fixing against the trunk-side beam to show it can slide; she smiles and gives Bob a thumbs-up.
 CAMERA: Medium.
 LIGHTING: Soft.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Platform complete. Site: Tree centre. Time/weather: Day. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Platform complete. Site: Mature oak at centre; a low timber platform on four posts around it with a deliberate gap around the trunk; ladder at camera-left. Time/weather: Day. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
 ENDING FRAME: Fixings approved.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No one climbing high.
 ```
@@ -165,10 +165,10 @@ CHARACTER LOCKS (visible characters only: Max, Luna, Bob):
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
 OPENING FRAME: Tree.
-ACTION (chronological): The crew sits in the finished low treehouse in golden light.
-CAMERA: Wide.
-LIGHTING: Golden.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Fixings approved. Site: Tree centre. Time/weather: Day. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+ACTION (chronological): The crew sits on the low platform under the leaves; Max waves, Luna's tablet on her knee, Bob's boots hanging over the edge; a bird lands on a branch above.
+CAMERA: Wide pull-back.
+LIGHTING: Warm golden light.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Fixings approved. Site: Mature oak at centre; a low timber platform on four posts around it with a deliberate gap around the trunk; ladder at camera-left. Time/weather: Day. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
 ENDING FRAME: Treehouse complete.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No one climbing high.
 ```
@@ -188,11 +188,11 @@ NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no e
 **Pronunciation notes:** fixings = FIK-sings.
 
 **Sound effects by timestamp:**
-- 0–5 s: Birds.
+- 0–5 s: Birdsong.
 - 5–10 s: Chime.
-- 10–15 s: Hammer.
+- 10–15 s: Hammering.
 - 15–20 s: Chime.
-- 20–25 s: Swell.
+- 20–25 s: Warm swell.
 
 **Music:** Whimsical. Duck music 6–8 dB under dialogue; swell only in the final 3 seconds (payoff).
 

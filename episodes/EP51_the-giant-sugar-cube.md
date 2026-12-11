@@ -45,7 +45,7 @@ Stands alone: no prior episode needed.
 
 ## D. Continuity lock
 
-- **Location layout:** Wooden kitchen table surface with visible grain; giant white ceramic mug at camera-right; a stack of books forming the raised platform at camera-left; sugar cube centre.
+- **Location layout:** Giant kitchen table seen at 1:12 scale: a sugar cube as big as a small house (about 6x Max's height) centre; a giant white ceramic mug (about 8x Max's height) at camera-right; three stacked hardcover books (blank spines) at camera-left forming a raised platform about 5x Max's height; a giant teaspoon lying at the far edge. Scale never changes between shots.
 - **Time and weather:** Morning light through a window.
 - **Lighting direction:** Soft window light from camera-left.
 - **Ground and background:** Warm wood grain, scattered crumbs, a giant spoon at the far edge.
@@ -54,22 +54,22 @@ Stands alone: no prior episode needed.
 - **Equipment used:** Wooden ramp, roller sled, rope.
 - **Screen direction / camera geography:** Cube moves left→right upward.
 - **Project condition before Scene 1:** Cube on the table surface.
-- **After Scene 1:** Crew looking up at the platform, Max pointing.
-- **After Scene 2:** Ghost ramp from table to platform, Luna pointing.
-- **After Scene 3:** Cube stalled on the steep ramp, both panting.
-- **After Scene 4:** Long gentle ramp complete from table to platform.
-- **After Scene 5:** Cube on the platform, crew celebrating, mug ringing.
+- **After Scene 1:** Max pointing at the book platform, Luna and Bob looking up at it, the cube and mug looming behind.
+- **After Scene 2:** Ghost ramp spanning table to platform, Luna pointing at its gentle slope, Max grinning.
+- **After Scene 3:** Cube stalled halfway on the steep ramp, Max and Bob leaning back panting, Luna to the side with her tablet.
+- **After Scene 4:** Long gentle ramp complete from the tabletop to the platform, cube sled at its foot, Bob lowering the hammer.
+- **After Scene 5:** Cube on the book platform, ramp in place, crew celebrating, mug still ringing.
 - **Final project condition:** Cube on the platform.
 
 ## E. Scene-by-scene storyboard
 
 | Scene | Time | Purpose | Visual action | Camera | Dialogue/VO | On-screen caption | SFX/Music | End state |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 0–5 s | Hook: giant world | The crew stands in the shadow of a giant sugar cube beside a giant ceramic mug. | Extreme low wide shot, slow crane up. | **Max:** “We need that cube up there!” | TINY vs GIANT | Soft kitchen ambience. | Crew looking up at the platform, Max pointing. |
-| 2 | 5–10 s | Explain: ramp | Luna draws a long gentle ramp on her tablet; a ghost ramp rises from the table to the book platform. | Medium two-shot. | **Luna:** “A longer ramp means a gentler push.” | LONG RAMP | Chime. | Ghost ramp from table to platform, Luna pointing. |
-| 3 | 10–15 s | Complication: steep ramp | Bob nails together a short steep ramp of planks; Max and Bob push the cube on a roller sled and it stalls halfway, wheels slipping, both straining. | Medium. | **Max:** “It won't move!” | TOO STEEP | Strain. | Cube stalled on the steep ramp, both panting. |
-| 4 | 15–20 s | Build: gentle ramp | Bob rebuilds a much longer, gentler ramp with the excavator and hammer; Luna checks its angle with her tablet. | Wide. | **Bob:** “Longer ramp. Machine ready!” | LONGER, GENTLER | Hammer. | Long gentle ramp complete from table to platform. |
-| 5 | 20–25 s | Payoff | The crew pushes the cube up the long ramp with ease; it slides onto the platform; a giant spoon taps the mug with a soft ding. | Wide pull-back. | **Luna:** “Long ramp, gentle push.” | RAMP WINS | Mug ding, swell. | Cube on the platform, crew celebrating, mug ringing. |
+| 1 | 0–5 s | Hook: giant world | Max tilts his head all the way back to look up at the cube, then points to the stack of books at camera-left. | Extreme low-angle wide shot with a slow crane-up that settles at eye level on Max; all three inside the central 80% of frame. | **Max:** “We need that cube up there!” | TINY vs GIANT | Soft kitchen ambience, low hum, curious marimba. | Max pointing at the book platform, Luna and Bob looking up at it, the cube and mug looming behind. |
+| 2 | 5–10 s | Explain: ramp | Luna steps beside Max and sketches a long, shallow line on her tablet; a glowing ghost ramp unfolds from the tabletop up to the books, three times longer than the platform is tall. | Medium two-shot, slight low angle, with a short insert of the tablet sketch. | **Luna:** “A longer ramp means a gentler push.” | LONG RAMP | Tablet chime, soft whoosh as the ghost ramp appears. | Ghost ramp spanning table to platform, Luna pointing at its gentle slope, Max grinning. |
+| 3 | 10–15 s | Complication: steep ramp | Max and Bob set their shoulders against the cube and push. | Medium low-angle side shot, locked off; ramp slope clearly visible. | **Max:** “It won't move!” | TOO STEEP | Strained grunts, wood creak, rollers scraping. | Cube stalled halfway on the steep ramp, Max and Bob leaning back panting, Luna to the side with her tablet. |
+| 4 | 15–20 s | Build: gentle ramp | Bob uses a small hammer and planks to build a much longer, gentler ramp beside the first; Luna checks its slope with her tablet and nods. | Wide high-angle time-lapse of the build, then a medium on Bob hammering. | **Bob:** “Longer ramp. Machine ready!” | LONGER, GENTLER | Hammering, plank clunks. | Long gentle ramp complete from the tabletop to the platform, cube sled at its foot, Bob lowering the hammer. |
+| 5 | 20–25 s | Payoff | The crew pushes the cube up the long ramp; it glides easily onto the book platform. | Slow wide pull-back showing the cube on the platform, ramp and mug together. | **Luna:** “Long ramp, gentle push.” | RAMP WINS | Rolling thump, mug ding, warm swell. | Cube on the book platform, ramp in place, crew celebrating, mug still ringing. |
 
 ## F. AI video prompts — one per scene
 
@@ -87,12 +87,12 @@ CHARACTER LOCKS (visible characters only: Max, Luna, Bob):
   Height relationship (fixed): Max 100%, Luna 97.7%, Bob 95.4% — Max tallest, Bob shortest and stockiest; the differences are subtle.
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
-OPENING FRAME: Low wide: the three tiny characters at the foot of a giant sugar cube, a giant mug behind.
-ACTION (chronological): The crew stands in the shadow of a giant sugar cube beside a giant ceramic mug. Max points up at a stack of books forming a raised platform and cups his hands to shout.
-CAMERA: Extreme low wide shot, slow crane up.
+OPENING FRAME: Extreme low wide on the wood-grain tabletop: the three tiny characters stand at the foot of the giant sugar cube, the giant mug towering behind them, sunlight from a window at camera-left.
+ACTION (chronological): Max tilts his head all the way back to look up at the cube, then points to the stack of books at camera-left. Luna and Bob follow his gesture with their eyes. Dust motes drift through the window light.
+CAMERA: Extreme low-angle wide shot with a slow crane-up that settles at eye level on Max; all three inside the central 80% of frame.
 LIGHTING: Soft window light from camera-left.
-CONTINUITY: First scene: establish the project and site geography exactly as follows: Site: Wooden kitchen table surface with visible grain; giant white ceramic mug at camera-right; a stack of books forming the raised platform at camera-left; sugar cube centre. Time/weather: Morning light through a window. Keep screen direction: Cube moves left→right upward. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: Crew looking up at the platform, Max pointing.
+CONTINUITY: First scene: establish the project and site geography exactly as follows: Site: Giant kitchen table seen at 1:12 scale: a sugar cube as big as a small house (about 6x Max's height) centre; a giant white ceramic mug (about 8x Max's height) at camera-right; three stacked hardcover books (blank spines) at camera-left forming a raised platform about 5x Max's height; a giant teaspoon lying at the far edge. Scale never changes between shots. Time/weather: Morning light through a window. Keep screen direction: Cube moves left→right upward. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+ENDING FRAME: Max pointing at the book platform, Luna and Bob looking up at it, the cube and mug looming behind.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No giant humans, no real-world brand marks on the mug, no one under the cube, no spilling liquids.
 ```
 
@@ -107,12 +107,12 @@ CHARACTER LOCKS (visible characters only: Luna, Max):
   Height relationship (fixed): Max 100%, Luna 97.7%, Bob 95.4% — Max tallest, Bob shortest and stockiest; the differences are subtle.
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
-OPENING FRAME: Crew looking up at the platform, Max pointing.
-ACTION (chronological): Luna draws a long gentle ramp on her tablet; a ghost ramp rises from the table to the book platform. Max traces it with his finger.
-CAMERA: Medium two-shot.
+OPENING FRAME: Max pointing at the book platform, Luna and Bob looking up at it, the cube and mug looming behind.
+ACTION (chronological): Luna steps beside Max and sketches a long, shallow line on her tablet; a glowing ghost ramp unfolds from the tabletop up to the books, three times longer than the platform is tall. Max traces its length in the air with his finger.
+CAMERA: Medium two-shot, slight low angle, with a short insert of the tablet sketch.
 LIGHTING: Soft window light from camera-left.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Crew looking up at the platform, Max pointing. Site: Wooden kitchen table surface with visible grain; giant white ceramic mug at camera-right; a stack of books forming the raised platform at camera-left; sugar cube centre. Time/weather: Morning light through a window. Keep screen direction: Cube moves left→right upward. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: Ghost ramp from table to platform, Luna pointing.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Max pointing at the book platform, Luna and Bob looking up at it, the cube and mug looming behind. Site: Giant kitchen table seen at 1:12 scale: a sugar cube as big as a small house (about 6x Max's height) centre; a giant white ceramic mug (about 8x Max's height) at camera-right; three stacked hardcover books (blank spines) at camera-left forming a raised platform about 5x Max's height; a giant teaspoon lying at the far edge. Scale never changes between shots. Time/weather: Morning light through a window. Keep screen direction: Cube moves left→right upward. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+ENDING FRAME: Ghost ramp spanning table to platform, Luna pointing at its gentle slope, Max grinning.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No giant humans, no real-world brand marks on the mug, no one under the cube, no spilling liquids.
 ```
 
@@ -127,12 +127,12 @@ CHARACTER LOCKS (visible characters only: Max, Bob):
   Height relationship (fixed): Max 100%, Luna 97.7%, Bob 95.4% — Max tallest, Bob shortest and stockiest; the differences are subtle.
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
-OPENING FRAME: Ghost ramp from table to platform, Luna pointing.
-ACTION (chronological): Bob nails together a short steep ramp of planks; Max and Bob push the cube on a roller sled and it stalls halfway, wheels slipping, both straining.
-CAMERA: Medium.
+OPENING FRAME: Wide: a short, steep plank ramp leans against the book stack; the sugar cube sits on a wooden roller sled at its foot.
+ACTION (chronological): Max and Bob set their shoulders against the cube and push. The sled creeps a short way up the steep ramp, then stalls with its rollers slipping. Both strain, then slide back a step. Luna shakes her head kindly in the background, off to the side.
+CAMERA: Medium low-angle side shot, locked off; ramp slope clearly visible.
 LIGHTING: Soft window light from camera-left.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Ghost ramp from table to platform, Luna pointing. Site: Wooden kitchen table surface with visible grain; giant white ceramic mug at camera-right; a stack of books forming the raised platform at camera-left; sugar cube centre. Time/weather: Morning light through a window. Keep screen direction: Cube moves left→right upward. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: Cube stalled on the steep ramp, both panting.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Ghost ramp spanning table to platform, Luna pointing at its gentle slope, Max grinning. Site: Giant kitchen table seen at 1:12 scale: a sugar cube as big as a small house (about 6x Max's height) centre; a giant white ceramic mug (about 8x Max's height) at camera-right; three stacked hardcover books (blank spines) at camera-left forming a raised platform about 5x Max's height; a giant teaspoon lying at the far edge. Scale never changes between shots. Time/weather: Morning light through a window. Keep screen direction: Cube moves left→right upward. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+ENDING FRAME: Cube stalled halfway on the steep ramp, Max and Bob leaning back panting, Luna to the side with her tablet.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No giant humans, no real-world brand marks on the mug, no one under the cube, no spilling liquids.
 ```
 
@@ -146,12 +146,12 @@ CHARACTER LOCKS (visible characters only: Bob):
   Single character in shot; keep canonical proportions.
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
-OPENING FRAME: Cube stalled on the steep ramp, both panting.
-ACTION (chronological): Bob rebuilds a much longer, gentler ramp with the excavator and hammer; Luna checks its angle with her tablet.
-CAMERA: Wide.
+OPENING FRAME: Cube stalled halfway on the steep ramp, Max and Bob leaning back panting, Luna to the side with her tablet.
+ACTION (chronological): Bob uses a small hammer and planks to build a much longer, gentler ramp beside the first; Luna checks its slope with her tablet and nods. The cube sled is reset at the foot of the new ramp. The steep ramp is dismantled to the side.
+CAMERA: Wide high-angle time-lapse of the build, then a medium on Bob hammering.
 LIGHTING: Soft window light from camera-left.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Cube stalled on the steep ramp, both panting. Site: Wooden kitchen table surface with visible grain; giant white ceramic mug at camera-right; a stack of books forming the raised platform at camera-left; sugar cube centre. Time/weather: Morning light through a window. Keep screen direction: Cube moves left→right upward. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: Long gentle ramp complete from table to platform.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Cube stalled halfway on the steep ramp, Max and Bob leaning back panting, Luna to the side with her tablet. Site: Giant kitchen table seen at 1:12 scale: a sugar cube as big as a small house (about 6x Max's height) centre; a giant white ceramic mug (about 8x Max's height) at camera-right; three stacked hardcover books (blank spines) at camera-left forming a raised platform about 5x Max's height; a giant teaspoon lying at the far edge. Scale never changes between shots. Time/weather: Morning light through a window. Keep screen direction: Cube moves left→right upward. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+ENDING FRAME: Long gentle ramp complete from the tabletop to the platform, cube sled at its foot, Bob lowering the hammer.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No giant humans, no real-world brand marks on the mug, no one under the cube, no spilling liquids.
 ```
 
@@ -167,12 +167,12 @@ CHARACTER LOCKS (visible characters only: Max, Luna, Bob):
   Height relationship (fixed): Max 100%, Luna 97.7%, Bob 95.4% — Max tallest, Bob shortest and stockiest; the differences are subtle.
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
-OPENING FRAME: Long gentle ramp complete from table to platform.
-ACTION (chronological): The crew pushes the cube up the long ramp with ease; it slides onto the platform; a giant spoon taps the mug with a soft ding.
-CAMERA: Wide pull-back.
-LIGHTING: Golden window light.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Long gentle ramp complete from table to platform. Site: Wooden kitchen table surface with visible grain; giant white ceramic mug at camera-right; a stack of books forming the raised platform at camera-left; sugar cube centre. Time/weather: Morning light through a window. Keep screen direction: Cube moves left→right upward. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: Cube on the platform, crew celebrating, mug ringing.
+OPENING FRAME: Long gentle ramp complete from the tabletop to the platform, cube sled at its foot, Bob lowering the hammer.
+ACTION (chronological): The crew pushes the cube up the long ramp; it glides easily onto the book platform. Max and Bob raise their arms; a giant spoon at the table's edge shifts and gently taps the mug, which rings with a soft ding.
+CAMERA: Slow wide pull-back showing the cube on the platform, ramp and mug together.
+LIGHTING: Warm golden window light, long soft shadows.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Long gentle ramp complete from the tabletop to the platform, cube sled at its foot, Bob lowering the hammer. Site: Giant kitchen table seen at 1:12 scale: a sugar cube as big as a small house (about 6x Max's height) centre; a giant white ceramic mug (about 8x Max's height) at camera-right; three stacked hardcover books (blank spines) at camera-left forming a raised platform about 5x Max's height; a giant teaspoon lying at the far edge. Scale never changes between shots. Time/weather: Morning light through a window. Keep screen direction: Cube moves left→right upward. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+ENDING FRAME: Cube on the book platform, ramp in place, crew celebrating, mug still ringing.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No giant humans, no real-world brand marks on the mug, no one under the cube, no spilling liquids.
 ```
 
@@ -191,11 +191,11 @@ NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no e
 **Pronunciation notes:** inclined plane = in-KLINED PLAYN.
 
 **Sound effects by timestamp:**
-- 0–5 s: Soft kitchen ambience.
-- 5–10 s: Chime.
-- 10–15 s: Strain.
-- 15–20 s: Hammer.
-- 20–25 s: Mug ding, swell.
+- 0–5 s: Soft kitchen ambience, low hum, curious marimba.
+- 5–10 s: Tablet chime, soft whoosh as the ghost ramp appears.
+- 10–15 s: Strained grunts, wood creak, rollers scraping.
+- 15–20 s: Hammering, plank clunks.
+- 20–25 s: Rolling thump, mug ding, warm swell.
 
 **Music:** Wonder and whimsy. Duck music 6–8 dB under dialogue; swell only in the final 3 seconds (payoff).
 

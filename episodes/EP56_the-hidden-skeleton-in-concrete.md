@@ -45,7 +45,7 @@ Stands alone: no prior episode needed.
 
 ## D. Continuity lock
 
-- **Location layout:** Two beams on supports.
+- **Location layout:** Test yard: two grey concrete beams of identical size on supports; beam A plain (left), beam B hidden steel bars shown via a cutaway card; loads are identical stone blocks.
 - **Time and weather:** Day.
 - **Lighting direction:** Soft.
 - **Ground and background:** Yard.
@@ -65,11 +65,11 @@ Stands alone: no prior episode needed.
 
 | Scene | Time | Purpose | Visual action | Camera | Dialogue/VO | On-screen caption | SFX/Music | End state |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 0–5 s | Hook | A plain concrete beam on two supports is loaded with a weight; a visible crack forms and widens. | Medium. | **Max:** “It cracked!” | CRACK | Crack. | Cracked plain beam. |
-| 2 | 5–10 s | Explain | Luna shows a cutaway with steel bars inside a second beam near its underside. | Close-up. | **Luna:** “Steel handles the pull.” | STEEL INSIDE | Chime. | Cutaway shown. |
-| 3 | 10–15 s | Test | Bob loads the reinforced beam with the same weight slowly; the beam bends slightly but holds. | Medium. | **Bob:** “Loading slowly.” | LOAD | Whine. | Reinforced beam holding. |
-| 4 | 15–20 s | Compare | Max and Luna compare the two beams side by side. | Medium. | **Luna:** “Same load. Different result.” | COMPARE | Chime. | Two beams compared. |
-| 5 | 20–25 s | Payoff | The crew celebrates beside the two beams in golden light. | Wide. | **Max:** “Hidden skeleton!” | SKELETON | Swell. | Crew celebrating. |
+| 1 | 0–5 s | Hook | Max stands beside a plain grey concrete beam resting on two supports, a stone block on top. | Medium low-angle, locked. | **Max:** “It cracked!” | CRACK | Creak, crack. | Cracked plain beam. |
+| 2 | 5–10 s | Explain | Luna holds up a cutaway card of a second beam: thin dark steel bars run along its length near the underside. | Close-up on the card. | **Luna:** “Steel handles the pull.” | STEEL INSIDE | Chime. | Cutaway shown. |
+| 3 | 10–15 s | Test | Bob gently sets the same two stone blocks on the reinforced beam one after another; it flexes a very small amount and holds with no crack. | Medium. | **Bob:** “Loading slowly.” | LOAD | Block thuds. | Reinforced beam holding. |
+| 4 | 15–20 s | Compare | Max and Luna stand between the cracked plain beam and the sound reinforced beam; Luna lifts one hand over each beam as if weighing them; Max nods and points at the cutaway card. | Wide two-beam shot. | **Luna:** “Same load. Different result.” | COMPARE | Chime. | Two beams compared. |
+| 5 | 20–25 s | Payoff | The crew gathers beside the two beams in golden light; Max raises both arms, Bob bumps his fist with Luna's, and the cutaway card is tucked under Luna's arm. | Wide pull-back. | **Max:** “A hidden skeleton!” | SKELETON | Warm swell. | Crew celebrating. |
 
 ## F. AI video prompts — one per scene
 
@@ -85,11 +85,11 @@ CHARACTER LOCKS (visible characters only: Max):
   Single character in shot; keep canonical proportions.
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
-OPENING FRAME: Plain beam.
-ACTION (chronological): A plain concrete beam on two supports is loaded with a weight; a visible crack forms and widens.
-CAMERA: Medium.
+OPENING FRAME: Medium shot: a plain concrete beam on two supports, a stone block on top.
+ACTION (chronological): Max stands beside a plain grey concrete beam resting on two supports, a stone block on top. Bob sets a second identical block; the beam creaks and a thin crack opens under its middle and widens. Max steps back with raised brows.
+CAMERA: Medium low-angle, locked.
 LIGHTING: Soft.
-CONTINUITY: First scene: establish the project and site geography exactly as follows: Site: Two beams on supports. Time/weather: Day. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+CONTINUITY: First scene: establish the project and site geography exactly as follows: Site: Test yard: two grey concrete beams of identical size on supports; beam A plain (left), beam B hidden steel bars shown via a cutaway card; loads are identical stone blocks. Time/weather: Day. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
 ENDING FRAME: Cracked plain beam.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No one near the rig.
 ```
@@ -105,10 +105,10 @@ CHARACTER LOCKS (visible characters only: Luna):
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
 OPENING FRAME: Cutaway.
-ACTION (chronological): Luna shows a cutaway with steel bars inside a second beam near its underside.
-CAMERA: Close-up.
+ACTION (chronological): Luna holds up a cutaway card of a second beam: thin dark steel bars run along its length near the underside. She traces the bars with a finger and then the underside of the beam, indicating the side that gets pulled.
+CAMERA: Close-up on the card.
 LIGHTING: Soft.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Cracked plain beam. Site: Two beams on supports. Time/weather: Day. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Cracked plain beam. Site: Test yard: two grey concrete beams of identical size on supports; beam A plain (left), beam B hidden steel bars shown via a cutaway card; loads are identical stone blocks. Time/weather: Day. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
 ENDING FRAME: Cutaway shown.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No one near the rig.
 ```
@@ -124,10 +124,10 @@ CHARACTER LOCKS (visible characters only: Bob):
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
 OPENING FRAME: Rig.
-ACTION (chronological): Bob loads the reinforced beam with the same weight slowly; the beam bends slightly but holds.
+ACTION (chronological): Bob gently sets the same two stone blocks on the reinforced beam one after another; it flexes a very small amount and holds with no crack. Max leans in and examines the underside.
 CAMERA: Medium.
 LIGHTING: Soft.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Cutaway shown. Site: Two beams on supports. Time/weather: Day. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Cutaway shown. Site: Test yard: two grey concrete beams of identical size on supports; beam A plain (left), beam B hidden steel bars shown via a cutaway card; loads are identical stone blocks. Time/weather: Day. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
 ENDING FRAME: Reinforced beam holding.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No one near the rig.
 ```
@@ -144,10 +144,10 @@ CHARACTER LOCKS (visible characters only: Luna, Max):
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
 OPENING FRAME: Both beams.
-ACTION (chronological): Max and Luna compare the two beams side by side.
-CAMERA: Medium.
+ACTION (chronological): Max and Luna stand between the cracked plain beam and the sound reinforced beam; Luna lifts one hand over each beam as if weighing them; Max nods and points at the cutaway card.
+CAMERA: Wide two-beam shot.
 LIGHTING: Soft.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Reinforced beam holding. Site: Two beams on supports. Time/weather: Day. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Reinforced beam holding. Site: Test yard: two grey concrete beams of identical size on supports; beam A plain (left), beam B hidden steel bars shown via a cutaway card; loads are identical stone blocks. Time/weather: Day. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
 ENDING FRAME: Two beams compared.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No one near the rig.
 ```
@@ -165,10 +165,10 @@ CHARACTER LOCKS (visible characters only: Max, Luna, Bob):
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
 OPENING FRAME: Yard.
-ACTION (chronological): The crew celebrates beside the two beams in golden light.
-CAMERA: Wide.
-LIGHTING: Golden.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Two beams compared. Site: Two beams on supports. Time/weather: Day. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+ACTION (chronological): The crew gathers beside the two beams in golden light; Max raises both arms, Bob bumps his fist with Luna's, and the cutaway card is tucked under Luna's arm.
+CAMERA: Wide pull-back.
+LIGHTING: Warm golden light.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Two beams compared. Site: Test yard: two grey concrete beams of identical size on supports; beam A plain (left), beam B hidden steel bars shown via a cutaway card; loads are identical stone blocks. Time/weather: Day. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
 ENDING FRAME: Crew celebrating.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No one near the rig.
 ```
@@ -183,16 +183,16 @@ NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no e
 | 0:05.5 | Luna | Steel handles the pull. |
 | 0:10.5 | Bob | Loading slowly. |
 | 0:15.5 | Luna | Same load. Different result. |
-| 0:20.5 | Max | Hidden skeleton! |
+| 0:20.5 | Max | A hidden skeleton! |
 
 **Pronunciation notes:** reinforced = ree-in-FORST.
 
 **Sound effects by timestamp:**
-- 0–5 s: Crack.
+- 0–5 s: Creak, crack.
 - 5–10 s: Chime.
-- 10–15 s: Whine.
+- 10–15 s: Block thuds.
 - 15–20 s: Chime.
-- 20–25 s: Swell.
+- 20–25 s: Warm swell.
 
 **Music:** Playful. Duck music 6–8 dB under dialogue; swell only in the final 3 seconds (payoff).
 

@@ -45,7 +45,7 @@ Stands alone: no prior episode needed.
 
 ## D. Continuity lock
 
-- **Location layout:** Slab centre.
+- **Location layout:** Large concrete slab with one subtle high spot near the centre; a tripod laser level at camera-left; a small ball starts at centre.
 - **Time and weather:** Day.
 - **Lighting direction:** Soft.
 - **Ground and background:** Slab.
@@ -65,11 +65,11 @@ Stands alone: no prior episode needed.
 
 | Scene | Time | Purpose | Visual action | Camera | Dialogue/VO | On-screen caption | SFX/Music | End state |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 0–5 s | Hook | A small ball rolls slowly across a concrete slab and drifts to one side. | Medium. | **Max:** “The ball rolls away!” | CROOKED | Roll. | Ball rolled to one side. |
-| 2 | 5–10 s | Explain | Luna sets up a laser level that casts a level line across the slab. | Close-up. | **Luna:** “A laser gives a level line.” | LEVEL LINE | Beep. | Laser line shown. |
-| 3 | 10–15 s | Fix | Bob grinds the high spot on the slab; dust rises. | Medium. | **Bob:** “Grinding it down.” | GRIND | Grind. | High spot ground. |
-| 4 | 15–20 s | Check | Luna checks the laser line against the slab again. | Medium. | **Luna:** “Level now.” | CHECK | Beep. | Slab checked. |
-| 5 | 20–25 s | Payoff | The ball is set on the slab and stays still; the crew cheers. | Wide. | **Max:** “It stays put!” | LEVEL | Swell. | Ball still. |
+| 1 | 0–5 s | Hook | A small ball sits on a broad concrete slab. | Low tracking. | **Max:** “The ball rolls away!” | CROOKED | Roll. | Ball rolled to one side. |
+| 2 | 5–10 s | Explain | Luna sets a tripod laser level beside the slab; a thin bright level line sweeps across the surface and the gap under the line grows at one patch near the middle. | Medium. | **Luna:** “A laser gives a level line.” | LEVEL LINE | Beep. | Laser line shown. |
+| 3 | 10–15 s | Fix | Bob puts on safety goggles and grinds the raised patch with a hand grinder; dust rises; he pauses to look at the surface and nods. | Medium. | **Bob:** “Grinding it down.” | GRIND | Grinding. | High spot ground. |
+| 4 | 15–20 s | Check | Luna checks the laser line again; the gap under the line is now even across the slab; she gives Max a thumbs-up. | Medium. | **Luna:** “Level now.” | CHECK | Beep. | Slab checked. |
+| 5 | 20–25 s | Payoff | Max sets the ball back on the slab; it stays put. | Wide. | **Max:** “It stays put!” | LEVEL | Warm swell. | Ball still. |
 
 ## F. AI video prompts — one per scene
 
@@ -85,11 +85,11 @@ CHARACTER LOCKS (visible characters only: Max):
   Single character in shot; keep canonical proportions.
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
-OPENING FRAME: Slab.
-ACTION (chronological): A small ball rolls slowly across a concrete slab and drifts to one side.
-CAMERA: Medium.
+OPENING FRAME: Low medium: a small ball on a grey slab.
+ACTION (chronological): A small ball sits on a broad concrete slab. Max nudges it; it rolls slowly across and curves toward one side. Max follows it with his eyes, frowning.
+CAMERA: Low tracking.
 LIGHTING: Soft.
-CONTINUITY: First scene: establish the project and site geography exactly as follows: Site: Slab centre. Time/weather: Day. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+CONTINUITY: First scene: establish the project and site geography exactly as follows: Site: Large concrete slab with one subtle high spot near the centre; a tripod laser level at camera-left; a small ball starts at centre. Time/weather: Day. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
 ENDING FRAME: Ball rolled to one side.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. Laser not pointed at eyes.
 ```
@@ -105,10 +105,10 @@ CHARACTER LOCKS (visible characters only: Luna):
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
 OPENING FRAME: Slab.
-ACTION (chronological): Luna sets up a laser level that casts a level line across the slab.
-CAMERA: Close-up.
+ACTION (chronological): Luna sets a tripod laser level beside the slab; a thin bright level line sweeps across the surface and the gap under the line grows at one patch near the middle.
+CAMERA: Medium.
 LIGHTING: Soft.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Ball rolled to one side. Site: Slab centre. Time/weather: Day. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Ball rolled to one side. Site: Large concrete slab with one subtle high spot near the centre; a tripod laser level at camera-left; a small ball starts at centre. Time/weather: Day. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
 ENDING FRAME: Laser line shown.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. Laser not pointed at eyes.
 ```
@@ -124,10 +124,10 @@ CHARACTER LOCKS (visible characters only: Bob):
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
 OPENING FRAME: Slab.
-ACTION (chronological): Bob grinds the high spot on the slab; dust rises.
+ACTION (chronological): Bob puts on safety goggles and grinds the raised patch with a hand grinder; dust rises; he pauses to look at the surface and nods.
 CAMERA: Medium.
 LIGHTING: Soft.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Laser line shown. Site: Slab centre. Time/weather: Day. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Laser line shown. Site: Large concrete slab with one subtle high spot near the centre; a tripod laser level at camera-left; a small ball starts at centre. Time/weather: Day. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
 ENDING FRAME: High spot ground.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. Laser not pointed at eyes.
 ```
@@ -144,10 +144,10 @@ CHARACTER LOCKS (visible characters only: Luna, Max):
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
 OPENING FRAME: Slab.
-ACTION (chronological): Luna checks the laser line against the slab again.
+ACTION (chronological): Luna checks the laser line again; the gap under the line is now even across the slab; she gives Max a thumbs-up.
 CAMERA: Medium.
 LIGHTING: Soft.
-CONTINUITY: Scene starts from the exact end state of the previous scene: High spot ground. Site: Slab centre. Time/weather: Day. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+CONTINUITY: Scene starts from the exact end state of the previous scene: High spot ground. Site: Large concrete slab with one subtle high spot near the centre; a tripod laser level at camera-left; a small ball starts at centre. Time/weather: Day. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
 ENDING FRAME: Slab checked.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. Laser not pointed at eyes.
 ```
@@ -165,10 +165,10 @@ CHARACTER LOCKS (visible characters only: Max, Luna, Bob):
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
 OPENING FRAME: Slab.
-ACTION (chronological): The ball is set on the slab and stays still; the crew cheers.
+ACTION (chronological): Max sets the ball back on the slab; it stays put. The crew cheers; Bob lifts his goggles.
 CAMERA: Wide.
-LIGHTING: Golden.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Slab checked. Site: Slab centre. Time/weather: Day. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+LIGHTING: Warm golden light.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Slab checked. Site: Large concrete slab with one subtle high spot near the centre; a tripod laser level at camera-left; a small ball starts at centre. Time/weather: Day. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
 ENDING FRAME: Ball still.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. Laser not pointed at eyes.
 ```
@@ -190,9 +190,9 @@ NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no e
 **Sound effects by timestamp:**
 - 0–5 s: Roll.
 - 5–10 s: Beep.
-- 10–15 s: Grind.
+- 10–15 s: Grinding.
 - 15–20 s: Beep.
-- 20–25 s: Swell.
+- 20–25 s: Warm swell.
 
 **Music:** Playful. Duck music 6–8 dB under dialogue; swell only in the final 3 seconds (payoff).
 
