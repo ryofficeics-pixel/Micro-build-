@@ -64,5 +64,4 @@ Resume: `for e in 017 018 019 020; do scripts/mb run episode-$e; done` (render i
 
 ## Episodes 021-060 (kit-based)
 - Generated from `scripts/kit_episodes.py` via `scripts/gen_kit_episodes.py`; scenes use `pipeline/blender/kits.py` (10 parametric A/B kits).
-- Split (2026-12-11): this branch/session renders **021-039**. **040-060** (specs already in `scripts/kit_episodes.py`, episode.toml/scenes.py generated) go to another chat. Resume: `for n in $(seq 40 60); do scripts/mb run episode-0$n; done` (~100 min CPU each; resumable). Use a separate branch to avoid push conflicts.
-
+- Plan (2026-12-11): this session renders 021-039, then continues straight on to 040-060 (queued). Resume any time: `for n in $(seq 21 60); do scripts/mb run episode-0$n; done` (~100 min CPU each; resumable).
