@@ -54,22 +54,22 @@ Stands alone: no prior episode needed.
 - **Equipment used:** Excavator, crane, rails, sleepers, ballast, small toy train.
 - **Screen direction / camera geography:** Left→right.
 - **Project condition before Scene 1:** Prepared track bed.
-- **After Scene 1:** Train waiting at the start of the bed.
-- **After Scene 2:** Layers shown.
-- **After Scene 3:** Track laid.
-- **After Scene 4:** Track straight.
-- **After Scene 5:** Train crossing.
+- **After Scene 1:** Train waiting at the start of the bed, Max pointing across the valley.
+- **After Scene 2:** Cross-section shown, Luna pointing at the ballast.
+- **After Scene 3:** Track laid along the bed, crane boom steady.
+- **After Scene 4:** Rails straight and level, Luna giving an approving nod.
+- **After Scene 5:** Train crossing the viaduct, crew waving.
 - **Final project condition:** Train crossing.
 
 ## E. Scene-by-scene storyboard
 
 | Scene | Time | Purpose | Visual action | Camera | Dialogue/VO | On-screen caption | SFX/Music | End state |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 0–5 s | Hook: waiting train | Max looks at the empty bed and then at the valley beyond. | Wide, slow push-in. | **Max:** “Let's build a railway!” | A RAILWAY | Toy train toot. | Train waiting at the start of the bed. |
-| 2 | 5–10 s | Explain | Luna shows an illustrated cross-section: ballast, sleepers, rails. | Close cutaway. | **Luna:** “Ballast and sleepers spread the load.” | SPREAD THE LOAD | Chime. | Layers shown. |
-| 3 | 10–15 s | Build | Bob lays ballast and sleepers; the crane sets the rails. | Wide. | **Bob:** “Rails going down!” | LAY THE TRACK | Clank. | Track laid. |
-| 4 | 15–20 s | Check | Luna checks alignment with her tablet; Max nods; Bob nudges a rail straight. | Medium. | **Luna:** “Straight and level.” | ALIGN | Level click. | Track straight. |
-| 5 | 20–25 s | Payoff | The train crosses; the crew waves from the platform. | Wide. | **Max:** “All aboard!” | ALL ABOARD | Train, swell. | Train crossing. |
+| 1 | 0–5 s | Hook: waiting train | Max steps beside a toy train waiting at the end of an empty prepared track bed. | Wide, slow push-in. | **Max:** “Let's build a railway!” | A RAILWAY | Toy train toot. | Train waiting at the start of the bed, Max pointing across the valley. |
+| 2 | 5–10 s | Explain | Luna shows an illustrated cross-section: grey ballast stones, wooden sleepers across them, steel rails on top; arrows spread out downward from the rails. | Close cutaway. | **Luna:** “Ballast and sleepers spread the load.” | SPREAD THE LOAD | Chime. | Cross-section shown, Luna pointing at the ballast. |
+| 3 | 10–15 s | Build | Bob's excavator spreads ballast; sleepers are set in a row; a crane lowers steel rails onto them. | Wide. | **Bob:** “Rails going down!” | LAY THE TRACK | Clank. | Track laid along the bed, crane boom steady. |
+| 4 | 15–20 s | Check | Luna sights down the rails with her tablet while Bob nudges one rail straight with his wrench; Max nods. | Medium. | **Luna:** “Straight and level.” | ALIGN | Level click. | Rails straight and level, Luna giving an approving nod. |
+| 5 | 20–25 s | Payoff | The toy train rolls across the valley viaduct in golden light; the crew waves from the station platform. | Wide. | **Max:** “All aboard!” | ALL ABOARD | Train, swell. | Train crossing the viaduct, crew waving. |
 
 ## F. AI video prompts — one per scene
 
@@ -86,11 +86,11 @@ CHARACTER LOCKS (visible characters only: Max):
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
 OPENING FRAME: Wide of a small toy train at the start of an empty track bed.
-ACTION (chronological): Max looks at the empty bed and then at the valley beyond.
+ACTION (chronological): Max steps beside a toy train waiting at the end of an empty prepared track bed. He looks across the valley at the planned viaduct line.
 CAMERA: Wide, slow push-in.
 LIGHTING: Sun from camera-left.
 CONTINUITY: First scene: establish the project and site geography exactly as follows: Site: Valley with a short viaduct; track runs left→right; station platform at the right. Time/weather: Day to golden hour. Keep screen direction: Left→right. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: Train waiting at the start of the bed.
+ENDING FRAME: Train waiting at the start of the bed, Max pointing across the valley.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No one on the track when the train moves.
 ```
 
@@ -104,12 +104,12 @@ CHARACTER LOCKS (visible characters only: Luna):
   Single character in shot; keep canonical proportions.
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
-OPENING FRAME: Train waiting at the start of the bed.
-ACTION (chronological): Luna shows an illustrated cross-section: ballast, sleepers, rails.
+OPENING FRAME: Train waiting at the start of the bed, Max pointing across the valley.
+ACTION (chronological): Luna shows an illustrated cross-section: grey ballast stones, wooden sleepers across them, steel rails on top; arrows spread out downward from the rails.
 CAMERA: Close cutaway.
 LIGHTING: Sun from camera-left.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Train waiting at the start of the bed. Site: Valley with a short viaduct; track runs left→right; station platform at the right. Time/weather: Day to golden hour. Keep screen direction: Left→right. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: Layers shown.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Train waiting at the start of the bed, Max pointing across the valley. Site: Valley with a short viaduct; track runs left→right; station platform at the right. Time/weather: Day to golden hour. Keep screen direction: Left→right. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+ENDING FRAME: Cross-section shown, Luna pointing at the ballast.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No one on the track when the train moves.
 ```
 
@@ -123,12 +123,12 @@ CHARACTER LOCKS (visible characters only: Bob):
   Single character in shot; keep canonical proportions.
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
-OPENING FRAME: Layers shown.
-ACTION (chronological): Bob lays ballast and sleepers; the crane sets the rails.
+OPENING FRAME: Cross-section shown, Luna pointing at the ballast.
+ACTION (chronological): Bob's excavator spreads ballast; sleepers are set in a row; a crane lowers steel rails onto them. Nobody stands under the rail load.
 CAMERA: Wide.
 LIGHTING: Sun from camera-left.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Layers shown. Site: Valley with a short viaduct; track runs left→right; station platform at the right. Time/weather: Day to golden hour. Keep screen direction: Left→right. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: Track laid.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Cross-section shown, Luna pointing at the ballast. Site: Valley with a short viaduct; track runs left→right; station platform at the right. Time/weather: Day to golden hour. Keep screen direction: Left→right. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+ENDING FRAME: Track laid along the bed, crane boom steady.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No one on the track when the train moves.
 ```
 
@@ -143,12 +143,12 @@ CHARACTER LOCKS (visible characters only: Luna, Max):
   Height relationship (fixed): Max 100%, Luna 97.7%, Bob 95.4% — Max tallest, Bob shortest and stockiest; the differences are subtle.
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
-OPENING FRAME: Track laid.
-ACTION (chronological): Luna checks alignment with her tablet; Max nods; Bob nudges a rail straight.
+OPENING FRAME: Track laid along the bed, crane boom steady.
+ACTION (chronological): Luna sights down the rails with her tablet while Bob nudges one rail straight with his wrench; Max nods.
 CAMERA: Medium.
 LIGHTING: Sun from camera-left.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Track laid. Site: Valley with a short viaduct; track runs left→right; station platform at the right. Time/weather: Day to golden hour. Keep screen direction: Left→right. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: Track straight.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Track laid along the bed, crane boom steady. Site: Valley with a short viaduct; track runs left→right; station platform at the right. Time/weather: Day to golden hour. Keep screen direction: Left→right. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+ENDING FRAME: Rails straight and level, Luna giving an approving nod.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No one on the track when the train moves.
 ```
 
@@ -164,12 +164,12 @@ CHARACTER LOCKS (visible characters only: Max, Luna, Bob):
   Height relationship (fixed): Max 100%, Luna 97.7%, Bob 95.4% — Max tallest, Bob shortest and stockiest; the differences are subtle.
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
-OPENING FRAME: Track straight.
-ACTION (chronological): The train crosses; the crew waves from the platform.
+OPENING FRAME: Rails straight and level, Luna giving an approving nod.
+ACTION (chronological): The toy train rolls across the valley viaduct in golden light; the crew waves from the station platform.
 CAMERA: Wide.
 LIGHTING: Golden hour.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Track straight. Site: Valley with a short viaduct; track runs left→right; station platform at the right. Time/weather: Day to golden hour. Keep screen direction: Left→right. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: Train crossing.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Rails straight and level, Luna giving an approving nod. Site: Valley with a short viaduct; track runs left→right; station platform at the right. Time/weather: Day to golden hour. Keep screen direction: Left→right. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+ENDING FRAME: Train crossing the viaduct, crew waving.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No one on the track when the train moves.
 ```
 

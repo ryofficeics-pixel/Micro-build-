@@ -55,21 +55,21 @@ Stands alone: no prior episode needed.
 - **Screen direction / camera geography:** Left→right.
 - **Project condition before Scene 1:** Shed tilted with two raised corners.
 - **After Scene 1:** Door jammed, shed tilted.
-- **After Scene 2:** Cross-section shown, Luna pointing.
-- **After Scene 3:** Four deeper holes ready.
-- **After Scene 4:** Stake visible, holes below it.
-- **After Scene 5:** Shed level, door open.
+- **After Scene 2:** Cross-section shown, Luna pointing at the lifted footing.
+- **After Scene 3:** Four deeper holes beside the propped shed, excavator arm raised.
+- **After Scene 4:** Stake visible, holes below the marked line, Luna and Max satisfied.
+- **After Scene 5:** Shed level on deep footings, door open, crew cheering.
 - **Final project condition:** Shed on new deep footings, level.
 
 ## E. Scene-by-scene storyboard
 
 | Scene | Time | Purpose | Visual action | Camera | Dialogue/VO | On-screen caption | SFX/Music | End state |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 0–5 s | Hook: tilted shed | Max pulls at the shed door; it won't open; frost dust falls off. | Medium, slow push-in. | **Max:** “The door's stuck. Why?” | TILTED | Frost crunch. | Door jammed, shed tilted. |
-| 2 | 5–10 s | Explain | Luna shows an illustrated cross-section: wet soil freezes and swells and pushes a shallow footing up. | Close-up on the cross-section with a quick push-in. | **Luna:** “Freezing soil swells and pushes up.” | FROST PUSHES | Crackle, creak. | Cross-section shown, Luna pointing. |
-| 3 | 10–15 s | Dig | Bob's excavator digs deeper footing holes at the four corners. | Medium tracking. | **Bob:** “Deeper footings. Machine ready!” | DIG DEEPER | Excavator dig. | Four deeper holes ready. |
-| 4 | 15–20 s | Frost line | Luna drives a marker stake at the level the frost reaches; the new holes are below it. | Medium two-shot. | **Luna:** “Go below the frost depth.” | BELOW THE FROST | Chime. | Stake visible, holes below it. |
-| 5 | 20–25 s | Payoff | Concrete poured; the shed set level; Max opens the door; the crew cheers. | Wide pull-back. | **Max:** “Level and cozy!” | LEVEL AGAIN | Swell. | Shed level, door open. |
+| 1 | 0–5 s | Hook: tilted shed | Max tugs at the shed door; it won't open and frost dust falls from the frame. | Medium, slow push-in. | **Max:** “The door's stuck. Why?” | TILTED | Frost crunch. | Door jammed, shed tilted. |
+| 2 | 5–10 s | Explain | Luna sets her tablet down on a stool; an illustrated cross-section appears: wet soil freezes and swells and lifts a shallow footing at one corner. | Close-up on the cross-section with a quick push-in. | **Luna:** “Freezing soil swells and pushes up.” | FROST PUSHES | Crackle, creak. | Cross-section shown, Luna pointing at the lifted footing. |
+| 3 | 10–15 s | Dig | Bob's excavator digs a deeper footing hole at each shed corner while the shed is propped on jack beams, nobody beneath it. | Medium tracking. | **Bob:** “Deeper footings. Machine ready!” | DIG DEEPER | Excavator dig. | Four deeper holes beside the propped shed, excavator arm raised. |
+| 4 | 15–20 s | Frost line | Luna drives a marker stake at the frost depth line; the new holes reach below it. | Medium two-shot. | **Luna:** “Go below the frost depth.” | BELOW THE FROST | Chime. | Stake visible, holes below the marked line, Luna and Max satisfied. |
+| 5 | 20–25 s | Payoff | Concrete fills the footings; the shed is lowered level; Max opens the door easily and the crew cheers in warm morning sun. | Wide pull-back. | **Max:** “Level and cozy!” | LEVEL AGAIN | Swell. | Shed level on deep footings, door open, crew cheering. |
 
 ## F. AI video prompts — one per scene
 
@@ -86,7 +86,7 @@ CHARACTER LOCKS (visible characters only: Max):
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
 OPENING FRAME: Wide of a frosty shed leaning slightly to the left.
-ACTION (chronological): Max pulls at the shed door; it won't open; frost dust falls off.
+ACTION (chronological): Max tugs at the shed door; it won't open and frost dust falls from the frame. He steps back and looks at the shed's crooked corner.
 CAMERA: Medium, slow push-in.
 LIGHTING: Cool low sun from camera-left.
 CONTINUITY: First scene: establish the project and site geography exactly as follows: Site: Timber shed centre; low garden fence behind; excavator at camera-right; concrete mixer at camera-left. Time/weather: Frosty dawn warming to mid-morning. Keep screen direction: Left→right. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
@@ -105,11 +105,11 @@ CHARACTER LOCKS (visible characters only: Luna):
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
 OPENING FRAME: Door jammed, shed tilted.
-ACTION (chronological): Luna shows an illustrated cross-section: wet soil freezes and swells and pushes a shallow footing up.
+ACTION (chronological): Luna sets her tablet down on a stool; an illustrated cross-section appears: wet soil freezes and swells and lifts a shallow footing at one corner. She points at the swelling layer.
 CAMERA: Close-up on the cross-section with a quick push-in.
 LIGHTING: Cool low sun from camera-left.
 CONTINUITY: Scene starts from the exact end state of the previous scene: Door jammed, shed tilted. Site: Timber shed centre; low garden fence behind; excavator at camera-right; concrete mixer at camera-left. Time/weather: Frosty dawn warming to mid-morning. Keep screen direction: Left→right. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: Cross-section shown, Luna pointing.
+ENDING FRAME: Cross-section shown, Luna pointing at the lifted footing.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No one under the lifted shed.
 ```
 
@@ -123,12 +123,12 @@ CHARACTER LOCKS (visible characters only: Bob):
   Single character in shot; keep canonical proportions.
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
-OPENING FRAME: Cross-section shown, Luna pointing.
-ACTION (chronological): Bob's excavator digs deeper footing holes at the four corners.
+OPENING FRAME: Cross-section shown, Luna pointing at the lifted footing.
+ACTION (chronological): Bob's excavator digs a deeper footing hole at each shed corner while the shed is propped on jack beams, nobody beneath it.
 CAMERA: Medium tracking.
 LIGHTING: Cool low sun from camera-left.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Cross-section shown, Luna pointing. Site: Timber shed centre; low garden fence behind; excavator at camera-right; concrete mixer at camera-left. Time/weather: Frosty dawn warming to mid-morning. Keep screen direction: Left→right. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: Four deeper holes ready.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Cross-section shown, Luna pointing at the lifted footing. Site: Timber shed centre; low garden fence behind; excavator at camera-right; concrete mixer at camera-left. Time/weather: Frosty dawn warming to mid-morning. Keep screen direction: Left→right. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+ENDING FRAME: Four deeper holes beside the propped shed, excavator arm raised.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No one under the lifted shed.
 ```
 
@@ -143,12 +143,12 @@ CHARACTER LOCKS (visible characters only: Luna, Max):
   Height relationship (fixed): Max 100%, Luna 97.7%, Bob 95.4% — Max tallest, Bob shortest and stockiest; the differences are subtle.
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
-OPENING FRAME: Four deeper holes ready.
-ACTION (chronological): Luna drives a marker stake at the level the frost reaches; the new holes are below it.
+OPENING FRAME: Four deeper holes beside the propped shed, excavator arm raised.
+ACTION (chronological): Luna drives a marker stake at the frost depth line; the new holes reach below it. Max nods.
 CAMERA: Medium two-shot.
 LIGHTING: Cool low sun from camera-left.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Four deeper holes ready. Site: Timber shed centre; low garden fence behind; excavator at camera-right; concrete mixer at camera-left. Time/weather: Frosty dawn warming to mid-morning. Keep screen direction: Left→right. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: Stake visible, holes below it.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Four deeper holes beside the propped shed, excavator arm raised. Site: Timber shed centre; low garden fence behind; excavator at camera-right; concrete mixer at camera-left. Time/weather: Frosty dawn warming to mid-morning. Keep screen direction: Left→right. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+ENDING FRAME: Stake visible, holes below the marked line, Luna and Max satisfied.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No one under the lifted shed.
 ```
 
@@ -164,12 +164,12 @@ CHARACTER LOCKS (visible characters only: Max, Luna, Bob):
   Height relationship (fixed): Max 100%, Luna 97.7%, Bob 95.4% — Max tallest, Bob shortest and stockiest; the differences are subtle.
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
-OPENING FRAME: Stake visible, holes below it.
-ACTION (chronological): Concrete poured; the shed set level; Max opens the door; the crew cheers.
+OPENING FRAME: Stake visible, holes below the marked line, Luna and Max satisfied.
+ACTION (chronological): Concrete fills the footings; the shed is lowered level; Max opens the door easily and the crew cheers in warm morning sun.
 CAMERA: Wide pull-back.
 LIGHTING: Warm morning sun.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Stake visible, holes below it. Site: Timber shed centre; low garden fence behind; excavator at camera-right; concrete mixer at camera-left. Time/weather: Frosty dawn warming to mid-morning. Keep screen direction: Left→right. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: Shed level, door open.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Stake visible, holes below the marked line, Luna and Max satisfied. Site: Timber shed centre; low garden fence behind; excavator at camera-right; concrete mixer at camera-left. Time/weather: Frosty dawn warming to mid-morning. Keep screen direction: Left→right. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+ENDING FRAME: Shed level on deep footings, door open, crew cheering.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No one under the lifted shed.
 ```
 

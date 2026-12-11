@@ -54,22 +54,22 @@ Stands alone: no prior episode needed.
 - **Equipment used:** Footbridge, spring-mounted steel weight, hand wrench.
 - **Screen direction / camera geography:** Crossing left→right; camera on the left bank.
 - **Project condition before Scene 1:** Footbridge complete, no damper.
-- **After Scene 1:** All three holding the rail, deck visibly bobbing.
-- **After Scene 2:** Luna pointing at her feet, deck ripple fading.
-- **After Scene 3:** Damper hung under the deck centre, weight swaying slightly.
-- **After Scene 4:** Deck calm, crew marching smoothly.
-- **After Scene 5:** Crew at the far end, bridge steady.
+- **After Scene 1:** All three holding the rail mid-deck, the deck visibly bobbing, Max wide-eyed.
+- **After Scene 2:** Luna pointing at the deck, ripple fading, Max understanding.
+- **After Scene 3:** Spring-mounted weight hung under the deck centre, swaying slightly, Bob wiping his brow.
+- **After Scene 4:** Deck calm, crew walking smoothly, Max with a hand off the rail.
+- **After Scene 5:** Crew at the far end, bridge steady, damper just visible under the deck.
 - **Final project condition:** Damper under deck centre; steady crossing.
 
 ## E. Scene-by-scene storyboard
 
 | Scene | Time | Purpose | Visual action | Camera | Dialogue/VO | On-screen caption | SFX/Music | End state |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 0–5 s | Hook: bounce | They march in step. | Medium tracking shot from the front, slight low angle. | **Max:** “Whoa, it's bouncing!” | BOUNCING | Boing, rhythmic footsteps. | All three holding the rail, deck visibly bobbing. |
-| 2 | 5–10 s | Explain: rhythm | Luna lifts a finger and mimics the beat; a soft ripple pulses along the deck in time with her finger; Max nods. | Close-up on Luna, push-in. | **Luna:** “Steps in rhythm add up. Like pushing a swing.” | RHYTHM ADDS UP | Tick-tock, soft whoosh. | Luna pointing at her feet, deck ripple fading. |
-| 3 | 10–15 s | Build: damper | Bob, standing safely on the gorge ledge, hangs the spring-mounted weight under the deck's centre and tightens its bolts; the weight sways gently on its springs. | Medium side shot, then macro of the springs. | **Bob:** “Weight on springs. Machine ready!” | A WEIGHT ON SPRINGS | Bolt clicks, spring boing. | Damper hung under the deck centre, weight swaying slightly. |
-| 4 | 15–20 s | Test: calm | The crew marches again; the weight swings opposite the bounce and the deck settles to a calm. | Medium tracking, matching S1. | **Max:** “It's calm!” | CALM | Soft swing. | Deck calm, crew marching smoothly. |
-| 5 | 20–25 s | Payoff | The crew crosses and stops at the far end, turning to look back at the bridge. | Wide pull-back. | **Luna:** “A damper absorbs the motion.” | ABSORBED | Swell. | Crew at the far end, bridge steady. |
+| 1 | 0–5 s | Hook: bounce | They step onto the deck in matching rhythm. | Medium tracking shot from the front at slight low angle, walking backward ahead of the crew. | **Max:** “Whoa, it's bouncing!” | BOUNCING | Boing, rhythmic footsteps. | All three holding the rail mid-deck, the deck visibly bobbing, Max wide-eyed. |
+| 2 | 5–10 s | Explain: rhythm | Luna lifts a finger and taps a slow rhythm; a soft ripple moves along the deck in time with her finger. | Close-up on Luna, slow push-in, brief cutaway to the ripple on the planks. | **Luna:** “Steps in rhythm add up. Like pushing a swing.” | RHYTHM ADDS UP | Tick-tock, soft whoosh. | Luna pointing at the deck, ripple fading, Max understanding. |
+| 3 | 10–15 s | Build: damper | Bob climbs down a safe access ladder to a gorge ledge, then bolts a charcoal weight hung on four coil springs beneath the centre of the deck. | Medium side view from the ledge, then a macro of the springs and bolts. | **Bob:** “Weight on springs. Machine ready!” | A WEIGHT ON SPRINGS | Bolt clicks, spring boing. | Spring-mounted weight hung under the deck centre, swaying slightly, Bob wiping his brow. |
+| 4 | 15–20 s | Test: calm | The crew marches in step again. | Medium tracking, matching Scene 1's framing and direction. | **Max:** “It's calm!” | CALM | Soft swing. | Deck calm, crew walking smoothly, Max with a hand off the rail. |
+| 5 | 20–25 s | Payoff | The crew crosses to the far bank and turns around, looking back at the steady bridge in golden light. | Wide pull-back from the far bank showing the whole bridge. | **Luna:** “A damper absorbs the motion.” | ABSORBED | Swell. | Crew at the far end, bridge steady, damper just visible under the deck. |
 
 ## F. AI video prompts — one per scene
 
@@ -87,12 +87,12 @@ CHARACTER LOCKS (visible characters only: Max, Luna, Bob):
   Height relationship (fixed): Max 100%, Luna 97.7%, Bob 95.4% — Max tallest, Bob shortest and stockiest; the differences are subtle.
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
-OPENING FRAME: Medium wide: the three step in line onto the near end of the footbridge.
-ACTION (chronological): They march in step. The deck starts to bob gently up and down; Max grabs the handrail and looks down.
-CAMERA: Medium tracking shot from the front, slight low angle.
+OPENING FRAME: Medium wide at the near end of the footbridge: Max, Luna and Bob stand in a line in front of the first plank.
+ACTION (chronological): They step onto the deck in matching rhythm. The planks start to bob gently up and down in time with their steps. Max grips the handrail with one hand, looks down at the deck, then at the others.
+CAMERA: Medium tracking shot from the front at slight low angle, walking backward ahead of the crew.
 LIGHTING: Sun from camera-left.
 CONTINUITY: First scene: establish the project and site geography exactly as follows: Site: Short suspension footbridge spans left→right, two thin charcoal towers, two cables, plank deck with handrails; rocky gorge, a stream far below; camera-left approach slope with 3 cones. Time/weather: Clear morning to golden hour. Keep screen direction: Crossing left→right; camera on the left bank. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: All three holding the rail, deck visibly bobbing.
+ENDING FRAME: All three holding the rail mid-deck, the deck visibly bobbing, Max wide-eyed.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No falling, no collapse, no extreme bouncing; no one jumping.
 ```
 
@@ -106,12 +106,12 @@ CHARACTER LOCKS (visible characters only: Luna):
   Single character in shot; keep canonical proportions.
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
-OPENING FRAME: Close two-shot: Luna stopping, Max beside her.
-ACTION (chronological): Luna lifts a finger and mimics the beat; a soft ripple pulses along the deck in time with her finger; Max nods.
-CAMERA: Close-up on Luna, push-in.
+OPENING FRAME: Close two-shot: Luna stopped mid-deck, Max beside her, Bob behind.
+ACTION (chronological): Luna lifts a finger and taps a slow rhythm; a soft ripple moves along the deck in time with her finger. She points at their boots then at the deck. Max nods slowly.
+CAMERA: Close-up on Luna, slow push-in, brief cutaway to the ripple on the planks.
 LIGHTING: Sun from camera-left.
-CONTINUITY: Scene starts from the exact end state of the previous scene: All three holding the rail, deck visibly bobbing. Site: Short suspension footbridge spans left→right, two thin charcoal towers, two cables, plank deck with handrails; rocky gorge, a stream far below; camera-left approach slope with 3 cones. Time/weather: Clear morning to golden hour. Keep screen direction: Crossing left→right; camera on the left bank. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: Luna pointing at her feet, deck ripple fading.
+CONTINUITY: Scene starts from the exact end state of the previous scene: All three holding the rail mid-deck, the deck visibly bobbing, Max wide-eyed. Site: Short suspension footbridge spans left→right, two thin charcoal towers, two cables, plank deck with handrails; rocky gorge, a stream far below; camera-left approach slope with 3 cones. Time/weather: Clear morning to golden hour. Keep screen direction: Crossing left→right; camera on the left bank. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+ENDING FRAME: Luna pointing at the deck, ripple fading, Max understanding.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No falling, no collapse, no extreme bouncing; no one jumping.
 ```
 
@@ -125,12 +125,12 @@ CHARACTER LOCKS (visible characters only: Bob):
   Single character in shot; keep canonical proportions.
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
-OPENING FRAME: Luna pointing at her feet, deck ripple fading.
-ACTION (chronological): Bob, standing safely on the gorge ledge, hangs the spring-mounted weight under the deck's centre and tightens its bolts; the weight sways gently on its springs.
-CAMERA: Medium side shot, then macro of the springs.
+OPENING FRAME: Luna pointing at the deck, ripple fading, Max understanding.
+ACTION (chronological): Bob climbs down a safe access ladder to a gorge ledge, then bolts a charcoal weight hung on four coil springs beneath the centre of the deck. The weight sways gently on its springs.
+CAMERA: Medium side view from the ledge, then a macro of the springs and bolts.
 LIGHTING: Sun from camera-left.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Luna pointing at her feet, deck ripple fading. Site: Short suspension footbridge spans left→right, two thin charcoal towers, two cables, plank deck with handrails; rocky gorge, a stream far below; camera-left approach slope with 3 cones. Time/weather: Clear morning to golden hour. Keep screen direction: Crossing left→right; camera on the left bank. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: Damper hung under the deck centre, weight swaying slightly.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Luna pointing at the deck, ripple fading, Max understanding. Site: Short suspension footbridge spans left→right, two thin charcoal towers, two cables, plank deck with handrails; rocky gorge, a stream far below; camera-left approach slope with 3 cones. Time/weather: Clear morning to golden hour. Keep screen direction: Crossing left→right; camera on the left bank. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+ENDING FRAME: Spring-mounted weight hung under the deck centre, swaying slightly, Bob wiping his brow.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No falling, no collapse, no extreme bouncing; no one jumping.
 ```
 
@@ -146,12 +146,12 @@ CHARACTER LOCKS (visible characters only: Max, Luna, Bob):
   Height relationship (fixed): Max 100%, Luna 97.7%, Bob 95.4% — Max tallest, Bob shortest and stockiest; the differences are subtle.
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
-OPENING FRAME: Damper hung under the deck centre, weight swaying slightly.
-ACTION (chronological): The crew marches again; the weight swings opposite the bounce and the deck settles to a calm.
-CAMERA: Medium tracking, matching S1.
+OPENING FRAME: Spring-mounted weight hung under the deck centre, swaying slightly, Bob wiping his brow.
+ACTION (chronological): The crew marches in step again. The deck begins a small bob; the weight swings the opposite way and the motion fades to calm. Max looks down, grins and lets go of the rail.
+CAMERA: Medium tracking, matching Scene 1's framing and direction.
 LIGHTING: Sun from camera-left.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Damper hung under the deck centre, weight swaying slightly. Site: Short suspension footbridge spans left→right, two thin charcoal towers, two cables, plank deck with handrails; rocky gorge, a stream far below; camera-left approach slope with 3 cones. Time/weather: Clear morning to golden hour. Keep screen direction: Crossing left→right; camera on the left bank. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: Deck calm, crew marching smoothly.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Spring-mounted weight hung under the deck centre, swaying slightly, Bob wiping his brow. Site: Short suspension footbridge spans left→right, two thin charcoal towers, two cables, plank deck with handrails; rocky gorge, a stream far below; camera-left approach slope with 3 cones. Time/weather: Clear morning to golden hour. Keep screen direction: Crossing left→right; camera on the left bank. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+ENDING FRAME: Deck calm, crew walking smoothly, Max with a hand off the rail.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No falling, no collapse, no extreme bouncing; no one jumping.
 ```
 
@@ -167,12 +167,12 @@ CHARACTER LOCKS (visible characters only: Max, Luna, Bob):
   Height relationship (fixed): Max 100%, Luna 97.7%, Bob 95.4% — Max tallest, Bob shortest and stockiest; the differences are subtle.
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
-OPENING FRAME: Deck calm, crew marching smoothly.
-ACTION (chronological): The crew crosses and stops at the far end, turning to look back at the bridge.
-CAMERA: Wide pull-back.
+OPENING FRAME: Deck calm, crew walking smoothly, Max with a hand off the rail.
+ACTION (chronological): The crew crosses to the far bank and turns around, looking back at the steady bridge in golden light. Max raises both arms.
+CAMERA: Wide pull-back from the far bank showing the whole bridge.
 LIGHTING: Golden hour.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Deck calm, crew marching smoothly. Site: Short suspension footbridge spans left→right, two thin charcoal towers, two cables, plank deck with handrails; rocky gorge, a stream far below; camera-left approach slope with 3 cones. Time/weather: Clear morning to golden hour. Keep screen direction: Crossing left→right; camera on the left bank. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: Crew at the far end, bridge steady.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Deck calm, crew walking smoothly, Max with a hand off the rail. Site: Short suspension footbridge spans left→right, two thin charcoal towers, two cables, plank deck with handrails; rocky gorge, a stream far below; camera-left approach slope with 3 cones. Time/weather: Clear morning to golden hour. Keep screen direction: Crossing left→right; camera on the left bank. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+ENDING FRAME: Crew at the far end, bridge steady, damper just visible under the deck.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No falling, no collapse, no extreme bouncing; no one jumping.
 ```
 

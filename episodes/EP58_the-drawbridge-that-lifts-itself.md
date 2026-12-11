@@ -54,22 +54,22 @@ Stands alone: no prior episode needed.
 - **Equipment used:** Counterweight.
 - **Screen direction / camera geography:** Action reads left→right; camera stays on one side.
 - **Project condition before Scene 1:** Bridge down.
-- **After Scene 1:** Waiting.
-- **After Scene 2:** Shown.
-- **After Scene 3:** Weight on.
-- **After Scene 4:** Lifts.
-- **After Scene 5:** Done.
+- **After Scene 1:** Boat waiting.
+- **After Scene 2:** Counterweight shown.
+- **After Scene 3:** Counterweight in place.
+- **After Scene 4:** Deck raised.
+- **After Scene 5:** Boat passed.
 - **Final project condition:** Bridge lifts.
 
 ## E. Scene-by-scene storyboard
 
 | Scene | Time | Purpose | Visual action | Camera | Dialogue/VO | On-screen caption | SFX/Music | End state |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 0–5 s | Hook | The boat waits. | Medium. | **Max:** “It can't pass!” | TOO TALL | Horn. | Waiting. |
-| 2 | 5–10 s | Explain | Luna shows a counterweight. | Close-up. | **Luna:** “A counterweight balances the deck.” | BALANCE | Chime. | Shown. |
-| 3 | 10–15 s | Build | Bob adds a weight. | Medium. | **Bob:** “Weight on!” | COUNTERWEIGHT | Clank. | Weight on. |
-| 4 | 15–20 s | Test | Luna tests. | Medium. | **Luna:** “Small motor, big lift.” | LIFT | Motor. | Lifts. |
-| 5 | 20–25 s | Payoff | The boat passes. | Wide. | **Max:** “All clear!” | CLEAR | Swell. | Done. |
+| 1 | 0–5 s | Hook | A tall toy boat waits at a low bridge; Max holds up a hand, worried. | Medium. | **Max:** “It can't pass!” | TOO TALL | Horn. | Boat waiting. |
+| 2 | 5–10 s | Explain | Luna shows a counterweight balancing the bridge deck on her tablet. | Close-up. | **Luna:** “A counterweight balances the deck.” | BALANCE | Chime. | Counterweight shown. |
+| 3 | 10–15 s | Build | Bob lifts a charcoal counterweight into place at the bridge's tail with a crane. | Medium. | **Bob:** “Weight on!” | COUNTERWEIGHT | Clank. | Counterweight in place. |
+| 4 | 15–20 s | Test | Luna tests the lift; the small motor raises the deck easily. | Medium. | **Luna:** “Small motor, big lift.” | LIFT | Motor. | Deck raised. |
+| 5 | 20–25 s | Payoff | The boat passes under the raised deck; the crew waves. | Wide. | **Max:** “All clear!” | CLEAR | Swell. | Boat passed. |
 
 ## F. AI video prompts — one per scene
 
@@ -86,11 +86,11 @@ CHARACTER LOCKS (visible characters only: Max):
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
 OPENING FRAME: Boat.
-ACTION (chronological): The boat waits.
+ACTION (chronological): A tall toy boat waits at a low bridge; Max holds up a hand, worried.
 CAMERA: Medium.
 LIGHTING: Soft.
 CONTINUITY: First scene: establish the project and site geography exactly as follows: Site: Bridge centre. Time/weather: Day. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: Waiting.
+ENDING FRAME: Boat waiting.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No one on the deck.
 ```
 
@@ -105,11 +105,11 @@ CHARACTER LOCKS (visible characters only: Luna):
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
 OPENING FRAME: Plan.
-ACTION (chronological): Luna shows a counterweight.
+ACTION (chronological): Luna shows a counterweight balancing the bridge deck on her tablet.
 CAMERA: Close-up.
 LIGHTING: Soft.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Waiting. Site: Bridge centre. Time/weather: Day. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: Shown.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Boat waiting. Site: Bridge centre. Time/weather: Day. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+ENDING FRAME: Counterweight shown.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No one on the deck.
 ```
 
@@ -124,11 +124,11 @@ CHARACTER LOCKS (visible characters only: Bob):
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
 OPENING FRAME: Bridge.
-ACTION (chronological): Bob adds a weight.
+ACTION (chronological): Bob lifts a charcoal counterweight into place at the bridge's tail with a crane.
 CAMERA: Medium.
 LIGHTING: Soft.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Shown. Site: Bridge centre. Time/weather: Day. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: Weight on.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Counterweight shown. Site: Bridge centre. Time/weather: Day. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+ENDING FRAME: Counterweight in place.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No one on the deck.
 ```
 
@@ -144,11 +144,11 @@ CHARACTER LOCKS (visible characters only: Luna, Max):
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
 OPENING FRAME: Bridge.
-ACTION (chronological): Luna tests.
+ACTION (chronological): Luna tests the lift; the small motor raises the deck easily.
 CAMERA: Medium.
 LIGHTING: Soft.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Weight on. Site: Bridge centre. Time/weather: Day. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: Lifts.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Counterweight in place. Site: Bridge centre. Time/weather: Day. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+ENDING FRAME: Deck raised.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No one on the deck.
 ```
 
@@ -165,11 +165,11 @@ CHARACTER LOCKS (visible characters only: Max, Luna, Bob):
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
 OPENING FRAME: River.
-ACTION (chronological): The boat passes.
+ACTION (chronological): The boat passes under the raised deck; the crew waves.
 CAMERA: Wide.
 LIGHTING: Golden.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Lifts. Site: Bridge centre. Time/weather: Day. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: Done.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Deck raised. Site: Bridge centre. Time/weather: Day. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+ENDING FRAME: Boat passed.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No one on the deck.
 ```
 

@@ -54,22 +54,22 @@ Stands alone: no prior episode needed.
 - **Equipment used:** Excavator, pile rig, concrete.
 - **Screen direction / camera geography:** Action reads left→right; camera stays on one side.
 - **Project condition before Scene 1:** Tower tilted in mud.
-- **After Scene 1:** Tower tilted.
-- **After Scene 2:** Cross-section shown.
-- **After Scene 3:** Piles in place.
-- **After Scene 4:** Alignment OK.
-- **After Scene 5:** Tower upright.
+- **After Scene 1:** Tower tilted in mud, Max alarmed.
+- **After Scene 2:** Cross-section shown, Luna pointing at the firm layer.
+- **After Scene 3:** Four piles in place.
+- **After Scene 4:** Tower on piles, level.
+- **After Scene 5:** Tower upright, crew celebrating.
 - **Final project condition:** Tower upright on piles.
 
 ## E. Scene-by-scene storyboard
 
 | Scene | Time | Purpose | Visual action | Camera | Dialogue/VO | On-screen caption | SFX/Music | End state |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 0–5 s | Hook | Max pokes the mud; the tower sinks a little. | Medium. | **Max:** “It's sinking!” | SINKING | Squelch. | Tower tilted. |
-| 2 | 5–10 s | Explain | Luna shows a cross-section: soft layer above a firm layer. | Close-up. | **Luna:** “Piles reach the firm ground.” | FIRM GROUND | Chime. | Cross-section shown. |
-| 3 | 10–15 s | Build | Bob drives piles at the corners. | Medium. | **Bob:** “Piles going in!” | DRIVE PILES | Thud. | Piles in place. |
-| 4 | 15–20 s | Check | Luna checks the tower's alignment. | Medium. | **Luna:** “Level and steady.” | LEVEL | Click. | Alignment OK. |
-| 5 | 20–25 s | Payoff | The crew stands by the upright tower. | Wide. | **Max:** “It stands tall!” | STANDS TALL | Swell. | Tower upright. |
+| 1 | 0–5 s | Hook | Max pokes at a small tower model on the marshy plot; it sinks slowly into the mud and tilts. | Medium. | **Max:** “It's sinking!” | SINKING | Squelch. | Tower tilted in mud, Max alarmed. |
+| 2 | 5–10 s | Explain | Luna shows a cross-section: a soft muddy layer above a firm layer; arrows push down through the soft layer. | Close-up. | **Luna:** “Piles reach the firm ground.” | FIRM GROUND | Chime. | Cross-section shown, Luna pointing at the firm layer. |
+| 3 | 10–15 s | Build | Bob's pile rig drives long piles through the soft layer at the tower's corners; the piles stop in firm ground. | Medium. | **Bob:** “Piles going in!” | DRIVE PILES | Thud. | Four piles in place. |
+| 4 | 15–20 s | Check | Luna checks the tower with her tablet level while Max helps lift it onto the piles. | Medium. | **Luna:** “Level and steady.” | LEVEL | Click. | Tower on piles, level. |
+| 5 | 20–25 s | Payoff | The crew stands beside the upright tower in golden light, Max with arms raised. | Wide. | **Max:** “It stands tall!” | STANDS TALL | Swell. | Tower upright, crew celebrating. |
 
 ## F. AI video prompts — one per scene
 
@@ -86,11 +86,11 @@ CHARACTER LOCKS (visible characters only: Max):
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
 OPENING FRAME: Medium of a small tower tilted in mud.
-ACTION (chronological): Max pokes the mud; the tower sinks a little.
+ACTION (chronological): Max pokes at a small tower model on the marshy plot; it sinks slowly into the mud and tilts.
 CAMERA: Medium.
 LIGHTING: Soft overcast.
 CONTINUITY: First scene: establish the project and site geography exactly as follows: Site: Tower plot left; excavator centre; pile driver right. Time/weather: Overcast morning. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: Tower tilted.
+ENDING FRAME: Tower tilted in mud, Max alarmed.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look.
 ```
 
@@ -105,11 +105,11 @@ CHARACTER LOCKS (visible characters only: Luna):
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
 OPENING FRAME: Luna at the plan table.
-ACTION (chronological): Luna shows a cross-section: soft layer above a firm layer.
+ACTION (chronological): Luna shows a cross-section: a soft muddy layer above a firm layer; arrows push down through the soft layer.
 CAMERA: Close-up.
 LIGHTING: Soft overcast.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Tower tilted. Site: Tower plot left; excavator centre; pile driver right. Time/weather: Overcast morning. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: Cross-section shown.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Tower tilted in mud, Max alarmed. Site: Tower plot left; excavator centre; pile driver right. Time/weather: Overcast morning. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+ENDING FRAME: Cross-section shown, Luna pointing at the firm layer.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look.
 ```
 
@@ -124,11 +124,11 @@ CHARACTER LOCKS (visible characters only: Bob):
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
 OPENING FRAME: Pile rig at the plot.
-ACTION (chronological): Bob drives piles at the corners.
+ACTION (chronological): Bob's pile rig drives long piles through the soft layer at the tower's corners; the piles stop in firm ground.
 CAMERA: Medium.
 LIGHTING: Soft overcast.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Cross-section shown. Site: Tower plot left; excavator centre; pile driver right. Time/weather: Overcast morning. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: Piles in place.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Cross-section shown, Luna pointing at the firm layer. Site: Tower plot left; excavator centre; pile driver right. Time/weather: Overcast morning. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+ENDING FRAME: Four piles in place.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look.
 ```
 
@@ -144,11 +144,11 @@ CHARACTER LOCKS (visible characters only: Luna, Max):
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
 OPENING FRAME: Luna beside the plot.
-ACTION (chronological): Luna checks the tower's alignment.
+ACTION (chronological): Luna checks the tower with her tablet level while Max helps lift it onto the piles.
 CAMERA: Medium.
 LIGHTING: Soft overcast.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Piles in place. Site: Tower plot left; excavator centre; pile driver right. Time/weather: Overcast morning. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: Alignment OK.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Four piles in place. Site: Tower plot left; excavator centre; pile driver right. Time/weather: Overcast morning. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+ENDING FRAME: Tower on piles, level.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look.
 ```
 
@@ -165,11 +165,11 @@ CHARACTER LOCKS (visible characters only: Max, Luna, Bob):
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
 OPENING FRAME: Wide of the new tower.
-ACTION (chronological): The crew stands by the upright tower.
+ACTION (chronological): The crew stands beside the upright tower in golden light, Max with arms raised.
 CAMERA: Wide.
 LIGHTING: Golden hour.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Alignment OK. Site: Tower plot left; excavator centre; pile driver right. Time/weather: Overcast morning. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: Tower upright.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Tower on piles, level. Site: Tower plot left; excavator centre; pile driver right. Time/weather: Overcast morning. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+ENDING FRAME: Tower upright, crew celebrating.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look.
 ```
 

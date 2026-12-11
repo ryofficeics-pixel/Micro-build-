@@ -54,22 +54,22 @@ Stands alone: no prior episode needed.
 - **Equipment used:** Mobile crane, masts, steel cables, roof panels.
 - **Screen direction / camera geography:** Roof builds from the centre ring outward.
 - **Project condition before Scene 1:** Bowl with four masts and cable ring, no roof panels.
-- **After Scene 1:** Max looking worried at the clouds.
-- **After Scene 2:** Blueprint with cable lines, Luna pointing.
-- **After Scene 3:** Half the roof in place.
-- **After Scene 4:** Roof level, cable taut.
-- **After Scene 5:** Roof complete.
+- **After Scene 1:** Max looking worried at the clouds, a second raindrop falling.
+- **After Scene 2:** Blueprint cable lines overlaid on the real masts, Luna pointing.
+- **After Scene 3:** Half the roof ring covered with panels, cables taut, crane boom steady.
+- **After Scene 4:** Roof level, cable taut, Luna giving an approving nod.
+- **After Scene 5:** Roof complete over the bowl, crew seated and cheering.
 - **Final project condition:** Roof complete, cables taut.
 
 ## E. Scene-by-scene storyboard
 
 | Scene | Time | Purpose | Visual action | Camera | Dialogue/VO | On-screen caption | SFX/Music | End state |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 0–5 s | Hook: rain on open seats | A raindrop splashes on a seat; Max looks up at the sky. | Wide tilt-up to Max looking up. | **Max:** “We need a roof!” | NEED A ROOF | Thunder rumble. | Max looking worried at the clouds. |
-| 2 | 5–10 s | Explain: cables pull | Luna sketches cables from the masts to the roof ring on the blueprint; a ghost-line version appears over the stadium. | Close on the blueprint then the real masts. | **Luna:** “Cables pull. The masts hold the roof.” | CABLES PULL | Pencil scratch, hum. | Blueprint with cable lines, Luna pointing. |
-| 3 | 10–15 s | Build: lift panels | Bob operates the crane and lifts roof panels in turn; the cables tighten as each panel is set. | Wide, tracking. | **Bob:** “Lifting slowly. Panel two!” | LIFT | Crane whine, clank. | Half the roof in place. |
-| 4 | 15–20 s | Complication: sagging cable | One cable sags and a panel tilts; Luna points; Bob tightens the cable and the roof levels. | Medium, tilting to the cable. | **Luna:** “Tighten that cable.” | TIGHTEN | Ratchet. | Roof level, cable taut. |
-| 5 | 20–25 s | Payoff: dry seats | Light rain falls on the roof; seats stay dry. | Wide pull-back. | **Max:** “Dry and a great view!” | DRY & OPEN | Swell, rain. | Roof complete. |
+| 1 | 0–5 s | Hook: rain on open seats | A raindrop splashes on an empty seat in the foreground. | Wide tilt-up from the seats to Max looking up. | **Max:** “We need a roof!” | NEED A ROOF | Thunder rumble. | Max looking worried at the clouds, a second raindrop falling. |
+| 2 | 5–10 s | Explain: cables pull | Luna unrolls her blueprint; thin blue cable lines trace from the four masts to the roof ring, then appear as ghost lines over the real stadium. | Close on the blueprint then the real masts. | **Luna:** “Cables pull. The masts hold the roof.” | CABLES PULL | Pencil scratch, hum. | Blueprint cable lines overlaid on the real masts, Luna pointing. |
+| 3 | 10–15 s | Build: lift panels | Bob, at the crane controls, lifts a roof panel to the cable ring; workers' bay stays clear. | Wide, tracking. | **Bob:** “Lifting slowly. Panel two!” | LIFT | Crane whine, clank. | Half the roof ring covered with panels, cables taut, crane boom steady. |
+| 4 | 15–20 s | Complication: sagging cable | One cable sags and a panel tilts slightly. | Medium, tilting to the cable. | **Luna:** “Tighten that cable.” | TIGHTEN | Ratchet. | Roof level, cable taut, Luna giving an approving nod. |
+| 5 | 20–25 s | Payoff: dry seats | Light rain falls outside the roof edge; seats stay dry. | Wide pull-back. | **Max:** “Dry and a great view!” | DRY & OPEN | Swell, rain. | Roof complete over the bowl, crew seated and cheering. |
 
 ## F. AI video prompts — one per scene
 
@@ -85,12 +85,12 @@ CHARACTER LOCKS (visible characters only: Max):
   Single character in shot; keep canonical proportions.
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
-OPENING FRAME: Wide of the empty bowl under grey clouds.
-ACTION (chronological): A raindrop splashes on a seat; Max looks up at the sky.
-CAMERA: Wide tilt-up to Max looking up.
+OPENING FRAME: Wide of the empty oval bowl: four tall charcoal masts at the corners, a cable ring above empty seats, grey clouds.
+ACTION (chronological): A raindrop splashes on an empty seat in the foreground. Max looks up at the clouds, then at the open sky over the bowl.
+CAMERA: Wide tilt-up from the seats to Max looking up.
 LIGHTING: Soft overcast; golden at the end.
 CONTINUITY: First scene: establish the project and site geography exactly as follows: Site: Oval bowl, four tall charcoal masts at the corners, a cable ring above the stands; crane on the camera-left side. Time/weather: Cloudy morning, then light rain. Keep screen direction: Roof builds from the centre ring outward. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: Max looking worried at the clouds.
+ENDING FRAME: Max looking worried at the clouds, a second raindrop falling.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No one under the roof panels while lifted.
 ```
 
@@ -105,12 +105,12 @@ CHARACTER LOCKS (visible characters only: Luna, Max):
   Height relationship (fixed): Max 100%, Luna 97.7%, Bob 95.4% — Max tallest, Bob shortest and stockiest; the differences are subtle.
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
-OPENING FRAME: Max looking worried at the clouds.
-ACTION (chronological): Luna sketches cables from the masts to the roof ring on the blueprint; a ghost-line version appears over the stadium.
+OPENING FRAME: Max looking worried at the clouds, a second raindrop falling.
+ACTION (chronological): Luna unrolls her blueprint; thin blue cable lines trace from the four masts to the roof ring, then appear as ghost lines over the real stadium. She points at the cables.
 CAMERA: Close on the blueprint then the real masts.
 LIGHTING: Soft overcast; golden at the end.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Max looking worried at the clouds. Site: Oval bowl, four tall charcoal masts at the corners, a cable ring above the stands; crane on the camera-left side. Time/weather: Cloudy morning, then light rain. Keep screen direction: Roof builds from the centre ring outward. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: Blueprint with cable lines, Luna pointing.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Max looking worried at the clouds, a second raindrop falling. Site: Oval bowl, four tall charcoal masts at the corners, a cable ring above the stands; crane on the camera-left side. Time/weather: Cloudy morning, then light rain. Keep screen direction: Roof builds from the centre ring outward. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+ENDING FRAME: Blueprint cable lines overlaid on the real masts, Luna pointing.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No one under the roof panels while lifted.
 ```
 
@@ -124,12 +124,12 @@ CHARACTER LOCKS (visible characters only: Bob):
   Single character in shot; keep canonical proportions.
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
-OPENING FRAME: Blueprint with cable lines, Luna pointing.
-ACTION (chronological): Bob operates the crane and lifts roof panels in turn; the cables tighten as each panel is set. Nobody is underneath.
+OPENING FRAME: Blueprint cable lines overlaid on the real masts, Luna pointing.
+ACTION (chronological): Bob, at the crane controls, lifts a roof panel to the cable ring; workers' bay stays clear. A second panel follows. The cables tighten as each panel is set.
 CAMERA: Wide, tracking.
 LIGHTING: Soft overcast; golden at the end.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Blueprint with cable lines, Luna pointing. Site: Oval bowl, four tall charcoal masts at the corners, a cable ring above the stands; crane on the camera-left side. Time/weather: Cloudy morning, then light rain. Keep screen direction: Roof builds from the centre ring outward. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: Half the roof in place.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Blueprint cable lines overlaid on the real masts, Luna pointing. Site: Oval bowl, four tall charcoal masts at the corners, a cable ring above the stands; crane on the camera-left side. Time/weather: Cloudy morning, then light rain. Keep screen direction: Roof builds from the centre ring outward. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+ENDING FRAME: Half the roof ring covered with panels, cables taut, crane boom steady.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No one under the roof panels while lifted.
 ```
 
@@ -143,12 +143,12 @@ CHARACTER LOCKS (visible characters only: Luna):
   Single character in shot; keep canonical proportions.
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
-OPENING FRAME: Half the roof in place.
-ACTION (chronological): One cable sags and a panel tilts; Luna points; Bob tightens the cable and the roof levels.
+OPENING FRAME: Half the roof ring covered with panels, cables taut, crane boom steady.
+ACTION (chronological): One cable sags and a panel tilts slightly. Luna points at it; Bob uses a hand ratchet to tighten the cable and the roof levels.
 CAMERA: Medium, tilting to the cable.
 LIGHTING: Soft overcast; golden at the end.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Half the roof in place. Site: Oval bowl, four tall charcoal masts at the corners, a cable ring above the stands; crane on the camera-left side. Time/weather: Cloudy morning, then light rain. Keep screen direction: Roof builds from the centre ring outward. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: Roof level, cable taut.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Half the roof ring covered with panels, cables taut, crane boom steady. Site: Oval bowl, four tall charcoal masts at the corners, a cable ring above the stands; crane on the camera-left side. Time/weather: Cloudy morning, then light rain. Keep screen direction: Roof builds from the centre ring outward. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+ENDING FRAME: Roof level, cable taut, Luna giving an approving nod.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No one under the roof panels while lifted.
 ```
 
@@ -164,12 +164,12 @@ CHARACTER LOCKS (visible characters only: Max, Luna, Bob):
   Height relationship (fixed): Max 100%, Luna 97.7%, Bob 95.4% — Max tallest, Bob shortest and stockiest; the differences are subtle.
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
-OPENING FRAME: Roof level, cable taut.
-ACTION (chronological): Light rain falls on the roof; seats stay dry. The crew sits and cheers.
+OPENING FRAME: Roof level, cable taut, Luna giving an approving nod.
+ACTION (chronological): Light rain falls outside the roof edge; seats stay dry. The crew sits in the front row; Max cheers with arms raised. Golden light breaks through.
 CAMERA: Wide pull-back.
 LIGHTING: Golden hour after rain.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Roof level, cable taut. Site: Oval bowl, four tall charcoal masts at the corners, a cable ring above the stands; crane on the camera-left side. Time/weather: Cloudy morning, then light rain. Keep screen direction: Roof builds from the centre ring outward. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: Roof complete.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Roof level, cable taut, Luna giving an approving nod. Site: Oval bowl, four tall charcoal masts at the corners, a cable ring above the stands; crane on the camera-left side. Time/weather: Cloudy morning, then light rain. Keep screen direction: Roof builds from the centre ring outward. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+ENDING FRAME: Roof complete over the bowl, crew seated and cheering.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No one under the roof panels while lifted.
 ```
 

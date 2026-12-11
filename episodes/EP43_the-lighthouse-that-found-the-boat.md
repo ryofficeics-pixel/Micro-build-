@@ -54,22 +54,22 @@ Stands alone: no prior episode needed.
 - **Equipment used:** Mobile crane with yellow boom, lens ring, bare lamp, plan table.
 - **Screen direction / camera geography:** Boat approaches from camera-right to left in S5; tower on the right.
 - **Project condition before Scene 1:** Tower shaft complete, empty lantern room at top.
-- **After Scene 1:** Max determined, hand on walkie-talkie, boat in the distance.
-- **After Scene 2:** Beam on the table, Luna smiling.
-- **After Scene 3:** Lens ring seated at the tower top.
-- **After Scene 4:** Beam sweeping over the sea.
-- **After Scene 5:** Boat heading to harbor lights; crew at foot of tower.
+- **After Scene 1:** Max medium shot, walkie-talkie raised, determined; boat's dim lantern visible small in the background.
+- **After Scene 2:** One bright beam from the ring across the table, Luna smiling, Max wide-eyed.
+- **After Scene 3:** Lens ring seated around the lamp, crane boom held steady, Bob giving a thumbs-up.
+- **After Scene 4:** A focused beam sweeping across the fog; Luna smiling at the controls.
+- **After Scene 5:** Boat heading toward harbor lights, crew cheering at the tower foot, beam overhead.
 - **Final project condition:** Lens in place; beam sweeping.
 
 ## E. Scene-by-scene storyboard
 
 | Scene | Time | Purpose | Visual action | Camera | Dialogue/VO | On-screen caption | SFX/Music | End state |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 0–5 s | Hook: lost lantern | Max on the headland sees the boat and lifts his walkie-talkie. | Wide to medium push-in. | **Max:** “We need a light they can see!” | A LOST LIGHT | Waves, fog horn, low strings. | Max determined, hand on walkie-talkie, boat in the distance. |
-| 2 | 5–10 s | Explain: lens | At the plan table with a work lamp, Luna shows a bare lamp's light scattering; she places a curved glass ring and the light snaps into a beam. | Macro close-up of the lamp and ring. | **Luna:** “A lens bends light into one beam.” | LENS = BEAM | Glass chime, soft hum. | Beam on the table, Luna smiling. |
-| 3 | 10–15 s | Lift the lens | Bob operates the crane and lifts the lens ring to the lantern room; the ring settles over the lamp. | Low wide of tower and crane, tilt up. | **Bob:** “Lens going up. Slow and steady.” | LENS LIFT | Crane whine, glass clink. | Lens ring seated at the tower top. |
-| 4 | 15–20 s | Complication and solution | Luna switches on: the light scatters dimly. | Medium shot of Luna then the lantern room. | **Luna:** “Align the lamp… and it works.” | ALIGN IT | Switch click, rising hum. | Beam sweeping over the sea. |
-| 5 | 20–25 s | Payoff | The boat turns toward the harbor guided by the beam; the crew cheers. | Wide establishing, beam crossing. | **Max:** “They see it! Great job!” | FOUND! | Horn answer, warm swell. | Boat heading to harbor lights; crew at foot of tower. |
+| 1 | 0–5 s | Hook: lost lantern | The lantern flickers weakly in the fog. | Wide establishing shot pushing slowly in to a medium shot of Max, subject inside central 80%. | **Max:** “We need a light they can see!” | A LOST LIGHT | Waves, fog horn, low strings. | Max medium shot, walkie-talkie raised, determined; boat's dim lantern visible small in the background. |
+| 2 | 5–10 s | Explain: lens | At the plan table under a work lamp, Luna switches on a bare bulb: its glow spreads in every direction and fades. | Macro low shot of the bulb and ring, then a medium two-shot. | **Luna:** “A lens bends light into one beam.” | LENS = BEAM | Glass chime, soft hum. | One bright beam from the ring across the table, Luna smiling, Max wide-eyed. |
+| 3 | 10–15 s | Lift the lens | Bob operates the crane; the boom lifts the glass lens ring slowly up the tower's side. | Low wide tilt-up following the lift, then a medium on Bob at the controls. | **Bob:** “Lens going up. Slow and steady.” | LENS LIFT | Crane whine, glass clink. | Lens ring seated around the lamp, crane boom held steady, Bob giving a thumbs-up. |
+| 4 | 15–20 s | Complication and solution | Inside the lantern room, Luna flicks the switch: the light is dim and scattered. | Medium shot of Luna through the lantern-room glass, then a wide cut to the beam sweeping. | **Luna:** “Align the lamp… and it works.” | ALIGN IT | Switch click, rising hum. | A focused beam sweeping across the fog; Luna smiling at the controls. |
+| 5 | 20–25 s | Payoff | The beam sweeps over the toy boat; the lantern brightens in reply and the boat turns toward the harbor lights at camera-left. | Wide, slow pull-back with the beam crossing the frame. | **Max:** “They see it! Great job!” | FOUND! | Horn answer, warm swell. | Boat heading toward harbor lights, crew cheering at the tower foot, beam overhead. |
 
 ## F. AI video prompts — one per scene
 
@@ -85,12 +85,12 @@ CHARACTER LOCKS (visible characters only: Max):
   Single character in shot; keep canonical proportions.
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
-OPENING FRAME: Foggy dark sea; a tiny toy boat with a dim lantern drifts near rocks.
-ACTION (chronological): Max on the headland sees the boat and lifts his walkie-talkie.
-CAMERA: Wide to medium push-in.
+OPENING FRAME: Wide, dark foggy sea at night; a tiny toy boat with a dim yellow lantern drifts toward jagged grey rocks; the unlit tapered tower stands on the headland at camera-right.
+ACTION (chronological): The lantern flickers weakly in the fog. Max, on the headland in work-light glow, raises his walkie-talkie and squints at the boat. Small waves slap the rocks. He turns toward the tower.
+CAMERA: Wide establishing shot pushing slowly in to a medium shot of Max, subject inside central 80%.
 LIGHTING: Practical work lights, warm windows, cool moonlight from camera-left; beam in S5.
 CONTINUITY: First scene: establish the project and site geography exactly as follows: Site: A tapered white-and-grey lighthouse on a rocky headland at camera-right; the harbor lights are far at camera-left; rocks below. Time/weather: Night, light fog. Keep screen direction: Boat approaches from camera-right to left in S5; tower on the right. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: Max determined, hand on walkie-talkie, boat in the distance.
+ENDING FRAME: Max medium shot, walkie-talkie raised, determined; boat's dim lantern visible small in the background.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No people on the boat, no crowd, no sinking boat.
 ```
 
@@ -105,12 +105,12 @@ CHARACTER LOCKS (visible characters only: Luna, Max):
   Height relationship (fixed): Max 100%, Luna 97.7%, Bob 95.4% — Max tallest, Bob shortest and stockiest; the differences are subtle.
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
-OPENING FRAME: Max determined, hand on walkie-talkie, boat in the distance.
-ACTION (chronological): At the plan table with a work lamp, Luna shows a bare lamp's light scattering; she places a curved glass ring and the light snaps into a beam.
-CAMERA: Macro close-up of the lamp and ring.
+OPENING FRAME: Max medium shot, walkie-talkie raised, determined; boat's dim lantern visible small in the background.
+ACTION (chronological): At the plan table under a work lamp, Luna switches on a bare bulb: its glow spreads in every direction and fades. She slides a curved glass ring around the bulb; the light gathers into one bright beam across the table onto a model rock. Max leans in, mouth open.
+CAMERA: Macro low shot of the bulb and ring, then a medium two-shot.
 LIGHTING: Practical work lights, warm windows, cool moonlight from camera-left; beam in S5.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Max determined, hand on walkie-talkie, boat in the distance. Site: A tapered white-and-grey lighthouse on a rocky headland at camera-right; the harbor lights are far at camera-left; rocks below. Time/weather: Night, light fog. Keep screen direction: Boat approaches from camera-right to left in S5; tower on the right. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: Beam on the table, Luna smiling.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Max medium shot, walkie-talkie raised, determined; boat's dim lantern visible small in the background. Site: A tapered white-and-grey lighthouse on a rocky headland at camera-right; the harbor lights are far at camera-left; rocks below. Time/weather: Night, light fog. Keep screen direction: Boat approaches from camera-right to left in S5; tower on the right. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+ENDING FRAME: One bright beam from the ring across the table, Luna smiling, Max wide-eyed.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No people on the boat, no crowd, no sinking boat.
 ```
 
@@ -124,12 +124,12 @@ CHARACTER LOCKS (visible characters only: Bob):
   Single character in shot; keep canonical proportions.
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
-OPENING FRAME: Beam on the table, Luna smiling.
-ACTION (chronological): Bob operates the crane and lifts the lens ring to the lantern room; the ring settles over the lamp.
-CAMERA: Low wide of tower and crane, tilt up.
+OPENING FRAME: Low wide of the finished tower with the lantern room empty at the top; yellow mobile crane beside it.
+ACTION (chronological): Bob operates the crane; the boom lifts the glass lens ring slowly up the tower's side. Max and Luna watch from clear ground, not beneath the load. The ring settles over the lamp in the lantern room.
+CAMERA: Low wide tilt-up following the lift, then a medium on Bob at the controls.
 LIGHTING: Practical work lights, warm windows, cool moonlight from camera-left; beam in S5.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Beam on the table, Luna smiling. Site: A tapered white-and-grey lighthouse on a rocky headland at camera-right; the harbor lights are far at camera-left; rocks below. Time/weather: Night, light fog. Keep screen direction: Boat approaches from camera-right to left in S5; tower on the right. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: Lens ring seated at the tower top.
+CONTINUITY: Scene starts from the exact end state of the previous scene: One bright beam from the ring across the table, Luna smiling, Max wide-eyed. Site: A tapered white-and-grey lighthouse on a rocky headland at camera-right; the harbor lights are far at camera-left; rocks below. Time/weather: Night, light fog. Keep screen direction: Boat approaches from camera-right to left in S5; tower on the right. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+ENDING FRAME: Lens ring seated around the lamp, crane boom held steady, Bob giving a thumbs-up.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No people on the boat, no crowd, no sinking boat.
 ```
 
@@ -143,12 +143,12 @@ CHARACTER LOCKS (visible characters only: Luna):
   Single character in shot; keep canonical proportions.
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
-OPENING FRAME: Lens ring seated at the tower top.
-ACTION (chronological): Luna switches on: the light scatters dimly. She adjusts the lamp; the beam forms and sweeps.
-CAMERA: Medium shot of Luna then the lantern room.
+OPENING FRAME: Lens ring seated around the lamp, crane boom held steady, Bob giving a thumbs-up.
+ACTION (chronological): Inside the lantern room, Luna flicks the switch: the light is dim and scattered. She nudges the lamp inward to the ring's centre; the light snaps into one strong beam that sweeps out across the foggy sea.
+CAMERA: Medium shot of Luna through the lantern-room glass, then a wide cut to the beam sweeping.
 LIGHTING: Practical work lights, warm windows, cool moonlight from camera-left; beam in S5.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Lens ring seated at the tower top. Site: A tapered white-and-grey lighthouse on a rocky headland at camera-right; the harbor lights are far at camera-left; rocks below. Time/weather: Night, light fog. Keep screen direction: Boat approaches from camera-right to left in S5; tower on the right. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: Beam sweeping over the sea.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Lens ring seated around the lamp, crane boom held steady, Bob giving a thumbs-up. Site: A tapered white-and-grey lighthouse on a rocky headland at camera-right; the harbor lights are far at camera-left; rocks below. Time/weather: Night, light fog. Keep screen direction: Boat approaches from camera-right to left in S5; tower on the right. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+ENDING FRAME: A focused beam sweeping across the fog; Luna smiling at the controls.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No people on the boat, no crowd, no sinking boat.
 ```
 
@@ -164,12 +164,12 @@ CHARACTER LOCKS (visible characters only: Max, Luna, Bob):
   Height relationship (fixed): Max 100%, Luna 97.7%, Bob 95.4% — Max tallest, Bob shortest and stockiest; the differences are subtle.
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
-OPENING FRAME: Beam sweeping over the sea.
-ACTION (chronological): The boat turns toward the harbor guided by the beam; the crew cheers.
-CAMERA: Wide establishing, beam crossing.
+OPENING FRAME: A focused beam sweeping across the fog; Luna smiling at the controls.
+ACTION (chronological): The beam sweeps over the toy boat; the lantern brightens in reply and the boat turns toward the harbor lights at camera-left. The crew cheers at the foot of the tower.
+CAMERA: Wide, slow pull-back with the beam crossing the frame.
 LIGHTING: Practical work lights, warm windows, cool moonlight from camera-left; beam in S5.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Beam sweeping over the sea. Site: A tapered white-and-grey lighthouse on a rocky headland at camera-right; the harbor lights are far at camera-left; rocks below. Time/weather: Night, light fog. Keep screen direction: Boat approaches from camera-right to left in S5; tower on the right. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: Boat heading to harbor lights; crew at foot of tower.
+CONTINUITY: Scene starts from the exact end state of the previous scene: A focused beam sweeping across the fog; Luna smiling at the controls. Site: A tapered white-and-grey lighthouse on a rocky headland at camera-right; the harbor lights are far at camera-left; rocks below. Time/weather: Night, light fog. Keep screen direction: Boat approaches from camera-right to left in S5; tower on the right. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+ENDING FRAME: Boat heading toward harbor lights, crew cheering at the tower foot, beam overhead.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No people on the boat, no crowd, no sinking boat.
 ```
 

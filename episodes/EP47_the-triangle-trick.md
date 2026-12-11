@@ -54,22 +54,22 @@ Stands alone: no prior episode needed.
 - **Equipment used:** Steel test frame, diagonal brace bar, bolts, hand wrench.
 - **Screen direction / camera geography:** Frame sways left↔right in S1; characters on the camera side.
 - **Project condition before Scene 1:** Square frame without brace, loosely jointed so it sways.
-- **After Scene 1:** Frame still swaying slightly; Max's brows raised.
-- **After Scene 2:** Triangle model rigid in Luna's fingers.
-- **After Scene 3:** Diagonal bolted; frame forms two triangles.
-- **After Scene 4:** Frame unmoved; Max amazed.
-- **After Scene 5:** Braced towers, crew celebrating.
+- **After Scene 1:** Frame still swaying slightly, Max's eyebrows raised, hand held out.
+- **After Scene 2:** Cardboard triangle model rigid in Luna's fingers, Max nodding.
+- **After Scene 3:** Diagonal bar bolted corner to corner, Bob stepping back with the wrench.
+- **After Scene 4:** Braced frame motionless, Max amazed, Bob grinning.
+- **After Scene 5:** Braced towers behind the crew, Luna holding the triangle, all smiling.
 - **Final project condition:** Frame with diagonal brace bolted corner to corner, motionless.
 
 ## E. Scene-by-scene storyboard
 
 | Scene | Time | Purpose | Visual action | Camera | Dialogue/VO | On-screen caption | SFX/Music | End state |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 0–5 s | Hook: wobble | Max gives the frame a light push; it sways left-right like jelly while he steps back with wide eyes. | Medium, slight low angle, locked. | **Max:** “Why is it so wobbly?” | WOBBLY | Metal creak, boing. | Frame still swaying slightly; Max's brows raised. |
-| 2 | 5–10 s | Explain: square vs. triangle | At her table, Luna pushes the cardboard square: it folds into a diamond. | Macro close-up on the cardboard model. | **Luna:** “A square folds. A triangle can't.” | TRIANGLES ARE RIGID | Cardboard flex, pop. | Triangle model rigid in Luna's fingers. |
-| 3 | 10–15 s | Build: add the brace | Bob lifts the bar corner to corner, lines up the bolt holes and tightens the bolts at both ends; the frame becomes two triangles. | Medium tracking shot, then a macro of the bolt. | **Bob:** “Diagonal brace. Bolted!” | ADD A DIAGONAL | Bolt ratchet. | Diagonal bolted; frame forms two triangles. |
-| 4 | 15–20 s | Test: still | Max pushes at the top and then harder; nothing moves. | Medium shot, same angle as S1. | **Max:** “It doesn't move at all!” | STILL | Solid thunk. | Frame unmoved; Max amazed. |
-| 5 | 20–25 s | Payoff | Pull-back: braced scaffold towers behind the crew; Luna holds up the triangle model; Max and Bob high-five. | Wide pull-back with towers and crew centred. | **Luna:** “Triangles keep their shape.” | TRIANGLES WIN | Swell. | Braced towers, crew celebrating. |
+| 1 | 0–5 s | Hook: wobble | Max leans an open hand on the top bar of the square steel frame and gives it a firm push. | Medium, slight low angle, locked. | **Max:** “Why is it so wobbly?” | WOBBLY | Metal creak, boing. | Frame still swaying slightly, Max's eyebrows raised, hand held out. |
+| 2 | 5–10 s | Explain: square vs. triangle | Luna pushes the square from one corner and it folds into a diamond. | Macro close-up on the cardboard model. | **Luna:** “A square folds. A triangle can't.” | TRIANGLES ARE RIGID | Cardboard flex, pop. | Cardboard triangle model rigid in Luna's fingers, Max nodding. |
+| 3 | 10–15 s | Build: add the brace | Bob lifts a charcoal diagonal bar, lines it up from one lower corner to the opposite upper corner, and tightens a bolt at each end with a hand wrench. | Medium tracking shot, then a macro of the bolt. | **Bob:** “Diagonal brace. Bolted!” | ADD A DIAGONAL | Bolt ratchet. | Diagonal bar bolted corner to corner, Bob stepping back with the wrench. |
+| 4 | 15–20 s | Test: still | Max puts both hands on the top bar and pushes hard; nothing moves. | Medium shot, same angle as S1. | **Max:** “It doesn't move at all!” | STILL | Solid thunk. | Braced frame motionless, Max amazed, Bob grinning. |
+| 5 | 20–25 s | Payoff | Wide pull-back: three braced scaffold towers stand behind the crew in golden light. | Wide pull-back with towers and crew centred. | **Luna:** “Triangles keep their shape.” | TRIANGLES WIN | Swell. | Braced towers behind the crew, Luna holding the triangle, all smiling. |
 
 ## F. AI video prompts — one per scene
 
@@ -86,11 +86,11 @@ CHARACTER LOCKS (visible characters only: Max):
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
 OPENING FRAME: Medium shot of a square steel frame; Max's hand on its top bar.
-ACTION (chronological): Max gives the frame a light push; it sways left-right like jelly while he steps back with wide eyes.
+ACTION (chronological): Max leans an open hand on the top bar of the square steel frame and gives it a firm push. The frame sways left and right like jelly while he steps back with wide eyes.
 CAMERA: Medium, slight low angle, locked.
 LIGHTING: Sun from camera-left; golden at S5.
 CONTINUITY: First scene: establish the project and site geography exactly as follows: Site: Square steel test frame (two uprights, two crossbars) centre-left on flat ground; Luna's folding table at camera-right with cardboard-strip model; half-built grey brick wall behind. Time/weather: Afternoon, clear. Keep screen direction: Frame sways left↔right in S1; characters on the camera side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: Frame still swaying slightly; Max's brows raised.
+ENDING FRAME: Frame still swaying slightly, Max's eyebrows raised, hand held out.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No one climbing the frame, no collapse, no sparks.
 ```
 
@@ -104,12 +104,12 @@ CHARACTER LOCKS (visible characters only: Luna):
   Single character in shot; keep canonical proportions.
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
-OPENING FRAME: Frame still swaying slightly; Max's brows raised.
-ACTION (chronological): At her table, Luna pushes the cardboard square: it folds into a diamond. She adds a diagonal strip and pushes again: it holds.
+OPENING FRAME: Macro of Luna's hands holding a cardboard-strip square on the plan table.
+ACTION (chronological): Luna pushes the square from one corner and it folds into a diamond. She adds a diagonal cardboard strip with brass fasteners and pushes again; it stays rigid. Max leans in beside her.
 CAMERA: Macro close-up on the cardboard model.
 LIGHTING: Sun from camera-left; golden at S5.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Frame still swaying slightly; Max's brows raised. Site: Square steel test frame (two uprights, two crossbars) centre-left on flat ground; Luna's folding table at camera-right with cardboard-strip model; half-built grey brick wall behind. Time/weather: Afternoon, clear. Keep screen direction: Frame sways left↔right in S1; characters on the camera side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: Triangle model rigid in Luna's fingers.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Frame still swaying slightly, Max's eyebrows raised, hand held out. Site: Square steel test frame (two uprights, two crossbars) centre-left on flat ground; Luna's folding table at camera-right with cardboard-strip model; half-built grey brick wall behind. Time/weather: Afternoon, clear. Keep screen direction: Frame sways left↔right in S1; characters on the camera side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+ENDING FRAME: Cardboard triangle model rigid in Luna's fingers, Max nodding.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No one climbing the frame, no collapse, no sparks.
 ```
 
@@ -124,11 +124,11 @@ CHARACTER LOCKS (visible characters only: Bob):
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
 OPENING FRAME: Medium: Bob beside the frame holding a diagonal steel bar.
-ACTION (chronological): Bob lifts the bar corner to corner, lines up the bolt holes and tightens the bolts at both ends; the frame becomes two triangles.
+ACTION (chronological): Bob lifts a charcoal diagonal bar, lines it up from one lower corner to the opposite upper corner, and tightens a bolt at each end with a hand wrench. The frame now forms two triangles.
 CAMERA: Medium tracking shot, then a macro of the bolt.
 LIGHTING: Sun from camera-left; golden at S5.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Triangle model rigid in Luna's fingers. Site: Square steel test frame (two uprights, two crossbars) centre-left on flat ground; Luna's folding table at camera-right with cardboard-strip model; half-built grey brick wall behind. Time/weather: Afternoon, clear. Keep screen direction: Frame sways left↔right in S1; characters on the camera side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: Diagonal bolted; frame forms two triangles.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Cardboard triangle model rigid in Luna's fingers, Max nodding. Site: Square steel test frame (two uprights, two crossbars) centre-left on flat ground; Luna's folding table at camera-right with cardboard-strip model; half-built grey brick wall behind. Time/weather: Afternoon, clear. Keep screen direction: Frame sways left↔right in S1; characters on the camera side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+ENDING FRAME: Diagonal bar bolted corner to corner, Bob stepping back with the wrench.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No one climbing the frame, no collapse, no sparks.
 ```
 
@@ -143,12 +143,12 @@ CHARACTER LOCKS (visible characters only: Max, Bob):
   Height relationship (fixed): Max 100%, Luna 97.7%, Bob 95.4% — Max tallest, Bob shortest and stockiest; the differences are subtle.
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
-OPENING FRAME: Diagonal bolted; frame forms two triangles.
-ACTION (chronological): Max pushes at the top and then harder; nothing moves. Bob grins; Max's jaw drops.
+OPENING FRAME: Diagonal bar bolted corner to corner, Bob stepping back with the wrench.
+ACTION (chronological): Max puts both hands on the top bar and pushes hard; nothing moves. He pushes again, then turns to Bob with his jaw dropped. Bob grins.
 CAMERA: Medium shot, same angle as S1.
 LIGHTING: Sun from camera-left; golden at S5.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Diagonal bolted; frame forms two triangles. Site: Square steel test frame (two uprights, two crossbars) centre-left on flat ground; Luna's folding table at camera-right with cardboard-strip model; half-built grey brick wall behind. Time/weather: Afternoon, clear. Keep screen direction: Frame sways left↔right in S1; characters on the camera side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: Frame unmoved; Max amazed.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Diagonal bar bolted corner to corner, Bob stepping back with the wrench. Site: Square steel test frame (two uprights, two crossbars) centre-left on flat ground; Luna's folding table at camera-right with cardboard-strip model; half-built grey brick wall behind. Time/weather: Afternoon, clear. Keep screen direction: Frame sways left↔right in S1; characters on the camera side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+ENDING FRAME: Braced frame motionless, Max amazed, Bob grinning.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No one climbing the frame, no collapse, no sparks.
 ```
 
@@ -164,12 +164,12 @@ CHARACTER LOCKS (visible characters only: Max, Luna, Bob):
   Height relationship (fixed): Max 100%, Luna 97.7%, Bob 95.4% — Max tallest, Bob shortest and stockiest; the differences are subtle.
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
-OPENING FRAME: Frame unmoved; Max amazed.
-ACTION (chronological): Pull-back: braced scaffold towers behind the crew; Luna holds up the triangle model; Max and Bob high-five.
+OPENING FRAME: Braced frame motionless, Max amazed, Bob grinning.
+ACTION (chronological): Wide pull-back: three braced scaffold towers stand behind the crew in golden light. Luna holds up the cardboard triangle; Max and Bob high-five.
 CAMERA: Wide pull-back with towers and crew centred.
 LIGHTING: Golden hour.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Frame unmoved; Max amazed. Site: Square steel test frame (two uprights, two crossbars) centre-left on flat ground; Luna's folding table at camera-right with cardboard-strip model; half-built grey brick wall behind. Time/weather: Afternoon, clear. Keep screen direction: Frame sways left↔right in S1; characters on the camera side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: Braced towers, crew celebrating.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Braced frame motionless, Max amazed, Bob grinning. Site: Square steel test frame (two uprights, two crossbars) centre-left on flat ground; Luna's folding table at camera-right with cardboard-strip model; half-built grey brick wall behind. Time/weather: Afternoon, clear. Keep screen direction: Frame sways left↔right in S1; characters on the camera side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+ENDING FRAME: Braced towers behind the crew, Luna holding the triangle, all smiling.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No one climbing the frame, no collapse, no sparks.
 ```
 

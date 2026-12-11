@@ -54,10 +54,10 @@ Stands alone: no prior episode needed.
 - **Equipment used:** Crane, poles, transformer.
 - **Screen direction / camera geography:** Action reads left→right; camera stays on one side.
 - **Project condition before Scene 1:** House dark.
-- **After Scene 1:** House dark.
-- **After Scene 2:** Sketch.
-- **After Scene 3:** Poles up.
-- **After Scene 4:** Ready.
+- **After Scene 1:** House dark, Max puzzled.
+- **After Scene 2:** Sketch complete, Luna pointing.
+- **After Scene 3:** Transformer on the pole.
+- **After Scene 4:** Safe distance kept.
 - **After Scene 5:** House lit.
 - **Final project condition:** House lit.
 
@@ -65,11 +65,11 @@ Stands alone: no prior episode needed.
 
 | Scene | Time | Purpose | Visual action | Camera | Dialogue/VO | On-screen caption | SFX/Music | End state |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 0–5 s | Hook | Max flips a switch; nothing. | Medium. | **Max:** “No lights! Why?” | NO POWER | Click. | House dark. |
-| 2 | 5–10 s | Explain | Luna sketches plant to house. | Close-up. | **Luna:** “Power travels along lines.” | LINES | Chime. | Sketch. |
-| 3 | 10–15 s | Build | Bob raises poles and a transformer. | Wide. | **Bob:** “Transformer up!” | TRANSFORMER | Clank. | Poles up. |
-| 4 | 15–20 s | Check | Luna checks the connection from a safe distance. | Medium. | **Luna:** “Stay clear of the lines.” | STAY CLEAR | Chime. | Ready. |
-| 5 | 20–25 s | Payoff | The house lights up. | Wide. | **Max:** “Lights on!” | LIGHTS ON | Swell. | House lit. |
+| 1 | 0–5 s | Hook | Max flips a switch in a dark house; nothing happens. | Medium. | **Max:** “No lights! Why?” | NO POWER | Click. | House dark, Max puzzled. |
+| 2 | 5–10 s | Explain | Luna sketches power plant, poles and house on her tablet; a glowing line travels along the sketch. | Close-up. | **Luna:** “Power travels along lines.” | LINES | Chime. | Sketch complete, Luna pointing. |
+| 3 | 10–15 s | Build | Bob's crane lifts a transformer onto a pole while Max and Luna watch from a safe distance away from any wires. | Wide. | **Bob:** “Transformer up!” | TRANSFORMER | Clank. | Transformer on the pole. |
+| 4 | 15–20 s | Check | Luna checks the connection from a marked safe distance and holds a hand out to keep Max back. | Medium. | **Luna:** “Stay clear of the lines.” | STAY CLEAR | Chime. | Safe distance kept. |
+| 5 | 20–25 s | Payoff | The house lights up in the dusk; the crew cheers. | Wide. | **Max:** “Lights on!” | LIGHTS ON | Swell. | House lit. |
 
 ## F. AI video prompts — one per scene
 
@@ -86,11 +86,11 @@ CHARACTER LOCKS (visible characters only: Max):
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
 OPENING FRAME: Dark house.
-ACTION (chronological): Max flips a switch; nothing.
+ACTION (chronological): Max flips a switch in a dark house; nothing happens. He looks puzzled.
 CAMERA: Medium.
 LIGHTING: Warm dusk.
 CONTINUITY: First scene: establish the project and site geography exactly as follows: Site: Plant left; poles across the middle; house right. Time/weather: Dusk. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: House dark.
+ENDING FRAME: House dark, Max puzzled.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No one touching wires.
 ```
 
@@ -105,11 +105,11 @@ CHARACTER LOCKS (visible characters only: Luna):
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
 OPENING FRAME: Luna's plan.
-ACTION (chronological): Luna sketches plant to house.
+ACTION (chronological): Luna sketches power plant, poles and house on her tablet; a glowing line travels along the sketch.
 CAMERA: Close-up.
 LIGHTING: Warm dusk.
-CONTINUITY: Scene starts from the exact end state of the previous scene: House dark. Site: Plant left; poles across the middle; house right. Time/weather: Dusk. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: Sketch.
+CONTINUITY: Scene starts from the exact end state of the previous scene: House dark, Max puzzled. Site: Plant left; poles across the middle; house right. Time/weather: Dusk. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+ENDING FRAME: Sketch complete, Luna pointing.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No one touching wires.
 ```
 
@@ -124,11 +124,11 @@ CHARACTER LOCKS (visible characters only: Bob):
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
 OPENING FRAME: Pole site.
-ACTION (chronological): Bob raises poles and a transformer.
+ACTION (chronological): Bob's crane lifts a transformer onto a pole while Max and Luna watch from a safe distance away from any wires.
 CAMERA: Wide.
 LIGHTING: Warm dusk.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Sketch. Site: Plant left; poles across the middle; house right. Time/weather: Dusk. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: Poles up.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Sketch complete, Luna pointing. Site: Plant left; poles across the middle; house right. Time/weather: Dusk. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+ENDING FRAME: Transformer on the pole.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No one touching wires.
 ```
 
@@ -144,11 +144,11 @@ CHARACTER LOCKS (visible characters only: Luna, Max):
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
 OPENING FRAME: Panel.
-ACTION (chronological): Luna checks the connection from a safe distance.
+ACTION (chronological): Luna checks the connection from a marked safe distance and holds a hand out to keep Max back.
 CAMERA: Medium.
 LIGHTING: Warm dusk.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Poles up. Site: Plant left; poles across the middle; house right. Time/weather: Dusk. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
-ENDING FRAME: Ready.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Transformer on the pole. Site: Plant left; poles across the middle; house right. Time/weather: Dusk. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+ENDING FRAME: Safe distance kept.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No one touching wires.
 ```
 
@@ -165,10 +165,10 @@ CHARACTER LOCKS (visible characters only: Max, Luna, Bob):
 WORLD LOCK: Set the scene in the canonical MICRO BUILD miniature construction universe: premium stylized 3D animated world, tiny professional construction crew, consistent miniature scale, tactile concrete/soil/steel/timber materials, organized worksite, construction-yellow machinery with charcoal details, safety barriers and believable equipment operation. Preserve the same site layout, object scale, project progress, weather, lighting direction and screen geography across connected scenes. The completed project must match the construction shown.
 STYLE: Premium stylized 3D animated-feature aesthetic, family-friendly, expressive character animation, tactile miniature construction environment, coherent physical interactions, cinematic lighting, smooth motivated camera movement, vertical 9:16 composition. Keep key action inside the central 80% of the frame width; leave the top ~13% and bottom ~22% of the frame free of essential action (caption/interface zones).
 OPENING FRAME: House.
-ACTION (chronological): The house lights up.
+ACTION (chronological): The house lights up in the dusk; the crew cheers.
 CAMERA: Wide.
 LIGHTING: Dusk glow.
-CONTINUITY: Scene starts from the exact end state of the previous scene: Ready. Site: Plant left; poles across the middle; house right. Time/weather: Dusk. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
+CONTINUITY: Scene starts from the exact end state of the previous scene: Safe distance kept. Site: Plant left; poles across the middle; house right. Time/weather: Dusk. Keep screen direction: Action reads left→right; camera stays on one side. Keep unchanged: costumes, character heights, site geography, equipment positions unless moved in this scene.
 ENDING FRAME: House lit.
 NEGATIVE PROMPT: No character redesign, no costume changes, no scale drift, no extra limbs, no fused fingers, no duplicate characters, no floating tools, no object teleportation, no impossible machinery or physics, no inconsistent site geography, no identity drift, no random text, no text artifacts, no captions, no watermark, no logo, no photorealistic humans, no flat 2D look. No one touching wires.
 ```
