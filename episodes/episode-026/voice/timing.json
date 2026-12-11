@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "Why do narrow things tip easily?",
+  "raw": "Why do narrow things tip easily?",
+  "at": 0.15,
+  "dur": 1.84,
+  "end": 1.99,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "A tall, narrow block on a tilting board.",
+   "raw": "A tall, narrow block on a tilting board.",
+   "at": 0.4,
+   "dur": 2.099,
+   "end": 2.499,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "A small tilt, and over it goes.",
+   "raw": "A small tilt, and over it goes.",
+   "at": 5.3,
+   "dur": 1.852,
+   "end": 7.152,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Luna sets a wide block beside it.",
+   "raw": "Luna sets a wide block beside it.",
+   "at": 10.7,
+   "dur": 2.068,
+   "end": 12.768,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "Same height, wider base.",
+   "raw": "Same height, wider base.",
+   "at": 15.5,
+   "dur": 1.61,
+   "end": 17.11,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Both boards tilt together.",
+   "raw": "Both boards tilt together.",
+   "at": 20.5,
+   "dur": 1.41,
+   "end": 21.91,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "The narrow block falls; the wide one stays.",
+   "raw": "The narrow block falls; the wide one stays.",
+   "at": 25.5,
+   "dur": 3.019,
+   "end": 28.519,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "Wider base, safer stand.",
+   "raw": "Wider base, safer stand.",
+   "at": 32.5,
+   "dur": 2.314,
+   "end": 34.814,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Widen the base.",
+   "raw": "Widen the base.",
+   "at": 36.8,
+   "dur": 1.056,
+   "end": 37.856,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}
