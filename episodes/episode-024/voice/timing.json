@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "Why is steel stiffer than wood?",
+  "raw": "Why is steel stiffer than wood?",
+  "at": 0.15,
+  "dur": 1.726,
+  "end": 1.876,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "A wooden plank under a heavy crate.",
+   "raw": "A wooden plank under a heavy crate.",
+   "at": 0.4,
+   "dur": 1.947,
+   "end": 2.347,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "Wood bends more than you'd like.",
+   "raw": "Wood bends more than you'd like.",
+   "at": 5.3,
+   "dur": 1.632,
+   "end": 6.932,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Luna brings a steel bar, same size.",
+   "raw": "Luna brings a steel bar, same size.",
+   "at": 10.7,
+   "dur": 2.66,
+   "end": 13.36,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "Steel is far stiffer.",
+   "raw": "Steel is far stiffer.",
+   "at": 15.5,
+   "dur": 1.22,
+   "end": 16.72,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Same size, same crate, two materials.",
+   "raw": "Same size, same crate, two materials.",
+   "at": 20.5,
+   "dur": 3.211,
+   "end": 23.711,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "The wood sags; the steel barely moves.",
+   "raw": "The wood sags; the steel barely moves.",
+   "at": 25.5,
+   "dur": 2.842,
+   "end": 28.342,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "Steel resists bending better.",
+   "raw": "Steel resists bending better.",
+   "at": 32.5,
+   "dur": 1.68,
+   "end": 34.18,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Pick the right material.",
+   "raw": "Pick the right material.",
+   "at": 36.8,
+   "dur": 1.3,
+   "end": 38.1,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}
