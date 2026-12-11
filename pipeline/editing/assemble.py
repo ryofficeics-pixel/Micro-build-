@@ -67,7 +67,7 @@ def mix_audio(ep: str, out: Path):
     fc += (f"[nar]asplit=2[nar_a][nar_sc];"
            f"[mus][nar_sc]sidechaincompress=threshold=0.02:ratio=8:attack=20:release=400:makeup=1[mducked];"
            f"[nar_a][sfx][mducked]amix=inputs=3:normalize=0:duration=longest[mix];"
-           f"[mix]loudnorm=I={a['target_lufs']}:TP={a['true_peak_db']}:LRA=7,aresample={cfg['output']['audio_sample_rate']},"
+           f"[mix]loudnorm=I={a['target_lufs']}:TP={a['true_peak_db']}:LRA=7,alimiter=limit=0.78:level=disabled,aresample={cfg['output']['audio_sample_rate']},"
            f"atrim=0:{dur},asetpts=N/SR/TB,aformat=channel_layouts=stereo[out]")
     run(["ffmpeg", "-y", "-v", "error", *ins,
          "-filter_complex", fc, "-map", "[out]", "-ar", str(cfg['output']['audio_sample_rate']), out])
