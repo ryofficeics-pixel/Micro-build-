@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "Why does heavy go on bottom?",
+  "raw": "Why does heavy go on bottom?",
+  "at": 0.15,
+  "dur": 1.44,
+  "end": 1.59,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "Heavy block on top. One tiny bump, and it topples.",
+   "raw": "Heavy block on top. One tiny bump, and it topples.",
+   "at": 0.4,
+   "dur": 3.878,
+   "end": 4.278,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "Luna marks the center of gravity, the balance point.",
+   "raw": "Luna marks the *center of gravity*, the balance point.",
+   "at": 5.3,
+   "dur": 3.211,
+   "end": 8.511,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "With heavy on top, that point sits high.",
+   "raw": "With heavy on top, that point sits high.",
+   "at": 10.7,
+   "dur": 2.2,
+   "end": 12.9,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "A small tilt pushes it past the edge.",
+   "raw": "A small tilt pushes it past the edge.",
+   "at": 15.5,
+   "dur": 2.68,
+   "end": 18.18,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Bob restacks with the heavy block at the bottom.",
+   "raw": "Bob restacks with the heavy block at the bottom.",
+   "at": 20.5,
+   "dur": 2.12,
+   "end": 22.62,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "Now a bump just makes it wobble, and it settles back.",
+   "raw": "Now a bump just makes it wobble, and it settles back.",
+   "at": 25.5,
+   "dur": 2.54,
+   "end": 28.04,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "A low balance point means a steady stack.",
+   "raw": "A low balance point means a steady stack.",
+   "at": 32.5,
+   "dur": 2.327,
+   "end": 34.827,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Heavy goes on the bottom.",
+   "raw": "Heavy goes on the bottom.",
+   "at": 36.8,
+   "dur": 1.221,
+   "end": 38.021,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}
