@@ -1,0 +1,172 @@
+id = "episode-054"
+title = "Why Tall Columns Are Thick"
+slug = "tall-columns-thick"
+status = "test-production"
+learning_objective = "A slender column under a heavy load can bow sideways (buckle); a thicker column resists this much better."
+claim_check = "Qualitative demonstration of a real engineering principle; not a design rule or load rating."
+characters = ["Max", "Luna", "Bob"]
+sky = "day"
+tts_voice = "narrator"
+hook = "Why are tall columns thick?"
+
+[[scene]]
+id = "s1-hook"
+title = "Hook"
+start_frame = 0
+frames = 150
+location = "Build Yard — column test"
+camera = "front medium, push-in"
+characters = ["Max", "Luna", "Bob"]
+action = "The problem shows up on the naive version."
+props = ["two columns", "heavy crate on top"]
+lighting = "warm daylight"
+sfx = []
+transition = "hard cut"
+
+[[scene]]
+id = "s2-plan"
+title = "Idea"
+start_frame = 150
+frames = 450
+location = "Build Yard — column test"
+camera = "medium front"
+characters = ["Luna", "Max", "Bob"]
+action = "Luna explains the improved version next to it."
+props = ["two columns", "heavy crate on top"]
+lighting = "warm daylight"
+sfx = []
+transition = "hard cut"
+
+[[scene]]
+id = "s3-build"
+title = "Test"
+start_frame = 600
+frames = 360
+location = "Build Yard — column test"
+camera = "front tracking"
+characters = ["Bob", "Luna", "Max"]
+action = "Both are tested side by side."
+props = ["two columns", "heavy crate on top"]
+lighting = "warm daylight"
+sfx = []
+transition = "hard cut"
+
+[[scene]]
+id = "s4-result"
+title = "Result"
+start_frame = 960
+frames = 240
+location = "Build Yard — column test"
+camera = "wide, golden hour"
+characters = ["Max", "Luna", "Bob"]
+action = "Result: the improved version wins."
+props = ["two columns", "heavy crate on top"]
+lighting = "golden hour"
+sfx = []
+transition = "hard cut"
+
+[[scene]]
+id = "s5-end"
+title = "Brand end card"
+start_frame = 1200
+frames = 150
+location = "Build Yard — column test"
+camera = "front wide"
+characters = ["Max", "Luna", "Bob"]
+action = "Crew waves at the brand end card."
+props = ["two columns", "heavy crate on top"]
+lighting = "golden hour"
+sfx = []
+transition = "hard cut"
+
+[[line]]
+id = "n1"
+at = 0.4
+until = 4.8
+text = "A thin column takes a heavy load."
+
+[[line]]
+id = "n2"
+at = 5.3
+until = 10.6
+text = "Squeezed from above, it starts to bow."
+
+[[line]]
+id = "n3"
+at = 10.7
+until = 15.2
+text = "Max builds a much thicker column."
+
+[[line]]
+id = "n4"
+at = 15.5
+until = 19.6
+text = "Thicker columns resist bowing."
+
+[[line]]
+id = "n5"
+at = 20.5
+until = 25.0
+text = "Same load, thin column versus thick one."
+
+[[line]]
+id = "n6"
+at = 25.5
+until = 31.8
+text = "The thin column bows; the thick one stands firm."
+
+[[line]]
+id = "n7"
+at = 32.5
+until = 36.4
+text = "Thick columns stay straight."
+
+[[line]]
+id = "n8"
+at = 36.8
+until = 40.2
+text = "Go thick, stay straight."
+
+[[line]]
+id = "n9"
+at = 40.4
+until = 44.6
+text = "Small shapes, *big strength*. That's MICRO BUILD."
+
+[[sfx]]
+at = 0.5
+kind = "fold"
+dur = 4.0
+[[sfx]]
+at = 5.0
+kind = "fold"
+dur = 4.0
+[[sfx]]
+at = 12.0
+kind = "creak"
+dur = 1.5
+[[sfx]]
+at = 20.5
+kind = "fold"
+dur = 4.0
+[[sfx]]
+at = 25.0
+kind = "fold"
+dur = 4.0
+[[sfx]]
+at = 29.5
+kind = "fold"
+dur = 3.0
+[[sfx]]
+at = 38.3
+kind = "chime"
+dur = 1.2
+[[sfx]]
+at = 41.0
+kind = "chime"
+dur = 2.0
+
+[music]
+bpm = 104
+key = "C"
+style = "playful-light"

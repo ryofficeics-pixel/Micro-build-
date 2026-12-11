@@ -1,0 +1,20 @@
+{
+ "issues": [],
+ "checks": {
+  "heights": {
+   "Bob": 1.242,
+   "Luna": 1.272,
+   "Max": 1.302
+  },
+  "frames_character_in_view": {
+   "Bob": "22/22",
+   "Luna": "22/22",
+   "Max": "22/22"
+  },
+  "ground_contact_flagged": {},
+  "frame_range": [
+   1200,
+   1349
+  ]
+ }
+}
