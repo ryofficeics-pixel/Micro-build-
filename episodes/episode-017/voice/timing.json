@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "Is a screw secretly a ramp?",
+  "raw": "Is a screw secretly a ramp?",
+  "at": 0.15,
+  "dur": 1.652,
+  "end": 1.802,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "This board wobbles. Bob needs it held tight.",
+   "raw": "This board wobbles. Bob needs it held tight.",
+   "at": 0.4,
+   "dur": 2.664,
+   "end": 3.064,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "Luna picks a screw, not a nail.",
+   "raw": "Luna picks a *screw*, not a nail.",
+   "at": 5.3,
+   "dur": 2.321,
+   "end": 7.621,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Its thread is a ramp, wrapped around a rod.",
+   "raw": "Its thread is a *ramp*, wrapped around a rod.",
+   "at": 10.7,
+   "dur": 2.665,
+   "end": 13.365,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "Each turn climbs the ramp a tiny step.",
+   "raw": "Each turn climbs the ramp a tiny step.",
+   "at": 15.5,
+   "dur": 2.364,
+   "end": 17.864,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Many turns, small steps, big grip.",
+   "raw": "Many turns, small steps, big grip.",
+   "at": 20.5,
+   "dur": 2.794,
+   "end": 23.294,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "Bob turns and turns, and the screw pulls the boards together.",
+   "raw": "Bob turns and turns, and the screw pulls the boards together.",
+   "at": 25.5,
+   "dur": 3.348,
+   "end": 28.848,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "The thread locks into the wood.",
+   "raw": "The thread locks into the wood.",
+   "at": 32.5,
+   "dur": 1.542,
+   "end": 34.042,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "A screw is a spinning ramp.",
+   "raw": "A screw is a spinning ramp.",
+   "at": 36.8,
+   "dur": 1.626,
+   "end": 38.426,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}
