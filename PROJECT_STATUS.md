@@ -61,3 +61,8 @@ Resume: `for e in 017 018 019 020; do scripts/mb run episode-$e; done` (render i
 ## Hook intro (2026-12)
 - Episodes 001–016 re-voiced/re-assembled with a 3.0 s hook question: 1440 f / 48.0 s, QC PASS (0 fail) all 16. Body still 1350 f. See DECISIONS D-013.
 - Episodes 017–020 rendered with hook, QC PASS (0 fail) — all 20 episodes complete (48.0 s / 1440 f each).
+
+## Episodes 021-060 (kit-based)
+- Generated from `scripts/kit_episodes.py` via `scripts/gen_kit_episodes.py`; scenes use `pipeline/blender/kits.py` (10 parametric A/B kits).
+- Split (2026-12-11): this branch/session renders **021-039**. **040-060** (specs already in `scripts/kit_episodes.py`, episode.toml/scenes.py generated) go to another chat. Resume: `for n in $(seq 40 60); do scripts/mb run episode-0$n; done` (~100 min CPU each; resumable). Use a separate branch to avoid push conflicts.
+
