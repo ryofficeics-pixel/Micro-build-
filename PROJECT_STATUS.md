@@ -60,4 +60,4 @@ Resume: `for e in 017 018 019 020; do scripts/mb run episode-$e; done` (render i
 
 ## Hook intro (2026-12)
 - Episodes 001–016 re-voiced/re-assembled with a 3.0 s hook question: 1440 f / 48.0 s, QC PASS (0 fail) all 16. Body still 1350 f. See DECISIONS D-013.
-- Episodes 017–020 will include their hook when rendered (`episode.toml hook = ...` already set).
+- Episodes 017–020 rendered with hook, QC PASS (0 fail) — all 20 episodes complete (48.0 s / 1440 f each).
