@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "Why do deep beams bend less?",
+  "raw": "Why do deep beams bend less?",
+  "at": 0.15,
+  "dur": 1.996,
+  "end": 2.146,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "A thin plank, one heavy crate. Watch it sag.",
+   "raw": "A thin plank, one heavy crate. Watch it sag.",
+   "at": 0.4,
+   "dur": 3.255,
+   "end": 3.655,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "Thin wood bends a lot under load.",
+   "raw": "Thin wood bends a lot under load.",
+   "at": 5.3,
+   "dur": 1.972,
+   "end": 7.272,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Luna picks a deeper plank, same wood.",
+   "raw": "Luna picks a deeper plank, same wood.",
+   "at": 10.7,
+   "dur": 2.604,
+   "end": 13.304,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "Depth makes it stiff.",
+   "raw": "Depth makes it stiff.",
+   "at": 15.5,
+   "dur": 1.358,
+   "end": 16.858,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Same crate on both beams.",
+   "raw": "Same crate on both beams.",
+   "at": 20.5,
+   "dur": 1.851,
+   "end": 22.351,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "The thin one sags low; the deep one barely moves.",
+   "raw": "The thin one sags low; the deep one barely moves.",
+   "at": 25.5,
+   "dur": 3.516,
+   "end": 29.016,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "Deeper is better than wider.",
+   "raw": "Deeper is better than wider.",
+   "at": 32.5,
+   "dur": 1.407,
+   "end": 33.907,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Go deep, stay strong.",
+   "raw": "Go deep, stay strong.",
+   "at": 36.8,
+   "dur": 1.784,
+   "end": 38.584,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}
