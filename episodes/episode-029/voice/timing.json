@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "Why do ships carry ballast?",
+  "raw": "Why do ships carry ballast?",
+  "at": 0.15,
+  "dur": 1.478,
+  "end": 1.628,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "A tall boat shape, weight up high.",
+   "raw": "A tall boat shape, weight up high.",
+   "at": 0.4,
+   "dur": 2.033,
+   "end": 2.433,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "The red dot is its centre of weight.",
+   "raw": "The red dot is its centre of weight.",
+   "at": 5.3,
+   "dur": 2.279,
+   "end": 7.579,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Heavy ballast goes at the very bottom.",
+   "raw": "Heavy ballast goes at the very bottom.",
+   "at": 10.7,
+   "dur": 2.123,
+   "end": 12.823,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "Weight low makes it steady.",
+   "raw": "Weight low makes it steady.",
+   "at": 15.5,
+   "dur": 1.477,
+   "end": 16.977,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Same shape, ballast high or low.",
+   "raw": "Same shape, ballast high or low.",
+   "at": 20.5,
+   "dur": 2.631,
+   "end": 23.131,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "Top-heavy tips early; bottom-heavy stays up.",
+   "raw": "Top-heavy tips early; bottom-heavy stays up.",
+   "at": 25.5,
+   "dur": 2.763,
+   "end": 28.263,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "That's why ships carry ballast.",
+   "raw": "That's why ships carry ballast.",
+   "at": 32.5,
+   "dur": 1.538,
+   "end": 34.038,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Weight low wins.",
+   "raw": "Weight low wins.",
+   "at": 36.8,
+   "dur": 1.66,
+   "end": 38.46,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}
