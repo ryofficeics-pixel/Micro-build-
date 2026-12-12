@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "Why is a wheelbarrow easy?",
+  "raw": "Why is a wheelbarrow easy?",
+  "at": 0.15,
+  "dur": 1.622,
+  "end": 1.772,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "A heavy load, and a short handle.",
+   "raw": "A heavy load, and a short handle.",
+   "at": 0.4,
+   "dur": 2.139,
+   "end": 2.539,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "Close grips can't lift it.",
+   "raw": "Close grips can't lift it.",
+   "at": 5.3,
+   "dur": 1.408,
+   "end": 6.708,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Luna slides the grip farther back.",
+   "raw": "Luna slides the grip farther back.",
+   "at": 10.7,
+   "dur": 1.72,
+   "end": 12.42,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "More distance, more lifting power.",
+   "raw": "More distance, more lifting power.",
+   "at": 15.5,
+   "dur": 2.305,
+   "end": 17.805,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Same push, same load, different grips.",
+   "raw": "Same push, same load, different grips.",
+   "at": 20.5,
+   "dur": 2.439,
+   "end": 22.939,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "The short grip fails; the long grip lifts.",
+   "raw": "The short grip fails; the long grip lifts.",
+   "at": 25.5,
+   "dur": 2.696,
+   "end": 28.196,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "That's why barrow handles are long.",
+   "raw": "That's why barrow handles are long.",
+   "at": 32.5,
+   "dur": 1.852,
+   "end": 34.352,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Grip far, lift easy.",
+   "raw": "Grip far, lift easy.",
+   "at": 36.8,
+   "dur": 2.232,
+   "end": 39.032,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}
