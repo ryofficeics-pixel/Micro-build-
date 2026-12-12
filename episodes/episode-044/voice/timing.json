@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "Why do trampolines bounce us back?",
+  "raw": "Why do trampolines bounce us back?",
+  "at": 0.15,
+  "dur": 2.307,
+  "end": 2.457,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "Drop on a hard pad, and it just stops.",
+   "raw": "Drop on a hard pad, and it just stops.",
+   "at": 0.4,
+   "dur": 2.378,
+   "end": 2.778,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "No bounce, no cushion, no comfort.",
+   "raw": "No bounce, no cushion, no comfort.",
+   "at": 5.3,
+   "dur": 2.891,
+   "end": 8.191,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Luna lets it land on a spring.",
+   "raw": "Luna lets it land on a spring.",
+   "at": 10.7,
+   "dur": 1.66,
+   "end": 12.36,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "The spring squeezes, then pushes back.",
+   "raw": "The spring squeezes, then pushes back.",
+   "at": 15.5,
+   "dur": 1.882,
+   "end": 17.382,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Same egg, same height, two landings.",
+   "raw": "Same egg, same height, two landings.",
+   "at": 20.5,
+   "dur": 3.179,
+   "end": 23.679,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "Hard pad: splat. Spring: a big bounce back.",
+   "raw": "Hard pad: splat. Spring: a big bounce back.",
+   "at": 25.5,
+   "dur": 3.822,
+   "end": 29.322,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "Springs return the energy.",
+   "raw": "Springs return the energy.",
+   "at": 32.5,
+   "dur": 1.38,
+   "end": 33.88,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Squeeze and spring back.",
+   "raw": "Squeeze and spring back.",
+   "at": 36.8,
+   "dur": 1.622,
+   "end": 38.422,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}
