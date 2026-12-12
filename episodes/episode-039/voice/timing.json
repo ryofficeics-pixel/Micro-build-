@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "Why do big wheels ride smoother?",
+  "raw": "Why do big wheels ride smoother?",
+  "at": 0.15,
+  "dur": 2.218,
+  "end": 2.368,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "A tiny wheel hits a rough edge.",
+   "raw": "A tiny wheel hits a rough edge.",
+   "at": 0.4,
+   "dur": 2.438,
+   "end": 2.838,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "Small wheels jolt and stall.",
+   "raw": "Small wheels jolt and stall.",
+   "at": 5.3,
+   "dur": 1.996,
+   "end": 7.296,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Luna tries a larger wheel.",
+   "raw": "Luna tries a larger wheel.",
+   "at": 10.7,
+   "dur": 1.474,
+   "end": 12.174,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "Bigger wheels ride smoother.",
+   "raw": "Bigger wheels ride smoother.",
+   "at": 15.5,
+   "dur": 1.679,
+   "end": 17.179,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Same edge, two wheel sizes.",
+   "raw": "Same edge, two wheel sizes.",
+   "at": 20.5,
+   "dur": 2.05,
+   "end": 22.55,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "The tiny wheel stops; the big wheel rolls over.",
+   "raw": "The tiny wheel stops; the big wheel rolls over.",
+   "at": 25.5,
+   "dur": 2.76,
+   "end": 28.26,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "Big wheels smooth the road.",
+   "raw": "Big wheels smooth the road.",
+   "at": 32.5,
+   "dur": 1.936,
+   "end": 34.436,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Go big, ride smooth.",
+   "raw": "Go big, ride smooth.",
+   "at": 36.8,
+   "dur": 1.719,
+   "end": 38.519,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}
