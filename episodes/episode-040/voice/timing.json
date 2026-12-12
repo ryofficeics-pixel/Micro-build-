@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "Can a wheel climb a step?",
+  "raw": "Can a wheel climb a step?",
+  "at": 0.15,
+  "dur": 1.381,
+  "end": 1.531,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "Can a wheel climb a step? Not this one.",
+   "raw": "Can a wheel climb a step? Not this one.",
+   "at": 0.4,
+   "dur": 2.56,
+   "end": 2.96,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "It's too small for the step.",
+   "raw": "It's too small for the step.",
+   "at": 5.3,
+   "dur": 1.473,
+   "end": 6.773,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Bob picks a wheel taller than the step.",
+   "raw": "Bob picks a wheel taller than the step.",
+   "at": 10.7,
+   "dur": 1.988,
+   "end": 12.688,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "Taller than the step? It climbs.",
+   "raw": "Taller than the step? It climbs.",
+   "at": 15.5,
+   "dur": 2.067,
+   "end": 17.567,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Same step, two wheels.",
+   "raw": "Same step, two wheels.",
+   "at": 20.5,
+   "dur": 1.613,
+   "end": 22.113,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "The small wheel is blocked; the tall wheel climbs up.",
+   "raw": "The small wheel is blocked; the tall wheel climbs up.",
+   "at": 25.5,
+   "dur": 3.264,
+   "end": 28.764,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "Wheel size beats step size.",
+   "raw": "Wheel size beats step size.",
+   "at": 32.5,
+   "dur": 1.957,
+   "end": 34.457,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Roll tall, climb high.",
+   "raw": "Roll tall, climb high.",
+   "at": 36.8,
+   "dur": 1.92,
+   "end": 38.72,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}
