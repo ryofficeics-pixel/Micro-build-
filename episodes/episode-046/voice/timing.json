@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "How can a steel ship float?",
+  "raw": "How can a steel ship float?",
+  "at": 0.15,
+  "dur": 1.271,
+  "end": 1.421,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "A solid steel block goes in water. Glug.",
+   "raw": "A solid steel block goes in water. Glug.",
+   "at": 0.4,
+   "dur": 3.119,
+   "end": 3.519,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "It sinks right to the bottom.",
+   "raw": "It sinks right to the bottom.",
+   "at": 5.3,
+   "dur": 1.558,
+   "end": 6.858,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Luna shapes steel into a wide hull.",
+   "raw": "Luna shapes steel into a wide hull.",
+   "at": 10.7,
+   "dur": 2.384,
+   "end": 13.084,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "A hull displaces lots of water.",
+   "raw": "A hull displaces lots of water.",
+   "at": 15.5,
+   "dur": 2.021,
+   "end": 17.521,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Same steel, one block, one hull.",
+   "raw": "Same steel, one block, one hull.",
+   "at": 20.5,
+   "dur": 3.044,
+   "end": 23.544,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "The block sinks; the hull floats with cargo.",
+   "raw": "The block sinks; the hull floats with cargo.",
+   "at": 25.5,
+   "dur": 2.72,
+   "end": 28.22,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "Shape beats weight on water.",
+   "raw": "Shape beats weight on water.",
+   "at": 32.5,
+   "dur": 1.54,
+   "end": 34.04,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Spread out, stay up.",
+   "raw": "Spread out, stay up.",
+   "at": 36.8,
+   "dur": 1.264,
+   "end": 38.064,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}
