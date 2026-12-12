@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "Why do tractors have giant tires?",
+  "raw": "Why do tractors have giant tires?",
+  "at": 0.15,
+  "dur": 2.172,
+  "end": 2.322,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "A small tire meets a muddy bump.",
+   "raw": "A small tire meets a muddy bump.",
+   "at": 0.4,
+   "dur": 1.917,
+   "end": 2.317,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "It just can't get over.",
+   "raw": "It just can't get over.",
+   "at": 5.3,
+   "dur": 1.342,
+   "end": 6.642,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Max swaps in a giant tire.",
+   "raw": "Max swaps in a giant tire.",
+   "at": 10.7,
+   "dur": 2.065,
+   "end": 12.765,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "Giant tires roll over lumps.",
+   "raw": "Giant tires roll over lumps.",
+   "at": 15.5,
+   "dur": 1.82,
+   "end": 17.32,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Same bump, two tire sizes.",
+   "raw": "Same bump, two tire sizes.",
+   "at": 20.5,
+   "dur": 2.18,
+   "end": 22.68,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "The small tire stalls; the giant one climbs over.",
+   "raw": "The small tire stalls; the giant one climbs over.",
+   "at": 25.5,
+   "dur": 2.66,
+   "end": 28.16,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "That's why tractors have giant tires.",
+   "raw": "That's why tractors have giant tires.",
+   "at": 32.5,
+   "dur": 1.95,
+   "end": 34.45,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Bigger tires, rougher ground.",
+   "raw": "Bigger tires, rougher ground.",
+   "at": 36.8,
+   "dur": 1.878,
+   "end": 38.678,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}
