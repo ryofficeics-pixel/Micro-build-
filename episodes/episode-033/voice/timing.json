@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "Why do handles sit far out?",
+  "raw": "Why do handles sit far out?",
+  "at": 0.15,
+  "dur": 1.888,
+  "end": 2.038,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "A heavy door, and a push near the hinge.",
+   "raw": "A heavy door, and a push near the hinge.",
+   "at": 0.4,
+   "dur": 2.479,
+   "end": 2.879,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "Close to the hinge, it barely moves.",
+   "raw": "Close to the hinge, it barely moves.",
+   "at": 5.3,
+   "dur": 2.721,
+   "end": 8.021,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Max pushes far from the hinge instead.",
+   "raw": "Max pushes far from the hinge instead.",
+   "at": 10.7,
+   "dur": 2.583,
+   "end": 13.283,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "Far from the pivot, easier turning.",
+   "raw": "Far from the pivot, easier turning.",
+   "at": 15.5,
+   "dur": 2.158,
+   "end": 17.658,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Same push, two distances.",
+   "raw": "Same push, two distances.",
+   "at": 20.5,
+   "dur": 2.137,
+   "end": 22.637,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "The near push loses; the far push wins.",
+   "raw": "The near push loses; the far push wins.",
+   "at": 25.5,
+   "dur": 3.251,
+   "end": 28.751,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "That's why handles sit far out.",
+   "raw": "That's why handles sit far out.",
+   "at": 32.5,
+   "dur": 2.044,
+   "end": 34.544,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Push far, turn easy.",
+   "raw": "Push far, turn easy.",
+   "at": 36.8,
+   "dur": 1.743,
+   "end": 38.543,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}
