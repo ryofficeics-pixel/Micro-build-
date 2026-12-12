@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "Why are rafts wide and flat?",
+  "raw": "Why are rafts wide and flat?",
+  "at": 0.15,
+  "dur": 1.943,
+  "end": 2.093,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "A small block sinks like a stone.",
+   "raw": "A small block sinks like a stone.",
+   "at": 0.4,
+   "dur": 1.939,
+   "end": 2.339,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "It pushes aside too little water.",
+   "raw": "It pushes aside too little water.",
+   "at": 5.3,
+   "dur": 2.08,
+   "end": 7.38,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Bob spreads it into a wide raft.",
+   "raw": "Bob spreads it into a wide raft.",
+   "at": 10.7,
+   "dur": 2.048,
+   "end": 12.748,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "Wide shapes push more water.",
+   "raw": "Wide shapes push more water.",
+   "at": 15.5,
+   "dur": 1.864,
+   "end": 17.364,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Same material, two shapes.",
+   "raw": "Same material, two shapes.",
+   "at": 20.5,
+   "dur": 1.492,
+   "end": 21.992,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "The block sinks; the wide raft rides high.",
+   "raw": "The block sinks; the wide raft rides high.",
+   "at": 25.5,
+   "dur": 3.12,
+   "end": 28.62,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "Wide shapes float well.",
+   "raw": "Wide shapes float well.",
+   "at": 32.5,
+   "dur": 1.481,
+   "end": 33.981,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Spread wide, stay afloat.",
+   "raw": "Spread wide, stay afloat.",
+   "at": 36.8,
+   "dur": 1.616,
+   "end": 38.416,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}
