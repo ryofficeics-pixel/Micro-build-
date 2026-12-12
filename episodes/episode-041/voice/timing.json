@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "Why do springs soften landings?",
+  "raw": "Why do springs soften landings?",
+  "at": 0.15,
+  "dur": 1.739,
+  "end": 1.889,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "An egg drops onto a hard pad. Crack.",
+   "raw": "An egg drops onto a hard pad. Crack.",
+   "at": 0.4,
+   "dur": 3.188,
+   "end": 3.588,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "Hard stops are harsh on fragile things.",
+   "raw": "Hard stops are harsh on fragile things.",
+   "at": 5.3,
+   "dur": 2.28,
+   "end": 7.58,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Luna adds a spring under the next one.",
+   "raw": "Luna adds a spring under the next one.",
+   "at": 10.7,
+   "dur": 2.032,
+   "end": 12.732,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "A spring gives way slowly.",
+   "raw": "A spring gives way slowly.",
+   "at": 15.5,
+   "dur": 2.221,
+   "end": 17.721,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Same egg, same height, hard pad versus spring.",
+   "raw": "Same egg, same height, hard pad versus spring.",
+   "at": 20.5,
+   "dur": 3.759,
+   "end": 24.259,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "The hard pad cracks it; the spring bounces it back.",
+   "raw": "The hard pad cracks it; the spring bounces it back.",
+   "at": 25.5,
+   "dur": 2.954,
+   "end": 28.454,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "Springs soften a sudden stop.",
+   "raw": "Springs soften a sudden stop.",
+   "at": 32.5,
+   "dur": 1.652,
+   "end": 34.152,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Soft landings, safe eggs.",
+   "raw": "Soft landings, safe eggs.",
+   "at": 36.8,
+   "dur": 1.84,
+   "end": 38.64,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}
