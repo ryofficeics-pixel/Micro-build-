@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "Why do carts have big wheels?",
+  "raw": "Why do carts have big wheels?",
+  "at": 0.15,
+  "dur": 1.539,
+  "end": 1.689,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "A little wheel hits a bump and halts.",
+   "raw": "A little wheel hits a bump and halts.",
+   "at": 0.4,
+   "dur": 1.969,
+   "end": 2.369,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "Small wheels stop at every bump.",
+   "raw": "Small wheels stop at every bump.",
+   "at": 5.3,
+   "dur": 1.922,
+   "end": 7.222,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Bob fits big wheels to the cart.",
+   "raw": "Bob fits big wheels to the cart.",
+   "at": 10.7,
+   "dur": 1.783,
+   "end": 12.483,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "Big wheels climb the bump easily.",
+   "raw": "Big wheels climb the bump easily.",
+   "at": 15.5,
+   "dur": 2.252,
+   "end": 17.752,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Same bump, small wheel versus big wheel.",
+   "raw": "Same bump, small wheel versus big wheel.",
+   "at": 20.5,
+   "dur": 2.303,
+   "end": 22.803,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "The small wheel jams; the big wheel rolls on.",
+   "raw": "The small wheel jams; the big wheel rolls on.",
+   "at": 25.5,
+   "dur": 3.611,
+   "end": 29.111,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "That's why carts have big wheels.",
+   "raw": "That's why carts have big wheels.",
+   "at": 32.5,
+   "dur": 1.78,
+   "end": 34.28,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Big wheels, easy rides.",
+   "raw": "Big wheels, easy rides.",
+   "at": 36.8,
+   "dur": 1.68,
+   "end": 38.48,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}
