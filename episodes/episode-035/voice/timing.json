@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "How do you balance a seesaw?",
+  "raw": "How do you balance a seesaw?",
+  "at": 0.15,
+  "dur": 1.549,
+  "end": 1.699,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "A heavy box and a light box, same distance.",
+   "raw": "A heavy box and a light box, same distance.",
+   "at": 0.4,
+   "dur": 2.821,
+   "end": 3.221,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "The heavy side drops straight down.",
+   "raw": "The heavy side drops straight down.",
+   "at": 5.3,
+   "dur": 1.824,
+   "end": 7.124,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Bob slides the heavy box closer in.",
+   "raw": "Bob slides the heavy box closer in.",
+   "at": 10.7,
+   "dur": 2.122,
+   "end": 12.822,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "Closer means less turning power.",
+   "raw": "Closer means less turning power.",
+   "at": 15.5,
+   "dur": 2.0,
+   "end": 17.5,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Heavy weight sits near the pivot.",
+   "raw": "Heavy weight sits near the pivot.",
+   "at": 20.5,
+   "dur": 2.005,
+   "end": 22.505,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "Now the heavy and the light balance level.",
+   "raw": "Now the heavy and the light balance level.",
+   "at": 25.5,
+   "dur": 2.384,
+   "end": 27.884,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "Balance weight with distance.",
+   "raw": "Balance weight with distance.",
+   "at": 32.5,
+   "dur": 1.628,
+   "end": 34.128,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Trade weight for distance.",
+   "raw": "Trade weight for distance.",
+   "at": 36.8,
+   "dur": 1.291,
+   "end": 38.091,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}
