@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "How do stone walls stay up?",
+  "raw": "How do stone walls stay up?",
+  "at": 0.15,
+  "dur": 1.587,
+  "end": 1.737,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "A wall of stones piled straight up.",
+   "raw": "A wall of stones piled straight up.",
+   "at": 0.4,
+   "dur": 2.255,
+   "end": 2.655,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "Straight stacks slide apart.",
+   "raw": "Straight stacks slide apart.",
+   "at": 5.3,
+   "dur": 1.818,
+   "end": 7.118,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Luna interlocks the next stones.",
+   "raw": "Luna interlocks the next stones.",
+   "at": 10.7,
+   "dur": 2.434,
+   "end": 13.134,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "Overlaps lock them together.",
+   "raw": "Overlaps lock them together.",
+   "at": 15.5,
+   "dur": 1.536,
+   "end": 17.036,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Same push on each wall.",
+   "raw": "Same push on each wall.",
+   "at": 20.5,
+   "dur": 1.547,
+   "end": 22.047,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "The straight pile breaks; the interlocked one stays.",
+   "raw": "The straight pile breaks; the interlocked one stays.",
+   "at": 25.5,
+   "dur": 2.572,
+   "end": 28.072,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "Interlock to hold strong.",
+   "raw": "Interlock to hold strong.",
+   "at": 32.5,
+   "dur": 1.665,
+   "end": 34.165,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Overlap, lock, last.",
+   "raw": "Overlap, lock, last.",
+   "at": 36.8,
+   "dur": 1.602,
+   "end": 38.402,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}
