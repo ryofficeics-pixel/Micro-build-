@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "Why are bricks laid staggered?",
+  "raw": "Why are bricks laid staggered?",
+  "at": 0.15,
+  "dur": 2.352,
+  "end": 2.502,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "A wall with joints stacked in a line.",
+   "raw": "A wall with joints stacked in a line.",
+   "at": 0.4,
+   "dur": 2.235,
+   "end": 2.635,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "Push it, and it splits along the joint.",
+   "raw": "Push it, and it splits along the joint.",
+   "at": 5.3,
+   "dur": 2.166,
+   "end": 7.466,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Max lays the next wall staggered.",
+   "raw": "Max lays the next wall staggered.",
+   "at": 10.7,
+   "dur": 2.088,
+   "end": 12.788,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "Each brick spans the joint below.",
+   "raw": "Each brick spans the joint below.",
+   "at": 15.5,
+   "dur": 1.767,
+   "end": 17.267,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Both walls get the same push.",
+   "raw": "Both walls get the same push.",
+   "at": 20.5,
+   "dur": 1.738,
+   "end": 22.238,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "The aligned wall splits; the staggered wall holds.",
+   "raw": "The aligned wall splits; the staggered wall holds.",
+   "at": 25.5,
+   "dur": 3.08,
+   "end": 28.58,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "Stagger the joints.",
+   "raw": "Stagger the joints.",
+   "at": 32.5,
+   "dur": 1.02,
+   "end": 33.52,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Overlap for strength.",
+   "raw": "Overlap for strength.",
+   "at": 36.8,
+   "dur": 1.14,
+   "end": 37.94,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}
