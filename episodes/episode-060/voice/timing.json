@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "Why are dams thicker below?",
+  "raw": "Why are dams thicker below?",
+  "at": 0.15,
+  "dur": 1.78,
+  "end": 1.93,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "A thin dam wall, and the water keeps rising.",
+   "raw": "A thin dam wall, and the water keeps rising.",
+   "at": 0.4,
+   "dur": 2.868,
+   "end": 3.268,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "Deeper water pushes harder.",
+   "raw": "Deeper water pushes harder.",
+   "at": 5.3,
+   "dur": 1.497,
+   "end": 6.797,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Luna builds one thick at the bottom.",
+   "raw": "Luna builds one thick at the bottom.",
+   "at": 10.7,
+   "dur": 2.139,
+   "end": 12.839,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "A wide base resists the push.",
+   "raw": "A wide base resists the push.",
+   "at": 15.5,
+   "dur": 2.14,
+   "end": 17.64,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Same water, thin wall versus wide base.",
+   "raw": "Same water, thin wall versus wide base.",
+   "at": 20.5,
+   "dur": 2.831,
+   "end": 23.331,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "The thin wall leans over; the wide dam holds.",
+   "raw": "The thin wall leans over; the wide dam holds.",
+   "at": 25.5,
+   "dur": 3.217,
+   "end": 28.717,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "Thick where the push is greatest.",
+   "raw": "Thick where the push is greatest.",
+   "at": 32.5,
+   "dur": 1.398,
+   "end": 33.898,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Build thick below.",
+   "raw": "Build thick below.",
+   "at": 36.8,
+   "dur": 1.28,
+   "end": 38.08,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}
