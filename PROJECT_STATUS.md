@@ -64,4 +64,4 @@ Resume: `for e in 017 018 019 020; do scripts/mb run episode-$e; done` (render i
 
 ## Episodes 021-060 (kit-based)
 - Generated from `scripts/kit_episodes.py` via `scripts/gen_kit_episodes.py`; scenes use `pipeline/blender/kits.py` (10 parametric A/B kits).
-- Plan (2026-12-11): this session renders 021-039, then continues straight on to 040-060 (queued). Resume any time: `for n in $(seq 21 60); do scripts/mb run episode-0$n; done` (~100 min CPU each; resumable).
+- Episodes 021-060 rendered, voiced, assembled, QC PASS (0 fail, 1 warn each typical); 40 kit-based A/B demos (see `pipeline/blender/kits.py`, `scripts/kit_episodes.py`). MP4s are local/attached only (gitignored; Drive upload blocked >7 MB, GitHub Releases 403). Re-run any: `scripts/mb run episode-0NN` (~100 min CPU; resumable).
