@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "How do barges carry huge loads?",
+  "raw": "How do barges carry huge loads?",
+  "at": 0.15,
+  "dur": 2.371,
+  "end": 2.521,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "A heavy load in a small block. Splash.",
+   "raw": "A heavy load in a small block. Splash.",
+   "at": 0.4,
+   "dur": 2.56,
+   "end": 2.96,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "It sinks, load and all.",
+   "raw": "It sinks, load and all.",
+   "at": 5.3,
+   "dur": 1.84,
+   "end": 7.14,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Max builds a big, open barge.",
+   "raw": "Max builds a big, open barge.",
+   "at": 10.7,
+   "dur": 1.987,
+   "end": 12.687,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "More hull, more water pushed aside.",
+   "raw": "More hull, more water pushed aside.",
+   "at": 15.5,
+   "dur": 2.399,
+   "end": 17.899,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Same cargo, two carriers.",
+   "raw": "Same cargo, two carriers.",
+   "at": 20.5,
+   "dur": 2.073,
+   "end": 22.573,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "The block sinks; the barge floats with cargo.",
+   "raw": "The block sinks; the barge floats with cargo.",
+   "at": 25.5,
+   "dur": 2.812,
+   "end": 28.312,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "Big hulls carry big loads.",
+   "raw": "Big hulls carry big loads.",
+   "at": 32.5,
+   "dur": 1.992,
+   "end": 34.492,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Hull big, load big.",
+   "raw": "Hull big, load big.",
+   "at": 36.8,
+   "dur": 1.758,
+   "end": 38.558,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}
