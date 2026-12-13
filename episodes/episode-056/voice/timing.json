@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "Why do short posts hold more?",
+  "raw": "Why do short posts hold more?",
+  "at": 0.15,
+  "dur": 1.635,
+  "end": 1.785,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "A tall post, and a heavy crate on top.",
+   "raw": "A tall post, and a heavy crate on top.",
+   "at": 0.4,
+   "dur": 2.884,
+   "end": 3.284,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "Tall posts bow out under pressure.",
+   "raw": "Tall posts bow out under pressure.",
+   "at": 5.3,
+   "dur": 2.066,
+   "end": 7.366,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Bob cuts the next post short.",
+   "raw": "Bob cuts the next post short.",
+   "at": 10.7,
+   "dur": 1.804,
+   "end": 12.504,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "Short posts can't bow much.",
+   "raw": "Short posts can't bow much.",
+   "at": 15.5,
+   "dur": 1.746,
+   "end": 17.246,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Same width, same load, different heights.",
+   "raw": "Same width, same load, different heights.",
+   "at": 20.5,
+   "dur": 2.125,
+   "end": 22.625,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "The tall post bows; the short one stays straight.",
+   "raw": "The tall post bows; the short one stays straight.",
+   "at": 25.5,
+   "dur": 2.904,
+   "end": 28.404,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "Short posts carry more.",
+   "raw": "Short posts carry more.",
+   "at": 32.5,
+   "dur": 1.543,
+   "end": 34.043,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Short and sturdy wins.",
+   "raw": "Short and sturdy wins.",
+   "at": 36.8,
+   "dur": 1.573,
+   "end": 38.373,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}
