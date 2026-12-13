@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "Why does an empty bottle float?",
+  "raw": "Why does an empty bottle float?",
+  "at": 0.15,
+  "dur": 1.446,
+  "end": 1.596,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "A solid chunk sinks right away.",
+   "raw": "A solid chunk sinks right away.",
+   "at": 0.4,
+   "dur": 2.188,
+   "end": 2.588,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "Solid things pack lots of weight.",
+   "raw": "Solid things pack lots of weight.",
+   "at": 5.3,
+   "dur": 1.916,
+   "end": 7.216,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Luna uses a hollow, air-filled shape.",
+   "raw": "Luna uses a hollow, air-filled shape.",
+   "at": 10.7,
+   "dur": 2.387,
+   "end": 13.087,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "Air keeps it light.",
+   "raw": "Air keeps it light.",
+   "at": 15.5,
+   "dur": 1.14,
+   "end": 16.64,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Same size, solid versus hollow.",
+   "raw": "Same size, solid versus hollow.",
+   "at": 20.5,
+   "dur": 2.524,
+   "end": 23.024,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "The solid one sinks; the hollow one floats.",
+   "raw": "The solid one sinks; the hollow one floats.",
+   "at": 25.5,
+   "dur": 2.817,
+   "end": 28.317,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "Hollow beats heavy in water.",
+   "raw": "Hollow beats heavy in water.",
+   "at": 32.5,
+   "dur": 1.639,
+   "end": 34.139,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Hollow floats.",
+   "raw": "Hollow floats.",
+   "at": 36.8,
+   "dur": 0.86,
+   "end": 37.66,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}
