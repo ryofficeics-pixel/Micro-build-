@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "Why are tall columns thick?",
+  "raw": "Why are tall columns thick?",
+  "at": 0.15,
+  "dur": 1.656,
+  "end": 1.806,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "A thin column takes a heavy load.",
+   "raw": "A thin column takes a heavy load.",
+   "at": 0.4,
+   "dur": 1.959,
+   "end": 2.359,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "Squeezed from above, it starts to bow.",
+   "raw": "Squeezed from above, it starts to bow.",
+   "at": 5.3,
+   "dur": 2.075,
+   "end": 7.375,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Max builds a much thicker column.",
+   "raw": "Max builds a much thicker column.",
+   "at": 10.7,
+   "dur": 2.127,
+   "end": 12.827,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "Thicker columns resist bowing.",
+   "raw": "Thicker columns resist bowing.",
+   "at": 15.5,
+   "dur": 1.956,
+   "end": 17.456,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Same load, thin column versus thick one.",
+   "raw": "Same load, thin column versus thick one.",
+   "at": 20.5,
+   "dur": 2.546,
+   "end": 23.046,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "The thin column bows; the thick one stands firm.",
+   "raw": "The thin column bows; the thick one stands firm.",
+   "at": 25.5,
+   "dur": 2.937,
+   "end": 28.437,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "Thick columns stay straight.",
+   "raw": "Thick columns stay straight.",
+   "at": 32.5,
+   "dur": 1.506,
+   "end": 34.006,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Go thick, stay straight.",
+   "raw": "Go thick, stay straight.",
+   "at": 36.8,
+   "dur": 1.458,
+   "end": 38.258,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}
