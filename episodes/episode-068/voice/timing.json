@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "Why do stools splay their legs?",
+  "raw": "Why do stools splay their legs?",
+  "at": 0.15,
+  "dur": 1.888,
+  "end": 2.038,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "A stool with a narrow base. Tilt the floor.",
+   "raw": "A stool with a narrow base. Tilt the floor.",
+   "at": 0.4,
+   "dur": 2.988,
+   "end": 3.388,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "It tips almost at once.",
+   "raw": "It tips almost at once.",
+   "at": 5.3,
+   "dur": 1.697,
+   "end": 6.997,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Max gives the next stool a wide base.",
+   "raw": "Max gives the next stool a wide base.",
+   "at": 10.7,
+   "dur": 2.373,
+   "end": 13.073,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "Wide bases tip later.",
+   "raw": "Wide bases tip later.",
+   "at": 15.5,
+   "dur": 1.62,
+   "end": 17.12,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Same height, two base widths.",
+   "raw": "Same height, two base widths.",
+   "at": 20.5,
+   "dur": 2.092,
+   "end": 22.592,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "The narrow stool falls; the wide one stays.",
+   "raw": "The narrow stool falls; the wide one stays.",
+   "at": 25.5,
+   "dur": 2.82,
+   "end": 28.32,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "Wider base, steadier seat.",
+   "raw": "Wider base, steadier seat.",
+   "at": 32.5,
+   "dur": 1.894,
+   "end": 34.394,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Stand wide, stay up.",
+   "raw": "Stand wide, stay up.",
+   "at": 36.8,
+   "dur": 1.412,
+   "end": 38.212,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}
