@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "Why are roof beams tall?",
+  "raw": "Why are roof beams tall?",
+  "at": 0.15,
+  "dur": 1.48,
+  "end": 1.63,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "A thin roof beam carries a heavy load.",
+   "raw": "A thin roof beam carries a heavy load.",
+   "at": 0.4,
+   "dur": 2.222,
+   "end": 2.622,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "It sags more than it should.",
+   "raw": "It sags more than it should.",
+   "at": 5.3,
+   "dur": 1.453,
+   "end": 6.753,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Bob swaps in a taller beam.",
+   "raw": "Bob swaps in a taller beam.",
+   "at": 10.7,
+   "dur": 1.729,
+   "end": 12.429,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "Height multiplies stiffness.",
+   "raw": "Height multiplies stiffness.",
+   "at": 15.5,
+   "dur": 1.739,
+   "end": 17.239,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Same span, same load, two heights.",
+   "raw": "Same span, same load, two heights.",
+   "at": 20.5,
+   "dur": 2.44,
+   "end": 22.94,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "The thin beam droops; the tall beam stays level.",
+   "raw": "The thin beam droops; the tall beam stays level.",
+   "at": 25.5,
+   "dur": 3.119,
+   "end": 28.619,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "Make beams tall.",
+   "raw": "Make beams tall.",
+   "at": 32.5,
+   "dur": 1.243,
+   "end": 33.743,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Tall beams, safe roofs.",
+   "raw": "Tall beams, safe roofs.",
+   "at": 36.8,
+   "dur": 1.904,
+   "end": 38.704,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}
