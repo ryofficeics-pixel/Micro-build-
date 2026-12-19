@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "Why do wrestlers crouch low?",
+  "raw": "Why do wrestlers crouch low?",
+  "at": 0.15,
+  "dur": 2.002,
+  "end": 2.152,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "A tall, narrow shape on a tilting board.",
+   "raw": "A tall, narrow shape on a tilting board.",
+   "at": 0.4,
+   "dur": 2.641,
+   "end": 3.041,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "A small tilt, and it falls.",
+   "raw": "A small tilt, and it falls.",
+   "at": 5.3,
+   "dur": 1.919,
+   "end": 7.219,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Max builds one low and wide.",
+   "raw": "Max builds one low and wide.",
+   "at": 10.7,
+   "dur": 1.963,
+   "end": 12.663,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "Low and wide is steady.",
+   "raw": "Low and wide is steady.",
+   "at": 15.5,
+   "dur": 1.629,
+   "end": 17.129,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Same tilt, two stances.",
+   "raw": "Same tilt, two stances.",
+   "at": 20.5,
+   "dur": 1.78,
+   "end": 22.28,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "The tall one tips; the low, wide one holds.",
+   "raw": "The tall one tips; the low, wide one holds.",
+   "at": 25.5,
+   "dur": 2.79,
+   "end": 28.29,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "Crouch low, spread wide.",
+   "raw": "Crouch low, spread wide.",
+   "at": 32.5,
+   "dur": 1.529,
+   "end": 34.029,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Stay low, stay up.",
+   "raw": "Stay low, stay up.",
+   "at": 36.8,
+   "dur": 1.408,
+   "end": 38.208,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}
