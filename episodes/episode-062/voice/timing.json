@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "Why do floors need joists?",
+  "raw": "Why do floors need joists?",
+  "at": 0.15,
+  "dur": 1.58,
+  "end": 1.73,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "A long floor board, one heavy crate.",
+   "raw": "A long floor board, one heavy crate.",
+   "at": 0.4,
+   "dur": 2.417,
+   "end": 2.817,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "No support underneath means a big sag.",
+   "raw": "No support underneath means a big sag.",
+   "at": 5.3,
+   "dur": 2.335,
+   "end": 7.635,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Bob slides a joist under the middle.",
+   "raw": "Bob slides a joist under the middle.",
+   "at": 10.7,
+   "dur": 2.022,
+   "end": 12.722,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "Short spans flex less.",
+   "raw": "Short spans flex less.",
+   "at": 15.5,
+   "dur": 1.746,
+   "end": 17.246,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Same board, same crate, with and without.",
+   "raw": "Same board, same crate, with and without.",
+   "at": 20.5,
+   "dur": 2.52,
+   "end": 23.02,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "Unsupported sags; with the joist it stays flat.",
+   "raw": "Unsupported sags; with the joist it stays flat.",
+   "at": 25.5,
+   "dur": 2.717,
+   "end": 28.217,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "Support the span.",
+   "raw": "Support the span.",
+   "at": 32.5,
+   "dur": 1.064,
+   "end": 33.564,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Underneath matters.",
+   "raw": "Underneath matters.",
+   "at": 36.8,
+   "dur": 1.056,
+   "end": 37.856,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}
