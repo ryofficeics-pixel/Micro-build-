@@ -13,6 +13,9 @@ KITS = {  # kit -> (location, props, sfx)
     "column": ("Build Yard — column test", ["two columns", "heavy crate on top"], "creak"),
     "expand": ("Build Yard — heat test", ["two rail sections", "sleepers"], "creak"),
     "dam": ("Build Yard — water wall test", ["two walls", "rising water"], "thud"),
+    "truss": ("Build Yard — frame push test", ["two timber frames", "push arrow"], "creak"),
+    "arch": ("Build Yard — span test", ["flat stone span", "stone arch", "heavy crate"], "thud"),
+    "ramp": ("Build Yard — ramp test", ["two ramps", "heavy crate", "push arrow"], "clank"),
 }
 EPISODES = []
 
@@ -199,9 +202,15 @@ ep(60, "thick-dams", "Why Dams Are Thick at the Bottom", "Why are dams thicker b
 
 # word budgets per line (11,8,8,6,8,10,6,5) are enforced here
 _BUDGET = [11, 8, 8, 6, 8, 10, 6, 5]
-for _e in EPISODES:
-    assert len(_e["lines"]) == 8, _e["n"]
-    for _i, (_l, _b) in enumerate(zip(_e["lines"], _BUDGET), 1):
-        assert len(_l.split()) <= _b, f"ep{_e['n']} line {_i} has {len(_l.split())} words (max {_b}): {_l}"
-    assert len(_e["hook"].split()) <= 7, _e["n"]
-assert [e["n"] for e in EPISODES] == list(range(21, 61))
+
+
+def validate():
+    for _e in EPISODES:
+        assert len(_e["lines"]) == 8, _e["n"]
+        for _i, (_l, _b) in enumerate(zip(_e["lines"], _BUDGET), 1):
+            assert len(_l.split()) <= _b, f"ep{_e['n']} line {_i} has {len(_l.split())} words (max {_b}): {_l}"
+        assert len(_e["hook"].split()) <= 7, (_e["n"], _e["hook"])
+    assert [e["n"] for e in EPISODES] == list(range(21, 21 + len(EPISODES)))
+
+
+validate()

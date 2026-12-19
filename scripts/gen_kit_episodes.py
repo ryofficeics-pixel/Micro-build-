@@ -6,6 +6,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 from kit_episodes import EPISODES
+import kit_episodes2  # noqa: F401  (episodes 061+; appends to EPISODES)
 
 SC = [("s1-hook", "Hook", 0, 150, "front medium, push-in"), ("s2-plan", "Idea", 150, 450, "medium front"),
       ("s3-build", "Test", 600, 360, "front tracking"), ("s4-result", "Result", 960, 240, "wide, golden hour"),

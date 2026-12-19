@@ -341,11 +341,117 @@ def dam_pose(h, p, level):
     h["root"].rotation_euler = (0, lean, 0)
 
 
+# ------------------------------------------------------------------ TRUSS (triangle bracing vs racking)
+def truss_build(coll, M, x, p):
+    W, H, t = p.get("W", 0.8), p.get("H", 0.7), 0.07
+    h = {"x": x, "p": p}
+    bl.rbox("truss_base", coll, M["concrete"], (W + 0.35, 0.4, 0.06), (x, 0, 0.03), bevel=0.01, seg=1)
+    h["bot"] = bl.rbox("t_bot", coll, M["timber"], (W + t, 0.3, t), (0, 0, 0), bevel=0.01, seg=2)
+    h["top"] = bl.rbox("t_top", coll, M["timber"], (W + t, 0.3, t), (0, 0, 0), bevel=0.01, seg=2)
+    h["l"] = bl.rbox("t_l", coll, M["timber"], (t, 0.3, H + t), (0, 0, 0), bevel=0.01, seg=2)
+    h["r"] = bl.rbox("t_r", coll, M["timber"], (t, 0.3, H + t), (0, 0, 0), bevel=0.01, seg=2)
+    h["pins"] = [bl.rbox(f"t_pin{i}", coll, M["yellow"], (0.09, 0.34, 0.09), (0, 0, 0), bevel=0.01, seg=1) for i in range(4)]
+    h["anim"] = [h["bot"], h["top"], h["l"], h["r"]] + h["pins"]
+    if p.get("brace"):
+        ln = math.hypot(W, H)
+        h["brace"] = bl.rbox("t_brace", coll, M["steel"], (0.06, 0.34, ln), (x, 0, 0.12 + H / 2), bevel=0.01, rot=(0, math.atan2(W, H), 0), seg=1)
+        h["anim"].append(h["brace"])
+    h["arrow"] = bl.rbox("push_arrow", coll, M["blue"], (0.5, 0.1, 0.08), (0, 0, 0), bevel=0.01, seg=1)
+    h["anim"].append(h["arrow"])
+    return h
+
+
+def truss_pose(h, p, level):
+    W, H, x, z0 = p.get("W", 0.8), p.get("H", 0.7), h["x"], 0.12
+    if p.get("brace"):
+        th = 0.012 * math.sin(level * 18) * level
+    else:
+        th = 0.65 * level * (1 - p.get("stiff", 0.0))
+    s_, hh = H * math.sin(th), H * math.cos(th)
+    h["bot"].location = (x, 0, z0)
+    h["top"].location = (x + s_, 0, z0 + hh)
+    for b, sx in ((h["l"], -1), (h["r"], 1)):
+        b.location = (x + sx * W / 2 + s_ / 2, 0, z0 + hh / 2)
+        b.rotation_euler = (0, th, 0)
+    for pn, (px, pz) in zip(h["pins"], ((-W / 2, 0), (W / 2, 0), (-W / 2 + s_, hh), (W / 2 + s_, hh))):
+        pn.location = (x + px, 0, z0 + pz)
+    h["arrow"].location = (x - W / 2 - 0.45 + s_ + 0.06 * math.sin(level * 20), -0.3, z0 + hh)
+
+
+# ------------------------------------------------------------------ ARCH (flat span vs arch)
+def arch_build(coll, M, x, p):
+    h = {"x": x, "p": p, "blocks": []}
+    arch = p.get("arch")
+    px = 0.5 if arch else 0.7
+    for sx in (-1, 1):
+        bl.rbox("a_post", coll, M["concrete"], (0.32, 0.5, 0.3), (x + sx * px, 0, 0.15), bevel=0.02, seg=1)
+    if arch:
+        N, R = 7, 0.5
+        for i in range(N):
+            al = math.pi - (i + 0.5) * math.pi / N
+            b = bl.rbox(f"a_blk{i}", coll, M["timber"] if i % 2 else M["orange"], (0.2, 0.5, R * math.pi / N * 1.04), (0, 0, 0), bevel=0.012, seg=2)
+            h["blocks"].append((b, al))
+    else:
+        for i in range(5):
+            h["blocks"].append((bl.rbox(f"a_blk{i}", coll, M["timber"] if i % 2 else M["orange"], (0.25, 0.5, 0.2), (0, 0, 0), bevel=0.012, seg=2), i))
+    h["load"] = bl.rbox("a_load", coll, M["yellow"], (0.34, 0.34, 0.34), (0, 0, 0), bevel=0.03, seg=2)
+    h["anim"] = [b for b, _ in h["blocks"]] + [h["load"]]
+    return h
+
+
+def arch_pose(h, p, level):
+    x = h["x"]
+    if p.get("arch"):
+        R, zc = 0.5, 0.3
+        d = 0.006 * level
+        for b, al in h["blocks"]:
+            b.location = (x + R * math.cos(al), 0, zc + R * math.sin(al) - d)
+            b.rotation_euler = (0, -al, 0)
+        h["load"].location = (x, 0, zc + R + 0.1 + 0.17 - d)
+    else:
+        d = 0.34 * level
+        drop = {0: 0.1, 1: 0.55, 2: 1.0, 3: 0.55, 4: 0.1}
+        tilt = {0: 0.0, 1: 0.2, 2: 0.0, 3: -0.2, 4: 0.0}
+        for b, i in h["blocks"]:
+            b.location = (x + (i - 2) * 0.25, 0, 0.3 + 0.1 - drop[i] * d)
+            b.rotation_euler = (0, tilt[i] * level, 0)
+        h["load"].location = (x, 0, 0.3 + 0.2 + 0.17 - d)
+
+
+# ------------------------------------------------------------------ RAMP (slope vs lift effort)
+def ramp_build(coll, M, x, p):
+    hgt, ln = p.get("h", 0.4), p.get("len", 0.6)
+    th = math.asin(hgt / ln)
+    run = ln * math.cos(th)
+    h = {"x": x, "p": p, "th": th, "run": run}
+    bl.rbox("r_plank", coll, M["timber"], (ln, 0.5, 0.05), (x, 0, 0.06 + hgt / 2 - 0.0), bevel=0.01, rot=(0, -th, 0), seg=2)
+    bl.rbox("r_post", coll, M["concrete"], (0.16, 0.5, hgt + 0.06), (x + run / 2, 0, (hgt + 0.06) / 2), bevel=0.01, seg=1)
+    h["crate"] = bl.rbox("r_crate", coll, M["orange"], (0.26, 0.3, 0.26), (0, 0, 0), bevel=0.025, seg=2)
+    h["arrow"] = bl.rbox("push_arrow", coll, M["blue"] if p.get("col") != "hot" else M["yellow"], (1.0, 0.1, 0.08), (0, 0, 0), bevel=0.01, seg=1)
+    h["anim"] = [h["crate"], h["arrow"]]
+    return h
+
+
+def ramp_pose(h, p, level):
+    hgt, th, run, x = p.get("h", 0.4), h["th"], h["run"], h["x"]
+    u = level
+    px, pz = x - run / 2 + u * run, 0.06 + u * hgt
+    n = (-math.sin(th), math.cos(th))
+    c = (px + n[0] * 0.15, pz + n[1] * 0.15 + 0.01)
+    h["crate"].location = (c[0], 0, c[1]); h["crate"].rotation_euler = (0, -th, 0)
+    al = 0.35 * math.sin(th) / 0.3                                  # push needed ~ sin(slope)
+    d = (math.cos(th), math.sin(th))
+    h["arrow"].scale = (al, 1, 1)
+    h["arrow"].location = (c[0] - d[0] * (0.2 + al * 0.5), -0.3, c[1] - d[1] * (0.2 + al * 0.5))
+    h["arrow"].rotation_euler = (0, -th, 0)
+
+
 KITS = {
     "beam": (beam_build, beam_pose), "tilt": (tilt_build, tilt_pose), "seesaw": (seesaw_build, seesaw_pose),
     "step": (step_build, step_pose), "drop": (drop_build, drop_pose), "float": (float_build, float_pose),
     "wall": (wall_build, wall_pose), "column": (column_build, column_pose), "expand": (expand_build, expand_pose),
-    "dam": (dam_build, dam_pose),
+    "dam": (dam_build, dam_pose), "truss": (truss_build, truss_pose), "arch": (arch_build, arch_pose),
+    "ramp": (ramp_build, ramp_pose),
 }
 
 
