@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "How does a bottle opener work?",
+  "raw": "How does a bottle opener work?",
+  "at": 0.15,
+  "dur": 1.518,
+  "end": 1.668,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "A stubborn cap, and a very short opener.",
+   "raw": "A stubborn cap, and a very short opener.",
+   "at": 0.4,
+   "dur": 2.414,
+   "end": 2.814,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "The cap won't budge.",
+   "raw": "The cap won't budge.",
+   "at": 5.3,
+   "dur": 1.16,
+   "end": 6.46,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Luna uses a longer opener instead.",
+   "raw": "Luna uses a longer opener instead.",
+   "at": 10.7,
+   "dur": 2.153,
+   "end": 12.853,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "A longer lever helps.",
+   "raw": "A longer lever helps.",
+   "at": 15.5,
+   "dur": 1.34,
+   "end": 16.84,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Same hand push, two opener lengths.",
+   "raw": "Same hand push, two opener lengths.",
+   "at": 20.5,
+   "dur": 2.626,
+   "end": 23.126,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "The short one fails; the long one pops it.",
+   "raw": "The short one fails; the long one pops it.",
+   "at": 25.5,
+   "dur": 2.635,
+   "end": 28.135,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "Levers multiply your push.",
+   "raw": "Levers multiply your push.",
+   "at": 32.5,
+   "dur": 1.68,
+   "end": 34.18,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Lever up.",
+   "raw": "Lever up.",
+   "at": 36.8,
+   "dur": 0.571,
+   "end": 37.371,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}
