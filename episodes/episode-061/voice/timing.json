@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "Why stand a plank on edge?",
+  "raw": "Why stand a plank on edge?",
+  "at": 0.15,
+  "dur": 1.748,
+  "end": 1.898,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "A flat plank across two supports. Heavy crate. Sag.",
+   "raw": "A flat plank across two supports. Heavy crate. Sag.",
+   "at": 0.4,
+   "dur": 3.586,
+   "end": 3.986,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "Lying flat, it bends easily.",
+   "raw": "Lying flat, it bends easily.",
+   "at": 5.3,
+   "dur": 1.96,
+   "end": 7.26,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Luna turns the plank onto its edge.",
+   "raw": "Luna turns the plank onto its edge.",
+   "at": 10.7,
+   "dur": 2.2,
+   "end": 12.9,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "Depth is what stiffens.",
+   "raw": "Depth is what stiffens.",
+   "at": 15.5,
+   "dur": 1.486,
+   "end": 16.986,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Same plank, same crate, two orientations.",
+   "raw": "Same plank, same crate, two orientations.",
+   "at": 20.5,
+   "dur": 2.943,
+   "end": 23.443,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "Flat bends a lot; on edge it hardly moves.",
+   "raw": "Flat bends a lot; on edge it hardly moves.",
+   "at": 25.5,
+   "dur": 2.992,
+   "end": 28.492,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "Stand it on edge.",
+   "raw": "Stand it on edge.",
+   "at": 32.5,
+   "dur": 1.002,
+   "end": 33.502,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Edge up, strong up.",
+   "raw": "Edge up, strong up.",
+   "at": 36.8,
+   "dur": 1.789,
+   "end": 38.589,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.62,
+   "end": 44.02,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}
