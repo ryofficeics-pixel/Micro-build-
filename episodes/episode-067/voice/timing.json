@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "Why do tall trucks tip easily?",
+  "raw": "Why do tall trucks tip easily?",
+  "at": 0.15,
+  "dur": 1.652,
+  "end": 1.802,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "A tall, boxy block on a tilting board.",
+   "raw": "A tall, boxy block on a tilting board.",
+   "at": 0.4,
+   "dur": 2.385,
+   "end": 2.785,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "A small tilt, and over it goes.",
+   "raw": "A small tilt, and over it goes.",
+   "at": 5.3,
+   "dur": 1.852,
+   "end": 7.152,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Luna builds a lower block, same width.",
+   "raw": "Luna builds a lower block, same width.",
+   "at": 10.7,
+   "dur": 2.7,
+   "end": 13.4,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "Lower means steadier.",
+   "raw": "Lower means steadier.",
+   "at": 15.5,
+   "dur": 1.518,
+   "end": 17.018,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Both boards tilt the same amount.",
+   "raw": "Both boards tilt the same amount.",
+   "at": 20.5,
+   "dur": 1.702,
+   "end": 22.202,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "The tall block falls; the low one holds.",
+   "raw": "The tall block falls; the low one holds.",
+   "at": 25.5,
+   "dur": 2.798,
+   "end": 28.298,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "Height makes tipping easy.",
+   "raw": "Height makes tipping easy.",
+   "at": 32.5,
+   "dur": 1.6,
+   "end": 34.1,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Stay low.",
+   "raw": "Stay low.",
+   "at": 36.8,
+   "dur": 0.674,
+   "end": 37.474,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}
