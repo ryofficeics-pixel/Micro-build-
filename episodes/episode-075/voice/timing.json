@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "Where should a lever pivot sit?",
+  "raw": "Where should a lever pivot sit?",
+  "at": 0.15,
+  "dur": 1.588,
+  "end": 1.738,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "A heavy rock, and the pivot far from it.",
+   "raw": "A heavy rock, and the pivot far from it.",
+   "at": 0.4,
+   "dur": 2.38,
+   "end": 2.78,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "The rock won't lift.",
+   "raw": "The rock won't lift.",
+   "at": 5.3,
+   "dur": 1.146,
+   "end": 6.446,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Bob slides the pivot close to the rock.",
+   "raw": "Bob slides the pivot close to the rock.",
+   "at": 10.7,
+   "dur": 2.031,
+   "end": 12.731,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "Short load arm, easy lift.",
+   "raw": "Short load arm, easy lift.",
+   "at": 15.5,
+   "dur": 1.84,
+   "end": 17.34,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Same rock, same push, different pivot.",
+   "raw": "Same rock, same push, different pivot.",
+   "at": 20.5,
+   "dur": 2.615,
+   "end": 23.115,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "A far pivot fails; a near pivot lifts the rock.",
+   "raw": "A far pivot fails; a near pivot lifts the rock.",
+   "at": 25.5,
+   "dur": 3.273,
+   "end": 28.773,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "Pivot near the load.",
+   "raw": "Pivot near the load.",
+   "at": 32.5,
+   "dur": 1.017,
+   "end": 33.517,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Place the pivot well.",
+   "raw": "Place the pivot well.",
+   "at": 36.8,
+   "dur": 1.051,
+   "end": 37.851,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}
