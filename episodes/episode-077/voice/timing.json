@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "Why are wheelchair wheels big?",
+  "raw": "Why are wheelchair wheels big?",
+  "at": 0.15,
+  "dur": 1.48,
+  "end": 1.63,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "A small wheel hits a kerb and stops.",
+   "raw": "A small wheel hits a kerb and stops.",
+   "at": 0.4,
+   "dur": 2.052,
+   "end": 2.452,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "Small wheels can't climb kerbs.",
+   "raw": "Small wheels can't climb kerbs.",
+   "at": 5.3,
+   "dur": 1.895,
+   "end": 7.195,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Luna fits a much bigger wheel.",
+   "raw": "Luna fits a much bigger wheel.",
+   "at": 10.7,
+   "dur": 1.859,
+   "end": 12.559,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "Big wheels climb gently.",
+   "raw": "Big wheels climb gently.",
+   "at": 15.5,
+   "dur": 1.649,
+   "end": 17.149,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Same kerb, two wheel sizes.",
+   "raw": "Same kerb, two wheel sizes.",
+   "at": 20.5,
+   "dur": 2.489,
+   "end": 22.989,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "The small wheel stalls; the big wheel rolls up.",
+   "raw": "The small wheel stalls; the big wheel rolls up.",
+   "at": 25.5,
+   "dur": 2.36,
+   "end": 27.86,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "Big wheels beat kerbs.",
+   "raw": "Big wheels beat kerbs.",
+   "at": 32.5,
+   "dur": 1.855,
+   "end": 34.355,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Roll bigger.",
+   "raw": "Roll bigger.",
+   "at": 36.8,
+   "dur": 0.82,
+   "end": 37.62,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}
