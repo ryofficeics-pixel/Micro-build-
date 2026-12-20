@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "Why are oars so long?",
+  "raw": "Why are oars so long?",
+  "at": 0.15,
+  "dur": 1.526,
+  "end": 1.676,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "A heavy boat, and a very short oar.",
+   "raw": "A heavy boat, and a very short oar.",
+   "at": 0.4,
+   "dur": 2.33,
+   "end": 2.73,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "Short oars give weak strokes.",
+   "raw": "Short oars give weak strokes.",
+   "at": 5.3,
+   "dur": 1.753,
+   "end": 7.053,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Luna fits a much longer oar.",
+   "raw": "Luna fits a much longer oar.",
+   "at": 10.7,
+   "dur": 1.743,
+   "end": 12.443,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "Long oars give more leverage.",
+   "raw": "Long oars give more leverage.",
+   "at": 15.5,
+   "dur": 1.82,
+   "end": 17.32,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Same push, same boat, two oars.",
+   "raw": "Same push, same boat, two oars.",
+   "at": 20.5,
+   "dur": 3.171,
+   "end": 23.671,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "The short oar barely moves it; the long oar pulls.",
+   "raw": "The short oar barely moves it; the long oar pulls.",
+   "at": 25.5,
+   "dur": 3.445,
+   "end": 28.945,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "Long oars, big strokes.",
+   "raw": "Long oars, big strokes.",
+   "at": 32.5,
+   "dur": 2.18,
+   "end": 34.68,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Row with leverage.",
+   "raw": "Row with leverage.",
+   "at": 36.8,
+   "dur": 1.085,
+   "end": 37.885,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}
