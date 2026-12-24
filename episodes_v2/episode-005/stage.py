@@ -17,10 +17,10 @@ def stand(f,x,y):
 flat=lambda f,x,y:(0.,np.array([0,0,1.]))
 Ln=(-1.85,.35)
 TAKES=dict(
- J=dict(N=162,cast=dict(Bob=dict(clip='jmp4',start=0,x=BX,y=BY,aim=-80,stand0=(BX,BY),wide=5,floor=stand,keys=lambda f:(28*sm(112,130,f),6+4*sm(112,130,f),0)),
+ J=dict(N=162,cast=dict(Bob=dict(clip='jmp4',start=0,x=BX,y=BY,aim=-80,stand0=(BX,BY),wide=5,neck=0,floor=stand,keys=lambda f:(30*sm(112,130,f),30+4*sm(112,130,f),0)),
                         Luna=dict(clip='Neutral_ID',start=60,x=Ln[0],y=Ln[1],stand=Ln,aim=-25,wide=8,floor=flat,keys=lambda f:(-8+14*sm(96,115,f),2,0)))),
- K=dict(N=108,cast=dict(Bob=dict(clip='look',start=60,x=-.62,y=-.55,stand=(-.62,-.55),aim=35,neck=0,floor=flat,keys=lambda f:(0,14,0)),
-                        Luna=dict(clip='Neutral_ID',start=250,x=-1.25,y=.15,stand=(-1.25,.15),aim=-12,wide=8,floor=flat,keys=lambda f:(-14*sm(50,70,f),4,0)))))
+ K=dict(N=108,cast=dict(Bob=dict(clip='look',start=60,x=-.62,y=-.55,stand=(-.62,-.55),aim=35,neck=0,floor=flat,keys=lambda f:(0,36,0)),
+                        Luna=dict(clip='Neutral_ID',start=250,x=-1.75,y=-.35,stand=(-1.75,-.35),aim=-12,wide=8,floor=flat,keys=lambda f:(-14*sm(50,70,f),4,0)))))
 bn=((2.2,-4.6,2.4),(-.4,0,.8),300)
 SHOTS=dict(J=dict(N=162,who=['Bob','Luna'],bounce=bn),K=dict(N=108,who=['Bob','Luna'],bounce=bn),B=dict(N=60,who=['Luna'],src='v3',close=1,bounce=((.3,-3.2,2.0),(2.7,.1,1.35),165)))
 def path():
@@ -40,7 +40,7 @@ def set_(G):
     ri=GR-.045; lathe('tumbler',[(0,zb),(GR*.80,zb),(GR*.84,zb+.04),(GR,GTOP-.02),(GR-.012,GTOP+.006),(GR-.034,GTOP+.006),(ri,GTOP-.02),(ri*.84+.0,zb+.20),(ri*.76,zb+.16),(0,zb+.15)],(GX,GY,0),m)
     # orange juice
     m,t,p=nt('juice'); n=t.nodes.new; L=t.links.new; tc=n('ShaderNodeTexCoord'); a=n('ShaderNodeTexNoise'); a.inputs['Scale'].default_value=7; a.inputs['Detail'].default_value=6; L(tc.outputs['Object'],a.inputs['Vector']); r=n('ShaderNodeValToRGB'); e=r.color_ramp.elements; e[0].position=.3; e[0].color=(.86,.26,.012,1); e[1].position=.7; e[1].color=(.95,.40,.03,1); L(a.outputs[0],r.inputs[0]); L(r.outputs[0],p.inputs['Base Color']); p.inputs['Roughness'].default_value=.10; p.inputs['Subsurface Weight'].default_value=.35; p.inputs['Subsurface Radius'].default_value=(.12,.06,.02); p.inputs['Subsurface Scale'].default_value=.5
-    k=lambda z:ri*(.84+.16*(z-(zb+.20))/(GTOP-.02-zb-.20))-.004; lathe('juice',[(0,zb+.16),(ri*.76,zb+.165)]+[(k(z),z) for z in np.linspace(zb+.21,LEV,8)]+[(k(LEV)-.03,LEV-.012),(k(LEV)-.09,LEV-.018),(0,LEV-.018)],(GX,GY,0),m)
+    k=lambda z:ri*(.84+.16*(z-(zb+.20))/(GTOP-.02-zb-.20))+.006; lathe('juice',[(0,zb+.16),(ri*.76,zb+.165)]+[(k(z),z) for z in np.linspace(zb+.21,LEV,8)]+[(k(LEV)-.03,LEV-.012),(k(LEV)-.09,LEV-.018),(0,LEV-.018)],(GX,GY,0),m)
     # clear straw / tube, thin walled
     m2,t,p=nt('clear'); t.nodes.clear(); n=t.nodes.new; L=t.links.new; tr=n('ShaderNodeBsdfTransparent'); tr.inputs[0].default_value=(.93,.96,.97,1); gl=n('ShaderNodeBsdfGlossy'); gl.inputs['Roughness'].default_value=.07; lw=n('ShaderNodeLayerWeight'); lw.inputs[0].default_value=.38; mr=n('ShaderNodeMapRange'); mr.inputs[3].default_value=.05; mr.inputs[4].default_value=.75; L(lw.outputs['Facing'],mr.inputs[0]); mx=n('ShaderNodeMixShader'); L(mr.outputs[0],mx.inputs[0]); L(tr.outputs[0],mx.inputs[1]); L(gl.outputs[0],mx.inputs[2]); o_=n('ShaderNodeOutputMaterial'); L(mx.outputs[0],o_.inputs[0])
     P=path(); K=len(P); tg=np.gradient(P,axis=0); tg/=np.linalg.norm(tg,axis=1)[:,None]; nr=np.cross(tg,[0,1,0]); nr/=np.linalg.norm(nr,axis=1)[:,None]; bn_=np.cross(tg,nr); q=20; an=np.linspace(0,2*math.pi,q,endpoint=False)
