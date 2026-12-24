@@ -2,7 +2,7 @@
 Details, licences and install: [README.md](README.md).
 
 ## Done (24 Dec 2026)
-- [x] Research: 25 projects checked, 5 chosen
+- [x] Research: 24 projects checked, 5 chosen
 - [x] Reference human with 11 muscle shapes, volume-preserving skin (`body.py`, male)
 - [x] Clip download and conversion (`fetch.py`)
 - [x] Hinge elbows, soft wrist and neck limits, joint audit (`limits.py`)
