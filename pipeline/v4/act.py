@@ -1,0 +1,39 @@
+"""act.py episode_dir TAKE : captured motion onto the cast, feet on whatever the scene does -> $MB_V2_WORK/v4/epNNN/perf_<TAKE>.npz
+stage.py: TAKES={take:dict(N, cast={name:dict(clip,start,x,y,heading,speed,keys,wide,face,floor)})}; floor(f,x,y)->(z,normal) in take frames, or
+a function world(centre_of_mass_path)->floor when the ground reacts to the walker (solved twice)."""
+import os,sys,runpy; W=os.environ['MB_V2_WORK']+'/'; H=os.path.dirname(os.path.abspath(__file__)); sys.path[:0]=[os.path.join(os.path.dirname(H),d) for d in('v3','v2')]
+from mv import *; from gait import gait
+epd,take=sys.argv[-2:]; ED=W+f'v4/ep{epd.rstrip("/")[-3:]}/'; os.makedirs(ED,exist_ok=True); ST=runpy.run_path(epd+'/stage.py'); TK=ST['TAKES'][take]; N=TK['N']; RAMP,SET=26,14; PRE=RAMP+SET
+sm=lambda a,b,x:(lambda t:t*t*(3-2*t))(np.clip((x-a)/(b-a),0,1))
+def person(nm):
+    bpy.ops.wm.open_mainfile(filepath=V+f'{nm}.d.blend'); return bpy.data.objects[nm],next(o for o in bpy.data.objects if 'boots' in o.name)
+def lead(arm,P0):
+    """A-pose -> first pose, so cloth starts from its sewn shape and settles"""
+    B=arm.data.bones; R0={b.name:np.array(arm.matrix_world@b.matrix_local) for b in B}; out=[]
+    for i in range(RAMP):
+        t=sm(0,RAMP-1,i); W={}
+        for b in B:
+            n=b.name; p=b.parent.name if b.parent else None; r0,r1=(R0[n],P0[n]) if p is None else (np.linalg.inv(R0[p])@R0[n],np.linalg.inv(P0[p])@P0[n]); a,c=Ro.from_matrix(orth(r0[:3,:3])),Ro.from_matrix(orth(r1[:3,:3])); L=np.eye(4); L[:3,:3]=(a*Ro.from_rotvec((a.inv()*c).as_rotvec()*t)).as_matrix(); L[:3,3]=r0[:3,3]*(1-t)+r1[:3,3]*t
+            if n=='pelvis':
+                q0,q1=R0[n],P0[n]; a,c=Ro.from_matrix(orth(q0[:3,:3])),Ro.from_matrix(orth(q1[:3,:3])); L=np.eye(4); L[:3,:3]=(a*Ro.from_rotvec((a.inv()*c).as_rotvec()*t)).as_matrix(); L[:3,3]=q1[:3,3]+np.array([0,0,(q0[2,3]-q1[2,3])*(1-t)]); W[n]=L; continue
+            W[n]=L if p is None else W[p]@L
+        out.append(W)
+    return out
+def look(base,keys,wide):
+    wt=dict(spine_03=.1,neck_01=.4,head=1.)
+    def a(f,n):
+        if n[:-2] in('upperarm','lowerarm','hand') and wide: return rv(base,math.radians(wide)*{'u':1,'l':.7,'h':.1}[n[0]]*(1 if n[-1]=='l' else -1))
+        if n not in wt or not keys: return None
+        y,p,r=[math.radians(q)*wt[n] for q in keys(f-SET)]; S_=np.cross(base,UP); return rv(UP,y)@rv(S_,p)@rv(base,r)
+    return a
+D={}
+for nm,c in TK['cast'].items():
+    arm,bo=person(nm); hd=c.get('heading',0.); h=np.array(c.get('face',(math.cos(hd),math.sin(hd),0)),float); kw=dict(x0=c['x'],y0=c['y'],heading=hd,speed=c.get('speed',1.),add=look(h,c.get('keys'),c.get('wide',0))); T=N+SET; cl_=Clip(c['clip'])
+    mk=lambda fl:(lambda f,x,y:fl(f-SET+1,x,y)) if fl else None
+    if c.get('world'):
+        P,i=move(arm,bo,cl_,c['start'],T,**kw)
+        for _ in range(2): fl=c['world'](np.array([Q['spine_01'][:3,3] for Q in P])[SET:]); P,i=move(arm,bo,cl_,c['start'],T,floor=mk(fl),**kw)
+        D[nm+'_world']=np.array(fl.state)
+    else: P,i=move(arm,bo,cl_,c['start'],T,floor=mk(c.get('floor')),**kw)
+    print('PERF',take,nm,c['clip'],gait(J(P[SET:]))); names=[b.name for b in arm.data.bones]; D[nm+'_names']=np.array(names); D[nm+'_pose']=np.array([[X[n] for n in names] for X in lead(arm,P[0])+P],np.float32); D[nm+'_con']=np.stack([i['con']['l'],i['con']['r']],1)[SET:]
+np.savez(ED+f'perf_{take}.npz',PRE=PRE,**D); print('SAVED perf',take,{k:v.shape for k,v in D.items()})

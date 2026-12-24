@@ -5,8 +5,8 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | # | Object | Hook question (first 3-4 s) | Law | Status |
 |---|---|---|---|---|
 | 1 | Fold a sheet of paper | Could one sheet of paper hold you? | Bending stiffness grows with height squared | done (31.2 s, 19.9 MB) |
-| 2 | Water drop | Could you walk on water? | Surface tension vs weight | rendering |
-| 3 | Spoon seesaw | Can you lift something ten times your weight? | Lever arms | planned |
+| 2 | Water drop | Could you walk on water? | Surface tension vs weight | done (31.2 s, 19.7 MB) |
+| 3 | Craft-stick seesaw | Can you lift something ten times your weight? | Lever arms | in progress |
 | 4 | Eggshell | Could you stand on an egg? | Arches and shells turn load into squeeze | planned |
 | 5 | Drinking straw | What really pushes juice up a straw? | Air pressure | planned |
 | 6 | Ice cube | Why does ice float? | Density: about nine tenths sits under water | planned |

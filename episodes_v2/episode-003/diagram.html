@@ -1,0 +1,20 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="../../pipeline/v4/dlib.js"></script><script>
+const DUR=17.2,WOOD='#c99a5e';
+const batt=(x,y,s=1)=>{X.save();X.translate(x,y);X.scale(s,s);X.fillStyle='#8d8b86';X.fillRect(-48,-262,34,18);X.fillRect(12,-262,38,18);X.fillStyle='#d6d2c8';X.beginPath();X.roundRect(-70,-246,140,60,[10,10,0,0]);X.fill();X.fillStyle='#e2781c';X.fillRect(-70,-188,140,8);X.fillStyle='#1b4a8c';X.fillRect(-70,-180,140,180);txt('9V',0,-95,74,'#fff');X.restore()};
+// lever: pivot at (px,py), angle a, arms in px
+const lever=(px,py,a,l,r,f)=>{X.save();X.fillStyle=INK;X.beginPath();X.moveTo(px,py+8);X.lineTo(px-52,py+100);X.lineTo(px+52,py+100);X.closePath();X.fill();X.translate(px,py);X.rotate(a);X.fillStyle=WOOD;X.beginPath();X.roundRect(-l,-20,l+r,28,12);X.fill();f&&f();X.restore()};
+const dim=(x0,x1,y,col,s,k)=>{if(k<=0)return;let m=x0+(x1-x0)*k;line([[x0,y-18],[x0,y+18]],col,8);line([[x0,y],[m,y]],col,8);if(k>.98)line([[x1,y-18],[x1,y+18]],col,8);txt(s,(x0+x1)/2,y+52,46,col,'center',S(.7,1,k))};
+const PX=205,U=78,PY=820;
+function draw(R){bg(R);
+ sec(R,-.3,3.55,()=>{head('ONE BATTERY = TEN BOBS',S(0,.3,R));batt(250,860,1.75);pop('=',470,650,150,INK,S(.8,1.1,R));for(let i=0;i<10;i++){let k=back(1.0+i*.13,1.3+i*.13,R);if(k>0){let x=610+(i%5)*92,y=640+Math.floor(i/5)*270;X.save();X.translate(x,y);X.scale(k,k);img('A',3,0,0,.30);X.restore()}}txt('45 g',250,940,60,BLUE,'center',S(.5,.8,R));txt('10 x 4.5 g',795,990,54,GRN,'center',S(2.4,2.7,R))});
+ sec(R,3.5,5.75,()=>{head('CLOSE TO THE TURNING POINT',S(3.5,3.9,R));lever(PX+120,PY,0,170,680,()=>batt(-U,-20,.95));let k=S(4.2,4.9,R);pop('turning point',PX+120,PY+150,50,RED,S(4.0,4.3,R));X.save();X.globalAlpha*=S(4,4.3,R);X.strokeStyle=RED;X.lineWidth=10;X.beginPath();X.arc(PX+120,PY-6,30+4*Math.sin(R*4),0,7);X.stroke();X.restore();dim(PX+120-U,PX+120,PY-330,BLUE,'',k);txt('1 step',PX+120+30,PY-330,54,BLUE,'left',k)});
+ sec(R,5.7,8.55,()=>{head('WEIGHT × DISTANCE',S(5.7,6.1,R));let b=(y,w,d,col,k,n)=>{X.save();X.globalAlpha*=S(0,.3,k);txt(n,110,y-120,46,INK,'left');X.fillStyle=col;X.fillRect(110,y-80,w*78*S(.1,.8,k),d*78*.9);X.restore()};let k1=R-6.0,k2=R-7.0;
+   b(620,10,1,BLUE,k1,'BATTERY:  10 Bobs  ×  1 step');b(860,1,1,RED,k2,'BOB, CLOSE:  1 Bob  ×  1 step');txt('10',900,577,84,INK,'left',S(6.8,7.1,R));txt('1',225,817,84,INK,'left',S(7.7,8,R));});
+ sec(R,8.5,12.75,()=>{head('TEN TIMES FURTHER OUT',S(8.5,8.9,R));let w=S(8.9,11.1,R),a=S(11.15,11.8,R)*.115,st=1+9*w,wk=w>0&&w<1;
+   lever(PX,PY-60,a,165,U*10.55,()=>{batt(-U,-20,.95);for(let i=1;i<=10;i++){let on=st>=i-.05;X.fillStyle=on?GRN:'rgba(29,43,58,.35)';X.fillRect(i*U-4,14,8,24)}img('A',wk?Math.floor(R*15):3,st*U,-14,.62)});
+   pop(Math.round(st)+(Math.round(st)==1?' step':' steps'),600,1010,110,GRN,S(8.9,9.2,R));txt('1 Bob × 10 steps = 10 Bobs × 1 step',540,1130,46,INK,'center',S(11.3,11.7,R))});
+ sec(R,12.7,0,()=>{head('LONG HANDLE, SHORT BITE',S(12.7,13.1,R));let a=-S(14.4,15.6,R)*.20;X.save();X.fillStyle='#7aa98a';X.beginPath();X.moveTo(150,1240);X.lineTo(150,960);X.quadraticCurveTo(160,880,205,850);X.lineTo(205,800);X.lineTo(325,800);X.lineTo(325,850);X.quadraticCurveTo(370,880,380,960);X.lineTo(380,1240);X.closePath();X.fill();X.restore();
+   let lift=S(14.4,15.6,R);X.save();X.translate(210,790);X.rotate(-lift*.16);X.fillStyle='#d8a020';X.beginPath();X.roundRect(-18,-42,146,50,[16,16,4,4]);X.fill();for(let i=0;i<8;i++){X.beginPath();X.arc(-8+i*18,8,9,0,7);X.fill()}X.restore();
+   X.save();X.translate(215,728);X.rotate(a);X.fillStyle='#59636e';X.beginPath();X.roundRect(-34,-26,800,44,20);X.fill();X.beginPath();X.moveTo(100,10);X.lineTo(142,10);X.lineTo(142,82);X.lineTo(112,82);X.lineTo(122,62);X.lineTo(104,56);X.closePath();X.fill();arrow(716,170,716,40+0*lift,GRN,20,S(13.9,14.2,R));X.restore();
+   dim(215,335,600,RED,'',S(15.0,15.4,R));txt('short',275,545,46,RED,'center',S(15.1,15.4,R));dim(215,930,480,GRN,'',S(14.2,15,R));txt('long',572,425,54,GRN,'center',S(14.6,15,R))});
+}</script>

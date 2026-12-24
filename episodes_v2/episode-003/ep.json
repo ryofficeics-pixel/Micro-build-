@@ -1,0 +1,500 @@
+{
+ "dur": 31.2,
+ "out": "MICRO_BUILD_EP003.mp4",
+ "shots": [
+  [
+   "r",
+   "fr",
+   "A",
+   1,
+   72
+  ],
+  [
+   "r",
+   "fr",
+   "B",
+   1,
+   60
+  ],
+  [
+   "r",
+   "fr",
+   "X",
+   1,
+   72
+  ],
+  [
+   "r",
+   "fr",
+   "C",
+   73,
+   108
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   516
+  ],
+  [
+   "r",
+   "fr",
+   "Y",
+   181,
+   108
+  ]
+ ],
+ "chords": [
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   45,
+   52,
+   60,
+   64
+  ],
+  [
+   41,
+   48,
+   57,
+   60
+  ],
+  [
+   43,
+   50,
+   59,
+   62
+  ]
+ ],
+ "vo": [
+  [
+   0.2,
+   "Can you lift something ten times your weight?",
+   [
+    [
+     "CAN YOU LIFT",
+     0
+    ],
+    [
+     "SOMETHING",
+     0
+    ],
+    [
+     "TEN TIMES YOUR WEIGHT?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.55,
+   "With bare hands? No chance.",
+   [
+    [
+     "WITH BARE HANDS?",
+     0
+    ],
+    [
+     "NO CHANCE.",
+     1
+    ]
+   ]
+  ],
+  [
+   4.65,
+   "Even up here, nothing moves.",
+   [
+    [
+     "EVEN UP HERE,",
+     0
+    ],
+    [
+     "NOTHING MOVES.",
+     1
+    ]
+   ]
+  ],
+  [
+   7.15,
+   "But walk further out... and up it goes.",
+   [
+    [
+     "BUT WALK",
+     0
+    ],
+    [
+     "FURTHER OUT…",
+     0
+    ],
+    [
+     "AND UP IT GOES.",
+     1
+    ]
+   ]
+  ],
+  [
+   10.65,
+   "Here's why. This battery weighs as much as ten Bobs.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "THIS BATTERY",
+     0
+    ],
+    [
+     "WEIGHS AS MUCH",
+     0
+    ],
+    [
+     "AS TEN BOBS.",
+     1
+    ]
+   ]
+  ],
+  [
+   14.1,
+   "But it sits right next to the turning point.",
+   [
+    [
+     "BUT IT SITS",
+     0
+    ],
+    [
+     "RIGHT NEXT TO",
+     0
+    ],
+    [
+     "THE TURNING POINT.",
+     1
+    ]
+   ]
+  ],
+  [
+   16.3,
+   "What counts is weight, times distance.",
+   [
+    [
+     "WHAT COUNTS IS",
+     0
+    ],
+    [
+     "WEIGHT,",
+     0
+    ],
+    [
+     "TIMES DISTANCE.",
+     1
+    ]
+   ]
+  ],
+  [
+   19.1,
+   "So stand ten times further out, and one Bob is enough.",
+   [
+    [
+     "SO STAND",
+     0
+    ],
+    [
+     "TEN TIMES FURTHER OUT,",
+     1
+    ],
+    [
+     "AND ONE BOB",
+     0
+    ],
+    [
+     "IS ENOUGH.",
+     1
+    ]
+   ]
+  ],
+  [
+   23.3,
+   "A bottle opener does the same. Long handle, short bite.",
+   [
+    [
+     "A BOTTLE OPENER",
+     0
+    ],
+    [
+     "DOES THE SAME.",
+     0
+    ],
+    [
+     "LONG HANDLE,",
+     0
+    ],
+    [
+     "SHORT BITE.",
+     1
+    ]
+   ]
+  ],
+  [
+   27.3,
+   "You don't need more muscle. You need more distance. What would you lift?",
+   [
+    [
+     "YOU DON'T NEED",
+     0
+    ],
+    [
+     "MORE MUSCLE.",
+     0
+    ],
+    [
+     "YOU NEED",
+     0
+    ],
+    [
+     "MORE DISTANCE.",
+     1
+    ],
+    [
+     "WHAT WOULD YOU LIFT?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   0.733,
+   0.45,
+   0.15
+  ],
+  [
+   1.6,
+   0.45,
+   0.15
+  ],
+  [
+   5.133,
+   0.35,
+   0.15
+  ],
+  [
+   6.0,
+   0.35,
+   0.15
+  ],
+  [
+   7.233,
+   0.4,
+   0.15
+  ],
+  [
+   8.267,
+   0.4,
+   0.15
+  ],
+  [
+   9.433,
+   0.4,
+   0.15
+  ],
+  [
+   10.333,
+   0.4,
+   0.15
+  ],
+  [
+   28.633,
+   0.5,
+   0.15
+  ],
+  [
+   29.4,
+   0.5,
+   0.15
+  ]
+ ],
+ "fx": [
+  [
+   "whoosh",
+   2.4,
+   {}
+  ],
+  [
+   "whoosh",
+   4.4,
+   {}
+  ],
+  [
+   "whoosh",
+   6.8,
+   {}
+  ],
+  [
+   "whoosh",
+   10.4,
+   {}
+  ],
+  [
+   "whoosh",
+   27.6,
+   {}
+  ],
+  [
+   "rustle",
+   8.3,
+   {
+    "g": 0.5
+   }
+  ],
+  [
+   "thud",
+   9.8,
+   {
+    "g": 1.0
+   }
+  ],
+  [
+   "pop",
+   11.2,
+   {}
+  ],
+  [
+   "pop",
+   11.45,
+   {
+    "g": 0.45
+   }
+  ],
+  [
+   "pop",
+   11.58,
+   {
+    "g": 0.45
+   }
+  ],
+  [
+   "pop",
+   11.709999999999999,
+   {
+    "g": 0.45
+   }
+  ],
+  [
+   "pop",
+   11.84,
+   {
+    "g": 0.45
+   }
+  ],
+  [
+   "pop",
+   11.969999999999999,
+   {
+    "g": 0.45
+   }
+  ],
+  [
+   "pop",
+   12.1,
+   {
+    "g": 0.45
+   }
+  ],
+  [
+   "pop",
+   12.229999999999999,
+   {
+    "g": 0.45
+   }
+  ],
+  [
+   "pop",
+   12.36,
+   {
+    "g": 0.45
+   }
+  ],
+  [
+   "pop",
+   12.489999999999998,
+   {
+    "g": 0.45
+   }
+  ],
+  [
+   "pop",
+   12.62,
+   {
+    "g": 0.45
+   }
+  ],
+  [
+   "whoosh",
+   13.9,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "pop",
+   14.5,
+   {}
+  ],
+  [
+   "whoosh",
+   16.1,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "pop",
+   17.2,
+   {}
+  ],
+  [
+   "pop",
+   18.1,
+   {}
+  ],
+  [
+   "whoosh",
+   18.9,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "thud",
+   22.2,
+   {
+    "g": 0.6
+   }
+  ],
+  [
+   "whoosh",
+   23.1,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "pop",
+   24.4,
+   {}
+  ],
+  [
+   "pop",
+   25.6,
+   {}
+  ]
+ ]
+}
