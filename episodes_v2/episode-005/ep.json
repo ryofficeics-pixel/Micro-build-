@@ -1,0 +1,377 @@
+{
+ "dur": 33.2,
+ "out": "MICRO_BUILD_EP005.mp4",
+ "shots": [
+  [
+   "r",
+   "fr",
+   "A",
+   91,
+   72
+  ],
+  [
+   "r",
+   "fr",
+   "B",
+   1,
+   60
+  ],
+  [
+   "r",
+   "fr",
+   "X",
+   1,
+   72
+  ],
+  [
+   "r",
+   "fr",
+   "C",
+   55,
+   108
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   576
+  ],
+  [
+   "r",
+   "fr",
+   "Y",
+   1,
+   108
+  ]
+ ],
+ "chords": [
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   43,
+   50,
+   59,
+   62
+  ],
+  [
+   45,
+   52,
+   60,
+   64
+  ],
+  [
+   41,
+   48,
+   57,
+   60
+  ]
+ ],
+ "vo": [
+  [
+   0.2,
+   "What really pushes juice up a straw?",
+   [
+    [
+     "WHAT REALLY",
+     0
+    ],
+    [
+     "PUSHES JUICE",
+     0
+    ],
+    [
+     "UP A STRAW?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.6,
+   "Hint: it isn't you.",
+   [
+    [
+     "HINT:",
+     0
+    ],
+    [
+     "IT ISN'T YOU.",
+     1
+    ]
+   ]
+  ],
+  [
+   4.5,
+   "Bob squeezes the air out of this bulb.",
+   [
+    [
+     "BOB SQUEEZES",
+     0
+    ],
+    [
+     "THE AIR OUT",
+     0
+    ],
+    [
+     "OF THIS BULB.",
+     1
+    ]
+   ]
+  ],
+  [
+   7.0,
+   "Now he jumps off... and the juice climbs.",
+   [
+    [
+     "NOW HE",
+     0
+    ],
+    [
+     "JUMPS OFF…",
+     0
+    ],
+    [
+     "THE JUICE CLIMBS.",
+     1
+    ]
+   ]
+  ],
+  [
+   10.6,
+   "Here's why. The bulb opens again, so the air inside spreads out, and pushes less.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "THE BULB",
+     0
+    ],
+    [
+     "OPENS AGAIN,",
+     0
+    ],
+    [
+     "SO THE AIR INSIDE",
+     0
+    ],
+    [
+     "SPREADS OUT,",
+     0
+    ],
+    [
+     "AND PUSHES LESS.",
+     1
+    ]
+   ]
+  ],
+  [
+   15.9,
+   "But outside, the air still pushes down on the juice.",
+   [
+    [
+     "BUT OUTSIDE,",
+     0
+    ],
+    [
+     "THE AIR STILL",
+     0
+    ],
+    [
+     "PUSHES DOWN",
+     0
+    ],
+    [
+     "ON THE JUICE.",
+     1
+    ]
+   ]
+  ],
+  [
+   19.15,
+   "One kilogram, on every square centimetre. So up it goes.",
+   [
+    [
+     "ONE KILOGRAM,",
+     0
+    ],
+    [
+     "ON EVERY SQUARE",
+     0
+    ],
+    [
+     "CENTIMETRE.",
+     0
+    ],
+    [
+     "SO UP IT GOES.",
+     1
+    ]
+   ]
+  ],
+  [
+   23.2,
+   "Even perfect suction lifts water only ten metres. Then the air can't push any more.",
+   [
+    [
+     "EVEN PERFECT SUCTION",
+     0
+    ],
+    [
+     "LIFTS WATER",
+     0
+    ],
+    [
+     "ONLY TEN METRES.",
+     1
+    ],
+    [
+     "THEN THE AIR CAN'T",
+     0
+    ],
+    [
+     "PUSH ANY MORE.",
+     1
+    ]
+   ]
+  ],
+  [
+   28.6,
+   "So you never pull a drink. The air pushes it. What else does air hold up?",
+   [
+    [
+     "SO YOU NEVER",
+     0
+    ],
+    [
+     "PULL A DRINK.",
+     0
+    ],
+    [
+     "THE AIR PUSHES IT.",
+     1
+    ],
+    [
+     "WHAT ELSE DOES",
+     0
+    ],
+    [
+     "AIR HOLD UP?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   0.5,
+   0.42,
+   -0.15
+  ],
+  [
+   0.5,
+   0.42,
+   0.15
+  ],
+  [
+   8.5,
+   0.42,
+   -0.15
+  ],
+  [
+   8.5,
+   0.42,
+   0.15
+  ]
+ ],
+ "fx": [
+  [
+   "whoosh",
+   2.4,
+   {}
+  ],
+  [
+   "whoosh",
+   4.4,
+   {}
+  ],
+  [
+   "whoosh",
+   6.8,
+   {}
+  ],
+  [
+   "whoosh",
+   10.4,
+   {}
+  ],
+  [
+   "whoosh",
+   29.6,
+   {}
+  ],
+  [
+   "rustle",
+   4.6,
+   {
+    "g": 0.4
+   }
+  ],
+  [
+   "pop",
+   11.9,
+   {}
+  ],
+  [
+   "whoosh",
+   15.7,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "pop",
+   16.6,
+   {}
+  ],
+  [
+   "whoosh",
+   19.0,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "pop",
+   19.7,
+   {}
+  ],
+  [
+   "pop",
+   22.0,
+   {
+    "f": 300
+   }
+  ],
+  [
+   "whoosh",
+   23.05,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "pop",
+   25.6,
+   {}
+  ]
+ ]
+}

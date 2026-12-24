@@ -1,7 +1,7 @@
 <!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="../../pipeline/v4/dlib.js"></script><script>
-const DUR=17.6,OJ='#f08a1d',RUB='#a8302a';
+const DUR=19.2,OJ='#f08a1d',RUB='#a8302a';
 // T1..T4 section starts (s after the explainer begins)
-const T1=5.0,T2=8.35,T3=12.6;
+const T1=5.4,T2=8.7,T3=12.75;
 const glass=(x,y,w,h,lv)=>{X.save();X.fillStyle=OJ;X.beginPath();X.moveTo(x-w/2+14,y-lv);X.lineTo(x+w/2-14,y-lv);X.lineTo(x+w/2-34,y-14);X.lineTo(x-w/2+34,y-14);X.closePath();X.fill();X.restore();line([[x-w/2,y-h],[x-w/2+24,y],[x+w/2-24,y],[x+w/2,y-h]],'#8fb0bd',14)};
 const straw=(x,y0,y1,w,lv)=>{X.fillStyle='rgba(255,255,255,.75)';X.fillRect(x-w/2,y1,w,y0-y1);if(lv!=null){X.fillStyle=OJ;X.fillRect(x-w/2,lv,w,y0-lv)}line([[x-w/2,y0],[x-w/2,y1]],INK,8);line([[x+w/2,y0],[x+w/2,y1]],INK,8)};
 const dots=(R,n,x,y,w,h,r,col,sp)=>{for(let i=0;i<n;i++){let a=i*2.399,px=x+w*(.5+.46*Math.sin(a*1.7+R*sp*(1+.3*Math.sin(i)))),py=y+h*(.5+.46*Math.sin(a*2.3+1+R*sp*(1.2+.3*Math.cos(i))));X.fillStyle=col;X.beginPath();X.arc(px,py,r,0,7);X.fill()}};
