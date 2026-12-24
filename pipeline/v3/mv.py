@@ -22,8 +22,9 @@ def soles(arm,boots):
     for s in 'lr':
         a=np.array(arm.matrix_world@arm.data.bones['foot_'+s].head_local); q=w[(w[:,0]*a[0]>0)]; q=q[q[:,2]<q[:,2].min()+.02]; o[s]=q-a
     return o
-def move(arm,boots,clip,start,N,x0=0,y0=0,heading=0.,speed=1.,floor=None,curl=(22,32,16),add=None,ridge=None):
-    """-> poses [ {bone:4x4 world} ], info.  floor(f,x,y)->z,normal ; add(f,name)->extra world rotation"""
+def move(arm,boots,clip,start,N,x0=0,y0=0,heading=0.,speed=1.,floor=None,curl=(22,32,16),add=None,ridge=None,bob=1.,hands=None,sway=None):
+    """-> poses [ {bone:4x4 world} ], info.  floor(f,x,y)->z,normal ; add(f,name)->extra world rotation
+    bob: share of the captured up-down body motion that is kept; sway: N x 3 extra body shift (feet unaffected by both); hands(f)->{'l':(palm point, finger dir, palm normal)} plants the palms"""
     c=clip; MW=arm.matrix_world; B=arm.data.bones; R0={b.name:orth(np.array(MW@b.matrix_local)[:3,:3]) for b in B}; T0={b.name:np.array(MW@b.head_local) for b in B}; nm=[b.name for b in B if b.name in c.i and b.name!='root']; SO=soles(arm,boots)
     si=start+np.arange(N)*speed; ia=np.clip(np.floor(si).astype(int),0,len(c.T)-2); fr=(si-ia)[:,None,None]
     ln=lambda T,g:np.linalg.norm(T[g('thigh_l')]-T[g('calf_l')])+np.linalg.norm(T[g('calf_l')]-T[g('foot_l')]); k=ln(T0,lambda n:n)/ln(c.T0,lambda n:c.i[n])
@@ -45,7 +46,7 @@ def move(arm,boots,clip,start,N,x0=0,y0=0,heading=0.,speed=1.,floor=None,curl=(2
     sp_=r2(T0['neck_01']-(T0['thigh_l']+T0['thigh_r'])/2,c.T0[c.i['neck_01']]-(c.T0[c.i['thigh_l']]+c.T0[c.i['thigh_r']])/2)
     for n in('spine_01','spine_02','spine_03'): A[n]=sp_
     G={n:np.einsum('ij,tjk,kl->til',Q,rot(n),c.R0[c.i[n]].T) for n in nm}       # world rotation relative to source rest
-    pel=W(T[:,c.i['pelvis']])
+    pel=W(T[:,c.i['pelvis']]); dz=(bob-1)*(gf(pel[:,2],1.)-gf(pel[:,2],1.).mean()); sh_=np.zeros((N,3)) if sway is None else np.array(sway,float); sh_[:,2]+=dz; pel=pel+sh_
     # contacts from the capture itself
     con={};off={};flat={}
     for s in 'lr':
@@ -94,21 +95,21 @@ def move(arm,boots,clip,start,N,x0=0,y0=0,heading=0.,speed=1.,floor=None,curl=(2
     # one vertical offset for the whole take: planted soles meet the floor
     low=[]
     for f in range(N):
-        P=fk(f,0)
+        P=fk(f,-sh_[f,2])
         for s in 'lr':
             if con[s][f]>.8: pt=SO[s]@(P['foot_'+s][:3,:3]@R0['foot_'+s].T).T+P['foot_'+s][:3,3]; low.append(pt[:,2].min())
     z0=-float(np.median(low)); out=[]; fix=[]; body=np.zeros(N); fz=np.zeros((N,2))
     for f in range(N):
         fz[f]=[fl(f,*(W(T[:,c.i['ball_'+s]])[f,:2]))[0] for s in 'lr']
-    ws=np.stack([con['l'],con['r']],1)+.05; body=gf((fz*ws).sum(1)/ws.sum(1),2.0); need=np.zeros(N)
+    ws=np.stack([con['l'],con['r']],1)+.05; body=gf((fz*ws).sum(1)/ws.sum(1),2.0); need=np.zeros(N); short=[0.]
     for ps in(0,1):
         if ps: body=body-gf(need,2.)
-        out=[];fix=[]
+        out=[];fix=[];short=[0.]
         for f in range(N):
             P=fk(f,z0+body[f])
             for s in 'lr':
                 t,ca,fo,bl=(q+'_'+s for q in('thigh','calf','foot','ball')); H=P[t][:3,3]; K=P[ca][:3,3].copy(); an=P[fo][:3,3].copy(); w=con[s][f]; Rf=P[fo][:3,:3]@R0[fo].T
-                tg=an+np.append(off[s][f],0); zf,nn=fl(f,tg[0],tg[1]); Rn=r2(UP,nn)@Rf; Rf=orth(Rf*(1-w)+Rn*w)
+                tg=an+np.append(off[s][f],0)-sh_[f]; zf,nn=fl(f,tg[0],tg[1]); Rn=r2(UP,nn)@Rf; Rf=orth(Rf*(1-w)+Rn*w)
                 pt=SO[s]@Rf.T+tg; zz=np.array([fl(f,p[0],p[1])[0] for p in pt[::max(1,len(pt)//14)]]); gap=(pt[::max(1,len(pt)//14),2]-zz).min(); tg[2]-=gap*w if gap>0 else gap
                 d=tg-H; L=np.linalg.norm(d); Lm=(L1+L2)*.997
                 if L>Lm: need[f]=max(need[f],L-Lm); d=d/L*Lm; tg=H+d; L=Lm
@@ -119,8 +120,23 @@ def move(arm,boots,clip,start,N,x0=0,y0=0,heading=0.,speed=1.,floor=None,curl=(2
                 if w>.5: # toes stay on the ground while the heel rises
                     pass
                 for b in B[bl].children_recursive: P[b.name]=P[b.parent.name]@np.linalg.inv(mat(R0,T0,b.parent.name))@mat(R0,T0,b.name)
+            if hands: plant(P,hands(f),PALM,R0,T0,B,short)
             out.append(P)
+    if hands: print('  hands: farthest from their mark %.1f cm'%(max(short)*100))
     pit=[math.degrees(math.asin(np.clip((P['ball_'+s][:3,3]-P['foot_'+s][:3,3])@UP/np.linalg.norm(T0['ball_'+s]-T0['foot_'+s]),-1,1))-math.asin((T0['ball_'+s]-T0['foot_'+s])[2]/np.linalg.norm(T0['ball_'+s]-T0['foot_'+s]))) for f,P in enumerate(out) for s in 'lr' if flat[s][f]]; print('  planted sole pitch: median %.1f deg, 90%% within %.1f'%(np.median(pit),np.percentile(np.abs(pit),90)))
     print('  correction to captured feet: median %.1f cm, max %.1f cm; hips lowered max %.1f cm'%(np.median(fix)*100,max(fix)*100,need.max()*100)); return out,dict(con=con,k=k,pel=pel)
+def plant(P,tgt,PALM,R0,T0,B,short):
+    """two-bone arm solve: palm flat on a surface point, elbow stays on its captured side; fingers keep their curl"""
+    for s,(pt,fin,nor) in tgt.items():
+        u,l,h=('upperarm_'+s,'lowerarm_'+s,'hand_'+s); sub=[b.name for b in B[u].children_recursive]; loc={n:np.linalg.inv(P[B[n].parent.name])@P[n] for n in sub}
+        m0=nz(T0['middle_01_'+s]-T0[h]); pa=nz(T0['index_01_'+s]-T0['pinky_01_'+s]); n0=nz(np.cross(m0,pa)); th=T0['thumb_03_'+s]-T0['index_01_'+s]; n0=n0*np.sign(n0@th)       # palm side at rest
+        Rh=frame(np.asarray(fin,float),np.asarray(nor,float))@frame(m0,n0).T; tg=np.asarray(pt,float)-Rh@m0*.55*np.linalg.norm(T0['middle_01_'+s]-T0[h])-nz(nor)*.022
+        a=P[u][:3,3]; k=P[l][:3,3].copy(); w=P[h][:3,3].copy(); L1=np.linalg.norm(T0[l]-T0[u]); L2=np.linalg.norm(T0[h]-T0[l]); d=tg-a; L=np.linalg.norm(d); Lm=(L1+L2)*.995; short.append(max(0,L-Lm))
+        if L>Lm: d=d/L*Lm; L=Lm; tg=a+d
+        e=d/L; pole=k-a; pole=pole-e*(pole@e); pole=nz(nz(pole)*min(1,np.linalg.norm(pole)/.04)+np.array([0,0,-.6])+nz(np.cross(e,UP))*(.5 if s=='r' else -.5)); pole=nz(pole-e*(pole@e)); cs=(L1**2+L*L-L2**2)/(2*L1*L); kn=a+L1*(e*cs+pole*math.sqrt(max(0,1-cs*cs)))
+        P[u][:3,:3]=r2(k-a,kn-a)@P[u][:3,:3]; new={l:(r2(w-k,tg-kn)@P[l][:3,:3],kn),h:(Rh@R0[h],tg)}
+        for n in sub:
+            if n in new: P[n]=np.eye(4); P[n][:3,:3],P[n][:3,3]=new[n]
+            else: P[n]=P[B[n].parent.name]@loc[n]
 def mat(R0,T0,n): M=np.eye(4); M[:3,:3]=R0[n]; M[:3,3]=T0[n]; return M
 def J(poses): return lambda n:np.array([P[n][:3,3] for P in poses])

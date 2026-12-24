@@ -1,0 +1,31 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="../../pipeline/v4/dlib.js"></script><script>
+const DUR=17,WOOD='#d9a866',DK='#a8743a',DESK='#8a5a36',COL=['#c8402f','#2f6fb0','#e09a20','#2f8a4a','#b0406a','#2a8f96'];
+const T1=7.4,T2=11,T3=15,T4=19;
+const rect=(x,y,w,h,col,r=14)=>{X.fillStyle=col;X.beginPath();X.roundRect(x,y,w,h,r);X.fill()};
+const wood=(x,y,w,h)=>{rect(x,y,w,h,WOOD);X.save();X.beginPath();X.roundRect(x,y,w,h,14);X.clip();for(let i=1;i<6;i++){let q=y+h*i/6;X.strokeStyle='rgba(150,95,40,.35)';X.lineWidth=4;X.beginPath();X.moveTo(x,q);X.bezierCurveTo(x+w*.3,q-14,x+w*.6,q+16,x+w,q-4);X.stroke()}X.restore();X.strokeStyle=DK;X.lineWidth=6;X.beginPath();X.roundRect(x,y,w,h,14);X.stroke()};
+const rol=(x,y,r,a,col)=>{X.save();X.translate(x,y);X.fillStyle=col;X.beginPath();X.arc(0,0,r,0,7);X.fill();X.fillStyle='#f0d6a8';X.beginPath();X.arc(0,0,r*.72,0,7);X.fill();X.fillStyle='#333';X.beginPath();X.arc(0,0,r*.2,0,7);X.fill();X.rotate(a);X.strokeStyle='#a8743a';X.lineWidth=Math.max(3,r*.09);X.beginPath();X.moveTo(r*.24,0);X.lineTo(r*.7,0);X.stroke();X.restore()};
+const bump=(x,s)=>26*Math.sin(x*.021+s)+15*Math.sin(x*.047+s*2.3)+8*Math.sin(x*.11+s*1.7);
+function draw(R){bg(R);
+ // 1 sliding, seen through a magnifier
+ sec(R,-.3,T1+.05,()=>{head('SLIDING DRAGS THE BUMPS',S(0,.3,R));let k=S(1.0,1.8,R),mv=Math.max(0,R-3.4),xx=26*mv;
+  X.save();X.globalAlpha*=1-.0*k;rect(60,560,960,20,DESK,6);wood(330,390,420,170);arrow(170,475,315,475,RED,16,S(.3,.7,R));X.restore();
+  if(k>0){X.save();X.globalAlpha*=k;let cx=540,cy=900,r=300*(.6+.4*k);line([[500,585],[cx-150*k,cy-r*.85]],'#7d8a94',5);line([[580,585],[cx+150*k,cy-r*.85]],'#7d8a94',5);X.save();X.beginPath();X.arc(cx,cy,r,0,7);X.clip();X.fillStyle='#fbf6ea';X.fillRect(cx-r,cy-r,2*r,2*r);
+   let lo=x=>cy+44+bump(x,0),up=x=>cy-6+bump(x-xx*2.2,2.1),gap=1e9;for(let x=cx-320;x<=cx+320;x+=4)gap=Math.min(gap,lo(x)-up(x));let P=[],Q=[];for(let x=cx-320;x<=cx+320;x+=4){P.push([x,up(x)+gap+2]);Q.push([x,lo(x)])}
+   X.fillStyle=WOOD;X.beginPath();X.moveTo(cx-320,cy-r);P.forEach(p=>X.lineTo(...p));X.lineTo(cx+320,cy-r);X.closePath();X.fill();X.fillStyle=DESK;X.beginPath();X.moveTo(cx-320,cy+r);Q.forEach(p=>X.lineTo(...p));X.lineTo(cx+320,cy+r);X.closePath();X.fill();line(P,DK,6);line(Q,'#5f3c22',6);
+   if(mv>0)for(let i=0;i<P.length;i++){let g=Q[i][1]-P[i][1];if(g<5&&i%3==0){X.fillStyle=RED;X.globalAlpha=k*.85;X.beginPath();X.arc(P[i][0],P[i][1],11,0,7);X.fill();X.globalAlpha=k}}X.restore();
+   X.strokeStyle=INK;X.lineWidth=14;X.beginPath();X.arc(cx,cy,r,0,7);X.stroke();txt('block',cx,cy-r*.55,46,INK);txt('desk',cx,cy+r*.62,46,'#fff');X.restore()}
+  pop('FRICTION',540,1262,84,RED,back(5.9,6.4,R))});
+ // 2 rolling
+ sec(R,T1,T2+.05,()=>{let r=R-T1;head('ROLLERS DON\'T DRAG',S(0,.4,r));let D=70*r,rr=74,gy=880;rect(40,gy,1000,22,DESK,6);wood(180+D,gy-2*rr-250,520,250);for(let i=0;i<4;i++)rol(290+i*190+D/2,gy-rr,rr,D/2/rr,COL[i]);
+  let a=S(1.5,1.9,r),x=480+D/2;if(a>0){X.save();X.globalAlpha*=a;arrow(x+62,gy+140,x+62,gy+38,GRN,12);txt('sets down',x+150,gy+185,46,GRN);X.restore()}let b=S(2.3,2.7,r);if(b>0){X.save();X.globalAlpha*=b;arrow(x-62,gy+38,x-62,gy+140,BLUE,12);txt('lifts away',x-150,gy+185,46,BLUE);X.restore()}});
+ // 3 push needed
+ sec(R,T2,T3+.05,()=>{let r=R-T2;head('HOW MUCH PUSH?',S(0,.4,r));txt('sliding',90,420,58,INK,'left',S(.1,.4,r));for(let i=0;i<10;i++){let k=back(.35+i*.09,.7+i*.09,r);if(k>0){X.save();X.translate(150+i*87,650);X.scale(k,k);img('A',3,0,0,.62*150/IMG.A[3].height*1.55);X.restore()}}pop('10 Bobs',540,735,84,RED,back(1.3,1.7,r));
+  txt('rolling',90,900,58,INK,'left',S(2.0,2.3,r));let k=back(2.3,2.7,r);if(k>0){X.save();X.translate(540,1110);X.scale(k,k);let m=IMG.A[3],h=145,w=m.width*h/m.height;X.globalAlpha*=.25;X.drawImage(m,-w/2,-h,w,h);X.globalAlpha*=4;X.drawImage(m,0,m.height*.67,m.width,m.height*.33,-w/2,-h*.33,w,h*.33);X.restore()}pop('less than 1',540,1195,84,GRN,back(2.7,3.1,r))});
+ // 4 carry the last one to the front
+ sec(R,T3,T4+.05,()=>{let r=R-T3;head('LAST ONE GOES TO THE FRONT',S(0,.4,r));let rr=62,gy=1000,D=70*r;rect(40,gy,1000,22,DESK,6);wood(170+D,gy-2*rr-210,470,210);
+  let base=[215,385,555,725];base.forEach((x,i)=>{if(i==0){let k=S(1.0,2.4,r),x0=x+Math.min(D,60)/2,x1=965,y=gy-rr-560*Math.sin(Math.PI*k);rol(x0+(x1-x0)*k,y,rr,D/2/rr,COL[0]);if(k>0&&k<1){X.save();X.globalAlpha*=.6;X.setLineDash([14,14]);let P=[];for(let q=0;q<=k;q+=.02)P.push([x0+(x1-x0)*q,gy-rr-560*Math.sin(Math.PI*q)]);if(P.length>1)line(P,INK,5);X.setLineDash([]);X.restore()}}else rol(x+D/2,gy-rr,rr,D/2/rr,COL[i])})});
+ // 5 logs
+ sec(R,T4,0,()=>{let r=R-T4;head('LOGS DID THIS LONG AGO',S(0,.4,r));let rr=52,gy=930,D=60*r;X.fillStyle='#d8c08a';X.beginPath();X.moveTo(0,gy);X.lineTo(1080,gy);X.lineTo(1080,1220);X.quadraticCurveTo(540,1290,0,1220);X.fill();rect(250+D,gy-2*rr-330,440,330,'#a7a196',10);X.strokeStyle='#7c776d';X.lineWidth=7;X.strokeRect(250+D,gy-2*rr-330,440,330);for(let i=0;i<4;i++){let x=300+i*165+D/2;X.save();X.translate(x,gy-rr);X.fillStyle='#8a5a2c';X.beginPath();X.arc(0,0,rr,0,7);X.fill();X.fillStyle='#d9b27a';X.beginPath();X.arc(0,0,rr*.82,0,7);X.fill();X.rotate(D/2/rr);X.strokeStyle='#a8743a';X.lineWidth=4;for(let q of[.3,.55]){X.beginPath();X.ellipse(rr*.05,0,rr*q,rr*q*.93,0,0,7);X.stroke()}line([[0,0],[rr*.78,0]],'#a8743a',4);X.restore()}
+  arrow(110+D,gy-2*rr-165,235+D,gy-2*rr-165,RED,16)});
+}
+</script>

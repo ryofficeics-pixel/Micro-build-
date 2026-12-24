@@ -19,21 +19,24 @@ def lead(arm,P0):
             W[n]=L if p is None else W[p]@L
         out.append(W)
     return out
-def look(base,keys,wide,neck=.4):
+def look(base,keys,wide,neck=.4,lift=0):
     wt=dict(spine_03=.1 if neck else 0,neck_01=neck,head=1.)
+    up=lambda f:rv(np.cross(base,UP),math.radians(lift(f-SET) if callable(lift) else lift)); legs=('pelvis','thigh','calf','foot','ball')
     def a(f,n):
+        e=b(f,n); return e if not lift or n.startswith(legs) else (up(f) if e is None else e@up(f))
+    def b(f,n):
         if n[:-2] in('upperarm','lowerarm','hand') and wide: return rv(base,math.radians(wide)*{'u':1,'l':.7,'h':.1}[n[0]]*(1 if n[-1]=='l' else -1))
         if n not in wt or not keys: return None
         y,p,r=[math.radians(q)*wt[n] for q in keys(f-SET)]; S_=np.cross(base,UP); return rv(UP,y)@rv(S_,p)@rv(base,r)
     return a
 D={}
 for nm,c in TK['cast'].items():
-    arm,bo=person(nm); hd=c.get('heading',0.); h=np.array(c.get('face',(math.cos(hd),math.sin(hd),0)),float); kw=dict(x0=c['x'],y0=c['y'],heading=hd,speed=c.get('speed',1.),add=look(h,c.get('keys'),c.get('wide',0),c.get('neck',.4))); T=N+SET; cl_=Clip(c['clip'])
+    arm,bo=person(nm); hd=c.get('heading',0.); h=np.array(c.get('face',(math.cos(hd),math.sin(hd),0)),float); kw=dict(bob=c.get('bob',1.),curl=c.get('curl',(22,32,16)),x0=c['x'],y0=c['y'],heading=hd,speed=c.get('speed',1.),add=look(h,c.get('keys'),c.get('wide',0),c.get('neck',.4),c.get('lift',0))); T=N+SET; cl_=Clip(c['clip'])
     mk=lambda fl:(lambda f,x,y:fl(f-SET+1,x,y)) if fl else None
     if any(q in c for q in('aim','stand','stand0')):      # clips on the spot: turn to a given facing (deg) and put the standing feet on a given point
         P,i=move(arm,bo,cl_,c['start'],T,**kw)
         if 'aim' in c:
-            v=np.mean([Q['thigh_l'][:3,3]-Q['thigh_r'][:3,3] for Q in P],0); fw=np.cross(v,UP); kw['heading']+=math.radians(c['aim'])-math.atan2(fw[1],fw[0]); h=np.array([math.cos(math.radians(c['aim'])),math.sin(math.radians(c['aim'])),0]); kw['add']=look(h,c.get('keys'),c.get('wide',0),c.get('neck',.4)); P,i=move(arm,bo,cl_,c['start'],T,**kw)
+            v=np.mean([Q['thigh_l'][:3,3]-Q['thigh_r'][:3,3] for Q in P],0); fw=np.cross(v,UP); kw['heading']+=math.radians(c['aim'])-math.atan2(fw[1],fw[0]); h=np.array([math.cos(math.radians(c['aim'])),math.sin(math.radians(c['aim'])),0]); kw['add']=look(h,c.get('keys'),c.get('wide',0),c.get('neck',.4),c.get('lift',0)); P,i=move(arm,bo,cl_,c['start'],T,**kw)
         if 'stand' in c or 'stand0' in c:      # stand0: only the opening second counts (he moves later)
             c.setdefault('stand',c.get('stand0')); w=np.stack([i['con'][q] for q in c.get('on','lr')],1); w[30:]*=0 if 'stand0' in c else 1; q_=np.stack([[ .5*(Q['foot_'+s][:2,3]+Q['ball_'+s][:2,3]) for s in c.get('on','lr')] for Q in P]); m=(q_*w[...,None]).sum((0,1))/w.sum(); kw['x0']+=c['stand'][0]-m[0]; kw['y0']+=c['stand'][1]-m[1]
     if c.get('world'):
@@ -41,5 +44,14 @@ for nm,c in TK['cast'].items():
         for _ in range(2): fl=c['world'](np.array([Q['spine_01'][:3,3] for Q in P])[SET:]); P,i=move(arm,bo,cl_,c['start'],T,floor=mk(fl),**kw)
         D[nm+'_world']=np.array(fl.state)
     else: P,i=move(arm,bo,cl_,c['start'],T,floor=mk(c.get('floor')),**kw)
+    if c.get('push'):      # both palms on a block he pushes along +x; the block follows his shoulders (never backwards), always within reach
+        q=c['push']; Sh=[np.array([Q['upperarm_'+s][:3,3] for Q in P]) for s in 'lr']; arm_=.995*(np.linalg.norm(P[0]['lowerarm_l'][:3,3]-P[0]['upperarm_l'][:3,3])+np.linalg.norm(P[0]['hand_l'][:3,3]-P[0]['lowerarm_l'][:3,3])); y_=np.mean([a[:,1].mean() for a in Sh]); m=(Sh[0][:,0]+Sh[1][:,0])/2; X_=np.maximum.accumulate(gf(m,q.get('smooth',9))) if not q.get('stuck') else np.full(len(m),m.mean()); g=q.get('gap',.2)
+        kw['sway']=np.stack([gf(gf(m,q.get('smooth',9))-m if not q.get('stuck') else m.mean()-m,1.),0*m,0*m],1)*q.get('hold',1.)+np.array([q['heave'](f-SET) if 'heave' in q else (0,0,0) for f in range(T)]); P,i=move(arm,bo,cl_,c['start'],T,floor=mk(c.get('floor')),**kw); Sh=[np.array([Q['upperarm_'+s][:3,3] for Q in P]) for s in 'lr']
+        rc=min((a[:,0]+np.sqrt(np.maximum(arm_**2-(a[:,2]-(q['z']-.05))**2-(a[:,1]-y_-g*k)**2,.01))-X_[SET-2:]).min() for a,k in zip([a_[SET-2:] for a_ in Sh],(1,-1)))+.02-q.get('bend',.03); X_=X_+rc; dx=q['x']-X_[SET]; dy=q.get('y',0)-y_; kw['x0']+=dx; kw['y0']+=dy; X_=X_+dx
+        hs=lambda f:{s:((X_[f],q.get('y',0)+k*g,q['z']),(.0,k*.18,1.),(1.,0,0)) for s,k in(('l',1),('r',-1))}; P,i=move(arm,bo,cl_,c['start'],T,floor=mk(c.get('floor')),hands=hs,**kw); D['push_x']=X_[SET:]; print('  block path',X_[SET::15].round(2),'reach',round(float(rc),2))
+    if c.get('ride'):      # stands on something another take member moves
+        r_=np.concatenate([np.full(SET,D['push_x'][0]),D['push_x']])-D['push_x'][0]
+        for Q,d_ in zip(P,r_):
+            for M in Q.values(): M[0,3]+=d_
     print('PERF',take,nm,c['clip'],gait(J(P[SET:]))); names=[b.name for b in arm.data.bones]; D[nm+'_names']=np.array(names); D[nm+'_pose']=np.array([[X[n] for n in names] for X in lead(arm,P[0])+P],np.float32); D[nm+'_con']=np.stack([i['con']['l'],i['con']['r']],1)[SET:]
 np.savez(ED+f'perf_{take}.npz',PRE=PRE,**D); print('SAVED perf',take,{k:v.shape for k,v in D.items()})
