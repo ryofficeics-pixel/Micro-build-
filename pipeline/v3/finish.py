@@ -69,7 +69,7 @@ def cap(txt,hot,s):
     return sh
 yy,xx=np.mgrid[0:H,0:W]; vig=(1-.20*np.clip((((xx-W/2)/(W*.75))**2+((yy-H/2)/(H*.68))**2)-.35,0,1))[...,None].astype(np.float32); grain=[rng.normal(size=(H,W,1)).astype(np.float32)*.010 for _ in range(6)]
 fd=sys.argv[1] if len(sys.argv)>1 else 'final'; out=sys.argv[2] if len(sys.argv)>2 else 'ep.mp4'
-ff=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r','30','-i','-','-i',S+'mix.wav','-af','loudnorm=I=-15:TP=-1.5:LRA=9','-ar','48000','-c:v','libx264','-preset','slow','-crf','16','-pix_fmt','yuv420p','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-vf','scale=out_color_matrix=bt709:out_range=tv','-profile:v','high','-c:a','aac','-b:a','192k','-movflags','+faststart','-shortest',S+out],stdin=subprocess.PIPE)
+ff=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r','30','-i','-','-i',S+'mix.wav','-af','loudnorm=I=-15:TP=-1.5:LRA=9,aresample=48000,aresample=192000,alimiter=limit=0.74:attack=2:release=60:level=false,aresample=48000','-ar','48000','-c:v','libx264','-preset','slow','-crf','16','-pix_fmt','yuv420p','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-vf','scale=out_color_matrix=bt709:out_range=tv','-profile:v','high','-c:a','aac','-b:a','256k','-movflags','+faststart','-shortest',S+out],stdin=subprocess.PIPE)
 for i in range(480):
     sh,f=('A',i+1) if i<72 else ('B',i-71) if i<132 else ('C',i-131) if i<240 else ('D',i-239)
     dg=sh=='D'

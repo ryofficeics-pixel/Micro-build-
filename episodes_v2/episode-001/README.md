@@ -33,3 +33,8 @@
 - Hip extension reads up to -40 deg (limit -30) for Luna, total swing about 47 deg; includes the pelvis angle offset between capture and rig.
 - Ankles: up to 25.5 deg (limit 25) and 33 deg yaw (limit 30) for a few frames of Bob.
 
+
+## Final render (redone version)
+- 16.0 s, 480 frames, 1080x1920, 30 fps, h264; -15.5 LUFS, true peak -2.6 dB. No black or frozen sections.
+- Story rendered at 75 % and enlarged. Shots A, B: 32 samples. Shot C: 10 samples, about 3x faster (107 s > 35 s per frame, 2 threads). Same frame at 10 vs 32: 44 dB PSNR; frame-to-frame flicker over 3 frames equal (8.5 vs 8.6).
+- Use 10 samples for wide shots; test close-ups with hair before lowering theirs.
