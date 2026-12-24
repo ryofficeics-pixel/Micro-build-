@@ -1,0 +1,354 @@
+{
+ "dur": 31.8,
+ "out": "MICRO_BUILD_EP007.mp4",
+ "shots": [
+  [
+   "r",
+   "fr",
+   "A",
+   1,
+   72
+  ],
+  [
+   "r",
+   "fr",
+   "B",
+   1,
+   60
+  ],
+  [
+   "r",
+   "fr",
+   "Z",
+   1,
+   54
+  ],
+  [
+   "r",
+   "fr",
+   "X",
+   1,
+   72
+  ],
+  [
+   "r",
+   "fr",
+   "C",
+   55,
+   72
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   540
+  ],
+  [
+   "r",
+   "fr",
+   "Y",
+   1,
+   84
+  ]
+ ],
+ "chords": [
+  [
+   43,
+   50,
+   55,
+   62
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   41,
+   48,
+   57,
+   60
+  ],
+  [
+   46,
+   53,
+   58,
+   62
+  ]
+ ],
+ "vo": [
+  [
+   0.2,
+   "How do you move a giant block?",
+   [
+    [
+     "HOW DO YOU MOVE",
+     0
+    ],
+    [
+     "A GIANT BLOCK?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.2,
+   "It weighs as much as thirty of him. He pushes, and nothing.",
+   [
+    [
+     "IT WEIGHS",
+     0
+    ],
+    [
+     "AS MUCH AS 30 OF HIM.",
+     1
+    ],
+    [
+     "HE PUSHES,",
+     0
+    ],
+    [
+     "AND NOTHING.",
+     1
+    ]
+   ]
+  ],
+  [
+   6.35,
+   "But slip some round pencils under it, and off it goes. With a passenger.",
+   [
+    [
+     "BUT SLIP SOME",
+     0
+    ],
+    [
+     "ROUND PENCILS UNDER IT,",
+     0
+    ],
+    [
+     "AND OFF IT GOES.",
+     1
+    ],
+    [
+     "WITH A PASSENGER.",
+     0
+    ]
+   ]
+  ],
+  [
+   11.1,
+   "Here's why. Even smooth wood is rough up close. Sliding drags all those bumps across each other. That's friction.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "EVEN SMOOTH WOOD",
+     0
+    ],
+    [
+     "IS ROUGH UP CLOSE.",
+     0
+    ],
+    [
+     "SLIDING DRAGS",
+     0
+    ],
+    [
+     "ALL THOSE BUMPS",
+     0
+    ],
+    [
+     "ACROSS EACH OTHER.",
+     0
+    ],
+    [
+     "THAT'S FRICTION.",
+     1
+    ]
+   ]
+  ],
+  [
+   18.4,
+   "A roller doesn't drag. It just sets down, then lifts away.",
+   [
+    [
+     "A ROLLER DOESN'T DRAG.",
+     0
+    ],
+    [
+     "IT JUST SETS DOWN,",
+     0
+    ],
+    [
+     "THEN LIFTS AWAY.",
+     1
+    ]
+   ]
+  ],
+  [
+   22.3,
+   "Sliding takes a push of ten Bobs' weight. Rolling takes less than one.",
+   [
+    [
+     "SLIDING TAKES",
+     0
+    ],
+    [
+     "A PUSH OF",
+     0
+    ],
+    [
+     "10 BOBS' WEIGHT.",
+     0
+    ],
+    [
+     "ROLLING TAKES",
+     0
+    ],
+    [
+     "LESS THAN ONE.",
+     1
+    ]
+   ]
+  ],
+  [
+   26.65,
+   "The pencil left behind goes back to the front, and on you roll.",
+   [
+    [
+     "THE PENCIL LEFT BEHIND",
+     0
+    ],
+    [
+     "GOES BACK TO THE FRONT,",
+     0
+    ],
+    [
+     "AND ON YOU ROLL.",
+     1
+    ]
+   ]
+  ],
+  [
+   30.4,
+   "What would you roll?",
+   [
+    [
+     "WHAT WOULD YOU ROLL?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   6.433,
+   0.42,
+   -0.15
+  ],
+  [
+   9.4,
+   0.42,
+   0.15
+  ],
+  [
+   9.6,
+   0.42,
+   0.15
+  ],
+  [
+   29.233,
+   0.42,
+   -0.15
+  ],
+  [
+   31.6,
+   0.42,
+   0.15
+  ]
+ ],
+ "fx": [
+  [
+   "whoosh",
+   2.4,
+   {}
+  ],
+  [
+   "whoosh",
+   4.4,
+   {}
+  ],
+  [
+   "whoosh",
+   6.2,
+   {}
+  ],
+  [
+   "whoosh",
+   8.6,
+   {}
+  ],
+  [
+   "whoosh",
+   11.0,
+   {}
+  ],
+  [
+   "whoosh",
+   29.0,
+   {}
+  ],
+  [
+   "pop",
+   16.95,
+   {
+    "f": 300
+   }
+  ],
+  [
+   "whoosh",
+   18.2,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   22.1,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "pop",
+   23.6,
+   {}
+  ],
+  [
+   "pop",
+   24.95,
+   {}
+  ],
+  [
+   "whoosh",
+   26.5,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "thud",
+   28.4,
+   {
+    "g": 0.6
+   }
+  ]
+ ]
+}
