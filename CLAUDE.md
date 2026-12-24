@@ -5,6 +5,6 @@
 - Never commit: frames, videos, *.blend, models/, .venv, keys. Credentials via env vars only.
 - Episode must tile exactly 1350 frames. Narration must fit its window (fit_line errors otherwise).
 - Export = 3.0 s hook question (post-only: frame 0 held + push-in, narrator voice, big caption; `hook = "..."` in episode.toml, ≤8 words, fits 2.55 s) + 1350-frame body = 1440 frames / 48.0 s. Scenes/narration timings stay on the 1350 body timeline; `config/pipeline.toml hook_s`.
-- v2 (current direction): `episodes_v2/FORMAT.md`, `pipeline/v2/`; Luna + Bob only, realistic, 8 s story + 6-10 s diagram. The 1350-frame rules above are for v1 only.
+- v2 (current direction): `episodes_v2/FORMAT.md`, `pipeline/v2/`; Luna + Bob only, realistic. **Hard rules: >=30 s; no jittery or sudden high-pitched sound; question/topic in first 3-4 s; ~20 MB.** Finish with `pipeline/v4/finish.py` (enforces them). List: `episodes_v2/PLAN.md`. The 1350-frame rules above are for v1 only.
 - Prototype characters tagged `mb_status=PROTOTYPE-NOT-APPROVED`; don't mark production-ready.
 - Branch: `ccr-1b6e8146-lxehy7`. No PR unless asked.
