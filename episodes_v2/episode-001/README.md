@@ -23,3 +23,9 @@
 - Motion: 100STYLE dataset (Mason et al.)
 - Boots by MaciekG, trousers by Mindfront (MakeHuman community)
 - CC0: MPFB/MakeHuman base and other assets, Poly Haven props, textures, HDRI
+
+## Anatomy audit
+`MB_V2_WORK=... python pipeline/v2/anatomy.py A|B|C` checks bone length, hip/knee/ankle/elbow/wrist/shoulder/spine/neck range, sideways knee bend, twist and joint speed on every frame.
+- Shot C: 0 violations after the leg solver was changed to a one-axis knee tracking the toes, heel lift, ankle range and twist limits.
+- Shot A: left ankle yaw 33.6 deg vs 30 limit on 3 frames (rendered with the earlier solver, left as is).
+- Shot B: leg pose fails the knee check, but it is a head-and-shoulders close-up and the legs are out of frame. Fix before reusing that pose in a wider shot.

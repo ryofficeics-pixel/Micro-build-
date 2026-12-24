@@ -47,10 +47,14 @@ class Plate:
         return e(x,y)
 class Mocap:
     def __init__(s,n): d=np.load(S+f'v2/{n}.npz'); s.i={b:i for i,b in enumerate(d['names'])}; s.rest=d['rest'].astype(float); s.P=d['pose'].astype(float)
-SOLE={}; PTS={}
+SOLE={}; PTS={}; FW0=np.array([0,-1.,0])
 CH=dict(thigh='calf',calf='foot',upperarm='lowerarm',lowerarm='hand',clavicle='upperarm')
 for f in('index','middle','ring','pinky','thumb'): CH[f+'_01']=f+'_02'; CH[f+'_02']=f+'_03'
-def retarget(arm,mc,start,N,x0,y0,heading=None,face=0.,plate=None,mass=75,z0=0,head_add=None,ridge=None,speed=1.,_drop=None):
+def hips(need):
+    """pelvis correction: one constant lift/drop so stance legs nearly straighten, plus a smooth dip only where a leg would over-reach"""
+    from scipy.ndimage import maximum_filter1d as mf
+    need=np.where(need<-1,np.min(need[need>-1]),need); c=float(np.percentile(need,72)); return c+gf(mf(np.clip(need-c,0,None),5),2.0)
+def retarget(arm,mc,start,N,x0,y0,heading=None,face=0.,plate=None,mass=75,z0=0,head_add=None,ridge=None,speed=1.,_drop=None,_foot=None):
     """-> list of {bone:4x4} world pose per frame; feet locked, legs IK'd on the live paper surface"""
     B=arm.data.bones; MW=arm.matrix_world.copy(); nm=[b.name for b in B if (b.name if b.name!='head' else 'Head') in mc.i]
     R0={b.name:np.array((MW@b.matrix_local)) for b in B}; src=lambda n:mc.i['Head' if n=='head' else n]
@@ -105,7 +109,7 @@ def retarget(arm,mc,start,N,x0,y0,heading=None,face=0.,plate=None,mass=75,z0=0,h
         else: A[n]=np.eye(3)
     for n in nm:
         if A[n] is None: A[n]=A[n.replace('_03','_02')]
-    out=[];sag=[];zoff=0.;need=np.zeros(N);gap=[];kw=dict(heading=heading,face=face,plate=plate,mass=mass,z0=z0,head_add=head_add,ridge=ridge,speed=speed)
+    out=[];sag=[];zoff=0.;need=np.full(N,-9.);LIFT={s_:np.zeros(N) for s_ in 'lr'};HEAD={s_:np.zeros((N,3)) for s_ in 'lr'};gap=[];kw=dict(heading=heading,face=face,plate=plate,mass=mass,z0=z0,head_add=head_add,ridge=ridge,speed=speed)
     if plate is not None: plate.u[:]=0; plate.v[:]=0
     jp=src('pelvis'); FWD=np.zeros(3)
     for f in range(0,N,5):
@@ -136,22 +140,44 @@ def retarget(arm,mc,start,N,x0,y0,heading=None,face=0.,plate=None,mass=75,z0=0,h
         for s_ in 'lr':
             t,c,fo=(x+'_'+s_ for x in('thigh','calf','foot')); H=W[t][:3,3]; sw,gx,gy=surf[s_]
             sl_=rdiff((0,0,1),(-gx,-gy,1)); q=Quaternion().slerp(Matrix(sl_).to_quaternion(),min(1,share[s_][f]*2)); fr0=W[fo][:3,:3].copy()
-            Rr=fr0@R0[fo][:3,:3].T; fd=R0['ball_'+s_][:3,3]-R0[fo][:3,3]; g_=Rr@fd; yw=math.atan2(g_[1],g_[0])-math.atan2(fd[1],fd[0]); fl_=Matrix(rotz(yw).tolist()).to_quaternion(); ba=float(np.clip(1-CLR[s_][f]/.05,0,1))*PL_[s_][f]
+            Rr=fr0@R0[fo][:3,:3].T; fd=R0['ball_'+s_][:3,3]-R0[fo][:3,3]; g_=Rr@fd; yw=math.atan2(g_[1],g_[0])-math.atan2(fd[1],fd[0]); fl_=Matrix(rotz(yw).tolist()).to_quaternion(); ba=float(np.clip(1-CLR[s_][f]/.05,0,1))*PL_[s_][f]; ba=max(ba,.3)
             Rn=np.array(Matrix(Rr.tolist()).to_quaternion().slerp(fl_,ba).to_matrix()); Rn=np.array(q.to_matrix())@Rn; sp3=PTS[arm.name][s_]@Rn.T; T=ank[s_][f].copy()
-            hs=max((plate.at(T[0]+p_[0],T[1]+p_[1]) if plate is not None else 0.)+z0-p_[2] for p_ in sp3); T[2]=hs+CLR[s_][f]; dz=T[2]
-            l1=np.linalg.norm(R0[c][:3,3]-R0[t][:3,3]); l2=np.linalg.norm(R0[fo][:3,3]-R0[c][:3,3]); d=T-H; L=np.linalg.norm(d); Lm=(l1+l2)*.9985; Lg=(l1+l2)*.988
-            if L>Lg and share[s_][f]>.12: need[f]=max(need[f],-d[2]-math.sqrt(max(0,Lg**2-d[0]**2-d[1]**2)))
-            if L>Lm: T=H+d/L*Lm; d=T-H; L=Lm
+            l1=np.linalg.norm(R0[c][:3,3]-R0[t][:3,3]); l2=np.linalg.norm(R0[fo][:3,3]-R0[c][:3,3]); Lm=(l1+l2)*.9985; Lg=(l1+l2)*.986; RnA=Rn.copy(); T0=T.copy(); K0=W[c][:3,3]-H; UP=np.array([0,0,1.]); nz=lambda v:v/(np.linalg.norm(v)+1e-9)
+            t0=nz(R0[c][:3,3]-R0[t][:3,3]); v0=nz(R0[fo][:3,3]-R0[c][:3,3]); f0=nz(fd*[1,1,0]); ax0=nz(np.cross(t0,-FW0)); fr_=lambda d_,h_:np.stack([d_,nz(h_-d_*(h_@d_)),np.cross(d_,nz(h_-d_*(h_@d_)))],1)
+            if _foot is not None:
+                tf=Rn@f0; Rn=rotv(tuple(nz(np.cross(tf,-(Rn@UP)))),float(_foot[0][s_][f]))@Rn
+            for it in range(9):
+                sp3=PTS[arm.name][s_]@Rn.T; T=T0+((RnA@fd)-(Rn@fd))*[1,1,0]; hs=max((plate.at(T[0]+p_[0],T[1]+p_[1]) if plate is not None else 0.)+z0-p_[2] for p_ in sp3); T[2]=hs+CLR[s_][f]; dz=T[2]; d=T-H; L=np.linalg.norm(d)
+                if share[s_][f]>.12 and it==0: need[f]=max(need[f],-d[2]-math.sqrt(max(0,Lg**2-d[0]**2-d[1]**2)))
+                over=L-(l1+l2)*.972; behind=-(d@nz(Rr@f0*[1,1,0]))
+                if _foot is None and over>.001 and behind>.10 and it<8:      # push-off: heel peels up, foot rolls on the toe
+                    tf=Rn@f0
+                    if tf[2]>-.86: Rn=rotv(tuple(nz(np.cross(tf,-(Rn@UP)))),min(.10,over*4+.01))@Rn; continue
+                Ls=(l1+l2)*.982
+                if L>Ls: da=Lm-Ls; L1=Ls+da*(1-math.exp(-(L-Ls)/da)); T=H+d/L*L1; d=T-H; L=L1
+                # knee: one-axis hinge that tracks over the toes; kneecap faces the bend
+                e=d/L; ff=Rr@f0*[1,1,0]; HEAD[s_][f]=ff*np.linalg.norm(ff); ff=nz(ff if _foot is None else _foot[1][s_][f]); ff=nz(ff-e*(ff@e)); pm=nz(K0-e*(K0@e)); pole=nz(pm*.35+ff*.65); pole=nz(pole-e*(pole@e)); ca=(l1*l1+L*L-l2*l2)/(2*l1*L); K=H+l1*(e*ca+pole*math.sqrt(max(0,1-ca*ca)))
+                td=nz(K-H); sd_=nz(T-K); h=nz(np.cross(e,-pole)); Dt=fr_(td,h)@fr_(t0,ax0).T; Dc=fr_(sd_,h)@fr_(v0,ax0).T
+                # ankle: when the shin leans past its range the heel lifts
+                ex=math.asin(np.clip((Dc.T@(Rn@f0))@UP,-1,1))-math.radians(19)
+                if ex<=.004 or _foot is not None: break
+                tf=Rn@f0; Rn=rotv(tuple(nz(np.cross(tf,-(Rn@UP)))),ex)@Rn
+            if _foot is not None:     # shin-to-foot axial twist is small in a real ankle: soft limit
+                J=Dc.T@Rn; qj=Matrix(J.tolist()).to_quaternion(); tw=2*math.atan2(qj.z,qj.w); tw=(tw+math.pi)%(2*math.pi)-math.pi; lo=math.radians(15); g=math.radians(10)
+                if abs(tw)>lo: Rn=Dc@J@rotz(math.copysign(lo+g*math.tanh((abs(tw)-lo)/g),tw)-tw)
+            LIFT[s_][f]=math.acos(float(np.clip((RnA@f0)@(Rn@f0),-1,1)))
             if share[s_][f]>.4: gap.append(T[2]-dz)
-            e=d/L; K0=W[c][:3,3]-H; pole=K0-e*(K0@e); pole/=np.linalg.norm(pole)+1e-9; ca=(l1*l1+L*L-l2*l2)/(2*l1*L); K=H+l1*(e*ca+pole*math.sqrt(max(0,1-ca*ca)))
-            W[t][:3,:3]=rdiff(W[c][:3,3]-H,K-H)@W[t][:3,:3]; old=W[fo][:3,3]-W[c][:3,3]; W[c][:3,:3]=rdiff(old,T-K)@W[c][:3,:3]; W[c][:3,3]=K
+            W[t][:3,:3]=Dt@R0[t][:3,:3]; W[c][:3,:3]=Dc@R0[c][:3,:3]; W[c][:3,3]=K
             W[fo][:3,3]=T; W[fo][:3,:3]=Rn@R0[fo][:3,:3]
             for b in B[fo].children_recursive: W[b.name]=W[b.parent.name]@np.linalg.inv(R0[b.parent.name])@R0[b.name]
         out.append(W)
     if _drop is None:
         from scipy.ndimage import maximum_filter1d as mf
-        return retarget(arm,mc,start,N,x0,y0,_drop=gf(mf(need,7),2.5),**kw)
-    print(arm.name,'drop max',round(float(_drop.max()),3),'planted sole gap max',round(float(np.abs(gap).max()),4)); return out,sag
+        return retarget(arm,mc,start,N,x0,y0,_drop=hips(need),**kw)
+    if _foot is None:
+        from scipy.ndimage import maximum_filter1d as mf
+        return retarget(arm,mc,start,N,x0,y0,_drop=_drop,_foot=({k_:gf(mf(v,3),1.6) for k_,v in LIFT.items()},{k_:gf(v,3.,axis=0) for k_,v in HEAD.items()}),**kw)
+    print(arm.name,'drop max',round(float(_drop.min()),3),round(float(_drop.max()),3),'planted sole gap max',round(float(np.abs(gap).max()),4)); return out,sag
 def apply(arm,poses,f0):
     MWi=arm.matrix_world.inverted(); B=arm.data.bones
     act=bpy.data.actions.new(arm.name+'.act'); arm.animation_data_create(); arm.animation_data.action=act
