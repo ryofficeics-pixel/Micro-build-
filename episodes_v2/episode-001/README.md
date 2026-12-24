@@ -29,3 +29,6 @@
 - Shot C: 0 violations after the leg solver was changed to a one-axis knee tracking the toes, heel lift, ankle range and twist limits.
 - Shot A: left ankle yaw 33.6 deg vs 30 limit on 3 frames (rendered with the earlier solver, left as is).
 - Shot B: leg pose fails the knee check, but it is a head-and-shoulders close-up and the legs are out of frame. Fix before reusing that pose in a wider shot.
+
+## Final render, 24 Dec 2026
+1080x1920, 30 fps, 480 frames, 16.0 s, H.264/AAC, -15.5 LUFS, true peak -1.6 dB, no black or frozen sections. Not in git (videos are never committed).
