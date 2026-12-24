@@ -3,7 +3,7 @@ import math,os,numpy as np
 BOOKS=[]; DESK_Z=-1.66; TOP=0.
 SX,SY,SH=1.0,.875,1.0                 # slab 8 x 7 x 4 cm = 224 cm3, 205 g; bare it shows 3.3 mm, one person (4.5 g) sinks it 0.8 mm
 DIP=.020; WL=SH*(1-.917)-2*DIP; WL=-WL  # water level below the ice top with both aboard
-TX,TY,TT,TB=2.9,2.1,.42,-1.56           # dish: inner half size, rim, inner bottom
+TX,TY,TT,TB=2.15,1.65,.20,-1.56           # dish: inner half size, rim, inner bottom
 OFF,LAND=92,104; B0,B1=(.42,.16),(.49,-.24); LN=(-.50,.07)
 sm=lambda a,b,x:(lambda t:t*t*(3-2*t))(min(1,max(0,(x-a)/(b-a))))
 def load(f):                            # force of Bob's boots, in body weights
@@ -45,6 +45,8 @@ def set_(G):
         place(st['eraser'],4.3,-3.5,rz=.5); place(st['pencil_new_a'],-4.9,-1.2,rz=1.3); place(st['pencil_used'],-5.8,-2.6,rz=1.1); place(st['pen_fancy'],6.5,1.5,rz=1.2)
         for k in('saucer_circular_03','cup_small_01'): place(ts[k],6.3,5.2,rz=-.6,z=None if k[0]=='s' else zb+.22)
         t=bpy.data.objects['tea']; t.location=(1.3,10.8,0)
+    if shot!='B':      # pale blue card under the dish
+        m,t_,p=nt('mat'); p.inputs['Base Color'].default_value=(.36,.60,.72,1); p.inputs['Roughness'].default_value=.8; o=obj('mat',[(x,y,z) for z in(zb+.001,zb+.022) for x,y in((-4.2,-3.0),(4.2,-3.0),(4.2,3.0),(-4.2,3.0))],[(3,2,1,0),(4,5,6,7),(0,1,5,4),(1,2,6,5),(2,3,7,6),(3,0,4,7)],m,False); o.rotation_euler=(0,0,.06); zb+=.022
     def dielectric(name,ior,tint,rough=0.,bump=None,body=None):
         m,t,p=nt(name); t.nodes.clear(); n=t.nodes.new; L=t.links.new; g=n('ShaderNodeBsdfGlass'); g.inputs['IOR'].default_value=ior; g.inputs['Roughness'].default_value=rough; g.inputs['Color'].default_value=tint; out=g.outputs[0]
         if bump:
