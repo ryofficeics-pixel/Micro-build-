@@ -54,7 +54,7 @@ def hips(need):
     """pelvis correction: one constant lift/drop so stance legs nearly straighten, plus a smooth dip only where a leg would over-reach"""
     from scipy.ndimage import maximum_filter1d as mf
     need=np.where(need<-1,np.min(need[need>-1]),need); c=float(np.percentile(need,72)); return c+gf(mf(np.clip(need-c,0,None),5),2.0)
-def retarget(arm,mc,start,N,x0,y0,heading=None,face=0.,plate=None,mass=75,z0=0,head_add=None,ridge=None,speed=1.,_drop=None,_foot=None):
+def retarget(arm,mc,start,N,x0,y0,heading=None,face=0.,plate=None,mass=75,z0=0,head_add=None,ridge=None,speed=1.,_drop=None,_foot=None,root_shift=None):
     """-> list of {bone:4x4} world pose per frame; feet locked, legs IK'd on the live paper surface"""
     B=arm.data.bones; MW=arm.matrix_world.copy(); nm=[b.name for b in B if (b.name if b.name!='head' else 'Head') in mc.i]
     R0={b.name:np.array((MW@b.matrix_local)) for b in B}; src=lambda n:mc.i['Head' if n=='head' else n]
@@ -109,7 +109,7 @@ def retarget(arm,mc,start,N,x0,y0,heading=None,face=0.,plate=None,mass=75,z0=0,h
         else: A[n]=np.eye(3)
     for n in nm:
         if A[n] is None: A[n]=A[n.replace('_03','_02')]
-    out=[];sag=[];zoff=0.;need=np.full(N,-9.);LIFT={s_:np.zeros(N) for s_ in 'lr'};HEAD={s_:np.zeros((N,3)) for s_ in 'lr'};gap=[];kw=dict(heading=heading,face=face,plate=plate,mass=mass,z0=z0,head_add=head_add,ridge=ridge,speed=speed)
+    out=[];sag=[];zoff=0.;need=np.full(N,-9.);LIFT={s_:np.zeros(N) for s_ in 'lr'};HEAD={s_:np.zeros((N,3)) for s_ in 'lr'};gap=[];kw=dict(heading=heading,face=face,plate=plate,mass=mass,z0=z0,head_add=head_add,ridge=ridge,speed=speed,root_shift=root_shift)
     if plate is not None: plate.u[:]=0; plate.v[:]=0
     jp=src('pelvis'); FWD=np.zeros(3)
     for f in range(0,N,5):
@@ -134,7 +134,7 @@ def retarget(arm,mc,start,N,x0,y0,heading=None,face=0.,plate=None,mass=75,z0=0,h
                 q=head_add(f); wt=dict(neck_01=.45,head=1.,spine_03=.12)[n]
                 R=rotv((0,0,1),q[0]*wt)@rotv(tuple(np.cross(FWD,(0,0,1))),q[1]*wt)@rotv(tuple(FWD),q[2]*wt)@R
             M=np.eye(4); M[:3,:3]=R
-            if n=='pelvis': M[:3,3]=pw[f]+np.array([0,0,-(0 if _drop is None else _drop[f])+zoff+(R0['pelvis'][2,3]-k*mc.rest[src('pelvis')][2,3])*.6+ (0)])
+            if n=='pelvis': M[:3,3]=pw[f]+np.array([0,0,-(0 if _drop is None else _drop[f])+zoff+(R0['pelvis'][2,3]-k*mc.rest[src('pelvis')][2,3])*.6])+(0 if root_shift is None else np.append(root_shift[f],0))
             else: M[:3,3]=(W[p]@np.linalg.inv(R0[p])@R0[n])[:3,3]
             W[n]=M
         for s_ in 'lr':
