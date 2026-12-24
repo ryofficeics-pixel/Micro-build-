@@ -16,19 +16,20 @@
 - Vests: cloth simulation. Dust drifts with the air.
 - Characters weigh what a 1/25-scale person would; time is scaled so motion reads at human speed.
 
-**Run** (`MB_V2_WORK` = work folder, assets in `$MB_V2_WORK/dl`, needs bpy, scipy, pillow):
-`ph.py` > `human.py` > `gear.py` (per character) > `mocap.py` (per clip) > `build.py A|B|C` > `rend.py` > `vo.py` > `steps.py` > `cut.py A|C` > `diagram.js` > `finish.py`
+**Run** (`MB_V2_WORK` = work folder, assets in `$MB_V2_WORK/dl`, needs bpy, scipy, pillow; characters and motion were redone, see `pipeline/v3/`):
+`v2/ph.py` > `v3/h3.py` + `v3/vest3.py` (per character) > `v3/perform.py A|B|C` (capture onto body, feet on paper) > `v3/cloth3.py shot name` > `v3/build3.py A|B|C` > `v3/rend.py` > `v2/vo.py` > `v3/steps.py` > `v3/cut.py` > `v2/diagram.js` (`V2DIR=$MB_V2_WORK/v3`) > `v3/finish.py`
 
-**Credits to include when posting (CC BY 4.0 / CC BY)**
-- Motion: 100STYLE dataset (Mason et al.)
-- Boots by MaciekG, trousers by Mindfront (MakeHuman community)
-- CC0: MPFB/MakeHuman base and other assets, Poly Haven props, textures, HDRI
+**Characters** (PROTOTYPE, not approved): ordinary adult proportions. Luna: 34C / 75C (75 cm under bust, 91.6 cm bust), face features of the first render.
 
-## Anatomy audit
-`MB_V2_WORK=... python pipeline/v2/anatomy.py A|B|C` checks bone length, hip/knee/ankle/elbow/wrist/shoulder/spine/neck range, sideways knee bend, twist and joint speed on every frame.
-- Shot C: 0 violations after the leg solver was changed to a one-axis knee tracking the toes, heel lift, ankle range and twist limits.
-- Shot A: left ankle yaw 33.6 deg vs 30 limit on 3 frames (rendered with the earlier solver, left as is).
-- Shot B: leg pose fails the knee check, but it is a head-and-shoulders close-up and the legs are out of frame. Fix before reusing that pose in a wider shot.
+**Credits to include when posting**
+- Motion: CMU Graphics Lab Motion Capture Database (mocap.cs.cmu.edu, funded by NSF EIA-0196217); 100STYLE dataset (Mason et al., CC BY 4.0) for Luna's close-up
+- Trousers by Mindfront (CC BY 4.0), boots by madmanny (CC BY), MakeHuman community
+- CC0: MPFB/MakeHuman base, polo by Namuhekam, other assets, Poly Haven props, textures, HDRI
 
-## Final render, 24 Dec 2026
-1080x1920, 30 fps, 480 frames, 16.0 s, H.264/AAC, -15.5 LUFS, true peak -1.6 dB, no black or frozen sections. Not in git (videos are never committed).
+## Anatomy audit (redone version)
+`pipeline/v2/anatomy.py` limits, shots A and C, every frame:
+- Knees, wrists, shoulders, trunk, neck, bone length, joint speed: within limits.
+- Elbow "sideways" reads 6-20 deg (limit 12) but is close to constant over time: the rig's built-in arm angle, not sideways bending.
+- Hip extension reads up to -40 deg (limit -30) for Luna, total swing about 47 deg; includes the pelvis angle offset between capture and rig.
+- Ankles: up to 25.5 deg (limit 25) and 33 deg yaw (limit 30) for a few frames of Bob.
+
