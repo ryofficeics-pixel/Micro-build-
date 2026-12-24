@@ -3,7 +3,7 @@ const X=c.getContext('2d'),INK='#1d2b3a',RED='#d8432f',BLUE='#2f7fb7',GRN='#2f8a
 const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),S=(a,b,t)=>{t=cl((t-a)/(b-a));return t*t*(3-2*t)},back=(a,b,t)=>{t=cl((t-a)/(b-a));let s=1.6;return 1+(s+1)*(t-1)**3+s*(t-1)**2};
 const F=(s,w=900)=>`${w} ${s}px "Inter Display", Inter, sans-serif`;
 function txt(s,x,y,size,col=INK,al='center',a=1,w=900){X.save();X.globalAlpha*=a;X.font=F(size,w);X.fillStyle=col;X.textAlign=al;X.textBaseline='middle';X.fillText(s,x,y);X.restore()}
-function pop(s,x,y,size,col,k,al='center'){if(k<=0)return;X.save();X.translate(x,y);X.scale(k,k);X.globalAlpha=cl(k*1.4);txt(s,0,0,size,col,al);X.restore()}
+function pop(s,x,y,size,col,k,al='center'){if(k<=0)return;X.save();X.translate(x,y);X.scale(k,k);X.globalAlpha*=cl(k*1.4);txt(s,0,0,size,col,al);X.restore()}
 function arrow(x0,y0,x1,y1,col,w=10,a=1){let d=Math.hypot(x1-x0,y1-y0);if(d<6)return;X.save();X.globalAlpha*=a;X.strokeStyle=X.fillStyle=col;X.lineWidth=w;X.lineCap='butt';let q=Math.atan2(y1-y0,x1-x0),h=Math.min(d,w*2.6);X.beginPath();X.moveTo(x0,y0);X.lineTo(x1-Math.cos(q)*h*.9,y1-Math.sin(q)*h*.9);X.stroke();X.translate(x1,y1);X.rotate(q);X.beginPath();X.moveTo(0,0);X.lineTo(-h,-h*.62);X.lineTo(-h,h*.62);X.fill();X.restore()}
 function bg(t){X.fillStyle='#f3ecdf';X.fillRect(0,0,1080,1920);X.lineWidth=1.5;for(let i=0;i<=1920/45;i++){X.strokeStyle=i%4?'rgba(47,127,183,.13)':'rgba(47,127,183,.27)';X.beginPath();X.moveTo(0,i*45+15);X.lineTo(1080,i*45+15);X.stroke();if(i<=24){X.beginPath();X.moveTo(i*45,0);X.lineTo(i*45,1920);X.stroke()}}
  let g=X.createRadialGradient(540,800,500,540,900,1250);g.addColorStop(0,'rgba(120,80,30,0)');g.addColorStop(1,'rgba(120,80,30,.28)');X.fillStyle=g;X.fillRect(0,0,1080,1920)}

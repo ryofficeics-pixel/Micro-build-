@@ -1,24 +1,24 @@
 <!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="../../pipeline/v4/dlib.js"></script><script>
-const DUR=17.2,SH='#c98a5e',SQ='#2f8a4a';
+const DUR=18.4,SH='#c98a5e',SQ='#2f8a4a';
 const eggP=(x,y,s)=>{X.beginPath();for(let i=0;i<=80;i++){let a=i/80*2*Math.PI,w=.075,px=Math.cos(a),r=Math.sin(a)*1/Math.sqrt(1-2*w*px*1.6+w*w);let ex=x+r*s*.77,ey=y-px*s;i?X.lineTo(ex,ey):X.moveTo(ex,ey)}X.closePath()};
 const egg=(x,y,s,w=20)=>{X.save();eggP(x,y,s);X.fillStyle='#ecd3b8';X.fill();X.lineWidth=w;X.strokeStyle=SH;X.stroke();X.restore()};
 const cup=(x,y,s)=>{X.save();X.fillStyle='#7d93a3';X.beginPath();X.moveTo(x-s*.74,y);X.quadraticCurveTo(x-s*.7,y+s*.72,x-s*.22,y+s*.78);X.lineTo(x-s*.2,y+s*.95);X.lineTo(x-s*.55,y+s*1.05);X.lineTo(x+s*.55,y+s*1.05);X.lineTo(x+s*.2,y+s*.95);X.lineTo(x+s*.22,y+s*.78);X.quadraticCurveTo(x+s*.7,y+s*.72,x+s*.74,y);X.closePath();X.fill();X.restore()};
 const block=(x,y)=>{X.fillStyle='#8a7a66';X.beginPath();X.roundRect(x-60,y,120,260,10);X.fill()};
 // voussoir ring segment
 const seg=(cx,cy,r0,r1,a0,a1,col)=>{X.beginPath();X.arc(cx,cy,r1,a0,a1);X.arc(cx,cy,r0,a1,a0,true);X.closePath();X.fillStyle=col;X.fill()};
-function draw(R){bg(R);
- sec(R,-.3,4.3,()=>{head('FLAT SHELL: BENDS, SNAPS',S(0,.3,R));let d=S(1.2,2.7,R)*70,b=S(2.75,2.95,R);block(230,790);block(850,790);
+function draw(T){bg(T);let R=T;
+ sec(R,-.3,4.75,()=>{head('FLAT SHELL: BENDS, SNAPS',S(0,.3,R));let d=S(2.2,3.8,R)*70,b=S(3.9,4.05,R);block(230,790);block(850,790);
    for(let q of[-1,1]){X.save();X.translate(540+q*310,780);let a=q*(-Math.atan2(d*.9,310)-b*.55);X.rotate(a);X.strokeStyle=SH;X.lineWidth=24;X.lineCap='butt';X.beginPath();X.moveTo(q*40,0);X.quadraticCurveTo(-q*150,(b?0:d*.25),-q*(b?300-b*8:322),0);X.stroke();X.restore()}
-   if(!b)arrow(540,470+d,540,755+d,RED,26,S(.9,1.2,R));else for(let i=0;i<9;i++){let t=R-2.8,a=i*2.4;X.fillStyle=SH;X.save();X.translate(540+Math.cos(a)*t*(120+i*18),850+t*t*420-t*(60+i*22));X.rotate(a+t*4);X.fillRect(-14,-7,28,14);X.restore()}
-   txt('bends',540,925+d*.4,60,RED,'center',S(1.6,1.9,R)*(1-S(2.7,2.8,R)));pop('SNAP',540,1120,130,RED,b)});
- sec(R,4.25,8.0,()=>{head('THE DOME SHARES THE PUSH',S(4.3,4.7,R));cup(540,840,300);egg(540,800,300);let k=S(4.8,5.2,R);arrow(540,330,540,478,RED,28,k);
+   if(!b)arrow(540,470+d,540,755+d,RED,26,S(.9,1.2,R));else for(let i=0;i<9;i++){let t=R-3.95,a=i*2.4;X.fillStyle=SH;X.save();X.translate(540+Math.cos(a)*t*(120+i*18),850+t*t*420-t*(60+i*22));X.rotate(a+t*4);X.fillRect(-14,-7,28,14);X.restore()}
+   txt('bends',540,925+d*.4,60,RED,'center',S(2.7,3.0,R)*(1-S(3.85,3.95,R)));pop('SNAP',540,1120,130,RED,b)});
+ R=T-.45;sec(R,4.25,8.25,()=>{head('THE DOME SHARES THE PUSH',S(4.3,4.7,R));cup(540,840,300);egg(540,800,300);let k=S(4.8,5.2,R);arrow(540,330,540,478,RED,28,k);
    for(let q of[-1,1])for(let i=0;i<4;i++){let t=S(5.1+i*.45,5.6+i*.45,R);if(t<=0)continue;let a0=.12+i*.40,a1=a0+.32*t,p=a=>[540+q*Math.sin(a)*231*1.0*(1+.03),800-Math.cos(a)*300],A=p(a0),B=p(a1);arrow(A[0],A[1],B[0],B[1],SQ,20)}
    txt('down and around',540,1190,60,SQ,'center',S(6.3,6.7,R))});
- sec(R,7.95,12.1,()=>{head('SQUEEZED, NOT BENT',S(8,8.4,R));let p=S(8.4,9.2,R)*(1+.10*Math.sin(R*5)),n=9,cx=540,cy=980,g=.030-.018*Math.min(1,p);for(let i=0;i<n;i++){let a=Math.PI+(i)*Math.PI/n;seg(cx,cy,300,410,a+g,a+Math.PI/n-g,i%2?SH:'#dba77c')}
+ R=T-.70;sec(R,7.95,12.6,()=>{head('SQUEEZED, NOT BENT',S(8,8.4,R));let p=S(8.4,9.2,R)*(1+.10*Math.sin(R*5)),n=9,cx=540,cy=980,g=.030-.018*Math.min(1,p);for(let i=0;i<n;i++){let a=Math.PI+(i)*Math.PI/n;seg(cx,cy,300,410,a+g,a+Math.PI/n-g,i%2?SH:'#dba77c')}
    for(let i=1;i<n;i++){let a=Math.PI+i*Math.PI/n,x=cx+Math.cos(a)*355,y=cy+Math.sin(a)*355,tx=-Math.sin(a),ty=Math.cos(a),L=62*Math.min(1,p);for(let q of[-1,1])arrow(x+q*tx*(L+12),y+q*ty*(L+12),x+q*tx*8,y+q*ty*8,SQ,13)}
    arrow(540,390,540,545,RED,26,S(8.3,8.6,R));txt('every bit pushes on the next',540,1110,54,SQ,'center',S(9.4,9.8,R))});
- sec(R,12.05,14.5,()=>{head('HOW MUCH CAN IT HOLD?',S(12.1,12.5,R));let k=S(12.3,13.6,R),n=Math.floor(50*k);for(let i=0;i<n;i++){let r=Math.floor(i/10),c_=i%10;img('A',3,152+c_*86,420+r*118,.165)}txt('each one = 10 Bobs',540,945,40,INK,'center',S(12.5,12.8,R));cup(210,1190,120);egg(210,1165,120,12);pop(Math.round(500*k)+'+',640,1140,210,GRN,S(12.3,12.6,R))});
- sec(R,14.45,0,()=>{head('STONE DOMES DO IT TOO',S(14.5,14.9,R));let n=13,cx=540,cy=900;for(let i=0;i<n;i++){let k=back(14.6+Math.min(i,n-1-i)*.12,14.95+Math.min(i,n-1-i)*.12,R);if(k<=0)continue;let a=Math.PI+i*Math.PI/n;X.save();let m=a+Math.PI/n/2;X.translate(Math.cos(m)*(1-k)*120,Math.sin(m)*(1-k)*120);X.globalAlpha*=cl(k);seg(cx,cy,300,390,a+.012,a+Math.PI/n-.012,i%2?'#a39a8c':'#8f8678');X.restore()}
+ R=T-1.2;sec(R,12.05,14.85,()=>{head('HOW MUCH CAN IT HOLD?',S(12.1,12.5,R));let k=S(12.3,13.6,R),n=Math.floor(50*k);for(let i=0;i<n;i++){let r=Math.floor(i/10),c_=i%10;img('A',3,152+c_*86,420+r*118,.165)}txt('each one = 10 Bobs',540,945,40,INK,'center',S(12.5,12.8,R));cup(210,1190,120);egg(210,1165,120,12);pop(Math.round(500*k)+'+',640,1140,210,GRN,S(12.3,12.6,R))});
+ R=T-1.55;sec(R,14.45,0,()=>{head('STONE DOMES DO IT TOO',S(14.5,14.9,R));let n=13,cx=540,cy=900;for(let i=0;i<n;i++){let k=back(14.6+Math.min(i,n-1-i)*.12,14.95+Math.min(i,n-1-i)*.12,R);if(k<=0)continue;let a=Math.PI+i*Math.PI/n;X.save();let m=a+Math.PI/n/2;X.translate(Math.cos(m)*(1-k)*120,Math.sin(m)*(1-k)*120);X.globalAlpha*=cl(k);seg(cx,cy,300,390,a+.012,a+Math.PI/n-.012,i%2?'#a39a8c':'#8f8678');X.restore()}
    X.fillStyle='#7c7467';X.fillRect(130,900,120,320);X.fillRect(830,900,120,320);X.fillStyle='#9a9184';X.fillRect(110,880,160,30);X.fillRect(810,880,160,30);X.fillStyle='#8f8678';X.fillRect(510,470,60,40);
    let k=S(15.8,16.4,R);for(let q of[-1,1]){arrow(540+q*70,470,540+q*300,610,SQ,18,k);arrow(540+q*415,650,540+q*440,860,SQ,18,k)}});
 }</script>
