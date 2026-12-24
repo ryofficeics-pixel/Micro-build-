@@ -1,0 +1,30 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="../../pipeline/v4/dlib.js"></script><script>
+const DUR=18.6,WAT='#3f8fc0',ICE='#bfe0ee';
+const T1=5.9,T2=8.6,T3=13.3;   // section starts, seconds after the explainer begins
+// honeycomb sites inside a disc, and the same number of molecules packed loosely as liquid
+const HC=[],DD=112,RING=[[0,0]];for(let k=0;k<6;k++){let a=(30+60*k)*Math.PI/180;RING.push([Math.sqrt(3)*DD*Math.cos(a),Math.sqrt(3)*DD*Math.sin(a)])}
+for(let q of RING)for(let k=0;k<6;k++){let a=k*Math.PI/3,p=[q[0]+DD*Math.cos(a),q[1]+DD*Math.sin(a)];if(!HC.some(h=>Math.hypot(h[0]-p[0],h[1]-p[1])<5))HC.push(p)}
+const N=HC.length,LQ=HC.map((_,i)=>{let r=262*Math.sqrt((i+.5)/N),a=i*2.39996;return[r*Math.cos(a),r*Math.sin(a)]});
+{let used=new Set(),M=[];HC.forEach((p,i)=>{let b=-1,bd=1e9;LQ.forEach((q,j)=>{let d=Math.hypot(p[0]*.75-q[0],p[1]*.75-q[1]);if(!used.has(j)&&d<bd){bd=d;b=j}});used.add(b);M[i]=LQ[b]});M.forEach((q,i)=>LQ[i]=q)}
+const mol=(x,y,a)=>{X.fillStyle='#fff';X.strokeStyle='#7d8a94';X.lineWidth=4;for(let s of[-.91,.91]){X.beginPath();X.arc(x+27*Math.cos(a+s),y+27*Math.sin(a+s),13,0,7);X.fill();X.stroke()}X.fillStyle=RED;X.beginPath();X.arc(x,y,23,0,7);X.fill()};
+const block=(x,y,w,h,col,a=1)=>{X.save();X.globalAlpha*=a;X.fillStyle=col;X.strokeStyle='#5f93ab';X.lineWidth=7;X.beginPath();X.roundRect(x,y,w,h,16);X.fill();X.stroke();X.restore()};
+const fish=(x,y,s,d,col)=>{X.save();X.translate(x,y);X.scale(s*d,s);X.fillStyle=col;X.beginPath();X.ellipse(0,0,46,22,0,0,7);X.fill();X.beginPath();X.moveTo(-36,0);X.lineTo(-74,-24);X.lineTo(-66,0);X.lineTo(-74,24);X.closePath();X.fill();X.fillStyle='#fff';X.beginPath();X.arc(26,-6,6,0,7);X.fill();X.fillStyle=INK;X.beginPath();X.arc(28,-6,3,0,7);X.fill();X.restore()};
+function draw(R){bg(R);
+ sec(R,-.3,T1+.05,()=>{let k=S(1.6,3.3,R),cx=540,cy=700;head('WATER FREEZES INTO RINGS',S(0,.3,R));
+  let P=HC.map((h,i)=>{let q=LQ[i],w=1-k;return[cx+(q[0]+26*Math.sin(R*2.1+i*1.9))*w+h[0]*k,cy+(q[1]+26*Math.cos(R*1.8+i*2.7))*w+h[1]*k]});
+  if(k>.7){X.save();X.globalAlpha*=S(.7,1,k);for(let i=0;i<N;i++)for(let j=0;j<i;j++)if(Math.hypot(HC[i][0]-HC[j][0],HC[i][1]-HC[j][1])<DD+4)line([P[i],P[j]],'#8fb0bd',9);X.restore()}
+  P.forEach((p,i)=>mol(p[0],p[1],i*2.2+(1-k)*R*(i%2?1.1:-1.1)));
+  txt(k<.5?'liquid water':'ice',540,1165,60,k<.5?WAT:INK,'center',k<.5?S(.3,.6,R)*(1-S(.25,.5,k)):S(.6,1,k));
+  let e=S(3.7,4.1,R);if(e>0){X.save();X.globalAlpha*=e;X.setLineDash([14,12]);X.strokeStyle=GRN;X.lineWidth=8;for(let q of RING){X.beginPath();X.arc(cx+q[0],cy+q[1],52,0,7);X.globalAlpha*=.999;X.fillStyle='rgba(47,138,74,.14)';X.fill();X.stroke()}X.setLineDash([]);txt('empty space inside',540,1250,50,GRN);X.restore()}});
+ sec(R,T1,T2+.05,()=>{let r=R-T1,k=S(.9,1.7,r);head('SAME WATER, MORE ROOM',S(0,.4,r));let b=1030;block(150,b-360,330,360,WAT);txt('water',315,b-180,54,'#fff');txt('100 g',315,b+60,50,INK);let h=360*(1+.09*k);block(600,b-h,330,h,k>.05?ICE:WAT);txt(k>.4?'ice':'water',765,b-180,54,k>.4?INK:'#fff');txt('100 g',765,b+60,50,INK);
+  if(k>0){X.save();X.globalAlpha*=k;X.setLineDash([16,12]);line([[130,b-360],[960,b-360]],RED,6);X.setLineDash([]);X.restore();pop('+9%',765,b-h-75,92,GRN,back(1.3,1.8,r))}});
+ sec(R,T2,T3+.05,()=>{let r=R-T2;head('LIGHTER FOR ITS SIZE: IT FLOATS',S(0,.4,r));let wl=700,H=430,d=.5+.42*0,k=S(.5,2.0,r),bob=12*Math.sin(r*2.4)*Math.exp(-Math.max(0,r-1.6)*.7),top=wl-H*(.55-(.55-.083)*k)+bob;
+  X.fillStyle=WAT;X.globalAlpha*=.85;X.fillRect(60,wl,960,520);X.globalAlpha/=.85;block(330,top,420,H,ICE);line([[60,wl],[330,wl]],'#2a6f9c',8);line([[750,wl],[1020,wl]],'#2a6f9c',8);
+  let a=S(2.6,3.0,r);if(a>0){X.save();X.globalAlpha*=a;X.setLineDash([16,12]);line([[330,wl],[750,wl]],RED,6);X.setLineDash([]);txt('1/10 above',870,wl-50,46,RED);line([[295,wl+8],[270,wl+8],[270,top+H],[295,top+H]],'#fff',8);X.restore();pop('9/10',540,top+H*.50,130,INK,back(2.7,3.2,r));txt('under water',540,top+H*.74,48,INK,'center',S(3.0,3.4,r))}});
+ sec(R,T3,0,()=>{let r=R-T3;head('ICE ON TOP, FISH BELOW',S(0,.4,r));let wl=620,k=S(.3,2.2,r);X.fillStyle='#cfe3ee';X.fillRect(0,380,1080,wl-380);for(let i=0;i<26;i++){let x=(i*173+20*Math.sin(R+i))%1080,y=380+((i*97+R*60)%(wl-392));X.fillStyle='#fff';X.beginPath();X.arc(x,y,6+i%3*2,0,7);X.fill()}
+  let g=X.createLinearGradient(0,wl,0,1260);g.addColorStop(0,'#6fb2d6');g.addColorStop(1,'#22618c');X.fillStyle=g;X.beginPath();X.moveTo(0,wl);X.lineTo(1080,wl);X.lineTo(1080,1080);X.quadraticCurveTo(560,1400,0,1080);X.closePath();X.fill();X.lineWidth=16;X.strokeStyle='#9c8156';X.beginPath();X.moveTo(1080,1080);X.quadraticCurveTo(560,1400,0,1080);X.stroke();
+  X.fillStyle='#e9f6fb';X.fillRect(0,wl-8*k,1080,84*k);line([[0,wl+76*k],[1080,wl+76*k]],'#9cc6d9',6*k+.01);txt('ice',540,wl+34*k,50,INK,'center',S(1.8,2.2,r));
+  for(let i=0;i<5;i++){let d=i%2?1:-1,x=((i*237+d*R*(55+i*9))%1240+1240)%1240-80;fish(x,860+i%3*92+12*Math.sin(R*2+i),1+.18*(i%3),d,[YEL,'#e2643b','#f3c14b'][i%3])}
+  txt('4°C at the bottom',540,1165,50,'#fff','center',S(2.4,2.8,r))});
+}
+</script>
