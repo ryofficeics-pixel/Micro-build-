@@ -10,7 +10,7 @@ function bg(t){X.fillStyle='#f3ecdf';X.fillRect(0,0,1080,1920);X.lineWidth=1.5;f
 function book(x,y,w,h,col){X.save();X.shadowColor='rgba(60,35,10,.35)';X.shadowBlur=24;X.shadowOffsetY=12;let n=3;for(let i=0;i<n;i++){let hh=h/n;X.fillStyle=col[i];X.beginPath();X.roundRect(x+(i%2?10:0)*(x<500?-1:1),y+i*hh,w,hh-5,8);X.fill();X.shadowColor='transparent';X.fillStyle='rgba(255,250,235,.88)';X.fillRect(x+(i%2?10:0)*(x<500?-1:1)+(x<500?w-34:6),y+i*hh+8,28,hh-21)}X.restore()}
 const books=y=>{book(-70,y,300,230,['#5b3f7a','#a33a34','#33526e']);book(850,y,300,230,['#22252b','#2f6a63','#8a5a2c'])};
 function img(k,i,x,y,s){let L=IMG[k],m=L[((i%L.length)+L.length)%L.length],w=m.width*s,h=m.height*s;X.drawImage(m,x-w/2,y-h*.955,w,h)}
-function head(s,k){X.save();X.globalAlpha=cl(k);txt(s,540,205+(1-k)*30,58,INK);X.restore()}
+function head(s,k){X.save();X.globalAlpha=cl(k);X.font=F(58);txt(s,540,205+(1-k)*30,Math.min(58,58*960/X.measureText(s).width),INK);X.restore()}
 const load=u=>new Promise((r,j)=>{let i=new Image;i.onload=()=>r(i);i.onerror=j;i.src=u});
 async function init(A,C){await document.fonts.load(F(60));IMG.A=await Promise.all(A.map(load));IMG.C=await Promise.all(C.map(load));return IMG.A.length+IMG.C.length}
 

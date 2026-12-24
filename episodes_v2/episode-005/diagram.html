@@ -1,0 +1,18 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="../../pipeline/v4/dlib.js"></script><script>
+const DUR=17.6,OJ='#f08a1d',RUB='#a8302a';
+// T1..T4 section starts (s after the explainer begins)
+const T1=5.0,T2=8.35,T3=12.6;
+const glass=(x,y,w,h,lv)=>{X.save();X.fillStyle=OJ;X.beginPath();X.moveTo(x-w/2+14,y-lv);X.lineTo(x+w/2-14,y-lv);X.lineTo(x+w/2-34,y-14);X.lineTo(x-w/2+34,y-14);X.closePath();X.fill();X.restore();line([[x-w/2,y-h],[x-w/2+24,y],[x+w/2-24,y],[x+w/2,y-h]],'#8fb0bd',14)};
+const straw=(x,y0,y1,w,lv)=>{X.fillStyle='rgba(255,255,255,.75)';X.fillRect(x-w/2,y1,w,y0-y1);if(lv!=null){X.fillStyle=OJ;X.fillRect(x-w/2,lv,w,y0-lv)}line([[x-w/2,y0],[x-w/2,y1]],INK,8);line([[x+w/2,y0],[x+w/2,y1]],INK,8)};
+const dots=(R,n,x,y,w,h,r,col,sp)=>{for(let i=0;i<n;i++){let a=i*2.399,px=x+w*(.5+.46*Math.sin(a*1.7+R*sp*(1+.3*Math.sin(i)))),py=y+h*(.5+.46*Math.sin(a*2.3+1+R*sp*(1.2+.3*Math.cos(i))));X.fillStyle=col;X.beginPath();X.arc(px,py,r,0,7);X.fill()}};
+function draw(R){bg(R);
+ sec(R,-.3,T1+.05,()=>{head('BULB OPENS: AIR SPREADS OUT',S(0,.3,R));let o=S(1.3,3.0,R),rx=250+40*(1-o),ry=95+130*o,cy=700;X.fillStyle='rgba(168,48,42,.20)';X.strokeStyle=RUB;X.lineWidth=26;X.beginPath();X.ellipse(540,cy,rx,ry,0,0,7);X.fill();X.stroke();X.save();X.beginPath();X.ellipse(540,cy,rx-16,ry-16,0,0,7);X.clip();dots(R,14,540-rx*.8,cy-ry*.8,rx*1.6,ry*1.6,16,BLUE,1.6);X.restore();
+   if(o<.02)img('A',3,540,cy-ry-4,.5);txt(o<.5?'squeezed':'open again',540,1010,56,INK,'center',o<.5?S(.3,.6,R):S(2.4,2.8,R));txt('same air, more room: it pushes less',540,1110,48,BLUE,'center',S(3.1,3.5,R))});
+ sec(R,T1,T2+.05,()=>{let r=R-T1;head('OUTSIDE AIR STILL PUSHES',S(0,.4,r));glass(540,1200,640,520,380);straw(540,1150,400,90,820);let a=S(.5,1.2,r),b=10*Math.sin(R*5);for(let x of[300,400,680,780])arrow(x,560+b,x,790+b,RED,22,a);txt('strong push',215,500,46,RED,'left',a);arrow(540,560,540,640,BLUE,14,S(1.5,2.0,r));txt('weak push',610,430,46,BLUE,'left',S(1.5,2.0,r));dots(R,3,505,410,70,120,9,BLUE,1.6)});
+ sec(R,T2,T3+.05,()=>{let r=R-T2,k=S(2.6,3.9,r);head('1 KG ON EVERY SQUARE CM',S(0,.4,r));glass(540,1200,640,520,380-26*k);straw(540,1150,400,90,820-330*k);let a=S(.2,.6,r),b=10*Math.sin(R*5);for(let x of[300,400,680,780])arrow(x,560+b+26*k,x,790+b+26*k,RED,22,a*(1-.0*k));
+   let w=S(.5,.9,r)*(1-S(2.3,2.6,r));if(w>0){X.save();X.globalAlpha*=w;for(let x of[350,730]){X.fillStyle='#59636e';X.beginPath();X.moveTo(x-62,545);X.lineTo(x+62,545);X.lineTo(x+46,440);X.lineTo(x-46,440);X.closePath();X.fill();X.beginPath();X.arc(x,425,20,0,7);X.lineWidth=12;X.strokeStyle='#59636e';X.stroke();txt('1 kg',x,497,40,'#fff')}X.restore()}
+   if(k>.05)arrow(540,1010,540,850-330*k+60,GRN,20,S(2.8,3.2,r))});
+ sec(R,T3,0,()=>{let r=R-T3;head('THE LIMIT: 10 METRES',S(0,.4,r));let gy=1230,k=S(.5,2.6,r);X.fillStyle='#8f8678';X.fillRect(0,gy,1080,14);X.fillStyle='#b9a98f';X.fillRect(120,420,300,gy-420);for(let i=0;i<3;i++)for(let j=0;j<2;j++){X.fillStyle='#7fa6bd';X.fillRect(165+j*125,470+i*262,85,130)}for(let i=1;i<3;i++){X.fillStyle='#9b8c74';X.fillRect(120,420+i*262,300,10)}txt('3 floors',270,380,42,INK,'center',S(.4,.8,r));
+   straw(640,gy-30,330,54,gy-30-(gy-30-430)*k);X.fillStyle='#8fb0bd';X.fillRect(560,gy-60,160,60);X.fillStyle='#3f8fc0';X.fillRect(568,gy-44,144,44);X.fillStyle='#3f8fc0';X.fillRect(613+4,gy-30-(gy-30-430)*k,46,(gy-30-430)*k);
+   let y=430;line([[760,gy],[760,y]],INK,6);line([[735,y],[785,y]],INK,8);line([[735,gy],[785,gy]],INK,8);pop('10 m',905,830,112,GRN,S(2.3,2.7,r));if(k>=1){let q=3*Math.sin(R*6);line([[600,430+q],[680,430+q]],RED,10)}});
+}</script>
