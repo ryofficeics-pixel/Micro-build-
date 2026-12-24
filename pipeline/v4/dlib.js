@@ -14,5 +14,5 @@ function head(s,k){X.save();X.globalAlpha=cl(k);txt(s,540,205+(1-k)*30,58,INK);X
 const load=u=>new Promise((r,j)=>{let i=new Image;i.onload=()=>r(i);i.onerror=j;i.src=u});
 async function init(A,C){await document.fonts.load(F(60));IMG.A=await Promise.all(A.map(load));IMG.C=await Promise.all(C.map(load));return IMG.A.length+IMG.C.length}
 
-const sec=(R,a,b,f)=>{let o=S(a,a+.3,R)*(1-(b?S(b-.25,b+.05,R):0));if(o>0){X.save();X.globalAlpha=o;f(o);X.restore()}};
+const sec=(R,a,b,f)=>{let o=S(a,a+.3,R)*(1-(b?S(b-.25,b+.05,R):0));if(o>0){X.save();X.globalAlpha=o;{let z=1+.012*(R-a);X.translate(540,800);X.scale(z,z);X.translate(-540,-800)}f(o);X.restore()}};
 const line=(P,col,w,close)=>{X.strokeStyle=col;X.lineWidth=w;X.lineJoin=X.lineCap='round';X.beginPath();P.forEach((v,i)=>i?X.lineTo(...v):X.moveTo(...v));if(close)X.closePath();X.stroke()};

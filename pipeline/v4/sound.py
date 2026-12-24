@@ -13,6 +13,8 @@ class Mix:
         n=int(.2*SR); u=np.arange(n)/SR; x=lp(s.rng.normal(size=n),f)*np.exp(-u*30)*1.6+np.sin(2*np.pi*88*u)*np.exp(-u*28)*.5; s.add(s.sfx,t,x*env(n,.004,.05),.32*g,pan)
     def whoosh(s,t,d=.7,g=1.,f=900): n=int(d*SR); s.add(s.sfx,t-d/2,lp(s.rng.normal(size=n),f)*np.sin(np.pi*np.linspace(0,1,n))**2,.16*g)
     def pop(s,t,g=1.,f=240,pan=0.): n=int(.22*SR); u=np.arange(n)/SR; s.add(s.sfx,t,np.sin(2*np.pi*np.cumsum(f*(1+.35*np.minimum(1,u/.06)))/SR)*np.exp(-u*18)*env(n,.006,.05),.26*g,pan)
+    def splash(s,t,g=1.,pan=0.):   # soft watery step: low wash plus one round bubble
+        n=int(.45*SR); u=np.arange(n)/SR; s.add(s.sfx,t,lp(s.rng.normal(size=n),1100)*np.exp(-u*11)*env(n,.012,.1),.20*g,pan); m=int(.16*SR); v=np.arange(m)/SR; s.add(s.sfx,t+.07,np.sin(2*np.pi*np.cumsum(260+900*v)/SR)*env(m,.02,.09),.10*g,pan)
     def thud(s,t,g=1.): n=int(.9*SR); u=np.arange(n)/SR; s.add(s.sfx,t,np.sin(2*np.pi*np.cumsum(46+38*np.exp(-u*10))/SR)*np.exp(-u*4.5)*env(n,.006,.1),.42*g)
     def rustle(s,t,d=.5,g=1.): n=int(d*SR); m=lp(np.abs(s.rng.normal(size=n)),9,2); m/=m.max(); s.add(s.sfx,t,lp(s.rng.normal(size=n),1800)*m*np.sin(np.pi*np.linspace(0,1,n)),.10*g)
     def tone(s,k,d,a,r,h=(1,.3,.1)): u=np.arange(int(d*SR))/SR; f=mid(k); return sum(g*np.sin(2*np.pi*f*(i+1)*u) for i,g in enumerate(h) if f*(i+1)<1900)*np.exp(-u*r)*env(len(u),a,.25)
