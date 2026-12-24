@@ -1,20 +1,23 @@
-# Ep 1 (v2) "The Paper Bridge": 8.0 s, 1080x1920, 30 fps
+# Ep 1 (v2) "The Paper Bridge": 16 s (8 s story + 8 s explainer), 1080x1920, 30 fps
 
 | Time | Shot | Narration |
 |---|---|---|
 | 0.0-2.4 | A: Bob walks out on one flat sheet; it sags under him | Could one sheet of paper hold you? |
 | 2.4-4.4 | B: Luna, unimpressed | Flat? Not a chance. |
-| 4.4-8.0 | C: same sheet pleated; both cross, pull-out to the desk | But fold it... and it's ten thousand times stiffer. |
+| 4.4-8.0 | C: same sheet pleated; both cross, pull-out to the desk | But fold it... and it's six thousand times stiffer. |
+| 8.0-10.5 | Diagram: flat sheet, 0.1 mm, sags | Flat paper is thin, so it bends. |
+| 10.5-12.9 | Diagram: end view folds up, 80x taller | Folded, it stands eighty times taller. |
+| 12.9-16.0 | Diagram: 80 x 80 = 6,400x, both walk across | And stiffness grows with height, squared. |
 
 **Physics**
 - Paper: thin-plate equation (E 3 GPa, 0.1 mm, 80 gsm), loaded by each footstep. Feet are solved against the deflected surface.
-- Pleat depth 8 mm: bending stiffness ratio about 13,000 vs flat along the span (basis of the "10,000x" line).
+- Same sheet, flat vs pleated: I = A*t^2/12 vs A*d^2/12, so ratio = (d/t)^2 = (8 mm / 0.1 mm)^2 = 6,400 (about 5,800 with the plate factor 1-nu^2). Basis of "six thousand times". Ideal pleats; ignores buckling and glue-free edge effects.
 - Hair: strand guides with gravity, inertia, drag/wind and head/neck/shoulder collision. Hair held under the hat follows the head.
 - Vests: cloth simulation. Dust drifts with the air.
 - Characters weigh what a 1/25-scale person would; time is scaled so motion reads at human speed.
 
 **Run** (`MB_V2_WORK` = work folder, assets in `$MB_V2_WORK/dl`, needs bpy, scipy, pillow):
-`ph.py` > `human.py` > `gear.py` (per character) > `mocap.py` (per clip) > `build.py A|B|C` > `rend.py` > `vo.py` > `steps.py` > `finish.py`
+`ph.py` > `human.py` > `gear.py` (per character) > `mocap.py` (per clip) > `build.py A|B|C` > `rend.py` > `vo.py` > `steps.py` > `cut.py A|C` > `diagram.js` > `finish.py`
 
 **Credits to include when posting (CC BY 4.0 / CC BY)**
 - Motion: 100STYLE dataset (Mason et al.)
