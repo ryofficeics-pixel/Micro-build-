@@ -9,7 +9,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 3 | Craft-stick seesaw | Can you lift something ten times your weight? | Lever arms | done (31.2 s, 20.0 MB) |
 | 4 | Eggshell | Could you stand on an egg? | Arches and shells turn load into squeeze | rendering |
 | 5 | Drinking straw | What really pushes juice up a straw? | Air pressure | ready to render |
-| 6 | Ice cube | Why does ice float? | Density: about nine tenths sits under water | in progress |
+| 6 | Ice cube | Why does ice float? | Density: about nine tenths sits under water | ready to render |
 | 7 | Pencil rollers | How do you move a giant block? | Rolling resistance vs sliding friction | planned |
 | 8 | Tissue parachute | Could a tissue save your fall? | Drag and terminal speed | planned |
 | 9 | Balloon and wool | Can a balloon pull you up a wall? | Static charge | planned |

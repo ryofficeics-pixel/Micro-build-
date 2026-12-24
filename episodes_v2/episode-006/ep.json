@@ -1,0 +1,356 @@
+{
+ "dur": 31.0,
+ "out": "MICRO_BUILD_EP006.mp4",
+ "shots": [
+  [
+   "r",
+   "fr",
+   "A",
+   91,
+   72
+  ],
+  [
+   "r",
+   "fr",
+   "B",
+   1,
+   60
+  ],
+  [
+   "r",
+   "fr",
+   "X",
+   1,
+   84
+  ],
+  [
+   "r",
+   "fr",
+   "C",
+   55,
+   108
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   498
+  ],
+  [
+   "r",
+   "fr",
+   "Y",
+   1,
+   108
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   64
+  ],
+  [
+   41,
+   48,
+   57,
+   60
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   43,
+   50,
+   59,
+   62
+  ]
+ ],
+ "vo": [
+  [
+   0.2,
+   "Why does ice float?",
+   [
+    [
+     "WHY DOES",
+     0
+    ],
+    [
+     "ICE FLOAT?",
+     1
+    ]
+   ]
+  ],
+  [
+   1.55,
+   "It's solid. It should sink like a rock.",
+   [
+    [
+     "IT'S SOLID.",
+     0
+    ],
+    [
+     "IT SHOULD SINK",
+     0
+    ],
+    [
+     "LIKE A ROCK.",
+     1
+    ]
+   ]
+  ],
+  [
+   4.5,
+   "But look below the water. Nearly all of it is hiding.",
+   [
+    [
+     "BUT LOOK",
+     0
+    ],
+    [
+     "BELOW THE WATER.",
+     0
+    ],
+    [
+     "NEARLY ALL OF IT",
+     0
+    ],
+    [
+     "IS HIDING.",
+     1
+    ]
+   ]
+  ],
+  [
+   7.82,
+   "And that little bit on top still carries them both.",
+   [
+    [
+     "AND THAT LITTLE BIT",
+     0
+    ],
+    [
+     "ON TOP",
+     0
+    ],
+    [
+     "STILL CARRIES THEM BOTH.",
+     1
+    ]
+   ]
+  ],
+  [
+   10.95,
+   "Here's why. When water freezes, its molecules lock into rings, with empty space inside.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "WHEN WATER FREEZES,",
+     0
+    ],
+    [
+     "ITS MOLECULES",
+     0
+    ],
+    [
+     "LOCK INTO RINGS,",
+     0
+    ],
+    [
+     "WITH EMPTY SPACE INSIDE.",
+     1
+    ]
+   ]
+  ],
+  [
+   16.2,
+   "So the same water takes up more room.",
+   [
+    [
+     "SO THE SAME WATER",
+     0
+    ],
+    [
+     "TAKES UP MORE ROOM.",
+     1
+    ]
+   ]
+  ],
+  [
+   18.3,
+   "Same weight, bigger size. So it floats, with nine tenths under.",
+   [
+    [
+     "SAME WEIGHT,",
+     0
+    ],
+    [
+     "BIGGER SIZE.",
+     0
+    ],
+    [
+     "SO IT FLOATS,",
+     0
+    ],
+    [
+     "WITH NINE TENTHS UNDER.",
+     1
+    ]
+   ]
+  ],
+  [
+   22.7,
+   "That's why lakes freeze from the top, and fish stay safe below.",
+   [
+    [
+     "THAT'S WHY LAKES",
+     0
+    ],
+    [
+     "FREEZE FROM THE TOP,",
+     0
+    ],
+    [
+     "AND FISH STAY SAFE BELOW.",
+     1
+    ]
+   ]
+  ],
+  [
+   26.1,
+   "If ice sank, lakes would fill with ice from the bottom up. Where would the fish go?",
+   [
+    [
+     "IF ICE SANK,",
+     0
+    ],
+    [
+     "LAKES WOULD FILL",
+     0
+    ],
+    [
+     "WITH ICE",
+     0
+    ],
+    [
+     "FROM THE BOTTOM UP.",
+     0
+    ],
+    [
+     "WHERE WOULD THE FISH GO?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   0.5,
+   0.42,
+   -0.15
+  ],
+  [
+   0.5,
+   0.42,
+   0.15
+  ],
+  [
+   8.9,
+   0.42,
+   -0.15
+  ],
+  [
+   8.9,
+   0.42,
+   0.15
+  ]
+ ],
+ "fx": [
+  [
+   "whoosh",
+   2.4,
+   {}
+  ],
+  [
+   "whoosh",
+   4.4,
+   {}
+  ],
+  [
+   "whoosh",
+   7.2,
+   {}
+  ],
+  [
+   "whoosh",
+   10.8,
+   {}
+  ],
+  [
+   "whoosh",
+   27.4,
+   {}
+  ],
+  [
+   "splash",
+   8.85,
+   {
+    "g": 0.35
+   }
+  ],
+  [
+   "pop",
+   14.6,
+   {}
+  ],
+  [
+   "whoosh",
+   16.05,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "pop",
+   17.1,
+   {}
+  ],
+  [
+   "whoosh",
+   18.2,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "pop",
+   21.0,
+   {
+    "f": 300
+   }
+  ],
+  [
+   "whoosh",
+   22.55,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "pop",
+   24.5,
+   {}
+  ]
+ ]
+}
