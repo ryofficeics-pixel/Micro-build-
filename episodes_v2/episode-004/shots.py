@@ -2,7 +2,7 @@ import os,math
 L=lambda a,b,u:tuple(x*(1-u)+y*u for x,y in zip(a,b)); sm=lambda u:(lambda t:t*t*(3-2*t))(min(1,max(0,u)))
 import numpy as np
 W_=os.environ['MB_V2_WORK']; PB=np.load(W_+'/v3/perf_B.npz',allow_pickle=True); HB=PB['Luna_pose'].astype(float)[:,list(PB['Luna_names']).index('head')][:,:3,3]
-def camB(f,u): h=HB[f+39]; return tuple(h+[-1.36+.18*u,.05,.06]),tuple(h+[0,0,-.02]),64,tuple(h+[-.09,.0,.05]),.75
+def camB(f,u): h=HB[f+39]; return tuple(h+[-1.34+.18*u,-.34,.03]),tuple(h+[0,0,-.02]),64,tuple(h+[-.09,.0,.05]),.75
 def camA(f,u): u=(f-1)/71; return L((1.5,-3.3,-.55),(1.2,-2.9,-.30),u),L((-.04,0,.58),(-.02,0,.66),u),35,(0,-.05,1.2),.5
 def camX(f,u): u=(f-1)/71; return L((-.75,-1.25,.34),(-.45,-1.35,.26),u),(0,0,.10),46,(0,-.08,.05),.45
 def camC(f,u):

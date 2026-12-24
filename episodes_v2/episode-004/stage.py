@@ -13,7 +13,7 @@ def floor(cx,cy):
 sm=lambda a,b,x:(lambda t:t*t*(3-2*t))(min(1,max(0,(x-a)/(b-a))))
 L_=lambda clip,start,keys:dict(clip=clip,start=start,x=EGGS[1][0],y=EGGS[1][1],stand=EGGS[1],aim=-38,wide=6,floor=floor(*EGGS[1]),keys=keys)
 TAKES=dict(
- Q=dict(N=200,cast=dict(Bob=dict(clip='bal',start=60,x=0,y=0,stand=EGGS[0],on='l',aim=-70,floor=floor(0,0),keys=lambda f:(0,8*sm(20,40,f)*(1-sm(60,85,f)),0)),
+ Q=dict(N=200,cast=dict(Bob=dict(clip='bal',start=60,x=0,y=0,stand=EGGS[0],on='l',aim=-70,floor=floor(0,0),neck=0,keys=lambda f:(-6*sm(95,130,f),36+16*sm(80,115,f),0)),
                         Luna=L_('look',20,lambda f:(0,6,0)))),
  J=dict(N=108,cast=dict(Bob=dict(clip='jmp3',start=0,x=0,y=0,stand=EGGS[0],aim=-70,floor=floor(0,0),keys=lambda f:(0,4,0)),
                         Luna=L_('Neutral_ID',90,lambda f:(16,4+4*sm(45,60,f)*(1-sm(70,90,f)),0)))))

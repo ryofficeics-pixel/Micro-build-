@@ -19,8 +19,8 @@ def lead(arm,P0):
             W[n]=L if p is None else W[p]@L
         out.append(W)
     return out
-def look(base,keys,wide):
-    wt=dict(spine_03=.1,neck_01=.4,head=1.)
+def look(base,keys,wide,neck=.4):
+    wt=dict(spine_03=.1 if neck else 0,neck_01=neck,head=1.)
     def a(f,n):
         if n[:-2] in('upperarm','lowerarm','hand') and wide: return rv(base,math.radians(wide)*{'u':1,'l':.7,'h':.1}[n[0]]*(1 if n[-1]=='l' else -1))
         if n not in wt or not keys: return None
@@ -28,12 +28,12 @@ def look(base,keys,wide):
     return a
 D={}
 for nm,c in TK['cast'].items():
-    arm,bo=person(nm); hd=c.get('heading',0.); h=np.array(c.get('face',(math.cos(hd),math.sin(hd),0)),float); kw=dict(x0=c['x'],y0=c['y'],heading=hd,speed=c.get('speed',1.),add=look(h,c.get('keys'),c.get('wide',0))); T=N+SET; cl_=Clip(c['clip'])
+    arm,bo=person(nm); hd=c.get('heading',0.); h=np.array(c.get('face',(math.cos(hd),math.sin(hd),0)),float); kw=dict(x0=c['x'],y0=c['y'],heading=hd,speed=c.get('speed',1.),add=look(h,c.get('keys'),c.get('wide',0),c.get('neck',.4))); T=N+SET; cl_=Clip(c['clip'])
     mk=lambda fl:(lambda f,x,y:fl(f-SET+1,x,y)) if fl else None
     if 'aim' in c or 'stand' in c:      # clips on the spot: turn to a given facing (deg) and put the standing feet on a given point
         P,i=move(arm,bo,cl_,c['start'],T,**kw)
         if 'aim' in c:
-            v=np.mean([Q['thigh_l'][:3,3]-Q['thigh_r'][:3,3] for Q in P],0); fw=np.cross(v,UP); kw['heading']+=math.radians(c['aim'])-math.atan2(fw[1],fw[0]); h=np.array([math.cos(math.radians(c['aim'])),math.sin(math.radians(c['aim'])),0]); kw['add']=look(h,c.get('keys'),c.get('wide',0)); P,i=move(arm,bo,cl_,c['start'],T,**kw)
+            v=np.mean([Q['thigh_l'][:3,3]-Q['thigh_r'][:3,3] for Q in P],0); fw=np.cross(v,UP); kw['heading']+=math.radians(c['aim'])-math.atan2(fw[1],fw[0]); h=np.array([math.cos(math.radians(c['aim'])),math.sin(math.radians(c['aim'])),0]); kw['add']=look(h,c.get('keys'),c.get('wide',0),c.get('neck',.4)); P,i=move(arm,bo,cl_,c['start'],T,**kw)
         if 'stand' in c:
             w=np.stack([i['con'][q] for q in c.get('on','lr')],1); q_=np.stack([[ .5*(Q['foot_'+s][:2,3]+Q['ball_'+s][:2,3]) for s in c.get('on','lr')] for Q in P]); m=(q_*w[...,None]).sum((0,1))/w.sum(); kw['x0']+=c['stand'][0]-m[0]; kw['y0']+=c['stand'][1]-m[1]
     if c.get('world'):
