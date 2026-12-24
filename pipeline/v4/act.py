@@ -52,6 +52,6 @@ for nm,c in TK['cast'].items():
     if c.get('ride'):      # stands on something another take member moves
         r_=np.concatenate([np.full(SET,D['push_x'][0]),D['push_x']])-D['push_x'][0]
         for Q,d_ in zip(P,r_):
-            for M in Q.values(): M[0,3]+=d_
+            for n_,M in Q.items(): M[0,3]+=d_*(n_.lower()!='root')      # the root bone is never keyed
     print('PERF',take,nm,c['clip'],gait(J(P[SET:]))); names=[b.name for b in arm.data.bones]; D[nm+'_names']=np.array(names); D[nm+'_pose']=np.array([[X[n] for n in names] for X in lead(arm,P[0])+P],np.float32); D[nm+'_con']=np.stack([i['con']['l'],i['con']['r']],1)[SET:]
 np.savez(ED+f'perf_{take}.npz',PRE=PRE,**D); print('SAVED perf',take,{k:v.shape for k,v in D.items()})
