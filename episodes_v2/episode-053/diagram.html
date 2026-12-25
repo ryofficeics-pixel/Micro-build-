@@ -1,0 +1,15 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const BL='#2f6fd0',LB='#7db7e8',PA='#ef9a2a',SH='#2f8f9d';
+const at_=(x,y,a,fn)=>{X.save();X.translate(x,y);X.rotate(a);fn();X.restore()};
+const dart=(s=1)=>{X.save();X.scale(s,s);poly([[230,0],[-190,0],[-190,72]],'#c87c1c',INK,8);poly([[230,0],[-190,-62],[-190,0]],PA,INK,8);poly([[230,0],[-60,-36],[-60,0]],'#f7bd6a',INK,5);X.restore()};
+const sheet=(w=230)=>{line([[-w,0],[w,0]],INK,26);line([[-w,0],[w,0]],SH,13)};
+const cog=(x,y)=>{disc(x,y,24,'#fff',INK,7);X.beginPath();X.moveTo(x,y);X.arc(x,y,20,0,Math.PI/2);X.closePath();X.moveTo(x,y);X.arc(x,y,20,Math.PI,Math.PI*1.5);X.closePath();X.fillStyle=INK;X.fill()};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('AIR PUSHES IN FRONT',S(0,.3,R));at_(540,840,-.06,()=>{sheet(330);al(k(.3,.42),()=>cog(0,0))});arrow(540,890,540,1090,INK,26,k(.32,.45));arrow(730,1040,730,870,BL,28,k(.5,.65));txt('weight',540,1160,56,INK,'center',k(.35,.45));txt('air',735,1110,56,BL,'center',k(.55,.65));arrow(830,632,990,632,'#8a939c',18);txt('moving',720,650,46,'#6d757d')},
+ (r,d,k)=>{head('IT ROCKS AND DROPS',S(0,.4,r));let P=[];for(let i=0;i<=80;i++){let u=i/80;P.push([540+250*Math.sin(u*11),500+720*u-70*Math.cos(u*22)])}let u=Math.min(1,k(.05,.95));dash(P.slice(0,Math.max(2,u*80|0)),'#8a939c',8);let x=540+250*Math.sin(u*11),y=500+720*u-70*Math.cos(u*22);at_(x,y,-.75*Math.sin(u*11),()=>sheet(130))},
+ (r,d,k)=>{head('LAYERS IN THE NOSE',S(0,.4,r));at_(500,800,0,()=>dart(1.55));al(k(.25,.4),()=>cog(620,800));for(let i=0;i<4;i++)al(k(.12+.07*i,.2+.07*i),()=>line([[560+i*30,1060+i*26],[880,1060+i*26]],PA,16));txt('more layers here',700,1230,54,INK,'center',k(.4,.5));dash([[880,830],[880,1040]],INK,6)},
+ (r,d,k)=>{head('LIKE AN ARROW',S(0,.4,r));for(let i=0;i<6;i++){X.save();X.setLineDash([54,30]);X.lineDashOffset=r*170;line([[1000,600+i*90],[80,600+i*90]],LB,9);X.restore()}let a=-.55*Math.exp(-Math.max(0,r-1.2)*1.5)*k(.05,.2);at_(600,830,a,()=>{X.translate(-100,0);dart(1.3);al(k(.1,.2),()=>cog(100,0))});arrow(330,1190,330,1040,BL,28,k(.35,.45));txt('air on the tail',330,1270,52,BL,'center',k(.35,.45))},
+ (r,d,k)=>{head('FALLING INTO FLYING',S(0,.4,r));let f=u=>[140+800*u,560+560*Math.sin(Math.min(1,u*1.25)*Math.PI/2)**1.3-150*Math.max(0,u-.72)**1.2*3],P=[];for(let i=0;i<=60;i++)P.push(f(i/60));dash(P,'#8a939c',8);let u=k(.05,.95),p=f(u),q=f(Math.min(1.02,u+.02)),o=f(u-.02);at_(p[0],p[1],Math.atan2(q[1]-o[1],q[0]-o[0]),()=>dart(.62));txt('falls',250,1010,54,RED);txt('flies',830,1290,54,GRN,'center',k(.6,.7))},
+ (r,d,k)=>{head('TRY IT AT HOME',S(0,.4,r));at_(320,640+60*Math.sin(r*2),.25*Math.sin(r*2.6),()=>sheet(150));at_(560,1000,-.06+.03*Math.sin(r*3),()=>{dart(1.35);al(k(.5,.65),()=>{X.lineCap='round';line([[170,-34],[270,-34],[270,30],[150,30],[150,-16],[245,-16]],'#c0392b',9)})});txt('paper clip',820,1160,54,RED,'center',k(.55,.7))}
+])}
+</script>
