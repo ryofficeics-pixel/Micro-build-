@@ -107,3 +107,8 @@ def liquid(K,name,at,R,H,lv,m,wall=.045,floor=.14,wave=None,seg=72,rings=9):
 def curve(P,n=120,sm_=13):
     """smooth, evenly spaced points along a rough polyline"""
     P=np.asarray(P,float); d=np.r_[0,np.cumsum(np.linalg.norm(np.diff(P,axis=0),axis=1))]; u=np.linspace(0,d[-1],n); Q=np.stack([np.interp(u,d,P[:,i]) for i in range(P.shape[1])],1); k=np.hanning(sm_+2)[1:-1]; k/=k.sum(); h=sm_//2; Q=np.stack([np.convolve(np.pad(Q[:,i],h,mode='reflect',reflect_type='odd'),k,'valid') for i in range(Q.shape[1])],1); return Q
+def watch(G,t=40,big=True):
+    """faces of two people watching something happen at frame t: Bob is amazed, Luna is pleased"""
+    face,b=G['face'],G['blink']; w=lambda *a:list(a); q=1. if big else .35
+    face('Bob',dict(browInnerUp=w((1,.35),(t,.85*q),(t+68,.5)),eyeWide=w((1,.1),(t,.7*q),(t+60,.25)),jawOpen=w((1,.02),(t+4,.26*q),(t+55,.05)),mouthSmile=w((1,.3),(t+8,.12),(t+75,.6)),eyeBlink=b([10,t+34,t+68,t+98])))
+    face('Luna',dict(browInnerUp=w((1,.2),(t+6,.45*q),(t+68,.3)),eyeWide=w((1,.1),(t+6,.25*q),(t+50,.15)),mouthSmile=w((1,.3),(t+12,.6),(t+60,1.)),eyeBlink=b([12,t+22,t+58,t+93])))
