@@ -1,0 +1,15 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const BL='#2f6fd0',WA='#9fd0ee',CO='#d9486a';
+const ch=(x,y,p)=>{disc(x,y,20,p?'#f08a7c':'#9cc3f5',INK,5);line([[x-9,y],[x+9,y]],INK,5);if(p)line([[x,y-9],[x,y+9]],INK,5)};
+const comb=(x,y,w,n,neg)=>{rect(x,y,w,64,CO,14,INK,10);let k=Math.round(w/44);for(let i=0;i<k;i++)rect(x+12+i*(w-34)/(k-1),y+58,14,92,CO,4,INK,6);for(let i=0;i<n;i++)al(Math.min(1,neg*n-i),()=>ch(x+34+i*(w-68)/(n-1),y+32,0))};
+const tap=()=>{line([[60,520],[300,520],[300,600]],INK,86);line([[60,520],[300,520],[300,600]],'#d9a033',64)};
+const jet=(b)=>{let P=[];for(let j=0;j<=40;j++){let t=j/40;P.push([300+b*Math.max(0,t-.15)**1.7*1.32,640+640*t])}line(P,INK,50);line(P,WA,34);return P};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('RUBBING MOVES ELECTRONS',S(0,.3,R));let m=Math.sin(r*5)*70*(1-k(.6,.7));poly([[180+m,960],[230+m,880],[420+m,860],[640+m,870],[850+m,890],[900+m,980],[840+m,1090],[560+m,1110],[260+m,1090]],'#e8dcc8',INK,12);txt('wool',540+m,1010,60,INK);comb(200,650,680,9,k(.12,.7));for(let i=0;i<4;i++){let q=(r*.8+i/4)%1;al((1-k(.6,.7))*Math.sin(q*3.14),()=>ch(300+i*160,900-170*q,0))}},
+ (r,d,k)=>{head('LIKE PUSHES LIKE',S(0,.4,r));comb(110,820,480,7,1);let u=k(.2,.75);ch(680+230*u,870,0);arrow(720+230*u,870,720+230*u+90,870,BL,16,1-k(.75,.85));txt('minus and minus',540,1120,58,INK)},
+ (r,d,k)=>{head('CHARGES MOVE',S(0,.4,r));tap();jet(0);comb(470,760,520,7,1);let u=k(.25,.75);for(let i=0;i<5;i++){ch(300,730+i*108,1);let y=784+i*108;let q=Math.max(0,Math.min(1,u*1.6-i*.12));al(1-Math.max(0,(q-.75)*4),()=>ch(300,y-(y-560)*q,0))}arrow(190,900,190,700,BL,18,k(.3,.45))},
+ (r,d,k)=>{head('OPPOSITES ATTRACT',S(0,.4,r));tap();let u=k(.2,.7);jet(150*u);comb(500,760,490,7,1);for(let i=0;i<5;i++){let t=(90+i*108)/640;ch(300+150*u*Math.max(0,t-.15)**1.7*1.32,730+i*108,1)}arrow(355,1010,470,1010,RED,20,k(.15,.3))},
+ (r,d,k)=>{head('FALLING + PULLED',S(0,.4,r));tap();jet(330);comb(540,700,450,6,1);for(let i=0;i<3;i++){let t=((r*.4+i/3)%1),x=300+330*Math.max(0,t-.15)**1.7*1.32,y=640+640*t;if(t<.9){arrow(x,y,x,y+95,INK,13);if(t>.12)arrow(x,y,x+80,y,RED,13)}}},
+ (r,d,k)=>{head('TRY IT',S(0,.4,r));tap();let u=k(.3,.6);jet(170*u);comb(500+420*(1-u),780,480,7,1);al(k(.1,.2),()=>txt('thin stream',560,640,54,BL));al(k(.6,.7),()=>txt('don’t touch!',740,1060,54,RED))}
+])}
+</script>

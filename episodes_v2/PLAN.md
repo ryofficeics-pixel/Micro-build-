@@ -88,7 +88,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 80 | Lemon battery | Can a lemon light a lamp? | Different metals push charge | scripted; scenes not tested |
 | 81 | Simplest motor | Can one piece of wire spin all by itself? | Force on a current in a field | scripted; scenes not tested |
 | 82 | Graphite circuit | Can a pencil line carry electricity? | Resistance grows with length | scripted; scenes not tested |
-| 83 | Static comb stream | Can a comb bend water? | Charge pulls on polar water | planned |
+| 83 | Static comb stream | Can a comb bend water without touching it? | Charge pulls on polar water | scripted; scenes not tested |
 | 84 | Foil bee | Can a charged stick make foil fly? | Like charges repel | planned |
 | 85 | Lightning spark | Why does a doorknob bite? | Air breaks down at high voltage | planned |
 | 86 | Screw | What is a screw, really? | A ramp wrapped round a rod | planned |
