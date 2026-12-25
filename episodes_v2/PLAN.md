@@ -89,7 +89,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 81 | Simplest motor | Can one piece of wire spin all by itself? | Force on a current in a field | scripted; scenes not tested |
 | 82 | Graphite circuit | Can a pencil line carry electricity? | Resistance grows with length | scripted; scenes not tested |
 | 83 | Static comb stream | Can a comb bend water without touching it? | Charge pulls on polar water | scripted; scenes not tested |
-| 84 | Foil bee | Can a charged stick make foil fly? | Like charges repel | planned |
+| 84 | Foil bee | Can you make something float with a stick? | Like charges repel | scripted; scenes not tested |
 | 85 | Lightning spark | Why does a doorknob bite? | Air breaks down at high voltage | planned |
 | 86 | Screw | What is a screw, really? | A ramp wrapped round a rod | planned |
 | 87 | Wedge | How can a thin wedge split wood? | Force turned sideways and multiplied | planned |
