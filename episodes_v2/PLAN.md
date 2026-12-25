@@ -120,7 +120,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 112 | Whirlpool bottle | Which bottle is empty first? | A vortex lets air in | scripted; scenes not tested |
 | 113 | Teapot effect | Why does tea run down the spout? | Slow flow clings to a surface | scripted; scenes not tested |
 | 114 | Oobleck | You can run on this. Why can't you stand on it? | Shear thickening | scripted; scenes not tested |
-| 115 | Quicksand | How do you get out of quicksand? | Shaking loosens packed grains | planned |
+| 115 | Quicksand | Can quicksand swallow you whole? | Shaking loosens packed grains | scripted; scenes not tested |
 | 116 | Brazil nut jar | Why do big nuts rise to the top? | Shaken grains fill the gaps below | planned |
 | 117 | Sand pile | Why is every sand pile the same shape? | Angle of repose | planned |
 | 118 | Honey rope | Why does honey coil like a rope? | Viscous buckling | planned |
