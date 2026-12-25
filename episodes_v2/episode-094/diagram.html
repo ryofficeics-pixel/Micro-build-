@@ -1,0 +1,15 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const BL='#2f6fd0',WO='#dcb27a',CO=['#d9503f','#e0a030','#3a6ea8'];
+const stick=(x,y,L,a,c)=>{const ex=x+L*Math.sin(a),ey=y-L*Math.cos(a),q=.88;line([[x,y],[ex,ey]],INK,34);line([[x,y],[x+(ex-x)*q,y+(ey-y)*q]],WO,20);line([[x+(ex-x)*q,y+(ey-y)*q],[ex,ey]],c,20)};
+const arc=(x,y,L,a0,a1,c,w)=>{let P=[];for(let i=0;i<=40;i++){let a=a0+(a1-a0)*i/40;P.push([x+L*Math.sin(a),y-L*Math.cos(a)])}line(P,c,w)};
+const ang=(t,L)=>Math.min(Math.PI/2,.07*Math.cosh(t*Math.sqrt(1/L)));      // L in units of the short stick
+const floor=()=>line([[90,1200],[990,1200]],INK,14);
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('A CURVED PATH',S(0,.3,R));floor();let a=1.5708*k(.15,.8)**2;arc(200,1183,600,0,Math.max(.01,a),RED,14);stick(200,1183,600,a,CO[2])},
+ (r,d,k)=>{head('4 TIMES AS FAR',S(0,.4,r));floor();[[700,CO[2]],[175,CO[0]]].forEach(([L,c],i)=>{arc(170,1183,L,0,Math.max(.01,1.57*k(.1+.25*i,.35+.25*i)),c,16)});stick(170,1183,700,0,CO[2]);stick(170,1183,175,0,CO[0]);txt('4x',760,650,90,CO[2],'center',k(.35,.45));txt('1x',400,1080,70,CO[0],'center',k(.6,.7))},
+ (r,d,k)=>{head('THE SAME PULL',S(0,.4,r));floor();stick(260,1183,175,.35,CO[0]);stick(560,1183,650,.35,CO[2]);for(const[x,L]of[[260,175],[560,650]]){const cx=x+L/2*Math.sin(.35),cy=1183-L/2*Math.cos(.35);disc(cx,cy,15,'#fff',INK,7);arrow(cx,cy,cx,cy+90,RED,22,k(.2,.4))}txt('g',400,1140,64,RED,'center',k(.35,.5));txt('g',760,960,64,RED,'center',k(.35,.5))},
+ (r,d,k)=>{head('4x TALL = 2x TIME',S(0,.4,r));floor();let t=k(.05,.85)*7.65;[[640,4,CO[2]],[320,2,CO[1]],[160,1,CO[0]]].forEach(([L,n,c])=>stick(210,1183,L,ang(t,n),c));txt('1 s',290,1300,54,CO[0],'center',t>3.8?1:0);txt('1.4 s',530,1300,54,CO[1],'center',t>5.4?1:0);txt('2 s',820,1300,54,CO[2],'center',t>7.6?1:0)},
+ (r,d,k)=>{head('A FASTER TIP',S(0,.4,r));floor();for(const[L,c,v]of[[175,CO[0],110],[700,CO[2],220]]){stick(170,1183,L,1.30,c);const x=170+L*Math.sin(1.3),y=1183-L*Math.cos(1.3);arrow(x+4,y-v-30-(L>300?0:0),x+4+v*.25,y-28,RED,22,k(.2,.4))}txt('1x',345,960,60,RED,'center',k(.35,.45));txt('2x',900,700,76,RED,'center',k(.35,.45))},
+ (r,d,k)=>{head('BROOM OR PENCIL?',S(0,.4,r));const h=(x)=>{rect(x-85,1170,170,46,'#f1c8a0',20,INK,10);rect(x-34,1216,68,110,'#f1c8a0',8,INK,10)};h(330);h(780);let a=.09*Math.sin(r*1.7);line([[330,1165],[330+560*Math.sin(a),1165-560*Math.cos(a)]],INK,30);line([[330,1165],[330+560*Math.sin(a),1165-560*Math.cos(a)]],WO,16);X.save();X.translate(330+560*Math.sin(a),1165-560*Math.cos(a));X.rotate(a);poly([[-60,0],[60,0],[84,-120],[-84,-120]],'#e0a030',INK,10);X.restore();let q=(r*1.1)%1.7,b=Math.min(1.75,.07*Math.cosh(q*3.1));stick(780,1160,150,b,CO[0])}
+])}
+</script>
