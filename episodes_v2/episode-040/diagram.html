@@ -1,0 +1,16 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const WB='#a9d3ea',LG='#1f9d4d';
+const seg=(P,u,c,w)=>{let L=[];for(let i=1;i<P.length;i++)L.push(Math.hypot(P[i][0]-P[i-1][0],P[i][1]-P[i-1][1]));let t=L.reduce((a,b)=>a+b,0)*u,o=[P[0]];for(let i=1;i<P.length;i++){if(t<=0)break;let q=Math.min(1,t/L[i-1]);o.push([P[i-1][0]+(P[i][0]-P[i-1][0])*q,P[i-1][1]+(P[i][1]-P[i-1][1])*q]);t-=L[i-1]}if(o.length>1&&u>0)line(o,c,w)};
+// bent pipe: quarter ring, centre (150,1240)
+const CX=170,CY=1230,R0=590,R1=690;
+const pipe=()=>{X.beginPath();X.arc(CX,CY,R1,-Math.PI/2,0);X.lineTo(CX+R0,CY);X.arc(CX,CY,R0,0,-Math.PI/2,true);X.closePath();X.fillStyle=WB;X.fill();X.strokeStyle=INK;X.lineWidth=10;for(let q of[R0,R1]){X.beginPath();X.arc(CX,CY,q,-Math.PI/2,0);X.stroke()}};
+const ZP=(()=>{let P=[[CX,CY-640]],d=[1,-.6],p=P[0].slice();let L=Math.hypot(...d);d=d.map(v=>v/L);for(let i=0;i<4000;i++){let q=[p[0]+d[0],p[1]+d[1]],x=q[0]-CX,y=q[1]-CY,r=Math.hypot(x,y);if(q[1]>CY)break;let n=[x/r,y/r],s=d[0]*n[0]+d[1]*n[1];if(r>R1-6&&s>0||r<R0+6&&s<0){P.push(p.slice());d=[d[0]-2*s*n[0],d[1]-2*s*n[1]]}else p=q}P.push(p);return P})();
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('LIGHT INSIDE WATER',S(0,.3,R));rect(80,760,920,430,WB);line([[80,760],[1000,760]],INK,10);txt('air',180,680,56,INK);txt('water',200,1140,56,INK);seg([[170,1010],[600,766]],k(.25,.6),LG,18);al(k(.55,.65),()=>disc(600,762,46,null,RED,10))},
+ (r,d,k)=>{head('A PERFECT MIRROR',S(0,.4,r));rect(80,760,920,430,WB);line([[80,760],[1000,760]],INK,10);let a=k(.05,.25),b=k(.42,.65);al(1-.75*b,()=>{seg([[330,1170],[430,770],[540,520]],a,'#c98a1a',16);txt('steep: gets out',770,600,50,'#a56f10','center',k(.2,.3))});seg([[130,1010],[560,770],[990,1010]],b,LG,20);txt('shallow: bounces',560,1090,54,LG,'center',k(.55,.68))},
+ (r,d,k)=>{head('BOUNCE, BOUNCE, BOUNCE',S(0,.4,r));pipe();seg(ZP,k(.15,.75),LG,16)},
+ (r,d,k)=>{head('SHORT STRAIGHT LINES',S(0,.4,r));pipe();line(ZP,LG,16);ZP.slice(1,-1).forEach((p,i)=>al(k(.2+.12*i,.28+.12*i),()=>{disc(p[0],p[1],24,'#fff',INK,7)}));},
+ (r,d,k)=>{head('GLASS FIBERS',S(0,.4,r));rect(60,900,960,300,WB,20);disc(180,760,0);const f=x=>880+0*x;let P=[];for(let x=120;x<=960;x+=10)P.push([x,900+190*Math.sin((x-120)/840*Math.PI)]);line(P,INK,40);line(P,'#eef6f8',26);rect(60,740,130,150,'#c9b48a',8,INK,8);rect(890,740,130,150,'#c9b48a',8,INK,8);for(let i=0;i<4;i++){let u=((r*.45+i*.25)%1)*(P.length-1)|0;disc(P[u][0],P[u][1],15,LG)}txt('the sea',540,1170,56,INK);txt('one hair-thin thread',540,620,56,INK,'center',k(.1,.25))},
+ (r,d,k)=>{head('TRY IT IN THE DARK',S(0,.4,r));rect(60,470,960,790,'#26333f',24);rect(400,600,230,560,'#4d7f9c',26,'#dfeaf0',9);rect(465,540,100,64,'#4d7f9c',6,'#dfeaf0',9);rect(150,820,46,190,'#10161b',10,'#dfeaf0',7);let P=[];for(let i=0;i<=30;i++){let x=636+i*8.5;P.push([x,915+i*i*.31])}line([[205,915],[636,915]],'#fff7c4',18);line(P,'#7fb6d2',36);seg(P,k(.15,.4),'#fff7c4',14);txt('phone',175,780,48,'#fff');txt('hole',720,860,48,'#fff','center',k(.2,.3))}
+])}
+</script>
