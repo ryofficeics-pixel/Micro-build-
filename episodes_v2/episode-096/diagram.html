@@ -1,0 +1,16 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const BL='#2f6fd0',TR='#d9503f',BA='#c3cad0';
+const loop=(x,y,R)=>{X.beginPath();X.arc(x,y,R,0,7);X.strokeStyle=INK;X.lineWidth=30;X.stroke();X.strokeStyle=TR;X.lineWidth=14;X.stroke()};
+const ball=(x,y,r)=>{disc(x,y,r||34,BA,INK,10);disc(x-10,y-10,7,'#fff')};
+// path of a ball leaving the top to the left with speed v (1 = just right), scale R
+const para=(x,y,R,v,c,w,t1)=>{let P=[];for(let i=0;i<=30;i++){let t=(t1||1.5)*i/30;P.push([x-R*v*t,y+R*t*t/2])}line(P,c,w)};
+const ramp=(h,c)=>{const R=130,B=1200,L=640,P=[];const H=h*R;for(let i=0;i<=40;i++){let u=i/40;P.push([150+(L-150)*u,B-H*(1-u)*(1-u)])}line(P,INK,28);line(P,c,13);loop(L,B-R,R);line([[L,B],[1000,B]],INK,28);line([[L,B],[1000,B]],c,13)};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('GRAVITY PULLS DOWN',S(0,.3,R));loop(540,870,300);ball(540,625);arrow(540,680,540,860,RED,30,k(.25,.4));txt('gravity',700,800,58,RED,'center',k(.35,.5))},
+ (r,d,k)=>{head('IT WANTS TO GO STRAIGHT',S(0,.4,r));loop(540,900,300);const u=k(.2,.8);dash([[540,655],[110,655]],BL,10);ball(540-250*u*0,655);arrow(490,655,300-120*u,655,BL,28,k(.1,.25))},
+ (r,d,k)=>{head('JUST ENOUGH',S(0,.4,r));loop(540,900,300);const R_=245;para(540,655,R_,1,BL,12,k(.1,.6)*1.35);const w=Math.min(1,k(.15,.9)),a=w*2.4;ball(540-R_*Math.sin(a),900-R_*Math.cos(a))},
+ (r,d,k)=>{head('TOO SLOW',S(0,.4,r));loop(540,900,300);const R_=245,T=k(.1,.65)*1.95,v=.42;para(540,655,R_,v,RED,12,Math.max(.01,T));ball(540-R_*v*T,655+R_*T*T/2);arrow(480,560,400,560,BL,20)},
+ (r,d,k)=>{head('THE LOOP IS 2R HIGH',S(0,.4,r));ramp(3.4,TR);const x=880;for(let i=0;i<3;i++)line([[x-22,1200-i*130],[x+22,1200-i*130]],INK,9);line([[x,1200],[x,940]],INK,9);txt('1R',x+75,1085,52,INK);txt('2R',x+75,955,52,INK);al(k(.4,.55),()=>{dash([[150,940],[620,940]],INK,7);arrow(215,930,215,790,BL,22);txt('extra',370,800,58,BL)})},
+ (r,d,k)=>{head('2.7R + A BIT',S(0,.4,r));ramp(3.4,TR);const y=1200-2.7*130;dash([[150,y],[960,y]],RED,9);txt('2.7R',850,y-28,66,RED);const u=k(.25,.95),Z=u*u;let x,yy;if(u<.55){const q=(u/.55)**1.6,e=.06+.94*q;x=150+490*e;yy=1200-3.4*130*(1-e)*(1-e)-44}else{const a=(u-.55)/.45*2*Math.PI;x=640+92*Math.sin(a);yy=1070+92*Math.cos(a)}ball(x,yy,24)}
+])}
+</script>
