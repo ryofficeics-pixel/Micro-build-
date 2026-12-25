@@ -1,5 +1,5 @@
 def soft(bpy):
-    o=bpy.data.objects['bounce']; o.visible_glossy=False; o.visible_transmission=False; c=bpy.context.scene.cycles; c.transmission_bounces=max(c.transmission_bounces,16); c.max_bounces=max(c.max_bounces,18)
+    o=bpy.data.objects['bounce']; o.visible_glossy=False; o.visible_transmission=False; c=bpy.context.scene.cycles; c.transmission_bounces=max(c.transmission_bounces,16); c.max_bounces=max(c.max_bounces,18); c.transparent_max_bounces=48
 k=dict(tweak=soft,blend='v4/ep066/wT.blend',N=250,lock_objs=('feathers','water','crumb','twjaw*'),lock=(1,250),grow=30)
 SHOTS=dict(
  A=dict(k,cam=lambda f,u:((-.4,-11.2,3.8),(.05,0,2.45),30,(0,-1.2,2.2),2.6)),

@@ -106,7 +106,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 98 | Dry ice on a turntable | Does it go straight, or in a curve? | Rotating frames | scripted; scenes not tested |
 | 99 | Bicycle wheel | Why doesn't this spinning wheel fall down? | Gyroscopic precession | scripted; scenes not tested |
 | 100 | Figure skater | Why does she spin faster? | Angular momentum is kept | scripted; scenes not tested |
-| 101 | Bouncing balls stack | Can a small ball jump higher than its drop? | Energy handed to the lighter ball | planned |
+| 101 | Bouncing balls stack | Can a ball bounce higher than it fell from? | Energy handed to the lighter ball | scripted; scenes not tested |
 | 102 | Egg and sheet | Why doesn't the thrown egg break? | Longer stopping time, smaller force | planned |
 | 103 | Hammer and feather | Do heavy things fall faster? | Same fall without air | planned |
 | 104 | Dropped and thrown | Which lands first? | Sideways motion does not change the fall | planned |

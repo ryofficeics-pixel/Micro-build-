@@ -1,0 +1,13 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const BL='#2f6fd0',YE='#eeb02a',GY=1230;
+const floor_=()=>line([[140,GY+8],[940,GY+8]],INK,16);
+const big=(y,x)=>disc(x||540,y,130,BL,INK,13), sml=(y,x)=>disc(x||540,y,54,YE,INK,12);
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('BIG BALL FIRST',S(0,.3,R));floor_();const u=k(.1,.45),v=k(.45,.8),y=v>0?GY-130-60*v:GY-130-330*(1-u*u);big(y);sml(v>0?GY-520+70*v:y-184-206*u);if(v>.05)arrow(720,y+40,720,y-130,BL,24)},
+ (r,d,k)=>{head('CRASH!',S(0,.4,r));floor_();const u=k(.05,.5);big(GY-130-60*u);sml(GY-600+226*u);if(u<1){arrow(720,GY-130-60*u+60,720,GY-130-60*u-90,BL,24);arrow(650,GY-680+226*u,650,GY-530+226*u,RED,24)}else for(let i=0;i<8;i++){const a=i*.785+.39,s=k(.5,.62);line([[540+80*Math.cos(a)*1.6,GY-320+60*Math.sin(a)],[540+(130+70*s)*Math.cos(a)*1.2,GY-320+(60+50*s)*Math.sin(a)]],RED,14)}},
+ (r,d,k)=>{head('FLUNG UP',S(0,.4,r));floor_();const u=k(.35,.8);big(GY-190-40*u);sml(GY-374-370*u);arrow(730,GY-140,730,GY-215,BL,24,k(.2,.3));arrow(650,GY-374-370*u+40,650,GY-374-370*u-170,RED,24,k(.35,.45))},
+ (r,d,k)=>{head('4 TIMES THE HEIGHT',S(0,.4,r));floor_();const u=k(.1,.5),v=k(.3,.85),h=u=>1-(1-u)*(1-u);sml(GY-54-170*h(u),330);sml(GY-54-680*h(v),750);dash([[210,GY-54-170],[450,GY-54-170]],INK,6);dash([[630,GY-54-680],[870,GY-54-680]],INK,6);txt('1x speed',330,1320,58,INK);txt('2x speed',750,1320,58,RED)},
+ (r,d,k)=>{head('THE BIG BALL PAYS',S(0,.4,r));floor_();const h=u=>1-(1-u)*(1-u),u=k(.15,.7);disc(330,GY-130-260*h(u),130,BL,INK,13);disc(750,GY-130-148*h(u),130,BL,INK,13);dash([[180,GY-520],[480,GY-520]],INK,6);dash([[600,GY-408],[900,GY-408]],INK,6);txt('alone',330,1320,58,INK);txt('after the crash',750,1320,58,RED)},
+ (r,d,k)=>{head('ENERGY JUST MOVES',S(0,.4,r));const u=k(.2,.75),b=(x,a,c,l)=>{const H=520;rect(x-90,GY-H,180,H,'#fff',10,INK,11);if(a>0)rect(x-80,GY-8-(H-18)*a,160,(H-18)*a,c,6);txt(l,x,1320,60,INK)};b(300,.93-.40*u,BL,'big');b(780,.08+.32*u,YE,'little');if(u>0&&u<1)arrow(430,950,650,950,RED,30)}
+])}
+</script>

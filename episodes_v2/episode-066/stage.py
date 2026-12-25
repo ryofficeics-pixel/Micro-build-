@@ -28,7 +28,7 @@ def set_(G):
     p,d,L,t0,v,w,sd=ICE; fr=[]; m=len(L)
     for f in TT:
         l=np.clip((f-t0)*v,0,L); k=np.minimum(1,l/.05); e=d*l[:,None]; s=sd*(w*k)[:,None]; off=np.where(l<=1e-4,1,0)[:,None]; b=p*(1-off)+off*np.array([0,0,.06]); fr.append(np.stack([b-s*.5,b+s*.5,b+e*.7+s,b+e,b+e*.7-s],1).reshape(-1,3))
-    im=K.mat('feathers',(.93,.97,1.),rough=.35,sss=.4,sssr=(.1,.1,.1),spec=.4); o=K.mesh('feathers',fr[0],[(5*i,5*i+1,5*i+2,5*i+3,5*i+4) for i in range(m)],im,False); K.anim(o,fr); o.visible_shadow=False
+    im=K.mat('feathers',(.93,.97,1.),rough=.35,sss=.4,sssr=(.1,.1,.1),spec=.4); next(n for n in im.node_tree.nodes if n.type=='BSDF_PRINCIPLED').inputs['Alpha'].default_value=.45; o=K.mesh('feathers',fr[0],[(5*i,5*i+1,5*i+2,5*i+3,5*i+4) for i in range(m)],im,False); K.anim(o,fr); o.visible_shadow=False
     # frost breath on the outside of the cold glass stays off: dry air. The crumb and its tweezers
     ic=K.mat('crumb',(.95,.98,1.),rough=.15,trans=.6,ior=1.31); c=K.box('crumb',(.13,.11,.12),(0,0,0),ic,.03,rot=(.3,.5,.2))
     for f in TT:
