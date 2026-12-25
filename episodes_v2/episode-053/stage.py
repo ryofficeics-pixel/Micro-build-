@@ -12,7 +12,7 @@ def set_(G):
         lo=Z.min()
         if lo<.012: Z=np.maximum(Z,.012)
         fr.append(np.concatenate([np.stack([X,np.full(n,PS[1]+q),Z],1) for q in np.linspace(-1,1,7)]))
-    o=K.mesh('sheet',fr[0],[(j*n+i,j*n+i+1,(j+1)*n+i+1,(j+1)*n+i) for j in range(6) for i in range(n-1)],pb); K.anim(o,fr); md=o.modifiers.new('t','SOLIDIFY'); md.thickness=.006
+    o=K.mesh('sheet',fr[0],[(j*n+i,j*n+i+1,(j+1)*n+i+1,(j+1)*n+i) for j in range(6) for i in range(n-1)],pb); K.anim(o,fr)
     # folded dart, 8 cm: keel, two wings, and the folded-over layers that make the nose heavy
     V=[(1.1,0,0),(-.9,.012,0),(-.9,.60,.11),(-.9,-.012,0),(-.9,-.60,.11),(-.9,.006,-.34),(-.9,-.006,-.34),(.75,.010,-.13),(.75,-.010,-.13)]; F=[(0,1,2),(0,4,3),(0,7,5,1),(0,3,6,8)]
     a=K.mesh('dart',V,F,pa,False); V2=[(1.08,.004,.008),(-.35,.020,.010),(-.55,.33,.075),(1.08,-.004,.008),(-.35,-.020,.010),(-.55,-.33,.075)]; b=K.mesh('dartfold',V2,[(0,1,2),(3,5,4)],pa,False)
