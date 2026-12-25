@@ -1,5 +1,5 @@
 <!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="../../pipeline/v4/dlib.js"></script><script>
-const DUR=22.5,SH='#c98a5e',SQ='#2f8a4a';
+const DUR=23.1667,SH='#c98a5e',SQ='#2f8a4a';
 const eggP=(x,y,s)=>{X.beginPath();for(let i=0;i<=80;i++){let a=i/80*2*Math.PI,w=.075,px=Math.cos(a),r=Math.sin(a)*1/Math.sqrt(1-2*w*px*1.6+w*w);let ex=x+r*s*.77,ey=y-px*s;i?X.lineTo(ex,ey):X.moveTo(ex,ey)}X.closePath()};
 const egg=(x,y,s,w=20)=>{X.save();eggP(x,y,s);X.fillStyle='#ecd3b8';X.fill();X.lineWidth=w;X.strokeStyle=SH;X.stroke();X.restore()};
 const cup=(x,y,s)=>{X.save();X.fillStyle='#7d93a3';X.beginPath();X.moveTo(x-s*.74,y);X.quadraticCurveTo(x-s*.7,y+s*.72,x-s*.22,y+s*.78);X.lineTo(x-s*.2,y+s*.95);X.lineTo(x-s*.55,y+s*1.05);X.lineTo(x+s*.55,y+s*1.05);X.lineTo(x+s*.2,y+s*.95);X.lineTo(x+s*.22,y+s*.78);X.quadraticCurveTo(x+s*.7,y+s*.72,x+s*.74,y);X.closePath();X.fill();X.restore()};

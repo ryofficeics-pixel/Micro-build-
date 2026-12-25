@@ -1,5 +1,5 @@
 <!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="../../pipeline/v4/dlib.js"></script><script>
-const DUR=22.4,WOOD='#d9a866',DK='#a8743a',DESK='#8a5a36',COL=['#c8402f','#2f6fb0','#e09a20','#2f8a4a','#b0406a','#2a8f96'];
+const DUR=22.5333,WOOD='#d9a866',DK='#a8743a',DESK='#8a5a36',COL=['#c8402f','#2f6fb0','#e09a20','#2f8a4a','#b0406a','#2a8f96'];
 const T1=7.3,T2=11.2,T3=15.6;
 const rect=(x,y,w,h,col,r=14)=>{X.fillStyle=col;X.beginPath();X.roundRect(x,y,w,h,r);X.fill()};
 const wood=(x,y,w,h)=>{rect(x,y,w,h,WOOD);X.save();X.beginPath();X.roundRect(x,y,w,h,14);X.clip();for(let i=1;i<6;i++){let q=y+h*i/6;X.strokeStyle='rgba(150,95,40,.35)';X.lineWidth=4;X.beginPath();X.moveTo(x,q);X.bezierCurveTo(x+w*.3,q-14,x+w*.6,q+16,x+w,q-4);X.stroke()}X.restore();X.strokeStyle=DK;X.lineWidth=6;X.beginPath();X.roundRect(x,y,w,h,14);X.stroke()};

@@ -1,55 +1,92 @@
 {
- "dur": 31.8,
+ "dur": 39.533,
  "out": "MICRO_BUILD_EP007.mp4",
  "shots": [
   [
    "r",
-   "fr",
+   "fn",
    "A",
    1,
-   72
+   72,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
   ],
   [
    "r",
-   "fr",
+   "fn",
    "B",
    1,
    60
   ],
   [
    "r",
-   "fr",
+   "fn",
    "Z",
    1,
-   54
+   54,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
   ],
   [
    "r",
-   "fr",
+   "fn",
    "X",
    1,
-   72
+   72,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
   ],
   [
    "r",
-   "fr",
+   "fn",
    "C",
    55,
-   72
+   72,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   20,
+   96
   ],
   [
    "diagram",
    "diag",
    "D",
    1,
-   540
+   676
   ],
   [
    "r",
-   "fr",
+   "fn",
    "Y",
    1,
-   84
+   84,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
   ]
  ],
  "chords": [
@@ -138,7 +175,21 @@
    ]
   ],
   [
-   11.1,
+   11.2,
+   "Now one small push keeps it moving.",
+   [
+    [
+     "NOW ONE SMALL PUSH",
+     0
+    ],
+    [
+     "KEEPS IT MOVING.",
+     1
+    ]
+   ]
+  ],
+  [
+   14.3,
    "Here's why. Even smooth wood is rough up close. Sliding drags all those bumps across each other. That's friction.",
    [
     [
@@ -172,7 +223,7 @@
    ]
   ],
   [
-   18.4,
+   21.6,
    "A roller doesn't drag. It just sets down, then lifts away.",
    [
     [
@@ -190,7 +241,7 @@
    ]
   ],
   [
-   22.3,
+   25.5,
    "Sliding takes a push of ten Bobs' weight. Rolling takes less than one.",
    [
     [
@@ -216,7 +267,7 @@
    ]
   ],
   [
-   26.65,
+   29.85,
    "The pencil left behind goes back to the front, and on you roll.",
    [
     [
@@ -234,7 +285,25 @@
    ]
   ],
   [
-   30.4,
+   33.35,
+   "Try it. Put two round pencils under a heavy book.",
+   [
+    [
+     "TRY IT.",
+     1
+    ],
+    [
+     "PUT TWO ROUND PENCILS",
+     0
+    ],
+    [
+     "UNDER A HEAVY BOOK.",
+     0
+    ]
+   ]
+  ],
+  [
+   38.133,
    "What would you roll?",
    [
     [
@@ -261,12 +330,22 @@
    0.15
   ],
   [
-   29.233,
+   12.967,
+   0.4,
+   0.15
+  ],
+  [
+   13.167,
+   0.4,
+   0.15
+  ],
+  [
+   36.96633333333334,
    0.42,
    -0.15
   ],
   [
-   31.6,
+   39.33333333333334,
    0.42,
    0.15
   ]
@@ -299,19 +378,19 @@
   ],
   [
    "whoosh",
-   29.0,
+   14.2,
    {}
   ],
   [
    "pop",
-   16.95,
+   20.15,
    {
     "f": 300
    }
   ],
   [
    "whoosh",
-   18.2,
+   21.4,
    {
     "d": 0.6,
     "g": 0.8
@@ -319,7 +398,7 @@
   ],
   [
    "whoosh",
-   22.1,
+   25.3,
    {
     "d": 0.6,
     "g": 0.8
@@ -327,17 +406,17 @@
   ],
   [
    "pop",
-   23.6,
+   26.8,
    {}
   ],
   [
    "pop",
-   24.95,
+   28.15,
    {}
   ],
   [
    "whoosh",
-   26.5,
+   29.7,
    {
     "d": 0.6,
     "g": 0.8
@@ -345,10 +424,28 @@
   ],
   [
    "thud",
-   28.4,
+   31.599999999999998,
    {
     "g": 0.6
    }
+  ],
+  [
+   "whoosh",
+   33.25,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "pop",
+   34.85,
+   {}
+  ],
+  [
+   "whoosh",
+   36.733333333333334,
+   {}
   ]
  ]
 }

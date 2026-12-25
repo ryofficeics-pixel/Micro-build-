@@ -1,45 +1,52 @@
 {
- "dur": 31.0,
+ "dur": 39.433,
  "out": "MICRO_BUILD_EP006.mp4",
  "shots": [
   [
    "r",
-   "fr",
+   "fn",
    "A",
    91,
    72
   ],
   [
    "r",
-   "fr",
+   "fn",
    "B",
    1,
    60
   ],
   [
    "r",
-   "fr",
+   "fn",
    "X",
    1,
    84
   ],
   [
    "r",
-   "fr",
+   "fn",
    "C",
    55,
    108
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   90
   ],
   [
    "diagram",
    "diag",
    "D",
    1,
-   498
+   661
   ],
   [
    "r",
-   "fr",
+   "fn",
    "Y",
    1,
    108
@@ -145,7 +152,25 @@
    ]
   ],
   [
-   10.95,
+   11.0,
+   "Two builders on board, and it still floats.",
+   [
+    [
+     "TWO BUILDERS",
+     0
+    ],
+    [
+     "ON BOARD,",
+     0
+    ],
+    [
+     "AND IT STILL FLOATS.",
+     1
+    ]
+   ]
+  ],
+  [
+   13.95,
    "Here's why. When water freezes, its molecules lock into rings, with empty space inside.",
    [
     [
@@ -171,7 +196,7 @@
    ]
   ],
   [
-   16.2,
+   19.2,
    "So the same water takes up more room.",
    [
     [
@@ -185,7 +210,7 @@
    ]
   ],
   [
-   18.3,
+   21.3,
    "Same weight, bigger size. So it floats, with nine tenths under.",
    [
     [
@@ -207,7 +232,7 @@
    ]
   ],
   [
-   22.7,
+   25.7,
    "That's why lakes freeze from the top, and fish stay safe below.",
    [
     [
@@ -225,7 +250,29 @@
    ]
   ],
   [
-   26.1,
+   29.35,
+   "Try it. Mark the water, then let the ice melt. The level won't move.",
+   [
+    [
+     "TRY IT.",
+     1
+    ],
+    [
+     "MARK THE WATER,",
+     0
+    ],
+    [
+     "THEN LET THE ICE MELT.",
+     0
+    ],
+    [
+     "THE LEVEL WON'T MOVE.",
+     1
+    ]
+   ]
+  ],
+  [
+   34.533,
    "If ice sank, lakes would fill with ice from the bottom up. Where would the fish go?",
    [
     [
@@ -290,16 +337,6 @@
    {}
   ],
   [
-   "whoosh",
-   10.8,
-   {}
-  ],
-  [
-   "whoosh",
-   27.4,
-   {}
-  ],
-  [
    "splash",
    8.85,
    {
@@ -307,13 +344,23 @@
    }
   ],
   [
-   "pop",
-   14.6,
+   "whoosh",
+   10.8,
    {}
   ],
   [
    "whoosh",
-   16.05,
+   13.8,
+   {}
+  ],
+  [
+   "pop",
+   17.6,
+   {}
+  ],
+  [
+   "whoosh",
+   19.05,
    {
     "d": 0.6,
     "g": 0.8
@@ -321,12 +368,12 @@
   ],
   [
    "pop",
-   17.1,
+   20.1,
    {}
   ],
   [
    "whoosh",
-   18.2,
+   21.2,
    {
     "d": 0.6,
     "g": 0.8
@@ -334,14 +381,14 @@
   ],
   [
    "pop",
-   21.0,
+   24.0,
    {
     "f": 300
    }
   ],
   [
    "whoosh",
-   22.55,
+   25.55,
    {
     "d": 0.6,
     "g": 0.8
@@ -349,7 +396,25 @@
   ],
   [
    "pop",
-   24.5,
+   27.5,
+   {}
+  ],
+  [
+   "whoosh",
+   29.25,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "pop",
+   30.85,
+   {}
+  ],
+  [
+   "whoosh",
+   35.83333333333333,
    {}
   ]
  ]

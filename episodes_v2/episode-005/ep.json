@@ -1,45 +1,52 @@
 {
- "dur": 33.2,
+ "dur": 40.667,
  "out": "MICRO_BUILD_EP005.mp4",
  "shots": [
   [
    "r",
-   "fr",
+   "fn",
    "A",
    91,
    72
   ],
   [
    "r",
-   "fr",
+   "fn",
    "B",
    1,
    60
   ],
   [
    "r",
-   "fr",
+   "fn",
    "X",
    1,
    72
   ],
   [
    "r",
-   "fr",
+   "fn",
    "C",
    55,
    108
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   90
   ],
   [
    "diagram",
    "diag",
    "D",
    1,
-   576
+   710
   ],
   [
    "r",
-   "fr",
+   "fn",
    "Y",
    1,
    108
@@ -142,6 +149,20 @@
   ],
   [
    10.6,
+   "Nobody is sucking. So what's lifting it?",
+   [
+    [
+     "NOBODY IS SUCKING.",
+     0
+    ],
+    [
+     "SO WHAT'S LIFTING IT?",
+     1
+    ]
+   ]
+  ],
+  [
+   13.6,
    "Here's why. The bulb opens again, so the air inside spreads out, and pushes less.",
    [
     [
@@ -171,7 +192,7 @@
    ]
   ],
   [
-   15.9,
+   18.9,
    "But outside, the air still pushes down on the juice.",
    [
     [
@@ -193,7 +214,7 @@
    ]
   ],
   [
-   19.15,
+   22.15,
    "One kilogram, on every square centimetre. So up it goes.",
    [
     [
@@ -215,7 +236,7 @@
    ]
   ],
   [
-   23.2,
+   26.2,
    "Even perfect suction lifts water only ten metres. Then the air can't push any more.",
    [
     [
@@ -241,7 +262,29 @@
    ]
   ],
   [
-   28.6,
+   31.75,
+   "Try it. Cap a full straw with your finger. The juice stays in.",
+   [
+    [
+     "TRY IT.",
+     1
+    ],
+    [
+     "CAP A FULL STRAW",
+     0
+    ],
+    [
+     "WITH YOUR FINGER.",
+     0
+    ],
+    [
+     "THE JUICE STAYS IN.",
+     1
+    ]
+   ]
+  ],
+  [
+   36.067,
    "So you never pull a drink. The air pushes it. What else does air hold up?",
    [
     [
@@ -301,6 +344,13 @@
    {}
   ],
   [
+   "rustle",
+   4.6,
+   {
+    "g": 0.4
+   }
+  ],
+  [
    "whoosh",
    6.8,
    {}
@@ -312,24 +362,17 @@
   ],
   [
    "whoosh",
-   29.6,
+   13.4,
    {}
   ],
   [
-   "rustle",
-   4.6,
-   {
-    "g": 0.4
-   }
-  ],
-  [
    "pop",
-   11.9,
+   14.9,
    {}
   ],
   [
    "whoosh",
-   15.7,
+   18.7,
    {
     "d": 0.6,
     "g": 0.8
@@ -337,32 +380,32 @@
   ],
   [
    "pop",
-   16.6,
+   19.6,
    {}
   ],
   [
    "whoosh",
-   19.0,
-   {
-    "d": 0.6,
-    "g": 0.8
-   }
-  ],
-  [
-   "pop",
-   19.7,
-   {}
-  ],
-  [
-   "pop",
    22.0,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "pop",
+   22.7,
+   {}
+  ],
+  [
+   "pop",
+   25.0,
    {
     "f": 300
    }
   ],
   [
    "whoosh",
-   23.05,
+   26.05,
    {
     "d": 0.6,
     "g": 0.8
@@ -370,7 +413,25 @@
   ],
   [
    "pop",
-   25.6,
+   28.6,
+   {}
+  ],
+  [
+   "whoosh",
+   31.65,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "pop",
+   33.25,
+   {}
+  ],
+  [
+   "whoosh",
+   37.06666666666667,
    {}
   ]
  ]

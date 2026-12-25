@@ -1,45 +1,52 @@
 {
- "dur": 32.4,
+ "dur": 40.167,
  "out": "MICRO_BUILD_EP004.mp4",
  "shots": [
   [
    "r",
-   "fr",
+   "fn",
    "A",
    1,
    72
   ],
   [
    "r",
-   "fr",
+   "fn",
    "B",
    1,
    60
   ],
   [
    "r",
-   "fr",
+   "fn",
    "X",
    1,
    72
   ],
   [
    "r",
-   "fr",
+   "fn",
    "C",
    1,
    108
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   80,
+   90
   ],
   [
    "diagram",
    "diag",
    "D",
    1,
-   552
+   695
   ],
   [
    "r",
-   "fr",
+   "fn",
    "Y",
    91,
    108
@@ -138,6 +145,20 @@
   ],
   [
    10.6,
+   "Look at the shell. Not even a crack.",
+   [
+    [
+     "LOOK AT THE SHELL.",
+     0
+    ],
+    [
+     "NOT EVEN A CRACK.",
+     1
+    ]
+   ]
+  ],
+  [
+   13.6,
    "Here's why. Push on a flat piece of shell, and it bends, then snaps.",
    [
     [
@@ -163,7 +184,7 @@
    ]
   ],
   [
-   15.2,
+   18.2,
    "But a dome passes the push down and around, along its curve.",
    [
     [
@@ -185,7 +206,7 @@
    ]
   ],
   [
-   19.15,
+   22.15,
    "So the shell is squeezed, not bent. And squeezed shell is strong.",
    [
     [
@@ -207,7 +228,7 @@
    ]
   ],
   [
-   23.8,
+   26.8,
    "This egg could hold more than five hundred Bobs.",
    [
     [
@@ -225,7 +246,7 @@
    ]
   ],
   [
-   26.5,
+   29.5,
    "Old stone domes stand up in just the same way.",
    [
     [
@@ -243,7 +264,29 @@
    ]
   ],
   [
-   29.35,
+   32.4,
+   "Try it. Squeeze an egg end to end, over the sink.",
+   [
+    [
+     "TRY IT.",
+     1
+    ],
+    [
+     "SQUEEZE AN EGG",
+     0
+    ],
+    [
+     "END TO END,",
+     0
+    ],
+    [
+     "OVER THE SINK.",
+     0
+    ]
+   ]
+  ],
+  [
+   37.117,
    "Round is strong. What else is shaped like this?",
    [
     [
@@ -290,14 +333,11 @@
    {}
   ],
   [
-   "whoosh",
-   10.4,
-   {}
-  ],
-  [
-   "whoosh",
-   28.8,
-   {}
+   "rustle",
+   8.3,
+   {
+    "g": 0.5
+   }
   ],
   [
    "thud",
@@ -307,34 +347,37 @@
    }
   ],
   [
-   "rustle",
-   8.3,
-   {
-    "g": 0.5
-   }
+   "whoosh",
+   10.4,
+   {}
+  ],
+  [
+   "whoosh",
+   13.4,
+   {}
   ],
   [
    "pop",
-   11.4,
+   14.4,
    {}
   ],
   [
    "thud",
-   14.35,
+   17.35,
    {
     "g": 0.6
    }
   ],
   [
    "pop",
-   14.4,
+   17.4,
    {
     "f": 190
    }
   ],
   [
    "whoosh",
-   15.1,
+   18.1,
    {
     "d": 0.6,
     "g": 0.8
@@ -342,12 +385,12 @@
   ],
   [
    "pop",
-   15.8,
+   18.8,
    {}
   ],
   [
    "whoosh",
-   19.05,
+   22.05,
    {
     "d": 0.6,
     "g": 0.8
@@ -355,12 +398,12 @@
   ],
   [
    "pop",
-   19.7,
+   22.7,
    {}
   ],
   [
    "whoosh",
-   23.65,
+   26.65,
    {
     "d": 0.6,
     "g": 0.8
@@ -368,19 +411,19 @@
   ],
   [
    "pop",
-   24.2,
+   27.2,
    {}
   ],
   [
    "pop",
-   25.2,
+   28.2,
    {
     "f": 300
    }
   ],
   [
    "whoosh",
-   26.4,
+   29.4,
    {
     "d": 0.6,
     "g": 0.8
@@ -388,7 +431,25 @@
   ],
   [
    "pop",
-   27.9,
+   30.9,
+   {}
+  ],
+  [
+   "whoosh",
+   32.3,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "pop",
+   33.9,
+   {}
+  ],
+  [
+   "whoosh",
+   36.56666666666667,
    {}
   ]
  ]
