@@ -1,0 +1,14 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const BL='#2f6fd0',CN='#4f7fc4';
+const can=(x,y,s,u,fn)=>{X.save();X.translate(x,y);X.scale(s,s);let L=[],R_=[];for(let i=0;i<=24;i++){let v=i/24,e=Math.sin(Math.PI*v);L.push([-130+u*(78*e+22*Math.sin(v*11)*e),-210+420*v+u*24*(1-v)]);R_.push([130-u*(70*e-20*Math.sin(v*9+1)*e),-210+420*v+u*44*(1-v)])}let P=[[-100,-240+u*24],...L,[-100,240],[100,240],...R_.reverse(),[100,-240+u*44]];poly(P,fn||CN,INK,11);X.restore()};
+const mol=(n,w,h,r,sp,c)=>{for(let i=0;i<n;i++)disc(540+((i*127)%(2*w))-w+sp*Math.sin(r*(4+i%3)+i*2),850+((i*211)%(2*h))-h+sp*Math.cos(r*(3+i%4)+i),12,c,INK,4)};
+const ring=(q,len,al_)=>{for(let i=0;i<10;i++){let a=i*Math.PI/5+.31,c=Math.cos(a),s=Math.sin(a),x=540+c*(180+q),y=850+s*(290+q);arrow(x+c*len,y+s*len,x,y,RED,20,al_)}};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('AIR IS NOT NOTHING',S(0,.3,R));can(540,850,1,0);al(k(.1,.35),()=>{for(let i=0;i<70;i++){let x=80+((i*173)%920),y=470+((i*317)%790);if(Math.abs(x-540)<165&&Math.abs(y-850)<275)continue;disc(x+12*Math.sin(r*3+i),y+12*Math.cos(r*2.6+i*2),11,'#8fc3ea',INK,3)}})},
+ (r,d,k)=>{head('AIR PRESSES HARD',S(0,.4,r));rect(330,1130,420,26,'#fff',13,INK,10);line([[430,1156],[460,1180],[620,1180],[650,1156]],INK,10);let y=1130-260*(1-k(.1,.35))*1;X.save();X.translate(0,y-1130);poly([[250,960],[250,850],[830,850],[830,960]],'#2b2b30',INK,9);poly([[250,850],[330,640],[560,600],[830,850]],'#3a3a42',INK,9);for(let i=0;i<13;i++)rect(268+i*42,905,38,40,'#fff',0,INK,3);line([[290,960],[290,1125]],INK,20);line([[790,960],[790,1125]],INK,20);line([[540,960],[540,1125]],INK,20);X.restore();txt('590 kg',540,1260,64,RED,'center',k(.5,.65))},
+ (r,d,k)=>{head('STEAM PUSHES BACK',S(0,.4,r));can(540,850,1,0,'#dfe8f5');mol(26,90,170,r,16,'#f0915a');ring(10+6*Math.sin(r*5),90,k(.05,.2));al(k(.35,.55),()=>{for(let i=0;i<8;i++){let a=i*Math.PI/4,c=Math.cos(a),s=Math.sin(a);arrow(540+c*30,850+s*70,540+c*108,850+s*195,GRN,16)}})},
+ (r,d,k)=>{head('STEAM TURNS TO DROPS',S(0,.4,r));rect(200,980,680,250,'#a9d3ee',20,INK,9);can(540,850,1,0,'rgba(223,232,245,.9)');let u=k(.2,.6);al(1-u,()=>mol(26,90,170,r,16,'#f0915a'));al(u,()=>{for(let i=0;i<5;i++)disc(460+i*40,1050-(i%2)*14,15,BL,INK,4)});txt('nearly empty',540,560,56,INK,'center',k(.6,.75))},
+ (r,d,k)=>{head('THE AIR WINS',S(0,.4,r));let u=1-Math.pow(1-k(.18,.34),2);can(540,850,1,u);ring(10-60*u,90,1)},
+ (r,d,k)=>{head('WITH A TEACHER',S(0,.4,r));can(540,900,.8,0);for(let i=0;i<3;i++){let P=[];for(let j=0;j<=16;j++)P.push([470+i*70+16*Math.sin(j*.6+r*3+i),690-j*13]);al(k(.05,.2),()=>line(P,'rgba(120,130,140,.6)',12))}al(k(.2,.35),()=>{poly([[840,560],[960,770],[720,770]],'#ffd34d',INK,12);line([[840,630],[840,700]],INK,18);disc(840,735,10,INK)});txt('hot!',840,850,64,RED,'center',k(.3,.4))}
+])}
+</script>
