@@ -98,7 +98,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 90 | Hydraulic syringes | Can this little weight lift that big one? | Pressure is shared, area multiplies | scripted; scenes not tested |
 | 91 | Crane counterweight | Why doesn't a crane just fall over? | Balanced turning effects | scripted; scenes not tested |
 | 92 | Leaning tower | How far can books hang over an edge? | Centre of mass over the edge | scripted; scenes not tested |
-| 93 | Tightrope pole | Why carry a long pole? | Moment of inertia slows the tip | planned |
+| 93 | Tightrope pole | Why do tightrope walkers carry a long pole? | Moment of inertia slows the tip | scripted; scenes not tested |
 | 94 | Falling cat ruler | Which falls first, tall or short? | Taller things tip more slowly | planned |
 | 95 | Can race | Full or empty: which can rolls faster? | Rolling and moment of inertia | planned |
 | 96 | Loop the loop | How high must it start? | Centripetal force and energy | planned |

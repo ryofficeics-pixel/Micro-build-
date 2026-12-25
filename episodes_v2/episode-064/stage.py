@@ -25,15 +25,32 @@ def set_(G):
         from mathutils.geometry import convex_hull_2d
         import bmesh; bm=bmesh.new(); vs=[bm.verts.new(p) for p in q]; bmesh.ops.convex_hull(bm,input=vs); bm.verts.index_update(); F+=[tuple(n+v.index for v in fc.verts) for fc in bm.faces]; bm.free()
     K.mesh('crushedice',V,F,ic,False)
-    # frost: feathers of ice that stand on the wall, each as long as the solved layer times its own luck
-    fm=K.mat('frost',(.95,.97,1.),rough=.5,sss=.5,sssr=(.10,.10,.10),coat=.3); m=15000; u=rn.uniform(0,1,m); z=.09+u*(H-.2); a=rn.uniform(0,2*math.pi,m); lk=np.clip(rn.lognormal(-.10,.45,m),.25,2.6); t1=rn.normal(size=(m,2))*.42; w=rn.uniform(.007,.015,m); er=np.stack([np.cos(a),np.sin(a),0*a],1); et=np.stack([-np.sin(a),np.cos(a),0*a],1); ez=np.array([0,0,1.]); d=er+et*t1[:,:1]+ez*t1[:,1:]; d/=np.linalg.norm(d,axis=1)[:,None]; sd=np.cross(d,rn.normal(size=(m,3))); sd/=np.linalg.norm(sd,axis=1)[:,None]; b0=er*(R-.012)+ez*z[:,None]; fr=[]
-    for f in TT:
-        T,L,W=s(f); l=np.interp(z,hz,L)/.04*lk*np.clip((np.interp(z,hz,L)/2.5e-5-rn.uniform(0,.0))*1.,0,1); k=np.minimum(1,l/.02)[:,None]; w_=(w*np.minimum(1,.35+l/.05))[:,None]*k; e=(l[:,None]*1.35+.012*k); fr.append(np.stack([b0-sd*w_*.6,b0+sd*w_*.6,b0+d*e*.55+sd*w_*1.25,b0+d*e,b0+d*e*.55-sd*w_*1.25],1).reshape(-1,3)-np.where(k<.02,.06,0).repeat(5,0)*np.repeat(er,5,0))
-    o=K.mesh('frost',fr[0],[(5*i,5*i+1,5*i+2,5*i+3,5*i+4) for i in range(m)],fm,False); K.anim(o,fr); o.visible_shadow=False
-    # the skin of ice under the feathers: a white coat that thickens
-    na=144; an=np.linspace(0,2*np.pi,na,endpoint=False); zz=np.linspace(.09,H-.14,90); nz=rn.normal(size=(90,na)); nz=(nz+np.roll(nz,1,1)+np.roll(nz,-1,1)+np.roll(nz,1,0)+np.roll(nz,-1,0))/2.2; fr=[]
-    for f in TT: T,L,W=s(f); l=np.interp(zz,hz,L)[:,None]/.04; r=R-.030+np.minimum(1,l/.012)*.024+l*.34*(1+.35*nz)+.010*nz*np.minimum(1,l/.02); fr.append(np.stack([r*np.cos(an),r*np.sin(an),np.repeat(zz[:,None],na,1)],2).reshape(-1,3))
-    o=K.mesh('rime',fr[0],[(i*na+j,i*na+(j+1)%na,(i+1)*na+(j+1)%na,(i+1)*na+j) for i in range(89) for j in range(na)],fm); K.anim(o,fr); o.visible_shadow=False
+    # frost: fern-shaped crystals on the wall. The mesh stands still; every point knows the frame in which the solved layer has grown up to it, and stays invisible until then
+    LL=np.array([s(f)[1] for f in range(1,N+1)]); Le=np.maximum(LL[-1],1e-12); wall=lambda z:R+np.where((z>.5)&(z<2.6),.012*np.cos((z-.5)/.115*math.pi),0.)
+    def born(z,q):      # frame in which the layer at height z reaches the share q of its last thickness
+        c=np.clip(np.interp(z,hz,np.arange(NZ)).round().astype(int),0,NZ-1); g=np.maximum.accumulate(LL[:,c]/Le[c],0); return np.where(Le[c]<2e-5,999.,(g<np.clip(q,.004,1.)).sum(0)+1.)
+    def show(m_,grain):      # material that appears when the frame number passes the attribute "born" (plus a fine random delay)
+        nt_=m_.node_tree; nn=nt_.nodes; ou=next(x for x in nn if x.type=='OUTPUT_MATERIAL'); src=ou.inputs[0].links[0].from_socket; at_=nn.new('ShaderNodeAttribute'); at_.attribute_name='born'; v=nn.new('ShaderNodeValue'); tr=nn.new('ShaderNodeBsdfTransparent'); mx=nn.new('ShaderNodeMixShader'); add=nn.new('ShaderNodeMath'); add.operation='ADD'; cmp_=nn.new('ShaderNodeMath'); cmp_.operation='GREATER_THAN'
+        if grain: tc=nn.new('ShaderNodeTexCoord'); no=nn.new('ShaderNodeTexNoise'); no.inputs['Scale'].default_value=34.; no.inputs['Detail'].default_value=6.; no.inputs['Roughness'].default_value=.72; mr=nn.new('ShaderNodeMapRange'); mr.inputs[1].default_value=.36; mr.inputs[2].default_value=.60; mr.inputs[3].default_value=0.; mr.inputs[4].default_value=grain; mr.clamp=False; nt_.links.new(tc.outputs['Object'],no.inputs['Vector']); nt_.links.new(no.outputs[0],mr.inputs[0]); nt_.links.new(mr.outputs[0],add.inputs[1])
+        else: add.inputs[1].default_value=0.
+        nt_.links.new(at_.outputs['Fac'],add.inputs[0]); nt_.links.new(v.outputs[0],cmp_.inputs[0]); nt_.links.new(add.outputs[0],cmp_.inputs[1]); nt_.links.new(cmp_.outputs[0],mx.inputs[0]); nt_.links.new(tr.outputs[0],mx.inputs[1]); nt_.links.new(src,mx.inputs[2]); nt_.links.new(mx.outputs[0],ou.inputs[0])
+        for f in(K.F0,N+5): v.outputs[0].default_value=f; v.outputs[0].keyframe_insert('default_value',frame=f)
+        for fc in nt_.animation_data.action.layers[0].strips[0].channelbags[0].fcurves:
+            for kp in fc.keyframe_points: kp.interpolation='LINEAR'
+    def attr(o,b): a_=o.data.attributes.new('born','FLOAT','POINT'); a_.data.foreach_set('value',np.asarray(b,np.float32))
+    fm=K.mat('frost',(.93,.96,1.),rough=.42,sss=.35,sssr=(.03,.035,.04),coat=.25); show(fm,0.)
+    m=26000; z=.10+rn.uniform(0,1,m)*(H-.22); a=rn.uniform(-math.pi*1.12,math.pi*.12,m); lk=np.clip(rn.lognormal(-.15,.42,m),.3,2.2); ln=np.interp(z,hz,LL[-1])/.04*2.6*lk; ok=ln>.012; z,a,lk,ln=z[ok],a[ok],lk[ok],np.minimum(ln[ok],.15); m=len(z)
+    er=np.stack([np.cos(a),np.sin(a),0*a],1); et=np.stack([-np.sin(a),np.cos(a),0*a],1); ez=np.array([0,0,1.]); dr=rn.uniform(0,6.283,m); lean=np.radians(rn.uniform(18,62,m))[:,None]; flat=et*np.cos(dr)[:,None]+ez*np.sin(dr)[:,None]; d=flat*np.cos(lean)+er*np.sin(lean); sd=np.cross(d,er); sd/=np.linalg.norm(sd,axis=1)[:,None]; b0=er*(wall(z)-.003)[:,None]+ez*z[:,None]
+    V=[];B=[]; nb=6; sh=[(0,0,.0),(0,1,0)]      # stem: a thin kite; then six pairs of side needles, longest in the middle
+    def tri(p0,p1,w0,q0,q1):      # needle from p0 to p1 (each: share along the stem, share sideways), as a thin quad
+        P0=b0+d*(ln*p0[0])[:,None]+sd*(ln*p0[1])[:,None]; P1=b0+d*(ln*p1[0])[:,None]+sd*(ln*p1[1])[:,None]; e=P1-P0; e/=np.linalg.norm(e,axis=1)[:,None]+1e-9; nn_=np.cross(d,sd); u=np.cross(e,nn_)*(ln*w0)[:,None]; V.append(np.stack([P0-u,P0+u,P1+u*.25,P1-u*.25],1)); B.append(np.stack([born(z,q0*np.ones(m))]*2+[born(z,q1*np.ones(m))]*2,1))
+    tri((0,0),(1,0),.030,.0,1.)
+    for i in range(nb):
+        q=.12+.75*i/(nb-1); L_=.40*math.sin(math.pi*(.18+.72*(1-q)))*(1-q*.45)
+        for sg in(-1,1): tri((q,0),(q+L_*.62,sg*L_*.78),.026,q,min(1,q+.22))
+    V=np.stack(V,1).reshape(-1,3); B=np.stack(B,1).reshape(-1); o=K.mesh('frost',V,[(4*i,4*i+1,4*i+2,4*i+3) for i in range(len(V)//4)],fm,False); attr(o,B); o.visible_shadow=False
+    # the first thin coat: fine white grains that follow the ribs and close up
+    f2=K.mat('rimem',(.90,.93,.97),rough=.7,sss=.2,sssr=(.03,.03,.03),bump=(70.,.5)); show(f2,70.); na=200; an=np.linspace(0,2*np.pi,na,endpoint=False); zz=np.linspace(.09,H-.14,260); rr=wall(zz)+.0035; o=K.mesh('rime',np.stack([rr[:,None]*np.cos(an),rr[:,None]*np.sin(an),np.repeat(zz[:,None],na,1)],2).reshape(-1,3),[(i*na+j,i*na+(j+1)%na,(i+1)*na+(j+1)%na,(i+1)*na+j) for i in range(259) for j in range(na)],f2); attr(o,np.repeat(born(zz,.05*np.ones(260)),na)); o.visible_shadow=False
     # dew above
     q=K.lathe('b',[(0,-1)]+[(math.cos(t),math.sin(t)) for t in np.linspace(-1.3,1.3,7)]+[(0,1)],None,(0,0,-9),12); U=np.array([v.co[:] for v in q.data.vertices]); F0=[tuple(p.vertices) for p in q.data.polygons]; bpy.data.objects.remove(q); n=1500; zd=rn.uniform(1.6,H-.12,n); ad=rn.uniform(0,6.283,n); rd=np.clip(rn.lognormal(-3.75,.38,n),.010,.055); fr=[]
     for f in TT:
