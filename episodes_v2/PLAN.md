@@ -9,7 +9,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 1 | Fold a sheet of paper | Could one sheet of paper hold you? | Bending stiffness grows with height squared | done, approved by operator (38.7 s, 19.8 MB) |
 | 2 | Water drop | Could you walk on water? | Surface tension vs weight | done (39.2 s, 19.6 MB) |
 | 3 | Craft-stick seesaw | Can you lift something ten times your weight? | Lever arms | done (38.2 s, 19.9 MB) |
-| 4 | Eggshell | Could you stand on an egg? | Arches and shells turn load into squeeze | rework: straight neck, 37 s+ |
+| 4 | Eggshell | Could you stand on an egg? | Arches and shells turn load into squeeze | done (40.2 s, 20.1 MB) |
 | 5 | Drinking straw | What really pushes juice up a straw? | Air pressure | neck fixed, 37 s+ edit in progress |
 | 6 | Ice cube | Why does ice float? | Density: about nine tenths sits under water | neck fixed, 37 s+ edit in progress |
 | 7 | Pencil rollers | How do you move a giant block? | Rolling resistance vs sliding friction | neck fixed, 37 s+ edit in progress |
@@ -36,11 +36,11 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 28 | Ketchup | Why is ketchup stuck, then everywhere? | Shear thinning | scenes and edit written |
 | 29 | Mirror periscope | Can you see around a corner? | Reflection angles | scenes and edit written |
 | 30 | Toothpick tower | Which shape never folds? | Triangles are rigid | scenes and edit written |
-| 31 | Marble and bowl | Why does the marble always come back? | Stable equilibrium: lowest point wins | planned |
-| 32 | Pendulum pair | Which swings faster, heavy or light? | Pendulum period depends on length only | planned |
-| 33 | Newton's cradle | How does the last ball know? | Momentum and energy pass along | planned |
-| 34 | Spinning egg | Raw or boiled? Spin it and see. | Liquid inside lags behind | planned |
-| 35 | Siphon tube | Can water climb out and never stop? | Siphon: height difference drives the flow | planned |
+| 31 | Marble and bowl | Why does the marble always come back? | Stable equilibrium: lowest point wins | scenes and edit written |
+| 32 | Pendulum pair | Which swings faster, heavy or light? | Pendulum period depends on length only | scenes and edit written |
+| 33 | Newton's cradle | How does the last ball know? | Momentum and energy pass along | scenes and edit written |
+| 34 | Spinning egg | Raw or boiled? Spin it and see. | Liquid inside lags behind | scenes and edit written |
+| 35 | Siphon tube | Can water climb out and never stop? | Siphon: height difference drives the flow | scenes and edit written |
 | 36 | Cartesian diver | Can a squeeze sink a diver? | Squeezed air, less buoyancy | planned |
 | 37 | Rainbow glass | How do seven colours hide in white light? | Dispersion | planned |
 | 38 | Bent pencil | Did water break this pencil? | Refraction | planned |
