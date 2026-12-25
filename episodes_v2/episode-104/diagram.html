@@ -1,0 +1,13 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const BL='#2f6fd0',RB='#d9503f',GY=1230;
+const b_=(x,y,c)=>disc(x,y,46,c,INK,12), gnd=()=>line([[110,GY],[970,GY]],INK,16);
+const lines=()=>{for(let i=0;i<8;i++)line([[130,560+i*90],[950,560+i*90]],'#c4bda9',5)};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('SAME PULL',S(0,.3,R));gnd();b_(330,700,BL);b_(750,700,RB);for(const x of[330,750])arrow(x,770,x,770+220*k(.15,.4),RED,34)},
+ (r,d,k)=>{head('ONLY SIDEWAYS',S(0,.4,r));gnd();b_(330,740,RB);arrow(400,740,400+320*k(.1,.35),740,BL,30);arrow(330,810,330,1000,RED,34);txt('push',560,690,58,BL);txt('gravity',500,960,58,RED)},
+ (r,d,k)=>{head('SAME HEIGHT',S(0,.4,r));lines();gnd();const u=k(.08,.8);for(let i=0;i<=5;i++){const v=i/5;if(v<=u){const y=560+620*v*v;dash([[200,y],[330+520*v,y]],INK,5);al(.45,()=>{b_(200,y,BL);b_(330+520*v,y,RB)})}}const y=560+620*u*u;b_(200,y,BL);b_(330+520*u,y,RB)},
+ (r,d,k)=>{head('A CURVE',S(0,.4,r));gnd();const u=Math.max(.02,k(.08,.75));let P=[];for(let i=0;i<=40;i++){const v=u*i/40;P.push([200+620*v,560+620*v*v])}line(P,RB,14);const x=200+620*u,y=560+620*u*u;b_(x,y,RB);if(u<1){arrow(x+56,y,x+190,y,BL,22);arrow(x,y+56,x,y+66+190*u,RED,22)}},
+ (r,d,k)=>{head('A LONGER CURVE',S(0,.4,r));gnd();const u=k(.08,.7);for(const[w,c]of[[180,'#d9a033'],[420,BL],[680,RB]]){let P=[];for(let i=0;i<=40;i++){const v=Math.max(.01,u)*i/40;P.push([180+w*v,560+620*v*v])}line(P,c,12);b_(180+w*u,560+620*u*u,c)}},
+ (r,d,k)=>{head('IN ORBIT',S(0,.4,r));disc(540,900,250,'#6db3e8',INK,13);X.save();X.beginPath();X.arc(540,900,244,0,7);X.clip();for(const[a,b,w,h]of[[430,810,110,80],[660,960,90,110],[470,1050,70,60]]){X.beginPath();X.ellipse(a,b,w,h,.3,0,7);X.fillStyle='#8dbb7a';X.fill()}X.restore();const q=k(.05,.97)*6.2;for(const[e,l]of[[.75,1],[.88,1]]){/* shots that fall back: ellipses with the far point at the start */const a=1/(1+e*0);let P=[];const r0=330,ec=1-e*e;for(let i=0;i<=80;i++){const t=q*i/80,rr=r0*(1-ec)/(1-ec*Math.cos(t));if(rr<252)break;P.push([540+rr*Math.sin(t),900-rr*Math.cos(t)])}if(P.length>1)line(P,'#8a8f95',9)}let P=[];for(let i=0;i<=90;i++){const t=q*i/90;P.push([540+330*Math.sin(t),900-330*Math.cos(t)])}line(P,RB,12);disc(540+330*Math.sin(q),900-330*Math.cos(q),34,RB,INK,11)}
+])}
+</script>
