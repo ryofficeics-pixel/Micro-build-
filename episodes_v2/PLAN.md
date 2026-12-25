@@ -78,7 +78,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 70 | Black and white plates | Which coin drops first, black or white? | Dark surfaces absorb more light | scripted; scenes not tested |
 | 71 | Thermos | Why won't this ice melt? | Vacuum stops conduction and convection | scripted; scenes not tested |
 | 72 | Balloon over a flame | Why doesn't this balloon pop? | Water carries the heat away | scripted; scenes not tested |
-| 73 | Bimetal strip | How can metal bend by itself? | Metals expand by different amounts | planned |
+| 73 | Bimetal strip | Can metal bend all by itself? | Metals expand by different amounts | scripted; scenes not tested |
 | 74 | Hot lid | Why does warm water open a stuck jar? | Thermal expansion | planned |
 | 75 | Compass needle | Can a needle find north? | Magnetised steel lines up with Earth | planned |
 | 76 | Magnet train | Can a magnet push without touching? | Like poles repel | planned |
