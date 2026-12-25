@@ -24,7 +24,9 @@ def set_(G):
     glassware(K,'glass',(0,0,0),RG,HG); liquid(K,'water',(0,0,0),RG,HG,lambda f:LW,K.mat('water',(.80,.94,.98),rough=0,trans=1,ior=1.333))
     # fog: a cloud of tiny drops that scatters light
     ra=RG-.085; o=K.lathe('fog',[(0,FLR+LW+.03),(ra-.05,FLR+LW+.03),(ra,FLR+LW+.09),(ra,HG-.10),(ra-.05,HG-.05),(0,HG-.05)],None,(0,0,0),64); m=bpy.data.materials.new('fog'); m.use_nodes=True; t=m.node_tree; t.nodes.clear(); vs=t.nodes.new('ShaderNodeVolumeScatter'); ou=t.nodes.new('ShaderNodeOutputMaterial'); t.links.new(vs.outputs[0],ou.inputs['Volume']); vs.inputs['Color'].default_value=(.97,.98,1,1); vs.inputs['Anisotropy'].default_value=.45; o.data.materials.clear(); o.data.materials.append(m); o.visible_shadow=False
-    for f in TT: vs.inputs['Density'].default_value=max(0,.95*g(f)); vs.inputs['Density'].keyframe_insert('default_value',frame=f)
+    N_=t.nodes.new; tc=N_('ShaderNodeTexCoord'); no=N_('ShaderNodeTexNoise'); no.noise_dimensions='4D'; no.inputs['Scale'].default_value=.95; no.inputs['Detail'].default_value=2.5; no.inputs['Distortion'].default_value=.6; rg=N_('ShaderNodeMapRange'); rg.inputs[1].default_value=.36; rg.inputs[2].default_value=.66; rg.inputs[3].default_value=.22; rg.inputs[4].default_value=1.; mu=N_('ShaderNodeMath'); mu.operation='MULTIPLY'; L_=t.links.new; L_(tc.outputs['Object'],no.inputs['Vector']); L_(no.outputs[0],rg.inputs[0]); L_(rg.outputs[0],mu.inputs[0]); L_(mu.outputs[0],vs.inputs['Density'])      # uneven, slowly rolling
+    for f in TT:
+        mu.inputs[1].default_value=max(0,.62*g(f)); mu.inputs[1].keyframe_insert('default_value',frame=f); no.inputs['W'].default_value=f*.006; no.inputs['W'].keyframe_insert('default_value',frame=f)
     # skin with a rolled edge and a band
     ru=K.mat('rubber',(.80,.09,.07),rough=.42,sss=.12,sssr=(.2,.05,.03)); r_=np.linspace(0,1,34); a=np.linspace(0,2*math.pi,72,endpoint=False); fr=[]
     for f in TT:
