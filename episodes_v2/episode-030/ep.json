@@ -1,0 +1,410 @@
+{
+ "dur": 44.7,
+ "out": "MICRO_BUILD_EP030.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   1,
+   86,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   1,
+   93,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   40,
+   111,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   1,
+   108,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   825
+  ],
+  [
+   "r",
+   "fn",
+   "Y",
+   1,
+   118,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Which of these will fold?",
+   [
+    [
+     "WHICH OF THESE",
+     1
+    ],
+    [
+     "WILL FOLD?",
+     0
+    ]
+   ]
+  ],
+  [
+   3.339,
+   "Bob built his from squares.",
+   [
+    [
+     "BOB BUILT HIS",
+     0
+    ],
+    [
+     "FROM SQUARES.",
+     1
+    ]
+   ]
+  ],
+  [
+   6.375,
+   "Down it goes. In less than half a second.",
+   [
+    [
+     "DOWN IT GOES.",
+     0
+    ],
+    [
+     "IN LESS THAN",
+     1
+    ],
+    [
+     "HALF A SECOND.",
+     0
+    ]
+   ]
+  ],
+  [
+   10.137,
+   "Luna added one stick to each side.",
+   [
+    [
+     "LUNA ADDED",
+     0
+    ],
+    [
+     "ONE STICK",
+     1
+    ],
+    [
+     "TO EACH SIDE.",
+     0
+    ]
+   ]
+  ],
+  [
+   13.417,
+   "Here's why. A square can lean without bending a single stick.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "A SQUARE CAN LEAN",
+     0
+    ],
+    [
+     "WITHOUT BENDING",
+     1
+    ],
+    [
+     "A SINGLE STICK.",
+     0
+    ]
+   ]
+  ],
+  [
+   17.394,
+   "Only its corners turn. So it folds flat.",
+   [
+    [
+     "ONLY ITS CORNERS TURN.",
+     0
+    ],
+    [
+     "SO IT FOLDS FLAT.",
+     1
+    ]
+   ]
+  ],
+  [
+   20.338,
+   "A triangle can't. To lean, one of its sides would have to stretch.",
+   [
+    [
+     "A TRIANGLE CAN'T.",
+     0
+    ],
+    [
+     "TO LEAN,",
+     0
+    ],
+    [
+     "ONE OF ITS SIDES",
+     0
+    ],
+    [
+     "WOULD HAVE TO STRETCH.",
+     1
+    ]
+   ]
+  ],
+  [
+   24.852,
+   "Count them. Four corners need five sticks. A square has only four.",
+   [
+    [
+     "COUNT THEM.",
+     0
+    ],
+    [
+     "4 CORNERS",
+     0
+    ],
+    [
+     "NEED 5 STICKS.",
+     0
+    ],
+    [
+     "A SQUARE",
+     1
+    ],
+    [
+     "HAS ONLY 4.",
+     0
+    ]
+   ]
+  ],
+  [
+   29.709,
+   "One diagonal makes two triangles. That's why cranes and bridges are full of them.",
+   [
+    [
+     "ONE DIAGONAL",
+     0
+    ],
+    [
+     "MAKES TWO TRIANGLES.",
+     0
+    ],
+    [
+     "THAT'S WHY CRANES",
+     0
+    ],
+    [
+     "AND BRIDGES",
+     0
+    ],
+    [
+     "ARE FULL OF THEM.",
+     1
+    ]
+   ]
+  ],
+  [
+   34.451,
+   "Try it. Toothpicks, and small marshmallows. Build a square, then a triangle.",
+   [
+    [
+     "TRY IT.",
+     1
+    ],
+    [
+     "TOOTHPICKS, AND",
+     0
+    ],
+    [
+     "SMALL MARSHMALLOWS.",
+     0
+    ],
+    [
+     "BUILD A SQUARE,",
+     0
+    ],
+    [
+     "THEN A TRIANGLE.",
+     1
+    ]
+   ]
+  ],
+  [
+   41.297,
+   "Where can you spot a triangle today?",
+   [
+    [
+     "WHERE CAN YOU SPOT",
+     0
+    ],
+    [
+     "A TRIANGLE TODAY?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   2.867,
+   {}
+  ],
+  [
+   "whoosh",
+   5.967,
+   {}
+  ],
+  [
+   "thud",
+   7.317,
+   {
+    "g": 0.6
+   }
+  ],
+  [
+   "whoosh",
+   9.667,
+   {}
+  ],
+  [
+   "whoosh",
+   13.267,
+   {}
+  ],
+  [
+   "whoosh",
+   17.244,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   20.188,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "pop",
+   22.588,
+   {}
+  ],
+  [
+   "whoosh",
+   24.702,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "pop",
+   28.302,
+   {}
+  ],
+  [
+   "whoosh",
+   29.559,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "pop",
+   30.559,
+   {}
+  ],
+  [
+   "whoosh",
+   34.301,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   40.767,
+   {}
+  ]
+ ]
+}

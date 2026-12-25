@@ -1,0 +1,388 @@
+{
+ "dur": 43.3,
+ "out": "MICRO_BUILD_EP021.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   1,
+   74,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   1,
+   120,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   1,
+   138,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   30,
+   86,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   783
+  ],
+  [
+   "r",
+   "fn",
+   "Y",
+   1,
+   98,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   43,
+   50,
+   55,
+   60
+  ],
+  [
+   41,
+   48,
+   55,
+   58
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   40,
+   47,
+   55,
+   59
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Which spoon is colder?",
+   [
+    [
+     "WHICH SPOON",
+     0
+    ],
+    [
+     "IS COLDER?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.844,
+   "Bob says the metal one. It feels cold.",
+   [
+    [
+     "BOB SAYS THE METAL ONE.",
+     0
+    ],
+    [
+     "IT FEELS COLD.",
+     1
+    ]
+   ]
+  ],
+  [
+   6.862,
+   "Same ice on each. Now, speed up time.",
+   [
+    [
+     "SAME ICE ON EACH.",
+     0
+    ],
+    [
+     "NOW, SPEED UP TIME.",
+     1
+    ]
+   ]
+  ],
+  [
+   11.456,
+   "The metal one melts it first.",
+   [
+    [
+     "THE METAL ONE",
+     0
+    ],
+    [
+     "MELTS IT FIRST.",
+     1
+    ]
+   ]
+  ],
+  [
+   14.083,
+   "Neither was colder. They sat in the same room, so both are twenty degrees.",
+   [
+    [
+     "NEITHER WAS COLDER.",
+     0
+    ],
+    [
+     "THEY SAT IN",
+     0
+    ],
+    [
+     "THE SAME ROOM,",
+     0
+    ],
+    [
+     "SO BOTH ARE 20 °C.",
+     1
+    ]
+   ]
+  ],
+  [
+   18.863,
+   "But heat runs through steel a hundred times faster than through wood.",
+   [
+    [
+     "BUT HEAT RUNS",
+     0
+    ],
+    [
+     "THROUGH STEEL",
+     0
+    ],
+    [
+     "100 TIMES FASTER",
+     1
+    ],
+    [
+     "THAN THROUGH WOOD.",
+     0
+    ]
+   ]
+  ],
+  [
+   22.712,
+   "So steel pours the room's heat into the ice. Wood holds it back.",
+   [
+    [
+     "SO STEEL POURS",
+     0
+    ],
+    [
+     "THE ROOM'S HEAT",
+     0
+    ],
+    [
+     "INTO THE ICE.",
+     0
+    ],
+    [
+     "WOOD HOLDS IT BACK.",
+     1
+    ]
+   ]
+  ],
+  [
+   26.962,
+   "Your hand is warm. Steel drains it fast, and that feels cold.",
+   [
+    [
+     "YOUR HAND IS WARM.",
+     0
+    ],
+    [
+     "STEEL DRAINS IT FAST,",
+     0
+    ],
+    [
+     "AND THAT FEELS COLD.",
+     1
+    ]
+   ]
+  ],
+  [
+   30.929,
+   "That's why pans are metal, and their handles are often wood.",
+   [
+    [
+     "THAT'S WHY PANS",
+     0
+    ],
+    [
+     "ARE METAL,",
+     0
+    ],
+    [
+     "AND THEIR HANDLES",
+     0
+    ],
+    [
+     "ARE OFTEN WOOD.",
+     1
+    ]
+   ]
+  ],
+  [
+   34.77,
+   "Try it. Touch a spoon, then a wooden board. Same room, same temperature.",
+   [
+    [
+     "TRY IT.",
+     1
+    ],
+    [
+     "TOUCH A SPOON,",
+     0
+    ],
+    [
+     "THEN A WOODEN BOARD.",
+     0
+    ],
+    [
+     "SAME ROOM,",
+     0
+    ],
+    [
+     "SAME TEMPERATURE.",
+     1
+    ]
+   ]
+  ],
+  [
+   40.545,
+   "What feels cold in your room?",
+   [
+    [
+     "WHAT FEELS COLD",
+     1
+    ],
+    [
+     "IN YOUR ROOM?",
+     0
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   2.467,
+   {}
+  ],
+  [
+   "whoosh",
+   6.467,
+   {}
+  ],
+  [
+   "whoosh",
+   7.867,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   11.067,
+   {}
+  ],
+  [
+   "whoosh",
+   13.933,
+   {}
+  ],
+  [
+   "whoosh",
+   18.713,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "pop",
+   20.913,
+   {}
+  ],
+  [
+   "whoosh",
+   22.562,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   26.812,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   30.779,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   34.62,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   40.033,
+   {}
+  ]
+ ]
+}

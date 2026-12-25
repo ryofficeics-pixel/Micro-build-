@@ -1,0 +1,382 @@
+{
+ "dur": 44.467,
+ "out": "MICRO_BUILD_EP026.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   1,
+   107,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "B",
+   14,
+   99,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   14,
+   118,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   24,
+   94,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   818
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   22,
+   98,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   43,
+   50,
+   57,
+   62
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Can a piece of string carry your voice?",
+   [
+    [
+     "CAN A PIECE OF STRING",
+     0
+    ],
+    [
+     "CARRY YOUR VOICE?",
+     1
+    ]
+   ]
+  ],
+  [
+   4.047,
+   "Bob whispers into a paper cup.",
+   [
+    [
+     "BOB WHISPERS",
+     0
+    ],
+    [
+     "INTO A PAPER CUP.",
+     1
+    ]
+   ]
+  ],
+  [
+   7.35,
+   "Look at the string. That's his voice.",
+   [
+    [
+     "LOOK AT THE STRING.",
+     0
+    ],
+    [
+     "THAT'S HIS VOICE.",
+     1
+    ]
+   ]
+  ],
+  [
+   11.28,
+   "And Luna hears every word.",
+   [
+    [
+     "AND LUNA",
+     0
+    ],
+    [
+     "HEARS EVERY WORD.",
+     1
+    ]
+   ]
+  ],
+  [
+   14.083,
+   "Here's why. Sound is just shaking. His voice shakes the bottom of the cup.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "SOUND IS JUST SHAKING.",
+     0
+    ],
+    [
+     "HIS VOICE SHAKES",
+     0
+    ],
+    [
+     "THE BOTTOM",
+     1
+    ],
+    [
+     "OF THE CUP.",
+     0
+    ]
+   ]
+  ],
+  [
+   19.327,
+   "The cup tugs the string, and the tugs race along it.",
+   [
+    [
+     "THE CUP TUGS",
+     0
+    ],
+    [
+     "THE STRING,",
+     0
+    ],
+    [
+     "AND THE TUGS",
+     1
+    ],
+    [
+     "RACE ALONG IT.",
+     0
+    ]
+   ]
+  ],
+  [
+   23.079,
+   "In open air, sound spreads out. A hundred times further is ten thousand times weaker.",
+   [
+    [
+     "IN OPEN AIR,",
+     0
+    ],
+    [
+     "SOUND SPREADS OUT.",
+     0
+    ],
+    [
+     "100 TIMES FURTHER IS",
+     0
+    ],
+    [
+     "10,000 TIMES WEAKER.",
+     1
+    ]
+   ]
+  ],
+  [
+   28.77,
+   "A string can't spread it. So a whisper gets through.",
+   [
+    [
+     "A STRING",
+     0
+    ],
+    [
+     "CAN'T SPREAD IT.",
+     0
+    ],
+    [
+     "SO A WHISPER",
+     1
+    ],
+    [
+     "GETS THROUGH.",
+     0
+    ]
+   ]
+  ],
+  [
+   32.307,
+   "But it must be tight. A loose string swallows the shaking.",
+   [
+    [
+     "BUT IT MUST BE TIGHT.",
+     0
+    ],
+    [
+     "A LOOSE STRING",
+     0
+    ],
+    [
+     "SWALLOWS THE SHAKING.",
+     1
+    ]
+   ]
+  ],
+  [
+   36.024,
+   "Try it. Two paper cups, and ten metres of string. Pull it tight.",
+   [
+    [
+     "TRY IT.",
+     1
+    ],
+    [
+     "TWO PAPER CUPS, AND",
+     0
+    ],
+    [
+     "TEN METRES OF STRING.",
+     0
+    ],
+    [
+     "PULL IT TIGHT.",
+     1
+    ]
+   ]
+  ],
+  [
+   41.73,
+   "Who would you call first?",
+   [
+    [
+     "WHO WOULD YOU CALL FIRST?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   3.567,
+   {}
+  ],
+  [
+   "whoosh",
+   6.867,
+   {}
+  ],
+  [
+   "pop",
+   7.367,
+   {}
+  ],
+  [
+   "whoosh",
+   10.8,
+   {}
+  ],
+  [
+   "whoosh",
+   13.933,
+   {}
+  ],
+  [
+   "whoosh",
+   19.177,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   22.929,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "pop",
+   26.329,
+   {}
+  ],
+  [
+   "whoosh",
+   28.62,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   32.157,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   35.874,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   41.2,
+   {}
+  ]
+ ]
+}

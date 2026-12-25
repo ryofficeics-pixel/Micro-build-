@@ -1,0 +1,441 @@
+{
+ "dur": 45.733,
+ "out": "MICRO_BUILD_EP024.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   1,
+   105,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "B",
+   1,
+   56,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   100,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   14,
+   100,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "Y",
+   1,
+   70,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   856
+  ],
+  [
+   "r",
+   "fn",
+   "Y",
+   1,
+   85,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   61
+  ],
+  [
+   40,
+   47,
+   56,
+   59
+  ],
+  [
+   43,
+   50,
+   58,
+   62
+  ],
+  [
+   45,
+   54,
+   57,
+   64
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Can you pull the cloth, and leave Bob standing?",
+   [
+    [
+     "CAN YOU PULL THE CLOTH,",
+     0
+    ],
+    [
+     "AND LEAVE BOB STANDING?",
+     1
+    ]
+   ]
+  ],
+  [
+   3.768,
+   "He has his doubts.",
+   [
+    [
+     "HE HAS HIS DOUBTS.",
+     1
+    ]
+   ]
+  ],
+  [
+   5.633,
+   "One pull. Slowed down forty times.",
+   [
+    [
+     "ONE PULL.",
+     0
+    ],
+    [
+     "SLOWED DOWN",
+     1
+    ],
+    [
+     "40 TIMES.",
+     0
+    ]
+   ]
+  ],
+  [
+   8.968,
+   "The cloth is gone, before he can follow.",
+   [
+    [
+     "THE CLOTH IS GONE,",
+     0
+    ],
+    [
+     "BEFORE HE CAN FOLLOW.",
+     1
+    ]
+   ]
+  ],
+  [
+   12.302,
+   "He slid half a centimetre.",
+   [
+    [
+     "HE SLID",
+     0
+    ],
+    [
+     "HALF A CENTIMETRE.",
+     1
+    ]
+   ]
+  ],
+  [
+   14.517,
+   "Here's why. Things at rest stay at rest, until something pushes them. That's inertia.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "THINGS AT REST",
+     0
+    ],
+    [
+     "STAY AT REST,",
+     0
+    ],
+    [
+     "UNTIL SOMETHING",
+     0
+    ],
+    [
+     "PUSHES THEM.",
+     0
+    ],
+    [
+     "THAT'S INERTIA.",
+     1
+    ]
+   ]
+  ],
+  [
+   21.025,
+   "Here, the only push is rubbing from the cloth. And it's weak.",
+   [
+    [
+     "HERE, THE ONLY PUSH",
+     0
+    ],
+    [
+     "IS RUBBING",
+     0
+    ],
+    [
+     "FROM THE CLOTH.",
+     0
+    ],
+    [
+     "AND IT'S WEAK.",
+     1
+    ]
+   ]
+  ],
+  [
+   25.189,
+   "Pull fast, and it rubs for just a twentieth of a second.",
+   [
+    [
+     "PULL FAST,",
+     0
+    ],
+    [
+     "AND IT RUBS FOR JUST",
+     0
+    ],
+    [
+     "A 20TH OF A SECOND.",
+     1
+    ]
+   ]
+  ],
+  [
+   28.809,
+   "Pull slowly, and it has all the time it needs. He comes along.",
+   [
+    [
+     "PULL SLOWLY,",
+     0
+    ],
+    [
+     "AND IT HAS",
+     0
+    ],
+    [
+     "ALL THE TIME IT NEEDS.",
+     0
+    ],
+    [
+     "HE COMES ALONG.",
+     1
+    ]
+   ]
+  ],
+  [
+   33.566,
+   "When a bus starts suddenly, your feet leave first. You stay behind.",
+   [
+    [
+     "WHEN A BUS",
+     0
+    ],
+    [
+     "STARTS SUDDENLY,",
+     0
+    ],
+    [
+     "YOUR FEET LEAVE FIRST.",
+     0
+    ],
+    [
+     "YOU STAY BEHIND.",
+     1
+    ]
+   ]
+  ],
+  [
+   37.895,
+   "Try it. A sheet of paper, under a plastic cup. Pull fast, and level.",
+   [
+    [
+     "TRY IT.",
+     1
+    ],
+    [
+     "A SHEET OF PAPER,",
+     0
+    ],
+    [
+     "UNDER A PLASTIC CUP.",
+     0
+    ],
+    [
+     "PULL FAST, AND LEVEL.",
+     1
+    ]
+   ]
+  ],
+  [
+   43.297,
+   "Would you risk your best plates?",
+   [
+    [
+     "WOULD YOU RISK",
+     1
+    ],
+    [
+     "YOUR BEST PLATES?",
+     0
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   3.5,
+   {}
+  ],
+  [
+   "whoosh",
+   5.367,
+   {}
+  ],
+  [
+   "whoosh",
+   5.967,
+   {
+    "g": 0.5,
+    "d": 1.2
+   }
+  ],
+  [
+   "rustle",
+   6.067,
+   {
+    "d": 1.2,
+    "g": 0.4
+   }
+  ],
+  [
+   "whoosh",
+   8.7,
+   {}
+  ],
+  [
+   "rustle",
+   9.0,
+   {
+    "d": 1.0,
+    "g": 0.35
+   }
+  ],
+  [
+   "whoosh",
+   12.033,
+   {}
+  ],
+  [
+   "whoosh",
+   14.367,
+   {}
+  ],
+  [
+   "whoosh",
+   20.875,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   25.039,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "pop",
+   27.339,
+   {}
+  ],
+  [
+   "whoosh",
+   28.659,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   33.416,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   37.745,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   42.9,
+   {}
+  ]
+ ]
+}

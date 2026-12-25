@@ -1,0 +1,439 @@
+{
+ "dur": 44.9,
+ "out": "MICRO_BUILD_EP028.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   1,
+   78,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "B",
+   1,
+   120,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   72,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   55,
+   75,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   60,
+   81,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   831
+  ],
+  [
+   "r",
+   "fn",
+   "Y",
+   1,
+   90,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   61
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   41,
+   48,
+   57,
+   60
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Why won't the ketchup come out?",
+   [
+    [
+     "WHY WON'T THE KETCHUP",
+     0
+    ],
+    [
+     "COME OUT?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.927,
+   "Upside down, wide open, and still stuck.",
+   [
+    [
+     "UPSIDE DOWN,",
+     0
+    ],
+    [
+     "WIDE OPEN,",
+     0
+    ],
+    [
+     "AND STILL STUCK.",
+     1
+    ]
+   ]
+  ],
+  [
+   6.988,
+   "So give it a good shake.",
+   [
+    [
+     "SO GIVE IT",
+     0
+    ],
+    [
+     "A GOOD SHAKE.",
+     1
+    ]
+   ]
+  ],
+  [
+   9.393,
+   "And now it won't stop.",
+   [
+    [
+     "AND NOW",
+     0
+    ],
+    [
+     "IT WON'T STOP.",
+     1
+    ]
+   ]
+  ],
+  [
+   11.888,
+   "Bob only wanted a drop.",
+   [
+    [
+     "BOB ONLY WANTED",
+     0
+    ],
+    [
+     "A DROP.",
+     1
+    ]
+   ]
+  ],
+  [
+   14.35,
+   "Here's why. Ketchup is full of tiny tomato bits, all tangled up.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "KETCHUP IS FULL OF",
+     0
+    ],
+    [
+     "TINY TOMATO BITS,",
+     0
+    ],
+    [
+     "ALL TANGLED UP.",
+     1
+    ]
+   ]
+  ],
+  [
+   19.142,
+   "Left alone, the tangle holds, almost like a solid.",
+   [
+    [
+     "LEFT ALONE,",
+     0
+    ],
+    [
+     "THE TANGLE HOLDS,",
+     0
+    ],
+    [
+     "ALMOST LIKE A SOLID.",
+     1
+    ]
+   ]
+  ],
+  [
+   22.48,
+   "Shake it, and the tangle breaks. Move it a hundred times faster, and it gets about thirty times thinner.",
+   [
+    [
+     "SHAKE IT, AND",
+     0
+    ],
+    [
+     "THE TANGLE BREAKS.",
+     0
+    ],
+    [
+     "MOVE IT",
+     0
+    ],
+    [
+     "100 TIMES FASTER,",
+     0
+    ],
+    [
+     "AND IT GETS ABOUT",
+     0
+    ],
+    [
+     "30 TIMES THINNER.",
+     1
+    ]
+   ]
+  ],
+  [
+   28.688,
+   "Once it lies still, the tangle grows back, and the pile keeps its shape.",
+   [
+    [
+     "ONCE IT LIES STILL,",
+     0
+    ],
+    [
+     "THE TANGLE GROWS BACK,",
+     0
+    ],
+    [
+     "AND THE PILE",
+     1
+    ],
+    [
+     "KEEPS ITS SHAPE.",
+     0
+    ]
+   ]
+  ],
+  [
+   32.884,
+   "Paint does this too. Thin under the brush, thick on the wall.",
+   [
+    [
+     "PAINT DOES THIS TOO.",
+     0
+    ],
+    [
+     "THIN UNDER THE BRUSH,",
+     0
+    ],
+    [
+     "THICK ON THE WALL.",
+     1
+    ]
+   ]
+  ],
+  [
+   37.571,
+   "Try it. Lid on. Shake hard. Then pour.",
+   [
+    [
+     "TRY IT.",
+     1
+    ],
+    [
+     "LID ON.",
+     0
+    ],
+    [
+     "SHAKE HARD.",
+     0
+    ],
+    [
+     "THEN POUR.",
+     1
+    ]
+   ]
+  ],
+  [
+   42.408,
+   "What else needs a good shake?",
+   [
+    [
+     "WHAT ELSE NEEDS",
+     0
+    ],
+    [
+     "A GOOD SHAKE?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   2.6,
+   {}
+  ],
+  [
+   "whoosh",
+   6.6,
+   {}
+  ],
+  [
+   "thud",
+   7.1,
+   {
+    "g": 0.25
+   }
+  ],
+  [
+   "rustle",
+   7.15,
+   {
+    "d": 1.1,
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   9.0,
+   {}
+  ],
+  [
+   "splash",
+   9.3,
+   {
+    "g": 0.25
+   }
+  ],
+  [
+   "whoosh",
+   11.5,
+   {}
+  ],
+  [
+   "whoosh",
+   14.2,
+   {}
+  ],
+  [
+   "whoosh",
+   18.992,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   22.33,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "pop",
+   27.33,
+   {}
+  ],
+  [
+   "whoosh",
+   28.538,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   32.734,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   37.421,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   41.9,
+   {}
+  ]
+ ]
+}

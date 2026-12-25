@@ -1,0 +1,428 @@
+{
+ "dur": 43.6,
+ "out": "MICRO_BUILD_EP023.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   1,
+   67,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   4,
+   107,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   48,
+   80,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   50,
+   78,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "Y",
+   1,
+   106,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   792
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   20,
+   78,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   43,
+   50,
+   55,
+   58
+  ],
+  [
+   41,
+   48,
+   55,
+   60
+  ],
+  [
+   46,
+   53,
+   58,
+   62
+  ],
+  [
+   43,
+   50,
+   57,
+   62
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Can water climb out of a glass?",
+   [
+    [
+     "CAN WATER CLIMB",
+     0
+    ],
+    [
+     "OUT OF A GLASS?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.511,
+   "Give it some kitchen paper, and speed up time.",
+   [
+    [
+     "GIVE IT SOME",
+     0
+    ],
+    [
+     "KITCHEN PAPER,",
+     0
+    ],
+    [
+     "AND SPEED UP TIME.",
+     1
+    ]
+   ]
+  ],
+  [
+   6.075,
+   "Over the top, and down the other side.",
+   [
+    [
+     "OVER THE TOP,",
+     0
+    ],
+    [
+     "AND DOWN",
+     1
+    ],
+    [
+     "THE OTHER SIDE.",
+     0
+    ]
+   ]
+  ],
+  [
+   8.74,
+   "No pump. No tilt.",
+   [
+    [
+     "NO PUMP.",
+     0
+    ],
+    [
+     "NO TILT.",
+     1
+    ]
+   ]
+  ],
+  [
+   11.335,
+   "It stops only when both glasses match.",
+   [
+    [
+     "IT STOPS ONLY WHEN",
+     0
+    ],
+    [
+     "BOTH GLASSES MATCH.",
+     1
+    ]
+   ]
+  ],
+  [
+   14.75,
+   "Here's why. Paper is a mat of tiny fibres, full of gaps.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "PAPER IS A MAT",
+     0
+    ],
+    [
+     "OF TINY FIBRES,",
+     0
+    ],
+    [
+     "FULL OF GAPS.",
+     1
+    ]
+   ]
+  ],
+  [
+   19.969,
+   "Water sticks to the fibres, and drags its neighbours along.",
+   [
+    [
+     "WATER STICKS",
+     0
+    ],
+    [
+     "TO THE FIBRES,",
+     0
+    ],
+    [
+     "AND DRAGS",
+     1
+    ],
+    [
+     "ITS NEIGHBOURS ALONG.",
+     0
+    ]
+   ]
+  ],
+  [
+   23.529,
+   "The thinner the gap, the higher it climbs. Gaps this small could reach seventy centimetres.",
+   [
+    [
+     "THE THINNER THE GAP,",
+     0
+    ],
+    [
+     "THE HIGHER IT CLIMBS.",
+     0
+    ],
+    [
+     "GAPS THIS SMALL",
+     0
+    ],
+    [
+     "COULD REACH 70 CM.",
+     1
+    ]
+   ]
+  ],
+  [
+   28.389,
+   "Over the rim, gravity helps, and pulls it down the far side.",
+   [
+    [
+     "OVER THE RIM,",
+     0
+    ],
+    [
+     "GRAVITY HELPS,",
+     0
+    ],
+    [
+     "AND PULLS IT DOWN",
+     1
+    ],
+    [
+     "THE FAR SIDE.",
+     0
+    ]
+   ]
+  ],
+  [
+   32.209,
+   "Plants move water through hair thin tubes, too.",
+   [
+    [
+     "PLANTS MOVE WATER",
+     0
+    ],
+    [
+     "THROUGH HAIR THIN",
+     1
+    ],
+    [
+     "TUBES, TOO.",
+     0
+    ]
+   ]
+  ],
+  [
+   35.251,
+   "Try it. Two glasses, one paper strip, and food colouring. Then wait an hour.",
+   [
+    [
+     "TRY IT.",
+     1
+    ],
+    [
+     "TWO GLASSES,",
+     0
+    ],
+    [
+     "ONE PAPER STRIP,",
+     0
+    ],
+    [
+     "AND FOOD COLOURING.",
+     0
+    ],
+    [
+     "THEN WAIT AN HOUR.",
+     1
+    ]
+   ]
+  ],
+  [
+   41.395,
+   "What colour would you use?",
+   [
+    [
+     "WHAT COLOUR",
+     1
+    ],
+    [
+     "WOULD YOU USE?",
+     0
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   2.233,
+   {}
+  ],
+  [
+   "whoosh",
+   3.833,
+   {
+    "g": 0.25
+   }
+  ],
+  [
+   "whoosh",
+   5.8,
+   {}
+  ],
+  [
+   "whoosh",
+   8.467,
+   {}
+  ],
+  [
+   "whoosh",
+   11.067,
+   {}
+  ],
+  [
+   "whoosh",
+   14.6,
+   {}
+  ],
+  [
+   "whoosh",
+   19.819,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   23.379,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "pop",
+   26.979,
+   {}
+  ],
+  [
+   "whoosh",
+   28.239,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   32.059,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   35.101,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   41.0,
+   {}
+  ]
+ ]
+}

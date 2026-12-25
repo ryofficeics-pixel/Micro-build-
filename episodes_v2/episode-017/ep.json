@@ -1,0 +1,407 @@
+{
+ "dur": 42.067,
+ "out": "MICRO_BUILD_EP017.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   1,
+   80,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   1,
+   126,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   10,
+   96,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "B",
+   10,
+   63,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   30,
+   73,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   746
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   22,
+   78,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   44,
+   51,
+   56,
+   60
+  ],
+  [
+   41,
+   48,
+   56,
+   63
+  ],
+  [
+   46,
+   53,
+   58,
+   62
+  ],
+  [
+   39,
+   46,
+   58,
+   63
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Why doesn't Luna fall off?",
+   [
+    [
+     "WHY DOESN'T",
+     0
+    ],
+    [
+     "LUNA FALL OFF?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.952,
+   "One cork, two forks, and the tip of a pencil.",
+   [
+    [
+     "ONE CORK, TWO FORKS,",
+     0
+    ],
+    [
+     "AND A PENCIL TIP.",
+     1
+    ]
+   ]
+  ],
+  [
+   7.204,
+   "Give it a push. It only rocks.",
+   [
+    [
+     "GIVE IT A PUSH.",
+     0
+    ],
+    [
+     "IT ONLY ROCKS.",
+     1
+    ]
+   ]
+  ],
+  [
+   10.414,
+   "Bob can't watch.",
+   [
+    [
+     "BOB CAN'T WATCH.",
+     1
+    ]
+   ]
+  ],
+  [
+   12.503,
+   "It always swings back.",
+   [
+    [
+     "IT ALWAYS",
+     0
+    ],
+    [
+     "SWINGS BACK.",
+     1
+    ]
+   ]
+  ],
+  [
+   14.75,
+   "Here's why. Everything has a balance point, where its weight evens out.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "EVERYTHING HAS",
+     0
+    ],
+    [
+     "A BALANCE POINT,",
+     0
+    ],
+    [
+     "WHERE ITS WEIGHT",
+     1
+    ],
+    [
+     "EVENS OUT.",
+     0
+    ]
+   ]
+  ],
+  [
+   19.359,
+   "The forks are heavy, and they hang low.",
+   [
+    [
+     "THE FORKS ARE HEAVY,",
+     0
+    ],
+    [
+     "AND THEY HANG LOW.",
+     1
+    ]
+   ]
+  ],
+  [
+   22.077,
+   "So the balance point ends up two and a half centimetres under the tip.",
+   [
+    [
+     "SO THE BALANCE POINT",
+     0
+    ],
+    [
+     "ENDS UP",
+     0
+    ],
+    [
+     "2.5 CM UNDER THE TIP.",
+     1
+    ]
+   ]
+  ],
+  [
+   25.865,
+   "Tilt it, and that point has to climb. Gravity pulls it back.",
+   [
+    [
+     "TILT IT, AND THAT POINT",
+     0
+    ],
+    [
+     "HAS TO CLIMB.",
+     0
+    ],
+    [
+     "GRAVITY PULLS IT BACK.",
+     1
+    ]
+   ]
+  ],
+  [
+   30.283,
+   "Rope walkers carry long, drooping poles for the same reason.",
+   [
+    [
+     "ROPE WALKERS CARRY",
+     0
+    ],
+    [
+     "LONG, DROOPING POLES",
+     0
+    ],
+    [
+     "FOR THE SAME REASON.",
+     1
+    ]
+   ]
+  ],
+  [
+   34.216,
+   "Try it. One cork, two forks, one toothpick, and the rim of a glass.",
+   [
+    [
+     "TRY IT.",
+     1
+    ],
+    [
+     "ONE CORK, TWO FORKS,",
+     0
+    ],
+    [
+     "ONE TOOTHPICK,",
+     0
+    ],
+    [
+     "AND THE RIM OF A GLASS.",
+     1
+    ]
+   ]
+  ],
+  [
+   39.939,
+   "Would you stand up there?",
+   [
+    [
+     "WOULD YOU STAND",
+     1
+    ],
+    [
+     "UP THERE?",
+     0
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   2.667,
+   {}
+  ],
+  [
+   "whoosh",
+   6.867,
+   {}
+  ],
+  [
+   "whoosh",
+   7.167,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   10.067,
+   {}
+  ],
+  [
+   "whoosh",
+   12.167,
+   {}
+  ],
+  [
+   "whoosh",
+   14.6,
+   {}
+  ],
+  [
+   "whoosh",
+   19.209,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   21.927,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "pop",
+   24.727,
+   {}
+  ],
+  [
+   "whoosh",
+   25.715,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   26.115,
+   {
+    "g": 0.25
+   }
+  ],
+  [
+   "whoosh",
+   30.133,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   34.066,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   39.467,
+   {}
+  ]
+ ]
+}

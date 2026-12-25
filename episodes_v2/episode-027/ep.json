@@ -1,0 +1,406 @@
+{
+ "dur": 43.167,
+ "out": "MICRO_BUILD_EP027.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   1,
+   120,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   1,
+   105,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   30,
+   121,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   1,
+   65,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   779
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   20,
+   105,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   45,
+   52,
+   57,
+   61
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Which vanishes first? The cube, or the crumbs?",
+   [
+    [
+     "WHICH VANISHES FIRST?",
+     0
+    ],
+    [
+     "THE CUBE,",
+     1
+    ],
+    [
+     "OR THE CRUMBS?",
+     1
+    ]
+   ]
+  ],
+  [
+   4.3,
+   "Same sugar. Luna just crushed hers.",
+   [
+    [
+     "SAME SUGAR.",
+     0
+    ],
+    [
+     "LUNA JUST CRUSHED HERS.",
+     1
+    ]
+   ]
+  ],
+  [
+   7.795,
+   "The crumbs melt away. The cube barely changes.",
+   [
+    [
+     "THE CRUMBS MELT AWAY.",
+     0
+    ],
+    [
+     "THE CUBE",
+     1
+    ],
+    [
+     "BARELY CHANGES.",
+     0
+    ]
+   ]
+  ],
+  [
+   11.83,
+   "Bob will be here a while.",
+   [
+    [
+     "BOB WILL BE HERE",
+     0
+    ],
+    [
+     "A WHILE.",
+     1
+    ]
+   ]
+  ],
+  [
+   13.85,
+   "Here's why. Water can only reach the outside of the sugar.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "WATER CAN ONLY REACH",
+     0
+    ],
+    [
+     "THE OUTSIDE",
+     1
+    ],
+    [
+     "OF THE SUGAR.",
+     0
+    ]
+   ]
+  ],
+  [
+   17.515,
+   "Cut a cube in two, and you open up two new faces.",
+   [
+    [
+     "CUT A CUBE IN TWO,",
+     0
+    ],
+    [
+     "AND YOU OPEN UP",
+     0
+    ],
+    [
+     "TWO NEW FACES.",
+     1
+    ]
+   ]
+  ],
+  [
+   20.786,
+   "Keep going, down to half millimetre grains. That's thirty two times more surface.",
+   [
+    [
+     "KEEP GOING, DOWN TO",
+     0
+    ],
+    [
+     "HALF MILLIMETRE GRAINS.",
+     0
+    ],
+    [
+     "THAT'S",
+     0
+    ],
+    [
+     "32 TIMES",
+     1
+    ],
+    [
+     "MORE SURFACE.",
+     0
+    ]
+   ]
+  ],
+  [
+   26.046,
+   "Every face shrinks at the same speed. So thin grains are gone first.",
+   [
+    [
+     "EVERY FACE SHRINKS",
+     0
+    ],
+    [
+     "AT THE SAME SPEED.",
+     0
+    ],
+    [
+     "SO THIN GRAINS",
+     1
+    ],
+    [
+     "ARE GONE FIRST.",
+     0
+    ]
+   ]
+  ],
+  [
+   30.775,
+   "That's why you chew. Small pieces are easier to digest.",
+   [
+    [
+     "THAT'S WHY YOU CHEW.",
+     0
+    ],
+    [
+     "SMALL PIECES",
+     1
+    ],
+    [
+     "ARE EASIER TO DIGEST.",
+     0
+    ]
+   ]
+  ],
+  [
+   34.404,
+   "Try it. One cube, one crushed, two glasses. Stir both the same.",
+   [
+    [
+     "TRY IT.",
+     1
+    ],
+    [
+     "ONE CUBE,",
+     0
+    ],
+    [
+     "ONE CRUSHED,",
+     0
+    ],
+    [
+     "TWO GLASSES.",
+     0
+    ],
+    [
+     "STIR BOTH THE SAME.",
+     1
+    ]
+   ]
+  ],
+  [
+   40.094,
+   "What else works better in small pieces?",
+   [
+    [
+     "WHAT ELSE",
+     0
+    ],
+    [
+     "WORKS BETTER",
+     0
+    ],
+    [
+     "IN SMALL PIECES?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   4.0,
+   {}
+  ],
+  [
+   "rustle",
+   4.4,
+   {
+    "d": 0.8,
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   7.5,
+   {}
+  ],
+  [
+   "whoosh",
+   11.533,
+   {}
+  ],
+  [
+   "whoosh",
+   13.7,
+   {}
+  ],
+  [
+   "whoosh",
+   17.365,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "pop",
+   18.965,
+   {}
+  ],
+  [
+   "whoosh",
+   20.636,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "pop",
+   24.236,
+   {}
+  ],
+  [
+   "whoosh",
+   25.896,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   30.625,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   34.254,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   39.667,
+   {}
+  ]
+ ]
+}

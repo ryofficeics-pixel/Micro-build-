@@ -1,0 +1,403 @@
+{
+ "dur": 41.4,
+ "out": "MICRO_BUILD_EP020.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   1,
+   94,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   97,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   1,
+   84,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   12,
+   79,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "B",
+   34,
+   72,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   726
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   20,
+   90,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   61
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   41,
+   48,
+   57,
+   60
+  ],
+  [
+   43,
+   52,
+   55,
+   62
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Can one rubber band catch Bob?",
+   [
+    [
+     "CAN ONE RUBBER BAND",
+     0
+    ],
+    [
+     "CATCH BOB?",
+     1
+    ]
+   ]
+  ],
+  [
+   3.572,
+   "Three, two, one.",
+   [
+    [
+     "THREE, TWO, ONE.",
+     1
+    ]
+   ]
+  ],
+  [
+   6.766,
+   "It stretched to more than double.",
+   [
+    [
+     "IT STRETCHED TO",
+     0
+    ],
+    [
+     "MORE THAN DOUBLE.",
+     1
+    ]
+   ]
+  ],
+  [
+   9.597,
+   "And threw him right back up.",
+   [
+    [
+     "AND THREW HIM",
+     0
+    ],
+    [
+     "RIGHT BACK UP.",
+     1
+    ]
+   ]
+  ],
+  [
+   12.213,
+   "Luna is next.",
+   [
+    [
+     "LUNA IS NEXT.",
+     1
+    ]
+   ]
+  ],
+  [
+   14.35,
+   "Here's why. Rubber is made of long, tangled strings.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "RUBBER IS MADE OF",
+     0
+    ],
+    [
+     "LONG, TANGLED STRINGS.",
+     1
+    ]
+   ]
+  ],
+  [
+   18.174,
+   "Stretch it, and the strings line up. They're always wiggling back into a tangle.",
+   [
+    [
+     "STRETCH IT, AND",
+     0
+    ],
+    [
+     "THE STRINGS LINE UP.",
+     0
+    ],
+    [
+     "THEY'RE ALWAYS WIGGLING",
+     0
+    ],
+    [
+     "BACK INTO A TANGLE.",
+     1
+    ]
+   ]
+  ],
+  [
+   23.411,
+   "So the band stores Bob's fall, and gives it back.",
+   [
+    [
+     "SO THE BAND STORES",
+     0
+    ],
+    [
+     "BOB'S FALL,",
+     0
+    ],
+    [
+     "AND GIVES IT BACK.",
+     1
+    ]
+   ]
+  ],
+  [
+   26.605,
+   "But not all of it. About a quarter turns into heat, every bounce.",
+   [
+    [
+     "BUT NOT ALL OF IT.",
+     0
+    ],
+    [
+     "ABOUT A QUARTER",
+     0
+    ],
+    [
+     "TURNS INTO HEAT,",
+     0
+    ],
+    [
+     "EVERY BOUNCE.",
+     1
+    ]
+   ]
+  ],
+  [
+   31.045,
+   "Your tendons do this every time you run.",
+   [
+    [
+     "YOUR TENDONS DO THIS",
+     0
+    ],
+    [
+     "EVERY TIME YOU RUN.",
+     1
+    ]
+   ]
+  ],
+  [
+   33.582,
+   "Try it. Stretch a wide band quickly, and touch it to your lip. It's warm.",
+   [
+    [
+     "TRY IT.",
+     1
+    ],
+    [
+     "STRETCH A WIDE BAND",
+     0
+    ],
+    [
+     "QUICKLY, AND TOUCH IT",
+     0
+    ],
+    [
+     "TO YOUR LIP.",
+     0
+    ],
+    [
+     "IT'S WARM.",
+     1
+    ]
+   ]
+  ],
+  [
+   38.93,
+   "Would you jump?",
+   [
+    [
+     "WOULD YOU JUMP?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   3.133,
+   {}
+  ],
+  [
+   "whoosh",
+   3.633,
+   {
+    "g": 0.4
+   }
+  ],
+  [
+   "whoosh",
+   6.367,
+   {}
+  ],
+  [
+   "whoosh",
+   9.167,
+   {}
+  ],
+  [
+   "whoosh",
+   10.067,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   11.8,
+   {}
+  ],
+  [
+   "whoosh",
+   14.2,
+   {}
+  ],
+  [
+   "whoosh",
+   18.024,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   23.261,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   26.455,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "pop",
+   28.655,
+   {}
+  ],
+  [
+   "whoosh",
+   30.895,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   33.432,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   38.4,
+   {}
+  ]
+ ]
+}

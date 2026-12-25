@@ -1,0 +1,437 @@
+{
+ "dur": 44.2,
+ "out": "MICRO_BUILD_EP033.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   1,
+   96,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   140,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   1,
+   85,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   1,
+   102,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   810
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   1,
+   93,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "How does the last ball know?",
+   [
+    [
+     "HOW DOES",
+     0
+    ],
+    [
+     "THE LAST BALL KNOW?",
+     1
+    ]
+   ]
+  ],
+  [
+   3.473,
+   "One ball in. One ball out.",
+   [
+    [
+     "ONE BALL IN.",
+     0
+    ],
+    [
+     "ONE BALL OUT.",
+     1
+    ]
+   ]
+  ],
+  [
+   5.934,
+   "The middle three barely move.",
+   [
+    [
+     "THE MIDDLE THREE",
+     0
+    ],
+    [
+     "BARELY MOVE.",
+     1
+    ]
+   ]
+  ],
+  [
+   8.315,
+   "So let's drop two.",
+   [
+    [
+     "SO LET'S",
+     0
+    ],
+    [
+     "DROP TWO.",
+     1
+    ]
+   ]
+  ],
+  [
+   11.148,
+   "Two in. Exactly two out.",
+   [
+    [
+     "TWO IN.",
+     0
+    ],
+    [
+     "EXACTLY TWO OUT.",
+     1
+    ]
+   ]
+  ],
+  [
+   14.25,
+   "Here's why. A hit passes from ball to ball, like a push down a line.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "A HIT PASSES",
+     0
+    ],
+    [
+     "FROM BALL TO BALL.",
+     1
+    ]
+   ]
+  ],
+  [
+   18.949,
+   "The last ball has nobody left to push. So it flies.",
+   [
+    [
+     "THE LAST BALL",
+     0
+    ],
+    [
+     "HAS NOBODY TO PUSH.",
+     0
+    ],
+    [
+     "SO IT FLIES.",
+     1
+    ]
+   ]
+  ],
+  [
+   22.829,
+   "Why not one ball, twice as fast? Two things have to match.",
+   [
+    [
+     "WHY NOT ONE BALL,",
+     0
+    ],
+    [
+     "TWICE AS FAST?",
+     0
+    ],
+    [
+     "TWO THINGS",
+     1
+    ],
+    [
+     "HAVE TO MATCH.",
+     0
+    ]
+   ]
+  ],
+  [
+   26.748,
+   "Momentum, and energy. One fast ball would need twice the energy.",
+   [
+    [
+     "MOMENTUM,",
+     0
+    ],
+    [
+     "AND ENERGY.",
+     0
+    ],
+    [
+     "ONE FAST BALL",
+     0
+    ],
+    [
+     "NEEDS TWICE",
+     1
+    ],
+    [
+     "THE ENERGY.",
+     0
+    ]
+   ]
+  ],
+  [
+   31.848,
+   "Only two out balances both. The same pass happens on a pool table.",
+   [
+    [
+     "ONLY TWO OUT",
+     0
+    ],
+    [
+     "BALANCES BOTH.",
+     1
+    ],
+    [
+     "JUST LIKE",
+     0
+    ],
+    [
+     "ON A POOL TABLE.",
+     0
+    ]
+   ]
+  ],
+  [
+   36.615,
+   "Try it. Line up coins, touching. Slide one into the end.",
+   [
+    [
+     "TRY IT.",
+     1
+    ],
+    [
+     "LINE UP COINS,",
+     0
+    ],
+    [
+     "TOUCHING.",
+     0
+    ],
+    [
+     "SLIDE ONE",
+     1
+    ],
+    [
+     "INTO THE END.",
+     0
+    ]
+   ]
+  ],
+  [
+   41.63,
+   "What if you drop three?",
+   [
+    [
+     "WHAT IF YOU",
+     0
+    ],
+    [
+     "DROP THREE?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "thud",
+   0.87,
+   {
+    "g": 0.25
+   }
+  ],
+  [
+   "whoosh",
+   3.2,
+   {}
+  ],
+  [
+   "thud",
+   4.07,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "thud",
+   5.13,
+   {
+    "g": 0.25
+   }
+  ],
+  [
+   "whoosh",
+   7.867,
+   {}
+  ],
+  [
+   "thud",
+   8.737,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   10.7,
+   {}
+  ],
+  [
+   "thud",
+   11.57,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "thud",
+   12.63,
+   {
+    "g": 0.25
+   }
+  ],
+  [
+   "whoosh",
+   14.1,
+   {}
+  ],
+  [
+   "whoosh",
+   18.799,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   22.679,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   26.598,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   31.698,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "pop",
+   32.698,
+   {}
+  ],
+  [
+   "whoosh",
+   36.465,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   41.1,
+   {}
+  ]
+ ]
+}

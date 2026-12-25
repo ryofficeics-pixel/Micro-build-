@@ -1,0 +1,394 @@
+{
+ "dur": 42.867,
+ "out": "MICRO_BUILD_EP022.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   1,
+   110,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   102,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   36,
+   95,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   26,
+   99,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   770
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   20,
+   110,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   44,
+   51,
+   56,
+   60
+  ],
+  [
+   42,
+   49,
+   54,
+   58
+  ],
+  [
+   40,
+   47,
+   56,
+   59
+  ],
+  [
+   45,
+   52,
+   57,
+   61
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "What is this pepper so afraid of?",
+   [
+    [
+     "WHAT IS THIS PEPPER",
+     0
+    ],
+    [
+     "SO AFRAID OF?",
+     1
+    ]
+   ]
+  ],
+  [
+   4.197,
+   "One tiny touch of soap.",
+   [
+    [
+     "ONE TINY TOUCH",
+     0
+    ],
+    [
+     "OF SOAP.",
+     1
+    ]
+   ]
+  ],
+  [
+   7.545,
+   "Gone. In less than a second.",
+   [
+    [
+     "GONE.",
+     0
+    ],
+    [
+     "IN LESS THAN A SECOND.",
+     1
+    ]
+   ]
+  ],
+  [
+   10.763,
+   "Watch it again, up close.",
+   [
+    [
+     "WATCH IT AGAIN,",
+     0
+    ],
+    [
+     "UP CLOSE.",
+     1
+    ]
+   ]
+  ],
+  [
+   13.683,
+   "Here's why. Water has a skin, pulling equally in every direction.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "WATER HAS A SKIN,",
+     0
+    ],
+    [
+     "PULLING EQUALLY",
+     0
+    ],
+    [
+     "IN EVERY DIRECTION.",
+     1
+    ]
+   ]
+  ],
+  [
+   18.23,
+   "Soap weakens that skin. To about a third of its strength.",
+   [
+    [
+     "SOAP WEAKENS THAT SKIN.",
+     0
+    ],
+    [
+     "TO ABOUT A THIRD",
+     1
+    ],
+    [
+     "OF ITS STRENGTH.",
+     0
+    ]
+   ]
+  ],
+  [
+   21.937,
+   "So the strong skin outside wins the tug of war, and pulls away.",
+   [
+    [
+     "SO THE STRONG SKIN",
+     0
+    ],
+    [
+     "OUTSIDE WINS",
+     0
+    ],
+    [
+     "THE TUG OF WAR,",
+     0
+    ],
+    [
+     "AND PULLS AWAY.",
+     1
+    ]
+   ]
+  ],
+  [
+   26.817,
+   "The pepper isn't running. It's just along for the ride.",
+   [
+    [
+     "THE PEPPER ISN'T RUNNING.",
+     0
+    ],
+    [
+     "IT'S JUST ALONG",
+     1
+    ],
+    [
+     "FOR THE RIDE.",
+     0
+    ]
+   ]
+  ],
+  [
+   29.922,
+   "Some water beetles escape this way. They drop a soapy liquid, and shoot forward.",
+   [
+    [
+     "SOME WATER BEETLES",
+     0
+    ],
+    [
+     "ESCAPE THIS WAY.",
+     0
+    ],
+    [
+     "THEY DROP",
+     0
+    ],
+    [
+     "A SOAPY LIQUID,",
+     0
+    ],
+    [
+     "AND SHOOT FORWARD.",
+     1
+    ]
+   ]
+  ],
+  [
+   35.215,
+   "Try it. Water, pepper, and one soapy finger.",
+   [
+    [
+     "TRY IT.",
+     1
+    ],
+    [
+     "WATER, PEPPER,",
+     0
+    ],
+    [
+     "AND ONE SOAPY FINGER.",
+     1
+    ]
+   ]
+  ],
+  [
+   39.73,
+   "What else could soap scare?",
+   [
+    [
+     "WHAT ELSE COULD",
+     1
+    ],
+    [
+     "SOAP SCARE?",
+     0
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   3.667,
+   {}
+  ],
+  [
+   "pop",
+   4.967,
+   {
+    "g": 0.4
+   }
+  ],
+  [
+   "whoosh",
+   5.017,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   7.067,
+   {}
+  ],
+  [
+   "whoosh",
+   10.233,
+   {}
+  ],
+  [
+   "pop",
+   10.683,
+   {
+    "g": 0.4
+   }
+  ],
+  [
+   "whoosh",
+   13.533,
+   {}
+  ],
+  [
+   "whoosh",
+   18.08,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "pop",
+   20.88,
+   {}
+  ],
+  [
+   "whoosh",
+   21.787,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   26.667,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   29.772,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   35.065,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   39.2,
+   {}
+  ]
+ ]
+}

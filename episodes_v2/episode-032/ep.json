@@ -1,0 +1,388 @@
+{
+ "dur": 41.867,
+ "out": "MICRO_BUILD_EP032.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   1,
+   101,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   158,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   1,
+   87,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   10,
+   78,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   740
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   1,
+   92,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   45,
+   52,
+   57,
+   61
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Which swings faster, heavy or light?",
+   [
+    [
+     "WHICH SWINGS FASTER,",
+     0
+    ],
+    [
+     "HEAVY OR LIGHT?",
+     1
+    ]
+   ]
+  ],
+  [
+   3.652,
+   "One ball is steel. The other is cork.",
+   [
+    [
+     "ONE BALL IS STEEL.",
+     0
+    ],
+    [
+     "THE OTHER IS CORK.",
+     1
+    ]
+   ]
+  ],
+  [
+   7.346,
+   "They swing together.",
+   [
+    [
+     "THEY SWING TOGETHER.",
+     1
+    ]
+   ]
+  ],
+  [
+   8.983,
+   "Now make one thread shorter.",
+   [
+    [
+     "NOW MAKE",
+     0
+    ],
+    [
+     "ONE THREAD SHORTER.",
+     1
+    ]
+   ]
+  ],
+  [
+   11.882,
+   "Two swings, for every one.",
+   [
+    [
+     "TWO SWINGS,",
+     0
+    ],
+    [
+     "FOR EVERY ONE.",
+     1
+    ]
+   ]
+  ],
+  [
+   14.283,
+   "Here's why. Gravity pulls harder on the heavy ball.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "GRAVITY PULLS HARDER",
+     0
+    ],
+    [
+     "ON THE HEAVY BALL.",
+     1
+    ]
+   ]
+  ],
+  [
+   17.767,
+   "But a heavy ball is also harder to get moving. The two cancel out.",
+   [
+    [
+     "BUT IT'S ALSO",
+     0
+    ],
+    [
+     "HARDER TO MOVE.",
+     0
+    ],
+    [
+     "THE TWO CANCEL OUT.",
+     1
+    ]
+   ]
+  ],
+  [
+   22.313,
+   "So weight doesn't matter. Length does.",
+   [
+    [
+     "WEIGHT",
+     0
+    ],
+    [
+     "DOESN'T MATTER.",
+     0
+    ],
+    [
+     "LENGTH DOES.",
+     1
+    ]
+   ]
+  ],
+  [
+   24.985,
+   "A short thread has less far to go, on a steeper curve.",
+   [
+    [
+     "A SHORT THREAD",
+     0
+    ],
+    [
+     "HAS LESS FAR TO GO,",
+     0
+    ],
+    [
+     "ON A STEEPER CURVE.",
+     1
+    ]
+   ]
+  ],
+  [
+   28.865,
+   "A quarter of the length swings twice as fast. Old clocks were set this way.",
+   [
+    [
+     "A QUARTER",
+     0
+    ],
+    [
+     "OF THE LENGTH,",
+     0
+    ],
+    [
+     "TWICE AS FAST.",
+     1
+    ],
+    [
+     "THAT'S HOW",
+     0
+    ],
+    [
+     "OLD CLOCKS WERE SET.",
+     0
+    ]
+   ]
+  ],
+  [
+   34.312,
+   "Try it. Tie a key to a string. Then change only the length.",
+   [
+    [
+     "TRY IT.",
+     1
+    ],
+    [
+     "TIE A KEY",
+     0
+    ],
+    [
+     "TO A STRING.",
+     0
+    ],
+    [
+     "CHANGE ONLY",
+     1
+    ],
+    [
+     "THE LENGTH.",
+     0
+    ]
+   ]
+  ],
+  [
+   39.267,
+   "What swings near you right now?",
+   [
+    [
+     "WHAT SWINGS NEAR YOU",
+     0
+    ],
+    [
+     "RIGHT NOW?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   3.367,
+   {}
+  ],
+  [
+   "whoosh",
+   8.633,
+   {}
+  ],
+  [
+   "whoosh",
+   11.533,
+   {}
+  ],
+  [
+   "whoosh",
+   14.133,
+   {}
+  ],
+  [
+   "whoosh",
+   17.617,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   22.163,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "pop",
+   24.563,
+   {}
+  ],
+  [
+   "whoosh",
+   24.835,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   28.715,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "pop",
+   29.715,
+   {}
+  ],
+  [
+   "whoosh",
+   34.162,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   38.8,
+   {}
+  ]
+ ]
+}

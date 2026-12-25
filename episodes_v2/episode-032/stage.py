@@ -2,7 +2,7 @@
 import sys,math,os,numpy as np; sys.path.insert(0,'pipeline/v4'); import props; from props import Kit,smooth as sm
 BOOKS=[]; DESK_Z=0.; TOP=0.; HR=2.75; XP=1.12; RB=.20; LL=2.0; SLOW=4.; A0=.46; START=12
 who=dict(Bob=('ep005:K',(-2.05,-1.35,0,60),0),Luna=('ep009:U',(2.05,-1.30,0,-60),0)); bn=((-1.2,-6.6,4.2),(0,-.2,1.2),300)
-SHOTS={s:dict(N=n,who=['Bob','Luna'],cast=who,bounce=bn) for s,n in(('H',150),('T',150))}
+SHOTS={s:dict(N=n,who=['Bob','Luna'],cast=who,bounce=bn) for s,n in(('H',160),('T',150))}
 MASS=dict(steel=7850,cork=200)
 def swing(L,rho,f0=START,n=240):
     """pendulum with quadratic air drag on the ball; L in units. angle'' = -g/L sin - drag/m"""

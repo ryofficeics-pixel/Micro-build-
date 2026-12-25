@@ -20,7 +20,7 @@ def roll(sg,a0,f0,n=240):
                 if z<RM: z=RM; vz=-.35*vz if vz<-2 else 0.
                 vx*=1-.25*h
     return np.array(X),np.array(Z),np.array(T)
-who=dict(Bob=('ep005:K',(3.35,-1.15,0,150),0),Luna=('ep009:U',(-3.45,-.95,0,20),0)); bn=((-1.2,-6.6,4.2),(0,-.2,1.0),300)
+who=dict(Bob=('ep005:K',(.05,-1.75,0,-20),0),Luna=('ep009:U',(-2.45,-1.95,0,40),0)); bn=((-1.2,-6.6,4.2),(0,-.2,1.0),300)
 SHOTS={s:dict(N=n,who=['Bob','Luna'],cast=who,bounce=bn) for s,n in(('H',130),('T',150))}
 START=14
 def track(shot,sg):
@@ -31,7 +31,7 @@ def set_(G):
     K=Kit(G); bpy=K.bpy; shot=G['shot']; K.park(); gl=K.mat('glass',(.97,.99,.985),rough=0,trans=1,ior=1.47); q=np.linspace(0,TM,34); ro=RI+TH
     inn=[(RI*math.sin(a),RI-RI*math.cos(a)) for a in q]; out=[(ro*math.sin(a),RI-ro*math.cos(a)) for a in q]; rim=[(inn[-1][0]*.35+out[-1][0]*.65,HB+.022),(inn[-1][0]*.65+out[-1][0]*.35,HB+.022)]
     prof=out+rim+inn[::-1]
-    a=K.lathe('bowl',[(r,z+BASE+TH) for r,z in prof],gl,(-XB,0,0),128); b=K.lathe('dome',[(r,HB+.022-z) for r,z in prof],gl,(XB,0,0),128); f=K.lathe('bowlfoot',tight([(0,.012),(.50,.012),(.53,0),(.62,0),(.64,.02),(.60,BASE+.05),(.42,BASE+.02),(0,BASE-.02)]),gl,(-XB,0,0),96)
+    a=K.lathe('bowl',[(r,z+BASE+TH) for r,z in prof],gl,(-XB,0,0),128); b=K.lathe('dome',[(r,HB+.022-z) for r,z in prof][::-1],gl,(XB,0,0),128); f=K.lathe('bowlfoot',tight([(0,.012),(.50,.012),(.53,0),(.62,0),(.64,.02),(.60,BASE+.05),(.42,BASE+.02),(0,BASE-.02)]),gl,(-XB,0,0),96)
     for o in(a,b,f): o.visible_shadow=False
     for nm,sg,x0,cols in(('A',1,-XB,((.02,.10,.42),(.85,.83,.78))),('B',-1,XB,((.50,.03,.02),(.88,.80,.62)))):
         m,t,p=K.nt('marble'+nm); n=t.nodes.new; k=t.links.new; tc=n('ShaderNodeTexCoord'); w=n('ShaderNodeTexWave'); w.inputs['Scale'].default_value=1.6; w.inputs['Distortion'].default_value=5; w.inputs['Detail'].default_value=2; k(tc.outputs['Object'],w.inputs['Vector']); r=n('ShaderNodeValToRGB'); e=r.color_ramp.elements; e[0].position=.35; e[0].color=(*cols[0],1); e[1].position=.55; e[1].color=(*cols[1],1); k(w.outputs[0],r.inputs[0]); k(r.outputs[0],p.inputs['Base Color']); p.inputs['Roughness'].default_value=.06; p.inputs['Coat Weight'].default_value=1

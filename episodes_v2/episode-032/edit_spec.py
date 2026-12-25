@@ -1,5 +1,5 @@
 STORY=[('A',1,130,[("Which swings faster, heavy or light?",["WHICH SWINGS FASTER,","*HEAVY OR LIGHT?"])],None),
- ('W',1,140,[("One ball is steel. The other is cork.",["ONE BALL IS STEEL.","*THE OTHER IS CORK."]),("They swing together.",["*THEY SWING TOGETHER."])],None),
+ ('W',1,158,[("One ball is steel. The other is cork.",["ONE BALL IS STEEL.","*THE OTHER IS CORK."]),("They swing together.",["*THEY SWING TOGETHER."])],None),
  ('X',1,140,[("Now make one thread shorter.",["NOW MAKE","*ONE THREAD SHORTER."])],None),
  ('C',10,120,[("Two swings, for every one.",["TWO SWINGS,","*FOR EVERY ONE."])],None)]
 EXPL=[("Here's why. Gravity pulls harder on the heavy ball.",["HERE'S WHY.","GRAVITY PULLS HARDER","*ON THE HEAVY BALL."]),

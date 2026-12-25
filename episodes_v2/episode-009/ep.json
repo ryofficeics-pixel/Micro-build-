@@ -1,5 +1,5 @@
 {
- "dur": 42.9,
+ "dur": 42.833,
  "out": "MICRO_BUILD_EP009.mp4",
  "shots": [
   [
@@ -79,7 +79,7 @@
    "fn",
    "Y",
    44,
-   62
+   60
   ]
  ],
  "chords": [
@@ -332,7 +332,7 @@
    ]
   ],
   [
-   41.146,
+   41.172,
    "What would yours carry?",
    [
     [
