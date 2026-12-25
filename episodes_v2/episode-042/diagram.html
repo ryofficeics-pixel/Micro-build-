@@ -1,0 +1,16 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const OR='#ef7f1a',BL='#2f6fd0';
+// little worker, feet at y, height h (negative: upside down)
+const man=(x,y,h,a=1)=>{X.save();X.globalAlpha*=a;X.translate(x,y);X.scale(Math.abs(h)/300,h/300);rect(-34,-120,26,120,'#4a4034',4,INK,6);rect(8,-120,26,120,'#4a4034',4,INK,6);rect(-46,-215,92,105,'#3f9a45',14,INK,6);disc(0,-245,32,'#e8b58e',INK,6);X.beginPath();X.arc(0,-250,38,Math.PI,0);X.closePath();X.fillStyle='#f3b01c';X.fill();X.strokeStyle=INK;X.lineWidth=6;X.stroke();rect(-40,-14,38,16,BL,4,INK,4);rect(4,-14,38,16,BL,4,INK,4);X.restore()};
+const seg=(P,u,c,w)=>{let a=P[0],b=P[1];if(u>0)line([a,[a[0]+(b[0]-a[0])*u,a[1]+(b[1]-a[1])*u]],c,w)};
+const wall=()=>{rect(520,560,26,290-10,INK,2);rect(520,870,26,290,INK,2)};
+const HAT=[250,790],FT=[250,1060],HL=[533,860];const on=(p,x)=>[x,p[1]+(HL[1]-p[1])*(x-p[0])/(HL[0]-p[0])];
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('LIGHT GOES EVERYWHERE',S(0,.3,R));man(540,1130,470);let u=k(.15,.45);for(let i=0;i<9;i++){let a=-Math.PI+i*Math.PI/8;seg([[540,700],[540+Math.cos(a)*330,700+Math.sin(a)*230]],u,OR,9)}for(let i=0;i<8;i++){let a=-Math.PI/2+(i-3.5)*.75;if(Math.sin(a)<.9)seg([[540,1110],[540+Math.cos(a)*380,1110+Math.sin(a)*200]],k(.4,.7),BL,9)}},
+ (r,d,k)=>{head('PAPER ALONE: A BLUR',S(0,.4,r));man(250,1080,340);rect(850,560,34,600,'#fff',4,INK,8);for(let i=0;i<5;i++){seg([[250,760],[850,600+i*125]],k(.1+.03*i,.3+.03*i),OR,7);seg([[250,1070],[850,600+i*125]],k(.25+.03*i,.45+.03*i),BL,7)}txt('all mixed',830,1230,56,INK,'center',k(.5,.6))},
+ (r,d,k)=>{head('ONE RAY PER SPOT',S(0,.4,r));man(250,1080,340);wall();rect(850,560,34,600,'#fff',4,INK,8);[640,760,980,1100].forEach((y,i)=>seg([HAT,[520,y]],k(.1+.03*i,.25+.03*i),'#f3c08a',7));seg([HAT,on(HAT,850)],k(.35,.65),OR,14);txt('hole',600,800,52,RED,'left',k(.2,.3))},
+ (r,d,k)=>{head('THE LINES CROSS',S(0,.4,r));man(250,1080,340);wall();rect(850,560,34,600,'#fff',4,INK,8);seg([HAT,on(HAT,850)],k(.08,.35),OR,13);seg([FT,on(FT,850)],k(.2,.5),BL,13);let t=on(HAT,850)[1],b=on(FT,850)[1];al(k(.5,.65),()=>{X.save();X.translate(948,0);man(0,b-8,-(t-b+24)*1.05);X.restore()})},
+ (r,d,k)=>{head('YOUR EYE TOO',S(0,.4,r));man(170,1050,280);X.beginPath();X.arc(740,900,230,0,7);X.fillStyle='#fff';X.fill();X.strokeStyle=INK;X.lineWidth=11;X.stroke();rect(496,850,30,100,'#8a5a2c',10,INK,6);let H2=[515,900],q=(p,x)=>[x,p[1]+(H2[1]-p[1])*(x-p[0])/(H2[0]-p[0])],h=[170,800],f=[170,1040];seg([h,q(h,930)],k(.1,.35),OR,12);seg([f,q(f,930)],k(.15,.4),BL,12);txt('hole of the eye',520,1200,50,INK,'center',k(.2,.3));al(k(.5,.65),()=>{man(740,770,-0.01);txt('brain: flip!',800,600,60,RED)})},
+ (r,d,k)=>{head('TRY IT AT HOME',S(0,.4,r));rect(100,620,230,420,'#dff0fb',6,INK,10);line([[215,620],[215,1040]],INK,8);line([[100,830],[330,830]],INK,8);rect(520,720,300,240,'#b98a52',6,INK,10);rect(806,730,16,220,'#fff',2,INK,5);disc(520,840,10,'#fff',INK,5);seg([[330,650],[800,939]],k(.2,.45),OR,10);seg([[330,1010],[800,725]],k(.25,.5),BL,10);txt('window',215,1110,52,INK);txt('pinhole',520,1030,52,INK,'center',k(.2,.3));txt('baking paper',850,680,48,INK,'center',k(.35,.45))}
+])}
+</script>

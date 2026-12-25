@@ -135,3 +135,22 @@ def coin(K,name,r,h,m,at=(0,0,0),rot=0.,seg=160,rings=40):
             z=0. if x>.90 else -.05*r*e(.90-x,.006); g=.52+.07*np.tanh(6*math.cos(8*q)); z+=.04*r*e(g-x,.008)-.04*r*e(.24-x,.008); u=((q*36/(2*np.pi))%1-.5)*2*np.pi*.79/36; z+=.03*r*e(.018-math.hypot(u,x-.79),.004); V.append((r*x*math.cos(q),r*x*math.sin(q),h+z))
     L=4+rings; F=[(0,1+(j+1)%seg,1+j) for j in range(seg)]+[(1+i*seg+j,1+i*seg+(j+1)%seg,1+(i+1)*seg+(j+1)%seg,1+(i+1)*seg+j) for i in range(L-1) for j in range(seg)]+[tuple(1+(L-1)*seg+j for j in range(seg))]
     o=K.mesh(name,V,F,m); o.location=at; o.rotation_euler=(0,0,rot); return o
+def dusk(bpy,env=.10,sun=0.,fill=.25):
+    """evening: the room's daylight turned down (called from a shot's tweak)"""
+    for n in bpy.context.scene.world.node_tree.nodes:
+        if n.type=='BACKGROUND':
+            i=n.inputs[1]
+            for l in list(i.links): bpy.context.scene.world.node_tree.links.remove(l)
+            i.default_value=(i.default_value or 1.)*env
+    bpy.data.objects['sun'].data.energy*=sun; bpy.data.objects['bounce'].data.energy*=fill
+def torch(K,name,path,E,aim,r=.17,size=.022,cone=70,col=(1.,.86,.66)):
+    """a small flashlight; path(frame)->(x,y,z) of its lamp, aim (x,y,z), E(frame) its power. Small lamp = sharp shadows"""
+    bpy=K.bpy; al=K.mat(name+'M',(.62,.05,.04),rough=.35,coat=.3); mt=K.mat(name+'R',(.75,.75,.77),rough=.2,metal=1); body=K.lathe(name+'body',[(0,-1.75),(.10,-1.75),(.12,-1.72),(.12,-.62),(r*.95,-.30),(r,-.27),(r,.02),(r*.93,.05),(r*.88,.02),(r*.86,-.02),(.05,-.16),(0,-.17)],al,(0,0,0),56); ring=K.lathe(name+'ring',[(r*.99,-.20),(r*1.06,-.18),(r*1.06,-.10),(r*.99,-.08)],mt,(0,0,0),56)
+    m,t,p=K.nt(name+'L'); t.nodes.remove(p); e=t.nodes.new('ShaderNodeEmission'); e.inputs[0].default_value=(*col,1); e.inputs[1].default_value=14.; t.links.new(e.outputs[0],next(x for x in t.nodes if x.type=='OUTPUT_MATERIAL').inputs[0]); disc=K.lathe(name+'disc',[(0,.0),(r*.86,.0),(r*.86,-.01)],m,(0,0,0),40)
+    l=bpy.data.lights.new(name,'SPOT'); l.shadow_soft_size=size; l.spot_size=math.radians(cone); l.spot_blend=.35; l.color=col; lo=bpy.data.objects.new(name+'spot',l); K.col.objects.link(lo)
+    for f in range(K.F0,K.F0+K.T):
+        P=K.V(path(f)); q=(K.V(aim)-P).normalized(); a=q.to_track_quat('Z','Y'); b=q.to_track_quat('-Z','Y')
+        for o in(body,ring,disc): o.rotation_mode='QUATERNION'; o.rotation_quaternion=a; o.location=P; o.keyframe_insert('location',frame=f); o.keyframe_insert('rotation_quaternion',frame=f)
+        lo.rotation_mode='QUATERNION'; lo.rotation_quaternion=b; lo.location=P+q*.07; lo.keyframe_insert('location',frame=f); lo.keyframe_insert('rotation_quaternion',frame=f); l.energy=E(f); l.keyframe_insert('energy',frame=f)
+    for o in(body,ring,disc): o.visible_shadow=False
+    return body

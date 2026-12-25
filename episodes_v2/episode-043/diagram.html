@@ -1,0 +1,18 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const YL='#f0b429',GY='#5b636d',FL=1130,WX=900;
+const man=(x,y,h)=>{X.save();X.translate(x,y);X.scale(h/300,h/300);rect(-34,-120,26,120,'#4a4034',4,INK,6);rect(8,-120,26,120,'#4a4034',4,INK,6);rect(-46,-215,92,105,'#3f9a45',14,INK,6);disc(0,-245,32,'#e8b58e',INK,6);X.beginPath();X.arc(0,-250,38,Math.PI,0);X.closePath();X.fillStyle='#f3b01c';X.fill();X.strokeStyle=INK;X.lineWidth=6;X.stroke();X.restore()};
+const lamp=(x,y)=>{rect(x-120,y-24,90,48,'#c23a34',10,INK,7);poly([[x-34,y-24],[x-4,y-42],[x-4,y+42],[x-34,y+24]],'#d9dce0',INK,7);disc(x,y,16,YL,INK,5)};
+const seg=(a,b,u,c,w)=>{if(u>0)line([a,[a[0]+(b[0]-a[0])*u,a[1]+(b[1]-a[1])*u]],c,w)};
+const LY=1010,BX=590,BH=250;const topY=lx=>LY+(FL-BH-LY)*(WX-lx)/(BX-lx);
+const room=()=>{line([[70,FL],[1000,FL]],INK,9);rect(WX,440,26,FL-440,'#fff',2,INK,7)};
+const fan=(lx,u)=>{for(let i=0;i<7;i++){let y=470+i*105;let hit=LY+(y-LY)*(BX-lx)/(WX-lx),bl=hit>FL-BH;let q=bl?[BX-20,hit]:[WX,y];if(q[1]<FL)seg([lx,LY],q,u,YL,7)}seg([lx,LY],[WX,topY(lx)],u,RED,9)};
+const shade=(lx,a)=>al(a,()=>rect(WX,topY(lx),26,FL-topY(lx),GY));
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('LIGHT GOES STRAIGHT',S(0,.3,R));room();lamp(200,LY);fan(200,k(.2,.6));man(BX,FL,BH)},
+ (r,d,k)=>{head('SHADOW: NO LIGHT',S(0,.4,r));room();lamp(200,LY);fan(200,1);man(BX,FL,BH);shade(200,k(.2,.4));arrow(1000,topY(200),1000,FL,GY,18,k(.4,.6));},
+ (r,d,k)=>{head('LINES SPREAD OUT',S(0,.4,r));disc(120,860,22,YL,INK,7);let u=k(.05,.4);for(let i=-3;i<=3;i++)seg([120,860],[980,860+i*110],u,YL,8);[[350,.268],[620,.581],[890,.895]].forEach(([x,q],i)=>al(k(.35+.1*i,.45+.1*i),()=>{let h=330*q;line([[x,860-h],[x,860+h]],RED,10);line([[x-20,860-h],[x+20,860-h]],RED,10);line([[x-20,860+h],[x+20,860+h]],RED,10)}))},
+ (r,d,k)=>{head('LAMP CLOSE: GIANT',S(0,.4,r));room();let l=200+255*k(.2,.6);shade(l,1);lamp(l,LY);fan(l,1);man(BX,FL,BH)},
+ (r,d,k)=>{head('THE SUN IS FAR',S(0,.4,r));room();for(let i=0;i<6;i++){let y=500+i*105,b=y>FL-BH;seg([60,y],[b?BX-25:WX,y],k(.05+.03*i,.3+.03*i),YL,9)}seg([60,FL-BH],[WX,FL-BH],k(.3,.55),RED,9);al(k(.5,.65),()=>rect(WX,FL-BH,26,BH,GY));man(BX,FL,BH);txt('sunlight',220,450,54,INK)},
+ (r,d,k)=>{head('TRY IT IN THE DARK',S(0,.4,r));rect(60,440,960,760,'#2a323c',24);rect(700,480,290,680,'#d9c9a4',6);let g=1+.25*Math.sin(r*1.8);const hand=(x,y,s,c,o)=>{X.save();X.translate(x,y);X.scale(s,s);X.beginPath();X.ellipse(0,30,52,62,0,0,7);X.fillStyle=c;X.fill();for(let i=0;i<4;i++){X.save();X.translate(-39+i*26,-20);X.rotate((-1.5+i)*.10);X.beginPath();X.roundRect(-12,-95+(i==0||i==3?18:0),24,110,12);X.fill();X.restore()}X.save();X.translate(48,20);X.rotate(.9);X.beginPath();X.roundRect(-12,-70,24,80,12);X.fill();X.restore();X.restore()};hand(845,830,1.75*g,'#1c222a');rect(110,830,50,110,'#10161b',10,'#dfeaf0',6);disc(166,860,12,YL);poly([[172,860],[700,560],[700,1130]],'rgba(240,180,41,.16)');hand(330+60*Math.sin(r*1.8),850,.8,'#e8b58e');txt('phone',160,1010,48,'#fff')}
+])}
+</script>
