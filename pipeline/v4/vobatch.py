@@ -9,11 +9,13 @@ B=int(sys.argv[2])
 for go in range(4):
     L=[q for q in json.load(open(sys.argv[1])) if not os.path.exists(q[1])]
     if not L: break
+    L.sort(key=lambda q:len(q[0]))      # similar lengths together
     for i in range(0,len(L),B):
-        b=sorted(L[i:i+B],key=lambda q:len(q[0])); t=time.time(); torch.manual_seed((int(hashlib.sha256(''.join(q[0] for q in b).encode()).hexdigest()[:8],16)+cfg['seed']+7919*go)%2**31)
-        w,sr=m.generate_voice_clone(text=[q[0] for q in b],language=[cfg['language']]*len(b),voice_clone_prompt=pr); bad=0
+        b=sorted(L[i:i+B],key=lambda q:len(q[0])); t=time.time(); cap=int(12.5*(max(len(q[0].split()) for q in b)/1.5+2)); torch.manual_seed((int(hashlib.sha256(''.join(q[0] for q in b).encode()).hexdigest()[:8],16)+cfg['seed']+7919*go)%2**31)
+        w,sr=m.generate_voice_clone(text=[q[0] for q in b],language=[cfg['language']]*len(b),voice_clone_prompt=pr,max_new_tokens=cap)      # cap: a line that never ends would hold up the batch
+        bad=0
         for (x,o),y in zip(b,w):
             n=len(x.split()); d=len(y)/sr
-            if d<.3 or np.abs(y).max()<.02 or not n/5<=d<=n/1.2+1: bad+=1; print('RETRY',round(d,2),x,flush=True); continue
+            if d<.3 or np.abs(y).max()<.02 or not n/5<=d<=n/1.2+1 or d>=(cap-3)/12.5: bad+=1; print('RETRY',round(d,2),x,flush=True); continue
             Path(o).parent.mkdir(parents=True,exist_ok=True); sf.write(o+'.tmp.wav',y,sr,subtype='PCM_16'); os.replace(o+'.tmp.wav',o)
         d=sum(len(y)/sr for y in w); print(f'batch {len(b)} lines, {d:.0f} s of speech in {time.time()-t:.0f} s, retry {bad}',flush=True)
