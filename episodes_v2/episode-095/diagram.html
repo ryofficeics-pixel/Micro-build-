@@ -1,0 +1,14 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const BL='#2f6fd0',OR='#f2a03c';
+// jar seen from the side: ring that turns, content w: 0 empty, 1 water (stays upright), 2 ice (turns)
+const jar=(x,y,R,a,w,c)=>{disc(x,y,R,w==1?OR:w==2?'#cfeaf5':'#fff',INK,12);disc(x,y,R-R*.09,'rgba(0,0,0,0)',c,R*.09);X.save();X.translate(x,y);X.rotate(a);for(let i=0;i<4;i++){X.rotate(Math.PI/2);rect(-R*.07,-R*1.0,R*.14,R*.17,i?'#fff':RED,3,INK,5)}if(w==2)for(let i=0;i<3;i++){X.rotate(1.05);line([[-R*.66,0],[R*.66,0]],'#7fb6d0',7)}X.restore();if(w==1){for(const q of[-.3,.05,.4])line([[x-R*.45,y+R*q],[x-R*.15,y+R*q-9],[x+R*.15,y+R*q],[x+R*.45,y+R*q-9]],'#fff',7)}};
+const bar=(y,p,l1)=>{rect(170,y,740,96,'#fff',10,INK,11);rect(174,y+4,732*p,88,BL,8);rect(174+732*p,y+4,732*(1-p),88,RED,8);if(l1){txt('move',174+366*p,y+64,54,'#fff');if(1-p>.25)txt('spin',174+732*p+366*(1-p),y+64,54,'#fff');else txt('spin',174+732*p+366*(1-p),y+170,54,RED)}};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('MOVE AND SPIN',S(0,.3,R));const x=300+(r*150)%480;line([[90,1106],[990,1106]],INK,14);jar(x,970,128,(x-300)/128,0,'#3a6ea8');arrow(x+155,970,x+290,970,BL,24,k(.2,.35));al(k(.5,.65),()=>{X.beginPath();X.arc(x,970,180,-2.2,-1.0);X.strokeStyle=RED;X.lineWidth=22;X.stroke();poly([[x+180*Math.cos(-1)+36,970+180*Math.sin(-1)+34],[x+180*Math.cos(-1)+26,970+180*Math.sin(-1)-24],[x+180*Math.cos(-1)-28,970+180*Math.sin(-1)+20]],RED)})},
+ (r,d,k)=>{head('ENERGY FROM HEIGHT',S(0,.4,r));poly([[140,700],[940,1150],[140,1150]],'#dcb27a',INK,12);const u=k(.2,.9)**2,x=190+600*u,L=85;jar(x+42,728+(x-190)*.5625-L*1.02+14,L,x/L,0,'#3a6ea8');arrow(80,1150,80,705,RED,16);txt('height',250,1080,56,INK)},
+ (r,d,k)=>{head('ALL RIM',S(0,.4,r));jar(540,730,200,r*2,0,'#3a6ea8');al(k(.35,.5),()=>bar(1080,.55,1))},
+ (r,d,k)=>{head('WATER BARELY SPINS',S(0,.4,r));jar(540,850,270,r*2,1,'#c0392b')},
+ (r,d,k)=>{head('INTO SPEED',S(0,.4,r));const g=(x,y,s,w,c)=>jar(x,y,s,r*2,w,c);g(180,640,90,0,'#3a6ea8');g(180,960,90,1,'#c0392b');const b=(y,p)=>{rect(310,y,600,96,'#fff',10,INK,10);rect(314,y+4,592*p,88,BL,6);rect(314+592*p,y+4,592*(1-p),88,RED,6)};b(592,.55);b(912,.87);txt('move',450,656,50,'#fff');txt('spin',780,656,50,'#fff');txt('move',560,976,50,'#fff')},
+ (r,d,k)=>{head('FROZEN',S(0,.4,r));jar(540,730,200,r*2,2,'#c0392b');al(k(.35,.5),()=>bar(1080,.65,1))}
+])}
+</script>
