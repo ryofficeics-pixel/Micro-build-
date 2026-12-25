@@ -1,5 +1,5 @@
 <!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="../../pipeline/v4/dlib.js"></script><script>
-const DUR=17.2,WOOD='#c99a5e';
+const DUR=20.4,WOOD='#c99a5e';
 const batt=(x,y,s=1)=>{X.save();X.translate(x,y);X.scale(s,s);X.fillStyle='#8d8b86';X.fillRect(-48,-262,34,18);X.fillRect(12,-262,38,18);X.fillStyle='#d6d2c8';X.beginPath();X.roundRect(-70,-246,140,60,[10,10,0,0]);X.fill();X.fillStyle='#e2781c';X.fillRect(-70,-188,140,8);X.fillStyle='#1b4a8c';X.fillRect(-70,-180,140,180);txt('9V',0,-95,74,'#fff');X.restore()};
 // lever: pivot at (px,py), angle a, arms in px
 const lever=(px,py,a,l,r,f)=>{X.save();X.fillStyle=INK;X.beginPath();X.moveTo(px,py+8);X.lineTo(px-52,py+100);X.lineTo(px+52,py+100);X.closePath();X.fill();X.translate(px,py);X.rotate(a);X.fillStyle=WOOD;X.beginPath();X.roundRect(-l,-20,l+r,28,12);X.fill();f&&f();X.restore()};
@@ -13,8 +13,12 @@ function draw(R){bg(R);
  sec(R,8.5,12.75,()=>{head('TEN TIMES FURTHER OUT',S(8.5,8.9,R));let w=S(8.9,11.1,R),a=S(11.15,11.8,R)*.115,st=1+9*w,wk=w>0&&w<1;
    lever(PX,PY-60,a,165,U*10.55,()=>{batt(-U,-20,.95);for(let i=1;i<=10;i++){let on=st>=i-.05;X.fillStyle=on?GRN:'rgba(29,43,58,.35)';X.fillRect(i*U-4,14,8,24)}img('A',wk?Math.floor(R*15):3,st*U,-14,.62)});
    pop(Math.round(st)+(Math.round(st)==1?' step':' steps'),600,1010,110,GRN,S(8.9,9.2,R));txt('1 Bob × 10 steps = 10 Bobs × 1 step',540,1130,46,INK,'center',S(11.3,11.7,R))});
- sec(R,12.7,0,()=>{head('LONG HANDLE, SHORT BITE',S(12.7,13.1,R));let a=-S(14.4,15.6,R)*.20;X.save();X.fillStyle='#7aa98a';X.beginPath();X.moveTo(150,1240);X.lineTo(150,960);X.quadraticCurveTo(160,880,205,850);X.lineTo(205,800);X.lineTo(325,800);X.lineTo(325,850);X.quadraticCurveTo(370,880,380,960);X.lineTo(380,1240);X.closePath();X.fill();X.restore();
+ sec(R,12.7,16.95,()=>{head('LONG HANDLE, SHORT BITE',S(12.7,13.1,R));let a=-S(14.4,15.6,R)*.20;X.save();X.fillStyle='#7aa98a';X.beginPath();X.moveTo(150,1240);X.lineTo(150,960);X.quadraticCurveTo(160,880,205,850);X.lineTo(205,800);X.lineTo(325,800);X.lineTo(325,850);X.quadraticCurveTo(370,880,380,960);X.lineTo(380,1240);X.closePath();X.fill();X.restore();
    let lift=S(14.4,15.6,R);X.save();X.translate(210,790);X.rotate(-lift*.16);X.fillStyle='#d8a020';X.beginPath();X.roundRect(-18,-42,146,50,[16,16,4,4]);X.fill();for(let i=0;i<8;i++){X.beginPath();X.arc(-8+i*18,8,9,0,7);X.fill()}X.restore();
    X.save();X.translate(215,728);X.rotate(a);X.fillStyle='#59636e';X.beginPath();X.roundRect(-34,-26,800,44,20);X.fill();X.beginPath();X.moveTo(100,10);X.lineTo(142,10);X.lineTo(142,82);X.lineTo(112,82);X.lineTo(122,62);X.lineTo(104,56);X.closePath();X.fill();arrow(716,170,716,40+0*lift,GRN,20,S(13.9,14.2,R));X.restore();
    dim(215,335,600,RED,'',S(15.0,15.4,R));txt('short',275,545,46,RED,'center',S(15.1,15.4,R));dim(215,930,480,GRN,'',S(14.2,15,R));txt('long',572,425,54,GRN,'center',S(14.6,15,R))});
+ // experiment for the viewer
+ sec(R,16.9,0,()=>{let r=R-16.9;head('TRY IT AT HOME',S(0,.4,r));let gy=1040,a=.16-.30*S(1.6,2.6,r),px=350,py=gy-66;X.fillStyle='#8a5a36';X.fillRect(60,gy,960,18);X.fillStyle='#e09a20';X.beginPath();X.arc(px,gy-30,30,0,7);X.fill();X.fillStyle='#f0d6a8';X.beginPath();X.arc(px,gy-30,20,0,7);X.fill();X.fillStyle='#333';X.beginPath();X.arc(px,gy-30,6,0,7);X.fill();
+   X.save();X.translate(px,py);X.rotate(-a);X.fillStyle='#f0cf6a';X.beginPath();X.roundRect(-170,-12,800,22,6);X.fill();for(let i=0;i<26;i++){X.fillStyle=INK;X.fillRect(-150+i*30,-12,3,i%5?8:14)}X.fillStyle='#5b3f7a';X.beginPath();X.roundRect(-185,-92,200,78,8);X.fill();X.fillStyle='#fffaf0';X.fillRect(-10,-84,20,62);if(r>1.3)arrow(600,-190,600,-24,GRN,22,S(1.3,1.6,r));X.restore();
+   txt('book',300,760,50,INK,'center',S(.4,.7,r));txt('pencil',px+10,1110,50,INK,'center',S(.7,1.0,r));txt('push far out',800,640,50,GRN,'center',S(1.3,1.6,r))});
 }</script>

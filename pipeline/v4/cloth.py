@@ -19,7 +19,7 @@ bm=bmesh.new(); bm.from_mesh(col.data); dl=bm.verts.layers.deform.verify(); hand
 kill=[v for v in bm.verts if (gi is not None and v[dl].get(gi,0)<.5) or sum(v[dl].get(h,0) for h in hd)>.6 or sum(v[dl].get(h,0) for h in hands)>.6]; bmesh.ops.delete(bm,geom=kill,context='VERTS'); bm.to_mesh(col.data); bm.free(); print('collision verts',len(col.data.vertices))
 keep={o.name for o in(arm,col)}; allo=[o for o in bpy.data.objects if o.type=='MESH' and o is not col]
 for o in allo: o.hide_viewport=True
-def collide(o,th): m=o.modifiers.new('coll','COLLISION'); o.collision.thickness_outer=th; o.collision.thickness_inner=.02; o.collision.cloth_friction=3; o.collision.damping=.3; o.collision.use_culling=False
+def collide(o,th): m=o.modifiers.new('coll','COLLISION'); o.collision.thickness_outer=th; o.collision.thickness_inner=float(os.environ.get('INNER','.02')); o.collision.cloth_friction=3; o.collision.damping=.3; o.collision.use_culling=False
 os.environ.get('NOCOL') or collide(col,.006)
 res={}
 def sim(o,pin,ease,hold=1.,quality=8,mass=.22,bend=.6,tens=20,coll=.004,grow=0):
@@ -58,7 +58,7 @@ def sim(o,pin,ease,hold=1.,quality=8,mass=.22,bend=.6,tens=20,coll=.004,grow=0):
     g=o.vertex_groups.new(name='pin'); w=pin(z); [g.add([i],float(x),'REPLACE') for i,x in enumerate(w) if x>0]
     c=o.modifiers.new('cloth','CLOTH'); k=[m.name for m in o.modifiers].index('cloth'); a=[m.type for m in o.modifiers].index('ARMATURE'); o.modifiers.move(k,a+1); q=c.settings
     q.quality=quality; q.mass=mass; q.tension_stiffness=q.compression_stiffness=tens; q.shear_stiffness=tens*.4; q.bending_stiffness=bend; q.tension_damping=q.compression_damping=8; q.shear_damping=6; q.bending_damping=.6; q.air_damping=1.2; q.vertex_group_mass='pin'; q.pin_stiffness=hold; q.shrink_min=-ease
-    y=c.collision_settings; y.use_collision=True; y.collision_quality=4; y.distance_min=coll; y.use_self_collision=False; y.impulse_clamp=0; c.point_cache.frame_start=1; c.point_cache.frame_end=T
+    y=c.collision_settings; y.use_collision=True; y.collision_quality=int(os.environ.get('CQ','4')); y.distance_min=coll; y.use_self_collision=False; y.impulse_clamp=0; c.point_cache.frame_start=1; c.point_cache.frame_end=T
     ix=np.where(w>=1)[0]; DBG=[]
     fr=[]
     for f in range(1,T+1):
@@ -80,7 +80,8 @@ def sim(o,pin,ease,hold=1.,quality=8,mass=.22,bend=.6,tens=20,coll=.004,grow=0):
 J=lambda n:np.array(arm.matrix_world@arm.data.bones[n].head_local); sh,pel,nk=J('upperarm_l'),J('pelvis'),J('neck_01'); ramp=lambda a,b,x:np.clip((x-a)/(b-a),0,1)
 zt=np.array([(tr.matrix_world@v.co).z for v in tr.data.vertices]); zw=zt.max()
 which=os.environ.get('ONLY','tsv'); LIM=dict()
-if 't' in which: sim(tr,lambda z:np.where(z[:,2]>zw-.035,1,np.maximum(.16,ramp(zw-.10,zw-.035,z[:,2])*.35)),.03,hold=9.,mass=.32,bend=1.2,coll=.004,grow=lambda z:.004*ramp(zw-.1,zw-.4,z[:,2]))
+HD=float(os.environ.get('HOLD','9')); QL=int(os.environ.get('QL','8'))      # hard knee bends: INNER=.045 CQ=8 QL=16 HOLD=16
+if 't' in which: sim(tr,lambda z:np.where(z[:,2]>zw-.035,1,np.maximum(.16,ramp(zw-.10,zw-.035,z[:,2])*.35)),.03,quality=QL,hold=HD,mass=.32,bend=1.2,coll=.004,grow=lambda z:.004*ramp(zw-.1,zw-.4,z[:,2]))
 if 's' in which: sim(shirt,lambda z:np.where((z[:,2]>sh[2]-.01)&(np.abs(z[:,0])<sh[0]),1,np.where(np.abs(z[:,0])>=sh[0],.8,.25+.45*ramp(sh[2]-.38,sh[2]-.12,z[:,2]))),.02,hold=45.,mass=.18,bend=.35,coll=.003,grow=lambda z:.004+.007*ramp(sh[2]-.05,sh[2]-.35,z[:,2]))
 if 'v' in which: sim(vest,lambda z:np.where(z[:,2]>sh[2]+.005,1,.12),.0,hold=8.,mass=.25,bend=1.0,coll=.004)
 np.savez(ED+f'cl_{shot}_{nm}.npz',DRIFT=DRIFT,**res); print('SAVED cloth',shot,nm,flush=True)

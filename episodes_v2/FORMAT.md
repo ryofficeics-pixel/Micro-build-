@@ -1,7 +1,7 @@
-# v2 episode format (30 s or longer)
+# v2 episode format (37 s or longer)
 
 **Hard rules (operator, 2026-12-24).** `pipeline/v4/finish.py` checks 1-4 and refuses to pass an episode that breaks them.
-1. At least 30 seconds.
+1. Animation at least 17 s, explainer at least 20 s, total at least 37 s.
 2. No jittering sound, no sudden high pitch. Everything except the voice stays below about 2 kHz.
 3. The first 3-4 seconds ask an engaging question or name the topic.
 4. File size around 20 MB (17-22).
@@ -13,7 +13,8 @@
 | Hook | 0-3 s | Danger on frame 0. Narrator asks the question. |
 | Doubt | 2-4 s | Why the obvious way fails. |
 | Physics fix | 3-5 s | Same object, used differently. Show the giant world. |
-| Explainer | 14-18 s | Animated diagram: why it failed, what changed, the law with one number, where you see it at home. |
+| Close-up | 3 s+ | Faces, or the law at work, from close by. |
+| Explainer | 20 s+ | Animated diagram: why it failed, what changed, the law with one number, where you see it, then "Try it at home". |
 | Payoff | 3-4 s | Back in the real scene. End on a question to the viewer. |
 
 **Rules**

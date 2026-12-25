@@ -1,3 +1,4 @@
+import sys; sys.path.insert(0,'pipeline/v4'); from follow import path,orbit
 import os,math,numpy as np
 L=lambda a,b,u:tuple(x*(1-u)+y*u for x,y in zip(a,b)); sm=lambda u:(lambda t:t*t*(3-2*t))(min(1,max(0,u)))
 W_=os.environ['MB_V2_WORK']; PB=np.load(W_+'/v3/perf_B.npz',allow_pickle=True); HB=PB['Luna_pose'].astype(float)[:,list(PB['Luna_names']).index('head')][:,:3,3]
@@ -9,3 +10,5 @@ def camY(f,u): u=(f-1)/107; return L((1.8,-7.1,1.6),(1.4,-6.8,1.4),sm(u)),L((-.0
 def clearer(bpy): c=bpy.context.scene.cycles; c.transmission_bounces=12; c.max_bounces=14
 J=dict(tweak=clearer,blend='v4/ep005/wJ.blend',N=162); K=dict(tweak=clearer,blend='v4/ep005/wK.blend',N=108)
 SHOTS=dict(A=dict(J,cam=camA),X=dict(J,cam=camX),C=dict(J,cam=camC),Y=dict(K,cam=camY),B=dict(blend='v4/ep005/wB.blend',N=60,shake=.006,cam=camB))
+Q_=path('v4/ep005/perf_K.npz'); W_c=orbit(Q_,30,3.2,up=.1,drop=.35,lens=44,fs=.6)
+SHOTS['W']=dict(K,cam=W_c)      # added close-up

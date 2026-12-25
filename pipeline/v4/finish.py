@@ -1,11 +1,14 @@
-"""python finish.py episode_dir : ep.json -> mix, grade, captions, ~20 MB MP4, automatic checks. Hard rules: >=30 s, ~20 MB, question in first 4 s, clean sound.
+"""python finish.py episode_dir : ep.json -> mix, grade, captions, ~20 MB MP4, automatic checks. Hard rules: animation >=17 s + explainer >=20 s (>=37 s in all), ~20 MB, question in first 4 s, clean sound.
 ep.json: dur, shots[[kind,dir,prefix,first,count]], vo[[t,text,[[caption,hot]..]]], steps[[t,gain,pan]], fx[[name,t,kwargs]], chords, out"""
 import sys,json,subprocess,os,re,glob,numpy as np; from pathlib import Path; from PIL import Image,ImageDraw,ImageFont,ImageFilter
 sys.path.insert(0,str(Path(__file__).parent)); from sound import *
 E=Path(sys.argv[1]).resolve(); J=json.load(open(E/'ep.json')); D=J['dur']; NF=round(D*30); W,H=1080,1920; IX=json.load(open(E/'vo/index.json')); FR=[]
 for kind,d,p,a,n in J['shots']: FR+=[(kind,E/d/f'{p}_{a+i:04d}.png',i) for i in range(n)]
 errs=[]; assert len(FR)==NF,(len(FR),NF)
-if D<30: errs.append('shorter than 30 s')
+story=sum(q[4] for q in J['shots'] if q[0]!='diagram')/30; expl=sum(q[4] for q in J['shots'] if q[0]=='diagram')/30
+if story<17: errs.append(f'animation {story:.1f} s, needs 17')
+if expl<20: errs.append(f'explainer {expl:.1f} s, needs 20')
+if D<37: errs.append('shorter than 37 s')
 if not any(t+IX[x][1]<=4.05 and '?' in x for t,x,_ in J['vo']): errs.append('no question finished in the first 4 s')
 end=0; M=Mix(D); caps=[]
 for t,x,ch in J['vo']:
@@ -52,4 +55,4 @@ if __name__=='__main__':
     run('-i',tmp,*v,'-pass',1,'-an','-f','null','-'); run('-i',tmp,'-i',E/'mix.wav',*v,'-pass',2,'-af','loudnorm=I=-15:TP=-2:LRA=9,aresample=192000,alimiter=limit=0.72:attack=2:release=60:level=false,aresample=48000','-c:a','aac','-b:a','192k','-movflags','+faststart','-shortest',out); tmp.unlink()
     r=subprocess.run(['ffmpeg','-hide_banner','-nostats','-i',str(out),'-vf','blackdetect=d=0.05,freezedetect=n=-60dB:d=0.4','-af','ebur128=peak=true:framelog=quiet','-f','null','-'],capture_output=True,text=True).stderr
     I=float(re.findall(r'I:\s+(-[\d.]+) LUFS',r)[-1]); pk=float(re.findall(r'Peak:\s+(-?[\d.]+)',r)[-1]); mb=out.stat().st_size/1e6; bad=re.findall(r'(?:black_start|freeze_start)[^\n]*',r); pr=json.loads(subprocess.run(['ffprobe','-v','error','-show_entries','stream=width,height,nb_frames,duration','-of','json',str(out)],capture_output=True,text=True).stdout)['streams'][0]
-    ok=float(pr['duration'])>=30 and int(pr['nb_frames'])==NF and 17<=mb<=22 and pk<=-1 and -17<I<-13.5 and not bad; print('PASS' if ok else 'FAIL',pr,f'{mb:.1f} MB, {I} LUFS, peak {pk} dB',bad); sys.exit(not ok)
+    ok=float(pr['duration'])>=37 and int(pr['nb_frames'])==NF and 17<=mb<=22 and pk<=-1 and -17<I<-13.5 and not bad; print('PASS' if ok else 'FAIL',pr,f'{mb:.1f} MB, {I} LUFS, peak {pk} dB',bad); sys.exit(not ok)

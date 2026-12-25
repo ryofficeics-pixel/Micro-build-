@@ -1,5 +1,5 @@
 <!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="../../pipeline/v4/dlib.js"></script><script>
-const DUR=16.6,WAT='#3f8fc0',ICE='#bfe0ee';
+const DUR=20.5,WAT='#3f8fc0',ICE='#bfe0ee';
 const T1=5.35,T2=7.5,T3=11.85;   // section starts, seconds after the explainer begins
 // honeycomb sites inside a disc, and the same number of molecules packed loosely as liquid
 const HC=[],DD=112,RING=[[0,0]];for(let k=0;k<6;k++){let a=(30+60*k)*Math.PI/180;RING.push([Math.sqrt(3)*DD*Math.cos(a),Math.sqrt(3)*DD*Math.sin(a)])}
@@ -21,10 +21,12 @@ function draw(R){bg(R);
  sec(R,T2,T3+.05,()=>{let r=R-T2;head('LIGHTER FOR ITS SIZE: IT FLOATS',S(0,.4,r));let wl=700,H=430,d=.5+.42*0,k=S(.5,2.0,r),bob=12*Math.sin(r*2.4)*Math.exp(-Math.max(0,r-1.6)*.7),top=wl-H*(.55-(.55-.083)*k)+bob;
   X.fillStyle=WAT;X.globalAlpha*=.85;X.fillRect(60,wl,960,520);X.globalAlpha/=.85;block(330,top,420,H,ICE);line([[60,wl],[330,wl]],'#2a6f9c',8);line([[750,wl],[1020,wl]],'#2a6f9c',8);
   let a=S(2.6,3.0,r);if(a>0){X.save();X.globalAlpha*=a;X.setLineDash([16,12]);line([[330,wl],[750,wl]],RED,6);X.setLineDash([]);txt('1/10 above',870,wl-50,46,RED);line([[295,wl+8],[270,wl+8],[270,top+H],[295,top+H]],'#fff',8);X.restore();pop('9/10',540,top+H*.50,130,INK,back(2.7,3.2,r));txt('under water',540,top+H*.74,48,INK,'center',S(3.0,3.4,r))}});
- sec(R,T3,0,()=>{let r=R-T3;head('ICE ON TOP, FISH BELOW',S(0,.4,r));let wl=620,k=S(.3,2.2,r);X.fillStyle='#cfe3ee';X.fillRect(0,380,1080,wl-380);for(let i=0;i<26;i++){let x=(i*173+20*Math.sin(R+i))%1080,y=380+((i*97+R*60)%(wl-392));X.fillStyle='#fff';X.beginPath();X.arc(x,y,6+i%3*2,0,7);X.fill()}
+ sec(R,T3,15.5,()=>{let r=R-T3;head('ICE ON TOP, FISH BELOW',S(0,.4,r));let wl=620,k=S(.3,2.2,r);X.fillStyle='#cfe3ee';X.fillRect(0,380,1080,wl-380);for(let i=0;i<26;i++){let x=(i*173+20*Math.sin(R+i))%1080,y=380+((i*97+R*60)%(wl-392));X.fillStyle='#fff';X.beginPath();X.arc(x,y,6+i%3*2,0,7);X.fill()}
   let g=X.createLinearGradient(0,wl,0,1260);g.addColorStop(0,'#6fb2d6');g.addColorStop(1,'#22618c');X.fillStyle=g;X.beginPath();X.moveTo(0,wl);X.lineTo(1080,wl);X.lineTo(1080,1080);X.quadraticCurveTo(560,1400,0,1080);X.closePath();X.fill();X.lineWidth=16;X.strokeStyle='#9c8156';X.beginPath();X.moveTo(1080,1080);X.quadraticCurveTo(560,1400,0,1080);X.stroke();
   X.fillStyle='#e9f6fb';X.fillRect(0,wl-8*k,1080,84*k);line([[0,wl+76*k],[1080,wl+76*k]],'#9cc6d9',6*k+.01);txt('ice',540,wl+34*k,50,INK,'center',S(1.8,2.2,r));
   for(let i=0;i<5;i++){let d=i%2?1:-1,x=((i*237+d*R*(55+i*9))%1240+1240)%1240-80;fish(x,860+i%3*92+12*Math.sin(R*2+i),1+.18*(i%3),d,[YEL,'#e2643b','#f3c14b'][i%3])}
   txt('4°C at the bottom',540,1165,50,'#fff','center',S(2.4,2.8,r))});
+ // experiment for the viewer
+ sec(R,15.45,0,()=>{let r=R-15.45;head('TRY IT AT HOME',S(0,.4,r));let wl=720,k=S(2.0,4.2,r),L=310,Rr=770,bt=1180,h=250*(1-k),w=230*(1-k*.75);X.save();X.beginPath();X.moveTo(L,wl);X.lineTo(Rr,wl);X.lineTo(Rr-34,bt);X.lineTo(L+34,bt);X.closePath();X.fillStyle='rgba(63,143,192,.75)';X.fill();X.restore();if(h>6)block(540-w/2,wl-h*.09+4*Math.sin(r*3),w,h,ICE);line([[L-22,480],[L+34,bt],[Rr-34,bt],[Rr+22,480]],'#8fa3ad',16);let m=S(.6,1.1,r);line([[L-60,wl],[L-60+m*600,wl]],RED,9);txt('mark',L-130,wl,50,RED,'center',m);txt(k<.5?'ice':'melted',540,wl+(k<.5?150:230),54,k<.5?INK:'#fff','center',k<.5?1-S(.2,.45,k):S(.75,1,k));txt('same level',540,560,60,GRN,'center',S(4.1,4.5,r))});
 }
 </script>

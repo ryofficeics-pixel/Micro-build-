@@ -2,6 +2,7 @@
 stage.py: TAKES={take:dict(N, cast={name:dict(clip,start,x,y,heading,speed,keys,wide,face,floor)})}; floor(f,x,y)->(z,normal) in take frames, or
 a function world(centre_of_mass_path)->floor when the ground reacts to the walker (solved twice)."""
 import os,sys,runpy; W=os.environ['MB_V2_WORK']+'/'; H=os.path.dirname(os.path.abspath(__file__)); sys.path[:0]=[os.path.join(os.path.dirname(H),d) for d in('v3','v2')]
+sys.path.insert(0,H); import neck
 from mv import *; from gait import gait
 epd,take=sys.argv[-2:]; ED=W+f'v4/ep{epd.rstrip("/")[-3:]}/'; os.makedirs(ED,exist_ok=True); ST=runpy.run_path(epd+'/stage.py'); TK=ST['TAKES'][take]; N=TK['N']; RAMP,SET=26,14; PRE=RAMP+SET
 sm=lambda a,b,x:(lambda t:t*t*(3-2*t))(np.clip((x-a)/(b-a),0,1))
@@ -60,5 +61,5 @@ for nm,c in TK['cast'].items():
         r_=np.concatenate([np.full(SET,D['push_x'][0]),D['push_x']])-D['push_x'][0]
         for Q,d_ in zip(P,r_):
             for n_,M in Q.items(): M[0,3]+=d_*(n_.lower()!='root')      # the root bone is never keyed
-    print('PERF',take,nm,c['clip'],gait(J(P[SET:]))); names=[b.name for b in arm.data.bones]; D[nm+'_names']=np.array(names); D[nm+'_pose']=np.array([[X[n] for n in names] for X in lead(arm,P[0])+P],np.float32); D[nm+'_con']=np.stack([i['con']['l'],i['con']['r']],1)[SET:]
-np.savez(ED+f'perf_{take}.npz',PRE=PRE,**D); print('SAVED perf',take,{k:v.shape for k,v in D.items()})
+    print('PERF',take,nm,c['clip'],gait(J(P[SET:]))); names=[b.name for b in arm.data.bones]; D[nm+'_names']=np.array(names); D[nm+'_pose']=neck.fix(arm,names,np.array([[X[n] for n in names] for X in lead(arm,P[0])+P],float)).astype(np.float32); print('  ',neck.fix.note); D[nm+'_con']=np.stack([i['con']['l'],i['con']['r']],1)[SET:]
+np.savez(ED+f'perf_{take}.npz',PRE=PRE,neck_ok=1,**D); print('SAVED perf',take,{k:v.shape for k,v in D.items()})

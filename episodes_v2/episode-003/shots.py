@@ -1,3 +1,4 @@
+import sys; sys.path.insert(0,'pipeline/v4'); from follow import path,orbit
 import os,math,numpy as np
 W_=os.environ['MB_V2_WORK']; L=lambda a,b,u:tuple(x*(1-u)+y*u for x,y in zip(a,b)); sm=lambda u:(lambda t:t*t*(3-2*t))(min(1,max(0,u)))
 D=np.load(W_+'/v4/ep003/perf_P.npz',allow_pickle=True); H=D['Bob_pose'].astype(float)[:,list(D['Bob_names']).index('spine_03')][:,:3,3]
@@ -15,3 +16,5 @@ def tidy(bpy):      # cup and pen out of the wide shot
         if 'saucer' in o.name or 'cup_small' in o.name or o.name=='tea' or 'pen_fancy' in o.name: o.location.x+=6
 P=dict(blend='v4/ep003/wP.blend',N=288,tweak=tidy)
 SHOTS=dict(A=dict(P,cam=camA),X=dict(P,cam=camX),C=dict(P,cam=camC,shake=.02),Y=dict(P,cam=camY),B=dict(blend='v4/ep003/wB.blend',N=60,shake=.006,cam=camB))
+Q_=path('v4/ep003/perf_P.npz'); W_c=orbit(Q_,42,2.7,up=-.1,drop=.30,lens=46,fs=.5)
+SHOTS['W']=dict(P,cam=W_c)      # added close-up

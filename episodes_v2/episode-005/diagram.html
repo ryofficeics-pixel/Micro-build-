@@ -1,5 +1,5 @@
 <!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="../../pipeline/v4/dlib.js"></script><script>
-const DUR=19.2,OJ='#f08a1d',RUB='#a8302a';
+const DUR=22.9,OJ='#f08a1d',RUB='#a8302a';
 // T1..T4 section starts (s after the explainer begins)
 const T1=5.4,T2=8.7,T3=12.75;
 const glass=(x,y,w,h,lv)=>{X.save();X.fillStyle=OJ;X.beginPath();X.moveTo(x-w/2+14,y-lv);X.lineTo(x+w/2-14,y-lv);X.lineTo(x+w/2-34,y-14);X.lineTo(x-w/2+34,y-14);X.closePath();X.fill();X.restore();line([[x-w/2,y-h],[x-w/2+24,y],[x+w/2-24,y],[x+w/2,y-h]],'#8fb0bd',14)};
@@ -12,7 +12,10 @@ function draw(R){bg(R);
  sec(R,T2,T3+.05,()=>{let r=R-T2,k=S(2.6,3.9,r);head('1 KG ON EVERY SQUARE CM',S(0,.4,r));glass(540,1200,640,520,380-26*k);straw(540,1150,400,90,820-330*k);let a=S(.2,.6,r),b=10*Math.sin(R*5);for(let x of[300,400,680,780])arrow(x,560+b+26*k,x,790+b+26*k,RED,22,a*(1-.0*k));
    let w=S(.5,.9,r)*(1-S(2.3,2.6,r));if(w>0){X.save();X.globalAlpha*=w;for(let x of[350,730]){X.fillStyle='#59636e';X.beginPath();X.moveTo(x-62,545);X.lineTo(x+62,545);X.lineTo(x+46,440);X.lineTo(x-46,440);X.closePath();X.fill();X.beginPath();X.arc(x,425,20,0,7);X.lineWidth=12;X.strokeStyle='#59636e';X.stroke();txt('1 kg',x,497,40,'#fff')}X.restore()}
    if(k>.05)arrow(540,1010,540,850-330*k+60,GRN,20,S(2.8,3.2,r))});
- sec(R,T3,0,()=>{let r=R-T3;head('THE LIMIT: 10 METRES',S(0,.4,r));let gy=1230,k=S(.5,2.6,r);X.fillStyle='#8f8678';X.fillRect(0,gy,1080,14);X.fillStyle='#b9a98f';X.fillRect(120,420,300,gy-420);for(let i=0;i<3;i++)for(let j=0;j<2;j++){X.fillStyle='#7fa6bd';X.fillRect(165+j*125,470+i*262,85,130)}for(let i=1;i<3;i++){X.fillStyle='#9b8c74';X.fillRect(120,420+i*262,300,10)}txt('3 floors',270,380,42,INK,'center',S(.4,.8,r));
+ sec(R,T3,18.3,()=>{let r=R-T3;head('THE LIMIT: 10 METRES',S(0,.4,r));let gy=1230,k=S(.5,2.6,r);X.fillStyle='#8f8678';X.fillRect(0,gy,1080,14);X.fillStyle='#b9a98f';X.fillRect(120,420,300,gy-420);for(let i=0;i<3;i++)for(let j=0;j<2;j++){X.fillStyle='#7fa6bd';X.fillRect(165+j*125,470+i*262,85,130)}for(let i=1;i<3;i++){X.fillStyle='#9b8c74';X.fillRect(120,420+i*262,300,10)}txt('3 floors',270,380,42,INK,'center',S(.4,.8,r));
    straw(640,gy-30,330,54,gy-30-(gy-30-430)*k);X.fillStyle='#8fb0bd';X.fillRect(560,gy-60,160,60);X.fillStyle='#3f8fc0';X.fillRect(568,gy-44,144,44);X.fillStyle='#3f8fc0';X.fillRect(613+4,gy-30-(gy-30-430)*k,46,(gy-30-430)*k);
    let y=430;line([[760,gy],[760,y]],INK,6);line([[735,y],[785,y]],INK,8);line([[735,gy],[785,gy]],INK,8);pop('10 m',905,830,112,GRN,S(2.3,2.7,r));if(k>=1){let q=3*Math.sin(R*6);line([[600,430+q],[680,430+q]],RED,10)}});
+ // experiment for the viewer
+ sec(R,18.25,0,()=>{let r=R-18.25;head('TRY IT AT HOME',S(0,.4,r));let k=S(1.7,2.6,r),up=165*k;glass(540,1240,520,330,190);straw(540,1190-up,560-up,74,1050-up);let c=S(1.0,1.4,r);if(c>0){X.save();X.globalAlpha*=c;X.translate(540,556-up-60*(1-c));X.fillStyle='#e3a98a';X.beginPath();X.roundRect(-52,-70,330,74,36);X.fill();X.fillStyle='#f3cdb8';X.beginPath();X.roundRect(-44,-62,50,34,16);X.fill();X.restore()}
+   txt('finger on top',800,620-up,46,INK,'left',0);txt('cap it',820,440,54,INK,'center',c,800);if(k>.6){arrow(540,1190-up+120,540,1190-up+25,GRN,20,S(.6,1,k));txt('air holds it up',810,880,50,GRN,'center',S(2.7,3.1,r))}});
 }</script>

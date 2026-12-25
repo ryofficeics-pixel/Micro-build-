@@ -1,3 +1,4 @@
+import sys; sys.path.insert(0,'pipeline/v4'); from follow import path,orbit
 import os,math
 L=lambda a,b,u:tuple(x*(1-u)+y*u for x,y in zip(a,b)); sm=lambda u:(lambda t:t*t*(3-2*t))(min(1,max(0,u)))
 import numpy as np
@@ -10,3 +11,7 @@ def camC(f,u):
 def camY(f,u): u=(f-91)/107; return L((1.7,-4.9,.25),(1.15,-4.4,.10),sm(u)),L((-.78,.2,.30),(-.80,.2,.42),sm(u)),34,(-.2,0,1.),.6
 Q=dict(blend='v4/ep004/wQ.blend',N=200); J=dict(blend='v4/ep004/wJ.blend',N=108)
 SHOTS=dict(A=dict(Q,cam=camA),X=dict(Q,cam=camX),Y=dict(Q,cam=camY),C=dict(J,cam=camC),B=dict(blend='v4/ep004/wB.blend',N=60,shake=.006,cam=camB))
+Q_=path('v4/ep004/perf_Q.npz'); O_=orbit(Q_,-30,2.7,up=-.2,drop=.22,lens=44,fs=.5)
+def W_c(f,u):      # from his face down to the shell under his boot
+    l,a,n,p,s=O_(f,u); k=sm((f-24)/48); return (l[0],l[1],l[2]-.95*k),(a[0]*(1-k),a[1]*(1-k),a[2]*(1-k)-.02*k),n,(p[0]*(1-k),p[1]*(1-k)-.05*k,p[2]*(1-k)+.02*k),s
+SHOTS['W']=dict(Q,cam=W_c)      # added close-up
