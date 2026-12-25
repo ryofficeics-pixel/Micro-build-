@@ -11,4 +11,4 @@ EXPL=[("Here's why. As it falls, air rushes up against the wings.",["HERE'S WHY.
  ("Try it. Cut a paper strip, fold two wings, add a clip, and drop it.",["*TRY IT.","CUT, FOLD","TWO WINGS,","ADD A CLIP.","*DROP IT."])]
 PAY=('X',146,220,"Which way will yours spin?",["WHICH WAY","*WILL YOURS SPIN?"])
 CHORDS=[[41,48,53,57],[43,50,55,59],[45,52,57,60],[41,48,53,60]]
-FX=[('pop',1,(72-26)/30,dict(f=220,g=.7)),('pop',3,(203-122)/30,dict(f=240,g=.35)),('pop',4,(203-150)/30,dict(f=240,g=.3)),('pop',0,(203-96)/30,dict(f=240,g=.3))]
+FX=[('pop',1,(72-44)/30,dict(f=220,g=.7)),('pop',3,(203-146)/30,dict(f=240,g=.35)),('pop',4,(203-150)/30,dict(f=240,g=.3)),('pop',0,(203-96)/30,dict(f=240,g=.3))]
