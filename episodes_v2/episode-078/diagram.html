@@ -1,0 +1,15 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const BL='#2f6fd0',CU='#cf7a45',CU2='#a95a2c';
+const mag=(x,y,s)=>{s=s||1;rect(x-75*s,y-85*s,150*s,85*s,RED,8,INK,10);rect(x-75*s,y,150*s,85*s,BL,8,INK,10);txt('N',x,y-22*s,56*s,'#fff');txt('S',x,y+62*s,56*s,'#fff')};
+const ell=(x,y,a,b,t0,t1,c,w)=>{let P=[];for(let j=0;j<=40;j++){let t=t0+(t1-t0)*j/40;P.push([x+a*Math.cos(t),y+b*Math.sin(t)])}line(P,c,w)};
+const rgB=(x,y,a)=>{ell(x,y,a||230,64,Math.PI,2*Math.PI,INK,60);ell(x,y,a||230,64,Math.PI,2*Math.PI,CU2,42)},rgF=(x,y,a)=>{ell(x,y,a||230,64,0,Math.PI,INK,60);ell(x,y,a||230,64,0,Math.PI,CU,42)};
+const el=(x,y,r,dir,fr_,a)=>{for(let i=0;i<10;i++){let t=(dir*r*1.7+i*.628)%6.283;if(t<0)t+=6.283;if((t<Math.PI)===fr_)disc(x+(a||230)*Math.cos(t),y+64*Math.sin(t),13,'#ffe27a',INK,5)}};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('MOVING MAGNET, COPPER',S(0,.3,R));let x=250+90*Math.sin(r*2.4),v=Math.cos(r*2.4);mag(x,880,1.1);rect(560,640,400,480,CU,16,INK,12);for(let j=0;j<4;j++)for(let i=0;i<4;i++)disc(625+i*90+16*v,710+j*112,20,'#ffe27a',INK,6);txt('electrons',760,1200,56,INK)},
+ (r,d,k)=>{head('CURRENTS RUN IN RINGS',S(0,.4,r));let y=560+560*k(.05,.95),n=Math.exp(-(((y-880)/260)**2));rgB(540,880);al(n,()=>el(540,880,r,1,false));mag(540,y,1);rgF(540,880);al(n,()=>el(540,880,r,1,true))},
+ (r,d,k)=>{head('CURRENT = MAGNET',S(0,.4,r));rgB(540,880);el(540,880,r,1,false);let u=k(.2,.55);al(u,()=>{for(const s of[-1,1])for(const w of[1,1.6]){let P=[];for(let j=0;j<=40;j++){let t=j/40*2*Math.PI;P.push([540+s*(235+150*w*.62*Math.cos(t)),880+190*w*Math.sin(t)])}line(P,'#7d8791',8)}});rgF(540,880);el(540,880,r,1,true);arrow(540,1010,540,700,BL,30,u)},
+ (r,d,k)=>{head('ALWAYS AGAINST',S(0,.4,r));rgB(540,620);el(540,620,r,-1,false);rgB(540,1140);el(540,1140,r,1,false);mag(540,880,1);rgF(540,620);el(540,620,r,-1,true);rgF(540,1140);el(540,1140,r,1,true);let u=k(.15,.3),v=k(.5,.65);arrow(690,1060,690,930,BL,28,u);arrow(390,1060,390,930,BL,28,u);txt('push',850,1010,56,BL,'center',u);arrow(690,830,690,700,BL,28,v);arrow(390,830,390,700,BL,28,v);txt('pull',850,790,56,BL,'center',v)},
+ (r,d,k)=>{head('THE BRAKE CATCHES UP',S(0,.4,r));let q=k(.05,.8),b=1-Math.exp(-4*q);mag(540,880,1.2);arrow(540,1000,540,1230,RED,30);txt('weight',760,1170,60,RED);if(b>.12)arrow(540,765,540,765-230*b,BL,30);txt('brake',760,640,60,BL);txt('balanced',250,900,60,INK,'center',k(.75,.85))},
+ (r,d,k)=>{head('COASTER BRAKES',S(0,.4,r));let q=k(0,1),x=190+470*(1-Math.exp(-3*q));line([[50,1040],[1030,1040]],INK,16);for(let i=0;i<6;i++)line([[430+i*110,1046],[430+i*110,1160]],INK,12);for(let i=0;i<6;i++)rect(400+i*108,985,84,42,i%2?RED:BL,4,INK,7);rect(x-120,860,260,96,'#efb12e',24,INK,12);for(const s of[-55,20,95]){disc(x+s,810,34,'#e8bf98',INK,8)}for(const s of[-80,100])disc(x+s,972,34,'#3b444c',INK,8);rect(x-40,950,120,54,CU,4,INK,7);txt('magnets',760,1240,54,INK)}
+])}
+</script>
