@@ -1,6 +1,6 @@
 STORY=[('A',1,110,[("Can a tiny hole take a picture?",["CAN A TINY HOLE","*TAKE A PICTURE?"])],None),
- ('X',1,125,[("No lens. No battery. And there is Bob, upside down.",["NO LENS.","NO BATTERY.","*BOB, UPSIDE DOWN."])],None),
- ('W',1,110,[("Follow the light. His hat goes low, his boots go high.",["FOLLOW THE LIGHT.","HAT GOES LOW,","*BOOTS GO HIGH."])],None),
+ ('X',1,125,[("No lens. And there is Bob, upside down.",["NO LENS.","*BOB, UPSIDE DOWN."])],None),
+ ('W',1,128,[("Follow the light. His hat goes low, his boots go high.",["FOLLOW THE LIGHT.","HAT GOES LOW,","*BOOTS GO HIGH."])],None),
  ('C',36,140,[("Pull the paper back. The picture grows.",["PULL THE PAPER BACK.","*THE PICTURE","GROWS."])],None),
  ('X',60,130,[("And he moves!",["*AND HE MOVES!"])],None)]
 EXPL=[("Here's why. Light leaves every spot of Bob, in every direction.",["HERE'S WHY.","LIGHT LEAVES","EVERY SPOT.","*IN EVERY DIRECTION."]),

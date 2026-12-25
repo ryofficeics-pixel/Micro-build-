@@ -11,4 +11,4 @@ EXPL=[("Here's why. The wind pushes up, just as hard as gravity pulls down.",["H
  ("Try it. A hair dryer on cool, and a ping-pong ball.",["*TRY IT.","HAIR DRYER ON COOL,","PING-PONG BALL."])]
 PAY=('W',90,200,"How far could you tilt it?",["HOW FAR","*COULD YOU TILT IT?"])
 CHORDS=[[45,52,57,60],[43,50,55,59],[41,48,53,57],[45,52,57,64]]
-FX=[('tick',0,95/30,dict(g=.6)),('tick',1,12/30,dict(g=.6)),('tick',1,92/30,dict(g=.6)),('tick',2,66/30,dict(g=.5)),('tick',3,16/30,dict(g=.6)),('tick',4,66/30,dict(g=.5))]
+FX=[('pop',0,95/30,dict(f=250,g=.6)),('pop',1,12/30,dict(f=250,g=.6)),('pop',1,92/30,dict(f=250,g=.6)),('pop',2,66/30,dict(f=250,g=.5)),('pop',3,16/30,dict(f=250,g=.6)),('pop',4,66/30,dict(f=250,g=.5))]

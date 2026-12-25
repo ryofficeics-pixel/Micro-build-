@@ -154,3 +154,15 @@ def torch(K,name,path,E,aim,r=.17,size=.022,cone=70,col=(1.,.86,.66)):
         lo.rotation_mode='QUATERNION'; lo.rotation_quaternion=b; lo.location=P+q*.07; lo.keyframe_insert('location',frame=f); lo.keyframe_insert('rotation_quaternion',frame=f); l.energy=E(f); l.keyframe_insert('energy',frame=f)
     for o in(body,ring,disc): o.visible_shadow=False
     return body
+
+def dryer(K,M,led=None):
+    """hair dryer; its axis is z of M (4x4), back at 0, mouth (radius .25) at z 3. led: frames when it runs, as (first, last) pairs -> small lamp. Returns its parts"""
+    bd=K.mat('dryer',(.03,.28,.30),rough=.28,coat=.6); dk=K.mat('dryerdark',(.03,.03,.033),rough=.5); st=K.mat('dryersteel',(.7,.7,.72),rough=.22,metal=1); O=[]
+    O+=[K.lathe('dryer',[(0,.10),(.80,.10),(.94,.14),(1.0,.26),(1.02,.55),(1.0,1.15),(.88,1.75),(.66,2.10),(.60,2.16),(0,2.16)],bd),K.lathe('dryerfoot',[(0,0),(.88,0),(.92,.03),(.92,.10),(.80,.12)],dk),K.lathe('dryerring',[(.60,2.14),(.64,2.15),(.64,2.24),(.58,2.26)],st),K.lathe('dryernozzle',[(.57,2.24),(.52,2.45),(.36,2.72),(.29,2.90),(.285,3.),(.25,3.),(.25,2.85),(.30,2.6),(0,2.5)],dk)]
+    O+=[K.box('dryerhandle',(.62,2.5,.62),(0,1.75,.95),bd,.22,(.10,0,0),6),K.box('dryerswitch',(.22,.34,.10),(0,1.55,1.29),dk,.03,(.10,0,0))]
+    if led:
+        lm=K.mat('dryerlamp',(.05,.4,.08),rough=.3,emit=((.2,1.,.3),1.)); l=K.lathe('dryerlamp',[(0,.05),(.05,.035),(.07,0)],lm,(0,-1.01,.8),24,(math.pi/2,0,0)); O.append(l); i=next(n for n in lm.node_tree.nodes if n.type=='BSDF_PRINCIPLED').inputs['Emission Strength']
+        for f in range(K.F0,K.F0+K.T): i.default_value=4. if any(a<=f<=b for a,b in led) else 0.; i.keyframe_insert('default_value',frame=f)
+    K.bpy.context.view_layer.update()
+    for o in O: o.matrix_world=K.M(M)@o.matrix_world
+    return O

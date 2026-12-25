@@ -11,4 +11,4 @@ EXPL=[("Here's why. Up close, a table and a disc are both rough.",["HERE'S WHY."
  ("Try it. Glue a sports bottle cap on an old CD, and add a balloon.",["*TRY IT.","SPORTS CAP, OLD CD,","ONE BALLOON.","*GLUE AND GLIDE."])]
 PAY=('A',58,160,"How far could yours glide?",["HOW FAR","*COULD YOURS GLIDE?"])
 CHORDS=[[43,50,55,59],[41,48,53,57],[45,52,57,60],[43,50,55,62]]
-FX=[('tick',1,45/30,dict(g=.6)),('thud',3,(98-62)/30,dict(g=.4)),('thud',0,(98-40)/30,dict(g=.35)),('thud',4,3/30,dict(g=.3))]
+FX=[('pop',1,45/30,dict(f=250,g=.6)),('thud',3,(98-62)/30,dict(g=.4)),('thud',0,(98-40)/30,dict(g=.35)),('thud',4,3/30,dict(g=.3))]

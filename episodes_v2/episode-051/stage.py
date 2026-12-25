@@ -1,5 +1,5 @@
 """Ep 51: a ball rides on a jet of air. Knocked sideways it swings back by itself: the jet bends round the near side and pulls it in. Units: 1 = 4 cm; z 0 = desk."""
-import sys,math,os,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,watch
+import sys,math,os,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,watch,dryer
 BOOKS=[]; DESK_Z=0.; TOP=0.; SLOW=3.; XF=.25; ZN=3.0; RB=.50; N=250; RHO=1.2; M=.0027; U0,RN=11.,.010; KIN=.062      # nozzle x, height; 4 cm ping-pong ball 2.7 g; jet speed at the mouth (m/s), mouth radius (m)
 KN=[(96,(.28,0)),(176,(-.28,.06))]      # taps: frame, sideways speed in m/s
 who=dict(Bob=('ep005:K',(-2.05,-1.15,0,-45),0),Luna=('ep009:U',(2.75,-1.0,0,-145),0)); bn=((-1.2,-6.4,4.2),(0,-.2,2.),300)
@@ -23,11 +23,8 @@ def solve(n=N+45,sub=40):
     return np.array(O)/.04,z0/.04
 SO,ZH=solve()
 def set_(G):
-    K=Kit(G); K.park(); TT=range(K.F0,K.F0+K.T); bd=K.mat('dryer',(.03,.28,.30),rough=.28,coat=.6); dk=K.mat('dryerdark',(.03,.03,.033),rough=.5); st=K.mat('steel',(.7,.7,.72),rough=.22,metal=1); wh=K.mat('ball',(.93,.55,.10),rough=.42); rb=K.mat('ribbon',(.80,.05,.09),rough=.6)
-    # hair dryer standing on its back, mouth up
-    K.lathe('dryer',[(0,.10),(.80,.10),(.94,.14),(1.0,.26),(1.02,.55),(1.0,1.15),(.88,1.75),(.66,2.10),(.60,2.16),(0,2.16)],bd,(XF,0,0),96); K.lathe('dryerfoot',[(0,0),(.88,0),(.92,.03),(.92,.10),(.80,.12)],dk,(XF,0,0),96); K.lathe('dryerring',[(.60,2.14),(.64,2.15),(.64,2.24),(.58,2.26)],st,(XF,0,0),96)
-    K.lathe('nozzle',[(.57,2.24),(.52,2.45),(.36,2.72),(.29,2.90),(.285,ZN),(.25,ZN),(.25,2.85),(.30,2.6),(0,2.5)],dk,(XF,0,0),96)
-    h=K.box('handle',(.62,2.5,.62),(XF,1.75,.95),bd,.22,(.10,0,0),6); K.box('switch',(.22,.34,.10),(XF,1.55,1.29),dk,.03,(.10,0,0)); [K.box(f'vent{i}',(.9,.05,.02),(XF,-1.015+.0,.42+.12*i),dk,.008,(math.pi/2,0,0)) for i in range(5)]
+    K=Kit(G); K.park(); TT=range(K.F0,K.F0+K.T); dk=K.mat('dark',(.03,.03,.033),rough=.5); wh=K.mat('ball',(.93,.55,.10),rough=.42); rb=K.mat('ribbon',(.80,.05,.09),rough=.6)
+    dryer(K,[(1,0,0,XF),(0,1,0,0),(0,0,1,0),(0,0,0,1)]); st=K.mat('steel',(.7,.7,.72),rough=.22,metal=1)
     ball=K.lathe('ball',[(0,-RB)]+[(RB*math.cos(t),RB*math.sin(t)) for t in np.linspace(-math.pi/2,math.pi/2,41)[1:-1]]+[(0,RB)],wh,(0,0,0),72); sm_=K.lathe('ballmark',[(RB*1.002*math.sin(u),RB*1.002*math.cos(u)) for u in(.0001,.07,.14,.20)],dk,(0,0,0),32)
     for f in TT:
         p=SO[min(f+39,len(SO)-1)]

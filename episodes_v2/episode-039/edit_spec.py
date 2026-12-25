@@ -1,5 +1,5 @@
 STORY=[('A',1,110,[("Where did the coin go?",["WHERE DID","*THE COIN GO?"])],None),
- ('X',1,130,[("Again, closer. It sits under the glass. Now pour.",["AGAIN, CLOSER.","IT'S UNDER","THE GLASS.","*NOW POUR."])],None),
+ ('X',1,130,[("Closer. It sits under the glass. Now pour.",["CLOSER.","IT'S UNDER","THE GLASS.","*NOW POUR."])],None),
  ('W',1,90,[("Gone. Nobody took it.",["GONE.","*NOBODY TOOK IT."])],None),
  ('C',1,104,[("Look from above. There it is!",["LOOK FROM ABOVE.","*THERE IT IS!"])],None),
  ('Z',1,90,[("It never moved.",["*IT NEVER MOVED."])],None)]
