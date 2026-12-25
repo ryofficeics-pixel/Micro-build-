@@ -14,7 +14,14 @@ for nm_,(tk_,mv_,o_,*pin_) in C_.get('cast',{}).items():      # 4th value 'grip'
     P_=np.array([[M if n_.lower()=='root' else G_@M for n_,M in zip(nn_,F_)] for F_ in P_]); of_=np.zeros((T,3))
     if pin_: g_=lambda k:P_[:,nn_.index(k),:3,3]; m_=sum(.4*g_('hand_'+q)+.6*g_('middle_01_'+q) for q in 'lr')/2; m_[:26]=m_[26]; of_=-(m_-m_[PRE:].mean(0))*.95
     for i_,n_ in enumerate(nn_): P_[:,i_,:3,3]+=of_*(n_.lower()!='root')
-    PF[nm_+'_names']=np.array(nn_); PF[nm_+'_pose']=P_; CAST[nm_]=(d_+f'cl_{k_}_{nm_}.npz',G_,o_,of_)
+    cy_=C_.get('carry',{}).get(nm_); MV_=None      # carry={name: fn(frame)->(dx,dy,dz,turn rad about the world z axis)}: moved along by something (after everything else)
+    if cy_:
+        MV_=np.zeros((T,4,4))
+        for i_ in range(T): x_,y_,z_,r_=cy_(F0+i_); MV_[i_]=[[math.cos(r_),-math.sin(r_),0,x_],[math.sin(r_),math.cos(r_),0,y_],[0,0,1,z_],[0,0,0,1]]
+        for i_,n_ in enumerate(nn_):
+            if n_.lower()!='root': P_[:,i_]=MV_@P_[:,i_]
+        PF[nm_+'_pose']=P_
+    PF[nm_+'_names']=np.array(nn_); PF[nm_+'_pose']=P_; CAST[nm_]=(d_+f'cl_{k_}_{nm_}.npz',G_,o_,of_,MV_)
 rng=np.random.default_rng(7); random.seed(7)
 bpy.ops.wm.read_factory_settings(use_empty=True); s=bpy.context.scene; s.render.fps=30; s.frame_start,s.frame_end=1,N; col=s.collection
 def append(path,filt=lambda n:True):
@@ -80,12 +87,13 @@ def load(name):
     append(S+f'v3/{name}.d.blend',lambda n:n==name or n.startswith(name+'.')); bpy.context.view_layer.update(); nm=list(PF[name+'_names']); po=[{n:M for n,M in zip(nm,F)} for F in PF[name+'_pose'].astype(float)]; return bpy.data.objects[name],po
 def clothes(name):
     """simulated garments: vertex caches from cloth3.py, moved back into the shot"""
-    cp_,G_,o_,of_=CAST.get(name,(SRC+f'cl_{TAKE}_{name}.npz',None,0,None)); C=np.load(cp_); D=C['DRIFT']
+    cp_,G_,o_,of_,MV_=CAST.get(name,(SRC+f'cl_{TAKE}_{name}.npz',None,0,None,None)); C=np.load(cp_); D=C['DRIFT']
     for k in C.files:
         if k=='DRIFT': continue
         o=bpy.data.objects[k]; Mi=np.array(o.matrix_world.inverted())[:3,:3]; A=C[k]+(D@Mi.T)[:,None]
         if G_ is not None:
             Mw=np.array(o.matrix_world); A=((A@Mw[:3,:3].T+Mw[:3,3])@G_[:3,:3].T+G_[:3,3]-Mw[:3,3])@Mi.T; A=A[o_:]; A=np.concatenate([A,np.repeat(A[-1:],max(0,T-len(A)),0)])[:T]+(of_@Mi.T)[:,None]
+            if MV_ is not None: A=(np.einsum('fij,fvj->fvi',MV_[:,:3,:3],A@Mw[:3,:3].T+Mw[:3,3])+MV_[:,None,:3,3]-Mw[:3,3])@Mi.T
         o.shape_key_clear() if o.data.shape_keys else None
         for m in list(o.modifiers):
             if m.type in('ARMATURE','CLOTH','COLLISION','MESH_CACHE'): o.modifiers.remove(m)
