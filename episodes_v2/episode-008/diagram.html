@@ -1,0 +1,26 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="../../pipeline/v4/dlib.js"></script><script>
+const DUR=20,AIR='#7fb6d9';
+const T1=6.2,T2=11.6,T3=15.6;
+const chute=(x,y,w,sw=0)=>{let h=w*.42;X.save();X.translate(x,y);X.rotate(sw);X.strokeStyle='#b0402f';X.lineWidth=5;for(let k of[-1,-.4,.4,1]){X.beginPath();X.moveTo(k*w/2,0);X.lineTo(k<0?-20:20,w*.72);X.stroke()}
+ X.fillStyle='#fff';X.strokeStyle='#8a94a0';X.lineWidth=7;X.beginPath();X.moveTo(-w/2,0);X.bezierCurveTo(-w*.5,-h*1.25,w*.5,-h*1.25,w/2,0);X.quadraticCurveTo(w*.33,-h*.30,w*.17,0);X.quadraticCurveTo(0,-h*.30,-w*.17,0);X.quadraticCurveTo(-w*.33,-h*.30,-w/2,0);X.closePath();X.fill();X.stroke();
+ let m=IMG.A[3],H=175,W=m.width*H/m.height;X.drawImage(m,-W/2,w*.72-18,W,H);X.restore()};
+const man=(x,y,H,a=1)=>{let m=IMG.A[3],W=m.width*H/m.height;X.save();X.globalAlpha*=a;X.drawImage(m,x-W/2,y-H,W,H);X.restore()};
+function draw(R){bg(R);
+ // 1 drag: air streaming round the sheet
+ sec(R,-.3,T1+.05,()=>{head('THE TISSUE SHOVES AIR ASIDE',S(0,.3,R));let cx=540,cy=640,w=480,a=S(.9,1.6,R);X.save();X.globalAlpha*=a;
+  for(let i=0;i<9;i++){let s=(i-4)/4,P=[];for(let q=0;q<=40;q++){let y=1150-q*20,t=S(1130,700,y),b=S(560,400,y);let push=Math.sign(s||1)*(w*.5+34+Math.abs(s)*70);let x0=s*250,x=cx+x0*(1-t)+push*t-(push-x0)*.55*b;P.push([x,y])}X.setLineDash([34,26]);X.lineDashOffset=-0+R*-190;line(P,AIR,9);X.setLineDash([]);let e=P[40],d=P[38];arrow(d[0],d[1]+20,e[0],e[1]-14,AIR,9)}X.restore();
+  chute(cx,cy,w,.03*Math.sin(R*2));let k=S(3.6,4.1,R);if(k>0){X.save();X.globalAlpha*=k;for(let q of[-120,0,120])arrow(cx+q,cy+150-10*k,cx+q,cy+18,GRN,18);X.restore();pop('DRAG',540,1245,96,GRN,back(4.7,5.2,R))}});
+ // 2 push grows with speed
+ sec(R,T1,T2+.05,()=>{let r=R-T1;head('DRAG GROWS UNTIL IT MATCHES',S(0,.4,r));let v=1-Math.exp(-r*.95),D=v*v,x=330,y=690;chute(x,y,330,.02*Math.sin(r*2));let L=230;arrow(x+120,y+300,x+120,y+300+L,RED,20);txt('weight',x+150,y+300+L*.55,46,RED,'left');arrow(x,y-160,x,y-160-L*D-7,GRN,20);txt('drag',x+34,y-190-L*D*.5,46,GRN,'left');
+  let gx=700,gy=1080,gw=310,gh=560;line([[gx,gy-gh],[gx,gy],[gx+gw,gy]],INK,7);txt('speed',gx+10,gy-gh-36,44,INK,'center');txt('time',gx+gw-40,gy+42,44,INK);X.save();X.setLineDash([14,12]);line([[gx,gy-470],[gx+gw,gy-470]],GRN,5);X.setLineDash([]);X.restore();let P=[];for(let q=0;q<=r;q+=.05)P.push([gx+gw*Math.min(1,q/5.2),gy-470*(1-Math.exp(-q*.95))]);if(P.length>1){line(P,BLUE,12);let e=P[P.length-1];X.fillStyle=BLUE;X.beginPath();X.arc(...e,15,0,7);X.fill()}
+  pop('BALANCED',540,1240,80,GRN,back(3.3,3.8,r))});
+ // 3 two terminal speeds
+ sec(R,T2,T3+.05,()=>{let r=R-T2;head('TERMINAL SPEED',S(0,.4,r));let gy=1120;line([[60,gy],[1020,gy]],INK,8);let f=S(1.4,1.55,r),k1=Math.min(1,Math.max(0,r-1.4)*.45),y1=560+k1*(gy-560-330);chute(300,y1-60,300,.04*Math.sin(r*3));
+  let k2=Math.min(1,Math.max(0,r-1.4)*1.9),y2=560+k2*(gy-560);man(790,y2,175);if(k2>0&&k2<1)for(let i=0;i<4;i++)line([[740+i*34,y2-200],[740+i*34,y2-300]],AIR,8);
+  pop('6 km/h',300,1190,78,GRN,back(.5,.9,r));pop('26 km/h',790,1190,78,RED,back(1.9,2.3,r))});
+ // 4 a person needs a tennis court
+ sec(R,T3,0,()=>{let r=R-T3;head('YOU WOULD NEED THIS MUCH TISSUE',S(0,.4,r));let k=S(.9,2.0,r),x=540,y=780,W=900*k+.1,H=W*.62;X.save();X.globalAlpha*=k;X.fillStyle='#fff';X.strokeStyle='#8a94a0';X.lineWidth=7;X.shadowColor='rgba(60,35,10,.3)';X.shadowBlur=26;X.beginPath();X.rect(x-W/2,y-H/2,W,H);X.fill();X.shadowBlur=0;X.stroke();X.restore();
+  let q=S(2.2,2.8,r);if(q>0){X.save();X.globalAlpha*=q;let w=713,h=329,cy=y+30;X.fillStyle='#4f9a68';X.fillRect(x-w/2,cy-h/2,w,h);X.strokeStyle='#fff';X.lineWidth=6;X.strokeRect(x-w/2,cy-h/2,w,h);X.strokeRect(x-w/2,cy-h*.375,w,h*.75);line([[x,cy-h/2-12],[x,cy+h/2+12]],'#fff',7);X.strokeRect(x-w*.27,cy-h*.375,w*.54,h*.75);line([[x-w*.27,cy],[x+w*.27,cy]],'#fff',6);txt('tennis court',x,cy-h/2-46,48,INK);X.restore()}
+  txt('tissue for a 75 kg person',540,1130,50,INK,'center',S(1.4,1.9,r))});
+}
+</script>

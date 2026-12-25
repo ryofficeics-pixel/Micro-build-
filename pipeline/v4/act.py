@@ -31,7 +31,7 @@ def look(base,keys,wide,neck=.4,lift=0):
     return a
 D={}
 for nm,c in TK['cast'].items():
-    arm,bo=person(nm); hd=c.get('heading',0.); h=np.array(c.get('face',(math.cos(hd),math.sin(hd),0)),float); kw=dict(bob=c.get('bob',1.),curl=c.get('curl',(22,32,16)),x0=c['x'],y0=c['y'],heading=hd,speed=c.get('speed',1.),add=look(h,c.get('keys'),c.get('wide',0),c.get('neck',.4),c.get('lift',0))); T=N+SET; cl_=Clip(c['clip'])
+    arm,bo=person(nm); hd=c.get('heading',0.); h=np.array(c.get('face',(math.cos(hd),math.sin(hd),0)),float); kw=dict(air=bool(c.get('air')),bob=c.get('bob',1.),curl=c.get('curl',(22,32,16)),x0=c['x'],y0=c['y'],heading=hd,speed=c.get('speed',1.),add=look(h,c.get('keys'),c.get('wide',0),c.get('neck',.4),c.get('lift',0))); T=N+SET; cl_=Clip(c['clip']); c['start']=(lambda i,w_=c['start']:w_(i-SET+1)) if callable(c['start']) else c['start']
     mk=lambda fl:(lambda f,x,y:fl(f-SET+1,x,y)) if fl else None
     if any(q in c for q in('aim','stand','stand0')):      # clips on the spot: turn to a given facing (deg) and put the standing feet on a given point
         P,i=move(arm,bo,cl_,c['start'],T,**kw)
@@ -49,6 +49,13 @@ for nm,c in TK['cast'].items():
         kw['sway']=np.stack([gf(gf(m,q.get('smooth',9))-m if not q.get('stuck') else m.mean()-m,1.),0*m,0*m],1)*q.get('hold',1.)+np.array([q['heave'](f-SET) if 'heave' in q else (0,0,0) for f in range(T)]); P,i=move(arm,bo,cl_,c['start'],T,floor=mk(c.get('floor')),**kw); Sh=[np.array([Q['upperarm_'+s][:3,3] for Q in P]) for s in 'lr']
         rc=min((a[:,0]+np.sqrt(np.maximum(arm_**2-(a[:,2]-(q['z']-.05))**2-(a[:,1]-y_-g*k)**2,.01))-X_[SET-2:]).min() for a,k in zip([a_[SET-2:] for a_ in Sh],(1,-1)))+.02-q.get('bend',.03); X_=X_+rc; dx=q['x']-X_[SET]; dy=q.get('y',0)-y_; kw['x0']+=dx; kw['y0']+=dy; X_=X_+dx
         hs=lambda f:{s:((X_[f],q.get('y',0)+k*g,q['z']),(.0,k*.18,1.),(1.,0,0)) for s,k in(('l',1),('r',-1))}; P,i=move(arm,bo,cl_,c['start'],T,floor=mk(c.get('floor')),hands=hs,**kw); D['push_x']=X_[SET:]; print('  block path',X_[SET::15].round(2),'reach',round(float(rc),2))
+    if c.get('grip'):      # both fists hold lines overhead: (forward, half gap, up) from the middle of the shoulders
+        a_,g_,u_=c['grip']; Sm=gf(np.array([(Q['upperarm_l'][:3,3]+Q['upperarm_r'][:3,3])/2 for Q in P]),2,axis=0); ac=np.array([Q['upperarm_l'][:3,3]-Q['upperarm_r'][:3,3] for Q in P]); ac=gf(ac*[1,1,0],3,axis=0); ac/=np.linalg.norm(ac,axis=1)[:,None]; fw_=np.cross(ac,UP)
+        P,i=move(arm,bo,cl_,c['start'],T,floor=mk(c.get('floor')),hands=lambda f:{s:(Sm[f]+fw_[f]*a_+ac[f]*g_*k+UP*u_,UP*.9+fw_[f]*.25,fw_[f]) for s,k in(('l',1),('r',-1))},**kw)
+    if c.get('at'):      # hang the whole take on a point: mean pelvis position in the first second
+        o_=np.mean([Q['pelvis'][:3,3] for Q in P[SET:SET+30]],0)
+        for Q in P:
+            for n_,M in Q.items(): M[:3,3]+=(np.array(c['at'])-o_)*(n_.lower()!='root')
     if c.get('ride'):      # stands on something another take member moves
         r_=np.concatenate([np.full(SET,D['push_x'][0]),D['push_x']])-D['push_x'][0]
         for Q,d_ in zip(P,r_):

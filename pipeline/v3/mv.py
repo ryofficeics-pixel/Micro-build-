@@ -22,11 +22,11 @@ def soles(arm,boots):
     for s in 'lr':
         a=np.array(arm.matrix_world@arm.data.bones['foot_'+s].head_local); q=w[(w[:,0]*a[0]>0)]; q=q[q[:,2]<q[:,2].min()+.02]; o[s]=q-a
     return o
-def move(arm,boots,clip,start,N,x0=0,y0=0,heading=0.,speed=1.,floor=None,curl=(22,32,16),add=None,ridge=None,bob=1.,hands=None,sway=None):
+def move(arm,boots,clip,start,N,x0=0,y0=0,heading=0.,speed=1.,floor=None,curl=(22,32,16),add=None,ridge=None,bob=1.,hands=None,sway=None,air=False):
     """-> poses [ {bone:4x4 world} ], info.  floor(f,x,y)->z,normal ; add(f,name)->extra world rotation
-    bob: share of the captured up-down body motion that is kept; sway: N x 3 extra body shift (feet unaffected by both); hands(f)->{'l':(palm point, finger dir, palm normal)} plants the palms"""
+    bob: share of the captured up-down body motion that is kept; sway: N x 3 extra body shift (feet unaffected by both); air: nobody touches the ground, feet stay as captured; start may be a function of the frame index; hands(f)->{'l':(palm point, finger dir, palm normal)} plants the palms"""
     c=clip; MW=arm.matrix_world; B=arm.data.bones; R0={b.name:orth(np.array(MW@b.matrix_local)[:3,:3]) for b in B}; T0={b.name:np.array(MW@b.head_local) for b in B}; nm=[b.name for b in B if b.name in c.i and b.name!='root']; SO=soles(arm,boots)
-    si=start+np.arange(N)*speed; ia=np.clip(np.floor(si).astype(int),0,len(c.T)-2); fr=(si-ia)[:,None,None]
+    si=np.array([start(i) for i in range(N)],float) if callable(start) else start+np.arange(N)*speed; ia=np.clip(np.floor(si).astype(int),0,len(c.T)-2); fr=(si-ia)[:,None,None]
     ln=lambda T,g:np.linalg.norm(T[g('thigh_l')]-T[g('calf_l')])+np.linalg.norm(T[g('calf_l')]-T[g('foot_l')]); k=ln(T0,lambda n:n)/ln(c.T0,lambda n:c.i[n])
     T=c.T[ia]*(1-fr)+c.T[ia+1]*fr
     def rot(n):
@@ -51,7 +51,7 @@ def move(arm,boots,clip,start,N,x0=0,y0=0,heading=0.,speed=1.,floor=None,curl=(2
     con={};off={};flat={}
     for s in 'lr':
         ba=W(T[:,c.i['ball_'+s]]); an=W(T[:,c.i['foot_'+s]]); sp=np.linalg.norm(np.gradient(gf(ba,1,axis=0),axis=0),axis=1)*30/speed; h=ba[:,2]-np.percentile(ba[:,2],4); hh=an[:,2]-np.percentile(an[:,2],4)
-        w=np.clip(1.6-sp/.22,0,1)*np.clip(1.8-h/.022,0,1); con[s]=gf(w,.8); fl=(con[s]>.8)&(hh<.012); flat[s]=fl if fl.sum()>3 else hh<np.percentile(hh,15)
+        w=np.clip(1.6-sp/.22,0,1)*np.clip(1.8-h/.022,0,1); con[s]=gf(w,.8)*(not air); fl=(con[s]>.8)&(hh<.012); flat[s]=fl if fl.sum()>3 else hh<np.percentile(hh,15)
         # foot reference = average stance orientation, so a planted sole is level
         M=orth(G['foot_'+s][flat[s]].mean(0)); yaw=nz((M@f0)*[1,1,0]); A['foot_'+s]=M.T@Ro.from_euler('z',math.atan2(yaw[1],yaw[0])+math.pi/2).as_matrix(); A['ball_'+s]=A['foot_'+s]
         # hold each stance at one spot; the correction is carried smoothly between stances
@@ -98,7 +98,7 @@ def move(arm,boots,clip,start,N,x0=0,y0=0,heading=0.,speed=1.,floor=None,curl=(2
         P=fk(f,-sh_[f,2])
         for s in 'lr':
             if con[s][f]>.8: pt=SO[s]@(P['foot_'+s][:3,:3]@R0['foot_'+s].T).T+P['foot_'+s][:3,3]; low.append(pt[:,2].min())
-    z0=-float(np.median(low)); out=[]; fix=[]; body=np.zeros(N); fz=np.zeros((N,2))
+    z0=-float(np.median(low)) if low else 0.; out=[]; fix=[]; body=np.zeros(N); fz=np.zeros((N,2))
     for f in range(N):
         fz[f]=[fl(f,*(W(T[:,c.i['ball_'+s]])[f,:2]))[0] for s in 'lr']
     ws=np.stack([con['l'],con['r']],1)+.05; body=gf((fz*ws).sum(1)/ws.sum(1),2.0); need=np.zeros(N); short=[0.]
@@ -110,7 +110,7 @@ def move(arm,boots,clip,start,N,x0=0,y0=0,heading=0.,speed=1.,floor=None,curl=(2
             for s in 'lr':
                 t,ca,fo,bl=(q+'_'+s for q in('thigh','calf','foot','ball')); H=P[t][:3,3]; K=P[ca][:3,3].copy(); an=P[fo][:3,3].copy(); w=con[s][f]; Rf=P[fo][:3,:3]@R0[fo].T
                 tg=an+np.append(off[s][f],0)-sh_[f]; zf,nn=fl(f,tg[0],tg[1]); Rn=r2(UP,nn)@Rf; Rf=orth(Rf*(1-w)+Rn*w)
-                pt=SO[s]@Rf.T+tg; zz=np.array([fl(f,p[0],p[1])[0] for p in pt[::max(1,len(pt)//14)]]); gap=(pt[::max(1,len(pt)//14),2]-zz).min(); tg[2]-=gap*w if gap>0 else gap
+                pt=SO[s]@Rf.T+tg; zz=np.array([fl(f,p[0],p[1])[0] for p in pt[::max(1,len(pt)//14)]]); gap=(pt[::max(1,len(pt)//14),2]-zz).min(); tg[2]-=0 if air else gap*w if gap>0 else gap
                 d=tg-H; L=np.linalg.norm(d); Lm=(L1+L2)*.997
                 if L>Lm: need[f]=max(need[f],L-Lm); d=d/L*Lm; tg=H+d; L=Lm
                 e=d/L; pole=K-H; pole=pole-e*(pole@e); fw=nz(Rf@f0*[1,1,0]); fw=fw-e*(fw@e); pole=nz(nz(pole)*min(1,np.linalg.norm(pole)/.04)+fw*.35); cs=(L1**2+L*L-L2**2)/(2*L1*L); Kn=H+L1*(e*cs+pole*math.sqrt(max(0,1-cs*cs)))
