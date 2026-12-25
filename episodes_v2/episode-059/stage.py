@@ -1,7 +1,7 @@
 """Ep 59: honey, dish soap, water and oil lie on each other in one glass. Five small balls are let go one after the other, and each one stops on a different floor. Units: 1 = 4 cm; z 0 = desk."""
 import sys,math,os,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,watch,glassware,layer,clips,gantry,liquid
 BOOKS=[]; DESK_Z=0.; TOP=0.; SLOW=2.; RG,HG=1.50,4.75; FLR=.14; N=250; R=.21; ZB=4.95
-LIQ=[('honey',1.42,80.,.95,(.80,.33,.03),1.49),('soap',1.06,4.,.95,(.10,.62,.22),1.38),('water',1.00,.01,.95,(.16,.50,.93),1.333),('oil',.92,.7,.95,(.98,.78,.16),1.47)]      # name, density, thickness (poise), depth in units, color, ior
+LIQ=[('honey',1.42,80.,.95,(.96,.60,.12),1.49),('soap',1.06,4.,.95,(.10,.62,.22),1.38),('water',1.00,.01,.95,(.16,.50,.93),1.333),('oil',.92,.7,.95,(.98,.78,.16),1.47)]      # name, density, thickness (poise), depth in units, color, ior
 BALL=[('steel',7.8,-1.0,(.74,.74,.75)),('acrylic',1.18,-.5,(.78,.03,.05)),('styrene',1.03,0.,(.93,.93,.90)),('wood',.96,.5,(.45,.24,.10)),('cork',.24,1.0,(.72,.50,.30))]; REL=[14,50,86,122,150]
 Z_=np.r_[0,np.cumsum([l[3] for l in LIQ])]+FLR; ZT=Z_[-1]
 who=dict(Bob=('ep005:K',(-2.30,-1.40,0,-50),0),Luna=('ep009:U',(2.45,-1.40,0,-145),0)); bn=((-1.2,-6.4,4.2),(0,-.2,2.),300)
@@ -25,7 +25,7 @@ def set_(G):
     K=Kit(G); K.park(); TT=range(K.F0,K.F0+K.T); glassware(K,'glass',(0,0,0),RG,HG)
     def wave(f,r,q): return sum(.030*math.exp(-max(0,f-e)/20)*math.sin(7*math.hypot(r*math.cos(q)-b[2],r*math.sin(q))-.6*(f-e))*math.exp(-.8*math.hypot(r*math.cos(q)-b[2],r*math.sin(q))) for e,b in zip(ENTER,BALL) if f>=e)
     for i,(n,_,_,d,c,ior) in enumerate(LIQ):
-        m=K.mat(n,c,rough=0 if i>1 else .03,trans=1 if i else .85,ior=ior)
+        m=K.mat(n,c,rough=0,trans=1,ior=ior)
         if i==0: liquid(K,n,(0,0,0),RG,HG,lambda f:LIQ[0][3],m)
         else: layer(K,n,(0,0,0),RG,HG,lambda f,i=i:Z_[i]-FLR,lambda f,i=i:Z_[i+1]-FLR,m,wave=wave if i==3 else None)
     pr=[(R*math.cos(q),R*math.sin(q)) for q in np.linspace(-math.pi/2,math.pi/2,33)[1:-1]]
