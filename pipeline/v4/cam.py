@@ -1,9 +1,10 @@
 """python cam.py shots.py SHOT frames pct spp outdir : opens shots.SHOTS[SHOT]=dict(blend, N, cam(f,u)->(loc,at,lens,focus_point,fstop) or None to keep the scene camera)
 lock=(first,last): camera stands still at cam(middle). One full plate is rendered, then per frame only the box in which anything moves (movers: names starting Bob/Luna plus lock_objs) is
-rendered and blended in: 2-4x faster. pad=(left,top,right,bottom) in pixels leaves room for shadows. The push-in is added in finish.py. Dust is hidden."""
+rendered and blended in: 2-4x faster. pad=(left,top,right,bottom) in pixels leaves room for shadows. The push-in is added in finish.py. Dust is hidden.
+spp in the lists is the old count: 40 % of it is rendered (SPP_K), with a new random pattern per frame; finish.py takes the noise out with temporal.py. Half the time, same look."""
 import bpy,sys,os,math,time,runpy; from mathutils import Vector
 cfg,v,frames,pct,spp,out=sys.argv[-6:]; C=runpy.run_path(cfg)['SHOTS'][v]; N=C['N']; bpy.ops.wm.open_mainfile(filepath=os.environ['MB_V2_WORK']+'/'+C['blend']); s=bpy.context.scene; co=s.camera; c=co.data
-r=s.render; r.resolution_percentage=int(pct); s.cycles.samples=int(spp); r.threads_mode='FIXED'; r.threads=int(os.environ.get('TH',2)); os.makedirs(out,exist_ok=True)
+r=s.render; r.resolution_percentage=int(pct); SPP=max(4,round(int(spp)*float(os.environ.get('SPP_K','.4')))); s.cycles.samples=SPP; r.threads_mode='FIXED'; r.threads=int(os.environ.get('TH',2)); os.makedirs(out,exist_ok=True)
 hb=lambda f,a:Vector((math.sin(f*.11)*.6+math.sin(f*.27+1)*.4,math.sin(f*.09+2)*.6+math.sin(f*.31)*.4,math.sin(f*.13+4)*.7+math.sin(f*.23)*.3))*a
 if C.get('cam'):
     co.animation_data_clear(); c.animation_data_clear(); co.rotation_mode='QUATERNION'
@@ -70,7 +71,7 @@ if LOCK:
     if not os.path.exists(PL):
         s.frame_set((a_+b_)//2); q_=PL[:-4]+f'.{os.getpid()}.tmp.png'; r.filepath=q_; r.use_border=False
         for o in mv: o.hide_render=o not in LE
-        bpy.ops.render.render(write_still=True)
+        s.cycles.samples=40; bpy.ops.render.render(write_still=True); s.cycles.samples=SPP
         for o in mv: o.hide_render=False
         os.replace(q_,PL) if not os.path.exists(PL) else os.remove(q_)
     PL=Image.open(PL).convert('RGB'); x0,y0,x1,y1=LB; r.use_border=LB!=(0,0,w_,h_); r.use_crop_to_border=False; r.border_min_x,r.border_max_x,r.border_min_y,r.border_max_y=x0/w_,x1/w_,1-y1/h_,1-y0/h_
@@ -138,7 +139,7 @@ if LOCK:
 for f in eval(frames):
     p=f'{out}/{v}_{f:04d}.png'
     if os.path.exists(p) and os.path.getsize(p)>5000: continue
-    t=time.time(); s.frame_set(f); sh=0
+    t=time.time(); s.cycles.seed=f*7919%100003; s.frame_set(f); sh=0
     if LOCK: MK,sh=cut(f)
     r.filepath=p[:-4]+'.tmp.png'
     if OLD:

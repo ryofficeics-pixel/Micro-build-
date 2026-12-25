@@ -37,3 +37,8 @@ Episode list: `PLAN.md`.
 7. Look at the contact sheet and at legs, hands and cloth at full size before sending: the automatic checks do not see a trouser leg that has ridden up. Hard knee bends need `INNER=.045 CQ=8 QL=16 HOLD=16` in `cloth.py`. `PATCH` + `PATCH_OBJS` re-renders just those parts.
 8. Memory: two render processes plus one more Blender is the limit; not together with narration.
 9. Standing cameras (`cam.py`): the background picture is rendered without anything that moves. Every frame then redraws only the outlines of the moving things and of the shadows they throw (sun direction, onto whatever stands still). Glass, water and mirror-like metal stay in the background picture and are always redrawn whole, because what is seen through them changes. `grow=40` widens the outlines when things move behind glass.
+
+## Render speed (2026-12-25)
+- `cam.py` renders 40 % of the sample count in the lists (`SPP_K`), each frame with its own random pattern; the still background picture gets 40 samples. `finish.py` removes the noise with `temporal.py`: neighbours moved into place, used only where they agree.
+- Measured on Ep 11 shot W against 96 samples (error, 0-255 scale): old 10 samples 1.7, new 4 samples + filter 2.0, 4 samples alone 2.3. Time per frame 14.7 s -> 7.3 s with all 4 cores.
+- No help, not used: ribbon hair, fewer bounces, no light tree, faster denoiser. Fast GI changes the light (looks wrong).

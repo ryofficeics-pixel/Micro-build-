@@ -1,7 +1,7 @@
 """python finish.py episode_dir : ep.json -> mix, grade, captions, ~20 MB MP4, automatic checks. Hard rules: animation >=17 s + explainer >=20 s (>=37 s in all), ~20 MB, question in first 4 s, clean sound.
 ep.json: dur, shots[[kind,dir,prefix,first,count]], vo[[t,text,[[caption,hot]..]]], steps[[t,gain,pan]], fx[[name,t,kwargs]], chords, out"""
 import sys,json,subprocess,os,re,glob,numpy as np; from pathlib import Path; from PIL import Image,ImageDraw,ImageFont,ImageFilter
-sys.path.insert(0,str(Path(__file__).parent)); from sound import *
+sys.path.insert(0,str(Path(__file__).parent)); from sound import *; from functools import lru_cache; from temporal import smooth
 E=Path(sys.argv[1]).resolve(); J=json.load(open(E/'ep.json')); D=J['dur']; NF=round(D*30); W,H=1080,1920; IX=json.load(open(E/'vo/index.json')); FR=[]
 ZM={}      # shots with a standing camera: [.., [zoom from, zoom to, centre x, centre y]] = slow push-in with a slight hand drift
 for kind,d,p,a,n,*z in J['shots']:
@@ -35,8 +35,13 @@ def cap(txt,hot,s):
     if s!=1: q=sh.resize((int(W*s),int(260*s)),Image.LANCZOS); o=Image.new('RGBA',(W,260)); o.paste(q,((W-q.width)//2,(260-q.height)//2)); sh=o
     CC[txt,s]=sh; return sh
 yy,xx=np.mgrid[0:H,0:W]; vig=(1-.20*np.clip((((xx-W/2)/(W*.75))**2+((yy-H/2)/(H*.68))**2)-.35,0,1))[...,None].astype(np.float32); rng=np.random.default_rng(1); grain=[rng.normal(size=(H,W,1)).astype(np.float32)*.005 for _ in range(4)]
+@lru_cache(24)
+def raw(p): return np.asarray(Image.open(p).convert('RGB'))
+def clean(p):
+    """a rendered frame with the noise taken out, using the two frames before and after it in the same shot"""
+    s,n=p.stem.rsplit('_',1); n=int(n); q=[p.with_name(f'{s}_{j:04d}.png') for j in range(n-2,n+3)]; q=[x for x in q if x==p or x.exists()]; return Image.fromarray(smooth([raw(x) for x in q],q.index(p)))
 def frame(i):
-    kind,p,k=FR[i]; im=Image.open(p).convert('RGB')
+    kind,p,k=FR[i]; im=Image.open(p).convert('RGB') if kind=='diagram' else clean(p)
     if kind=='diagram': a=np.asarray(im,np.float32)/255
     else:
         if i in ZM:
