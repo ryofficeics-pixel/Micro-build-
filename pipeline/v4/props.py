@@ -85,3 +85,11 @@ def ride(K,objs,fn):
         if p and p.dot(q)<0: q.negate()
         p=q.copy(); r.rotation_quaternion=q; r.location=m.to_translation(); r.keyframe_insert('rotation_quaternion',frame=f); r.keyframe_insert('location',frame=f)
     return r
+def tight(P,e=.012,mn=.06):
+    """support points close to both ends of every long profile segment, so smooth shading does not bend light along straight walls"""
+    P=[np.array(q,float) for q in P]; o=[P[0]]
+    for a,b in zip(P,P[1:]):
+        L=np.linalg.norm(b-a)
+        if L>mn: o+=[a+(b-a)*e/L,b-(b-a)*e/L]
+        o.append(b)
+    return [tuple(q) for q in o]
