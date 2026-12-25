@@ -1,0 +1,17 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const TE='#c0702c',CH='#f7f5ef',BL='#2f6fd0';
+// spout end seen from the side, big: a bar from the left with a rounded or sharp lip at (620,y)
+const lip=(y,sharp)=>{X.beginPath();X.moveTo(90,y);if(sharp){X.lineTo(640,y-6);X.lineTo(560,y+60);X.lineTo(90,y+130)}else{X.lineTo(590,y);X.arc(590,y+55,55,-Math.PI/2,Math.PI/2);X.lineTo(90,y+110)}X.closePath();X.fillStyle=CH;X.fill();X.strokeStyle=INK;X.lineWidth=14;X.lineJoin='round';X.stroke()};
+const way=(y)=>{const P=[];for(let i=0;i<=30;i++)P.push([110+480*i/30,y-22]);for(let i=1;i<=24;i++){const a=-Math.PI/2+Math.PI*i/24;P.push([590+77*Math.cos(a),y+55+77*Math.sin(a)])}for(let i=1;i<=26;i++)P.push([590-440*i/26,y+132]);return P};
+const part=(P,u)=>P.slice(0,Math.max(2,Math.round(P.length*u)));
+const arc=(y,u)=>{const P=[[110,y-24],[590,y-24]];for(let i=1;i<=24;i++){const t=i/24;P.push([590+380*t,y-24+470*t*t])}return part(P,.08+.92*u)};
+const tea=(P,w)=>{line(P,TE,w||38)};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('TEA CLINGS',S(0,.3,R));rect(200,620,680,110,CH,16,INK,14);const q=k(.1,.6);X.beginPath();X.moveTo(430,738);X.bezierCurveTo(470,750,480,800+80*q,540,800+120*q);X.bezierCurveTo(600,800+80*q,610,750,650,738);X.closePath();X.fillStyle=TE;X.fill();X.strokeStyle=INK;X.lineWidth=11;X.stroke();for(const s of[-1,1])arrow(540+s*70,800,540+s*70,752,RED,14,k(.6,.7));txt('holding on',540,1060,62,RED,'center',k(.6,.7))},
+ (r,d,k)=>{head('SLOW: AROUND',S(0,.4,r));const y=800;tea(part(way(y),k(.05,.8)));lip(y)},
+ (r,d,k)=>{head('AIR PRESSES IT ON',S(0,.4,r));const y=800;tea(way(y));lip(y);for(const a of[-.9,0,.9]){const c=Math.cos(a),s=Math.sin(a);arrow(590+260*c,y+55+260*s,590+112*c,y+55+112*s,BL,24,k(.15,.3))}arrow(420,y+330,420,y+170,BL,24,k(.3,.45));txt('air',860,y+75,64,BL,'left',k(.15,.3))},
+ (r,d,k)=>{head('FAST: STRAIGHT ON',S(0,.4,r));const y=760;tea(arc(y,k(.05,.35)));lip(y);if(k(.35,.45)>0)arrow(640,y-90,830,y-70,RED,24,k(.35,.45))},
+ (r,d,k)=>{head('A SHARP LIP',S(0,.4,r));for(const[y,s,l]of[[620,0,'round'],[1000,1,'sharp']]){X.save();X.translate(60,y*.36);X.scale(.72,.64);if(s)tea([[110,y-26],[640,y-32],[720,y-10],[790,y+50],[840,y+130],[880,y+230]]);else tea(way(y));lip(y,s);X.restore();txt(l,890,y*1+0-10,58,INK)}},
+ (r,d,k)=>{head('BUTTER HELPS',S(0,.4,r));const y=760;tea([...arc(y,.35+.35*k(.45,.8))]);lip(y);X.save();X.beginPath();X.rect(430,y+70,300,60);X.restore();const u=k(.08,.35);line([[640-20,y+96],[640-20-190*u,y+124]],'#f5cf45',30);rect(300,1120,300,120,'#f5cf45',12,INK,12);txt('butter',450,1200,58,INK)}
+])}
+</script>
