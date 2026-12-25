@@ -112,3 +112,26 @@ def watch(G,t=40,big=True):
     face,b=G['face'],G['blink']; w=lambda *a:list(a); q=1. if big else .35
     face('Bob',dict(browInnerUp=w((1,.35),(t,.85*q),(t+68,.5)),eyeWide=w((1,.1),(t,.7*q),(t+60,.25)),jawOpen=w((1,.02),(t+4,.26*q),(t+55,.05)),mouthSmile=w((1,.3),(t+8,.12),(t+75,.6)),eyeBlink=b([10,t+34,t+68,t+98])))
     face('Luna',dict(browInnerUp=w((1,.2),(t+6,.45*q),(t+68,.3)),eyeWide=w((1,.1),(t+6,.25*q),(t+50,.15)),mouthSmile=w((1,.3),(t+12,.6),(t+60,1.)),eyeBlink=b([12,t+22,t+58,t+93])))
+class Pour:
+    """water falling from a lip at height zl (out of the picture): gravity, slow motion, a stream that thins as it speeds up; the level rises at the rate the water arrives"""
+    def __init__(s,zl,slow,f1,f2,LV,v0=.12,rs=.075): s.zl,s.f1,s.f2,s.LV,s.v0,s.rs=zl,f1,f2,LV,v0,rs; s.g=9.81/.04/(30*slow)**2; t=(-v0+math.sqrt(v0*v0+2*s.g*(zl-.2)))/s.g; s.ta,s.tb=f1+t,f2+t
+    def level(s,f): return s.LV*min(1,max(0,(f-s.ta)/(s.tb-s.ta)))
+    def fall(s,t): return s.v0*t+.5*s.g*t*t if t>0 else 0.
+    def wave(s,f,r,q): return .016*math.exp(-1.6*r)*math.sin(10*r-1.1*f)*smooth(s.ta,s.ta+6,f)*(1-smooth(s.tb,s.tb+34,f))
+    def stream(s,K,name,m,z0=.14,at=(0,0),n=60,k=20):
+        fr=[]
+        for f in range(K.F0,K.F0+K.T):
+            low=s.zl-(z0+s.level(f)); a=min(s.fall(f-s.f1),low+.02); b=s.fall(f-s.f2); V=[]; on=a>b+.01
+            for i in range(n):
+                y=b+(a-b)*i/(n-1); r=s.rs*math.sqrt(s.v0*2/math.sqrt(s.v0*s.v0*4+2*s.g*y))*(1+.05*math.sin(y*5-f*1.3)) if on else 0; r*=min(1,i*.5+.02,(n-1-i)*.5+(.6 if a>=low else .02)); V+=[(at[0]+r*math.cos(q),at[1]+r*math.sin(q),s.zl-y if on else -5) for q in np.linspace(0,2*np.pi,k,endpoint=False)]
+            fr.append(np.array(V))
+        o=K.mesh(name,fr[0],[(i*k+j,(i+1)*k+j,(i+1)*k+(j+1)%k,i*k+(j+1)%k) for i in range(n-1) for j in range(k)],m); K.anim(o,fr); o.visible_shadow=False; return o
+def coin(K,name,r,h,m,at=(0,0,0),rot=0.,seg=160,rings=40):
+    """a coin with a raised rim, a ring of dots and a gear on its face"""
+    a=np.linspace(0,2*np.pi,seg,endpoint=False); V=[(0,0,0)]+[(r*.985*math.cos(q),r*.985*math.sin(q),0) for q in a]; e=lambda q,w:1/(1+math.exp(-q/w))
+    for z in(.012*r,.5*h,h-.012*r): V+=[(r*(1-.004*(i%2))*math.cos(q),r*(1-.004*(i%2))*math.sin(q),z) for i,q in enumerate(a)]
+    for x in np.linspace(.985,.02,rings):
+        for q in a:
+            z=0. if x>.90 else -.05*r*e(.90-x,.006); g=.52+.07*np.tanh(6*math.cos(8*q)); z+=.04*r*e(g-x,.008)-.04*r*e(.24-x,.008); u=((q*36/(2*np.pi))%1-.5)*2*np.pi*.79/36; z+=.03*r*e(.018-math.hypot(u,x-.79),.004); V.append((r*x*math.cos(q),r*x*math.sin(q),h+z))
+    L=4+rings; F=[(0,1+(j+1)%seg,1+j) for j in range(seg)]+[(1+i*seg+j,1+i*seg+(j+1)%seg,1+(i+1)*seg+(j+1)%seg,1+(i+1)*seg+j) for i in range(L-1) for j in range(seg)]+[tuple(1+(L-1)*seg+j for j in range(seg))]
+    o=K.mesh(name,V,F,m); o.location=at; o.rotation_euler=(0,0,rot); return o

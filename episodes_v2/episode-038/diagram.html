@@ -1,0 +1,17 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const WB='#a9d3ea',YE='#f0a81c';
+const seg=(P,u,c,w)=>{let L=[];for(let i=1;i<P.length;i++)L.push(Math.hypot(P[i][0]-P[i-1][0],P[i][1]-P[i-1][1]));let t=L.reduce((a,b)=>a+b,0)*u,o=[P[0]];for(let i=1;i<P.length;i++){if(t<=0)break;let q=Math.min(1,t/L[i-1]);o.push([P[i-1][0]+(P[i][0]-P[i-1][0])*q,P[i-1][1]+(P[i][1]-P[i-1][1])*q]);t-=L[i-1]}if(o.length>1&&u>0)line(o,c,w)};
+const eye=(x,y,s=1)=>{X.save();X.translate(x,y);X.scale(s,s);X.beginPath();X.moveTo(-95,0);X.quadraticCurveTo(0,-85,95,0);X.quadraticCurveTo(0,85,-95,0);X.closePath();X.fillStyle='#fff';X.fill();X.strokeStyle=INK;X.lineWidth=9;X.stroke();X.restore();disc(x,y,30*s,'#6b4a2c',INK,6);disc(x,y,12*s,INK)};
+const tank=()=>{rect(90,840,900,380,WB,8);line([[90,840],[990,840]],INK,8);line([[90,700],[90,1220],[990,1220],[990,700]],INK,10)};
+// side view: true tip T, surface y=840, eye upper right; image straight above-ish
+const Tp=[330,1120],Sf=[585,840],Ey=[880,650],Im=[330,1012];
+const pen=(a,b,c=YE,w=30)=>{line([a,b],INK,w+12);line([a,b],c,w)};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('LIGHT REACHES YOUR EYE',S(0,.3,R));pen([300,1050],[480,560]);eye(850,800,1.2);let u=k(.3,.6);for(let i=0;i<3;i++)seg([[340+i*50,940-i*136],[760,800]],u,RED,9);txt('light',690,650,56,RED,'center',k(.45,.55))},
+ (r,d,k)=>{head('OUT OF WATER, IT BENDS',S(0,.4,r));tank();dash([[Sf[0],640],[Sf[0],1040]],'#8a8f96',6);disc(...Tp,22,YE,INK,6);seg([Tp,Sf,Ey],k(.15,.65),RED,14);txt('slow',330,980,52,INK,'center',k(.2,.3));txt('fast',820,760,52,INK,'center',k(.5,.6))},
+ (r,d,k)=>{head('YOUR BRAIN DRAWS STRAIGHT',S(0,.4,r));tank();disc(...Tp,22,YE,INK,6);line([Tp,Sf,Ey],RED,14);eye(910,625,.9);let u=k(.3,.7);if(u>0)dash([Sf,[Sf[0]+(Im[0]-Sf[0])*u,Sf[1]+(Im[1]-Sf[1])*u]],INK,9);al(k(.65,.75),()=>disc(...Im,22,'#fff',INK,6))},
+ (r,d,k)=>{head('THE WRONG PLACE',S(0,.4,r));tank();let u=k(.3,.6);pen([640,600],[534,840]);X.save();X.globalAlpha*=1-.72*u;pen([534,840],[410,1120]);X.restore();al(u,()=>pen([534,840],[410,1120-108*1],'#f7c55a'));txt('real',440,1190,50,INK,'left',k(.1,.2));al(u,()=>{arrow(300,1120,300,1025,RED,24);txt('seen',300,985,50,RED,'center')})},
+ (r,d,k)=>{head('POOLS LOOK SHALLOW',S(0,.4,r));rect(90,760,900,440,WB,8);line([[90,700],[90,1200],[990,1200],[990,700]],INK,12);line([[90,760],[990,760]],INK,8);let u=k(.25,.6);dash([[100,1200-110*u],[980,1200-110*u]],RED,10);txt('looks like',540,1060,56,RED,'center',k(.45,.55));arrow(240,770,240,1190,INK,20,k(.1,.25));txt('real',330,960,52,INK,'left',k(.15,.3))},
+ (r,d,k)=>{head('TRY IT AT HOME',S(0,.4,r));poly([[330,620],[690,620],[660,1180],[360,1180]],'#eef6f8',INK,9);poly([[340,800],[680,800],[660,1176],[360,1176]],WB);line([[340,800],[680,800]],INK,7);pen([740,470],[590,800]);pen([555,800],[430,1130]);poly([[330,620],[690,620],[660,1180],[360,1180]],null,INK,9);eye(910,820,.9);arrow(800,820,720,820,RED,24,k(.3,.4));disc(572,800,60,null,RED,9)}
+])}
+</script>

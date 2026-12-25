@@ -43,8 +43,8 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 35 | Siphon tube | Can water climb out and never stop? | Siphon: height difference drives the flow | scenes and edit written |
 | 36 | Cartesian diver | Can a squeeze sink a diver? | Squeezed air, less buoyancy | scripted; scenes tested |
 | 37 | Rainbow glass | How do seven colours hide in white light? | Dispersion | scripted; scenes tested |
-| 38 | Bent pencil | Did water break this pencil? | Refraction | planned |
-| 39 | Disappearing coin | Where did the coin go? | Total internal reflection | planned |
+| 38 | Bent pencil | Did water break this pencil? | Refraction | scripted; scenes tested |
+| 39 | Disappearing coin | Where did the coin go? | Total internal reflection | scripted; scenes tested |
 | 40 | Laser in a stream | Can water carry light? | Light pipes | planned |
 | 41 | Soap film colours | Why do bubbles have rainbows? | Thin film interference | planned |
 | 42 | Pinhole box | Can a tiny hole take a picture? | Pinhole images are upside down | planned |
