@@ -1,0 +1,15 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const BL='#2f6fd0',WA='#6db3e8';
+// cup on an arm; a = angle from the bottom, counterclockwise on screen to the right; w: 1 water inside
+const cup=(cx,cy,L,a,w)=>{X.save();X.translate(cx,cy);X.rotate(-a);line([[-52,0],[-52,L-60]],INK,9);line([[52,0],[52,L-60]],INK,9);if(w!==0)rect(-52,L-10,104,72,WA);line([[-56,L-70],[-56,L+66],[56,L+66],[56,L-70]],INK,13);X.restore();disc(cx,cy,16,'#f6f1e6',INK,9)};
+const drop=(x,y,s)=>{disc(x,y,s||24,WA,INK,8)};
+const circ=(x,y,R_,c,w)=>{X.beginPath();X.arc(x,y,R_,0,7);X.strokeStyle=c;X.lineWidth=w;X.setLineDash([20,18]);X.stroke();X.setLineDash([])};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('STRAIGHT ON',S(0,.3,R));const u=k(.1,.8);circ(540,900,280,'#a9b0b6',8);const a=1.57*Math.min(1,u/.45);let x=540+280*Math.sin(a),y=900+280*Math.cos(a);if(u>.45){y=900-900*(u-.45)*.75;x=820}line([[820,900],[820,560]],BL,10*Math.min(1,k(.4,.5)+.001));drop(x,Math.max(560,y),34);if(u>.45)arrow(820,640,820,520,BL,24,k(.5,.6))},
+ (r,d,k)=>{head('PUSHED INWARD',S(0,.4,r));const a=r*1.5;circ(540,900,280,'#a9b0b6',6);cup(540,900,270,a);const s=Math.sin(a),c=Math.cos(a);arrow(540+305*s,900+305*c,540+130*s,900+130*c,RED,30)},
+ (r,d,k)=>{head('IT IS FALLING',S(0,.4,r));cup(540,980,300,Math.PI,1);arrow(540,730,540,860,RED,30,k(.2,.35));txt('gravity',720,830,58,RED,'center',k(.3,.45));arrow(480,560,300,560,BL,26,k(.05,.15))},
+ (r,d,k)=>{head('THE CUP FALLS FASTER',S(0,.4,r));const L=430,x0=640,y0=640,cy=y0+L;circ(x0,cy,L,'#a9b0b6',9);const T=k(.1,.9)*1.05,V=1.38;let P=[];for(let i=0;i<=30;i++){const t=T*i/30;P.push([x0-L*V*t,y0+L*t*t/2])}line(P,BL,12);const q=V*T;disc(x0-L*Math.sin(q),cy-L*Math.cos(q),26,'#d9503f',INK,9);drop(x0-L*V*T,y0+L*T*T/2);txt('cup',330,960,60,'#d9503f');txt('water alone',300,560,56,BL)},
+ (r,d,k)=>{head('TOO SLOW',S(0,.4,r));cup(540,800,280,Math.PI+.25+.15*k(.1,.9),0);const u=k(.12,.9);for(let i=0;i<9;i++){const t=Math.max(0,u*1.5-i*.07);if(t>0&&t<1.16)drop(490+((i*37)%90)-60*t,560+560*t*t,20)}},
+ (r,d,k)=>{head('UNDER 2 SECONDS',S(0,.4,r));const a=r*4.6;line([[540,960],[540,1160]],INK,74);line([[540,960],[540,1155]],'#4b86d8',52);line([[515,1190],[505,1330]],INK,28);line([[565,1190],[575,1330]],INK,28);disc(540,850,52,'#f1c8a0',INK,11);const L=300,s=Math.sin(a),c=Math.cos(a);line([[540,960],[540+L*s,960+L*c]],INK,24);X.save();X.translate(540+L*s,960+L*c);X.rotate(-a);poly([[-46,0],[46,0],[36,84],[-36,84]],WA,INK,10);X.restore()}
+])}
+</script>
