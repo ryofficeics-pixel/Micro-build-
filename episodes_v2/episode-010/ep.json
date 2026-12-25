@@ -1,0 +1,457 @@
+{
+ "dur": 41.933,
+ "out": "MICRO_BUILD_EP010.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   1,
+   66,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "B",
+   1,
+   102,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   10,
+   121,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   10,
+   89,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "Y",
+   1,
+   76,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   742
+  ],
+  [
+   "r",
+   "fn",
+   "Y",
+   69,
+   62,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   41,
+   48,
+   57,
+   60
+  ],
+  [
+   46,
+   53,
+   58,
+   62
+  ],
+  [
+   43,
+   50,
+   55,
+   62
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "What is holding him up there?",
+   [
+    [
+     "WHAT IS HOLDING HIM",
+     0
+    ],
+    [
+     "UP THERE?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.498,
+   "Not the threads. They're holding him down.",
+   [
+    [
+     "NOT THE THREADS.",
+     0
+    ],
+    [
+     "THEY'RE HOLDING HIM DOWN.",
+     1
+    ]
+   ]
+  ],
+  [
+   5.894,
+   "Slide a card through the gap. Nothing is touching that clip.",
+   [
+    [
+     "SLIDE A CARD",
+     0
+    ],
+    [
+     "THROUGH THE GAP.",
+     0
+    ],
+    [
+     "NOTHING IS TOUCHING",
+     1
+    ],
+    [
+     "THAT CLIP.",
+     0
+    ]
+   ]
+  ],
+  [
+   9.922,
+   "Lift the magnet a hair. It lets go.",
+   [
+    [
+     "LIFT THE MAGNET",
+     0
+    ],
+    [
+     "A HAIR.",
+     0
+    ],
+    [
+     "IT LETS GO.",
+     1
+    ]
+   ]
+  ],
+  [
+   12.886,
+   "So why is there a cliff edge?",
+   [
+    [
+     "SO WHY IS THERE",
+     0
+    ],
+    [
+     "A CLIFF EDGE?",
+     1
+    ]
+   ]
+  ],
+  [
+   15.283,
+   "Here's why. A magnet's field is crowded at its tips, and thins out fast.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "A MAGNET'S FIELD",
+     0
+    ],
+    [
+     "IS CROWDED AT ITS TIPS,",
+     0
+    ],
+    [
+     "AND THINS OUT FAST.",
+     1
+    ]
+   ]
+  ],
+  [
+   20.956,
+   "That field turns the steel clip into a magnet too. So the two pull together.",
+   [
+    [
+     "THAT FIELD TURNS",
+     0
+    ],
+    [
+     "THE STEEL CLIP",
+     0
+    ],
+    [
+     "INTO A MAGNET TOO.",
+     1
+    ],
+    [
+     "SO THE TWO",
+     0
+    ],
+    [
+     "PULL TOGETHER.",
+     0
+    ]
+   ]
+  ],
+  [
+   25.461,
+   "Go from two millimetres to four, and only a fifth of the pull is left.",
+   [
+    [
+     "GO FROM 2 MILLIMETRES",
+     0
+    ],
+    [
+     "TO 4,",
+     0
+    ],
+    [
+     "AND ONLY A FIFTH",
+     1
+    ],
+    [
+     "OF THE PULL IS LEFT.",
+     0
+    ]
+   ]
+  ],
+  [
+   29.932,
+   "One step too far, and gravity wins.",
+   [
+    [
+     "ONE STEP TOO FAR,",
+     0
+    ],
+    [
+     "AND GRAVITY WINS.",
+     1
+    ]
+   ]
+  ],
+  [
+   32.372,
+   "It's why a fridge door snaps shut, right at the last moment.",
+   [
+    [
+     "IT'S WHY",
+     0
+    ],
+    [
+     "A FRIDGE DOOR",
+     0
+    ],
+    [
+     "SNAPS SHUT,",
+     1
+    ],
+    [
+     "RIGHT AT THE LAST MOMENT.",
+     0
+    ]
+   ]
+  ],
+  [
+   35.908,
+   "Try it. Tie a paper clip to a thread, and float it under a magnet.",
+   [
+    [
+     "TRY IT.",
+     1
+    ],
+    [
+     "TIE A PAPER CLIP",
+     0
+    ],
+    [
+     "TO A THREAD,",
+     0
+    ],
+    [
+     "AND FLOAT IT",
+     0
+    ],
+    [
+     "UNDER A MAGNET.",
+     0
+    ]
+   ]
+  ],
+  [
+   40.258,
+   "What would you float?",
+   [
+    [
+     "WHAT WOULD YOU FLOAT?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   2.2,
+   {}
+  ],
+  [
+   "whoosh",
+   5.6,
+   {}
+  ],
+  [
+   "rustle",
+   6.2,
+   {
+    "d": 1.4,
+    "g": 0.7
+   }
+  ],
+  [
+   "whoosh",
+   9.633,
+   {}
+  ],
+  [
+   "thud",
+   12.033,
+   {
+    "g": 0.35
+   }
+  ],
+  [
+   "whoosh",
+   12.6,
+   {}
+  ],
+  [
+   "whoosh",
+   15.133,
+   {}
+  ],
+  [
+   "whoosh",
+   20.806,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "pop",
+   22.406,
+   {}
+  ],
+  [
+   "whoosh",
+   25.311,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "pop",
+   27.511,
+   {
+    "f": 300
+   }
+  ],
+  [
+   "whoosh",
+   29.782,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "thud",
+   31.082,
+   {
+    "g": 0.4
+   }
+  ],
+  [
+   "whoosh",
+   32.222,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "thud",
+   34.222,
+   {
+    "g": 0.5
+   }
+  ],
+  [
+   "whoosh",
+   35.758,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   39.867,
+   {}
+  ]
+ ]
+}

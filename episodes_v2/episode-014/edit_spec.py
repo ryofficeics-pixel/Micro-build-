@@ -1,6 +1,6 @@
 STORY=[('A',1,108,[("Can a candle give Bob a ride?",["CAN A CANDLE","*GIVE BOB A RIDE?"])],None),
  ('X',1,75,[("No motor. No wind.",["NO MOTOR.","*NO WIND."])],None),
- ('B',1,84,[("Just paper, thread, and one small flame.",["JUST PAPER, THREAD,","*AND ONE SMALL FLAME."])],None),
+ ('B',1,96,[("Just paper, thread, and one small flame.",["JUST PAPER, THREAD,","*AND ONE SMALL FLAME."])],None),
  ('W',20,96,[("And round he goes.",["*AND ROUND HE GOES."])],None),
  ('C',1,125,[("Blow it out, and the ride is over.",["BLOW IT OUT,","*AND THE RIDE IS OVER."])],None)]
 EXPL=[("Here's why. The flame heats the air around it.",["HERE'S WHY.","THE FLAME HEATS","*THE AIR AROUND IT."]),

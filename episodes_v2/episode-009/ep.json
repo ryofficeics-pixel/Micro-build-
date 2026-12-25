@@ -1,0 +1,477 @@
+{
+ "dur": 42.9,
+ "out": "MICRO_BUILD_EP009.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   1,
+   59,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   98,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   1,
+   114,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   12,
+   86,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   14,
+   101,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   767
+  ],
+  [
+   "r",
+   "fn",
+   "Y",
+   44,
+   62
+  ]
+ ],
+ "chords": [
+  [
+   43,
+   50,
+   55,
+   62
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   41,
+   48,
+   57,
+   60
+  ],
+  [
+   46,
+   53,
+   58,
+   62
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Can a balloon hold you on a wall?",
+   [
+    [
+     "CAN A BALLOON",
+     0
+    ],
+    [
+     "HOLD YOU ON A WALL?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.155,
+   "No glue. No tape. No hands.",
+   [
+    [
+     "NO GLUE.",
+     0
+    ],
+    [
+     "NO TAPE.",
+     0
+    ],
+    [
+     "NO HANDS.",
+     1
+    ]
+   ]
+  ],
+  [
+   5.42,
+   "First, rub it on wool. It steals tiny charges.",
+   [
+    [
+     "FIRST,",
+     0
+    ],
+    [
+     "RUB IT ON WOOL.",
+     0
+    ],
+    [
+     "IT STEALS",
+     0
+    ],
+    [
+     "TINY CHARGES.",
+     1
+    ]
+   ]
+  ],
+  [
+   9.215,
+   "Now the paper jumps, all by itself.",
+   [
+    [
+     "NOW THE PAPER JUMPS,",
+     0
+    ],
+    [
+     "ALL BY ITSELF.",
+     1
+    ]
+   ]
+  ],
+  [
+   12.084,
+   "And it grips a plain wall, hard enough to carry him.",
+   [
+    [
+     "AND IT GRIPS",
+     0
+    ],
+    [
+     "A PLAIN WALL,",
+     0
+    ],
+    [
+     "HARD ENOUGH",
+     0
+    ],
+    [
+     "TO CARRY HIM.",
+     1
+    ]
+   ]
+  ],
+  [
+   15.417,
+   "Here's why. Rubbing moves electrons, from the wool to the balloon.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "RUBBING MOVES",
+     0
+    ],
+    [
+     "ELECTRONS,",
+     1
+    ],
+    [
+     "FROM THE WOOL",
+     0
+    ],
+    [
+     "TO THE BALLOON.",
+     0
+    ]
+   ]
+  ],
+  [
+   19.342,
+   "Now the balloon is negative. It pushes the wall's electrons back, so the wall's surface turns positive.",
+   [
+    [
+     "NOW THE BALLOON",
+     0
+    ],
+    [
+     "IS NEGATIVE.",
+     0
+    ],
+    [
+     "IT PUSHES THE WALL'S",
+     0
+    ],
+    [
+     "ELECTRONS BACK,",
+     0
+    ],
+    [
+     "SO THE WALL'S SURFACE",
+     0
+    ],
+    [
+     "TURNS POSITIVE.",
+     1
+    ]
+   ]
+  ],
+  [
+   25.736,
+   "Opposites attract. So the balloon clings.",
+   [
+    [
+     "OPPOSITES ATTRACT.",
+     1
+    ],
+    [
+     "SO THE BALLOON CLINGS.",
+     0
+    ]
+   ]
+  ],
+  [
+   28.814,
+   "That grip takes hundreds of billions of electrons.",
+   [
+    [
+     "THAT GRIP TAKES",
+     0
+    ],
+    [
+     "HUNDREDS OF BILLIONS",
+     1
+    ],
+    [
+     "OF ELECTRONS.",
+     0
+    ]
+   ]
+  ],
+  [
+   31.93,
+   "Storm clouds do it too. Ice rubs on ice, until lightning jumps.",
+   [
+    [
+     "STORM CLOUDS",
+     0
+    ],
+    [
+     "DO IT TOO.",
+     0
+    ],
+    [
+     "ICE RUBS ON ICE,",
+     0
+    ],
+    [
+     "UNTIL LIGHTNING JUMPS.",
+     1
+    ]
+   ]
+  ],
+  [
+   36.48,
+   "Try it. Rub a balloon on your sweater, and press it on a wall.",
+   [
+    [
+     "TRY IT.",
+     1
+    ],
+    [
+     "RUB A BALLOON",
+     0
+    ],
+    [
+     "ON YOUR SWEATER,",
+     0
+    ],
+    [
+     "AND PRESS IT ON A WALL.",
+     0
+    ]
+   ]
+  ],
+  [
+   41.146,
+   "What would yours carry?",
+   [
+    [
+     "WHAT WOULD YOURS CARRY?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   5.467,
+   0.42,
+   -0.15
+  ],
+  [
+   7.833,
+   0.42,
+   0.15
+  ],
+  [
+   8.033,
+   0.42,
+   0.15
+  ]
+ ],
+ "fx": [
+  [
+   "whoosh",
+   1.967,
+   {}
+  ],
+  [
+   "whoosh",
+   5.233,
+   {}
+  ],
+  [
+   "rustle",
+   5.333,
+   {
+    "d": 2.0,
+    "g": 0.8
+   }
+  ],
+  [
+   "rustle",
+   7.433,
+   {
+    "d": 1.6,
+    "g": 0.7
+   }
+  ],
+  [
+   "whoosh",
+   9.033,
+   {}
+  ],
+  [
+   "rustle",
+   10.033,
+   {
+    "d": 1.6,
+    "g": 0.9
+   }
+  ],
+  [
+   "whoosh",
+   11.9,
+   {}
+  ],
+  [
+   "whoosh",
+   15.267,
+   {}
+  ],
+  [
+   "whoosh",
+   19.192,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   25.586,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "pop",
+   26.386,
+   {}
+  ],
+  [
+   "whoosh",
+   28.664,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "pop",
+   29.864,
+   {
+    "f": 300
+   }
+  ],
+  [
+   "whoosh",
+   31.78,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "thud",
+   34.38,
+   {
+    "g": 0.5
+   }
+  ],
+  [
+   "whoosh",
+   36.33,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   40.833,
+   {}
+  ]
+ ]
+}
