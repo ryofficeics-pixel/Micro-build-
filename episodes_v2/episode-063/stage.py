@@ -38,7 +38,8 @@ def set_(G):
     K=Kit(G); K.park(); TT=range(K.F0,K.F0+K.T); at=lambda f:SO[min(max(0,f+39),len(SO)-1)]
     glassware(K,'dish',(0,0,0),2.05,.95); rip=lambda f,r,q:.022*math.exp(-max(0,f-POP-10)/20)*math.sin(6*r-.5*(f-POP))*(f>POP+10); liquid(K,'water',(0,0,0),2.05,.95,lambda f:WL-DF,K.mat('water',(.74,.91,.98),rough=0,trans=1,ior=1.333),wave=rip)
     # bottle: outside up, over the lip, inside down
-    zz=np.concatenate([np.linspace(ZN0-1.2,ZN0,26),np.linspace(ZN0+.1,ZL-.16,6),np.linspace(ZL-.13,ZL-.01,6)]); w=.075; inn=[(float(rin(z)),z) for z in zz[::-1]]+[(RB,2.0),(RB,FL+.30),(RB-.06,FL+.12),(RB-.22,FL+.02),(.001,FL)]; out=[(.001,DF+.02),(RB-.25,DF+.02),(RB,DF+.08),(RB+w,DF+.28),(RB+w,2.0)]+[(float(rin(z))+w,z) for z in zz[:32]]+[(RN+.20,ZL-.24),(RN+.23,ZL-.12),(RN+.20,ZL-.01),(RN+.17,ZL)]
+    from scipy.interpolate import CubicSpline; L_=np.array([(.075,-.34),(.095,-.27),(.16,-.225),(.235,-.185),(.272,-.13),(.282,-.075),(.270,-.032),(.238,-.004),(.195,.005),(.140,-.010)]); u=np.r_[0,np.cumsum(np.linalg.norm(np.diff(L_,axis=0),axis=1))]; LIP=[(RN+a,ZL+b) for a,b in CubicSpline(u,L_)(np.linspace(0,u[-1],46)[:-1])]      # a rounded bead, no sharp edge
+    zz=np.concatenate([np.linspace(ZN0-1.2,ZN0,26),np.linspace(ZN0+.1,ZL-.16,6),np.linspace(ZL-.13,ZL-.01,6)]); w=.075; inn=[(float(rin(z)),z) for z in zz[::-1]]+[(RB,2.0),(RB,FL+.30),(RB-.06,FL+.12),(RB-.22,FL+.02),(.001,FL)]; out=[(.001,DF+.02),(RB-.25,DF+.02),(RB,DF+.08),(RB+w,DF+.28),(RB+w,2.0)]+[(float(rin(z))+w,z) for z in zz[:32] if z<ZL-.36]+LIP
     bo=K.lathe('bottle',tight(out+inn),K.mat('bottleglass',(.93,.985,.965),rough=0,trans=1,ior=1.47),(0,0,0)); bo.visible_shadow=False
     # ice in the dish
     ic=K.mat('ice',(.93,.97,1.),rough=.06,trans=1,ior=1.31); rn=np.random.default_rng(5); n=9
