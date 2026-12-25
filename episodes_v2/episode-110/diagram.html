@@ -1,0 +1,13 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const BL='#2f6fd0',WH='#fffdf8';
+const mal=(x,y,s,w)=>{X.beginPath();const a=170*s,b=150*s;for(let i=0;i<=80;i++){const t=i/80*6.2832,e=.55,c=Math.cos(t),q=Math.sin(t),j=1+(w||0)*.05*Math.sin(t*9)+(w||0)*.03*Math.sin(t*17+1);const px=x+a*j*Math.sign(c)*Math.abs(c)**e,py=y+b*j*Math.sign(q)*Math.abs(q)**e;i?X.lineTo(px,py):X.moveTo(px,py)}X.closePath();X.fillStyle=WH;X.fill();X.strokeStyle=INK;X.lineWidth=13;X.stroke()};
+const bub=(x,y,s,r_,n)=>{const p=[[-.55,-.5],[0,-.55],[.55,-.48],[-.3,0],[.28,.02],[-.6,.45],[0,.5],[.6,.45]];p.slice(0,n||8).forEach(([a,b])=>disc(x+a*150*s,y+b*150*s,r_,'#cfe3ee',BL,8))};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('TINY BUBBLES',S(0,.3,R));mal(540,880,1.7);bub(540,880,1.6,34*k(.1,.3)+8)},
+ (r,d,k)=>{head('A TIE',S(0,.4,r));disc(540,880,170,'#cfe3ee',BL,16);for(let i=0;i<4;i++){const a=i*1.5708;arrow(540+40*Math.cos(a),880+40*Math.sin(a),540+150*Math.cos(a),880+150*Math.sin(a),BL,26,k(.08,.2));arrow(540+340*Math.cos(a),880+340*Math.sin(a),540+200*Math.cos(a),880+200*Math.sin(a),RED,26,k(.42,.54))}},
+ (r,d,k)=>{head('NOTHING PUSHES BACK',S(0,.4,r));const u=k(.4,.9),q=k(.1,.4);disc(540,880,170+60*u,'#cfe3ee',BL,16);for(let i=0;i<4;i++){const a=i*1.5708;arrow(540+40*Math.cos(a),880+40*Math.sin(a),540+(150+60*u)*Math.cos(a),880+(150+60*u)*Math.sin(a),BL,26);al(1-q,()=>arrow(540+340*Math.cos(a),880+340*Math.sin(a),540+200*Math.cos(a),880+200*Math.sin(a),RED,26*(1-q)+.1))}},
+ (r,d,k)=>{head('HE GROWS',S(0,.4,r));const u=k(.1,.8);mal(540,900,1.05+.75*u);bub(540,900,1+.7*u,20+26*u)},
+ (r,d,k)=>{head('SQUEEZED AGAIN',S(0,.4,r));const u=k(.1,.5);mal(540,900,1.8-1.0*u,u);bub(540,900,1.7-1.0*u,46-30*u,u>.6?5:8);for(let i=0;i<4;i++){const a=i*1.5708+.785;arrow(540+(470-90*u)*Math.cos(a),900+(440-90*u)*Math.sin(a),540+(330-90*u)*Math.cos(a),900+(310-90*u)*Math.sin(a),RED,24)}},
+ (r,d,k)=>{head('CHIPS ON A MOUNTAIN',S(0,.4,r));poly([[90,1290],[640,560],[990,1010],[990,1290]],'#aebccb',INK,12);poly([[640,560],[543,689],[600,720],[645,680],[700,730],[741,690]],'#fff',INK,9);const u=k(.15,.8),x=250+330*u,y=1290-0+(-(330*u+0)*1.327)-140,s=1+.0*u,f_=.35+.65*u;X.save();X.translate(x-60,y+30);const w=90,h=120,g=40*f_;X.beginPath();X.moveTo(-w,-h);X.quadraticCurveTo(-w-g*.4,0,-w,h);X.quadraticCurveTo(0,h-8,w,h);X.quadraticCurveTo(w+g*1.6,0,w,-h);X.quadraticCurveTo(0,-h+8,-w,-h);X.closePath();X.fillStyle='#eeb02a';X.fill();X.strokeStyle=INK;X.lineWidth=12;X.stroke();X.beginPath();X.ellipse(4,0,30+34*f_,58+14*f_,0,0,7);X.fillStyle=RED;X.fill();X.restore();txt('chips',x-56,y+46,40,'#fff')}
+])}
+</script>
