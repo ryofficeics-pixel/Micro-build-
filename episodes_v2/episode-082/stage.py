@@ -32,7 +32,7 @@ def set_(G):
     K.box('lpost',(.20,.20,LZ-.12),(LX,LY,(LZ-.12)/2),wd,.02); K.box('lfoot',(.62,.62,.09),(LX,LY,.045),wx,.02); K.box('lhead',(.44,.24,.12),(LX,LY,LZ-.10),wx,.015); [K.cyl(f'pin{s}',.018,.22,(LX+s*.07,LY,LZ+.04),st) for s in(-1,1)]; K.box('ledin',(.13,.03,.10),(LX,LY,LZ+.25),st,.004)
     lens=K.mat('lens',(.10,.95,.20),rough=.05,trans=.75,ior=1.5,emit=((.06,1.,.12),1.)); K.lathe('led',[(0,.12),(.185,.12),(.19,.14),(.19,.17),(.155,.18),(.155,.42),(.145,.48),(.115,.535),(.06,.565),(0,.572)],lens,(LX,LY,LZ),48).visible_shadow=False
     es=next(q for q in lens.node_tree.nodes if q.type=='BSDF_PRINCIPLED').inputs['Emission Strength']; l=bpy.data.lights.new('ledlight','POINT'); l.color=(.08,1.,.15); l.shadow_soft_size=.12; lo=bpy.data.objects.new('ledlight',l); K.col.objects.link(lo); lo.location=(LX,LY,LZ+.34)
-    for f in TT: q=amps(f)/IMX; es.default_value=22.*q; es.keyframe_insert('default_value',frame=f); l.energy=85.*q; l.keyframe_insert('energy',frame=f)
+    for f in TT: q=amps(f)/IMX; es.default_value=8.*q; es.keyframe_insert('default_value',frame=f); l.energy=40.*q; l.keyframe_insert('energy',frame=f)
     # sliding probe
     yr=.70; K.box('rail',(4.3,.09,.12),(0,yr,2.75),wx,.02); [K.box(f'railp{s}',(.14,.14,2.75),(s*2.12,yr,1.375),wd,.02) for s in(-1,1)]; mv=[(K.cyl('ptip',.05,.22,(0,0,0),br,bev=.02),(.06,0,ZP+.11)),(K.cyl('phold',.085,.55,(0,0,0),bw,bev=.02),(.06,0,ZP+.48)),(K.cyl('prod',.028,2.2,(0,0,0),st),(.06,0,ZP+1.8)),(K.box('car',(.24,.95,.20),(0,0,0),wd,.02),(.06,.33,2.75))]
     for f in TT:

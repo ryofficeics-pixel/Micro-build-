@@ -4,7 +4,7 @@ BOOKS=[]; DESK_Z=0.; TOP=0.; N=300; XR,RR=-.40,.24; BP,HP_=4*math.pi*RR,1.85; ZB
 turn=lambda f: TURNS*2*math.pi*sm(TU[0],TU[1],f)
 wind=lambda f: BP*sm(WR[0],WR[1],f)
 nut=lambda f: ZN0+LEAD*turn(f)/(2*math.pi)
-who=dict(Bob=('ep005:K',(-1.95,-1.75,0,-45),0),Luna=('ep009:U',(2.0,-1.9,0,-150),0)); bn=((-1.2,-6.4,4.2),(0,-.2,1.6),300)
+who=dict(Bob=('ep005:K',(-1.95,-1.75,0,-45),0),Luna=('ep009:U',(2.95,-1.3,0,-150),0)); bn=((-1.2,-6.4,4.2),(0,-.2,1.6),300)
 SHOTS=dict(T=dict(N=N,who=['Bob','Luna'],cast=who,bounce=bn))
 def set_(G):
     K=Kit(G); K.park(); TT=range(K.F0,K.F0+K.T); wx=K.wood('dstand',(.45,.27,.13),(.70,.48,.27),axis=0,rough=.5); wd=K.wood('rod',(.55,.36,.19),(.80,.60,.38),axis=2,rough=.5); st=K.mat('steel',(.74,.74,.76),rough=.17,metal=1); br=K.mat('brass',(.80,.56,.20),rough=.2,metal=1); ir=K.mat('iron',(.045,.05,.06),rough=.42,coat=.25); pa=K.mat('paper',(.90,.89,.85),rough=.8); rd=K.mat('edge',(.80,.05,.03),rough=.5)

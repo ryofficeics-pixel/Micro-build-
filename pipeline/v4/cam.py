@@ -38,7 +38,7 @@ def area(f):
     if not bx: return None
     b=np.array(bx); m=26; x0,y0,x1,y1=int(b[:,0].min())-m,int(b[:,1].min())-m,int(b[:,2].max())+m,int(b[:,3].max())+m; x0,y0,x1,y1=max(x0,0),max(y0,0),min(x1,w_),min(y1,h_)
     return (x0,y0,x1,y1,w_,h_) if x1-x0>30 and y1-y0>30 else None
-LOCK=C.get('lock'); STILL=bool(LOCK); HALF=os.environ.get('HALF') and STILL      # HALF: every second frame of a shot with a standing camera (between.py makes the others, or asks for them)
+LOCK=C.get('lock'); STILL=bool(LOCK); HALF=os.environ.get('HALF') and STILL and not C.get('every')      # HALF: every second frame of a shot with a standing camera (between.py makes the others, or asks for them)
 def moves(o):
     """animated itself, by a parent, in its material or shape"""
     q=o

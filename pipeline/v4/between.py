@@ -1,5 +1,5 @@
 """between.py shots.py outdir "SHOT|first|last|spp;..." : makes the frames that render.sh HALF left out, from the two around them (standing camera only).
-Each is guessed twice, once from the frame before and once from the frame after. Where the two guesses differ on more than BAD pixels the frame is not written, and the next pass renders it.
+Shots marked every=True (sparks, flashes of a single frame) are left to the renderer. Each is guessed twice, once from the frame before and once from the frame after. Where the two guesses differ on more than BAD pixels the frame is not written, and the next pass renders it.
 Checked against 170 real frames of Ep 7: accepted ones cannot be told from the rendered ones at the worst spot."""
 import cv2,numpy as np,sys,os,runpy
 BAD,FAR=120,45.; cv2.setNumThreads(1)
@@ -12,7 +12,7 @@ def mid(a,b):
 if __name__=='__main__':
     from concurrent.futures import ThreadPoolExecutor
     SH=runpy.run_path(sys.argv[1])['SHOTS']; o=sys.argv[2]; P=lambda s,i:f'{o}/{s}_{i:04d}.png'; there=lambda p:os.path.exists(p) and os.path.getsize(p)>5000
-    jobs=[(s,i) for q in sys.argv[3].strip().split(';') for s,a,b,_ in [q.split('|')] if SH[s].get('lock') for i in range(int(a)+1,int(b)) if i%2==0 and not there(P(s,i)) and there(P(s,i-1)) and there(P(s,i+1))]
+    jobs=[(s,i) for q in sys.argv[3].strip().split(';') for s,a,b,_ in [q.split('|')] if SH[s].get('lock') and not SH[s].get('every') for i in range(int(a)+1,int(b)) if i%2==0 and not there(P(s,i)) and there(P(s,i-1)) and there(P(s,i+1))]
     def one(j):
         s,i=j; m,n,v=mid(cv2.imread(P(s,i-1)),cv2.imread(P(s,i+1)))
         if n>BAD or v>FAR: return s,0

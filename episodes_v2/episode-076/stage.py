@@ -12,7 +12,7 @@ def solve():
             d=xb-xa-LC+MT; e=XE-(xb+LC/2)+MT; p=KF/d**4; q=KF/e**4; s=sl(xa); a=(-G*s/math.sqrt(1+s*s)-MU*G*np.sign(va)*(abs(va)>1e-3)-p/1.)/math.sqrt(1+s*s); b=p-q; b=0. if abs(vb)<1e-3 and abs(b)<MU*G else b-MU*G*np.sign(vb); va+=a*dt; vb+=b*dt; xa+=va*dt; xb+=vb*dt
     return O
 SO=solve(); gaps=np.array(SO); HITS=[f-39 for f in range(40,len(SO)-1) for c in(2,3) if gaps[f,c]<gaps[f-1,c] and gaps[f,c]<=gaps[f+1,c] and gaps[f,c]<.8]
-who=dict(Bob=('ep005:K',(-1.65,-1.95,0,-50),0),Luna=('ep009:U',(1.75,-1.95,0,-145),0)); bn=((-1.2,-6.4,4.2),(0,-.2,2.),300)
+who=dict(Bob=('ep005:K',(-2.2,-2.7,0,-50),0),Luna=('ep009:U',(2.35,-2.7,0,-145),0)); bn=((-1.2,-6.4,4.2),(0,-.2,2.),300)
 SHOTS=dict(T=dict(N=N,who=['Bob','Luna'],cast=who,bounce=bn))
 def set_(GG):
     K=Kit(GG); K.park(); TT=range(K.F0,K.F0+K.T); s=lambda f:SO[min(max(0,f+39),len(SO)-1)]; tr=K.wood('track',(.50,.31,.15),(.74,.52,.30),axis=0,rough=.45); wd=K.wood('stand',(.45,.27,.13),(.70,.48,.27),axis=2,rough=.5); ra=K.mat('carred',(.74,.05,.03),rough=.3,coat=.5); bl=K.mat('caryellow',(.90,.56,.05),rough=.3,coat=.5); st=K.mat('steel',(.75,.75,.77),rough=.2,metal=1); wh=K.mat('wheel',(.06,.06,.065),rough=.45); nR=K.mat('north',(.80,.03,.03),rough=.3,coat=.4); nB=K.mat('south',(.03,.16,.62),rough=.3,coat=.4)

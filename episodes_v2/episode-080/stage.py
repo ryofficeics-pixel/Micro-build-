@@ -16,7 +16,7 @@ def probe(f):      # lower end of the probe
     for n in range(4):
         if f<C[n][1]: return P[n]
         if n<3 and f<C[n+1][0]: q=sm(C[n][1],C[n+1][0],f); return (P[n][0]+(P[n+1][0]-P[n][0])*q,0,ZT+.42*math.sin(math.pi*q)**.8)
-who=dict(Bob=('ep005:K',(-1.35,-2.15,0,-50),0),Luna=('ep009:U',(1.35,-2.2,0,-145),0)); bn=((-1.2,-6.4,4.2),(0,-.2,1.2),300)
+who=dict(Bob=('ep005:K',(-2.35,-1.6,0,-55),0),Luna=('ep009:U',(2.35,-1.6,0,-140),0)); bn=((-1.2,-6.4,4.2),(0,-.2,1.2),300)
 SHOTS=dict(T=dict(N=N,who=['Bob','Luna'],cast=who,bounce=bn))
 def set_(G):
     K=Kit(G); K.park(); bpy=K.bpy; TT=range(K.F0,K.F0+K.T); wx=K.wood('dstand',(.45,.27,.13),(.70,.48,.27),axis=0,rough=.5); wd=K.wood('post',(.45,.27,.13),(.70,.48,.27),axis=2,rough=.5); ye=K.mat('lemon',(.90,.62,.03),rough=.38,coat=.25,sss=.15,sssr=(.12,.08,.02),bump=(26.,.35)); cu=K.mat('copper',(.86,.38,.20),rough=.2,metal=1); zn=K.mat('zinc',(.62,.65,.68),rough=.38,metal=1); st=K.mat('steel',(.7,.7,.72),rough=.22,metal=1); rw=K.mat('wred',(.75,.04,.03),rough=.4); bw=K.mat('wblk',(.02,.02,.022),rough=.4); gr=K.mat('wgrn',(.03,.36,.12),rough=.4); br=K.mat('brass',(.80,.56,.20),rough=.24,metal=1)
@@ -33,7 +33,7 @@ def set_(G):
     K.box('lpost',(.20,.20,LZ-.12),(LX,LY,(LZ-.12)/2),wd,.02); K.box('lfoot',(.62,.62,.09),(LX,LY,.045),wx,.02); K.box('lhead',(.44,.24,.12),(LX,LY,LZ-.10),wx,.015); [K.cyl(f'pin{s}',.018,.22,(LX+s*.07,LY,LZ+.04),st) for s in(-1,1)]; K.box('ledin',(.13,.03,.10),(LX,LY,LZ+.25),st,.004)
     lens=K.mat('lens',(.95,.10,.06),rough=.05,trans=.75,ior=1.5,emit=((1.,.05,.02),1.)); K.lathe('led',[(0,.12),(.185,.12),(.19,.14),(.19,.17),(.155,.18),(.155,.42),(.145,.48),(.115,.535),(.06,.565),(0,.572)],lens,(LX,LY,LZ),48).visible_shadow=False
     es=next(n for n in lens.node_tree.nodes if n.type=='BSDF_PRINCIPLED').inputs['Emission Strength']; l=bpy.data.lights.new('ledlight','POINT'); l.color=(1.,.07,.03); l.shadow_soft_size=.12; lo=bpy.data.objects.new('ledlight',l); K.col.objects.link(lo); lo.location=(LX,LY,LZ+.34)
-    for f in TT: q=on(f)/led(4); es.default_value=.0+26.*q; es.keyframe_insert('default_value',frame=f); l.energy=85.*q; l.keyframe_insert('energy',frame=f)
+    for f in TT: q=on(f)/led(4); es.default_value=.0+9.*q; es.keyframe_insert('default_value',frame=f); l.energy=36.*q; l.keyframe_insert('energy',frame=f)
     clip('c0',XL[0]-.17,-.11,ZT,rw); K.tube('plus',bez((XL[0]-.17,-.11,ZT+.10),(XL[0]-.3,-.9,ZT+.5),(-1.0,LY,.55),(LX-.22,LY,LZ-.10)),.022,rw,8)
     # probe on a sliding rod
     K.box('rail',(4.6,.09,.12),(0,.62,3.05),wx,.02); [K.box(f'railp{s}',(.14,.14,3.0),(s*2.2,.62,1.55),wd,.02) for s in(-1,1)]; mv=[(K.cyl('ptip',.028,.26,(0,0,0),br,bev=.012),(0,-.06,.13)),(K.cyl('pbody',.07,.62,(0,0,0),bw,bev=.02),(0,-.06,.55)),(K.cyl('prod',.026,1.9,(0,0,0),st),(0,-.06,1.75))]; car=K.box('car',(.24,.80,.20),(0,0,0),wd,.02)
