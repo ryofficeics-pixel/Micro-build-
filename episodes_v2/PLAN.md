@@ -77,7 +77,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 69 | Wet thermometer in the wind | Can wind make a thermometer colder? | Evaporation takes heat | scripted; scenes not tested |
 | 70 | Black and white plates | Which coin drops first, black or white? | Dark surfaces absorb more light | scripted; scenes not tested |
 | 71 | Thermos | Why won't this ice melt? | Vacuum stops conduction and convection | scripted; scenes not tested |
-| 72 | Balloon over a flame | Why doesn't it pop? | Water carries the heat away | planned |
+| 72 | Balloon over a flame | Why doesn't this balloon pop? | Water carries the heat away | scripted; scenes not tested |
 | 73 | Bimetal strip | How can metal bend by itself? | Metals expand by different amounts | planned |
 | 74 | Hot lid | Why does warm water open a stuck jar? | Thermal expansion | planned |
 | 75 | Compass needle | Can a needle find north? | Magnetised steel lines up with Earth | planned |
