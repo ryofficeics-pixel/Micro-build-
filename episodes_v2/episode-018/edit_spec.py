@@ -1,7 +1,7 @@
 STORY=[('A',1,108,[("Why is Bob upside down?",["WHY IS BOB","*UPSIDE DOWN?"])],None),
  ('X',1,90,[("He isn't. He's standing right there.",["HE ISN'T.","*HE'S STANDING","RIGHT THERE."])],None),
  ('C',20,96,[("It's only a bulb, full of water.",["IT'S ONLY A BULB,","*FULL OF WATER."])],None),
- ('W',10,96,[("He walks right. And in there, he walks left.",["HE WALKS RIGHT.","*IN THERE,","HE WALKS LEFT."])],None),
+ ('W',1,108,[("He walks right. In there, he walks left.",["HE WALKS RIGHT.","*IN THERE,","HE WALKS LEFT."])],None),
  ('A',30,84,[("The water swaps everything.",["THE WATER","*SWAPS EVERYTHING."])],None)]
 EXPL=[("Here's why. Light slows down in water. So it bends where it enters, and where it leaves.",["HERE'S WHY.","LIGHT SLOWS DOWN","IN WATER.","SO IT BENDS","WHERE IT ENTERS,","*AND WHERE IT LEAVES."]),
  ("A round bulb bends all the rays inward, until they cross.",["A ROUND BULB","BENDS ALL THE RAYS INWARD,","*UNTIL THEY CROSS."]),

@@ -1,5 +1,5 @@
 STORY=[('A',1,108,[("Why doesn't Luna fall off?",["WHY DOESN'T","*LUNA FALL OFF?"])],None),
- ('X',1,96,[("One cork, two forks, and the tip of a pencil.",["ONE CORK, TWO FORKS,","*AND A PENCIL TIP."])],None),
+ ('X',1,126,[("One cork, two forks, and the tip of a pencil.",["ONE CORK, TWO FORKS,","*AND A PENCIL TIP."])],None),
  ('W',10,110,[("Give it a push. It only rocks.",["GIVE IT A PUSH.","*IT ONLY ROCKS."])],None),
  ('B',10,66,[("Bob can't watch.",["*BOB CAN'T WATCH."])],None),
  ('C',30,90,[("It always swings back.",["IT ALWAYS","*SWINGS BACK."])],None)]

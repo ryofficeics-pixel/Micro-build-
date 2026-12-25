@@ -4,7 +4,7 @@ import sys,json,time,hashlib,os,tomllib; from pathlib import Path
 R=Path(__file__).resolve().parents[2]; cfg=next(c for c in (tomllib.load(open(f,'rb')).get('provider',{}).get('qwen3') for f in sorted((R/'config').glob('*.toml'))) if c)
 os.environ.update(HF_HOME=str(R/cfg['hf_home']),TOKENIZERS_PARALLELISM='false'); os.environ['OMP_NUM_THREADS']=sys.argv[3]
 import torch,numpy as np,soundfile as sf; from qwen_tts import Qwen3TTSModel
-torch.set_num_threads(int(sys.argv[3])); m=Qwen3TTSModel.from_pretrained(cfg['clone_model'],device_map='cpu',dtype=torch.bfloat16); a,sr=sf.read(R/cfg['reference_audio']); pr=m.create_voice_clone_prompt(ref_audio=(a.astype('float32'),sr),ref_text=(R/cfg['reference_text']).read_text().strip()); print('ready',flush=True)
+torch.set_num_threads(int(sys.argv[3])); m=Qwen3TTSModel.from_pretrained(next((str(p) for p in sorted((R/cfg['hf_home']/'hub'/('models--'+cfg['clone_model'].replace('/','--'))/'snapshots').glob('*'))),cfg['clone_model']),device_map='cpu',dtype=torch.bfloat16); a,sr=sf.read(R/cfg['reference_audio']); pr=m.create_voice_clone_prompt(ref_audio=(a.astype('float32'),sr),ref_text=(R/cfg['reference_text']).read_text().strip()); print('ready',flush=True)
 B=int(sys.argv[2])
 for go in range(4):
     L=[q for q in json.load(open(sys.argv[1])) if not os.path.exists(q[1])]

@@ -1,6 +1,6 @@
 STORY=[('A',1,108,[("Why does a falling coin speed up?",["WHY DOES A FALLING COIN","*SPEED UP?"])],None),
  ('X',8,96,[("Spin it, and it tips over slowly.",["SPIN IT, AND IT","*TIPS OVER SLOWLY."])],None),
- ('B',20,80,[("But the lower it gets, the faster it goes.",["BUT THE LOWER IT GETS,","*THE FASTER IT GOES."])],None),
+ ('B',20,104,[("But the lower it gets, the faster it goes.",["BUT THE LOWER IT GETS,","*THE FASTER IT GOES."])],None),
  ('W',1,84,[("Faster, and faster.",["*FASTER, AND FASTER."])],None),
  ('C',44,87,[("Then, nothing.",["*THEN, NOTHING."])],None)]
 EXPL=[("Here's why. A tilted coin touches the desk at just one point.",["HERE'S WHY.","A TILTED COIN","TOUCHES THE DESK","*AT JUST ONE POINT."]),

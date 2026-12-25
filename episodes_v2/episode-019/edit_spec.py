@@ -1,7 +1,7 @@
 STORY=[('A',1,108,[("What's holding Bob up? Not glue.",["WHAT'S HOLDING BOB UP?","*NOT GLUE."])],None),
  ('W',1,100,[("That weight is one whole kilogram.",["THAT WEIGHT IS","*ONE WHOLE KILOGRAM."])],None),
- ('X',1,100,[("Above it, two notebooks, with their pages mixed.",["ABOVE IT, TWO NOTEBOOKS,","*WITH THEIR PAGES MIXED."])],None),
- ('B',10,60,[("No tape. No staples.",["NO TAPE.","*NO STAPLES."])],None),
+ ('X',1,116,[("Above it, two notebooks, with their pages mixed.",["ABOVE IT, TWO NOTEBOOKS,","*WITH THEIR PAGES MIXED."])],None),
+ ('B',10,80,[("No tape. No staples.",["NO TAPE.","*NO STAPLES."])],None),
  ('C',20,96,[("And they will not let go.",["*AND THEY WILL","NOT LET GO."])],None)]
 EXPL=[("Here's why. Two sheets that touch resist sliding. That's friction.",["HERE'S WHY.","TWO SHEETS THAT TOUCH","RESIST SLIDING.","*THAT'S FRICTION."]),
  ("One pair is weak. But a hundred sheets make ninety nine pairs.",["ONE PAIR IS WEAK.","BUT 100 SHEETS","*MAKE 99 PAIRS."]),
