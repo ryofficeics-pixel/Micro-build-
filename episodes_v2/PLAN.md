@@ -1,4 +1,6 @@
-# Episodes 1-30
+# Episodes 1-120
+
+Target extended to Ep 120 by the operator on 2026-12-25. Same hard rules.
 
 Luna and Bob only. One law each. The number shown on screen is calculated per episode and written in its README before rendering.
 
@@ -34,3 +36,93 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 28 | Ketchup | Why is ketchup stuck, then everywhere? | Shear thinning | scenes and edit written |
 | 29 | Mirror periscope | Can you see around a corner? | Reflection angles | scenes and edit written |
 | 30 | Toothpick tower | Which shape never folds? | Triangles are rigid | scenes and edit written |
+| 31 | Marble and bowl | Why does the marble always come back? | Stable equilibrium: lowest point wins | planned |
+| 32 | Pendulum pair | Which swings faster, heavy or light? | Pendulum period depends on length only | planned |
+| 33 | Newton's cradle | How does the last ball know? | Momentum and energy pass along | planned |
+| 34 | Spinning egg | Raw or boiled? Spin it and see. | Liquid inside lags behind | planned |
+| 35 | Siphon tube | Can water climb out and never stop? | Siphon: height difference drives the flow | planned |
+| 36 | Cartesian diver | Can a squeeze sink a diver? | Squeezed air, less buoyancy | planned |
+| 37 | Rainbow glass | How do seven colours hide in white light? | Dispersion | planned |
+| 38 | Bent pencil | Did water break this pencil? | Refraction | planned |
+| 39 | Disappearing coin | Where did the coin go? | Total internal reflection | planned |
+| 40 | Laser in a stream | Can water carry light? | Light pipes | planned |
+| 41 | Soap film colours | Why do bubbles have rainbows? | Thin film interference | planned |
+| 42 | Pinhole box | Can a tiny hole take a picture? | Pinhole images are upside down | planned |
+| 43 | Shadow size | How can you be a giant? | Shadow size and light distance | planned |
+| 44 | Water glass xylophone | Why does more water sound lower? | Resonance and mass | planned |
+| 45 | Bottle flute | How does a bottle sing? | Helmholtz resonance | planned |
+| 46 | Spoon bell | Can you hear church bells in a spoon? | Solids carry sound better than air | planned |
+| 47 | Sand on a drum | Can sound draw a picture? | Standing waves | planned |
+| 48 | Two metronomes | How do they agree without talking? | Coupled oscillators synchronise | planned |
+| 49 | Slinky drop | Why does the bottom wait to fall? | Falling information travels as a wave | planned |
+| 50 | Dry ice puck | What makes it glide with no wheels? | Gas film removes friction | planned |
+| 51 | Hair dryer ball | What keeps the ball floating in the air? | Fast air curves round a ball and holds it | planned |
+| 52 | Paper strip lift | Can blowing down make paper rise? | Moving air turned by a surface gives lift | planned |
+| 53 | Paper plane | Why won't a flat sheet fly far? | Centre of mass ahead of centre of lift | planned |
+| 54 | Paper helicopter | How does a leaf land softly? | Autorotation | planned |
+| 55 | Balloon rocket | Can a balloon become a rocket? | Action and reaction | planned |
+| 56 | Boat of foil | How can metal float? | Displaced water: shape beats material | planned |
+| 57 | Salt and egg | Can salt lift an egg? | Denser liquid, more buoyancy | planned |
+| 58 | Oil and water | Why won't they stay mixed? | Density and unlike molecules | planned |
+| 59 | Layered glass | Can liquids stack like a cake? | Density layers | planned |
+| 60 | Lava lamp blob | What makes the blob go round and round? | Heat changes density | planned |
+| 61 | Cloud in a jar | Can you make a cloud at home? | Expanding air cools and water condenses | planned |
+| 62 | Crushed can | What can crush a can without touching it? | Steam condenses, air pressure wins | planned |
+| 63 | Egg in a bottle | Who pushes the egg inside? | Cooling air lowers pressure | planned |
+| 64 | Frost on a can | Where did this ice come from? | Water vapour turns straight to frost | planned |
+| 65 | Salted ice string | Can a string pick up an ice cube? | Salt lowers the freezing point | planned |
+| 66 | Supercooled water | Can water freeze in one tap? | Supercooling needs a seed | planned |
+| 67 | Ice under a wire | Can a wire pass through ice and leave it whole? | Pressure melts, water refreezes | planned |
+| 68 | Hot and cold dye | Which glass spreads colour faster? | Diffusion speeds up with heat | planned |
+| 69 | Wet finger wind | Why does a wet finger feel the wind? | Evaporation takes heat | planned |
+| 70 | Black and white cup | Which cup warms up first in the sun? | Dark surfaces absorb more light | planned |
+| 71 | Thermos | How does a flask keep both hot and cold? | Vacuum stops conduction and convection | planned |
+| 72 | Balloon over a flame | Why doesn't it pop? | Water carries the heat away | planned |
+| 73 | Bimetal strip | How can metal bend by itself? | Metals expand by different amounts | planned |
+| 74 | Hot lid | Why does warm water open a stuck jar? | Thermal expansion | planned |
+| 75 | Compass needle | Can a needle find north? | Magnetised steel lines up with Earth | planned |
+| 76 | Magnet train | Can a magnet push without touching? | Like poles repel | planned |
+| 77 | Iron filings | What does a magnet's reach look like? | Magnetic field lines | planned |
+| 78 | Magnet in a pipe | Why does it fall in slow motion? | Eddy currents | planned |
+| 79 | Electromagnet nail | Can a battery make a magnet? | Current makes a magnetic field | planned |
+| 80 | Lemon battery | Can a lemon light a lamp? | Different metals push charge | planned |
+| 81 | Simplest motor | Can one wire spin itself? | Force on a current in a field | planned |
+| 82 | Graphite circuit | Can a pencil line carry electricity? | Resistance grows with length | planned |
+| 83 | Static comb stream | Can a comb bend water? | Charge pulls on polar water | planned |
+| 84 | Foil bee | Can a charged stick make foil fly? | Like charges repel | planned |
+| 85 | Lightning spark | Why does a doorknob bite? | Air breaks down at high voltage | planned |
+| 86 | Screw | What is a screw, really? | A ramp wrapped round a rod | planned |
+| 87 | Wedge | How can a thin wedge split wood? | Force turned sideways and multiplied | planned |
+| 88 | Gears | Why does the small gear spin faster? | Gear ratio | planned |
+| 89 | Belt and wheel | How can one wheel turn another far away? | Same rim speed, different turns | planned |
+| 90 | Hydraulic syringes | Can a tiny push lift a huge weight? | Pressure is shared, area multiplies | planned |
+| 91 | Crane counterweight | Why doesn't a crane tip over? | Balanced turning effects | planned |
+| 92 | Leaning tower | How far can books overhang? | Centre of mass over the edge | planned |
+| 93 | Tightrope pole | Why carry a long pole? | Moment of inertia slows the tip | planned |
+| 94 | Falling cat ruler | Which falls first, tall or short? | Taller things tip more slowly | planned |
+| 95 | Can race | Full or empty: which can rolls faster? | Rolling and moment of inertia | planned |
+| 96 | Loop the loop | How high must it start? | Centripetal force and energy | planned |
+| 97 | Swinging bucket | Why doesn't the water fall out? | Circular motion | planned |
+| 98 | Marble on a turntable | Why does it curve? | Rotating frames | planned |
+| 99 | Bicycle wheel | Why is a rolling wheel hard to tip? | Gyroscopic precession | planned |
+| 100 | Figure skater | Why does she spin faster? | Angular momentum is kept | planned |
+| 101 | Bouncing balls stack | Can a small ball jump higher than its drop? | Energy handed to the lighter ball | planned |
+| 102 | Egg and sheet | Why doesn't the thrown egg break? | Longer stopping time, smaller force | planned |
+| 103 | Hammer and feather | Do heavy things fall faster? | Same fall without air | planned |
+| 104 | Dropped and thrown | Which lands first? | Sideways motion does not change the fall | planned |
+| 105 | Seat belt block | What happens when the car stops and you don't? | Inertia | planned |
+| 106 | Coin in a cup | Can you drop a coin without touching it? | Inertia and quick pulls | planned |
+| 107 | Nail bed balloon | Can a balloon sit on a hundred nails? | Pressure spreads over many points | planned |
+| 108 | Snowshoe | Why don't snowshoes sink? | Area lowers pressure | planned |
+| 109 | Suction cup | What holds a suction cup on? | Outside air pushes | planned |
+| 110 | Vacuum marshmallow | What makes a marshmallow grow? | Lower pressure lets gas expand | planned |
+| 111 | Water tower bottle | Which hole squirts furthest? | Pressure grows with depth | planned |
+| 112 | Whirlpool bottle | Which bottle empties first? | A vortex lets air in | planned |
+| 113 | Teapot effect | Why does tea run down the spout? | Slow flow clings to a surface | planned |
+| 114 | Oobleck | Can you walk on this, but not stand still? | Shear thickening | planned |
+| 115 | Quicksand | How do you get out of quicksand? | Shaking loosens packed grains | planned |
+| 116 | Brazil nut jar | Why do big nuts rise to the top? | Shaken grains fill the gaps below | planned |
+| 117 | Sand pile | Why is every sand pile the same shape? | Angle of repose | planned |
+| 118 | Honey rope | Why does honey coil like a rope? | Viscous buckling | planned |
+| 119 | Polariser pair | How can two clear sheets make darkness? | Polarised light | planned |
+| 120 | Everything together | Can one marble set off every law? | Energy changes form, it is never lost | planned |
