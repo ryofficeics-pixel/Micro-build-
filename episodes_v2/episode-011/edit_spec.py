@@ -1,5 +1,5 @@
 STORY=[('A',1,104,[("Would you stand under this?",["WOULD YOU STAND","*UNDER THIS?"])],'v3:C/Bob,Luna'),
- ('X',1,108,[("The glass is upside down. And the only lid is a card.",["THE GLASS","IS UPSIDE DOWN.","AND THE ONLY LID","*IS A CARD."])],None),
+ ('X',1,108,[("The glass is upside down. The lid is just a card.",["THE GLASS","IS UPSIDE DOWN.","THE LID IS","*JUST A CARD."])],None),
  ('W',1,100,[("No glue. No tape. Bob checked. Twice.",["NO GLUE.","NO TAPE.","BOB CHECKED.","*TWICE."])],None),
  ('C',1,108,[("That water weighs as much as sixty five Bobs. Not a drop falls.",["THAT WATER WEIGHS","*AS MUCH AS 65 BOBS.","NOT A DROP FALLS."])],None),
  ('B',1,70,[("So who is holding the card?",["SO WHO IS HOLDING","*THE CARD?"])],None)]

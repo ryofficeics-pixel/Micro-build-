@@ -1,7 +1,7 @@
 STORY=[('A',1,120,[("What is holding him up there?",["WHAT IS HOLDING HIM","*UP THERE?"])],None),
- ('B',30,79,[("Not the threads. They're holding him down.",["NOT THE THREADS.","*THEY'RE HOLDING HIM DOWN."])],None),
+ ('B',1,108,[("Not the threads. They're holding him down.",["NOT THE THREADS.","*THEY'RE HOLDING HIM DOWN."])],None),
  ('W',10,121,[("Slide a card through the gap. Nothing is touching that clip.",["SLIDE A CARD","THROUGH THE GAP.","*NOTHING IS TOUCHING","THAT CLIP."])],None),
- ('C',10,99,[("Now lift the magnet, just a hair. And it lets go.",["NOW LIFT THE MAGNET,","JUST A HAIR.","*AND IT LETS GO."])],None),
+ ('C',10,99,[("Lift the magnet a hair. It lets go.",["LIFT THE MAGNET","A HAIR.","*IT LETS GO."])],None),
  ('Y',1,69,[("So why is there a cliff edge?",["SO WHY IS THERE","*A CLIFF EDGE?"])],None)]
 EXPL=[("Here's why. A magnet's field is crowded at its tips, and thins out fast.",["HERE'S WHY.","A MAGNET'S FIELD","IS CROWDED AT ITS TIPS,","*AND THINS OUT FAST."]),
  ("That field turns the steel clip into a magnet too. So the two pull together.",["THAT FIELD TURNS","THE STEEL CLIP","*INTO A MAGNET TOO.","SO THE TWO","PULL TOGETHER."]),

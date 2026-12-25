@@ -6,7 +6,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 |---|---|---|---|---|
 | 1 | Fold a sheet of paper | Could one sheet of paper hold you? | Bending stiffness grows with height squared | done, approved by operator (38.7 s, 19.8 MB) |
 | 2 | Water drop | Could you walk on water? | Surface tension vs weight | done (39.2 s, 19.6 MB) |
-| 3 | Craft-stick seesaw | Can you lift something ten times your weight? | Lever arms | rework: straight neck, 37 s+ |
+| 3 | Craft-stick seesaw | Can you lift something ten times your weight? | Lever arms | done (38.2 s, 19.9 MB) |
 | 4 | Eggshell | Could you stand on an egg? | Arches and shells turn load into squeeze | rework: straight neck, 37 s+ |
 | 5 | Drinking straw | What really pushes juice up a straw? | Air pressure | neck fixed, 37 s+ edit in progress |
 | 6 | Ice cube | Why does ice float? | Density: about nine tenths sits under water | neck fixed, 37 s+ edit in progress |
@@ -17,14 +17,14 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 11 | Upside-down glass | Can a card hold up a glass of water? | Air pressure vs water weight | scenes and edit written |
 | 12 | Ruler ramp | Why is a long ramp easier? | Same work, smaller force | scenes and edit written |
 | 13 | Dominoes | Can a tiny domino topple a giant one? | Stored energy grows at every step | scenes and edit written |
-| 14 | Candle spinner | Can a candle make something spin? | Warm air rises | planned |
-| 15 | Thread pulley | Can string make you stronger? | Pulleys trade distance for force | planned |
-| 16 | Spinning coin | Why doesn't a spinning coin fall? | Angular momentum | planned |
-| 17 | Fork and cork | How can this balance on a pin? | Centre of mass below the support | planned |
-| 18 | Water-drop lens | Can a water drop make things bigger? | Curved surfaces bend light | planned |
-| 19 | Two books | Why can't you pull two books apart? | Friction adds up page by page | planned |
-| 20 | Rubber band | Where does the energy hide? | Elastic energy grows with stretch squared | planned |
-| 21 | Metal vs wooden spoon | Why does metal feel colder? | Heat conduction | planned |
+| 14 | Candle spinner | Can a candle make something spin? | Warm air rises | scenes and edit written |
+| 15 | Thread pulley | Can string make you stronger? | Pulleys trade distance for force | scenes and edit written |
+| 16 | Spinning coin | Why doesn't a spinning coin fall? | Angular momentum | scenes and edit written |
+| 17 | Fork and cork | How can this balance on a pin? | Centre of mass below the support | scenes and edit written |
+| 18 | Water-drop lens | Can a water drop make things bigger? | Curved surfaces bend light | scenes and edit written |
+| 19 | Two books | Why can't you pull two books apart? | Friction adds up page by page | scenes and edit written |
+| 20 | Rubber band | Where does the energy hide? | Elastic energy grows with stretch squared | scenes and edit written |
+| 21 | Metal vs wooden spoon | Why does metal feel colder? | Heat conduction | scenes and edit written |
 | 22 | Pepper and soap | Why does pepper run from soap? | Soap weakens surface tension | planned |
 | 23 | Paper towel | How can water climb upwards? | Capillary action | planned |
 | 24 | Tablecloth pull | Can you pull it without a crash? | Inertia and short contact time | planned |

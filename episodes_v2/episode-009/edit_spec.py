@@ -1,8 +1,8 @@
 STORY=[('A',1,110,[("Can a balloon hold you on a wall?",["CAN A BALLOON","*HOLD YOU ON A WALL?"])],None),
- ('B',1,60,[("No glue. No tape. No hands.",["NO GLUE.","NO TAPE.","*NO HANDS."])],None),
- ('X',1,120,[("First, rub it on wool. Every stroke steals tiny electric charges.",["FIRST,","RUB IT ON WOOL.","EVERY STROKE STEALS","*TINY ELECTRIC CHARGES."])],'ep007:R/Bob'),
- ('C',12,99,[("Now watch the paper. It jumps, all by itself.",["NOW WATCH THE PAPER.","*IT JUMPS,","ALL BY ITSELF."])],None),
- ('W',1,130,[("And it grips a plain wall, hard enough to carry him.",["AND IT GRIPS","A PLAIN WALL,","HARD ENOUGH","*TO CARRY HIM."])],None)]
+ ('W',1,130,[("No glue. No tape. No hands.",["NO GLUE.","NO TAPE.","*NO HANDS."])],None),
+ ('X',1,130,[("First, rub it on wool. It steals tiny charges.",["FIRST,","RUB IT ON WOOL.","IT STEALS","*TINY CHARGES."])],'ep007:R/Bob'),
+ ('C',12,99,[("Now the paper jumps, all by itself.",["NOW THE PAPER JUMPS,","*ALL BY ITSELF."])],None),
+ ('A',14,117,[("And it grips a plain wall, hard enough to carry him.",["AND IT GRIPS","A PLAIN WALL,","HARD ENOUGH","*TO CARRY HIM."])],None)]
 EXPL=[("Here's why. Rubbing moves electrons, from the wool to the balloon.",["HERE'S WHY.","RUBBING MOVES","*ELECTRONS,","FROM THE WOOL","TO THE BALLOON."]),
  ("Now the balloon is negative. It pushes the wall's electrons back, so the wall's surface turns positive.",["NOW THE BALLOON","IS NEGATIVE.","IT PUSHES THE WALL'S","ELECTRONS BACK,","SO THE WALL'S SURFACE","*TURNS POSITIVE."]),
  ("Opposites attract. So the balloon clings.",["*OPPOSITES ATTRACT.","SO THE BALLOON CLINGS."]),

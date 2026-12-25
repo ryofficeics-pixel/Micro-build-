@@ -1,0 +1,491 @@
+{
+ "dur": 42.8,
+ "out": "MICRO_BUILD_EP013.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   1,
+   72,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "B",
+   1,
+   90,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   1,
+   48,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   26,
+   75,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   54,
+   75,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "Z",
+   98,
+   71,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   768
+  ],
+  [
+   "r",
+   "fn",
+   "Y",
+   1,
+   85,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   41,
+   48,
+   53,
+   60
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   57,
+   60
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Could he knock this over?",
+   [
+    [
+     "COULD HE",
+     0
+    ],
+    [
+     "KNOCK THIS OVER?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.682,
+   "It weighs four hundred times what he does.",
+   [
+    [
+     "IT WEIGHS",
+     0
+    ],
+    [
+     "400 TIMES",
+     1
+    ],
+    [
+     "WHAT HE DOES.",
+     0
+    ]
+   ]
+  ],
+  [
+   5.594,
+   "So he starts small.",
+   [
+    [
+     "SO HE STARTS SMALL.",
+     1
+    ]
+   ]
+  ],
+  [
+   7.206,
+   "Each domino is half as tall again.",
+   [
+    [
+     "EACH DOMINO IS",
+     0
+    ],
+    [
+     "HALF AS TALL AGAIN.",
+     1
+    ]
+   ]
+  ],
+  [
+   9.862,
+   "And every one hits harder.",
+   [
+    [
+     "AND EVERY ONE",
+     1
+    ],
+    [
+     "HITS HARDER.",
+     1
+    ]
+   ]
+  ],
+  [
+   12.433,
+   "Down it comes.",
+   [
+    [
+     "DOWN IT COMES.",
+     1
+    ]
+   ]
+  ],
+  [
+   14.517,
+   "Here's why. A standing domino is a loaded spring. Its weight is up high, waiting to fall.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "A STANDING DOMINO",
+     0
+    ],
+    [
+     "IS LIKE A LOADED SPRING.",
+     0
+    ],
+    [
+     "ITS WEIGHT IS UP HIGH,",
+     0
+    ],
+    [
+     "WAITING TO FALL.",
+     1
+    ]
+   ]
+  ],
+  [
+   20.317,
+   "It takes a tiny nudge to tip it. But falling gives back far more.",
+   [
+    [
+     "IT TAKES A TINY NUDGE",
+     0
+    ],
+    [
+     "TO TIP IT.",
+     0
+    ],
+    [
+     "BUT FALLING GIVES BACK",
+     1
+    ],
+    [
+     "FAR MORE.",
+     1
+    ]
+   ]
+  ],
+  [
+   25.15,
+   "That's enough to tip a bigger one. Which frees even more.",
+   [
+    [
+     "THAT'S ENOUGH",
+     0
+    ],
+    [
+     "TO TIP A BIGGER ONE.",
+     0
+    ],
+    [
+     "WHICH FREES EVEN MORE.",
+     1
+    ]
+   ]
+  ],
+  [
+   28.56,
+   "Six dominoes later, it's over three thousand times the energy.",
+   [
+    [
+     "SIX DOMINOES LATER,",
+     0
+    ],
+    [
+     "IT'S OVER 3,000 TIMES",
+     1
+    ],
+    [
+     "THE ENERGY.",
+     0
+    ]
+   ]
+  ],
+  [
+   32.595,
+   "One loose stone can start a rockslide the same way.",
+   [
+    [
+     "ONE LOOSE STONE",
+     0
+    ],
+    [
+     "CAN START A ROCKSLIDE",
+     0
+    ],
+    [
+     "THE SAME WAY.",
+     1
+    ]
+   ]
+  ],
+  [
+   35.561,
+   "Try it with books. Start with the thinnest, and finish with the biggest.",
+   [
+    [
+     "TRY IT WITH BOOKS.",
+     1
+    ],
+    [
+     "START WITH THE THINNEST,",
+     0
+    ],
+    [
+     "AND FINISH",
+     0
+    ],
+    [
+     "WITH THE BIGGEST.",
+     0
+    ]
+   ]
+  ],
+  [
+   40.49,
+   "What would you knock over?",
+   [
+    [
+     "WHAT WOULD YOU",
+     1
+    ],
+    [
+     "KNOCK OVER?",
+     0
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   5.633,
+   0.42,
+   -0.15
+  ],
+  [
+   8.767,
+   0.42,
+   0.15
+  ],
+  [
+   8.967,
+   0.42,
+   0.15
+  ]
+ ],
+ "fx": [
+  [
+   "whoosh",
+   2.4,
+   {}
+  ],
+  [
+   "whoosh",
+   5.4,
+   {}
+  ],
+  [
+   "whoosh",
+   7.0,
+   {}
+  ],
+  [
+   "thud",
+   7.45,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "thud",
+   7.85,
+   {
+    "g": 0.35
+   }
+  ],
+  [
+   "whoosh",
+   9.5,
+   {}
+  ],
+  [
+   "thud",
+   9.95,
+   {
+    "g": 0.45
+   }
+  ],
+  [
+   "thud",
+   10.75,
+   {
+    "g": 0.6
+   }
+  ],
+  [
+   "whoosh",
+   12.0,
+   {}
+  ],
+  [
+   "thud",
+   13.3,
+   {
+    "g": 1.0
+   }
+  ],
+  [
+   "whoosh",
+   14.367,
+   {}
+  ],
+  [
+   "whoosh",
+   20.167,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   25.0,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   28.41,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "pop",
+   29.81,
+   {}
+  ],
+  [
+   "whoosh",
+   32.445,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "thud",
+   34.245,
+   {
+    "g": 0.4
+   }
+  ],
+  [
+   "whoosh",
+   35.411,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   39.967,
+   {}
+  ]
+ ]
+}
