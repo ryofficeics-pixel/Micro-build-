@@ -1,0 +1,15 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const CO=['#d8322e','#ef7f1a','#f3c614','#38a04a','#2f6fd0','#7a3bb5'],GL='#cfe6ee';
+const mix=(a,b,u)=>[a[0]+(b[0]-a[0])*u,a[1]+(b[1]-a[1])*u];
+const seg=(P,u,c,w)=>{let L=[];for(let i=1;i<P.length;i++)L.push(Math.hypot(P[i][0]-P[i-1][0],P[i][1]-P[i-1][1]));let t=L.reduce((a,b)=>a+b,0)*u,o=[P[0]];for(let i=1;i<P.length;i++){if(t<=0)break;let q=Math.min(1,t/L[i-1]);o.push(mix(P[i-1],P[i],q));t-=L[i-1]}if(o.length>1&&u>0)line(o,c,w)};
+const beam=(P,u,w)=>{seg(P,u,INK,w+10);seg(P,u,'#fff',w)};
+const prism=()=>poly([[540,520],[270,1010],[810,1010]],GL,INK,10);
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('WHITE = ALL THE COLORS',S(0,.3,R));let m=k(.35,.65);for(let i=0;i<6;i++){let a=i*Math.PI/3-Math.PI/2+r*.4,q=250*(1-m)+30*m;al(k(.08+.03*i,.16+.03*i)*(1-k(.6,.72)),()=>disc(540+Math.cos(a)*q,800+Math.sin(a)*q,95,CO[i]))}al(k(.58,.72),()=>{disc(540,800,150,'#fff',INK,10);txt('white',540,820,64,INK)})},
+ (r,d,k)=>{head('GLASS SLOWS LIGHT',S(0,.4,r));rect(90,800,900,420,GL,10,INK,9);txt('glass',880,1180,56,INK);txt('air',880,700,56,INK);let g=k(.55,.65);dash([[540,560],[540,1080]],'#8a8f96',5);beam([[250,470],[540,800],[700,1170]],k(.1,.6),22);txt('fast',300,680,52,GRN,'center',k(.15,.25));txt('slow',800,1010,52,RED,'center',k(.45,.55))},
+ (r,d,k)=>{head('VIOLET BENDS MORE',S(0,.4,r));rect(90,800,900,420,GL,10,INK,9);beam([[200,520],[540,800]],k(0,.2),24);dash([[540,800],[930,1121]],'#8a8f96',6);seg([[540,800],[830,1190]],k(.2,.45),CO[0],20);seg([[540,800],[660,1195]],k(.3,.55),CO[5],20);txt('red',905,1180,54,CO[0],'center',k(.45,.55));txt('violet',560,1180,54,CO[5],'center',k(.55,.65))},
+ (r,d,k)=>{head('TWO BENDS, SAME WAY',S(0,.4,r));prism();beam([[70,900],[388,796]],k(0,.2),24);for(let i=0;i<6;i++)seg([[388,796],[676+i*7,768+i*13],[1010-i*26,900+i*66]],k(.2,.65),CO[i],15);disc(388,796,20,RED,INK,6);al(k(.4,.48),()=>disc(692,798,20,RED,INK,6));txt('1',340,740,60,RED,'center',k(.2,.3));txt('2',770,740,60,RED,'center',k(.45,.55))},
+ (r,d,k)=>{head('RAINDROPS DO IT TOO',S(0,.4,r));disc(600,800,230,'#a9d3ea',INK,10);beam([[80,560],[439,636]],k(0,.2),24);for(let i=0;i<6;i++)seg([[439,636],[817-i*4,868+i*12],[470-i*15,990-i*6],[250-i*24,1210-i*44]],k(.2,.75),CO[i],12);txt('sunlight',220,520,52,INK,'center',k(.05,.15));txt('raindrop',800,540,52,INK,'center',k(.1,.2))},
+ (r,d,k)=>{head('TRY IT IN THE SUN',S(0,.4,r));disc(180,520,80,'#f3c614',INK,8);line([[70,1190],[1010,1190]],INK,10);poly([[430,650],[650,650],[625,980],[455,980]],'#a9d3ea',INK,9);rect(330,980,430,30,'#a9743f',6,INK,7);line([[390,1010],[390,1186]],INK,10);line([[700,1010],[700,1186]],INK,10);beam([[250,570],[470,760]],k(.1,.25),20);for(let i=0;i<6;i++)seg([[630,860+i*5],[960-i*24,1184]],k(.25,.45),CO[i],16);txt('look here',850,850,56,RED,'center',k(.45,.55));arrow(890,880,890,1080,RED,24,k(.48,.6))}
+])}
+</script>
