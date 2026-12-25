@@ -34,15 +34,19 @@ def set_(G):
     for i in range(16):
         rr=rng.uniform(.016,.04); L=rng.integers(13,24); ph=rng.integers(0,L); o=K.lathe(f'bub{i}',[(x*rr,z*rr) for x,z in sp],am,(0,0,-9),12); o.visible_shadow=False
         for f in range(K.F0,K.F0+K.T):
-            j=(f+ph)//L; u=((f+ph)%L)/L; q=np.random.default_rng(i*997+j).uniform(0,1,3); l,r,v=get(f); dp=min(.55,r*.75)*(.5+.5*q[2]); ok=v>.1 and r>.12 and f-((f+ph)%L)>START+6; d=dp*math.sin(math.pi*min(1,u*1.0))**.7; rad=.05+.38*u*q[1]; o.location=(OUT[0]+rad*math.cos(6.28*q[0]),rad*math.sin(6.28*q[0]),.14+r-.05-rr-d if ok else -9); o.keyframe_insert('location',frame=f)
-        G['fcurves'](o) if 'fcurves' in G else None
+            j=(f+ph)//L; u=((f+ph)%L)/L; q=np.random.default_rng(i*997+j+99).uniform(0,1,3); l,r,v=get(f); dp=min(.55,r*.75)*(.5+.5*q[2]); ok=v>.1 and r>.12 and f-((f+ph)%L)>START+6; d=dp*math.sin(math.pi*min(1,u*1.0))**.7; rad=.05+.38*u*q[1]; o.location=(OUT[0]+rad*math.cos(6.28*q[0]),rad*math.sin(6.28*q[0]),.14+r-.05-rr-d if ok else -9); o.keyframe_insert('location',frame=f)
     # wooden clip on the down leg
     C=P[int(np.argmin(np.abs(P[:,2]-2.28)+9*(P[:,0]<0)))]; cl=K.wood('clip',(.62,.42,.22),(.84,.66,.42),axis=0,rough=.6,scale=2.); sp_=K.mat('spring',(.6,.6,.62),rough=.2,metal=1)
     E=[K.box(f'clip{s}',(.085,1.05,.16),(0,0,0),cl,.02) for s in(-1,1)]+[K.tube('clipspring',[(.07*math.cos(t),.0+t*.0,.10*math.sin(t)) for t in np.linspace(0,6.28,24)],.022,sp_,8)]
+    def fall(f):
+        """the opened clip drops: free fall with a small forward push, one small bounce, then it lies on the desk"""
+        t=(f-START-1)/30; z0=C[2]-.09; T=math.sqrt(2*z0*.04/9.81); vb=9.81*T*.28; Tb=2*vb/9.81
+        if t<=0: return 0.,0.,0.
+        z=z0-4.905*t*t/.04 if t<T else max(0,(vb*(t-T)-4.905*(t-T)**2)/.04); q=min(t,T+Tb)/(T+Tb); return -1.05*q,z-z0,q
     for f in range(K.F0,K.F0+K.T):
-        op=0. if shot=='H' else (1. if shot=='E' else sm(START-6,START+2,f)); aw=0. if shot!='E' else 1.; out=sm(START+4,START+26,f) if shot=='T' else aw
-        for s,o in zip((-1,1),E): o.location=(C[0]+s*(.075+.055*op),-.42-out*3.2,C[2]+out*1.4); o.rotation_euler=(0,.42,s*(.04-.10*op)); o.keyframe_insert('location',frame=f); o.keyframe_insert('rotation_euler',frame=f)
-        E[2].location=(C[0],-.44-out*3.2,C[2]+out*1.4); E[2].keyframe_insert('location',frame=f)
+        g=99 if shot=='E' else (f if shot=='T' else -39); op=0. if shot=='H' else (1. if shot=='E' else sm(START-6,START,f)); dy,dz,q=fall(g)
+        for s,o in zip((-1,1),E): o.location=(C[0]+s*(.075+.055*op*(1-q)),-.42+dy,C[2]+dz); o.rotation_euler=(0,.42*(1-q),s*(.04-.10*op)+.5*q*0); o.keyframe_insert('location',frame=f); o.keyframe_insert('rotation_euler',frame=f)
+        E[2].location=(C[0],-.44+dy,C[2]+dz); E[2].keyframe_insert('location',frame=f)
 def faces(G,shot):
     face,eyes,blink=G['face'],G['eyes'],G['blink']; w=lambda *a:list(a); e=shot!='H'
     face('Bob',dict(browInnerUp=w((1,.3),(50,.8),(108,.5)),eyeWide=w((1,.1),(50,.6 if e else .1),(108,.3)),jawOpen=w((1,.02),(50,.2 if e else .05),(100,.05)),mouthSmile=w((1,.2),(70,.4),(108,.8)),eyeBlink=blink([22,74,108])))
