@@ -1,0 +1,13 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const CR='#d9503f',GO='#e2a93a',BL='#2f6fd0';
+const glass=(x,y,w,h)=>{poly([[x-w/2,y],[x+w/2,y],[x+w/2-14,y+h],[x-w/2+14,y+h]],'rgba(190,220,235,.55)');line([[x-w/2,y],[x-w/2+14,y+h],[x+w/2-14,y+h],[x+w/2,y]],INK,13)};
+const coin_=(x,y)=>rect(x-70,y-26,140,26,GO,10,INK,10), card=(x,y,w)=>rect(x-(w||210),y,2*(w||210),18,CR,5,INK,8);
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('THE COIN IS LAZY',S(0,.3,R));coin_(540,900);line([[230,908],[850,908]],INK,14);al(k(.2,.35),()=>{txt('z',650,820,60,INK);txt('z',700,770,76,INK);txt('z',765,705,94,INK)})},
+ (r,d,k)=>{head('RUBBING',S(0,.4,r));X.save();X.translate(540,900);X.scale(2.4,2.4);X.translate(-540,-900);coin_(540,900);card(540,902,170);X.restore();arrow(700,1010,900,1010,CR,24,k(.15,.3));for(let i=-2;i<3;i++)line([[540+i*60-20,892],[540+i*60+14,892]],'#fff',8);arrow(620,770,760,770,BL,20,k(.4,.55));txt('small push',690,710,58,BL,'center',k(.4,.55))},
+ (r,d,k)=>{head('SLOW PULL',S(0,.4,r));const u=k(.1,.9),q=u*u*(3-2*u),x=330+400*q;glass(330,820,270,380);rect(490,820,460,30,'#c49a63',4,INK,10);card(x,800);coin_(x,800);arrow(x+225,809,x+320,809,CR,18)},
+ (r,d,k)=>{head('QUICK JERK',S(0,.4,r));glass(330,820,270,380);rect(490,820,460,30,'#c49a63',4,INK,10);const u=k(.25,.36);card(330+410*u,800);coin_(330+4*u,800);if(u>0&&u<1)for(let i=0;i<3;i++)line([[330+410*u-240-80*u,790+i*18],[330+410*u-225,790+i*18]],CR,6)},
+ (r,d,k)=>{head('STRAIGHT DOWN',S(0,.4,r));glass(540,760,300,460);const u=k(.12,.4),y=740+470*u*u;coin_(540,y);if(u<1)arrow(720,y-10,720,y+120,CR,22)},
+ (r,d,k)=>{head('TABLECLOTH TRICK',S(0,.4,r));const u=k(.3,.42);rect(170,960,740,36,'#a9743f',6,INK,12);for(const x of[230,850])line([[x,1000],[x,1290]],INK,24);if(u<1){const s=700*u;poly([[160+s,934],[930+s*.6,934],[930+s*.6,1090-60*u],[904+s*.6,1090-60*u],[904+s*.6,958],[186+s,958],[186+s,1090],[160+s,1090]],'#f4f4f0',INK,9)}const y=u<1?934:958;for(const[x,c]of[[340,BL],[540,'#eeb02a'],[740,CR]])poly([[x-50,y-140],[x+50,y-140],[x+36,y],[x-36,y]],c,INK,11)}
+])}
+</script>
