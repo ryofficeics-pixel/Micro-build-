@@ -1,0 +1,421 @@
+{
+ "dur": 45.633,
+ "out": "MICRO_BUILD_EP041.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   1,
+   65,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   1,
+   118,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   60,
+   66,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   96,
+   114,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   60,
+   64,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   848
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   60,
+   94,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   64
+  ],
+  [
+   41,
+   48,
+   57,
+   60
+  ],
+  [
+   48,
+   55,
+   60,
+   67
+  ],
+  [
+   43,
+   50,
+   59,
+   62
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Why do bubbles have rainbows?",
+   [
+    [
+     "WHY DO BUBBLES",
+     0
+    ],
+    [
+     "HAVE RAINBOWS?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.349,
+   "There is no paint in it. Just water, and a little soap.",
+   [
+    [
+     "NO PAINT.",
+     0
+    ],
+    [
+     "JUST WATER,",
+     1
+    ],
+    [
+     "AND SOAP.",
+     0
+    ]
+   ]
+  ],
+  [
+   6.28,
+   "Watch. The colors slide down.",
+   [
+    [
+     "WATCH.",
+     0
+    ],
+    [
+     "THE COLORS",
+     1
+    ],
+    [
+     "SLIDE DOWN.",
+     0
+    ]
+   ]
+  ],
+  [
+   8.48,
+   "It's getting thinner. And thinner. Until it bursts.",
+   [
+    [
+     "THINNER.",
+     0
+    ],
+    [
+     "AND THINNER.",
+     0
+    ],
+    [
+     "UNTIL IT BURSTS.",
+     1
+    ]
+   ]
+  ],
+  [
+   12.283,
+   "Every color is a thickness.",
+   [
+    [
+     "EVERY COLOR",
+     0
+    ],
+    [
+     "IS A THICKNESS.",
+     1
+    ]
+   ]
+  ],
+  [
+   14.383,
+   "Here's why. A soap film has two faces. Light bounces off both.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "A FILM HAS",
+     0
+    ],
+    [
+     "TWO FACES.",
+     0
+    ],
+    [
+     "LIGHT BOUNCES",
+     1
+    ],
+    [
+     "OFF BOTH.",
+     0
+    ]
+   ]
+  ],
+  [
+   18.943,
+   "Light is a wave. The second bounce comes back a tiny bit late.",
+   [
+    [
+     "LIGHT IS A WAVE.",
+     0
+    ],
+    [
+     "THE SECOND BOUNCE",
+     1
+    ],
+    [
+     "COMES BACK LATE.",
+     0
+    ]
+   ]
+  ],
+  [
+   23.494,
+   "If the waves line up, that color shines. If not, they cancel, and it's gone.",
+   [
+    [
+     "IN STEP: IT SHINES.",
+     0
+    ],
+    [
+     "OUT OF STEP:",
+     1
+    ],
+    [
+     "IT'S GONE.",
+     0
+    ]
+   ]
+  ],
+  [
+   29.736,
+   "Which color wins depends on how thick the film is.",
+   [
+    [
+     "WHICH COLOR WINS?",
+     0
+    ],
+    [
+     "THAT DEPENDS ON",
+     1
+    ],
+    [
+     "THE THICKNESS.",
+     0
+    ]
+   ]
+  ],
+  [
+   32.655,
+   "Water runs down, so the top gets thinnest. A thousand times thinner than a hair.",
+   [
+    [
+     "WATER RUNS DOWN.",
+     0
+    ],
+    [
+     "THE TOP IS THINNEST.",
+     0
+    ],
+    [
+     "1000 TIMES THINNER",
+     1
+    ],
+    [
+     "THAN A HAIR.",
+     0
+    ]
+   ]
+  ],
+  [
+   38.172,
+   "Try it. Dip a cup in soapy water, and hold it sideways.",
+   [
+    [
+     "TRY IT.",
+     1
+    ],
+    [
+     "DIP A CUP IN",
+     0
+    ],
+    [
+     "SOAPY WATER.",
+     0
+    ],
+    [
+     "HOLD IT SIDEWAYS.",
+     1
+    ]
+   ]
+  ],
+  [
+   42.815,
+   "What happens to the color when it's about to pop?",
+   [
+    [
+     "WHAT COLOR IS IT",
+     0
+    ],
+    [
+     "JUST BEFORE",
+     1
+    ],
+    [
+     "IT POPS?",
+     0
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   2.167,
+   {}
+  ],
+  [
+   "whoosh",
+   6.1,
+   {}
+  ],
+  [
+   "whoosh",
+   8.3,
+   {}
+  ],
+  [
+   "whoosh",
+   12.1,
+   {}
+  ],
+  [
+   "whoosh",
+   14.233,
+   {}
+  ],
+  [
+   "whoosh",
+   18.793,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   23.344,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   29.586,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "pop",
+   32.253,
+   {}
+  ],
+  [
+   "whoosh",
+   32.505,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   38.022,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   42.5,
+   {}
+  ]
+ ]
+}

@@ -1,5 +1,5 @@
-STORY=[('A',1,116,[("What makes the blobs go round and round?",["WHAT MAKES","THE BLOBS GO","*ROUND AND ROUND?"])],None),
- ('C',20,138,[("Red water below, oil on top. And one fizzy tablet.",["RED WATER BELOW,","OIL ON TOP.","*ONE FIZZY TABLET."])],None),
+STORY=[('A',1,170,[("What makes the blobs go round and round?",["WHAT MAKES","THE BLOBS GO","*ROUND AND ROUND?"])],None),
+ ('C',20,170,[("Red water below, oil on top. And one fizzy tablet.",["RED WATER BELOW,","OIL ON TOP.","*ONE FIZZY TABLET."])],None),
  ('W',90,196,[("Blobs of water climb through the oil.",["BLOBS OF WATER","*CLIMB THROUGH","THE OIL."])],None),
  ('X',140,250,[("They touch the top, and turn back.",["THEY TOUCH THE TOP,","*AND TURN BACK."])],None),
  ('A',180,258,[("No motor, no heat.",["NO MOTOR.","*NO HEAT."])],None)]

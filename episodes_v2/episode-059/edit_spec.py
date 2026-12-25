@@ -1,8 +1,8 @@
 STORY=[('A',104,216,[("Can liquids stack like a cake?",["CAN LIQUIDS","*STACK LIKE A CAKE?"])],None),
- ('W',1,132,[("Honey, dish soap, water, oil. Now drop five balls.",["HONEY, DISH SOAP,","WATER, OIL.","*NOW DROP FIVE BALLS."])],None),
- ('X',12,122,[("Steel goes to the floor. Red stops on the honey.",["STEEL: THE FLOOR.","*RED: ON THE HONEY."])],None),
+ ('W',1,170,[("Honey, dish soap, water, oil. Now drop five balls.",["HONEY, DISH SOAP,","WATER, OIL.","*NOW DROP FIVE BALLS."])],None),
+ ('X',12,170,[("Steel goes to the floor. Red stops on the honey.",["STEEL: THE FLOOR.","*RED: ON THE HONEY."])],None),
  ('C',80,186,[("White, wood, cork. A new floor for each.",["WHITE. WOOD. CORK.","*A NEW FLOOR","FOR EACH."])],None),
- ('A',186,248,[("Five balls, five floors.",["*FIVE BALLS,","FIVE FLOORS."])],None)]
+ ('A',150,100,[("Five balls, five floors.",["*FIVE BALLS,","FIVE FLOORS."])],None)]
 EXPL=[("Here's why. Fill the same cup with each liquid, and weigh it. Honey is the heaviest.",["HERE'S WHY.","SAME CUP,","DIFFERENT WEIGHT.","*HONEY WINS."]),
  ("That's density. How much stuff is packed into the same space.",["THAT'S DENSITY.","*HOW MUCH STUFF","IN THE SAME SPACE."]),
  ("Heavier liquid slides under lighter liquid. So the layers sort themselves.",["HEAVY SLIDES","UNDER LIGHT.","*LAYERS SORT","THEMSELVES."]),

@@ -1,5 +1,5 @@
 STORY=[('A',30,142,[("Why won't oil and water stay mixed?",["WHY WON'T","OIL AND WATER","*STAY MIXED?"])],None),
- ('W',1,110,[("Pour oil into water. It dives right in.",["POUR OIL","INTO WATER.","*IT DIVES IN."])],None),
+ ('W',1,170,[("Pour oil into water. It dives right in.",["POUR OIL","INTO WATER.","*IT DIVES IN."])],None),
  ('X',84,192,[("Then every single drop turns around.",["THEN EVERY DROP","*TURNS AROUND."])],None),
  ('C',110,214,[("Up they go. They join on top.",["UP THEY GO.","*THEY JOIN ON TOP."])],None),
  ('A',160,248,[("Two layers. No mixing.",["TWO LAYERS.","*NO MIXING."])],None)]

@@ -1,0 +1,373 @@
+{
+ "dur": 44.767,
+ "out": "MICRO_BUILD_EP036.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   1,
+   108,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   120,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   30,
+   87,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   70,
+   91,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   827
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   20,
+   110,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   45,
+   52,
+   57,
+   61
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Can a squeeze sink a diver?",
+   [
+    [
+     "CAN A SQUEEZE",
+     0
+    ],
+    [
+     "SINK A DIVER?",
+     1
+    ]
+   ]
+  ],
+  [
+   4.031,
+   "Nobody touches it. Just press the lid.",
+   [
+    [
+     "NOBODY TOUCHES IT.",
+     0
+    ],
+    [
+     "JUST PRESS",
+     1
+    ],
+    [
+     "THE LID.",
+     0
+    ]
+   ]
+  ],
+  [
+   8.13,
+   "Down it goes.",
+   [
+    [
+     "DOWN IT GOES.",
+     1
+    ]
+   ]
+  ],
+  [
+   10.931,
+   "Let go, and up it comes.",
+   [
+    [
+     "LET GO,",
+     0
+    ],
+    [
+     "AND UP IT COMES.",
+     1
+    ]
+   ]
+  ],
+  [
+   13.683,
+   "Here's why. The diver has a little air inside. That keeps it afloat.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "A LITTLE AIR INSIDE",
+     0
+    ],
+    [
+     "KEEPS IT AFLOAT.",
+     1
+    ]
+   ]
+  ],
+  [
+   18.547,
+   "Water can't be squeezed. So your push goes straight through it.",
+   [
+    [
+     "WATER CAN'T",
+     0
+    ],
+    [
+     "BE SQUEEZED.",
+     0
+    ],
+    [
+     "YOUR PUSH GOES",
+     1
+    ],
+    [
+     "STRAIGHT THROUGH.",
+     0
+    ]
+   ]
+  ],
+  [
+   22.43,
+   "But air can. The bubble shrinks, and water moves in.",
+   [
+    [
+     "BUT AIR CAN.",
+     0
+    ],
+    [
+     "THE BUBBLE SHRINKS.",
+     0
+    ],
+    [
+     "WATER MOVES IN.",
+     1
+    ]
+   ]
+  ],
+  [
+   26.595,
+   "Now the diver is heavier than the water it pushes aside. So it sinks.",
+   [
+    [
+     "NOW IT'S HEAVIER",
+     0
+    ],
+    [
+     "THAN THE WATER",
+     0
+    ],
+    [
+     "IT PUSHES ASIDE.",
+     0
+    ],
+    [
+     "SO IT SINKS.",
+     1
+    ]
+   ]
+  ],
+  [
+   31.367,
+   "Only seven percent less air was enough. Fish do the same, with a tiny air sac.",
+   [
+    [
+     "ONLY 7% LESS AIR",
+     0
+    ],
+    [
+     "WAS ENOUGH.",
+     0
+    ],
+    [
+     "FISH DO IT TOO,",
+     1
+    ],
+    [
+     "WITH A TINY AIR SAC.",
+     0
+    ]
+   ]
+  ],
+  [
+   36.985,
+   "Try it. A full bottle, and a pen cap with a bit of clay.",
+   [
+    [
+     "TRY IT.",
+     1
+    ],
+    [
+     "A FULL BOTTLE,",
+     0
+    ],
+    [
+     "AND A PEN CAP",
+     0
+    ],
+    [
+     "WITH A BIT OF CLAY.",
+     1
+    ]
+   ]
+  ],
+  [
+   41.63,
+   "How deep could yours go?",
+   [
+    [
+     "HOW DEEP",
+     0
+    ],
+    [
+     "COULD YOURS GO?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   3.6,
+   {}
+  ],
+  [
+   "whoosh",
+   7.6,
+   {}
+  ],
+  [
+   "whoosh",
+   10.5,
+   {}
+  ],
+  [
+   "whoosh",
+   13.533,
+   {}
+  ],
+  [
+   "whoosh",
+   18.397,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   22.28,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   26.445,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "pop",
+   27.845,
+   {}
+  ],
+  [
+   "whoosh",
+   31.217,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   36.835,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   41.1,
+   {}
+  ]
+ ]
+}

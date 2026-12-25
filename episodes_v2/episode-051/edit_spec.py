@@ -1,6 +1,6 @@
-STORY=[('A',1,112,[("What keeps the ball floating in the air?",["WHAT KEEPS THE BALL","*FLOATING IN THE AIR?"])],None),
+STORY=[('A',1,170,[("What keeps the ball floating in the air?",["WHAT KEEPS THE BALL","*FLOATING IN THE AIR?"])],None),
  ('W',84,182,[("Knock it sideways, and it swings right back.",["KNOCK IT SIDEWAYS.","*IT SWINGS BACK."])],None),
- ('C',30,112,[("There's no string. Just a hair dryer.",["NO STRING.","*JUST A HAIR DRYER."])],None),
+ ('C',30,170,[("There's no string. Just a hair dryer.",["NO STRING.","*JUST A HAIR DRYER."])],None),
  ('X',160,248,[("Again. It won't leave the wind.",["AGAIN.","*IT WON'T LEAVE","THE WIND."])],None),
  ('A',110,248,[("So what's pulling it back in?",["*WHAT'S PULLING IT","BACK IN?"])],None)]
 EXPL=[("Here's why. The wind pushes up, just as hard as gravity pulls down.",["HERE'S WHY.","WIND PUSHES UP.","GRAVITY PULLS DOWN.","*A TIE."]),

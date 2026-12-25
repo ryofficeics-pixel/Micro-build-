@@ -1,0 +1,389 @@
+{
+ "dur": 43.167,
+ "out": "MICRO_BUILD_EP037.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   1,
+   90,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   120,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   20,
+   99,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   1,
+   113,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   779
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   1,
+   94,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Where do these colors come from?",
+   [
+    [
+     "WHERE DO",
+     0
+    ],
+    [
+     "THESE COLORS",
+     1
+    ],
+    [
+     "COME FROM?",
+     0
+    ]
+   ]
+  ],
+  [
+   3.413,
+   "White light goes in. Turn the glass slowly.",
+   [
+    [
+     "WHITE LIGHT",
+     0
+    ],
+    [
+     "GOES IN.",
+     0
+    ],
+    [
+     "TURN THE GLASS.",
+     1
+    ]
+   ]
+  ],
+  [
+   7.408,
+   "There. A rainbow.",
+   [
+    [
+     "THERE.",
+     0
+    ],
+    [
+     "A RAINBOW.",
+     1
+    ]
+   ]
+  ],
+  [
+   10.708,
+   "Red on one side. Violet on the other.",
+   [
+    [
+     "RED ON ONE SIDE.",
+     1
+    ],
+    [
+     "VIOLET ON",
+     0
+    ],
+    [
+     "THE OTHER.",
+     0
+    ]
+   ]
+  ],
+  [
+   14.217,
+   "Here's why. White light is all the colors, mixed together.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "WHITE LIGHT IS",
+     0
+    ],
+    [
+     "ALL THE COLORS,",
+     1
+    ],
+    [
+     "MIXED TOGETHER.",
+     0
+    ]
+   ]
+  ],
+  [
+   18.336,
+   "Light slows down in glass. If it enters at an angle, it bends.",
+   [
+    [
+     "LIGHT SLOWS DOWN",
+     0
+    ],
+    [
+     "IN GLASS.",
+     0
+    ],
+    [
+     "AT AN ANGLE,",
+     1
+    ],
+    [
+     "IT BENDS.",
+     0
+    ]
+   ]
+  ],
+  [
+   22.89,
+   "Violet slows down a little more than red. So violet bends more.",
+   [
+    [
+     "VIOLET SLOWS",
+     0
+    ],
+    [
+     "MORE THAN RED.",
+     0
+    ],
+    [
+     "SO VIOLET",
+     1
+    ],
+    [
+     "BENDS MORE.",
+     0
+    ]
+   ]
+  ],
+  [
+   27.502,
+   "The slanted sides bend it twice, the same way. The colors fan out.",
+   [
+    [
+     "TWO SLANTED SIDES",
+     0
+    ],
+    [
+     "BEND IT TWICE.",
+     0
+    ],
+    [
+     "THE COLORS",
+     1
+    ],
+    [
+     "FAN OUT.",
+     0
+    ]
+   ]
+  ],
+  [
+   32.287,
+   "Raindrops do the same to sunlight. That's a rainbow.",
+   [
+    [
+     "RAINDROPS DO",
+     0
+    ],
+    [
+     "THE SAME.",
+     0
+    ],
+    [
+     "THAT'S A RAINBOW.",
+     1
+    ]
+   ]
+  ],
+  [
+   35.907,
+   "Try it. Put a glass of water in the sun, and look for colors on the floor.",
+   [
+    [
+     "TRY IT.",
+     1
+    ],
+    [
+     "A GLASS OF WATER",
+     0
+    ],
+    [
+     "IN THE SUN.",
+     0
+    ],
+    [
+     "LOOK ON THE FLOOR.",
+     1
+    ]
+   ]
+  ],
+  [
+   40.559,
+   "What color is missing?",
+   [
+    [
+     "WHAT COLOR",
+     0
+    ],
+    [
+     "IS MISSING?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   3.0,
+   {}
+  ],
+  [
+   "whoosh",
+   7.0,
+   {}
+  ],
+  [
+   "whoosh",
+   10.3,
+   {}
+  ],
+  [
+   "whoosh",
+   14.067,
+   {}
+  ],
+  [
+   "whoosh",
+   18.186,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   22.74,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "pop",
+   24.24,
+   {}
+  ],
+  [
+   "whoosh",
+   27.352,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   32.137,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   35.757,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   40.033,
+   {}
+  ]
+ ]
+}

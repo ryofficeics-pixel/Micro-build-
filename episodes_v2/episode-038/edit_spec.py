@@ -2,7 +2,7 @@ STORY=[('A',1,110,[("Did water break this pencil?",["DID WATER","*BREAK THIS","P
  ('W',1,125,[("Start again, with an empty glass. It's straight.",["START AGAIN.","EMPTY GLASS.","*IT'S STRAIGHT."])],None),
  ('X',16,130,[("Pour. And it snaps.",["POUR.","*AND IT SNAPS."])],None),
  ('C',1,130,[("Lift it out. Not a scratch.",["LIFT IT OUT.","*NOT A SCRATCH."])],None),
- ('A',60,100,[("So the pencil is fine. The light is not.",["THE PENCIL","IS FINE.","*THE LIGHT IS NOT."])],None)]
+ ('A',31,100,[("So the pencil is fine. The light is not.",["THE PENCIL","IS FINE.","*THE LIGHT IS NOT."])],None)]
 EXPL=[("Here's why. You see the pencil because light leaves it, and reaches your eye.",["HERE'S WHY.","LIGHT LEAVES","THE PENCIL.","*IT REACHES YOUR EYE."]),
  ("Light is slower in water. When it comes out at a slant, it bends.",["LIGHT IS SLOWER","IN WATER.","*COMING OUT,","IT BENDS."]),
  ("But your brain thinks light always goes straight.",["BUT YOUR BRAIN","THINKS LIGHT","*ALWAYS GOES","STRAIGHT."]),

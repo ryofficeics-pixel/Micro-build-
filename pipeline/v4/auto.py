@@ -7,7 +7,8 @@ W=os.environ['MB_V2_WORK']+'/'; epd=sys.argv[-1].rstrip('/'); n=epd[-3:]; ED=W+f
 G1,LEAD,TAIL=.28,.18,.24; S=[]
 for i,(p,a,mx,ls,ft) in enumerate(P['STORY']): need=math.ceil((LEAD+sum(ln(x) for x,_ in ls)+G1*(len(ls)-1)+TAIL)*30) if ls else 45; S.append([p,a,mx,ls,ft,max(45,need)])
 p,a,mx,x,c=P['PAY']; S.append([p,a,mx,[(x,c)],None,max(60,math.ceil((LEAD+ln(x)+.75)*30))])
-for q in S:
+for q in S:      # never past the end of the scene
+    c=SH[q[0]]; q[2]=min(q[2],min(c['N'],(c.get('lock') or(1,c['N']))[1])-q[1]+1)
     if q[5]>q[2]: sys.exit(f'shot {q[0]}: needs {q[5]} frames, has {q[2]}')
 short=P.get('MIN',516)-sum(q[5] for q in S)
 while short>0:      # stretch the shots that have frames left

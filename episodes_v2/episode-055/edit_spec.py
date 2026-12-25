@@ -1,6 +1,6 @@
 STORY=[('A',22,140,[("Can a balloon become a rocket?",["CAN A BALLOON","*BECOME A ROCKET?"])],None),
- ('W',1,120,[("Two balloons on two strings. The blue one is tied shut.",["TWO BALLOONS,","TWO STRINGS.","*BLUE IS TIED SHUT."])],None),
- ('C',22,112,[("The red one is open. Watch the beads.",["RED IS OPEN.","*WATCH THE BEADS."])],None),
+ ('W',1,170,[("Two balloons on two strings. The blue one is tied shut.",["TWO BALLOONS,","TWO STRINGS.","*BLUE IS TIED SHUT."])],None),
+ ('C',22,170,[("The red one is open. Watch the beads.",["RED IS OPEN.","*WATCH THE BEADS."])],None),
  ('X',34,140,[("Air goes one way. The balloon goes the other.",["AIR GOES ONE WAY.","*THE BALLOON GOES","THE OTHER."])],None),
  ('A',84,186,[("And the blue one? Still waiting.",["AND THE BLUE ONE?","*STILL WAITING."])],None)]
 EXPL=[("Here's why. The stretched rubber squeezes the air inside.",["HERE'S WHY.","STRETCHED RUBBER","*SQUEEZES THE AIR."]),

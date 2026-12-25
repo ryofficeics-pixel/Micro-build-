@@ -1,0 +1,396 @@
+{
+ "dur": 41.9,
+ "out": "MICRO_BUILD_EP034.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   1,
+   115,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   117,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   1,
+   92,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   30,
+   103,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   741
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   20,
+   89,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Raw or boiled? Spin them and see.",
+   [
+    [
+     "RAW OR BOILED?",
+     0
+    ],
+    [
+     "SPIN THEM AND SEE.",
+     1
+    ]
+   ]
+  ],
+  [
+   4.177,
+   "Same twist. One spins, one drags.",
+   [
+    [
+     "SAME TWIST.",
+     0
+    ],
+    [
+     "ONE SPINS,",
+     0
+    ],
+    [
+     "ONE DRAGS.",
+     1
+    ]
+   ]
+  ],
+  [
+   8.076,
+   "Now stop them both, and let go.",
+   [
+    [
+     "NOW STOP THEM BOTH,",
+     0
+    ],
+    [
+     "AND LET GO.",
+     1
+    ]
+   ]
+  ],
+  [
+   11.132,
+   "That one starts again. By itself.",
+   [
+    [
+     "THAT ONE",
+     0
+    ],
+    [
+     "STARTS AGAIN.",
+     0
+    ],
+    [
+     "BY ITSELF.",
+     1
+    ]
+   ]
+  ],
+  [
+   14.383,
+   "Here's why. A boiled egg is solid. It all turns as one.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "BOILED IS SOLID.",
+     0
+    ],
+    [
+     "IT TURNS AS ONE.",
+     1
+    ]
+   ]
+  ],
+  [
+   18.643,
+   "In a raw egg, your fingers only turn the shell.",
+   [
+    [
+     "IN A RAW EGG,",
+     0
+    ],
+    [
+     "YOUR FINGERS",
+     0
+    ],
+    [
+     "ONLY TURN",
+     1
+    ],
+    [
+     "THE SHELL.",
+     0
+    ]
+   ]
+  ],
+  [
+   21.841,
+   "The liquid inside lags behind, and holds it back.",
+   [
+    [
+     "THE LIQUID",
+     0
+    ],
+    [
+     "LAGS BEHIND,",
+     0
+    ],
+    [
+     "AND HOLDS IT BACK.",
+     1
+    ]
+   ]
+  ],
+  [
+   25.047,
+   "Stop the shell, and the liquid keeps turning. Let go, and it drags the shell round again.",
+   [
+    [
+     "STOP THE SHELL.",
+     0
+    ],
+    [
+     "THE LIQUID",
+     0
+    ],
+    [
+     "KEEPS TURNING.",
+     0
+    ],
+    [
+     "LET GO.",
+     0
+    ],
+    [
+     "IT DRAGS THE SHELL",
+     1
+    ],
+    [
+     "ROUND AGAIN.",
+     0
+    ]
+   ]
+  ],
+  [
+   30.377,
+   "That's inertia. It's why soup keeps swirling after you stop stirring.",
+   [
+    [
+     "THAT'S INERTIA.",
+     0
+    ],
+    [
+     "SOUP KEEPS SWIRLING",
+     0
+    ],
+    [
+     "AFTER YOU",
+     1
+    ],
+    [
+     "STOP STIRRING.",
+     0
+    ]
+   ]
+  ],
+  [
+   34.78,
+   "Try it. Two eggs, a flat table, and a gentle spin.",
+   [
+    [
+     "TRY IT.",
+     1
+    ],
+    [
+     "TWO EGGS,",
+     0
+    ],
+    [
+     "A FLAT TABLE,",
+     0
+    ],
+    [
+     "A GENTLE SPIN.",
+     1
+    ]
+   ]
+  ],
+  [
+   39.396,
+   "So which one is raw?",
+   [
+    [
+     "SO WHICH ONE",
+     0
+    ],
+    [
+     "IS RAW?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   3.833,
+   {}
+  ],
+  [
+   "whoosh",
+   7.733,
+   {}
+  ],
+  [
+   "thud",
+   8.283,
+   {
+    "g": 0.25
+   }
+  ],
+  [
+   "whoosh",
+   10.8,
+   {}
+  ],
+  [
+   "whoosh",
+   14.233,
+   {}
+  ],
+  [
+   "whoosh",
+   18.493,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   21.691,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   24.897,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   30.227,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "pop",
+   33.227,
+   {}
+  ],
+  [
+   "whoosh",
+   34.63,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   38.933,
+   {}
+  ]
+ ]
+}

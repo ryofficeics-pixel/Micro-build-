@@ -1,8 +1,8 @@
 STORY=[('A',1,110,[("Can water carry light?",["CAN WATER","*CARRY LIGHT?"])],None),
  ('W',1,154,[("A glass with a hole. And a laser. Now switch it on.",["A GLASS WITH A HOLE.","AND A LASER.","*SWITCH IT ON."])],None),
- ('X',45,160,[("Light goes straight. But here it follows the water.",["LIGHT GOES STRAIGHT.","*HERE IT FOLLOWS","THE WATER."])],None),
+ ('X',34,127,[("Light goes straight. But here it follows the water.",["LIGHT GOES STRAIGHT.","*HERE IT FOLLOWS","THE WATER."])],None),
  ('C',1,110,[("All the way down into the bowl.",["ALL THE WAY","*INTO THE BOWL."])],None),
- ('W',86,160,[("The stream sinks. The light sinks with it.",["THE STREAM SINKS.","*THE LIGHT","SINKS WITH IT."])],None)]
+ ('W',60,101,[("The stream sinks. The light sinks with it.",["THE STREAM SINKS.","*THE LIGHT","SINKS WITH IT."])],None)]
 EXPL=[("Here's why. Inside water, light hits the surface at a slant.",["HERE'S WHY.","INSIDE THE WATER,","*LIGHT HITS THE","SURFACE AT A SLANT."]),
  ("If the slant is shallow enough, none of it gets out. The surface is a perfect mirror.",["SHALLOW ENOUGH,","NOTHING GETS OUT.","*A PERFECT MIRROR."]),
  ("So the light bounces from side to side, and follows the bend.",["IT BOUNCES","SIDE TO SIDE.","*AND FOLLOWS","THE BEND."]),

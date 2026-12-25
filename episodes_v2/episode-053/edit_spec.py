@@ -1,5 +1,5 @@
 STORY=[('A',24,140,[("Why won't a flat sheet fly far?",["WHY WON'T","A FLAT SHEET","*FLY FAR?"])],None),
- ('C',1,84,[("Same paper, same size. One is folded.",["SAME PAPER,","SAME SIZE.","*ONE IS FOLDED."])],None),
+ ('C',1,170,[("Same paper, same size. One is folded.",["SAME PAPER,","SAME SIZE.","*ONE IS FOLDED."])],None),
  ('X',50,150,[("The folded one dives, and swoops.",["THE FOLDED ONE","*DIVES, AND SWOOPS."])],None),
  ('A',104,218,[("The flat one rocks, tips, and drops.",["THE FLAT ONE","ROCKS, TIPS,","*AND DROPS."])],None),
  ('W',56,152,[("Look at that nose.",["*LOOK AT THAT NOSE."])],None)]

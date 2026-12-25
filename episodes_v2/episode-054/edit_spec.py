@@ -1,5 +1,5 @@
 STORY=[('A',96,212,[("How does a winged seed land softly?",["HOW DOES A","WINGED SEED","*LAND SOFTLY?"])],None),
- ('C',26,120,[("Shut its wings, and it drops like a stone.",["SHUT ITS WINGS.","*IT DROPS","LIKE A STONE."])],None),
+ ('C',26,170,[("Shut its wings, and it drops like a stone.",["SHUT ITS WINGS.","*IT DROPS","LIKE A STONE."])],None),
  ('W',104,204,[("Wings open. The air makes it spin.",["WINGS OPEN.","*THE AIR MAKES","IT SPIN."])],None),
  ('X',122,244,[("Same paper. But it lands three times slower.",["SAME PAPER.","*IT LANDS THREE","TIMES SLOWER."])],None),
  ('A',150,240,[("Soft as a leaf.",["*SOFT AS A LEAF."])],None)]

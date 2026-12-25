@@ -1,0 +1,421 @@
+{
+ "dur": 38.7,
+ "out": "MICRO_BUILD_EP038.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   1,
+   62,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   124,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   16,
+   65,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   1,
+   79,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   31,
+   99,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   645
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   1,
+   87,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Did water break this pencil?",
+   [
+    [
+     "DID WATER",
+     0
+    ],
+    [
+     "BREAK THIS",
+     1
+    ],
+    [
+     "PENCIL?",
+     0
+    ]
+   ]
+  ],
+  [
+   2.337,
+   "Start again, with an empty glass. It's straight.",
+   [
+    [
+     "START AGAIN.",
+     0
+    ],
+    [
+     "EMPTY GLASS.",
+     0
+    ],
+    [
+     "IT'S STRAIGHT.",
+     1
+    ]
+   ]
+  ],
+  [
+   6.462,
+   "Pour. And it snaps.",
+   [
+    [
+     "POUR.",
+     0
+    ],
+    [
+     "AND IT SNAPS.",
+     1
+    ]
+   ]
+  ],
+  [
+   8.63,
+   "Lift it out. Not a scratch.",
+   [
+    [
+     "LIFT IT OUT.",
+     0
+    ],
+    [
+     "NOT A SCRATCH.",
+     1
+    ]
+   ]
+  ],
+  [
+   11.258,
+   "So the pencil is fine. The light is not.",
+   [
+    [
+     "THE PENCIL",
+     0
+    ],
+    [
+     "IS FINE.",
+     0
+    ],
+    [
+     "THE LIGHT IS NOT.",
+     1
+    ]
+   ]
+  ],
+  [
+   14.45,
+   "Here's why. You see the pencil because light leaves it, and reaches your eye.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "LIGHT LEAVES",
+     0
+    ],
+    [
+     "THE PENCIL.",
+     0
+    ],
+    [
+     "IT REACHES YOUR EYE.",
+     1
+    ]
+   ]
+  ],
+  [
+   19.249,
+   "Light is slower in water. When it comes out at a slant, it bends.",
+   [
+    [
+     "LIGHT IS SLOWER",
+     0
+    ],
+    [
+     "IN WATER.",
+     0
+    ],
+    [
+     "COMING OUT,",
+     1
+    ],
+    [
+     "IT BENDS.",
+     0
+    ]
+   ]
+  ],
+  [
+   23.47,
+   "But your brain thinks light always goes straight.",
+   [
+    [
+     "BUT YOUR BRAIN",
+     0
+    ],
+    [
+     "THINKS LIGHT",
+     0
+    ],
+    [
+     "ALWAYS GOES",
+     1
+    ],
+    [
+     "STRAIGHT.",
+     0
+    ]
+   ]
+  ],
+  [
+   26.122,
+   "So it puts the wet part in the wrong place.",
+   [
+    [
+     "SO IT PUTS",
+     0
+    ],
+    [
+     "THE WET PART",
+     0
+    ],
+    [
+     "IN THE WRONG PLACE.",
+     1
+    ]
+   ]
+  ],
+  [
+   28.784,
+   "That's also why a pool looks shallower than it is.",
+   [
+    [
+     "THAT'S WHY",
+     0
+    ],
+    [
+     "A POOL LOOKS",
+     0
+    ],
+    [
+     "TOO SHALLOW.",
+     1
+    ]
+   ]
+  ],
+  [
+   32.164,
+   "Try it. Lean a pencil in a glass, and look from the side.",
+   [
+    [
+     "TRY IT.",
+     1
+    ],
+    [
+     "LEAN A PENCIL",
+     0
+    ],
+    [
+     "IN A GLASS.",
+     0
+    ],
+    [
+     "LOOK FROM",
+     1
+    ],
+    [
+     "THE SIDE.",
+     0
+    ]
+   ]
+  ],
+  [
+   36.182,
+   "Is seeing really believing?",
+   [
+    [
+     "IS SEEING",
+     0
+    ],
+    [
+     "REALLY BELIEVING?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   2.067,
+   {}
+  ],
+  [
+   "whoosh",
+   6.2,
+   {}
+  ],
+  [
+   "whoosh",
+   8.367,
+   {}
+  ],
+  [
+   "whoosh",
+   11.0,
+   {}
+  ],
+  [
+   "whoosh",
+   14.3,
+   {}
+  ],
+  [
+   "whoosh",
+   19.099,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   23.32,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   25.972,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "pop",
+   27.572,
+   {}
+  ],
+  [
+   "whoosh",
+   28.634,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   32.014,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   35.8,
+   {}
+  ]
+ ]
+}

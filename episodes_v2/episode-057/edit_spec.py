@@ -1,5 +1,5 @@
 STORY=[('A',100,216,[("Can salt lift an egg?",["CAN SALT","*LIFT AN EGG?"])],None),
- ('C',1,110,[("Two eggs in fresh water. Both lie on the bottom.",["TWO EGGS,","FRESH WATER.","*BOTH SINK."])],None),
+ ('C',1,170,[("Two eggs in fresh water. Both lie on the bottom.",["TWO EGGS,","FRESH WATER.","*BOTH SINK."])],None),
  ('W',24,144,[("Left, more fresh water. Right, very salty water.",["LEFT: FRESH WATER.","*RIGHT: VERY","SALTY WATER."])],None),
  ('X',118,250,[("Look. The right egg lets go of the floor.",["LOOK.","*THE RIGHT EGG","LETS GO."])],None),
  ('A',180,258,[("The left one stays.",["*THE LEFT ONE STAYS."])],None)]

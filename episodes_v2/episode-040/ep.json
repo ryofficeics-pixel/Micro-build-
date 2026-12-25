@@ -1,0 +1,421 @@
+{
+ "dur": 46.033,
+ "out": "MICRO_BUILD_EP040.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   1,
+   52,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   141,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   34,
+   114,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   1,
+   54,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   60,
+   90,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   837
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   1,
+   93,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Can water carry light?",
+   [
+    [
+     "CAN WATER",
+     0
+    ],
+    [
+     "CARRY LIGHT?",
+     1
+    ]
+   ]
+  ],
+  [
+   1.919,
+   "A glass with a hole. And a laser. Now switch it on.",
+   [
+    [
+     "A GLASS WITH A HOLE.",
+     0
+    ],
+    [
+     "AND A LASER.",
+     0
+    ],
+    [
+     "SWITCH IT ON.",
+     1
+    ]
+   ]
+  ],
+  [
+   6.613,
+   "Light goes straight. But here it follows the water.",
+   [
+    [
+     "LIGHT GOES STRAIGHT.",
+     0
+    ],
+    [
+     "HERE IT FOLLOWS",
+     1
+    ],
+    [
+     "THE WATER.",
+     0
+    ]
+   ]
+  ],
+  [
+   10.417,
+   "All the way down into the bowl.",
+   [
+    [
+     "ALL THE WAY",
+     0
+    ],
+    [
+     "INTO THE BOWL.",
+     1
+    ]
+   ]
+  ],
+  [
+   12.218,
+   "The stream sinks. The light sinks with it.",
+   [
+    [
+     "THE STREAM SINKS.",
+     0
+    ],
+    [
+     "THE LIGHT",
+     1
+    ],
+    [
+     "SINKS WITH IT.",
+     0
+    ]
+   ]
+  ],
+  [
+   15.183,
+   "Here's why. Inside water, light hits the surface at a slant.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "INSIDE THE WATER,",
+     0
+    ],
+    [
+     "LIGHT HITS THE",
+     1
+    ],
+    [
+     "SURFACE AT A SLANT.",
+     0
+    ]
+   ]
+  ],
+  [
+   19.351,
+   "If the slant is shallow enough, none of it gets out. The surface is a perfect mirror.",
+   [
+    [
+     "SHALLOW ENOUGH,",
+     0
+    ],
+    [
+     "NOTHING GETS OUT.",
+     0
+    ],
+    [
+     "A PERFECT MIRROR.",
+     1
+    ]
+   ]
+  ],
+  [
+   25.106,
+   "So the light bounces from side to side, and follows the bend.",
+   [
+    [
+     "IT BOUNCES",
+     0
+    ],
+    [
+     "SIDE TO SIDE.",
+     0
+    ],
+    [
+     "AND FOLLOWS",
+     1
+    ],
+    [
+     "THE BEND.",
+     0
+    ]
+   ]
+  ],
+  [
+   29.138,
+   "It never really curves. It's many short, straight lines.",
+   [
+    [
+     "IT NEVER CURVES.",
+     0
+    ],
+    [
+     "MANY SHORT,",
+     1
+    ],
+    [
+     "STRAIGHT LINES.",
+     0
+    ]
+   ]
+  ],
+  [
+   32.71,
+   "Glass threads do the same. They carry this video to you, across the sea.",
+   [
+    [
+     "GLASS THREADS",
+     0
+    ],
+    [
+     "DO THE SAME.",
+     0
+    ],
+    [
+     "THEY CARRY THE",
+     1
+    ],
+    [
+     "INTERNET.",
+     0
+    ]
+   ]
+  ],
+  [
+   37.661,
+   "Try it. A bottle with a small hole, and a phone light behind it. In the dark.",
+   [
+    [
+     "TRY IT.",
+     1
+    ],
+    [
+     "BOTTLE WITH A HOLE,",
+     0
+    ],
+    [
+     "PHONE LIGHT BEHIND.",
+     0
+    ],
+    [
+     "IN THE DARK.",
+     1
+    ]
+   ]
+  ],
+  [
+   43.247,
+   "Where else does light travel in a thread?",
+   [
+    [
+     "WHERE ELSE DOES",
+     0
+    ],
+    [
+     "LIGHT TRAVEL",
+     1
+    ],
+    [
+     "IN A THREAD?",
+     0
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   1.733,
+   {}
+  ],
+  [
+   "whoosh",
+   6.433,
+   {}
+  ],
+  [
+   "whoosh",
+   10.233,
+   {}
+  ],
+  [
+   "whoosh",
+   12.033,
+   {}
+  ],
+  [
+   "whoosh",
+   15.033,
+   {}
+  ],
+  [
+   "whoosh",
+   19.201,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "pop",
+   20.251,
+   {}
+  ],
+  [
+   "whoosh",
+   24.956,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   28.988,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   32.56,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   37.511,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   42.933,
+   {}
+  ]
+ ]
+}

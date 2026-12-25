@@ -1,5 +1,5 @@
 STORY=[('A',40,150,[("Can blowing down make paper rise?",["CAN BLOWING DOWN","*MAKE PAPER RISE?"])],None),
- ('W',1,130,[("One paper strip. The wind only touches the top.",["ONE PAPER STRIP.","WIND ON TOP ONLY.","*UP IT GOES."])],None),
+ ('W',1,170,[("One paper strip. The wind only touches the top.",["ONE PAPER STRIP.","WIND ON TOP ONLY.","*UP IT GOES."])],None),
  ('C',130,236,[("Wind off, it drops.",["*WIND OFF, IT DROPS."])],None),
  ('X',182,290,[("Wind on, it climbs. Nothing pushes from below.",["WIND ON, IT CLIMBS.","*NOTHING BLOWS","FROM BELOW."])],None),
  ('A',196,298,[("So what lifts it?",["*WHAT LIFTS IT?"])],None)]

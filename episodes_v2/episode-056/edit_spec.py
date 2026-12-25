@@ -1,6 +1,6 @@
 STORY=[('A',70,180,[("How can metal float?",["HOW CAN","*METAL FLOAT?"])],None),
  ('X',62,160,[("A steel ball goes straight down.",["A STEEL BALL","*GOES STRAIGHT DOWN."])],None),
- ('W',1,120,[("This boat is the same steel. And the same weight.",["THIS BOAT:","SAME STEEL.","*SAME WEIGHT."])],None),
+ ('W',1,170,[("This boat is the same steel. And the same weight.",["THIS BOAT:","SAME STEEL.","*SAME WEIGHT."])],None),
  ('C',124,238,[("It floats. It even carries the ball.",["IT FLOATS.","*IT EVEN CARRIES","THE BALL."])],None),
  ('A',138,238,[("So what's different?",["*WHAT'S DIFFERENT?"])],None)]
 EXPL=[("Here's why. Anything in water pushes some water out of the way.",["HERE'S WHY.","THINGS IN WATER","*PUSH WATER AWAY."]),
