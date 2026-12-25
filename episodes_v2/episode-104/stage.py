@@ -16,7 +16,7 @@ def solve():
                     if p[i,0]>XW-R: p[i,0]=XW-R; v[i,0]*=-.25
     return O
 SO=solve(); at=lambda f:SO[min(max(-39,f),399)]
-who=dict(Bob=('ep005:K',(-1.55,-2.15,0,-30),0),Luna=('ep009:U',(1.75,-2.25,0,-155),0)); bn=((-1.2,-6.4,4.2),(0,-.2,2.4),300)
+who=dict(Bob=('ep005:K',(-3.05,-1.5,0,-40),0),Luna=('ep009:U',(3.15,-1.5,0,-150),0)); bn=((-1.2,-6.4,4.2),(0,-.2,2.4),300)
 SHOTS=dict(T=dict(N=N,who=['Bob','Luna'],cast=who,bounce=bn))
 def set_(G_):
     K=Kit(G_); K.park(); from mathutils import Matrix as M; TT=range(K.F0,K.F0+K.T); wd=K.wood('postw',(.18,.09,.04),(.38,.21,.10),axis=0,rough=.45); wz=K.wood('postz',(.18,.09,.04),(.38,.21,.10),axis=2,rough=.45); st=K.mat('steel',(.75,.75,.77),rough=.12,metal=1); br=K.mat('brass',(.80,.56,.20),rough=.2,metal=1); wh=K.mat('board',(.84,.84,.81),rough=.65); ln=K.mat('line',(.16,.24,.36),rough=.7); sl=K.mat('slate',(.05,.055,.06),rough=.45); rd=K.mat('redm',(.74,.03,.02),rough=.22,coat=.5); bl=K.mat('bluem',(.03,.15,.60),rough=.22,coat=.5); fe=K.mat('felt',(.045,.10,.075),rough=.95)

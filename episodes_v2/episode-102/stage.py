@@ -87,7 +87,7 @@ def set_(G_):
     dome=[(0.,-.02)]+[(.36*math.cos(a)**.8,.27*math.sin(a)) for a in np.linspace(0,math.pi/2-.05,18)]+[(0,.27)]; y_=K.lathe('yolk',dome,yo,(0,0,0),64)
     for f in TT:
         ta=f-HIT; k=max(0.,1-math.exp(-max(0,ta)/10)); on=ta>0; yx,yy=XE+.10*sm(3,24,ta),-.74*sm(3,24,ta)-.05; V=[(XE,-.14*k,zc+(.085 if on else -.2))]
-        for e in rr: X=XE+R0*k*e*np.cos(an); Y=-.14*k+R0*k*e*np.sin(an); h=.085*np.sqrt(np.maximum(0,1-e**2.6)) if on else np.full(na,-.2)*0-.2; V+=np.c_[X,Y,zc+.002+h].tolist() if on else np.c_[XE+.01*e*np.cos(an),.01*e*np.sin(an),np.full(na,zc-.2)].tolist()
+        for e in rr: X=XE+R0*k*e*np.cos(an); Y=-.14*k+R0*k*e*np.sin(an); h=.085*np.sqrt(np.maximum(0,1-e**2.6)) if on else 0.; V+=np.c_[X,Y,np.full(na,zc+.002+h)].tolist() if on else np.c_[XE+.01*e*np.cos(an),.01*e*np.sin(an),np.full(na,zc-.2)].tolist()
         fr.append(np.array(V)); w=1+.05*math.sin(ta*.55)*math.exp(-max(0,ta-10)/14) if on else 1; y_.scale=(1/w**.5,1/w**.5,w); y_.location=(yx,yy,zc+.006 if on else zc-.6); y_.keyframe_insert('location',frame=f); y_.keyframe_insert('scale',frame=f)
     o=K.mesh('white',fr[0],[(0,1+j,1+(j+1)%na) for j in range(na)]+[(1+i*na+j,1+(i+1)*na+j,1+(i+1)*na+(j+1)%na,1+i*na+(j+1)%na) for i in range(nr-2) for j in range(na)],ww); K.anim(o,fr); o.visible_shadow=False
     g=np.random.default_rng(3); a=np.linspace(0,np.pi,7); b=np.linspace(0,2*np.pi,10,endpoint=False); U=np.array([(math.sin(i)*math.cos(j),math.sin(i)*math.sin(j),math.cos(i)) for i in a for j in b]); D=26; an2=g.uniform(0,2*np.pi,D); sp=g.uniform(5,15,D); vz=g.uniform(5,17,D); rs=g.uniform(.018,.045,D); fr=[]

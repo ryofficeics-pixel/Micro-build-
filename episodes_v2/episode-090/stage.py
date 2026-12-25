@@ -13,7 +13,7 @@ def solve():
                 if H1-q/A1/4<.22: q=(H1-.22)*4*A1
     return O
 SO=solve(); lev=lambda f:SO[min(max(0,f+39),len(SO)-1)]
-who=dict(Bob=('ep005:K',(-2.35,-1.75,0,-45),0),Luna=('ep009:U',(2.30,-1.8,0,-145),0)); bn=((-1.2,-6.4,4.2),(0,-.2,2.2),300)
+who=dict(Bob=('ep005:K',(-2.75,-1.6,0,-45),0),Luna=('ep009:U',(3.0,-1.5,0,-145),0)); bn=((-1.2,-6.4,4.2),(0,-.2,2.2),300)
 SHOTS=dict(T=dict(N=N,who=['Bob','Luna'],cast=who,bounce=bn))
 def set_(G):
     K=Kit(G); K.park(); TT=range(K.F0,K.F0+K.T); wx=K.wood('dstand',(.45,.27,.13),(.70,.48,.27),axis=0,rough=.5); br=K.mat('brass',(.80,.56,.20),rough=.2,metal=1); st=K.mat('steel',(.66,.67,.70),rough=.2,metal=1); ir=K.mat('iron',(.045,.05,.06),rough=.42,coat=.25); ru=K.mat('rubber',(.02,.02,.022),rough=.55); gl=K.mat('tubeglass',(.97,.99,.985),rough=0,trans=1,ior=1.47); wa=K.mat('water',(.98,.42,.16),rough=0,trans=1,ior=1.333); rd=K.mat('red',(.75,.03,.02),rough=.35,coat=.4); wh=K.mat('white',(.90,.88,.83),rough=.5)

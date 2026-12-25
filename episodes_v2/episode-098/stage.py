@@ -20,7 +20,7 @@ B1,B2=solve(R1),solve(R2); at=lambda B,f:B[min(max(0,f+39),len(B)-1)]
 def mark(B,f): x,z,o=at(B,f); a=spin(f); return x*math.cos(a),-x*math.sin(a)      # the puck's place as seen from the disc (it always moves along y = 0)
 def path(B,rel):      # line on the disc: frame and place, only inside the disc
     F=np.arange(rel,N,.25); P=np.array([(np.interp(f,np.arange(-39,N+6),[o[0] for o in B])) for f in F]); ok=np.abs(P)<RD-.06; F,P=F[ok],P[ok]; a=np.array([spin(f) for f in F]); return F,np.stack([P*np.cos(a),-P*np.sin(a)],1)
-who=dict(Bob=('ep005:K',(-2.05,-2.75,0,-20),0),Luna=('ep009:U',(2.10,-2.75,0,-165),0)); bn=((-1.2,-6.4,4.2),(0,-.2,1.6),300)
+who=dict(Bob=('ep005:K',(-2.75,-2.5,0,-25),0),Luna=('ep009:U',(2.75,-2.5,0,-160),0)); bn=((-1.2,-6.4,4.2),(0,-.2,1.6),300)
 SHOTS=dict(T=dict(N=N,who=['Bob','Luna'],cast=who,bounce=bn))
 def set_(G_):
     K=Kit(G_); K.park(); bpy=K.bpy; TT=range(K.F0,K.F0+K.T); wd=K.wood('postw',(.18,.09,.04),(.38,.21,.10),axis=0,rough=.45); st=K.mat('steel',(.70,.70,.72),rough=.12,metal=1); br=K.mat('brass',(.80,.56,.20),rough=.2,metal=1); fe=K.mat('felt',(.045,.10,.075),rough=.95); sl=K.mat('slate',(.028,.032,.038),rough=.5); fl=K.mat('flourm',(.88,.86,.81),rough=.95); ice=K.mat('dryice',(.93,.95,.97),rough=.55,sss=.5,sssr=(.10,.10,.11)); rd=K.mat('redm',(.72,.03,.02),rough=.3,coat=.4)

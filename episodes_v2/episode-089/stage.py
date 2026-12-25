@@ -14,7 +14,7 @@ def path(kind,n=240):
     P=np.array(P+[P[0]]); s=np.r_[0,np.cumsum(np.linalg.norm(np.diff(P,axis=0),axis=1))]; L=s[-1]; return P,s,L
 def at(pt,q):
     P,s,L=pt; q=np.mod(q,L); return np.stack([np.interp(q,s,P[:,i]) for i in range(3)],-1)
-who=dict(Bob=('ep005:K',(-1.35,-1.8,0,-55),0),Luna=('ep009:U',(1.45,-1.85,0,-145),0)); bn=((-1.2,-6.4,4.2),(0,-.2,2.2),300)
+who=dict(Bob=('ep005:K',(-2.75,-1.6,0,-55),0),Luna=('ep009:U',(2.85,-1.6,0,-145),0)); bn=((-1.2,-6.4,4.2),(0,-.2,2.2),300)
 SHOTS=dict(T=dict(N=N,who=['Bob','Luna'],cast=who,bounce=bn))
 def set_(G):
     K=Kit(G); K.park(); TT=range(K.F0,K.F0+K.T); wa=K.wood('wheelw',(.62,.40,.20),(.86,.64,.38),axis=0,rough=.42); wd=K.wood('dstand',(.18,.09,.04),(.38,.21,.10),axis=2,rough=.45); br=K.mat('brass',(.80,.56,.20),rough=.2,metal=1); be=K.mat('belt',(.10,.065,.04),rough=.75); rd=K.mat('red',(.75,.03,.02),rough=.35,coat=.4); wh=K.mat('white',(.90,.88,.83),rough=.45)

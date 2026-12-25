@@ -36,7 +36,7 @@ def solve(h,rel,rest):
                     else: air=0; s=s_; v=ut*.9
     return O,ev
 B1,E1=solve(H1,REL1,-1.02); B2,E2=solve(H2,REL2,-.74); at=lambda O,f:O[min(max(0,f+39),len(O)-1)]
-who=dict(Bob=('ep005:K',(-1.75,-1.85,0,-50),0),Luna=('ep009:U',(1.70,-1.9,0,-145),0)); bn=((-1.2,-6.4,4.2),(0,-.2,2.2),300)
+who=dict(Bob=('ep005:K',(-1.85,-2.9,0,-40),0),Luna=('ep009:U',(1.65,-2.95,0,-150),0)); bn=((-1.2,-6.4,4.2),(0,-.2,2.2),300)
 SHOTS=dict(T=dict(N=N,who=['Bob','Luna'],cast=who,bounce=bn))
 def track():      # a channel swept along the path; the ball's middle is RB above its floor
     d=np.gradient(PA,axis=0); d/=np.linalg.norm(d,axis=1)[:,None]; o=np.stack([d[:,1],-d[:,0]],1); C=[(-.215,-.085),(-.185,-.085),(-.185,-.002),(-.16,.004),(.16,.004),(.185,-.002),(.185,-.085),(.215,-.085),(.215,.045),(-.215,.045)]; k=len(C); V=[]

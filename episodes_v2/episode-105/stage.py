@@ -33,7 +33,7 @@ def solve():
                 u=u+F/M*dt; om+=T/I*dt; om*=1-.6*dt; x=x+u*dt; th+=om*dt
     return np.array(O),hit,vmax
 CM=.42; SO,HIT,VM=solve(); CUT=150; BACK=136; at=lambda f:SO[min(max(0,(f if f<CUT else f-BACK)+39),len(SO)-1)]      # after CUT: the same run again, now both belted
-who=dict(Bob=('ep005:K',(-1.75,-2.2,0,-30),0),Luna=('ep009:U',(1.75,-2.3,0,-155),0)); bn=((-1.2,-6.4,4.2),(0,-.2,1.6),300)
+who=dict(Bob=('ep005:K',(-1.95,-3.0,0,-30),0),Luna=('ep009:U',(2.05,-3.0,0,-155),0)); bn=((-1.2,-6.4,4.2),(0,-.2,1.6),300)
 SHOTS=dict(T=dict(N=N,who=['Bob','Luna'],cast=who,bounce=bn))
 def set_(G_):
     K=Kit(G_); K.park(); TT=range(K.F0,K.F0+K.T); wl=K.wood('dollw',(.66,.45,.25),(.88,.68,.44),axis=2,rough=.42); wx=K.wood('dstand',(.45,.27,.13),(.70,.48,.27),axis=0,rough=.5); wd=K.wood('postw',(.18,.09,.04),(.38,.21,.10),axis=0,rough=.45); st=K.mat('steel',(.75,.75,.77),rough=.14,metal=1); rd=K.mat('redm',(.72,.03,.02),rough=.3,coat=.4); bl=K.mat('bluem',(.03,.15,.55),rough=.35,coat=.4); ye=K.mat('yell',(.90,.50,.03),rough=.35,coat=.4); ru=K.mat('rubber',(.02,.02,.022),rough=.6); cu=K.mat('cushion',(.55,.60,.68),rough=.95,sss=.2,sssr=(.05,.05,.05),bump=(110.,.2)); bt=K.mat('belt',(.04,.045,.05),rough=.7); bk=K.mat('ink',(.02,.02,.022),rough=.35)

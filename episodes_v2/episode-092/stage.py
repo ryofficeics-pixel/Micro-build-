@@ -37,7 +37,7 @@ else: SIM=fallsim(); np.savez(_c,a=SIM)
 def pose(f,i):
     if f<FALL: return X0+shift(f,i),HZ+TH*(i+.5),0.
     return tuple(SIM[min(f-FALL,len(SIM)-1),i])
-who=dict(Bob=('ep005:K',(-1.75,-2.0,0,-50),0),Luna=('ep009:U',(1.75,-2.3,0,-145),0)); bn=((-1.2,-6.4,4.2),(0,-.2,2.2),300)
+who=dict(Bob=('ep005:K',(-1.75,-2.0,0,-50),0),Luna=('ep009:U',(3.0,-1.9,0,-145),0)); bn=((-1.2,-6.4,4.2),(0,-.2,2.2),300)
 SHOTS=dict(T=dict(N=N,who=['Bob','Luna'],cast=who,bounce=bn))
 def set_(G_):
     K=Kit(G_); K.park(); TT=range(K.F0,K.F0+K.T); wd=K.wood('blockw',(.45,.27,.13),(.70,.48,.27),axis=2,rough=.5); pg=K.mat('pages',(.86,.80,.66),rough=.9); rd=K.mat('mark',(.75,.03,.02),rough=.4)

@@ -15,7 +15,7 @@ def solve(L):
                 w=-w*.24 if w>.8 else 0.
     return O,hit,v
 SOL=[solve(L) for L in LEN]; HITS=[s[1] for s in SOL]; at=lambda i,f:SOL[i][0][min(max(0,f+39),len(SOL[i][0])-1)]
-who=dict(Bob=('ep005:K',(-1.75,-2.35,0,-50),0),Luna=('ep009:U',(1.95,-2.35,0,-145),0)); bn=((-1.2,-6.4,4.2),(0,-.2,2.4),300)
+who=dict(Bob=('ep005:K',(-3.05,-1.6,0,-50),0),Luna=('ep009:U',(3.05,-1.7,0,-145),0)); bn=((-1.2,-6.4,4.2),(0,-.2,2.4),300)
 SHOTS=dict(T=dict(N=N,who=['Bob','Luna'],cast=who,bounce=bn))
 def set_(G_):
     K=Kit(G_); K.park(); TT=range(K.F0,K.F0+K.T); wx=K.wood('dstand',(.18,.09,.04),(.38,.21,.10),axis=0,rough=.45); fe=K.mat('felt',(.045,.10,.075),rough=.95,bump=(160.,.35)); st=K.mat('steel',(.66,.67,.70),rough=.18,metal=1); wl=K.wood('stickw',(.70,.49,.28),(.90,.71,.47),axis=2,rough=.45); co=[(.72,.03,.02),(.85,.50,.03),(.03,.20,.50)]

@@ -23,7 +23,7 @@ def left(f): t=clock(f); g=GAP0+2*RB-VD*t; return max(g,.86) if g>1. else .86+.1
 def meridian(h,n=44):      # half outline of the balloon, bottom middle to top middle: radius, height over the tips
     if h>=2*RB: a=np.linspace(-np.pi/2,np.pi/2,2*n); return RB*np.cos(a),h-RB+RB*np.sin(a)
     a=a_of(h); k=n//2; q=np.linspace(-np.pi/2,np.pi/2,2*n-2*k); return np.r_[np.linspace(0,a,k,endpoint=False),a+h/2*np.cos(q),np.linspace(a,0,k,endpoint=False)[::1]],np.r_[np.zeros(k),h/2+h/2*np.sin(q),np.full(k,h)]
-who=dict(Bob=('ep005:K',(-1.75,-2.6,0,-25),0),Luna=('ep009:U',(1.80,-2.7,0,-155),0)); bn=((-1.2,-6.4,4.2),(0,-.2,2.2),300)
+who=dict(Bob=('ep005:K',(-3.25,-1.5,0,-40),0),Luna=('ep009:U',(3.25,-1.5,0,-150),0)); bn=((-1.2,-6.4,4.2),(0,-.2,2.2),300)
 SHOTS=dict(T=dict(N=N,who=['Bob','Luna'],cast=who,bounce=bn))
 def set_(G_):
     K=Kit(G_); K.park(); TT=range(K.F0,K.F0+K.T); wd=K.wood('postw',(.18,.09,.04),(.38,.21,.10),axis=0,rough=.45); st=K.mat('steel',(.75,.75,.77),rough=.16,metal=1); br=K.mat('brass',(.80,.56,.20),rough=.2,metal=1); rl=K.mat('rubl',(.78,.02,.03),rough=.16,trans=.35,ior=1.12,sss=.3,sssr=(.3,.05,.05),coat=.5); rr=K.mat('rubr',(.02,.16,.70),rough=.16,trans=.35,ior=1.12,sss=.3,sssr=(.05,.08,.3),coat=.5); ac=K.mat('plate',(.80,.80,.80),rough=.3,metal=1); co=K.mat('cord',(.80,.76,.66),rough=.9); g=np.random.default_rng(2)
