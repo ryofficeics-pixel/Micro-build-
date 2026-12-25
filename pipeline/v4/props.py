@@ -200,3 +200,13 @@ def pool(K,name,hx,hy,lv,m,at=(0,0,0),floor=.10,hole=None,wave=None,rings=16):
         for a,b,z in D[1:]: L.append(lay(rrect(a,b,.18)+[x,y],z))
         fr.append(np.concatenate(L)+np.array(at))
     n=96; k=len(fr[0])//n; o=K.mesh(name,fr[0],[(i*n+j,i*n+(j+1)%n,(i+1)*n+(j+1)%n,(i+1)*n+j) for i in range(k-1) for j in range(n)]+[tuple(range(n))[::-1],tuple((k-1)*n+j for j in range(n))],m); o.visible_shadow=False; K.anim(o,fr); return o
+def layer(K,name,at,R,H,lo,hi,m,wall=.045,floor=.14,wave=None,seg=72,rings=9):
+    """a liquid lying on another one in glassware(R,H): from height lo(f) to hi(f) above the glass floor (both functions); hidden while thinner than a hair. wave(f,r,a) moves its top, wave0 = its underside follows the same wave at 40 %"""
+    x0,y0,z0=at; a=np.linspace(0,2*np.pi,seg,endpoint=False); rw=lambda z:R-wall-.002+(wall-.015)*(z-floor-.06)/(H-floor-.06)+.004; fr=[]; c,s=np.cos(a),np.sin(a)
+    for f in range(K.F0,K.F0+K.T):
+        b,h=floor+lo(f)-.026,floor+hi(f); ok=h-b>.034; h=max(h,b+.034); L=[]; w=(lambda r:np.array([wave(f,r,q) for q in a])) if wave else (lambda r:0*a)
+        for r in (rw(b)-.02)*np.linspace(.001,1,rings): L.append(np.c_[r*c,r*s,b+.4*w(r)])
+        for u in np.linspace(.12,1,7): z=b+(h-b)*u; L.append(np.c_[rw(z)*c,rw(z)*s,np.full(seg,z)])
+        for r in (rw(h)-.05)*np.linspace(1,.001,rings): L.append(np.c_[r*c,r*s,h-.016+w(r)])
+        fr.append(np.concatenate(L)+[x0,y0,z0-(0 if ok else 9)])
+    k=len(fr[0])//seg; o=K.mesh(name,fr[0],[(i*seg+j,i*seg+(j+1)%seg,(i+1)*seg+(j+1)%seg,(i+1)*seg+j) for i in range(k-1) for j in range(seg)],m); o.visible_shadow=False; K.anim(o,fr); return o

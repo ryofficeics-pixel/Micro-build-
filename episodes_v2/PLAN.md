@@ -63,7 +63,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 55 | Balloon rocket | Can a balloon become a rocket? | Action and reaction | scripted; scenes not tested |
 | 56 | Steel boat | How can metal float? | Displaced water: shape beats material | scripted; scenes not tested |
 | 57 | Salt and egg | Can salt lift an egg? | Denser liquid, more buoyancy | scripted; scenes not tested |
-| 58 | Oil and water | Why won't they stay mixed? | Density and unlike molecules | planned |
+| 58 | Oil and water | Why won't they stay mixed? | Density and unlike molecules | scripted; scenes not tested |
 | 59 | Layered glass | Can liquids stack like a cake? | Density layers | planned |
 | 60 | Lava lamp blob | What makes the blob go round and round? | Heat changes density | planned |
 | 61 | Cloud in a jar | Can you make a cloud at home? | Expanding air cools and water condenses | planned |
