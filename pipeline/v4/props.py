@@ -93,3 +93,17 @@ def tight(P,e=.012,mn=.06):
         if L>mn: o+=[a+(b-a)*e/L,b-(b-a)*e/L]
         o.append(b)
     return [tuple(q) for q in o]
+def glassware(K,name,at,R,H,m=None,wall=.045,floor=.14):
+    """a drinking glass, slightly wider at the rim; lets light through"""
+    m=m or K.mat('glass',(.97,.99,.985),rough=0,trans=1,ior=1.47); o=K.lathe(name,tight([(0,.0),(R-.05,0),(R,.05),(R+.03,H-.02),(R+.015,H),(R-.015,H-.01),(R-wall,floor+.06),(R-.09,floor+.01),(0,floor)]),m); o.visible_shadow=False; o.location=at; return o
+def liquid(K,name,at,R,H,lv,m,wall=.045,floor=.14,wave=None,seg=72,rings=9):
+    """liquid in glassware(R,H): lv(frame) = depth over the glass floor; hidden under the desk while empty. Overlaps the glass by a hair so no air gap shows. wave(frame,r,a) = extra surface height"""
+    x0,y0,z0=at; a=np.linspace(0,2*np.pi,seg,endpoint=False); rw=lambda z:R-wall-.002+(wall-.015)*(z-floor-.06)/(H-floor-.06)+.004; fr=[]; b=floor-.005
+    for f in range(K.F0,K.F0+K.T):
+        d=lv(f); h=b+max(.004,d); zs=[b,b+.02,b+.075]+list(np.linspace(b+.105,h,8) if h>b+.2 else np.linspace(b+.077,max(b+.079,h),8)); zs=[min(z,h) for z in zs]; rs=[R-.088,R-.075,rw(b+.075)]+[rw(z) for z in zs[3:]]; V=[(0*q,0*q,b) for q in a]; V+=[(r*math.cos(q),r*math.sin(q),z) for r,z in zip(rs,zs) for q in a]
+        for r in (rw(h)-.05)*np.linspace(1,0,rings): V+=[(r*math.cos(q),r*math.sin(q),h-.022+(wave(f,r,q) if wave else 0)) for q in a]
+        V=np.array(V)+[x0,y0,z0]; V[:,2]-=0 if d>.004 else 9; fr.append(V)
+    k=len(fr[0])//seg; o=K.mesh(name,fr[0],[(i*seg+j,i*seg+(j+1)%seg,(i+1)*seg+(j+1)%seg,(i+1)*seg+j) for i in range(k-1) for j in range(seg)],m); o.visible_shadow=False; K.anim(o,fr); return o
+def curve(P,n=120,sm_=13):
+    """smooth, evenly spaced points along a rough polyline"""
+    P=np.asarray(P,float); d=np.r_[0,np.cumsum(np.linalg.norm(np.diff(P,axis=0),axis=1))]; u=np.linspace(0,d[-1],n); Q=np.stack([np.interp(u,d,P[:,i]) for i in range(P.shape[1])],1); k=np.hanning(sm_+2)[1:-1]; k/=k.sum(); h=sm_//2; Q=np.stack([np.convolve(np.pad(Q[:,i],h,mode='reflect',reflect_type='odd'),k,'valid') for i in range(Q.shape[1])],1); return Q
