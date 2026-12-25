@@ -1,0 +1,15 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const WB='#6fb4e0';
+// glass from above: wall bends into an oval and back
+const top_=(x,y,R0,a,w,fill)=>{X.beginPath();for(let i=0;i<=90;i++){let q=i*Math.PI/45,r=R0+a*Math.cos(2*q);i?X.lineTo(x+r*Math.cos(q),y+r*Math.sin(q)):X.moveTo(x+r,y)}X.closePath();if(fill){X.fillStyle=fill;X.fill()}X.strokeStyle=INK;X.lineWidth=w;X.stroke()};
+const side=(x,y,w,h,lv,b=0)=>{X.beginPath();X.moveTo(x-w/2-b,y-h);X.quadraticCurveTo(x-w/2,y-h*.45,x-w/2,y);X.lineTo(x+w/2,y);X.quadraticCurveTo(x+w/2,y-h*.45,x+w/2+b,y-h);X.save();X.clip();if(lv>0){X.fillStyle=WB;X.fillRect(x-w,y-h*lv,w*2,h*lv)}X.restore();X.strokeStyle=INK;X.lineWidth=11;X.stroke()};
+const wave=(x0,x1,y,a,l,ph,c)=>{let P=[];for(let x=x0;x<=x1;x+=5)P.push([x,y-a*Math.sin(2*Math.PI*(x-x0)/l-ph)]);line(P,c,12)};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('THE WALL SHAKES',S(0,.3,R));let a=38*Math.sin(r*9)*k(.2,.3);top_(540,830,260,a,16);txt('from above',540,1230,56,INK);dash([[540-260,830],[540+260,830]],'#b7bcc2',5);arrow(840,830,930,830,RED,20,k(.25,.35));arrow(240,830,150,830,RED,20,k(.25,.35))},
+ (r,d,k)=>{head('FAST = HIGH, SLOW = LOW',S(0,.4,r));al(k(.05,.15),()=>{wave(320,980,640,60,110,r*9,RED);txt('high',190,660,64,RED)});al(k(.45,.55),()=>{wave(320,980,980,60,330,r*4,'#2f6fd0');txt('low',190,1000,64,'#2f6fd0')})},
+ (r,d,k)=>{head('WATER RIDES ALONG',S(0,.4,r));let u=k(.05,.35);side(540,1150,420,560,.8*u,24*Math.sin(r*7));arrow(750,760,850,760,RED,24,k(.45,.55));arrow(330,760,230,760,RED,24,k(.45,.55));arrow(690,900,770,900,'#1f5f94',18,k(.5,.6));arrow(390,900,310,900,'#1f5f94',18,k(.5,.6))},
+ (r,d,k)=>{head('MORE WATER, SLOWER',S(0,.4,r));side(300,1100,300,460,0,20*Math.sin(r*13));side(780,1100,300,460,.9,20*Math.sin(r*7));txt('fast',300,1200,60,RED,'center',k(.1,.2));txt('slow',780,1200,60,'#2f6fd0','center',k(.25,.35));txt('high note',300,570,54,RED,'center',k(.4,.5));txt('low note',780,570,54,'#2f6fd0','center',k(.5,.6))},
+ (r,d,k)=>{head('THE RIM MOVES MOST',S(0,.4,r));let b=62*Math.sin(r*5);side(540,1160,400,600,.94,b);[[.95,150],[.62,62],[.3,16]].forEach(([q,l],i)=>arrow(770,1160-600*q,770+l+20,1160-600*q,RED,22,k(.15+.12*i,.25+.12*i)));txt('a lot',940,520,50,RED,'center',k(.2,.3));txt('a little',930,1050,50,RED,'center',k(.45,.55))},
+ (r,d,k)=>{head('TRY IT AT HOME',S(0,.4,r));let j=Math.floor(r*1.6)%5;[0,.58,.71,.86,.94].forEach((l,i)=>side(160+i*190,1100,150,330,l,i==j?8*Math.sin(r*20):0));let x=160+j*190,u=(r*1.6)%1;X.save();X.translate(x+75,790-60*Math.sin(Math.PI*u));X.rotate(.6);rect(-11,-230,22,230,'#f0a81c',5,INK,6);disc(0,0,16,'#c8696a',INK,5);X.restore();['E','D','C','A','G'].forEach((q,i)=>txt(q,160+i*190,1200,64,i==j?RED:INK))}
+])}
+</script>

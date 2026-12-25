@@ -16,6 +16,8 @@ class Mix:
     def splash(s,t,g=1.,pan=0.):   # soft watery step: low wash plus one round bubble
         n=int(.45*SR); u=np.arange(n)/SR; s.add(s.sfx,t,lp(s.rng.normal(size=n),1100)*np.exp(-u*11)*env(n,.012,.1),.20*g,pan); m=int(.16*SR); v=np.arange(m)/SR; s.add(s.sfx,t+.07,np.sin(2*np.pi*np.cumsum(260+900*v)/SR)*env(m,.02,.09),.10*g,pan)
     def thud(s,t,g=1.): n=int(.9*SR); u=np.arange(n)/SR; s.add(s.sfx,t,np.sin(2*np.pi*np.cumsum(46+38*np.exp(-u*10))/SR)*np.exp(-u*4.5)*env(n,.006,.1),.42*g)
+    def chime(s,t,f,g=1.,d=1.3,pan=0.): n=int(d*SR); u=np.arange(n)/SR; f=min(f,760); s.add(s.sfx,t,(np.sin(2*np.pi*f*u)*np.exp(-u*3.2)+(.12*np.sin(2*np.pi*f*2.32*u)*np.exp(-u*9) if f*2.32<1700 else 0))*env(n,.007,.3),.16*g,pan)      # a glass, gently tapped
+    def hum(s,t,f,g=1.,d=2.,pan=0.): n=int(d*SR); u=np.arange(n)/SR; f=min(f,600); s.add(s.sfx,t,(np.sin(2*np.pi*f*u)+.18*np.sin(4*np.pi*f*u)+lp(s.rng.normal(size=n),700)*.10)*env(n,.18,.45),.085*g,pan)      # a steady, round, blown note
     def rustle(s,t,d=.5,g=1.): n=int(d*SR); m=lp(np.abs(s.rng.normal(size=n)),9,2); m/=m.max(); s.add(s.sfx,t,lp(s.rng.normal(size=n),1800)*m*np.sin(np.pi*np.linspace(0,1,n)),.10*g)
     def tone(s,k,d,a,r,h=(1,.3,.1)): u=np.arange(int(d*SR))/SR; f=mid(k); return sum(g*np.sin(2*np.pi*f*(i+1)*u) for i,g in enumerate(h) if f*(i+1)<1900)*np.exp(-u*r)*env(len(u),a,.25)
     def music(s,chords,bar=2.0,start=0.):   # felt pads + soft low plucks (highest note: C6 region is never reached)
