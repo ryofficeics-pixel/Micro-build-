@@ -4,5 +4,5 @@ k=dict(tweak=soft,blend='v4/ep046/wT.blend',N=220,lock_objs=('bead0','spoon','st
 SHOTS=dict(
  A=dict(k,cam=lambda f,u:((-.3,-14.4,4.6),(.2,0,3.15),29,(0,-.2,3.),2.8)),
  W=dict(k,cam=lambda f,u:((-1.3,-6.6,3.0),(-.45,0,2.75),32,(-.6,0,2.6),2.4)),
- X=dict(k,cam=lambda f,u:((.3,-4.6,6.5),(.16,0,5.55),34,(.1,-.2,5.4),2.4)),
+ X=dict(k,cam=lambda f,u:((.3,-5.4,6.6),(.18,0,5.5),34,(.1,-.2,5.4),2.4)),
  C=dict(k,cam=lambda f,u:((.6,-10.2,5.0),(.1,0,3.9),30,(0,-.1,4.4),2.8)))

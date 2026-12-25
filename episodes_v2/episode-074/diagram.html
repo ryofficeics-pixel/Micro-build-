@@ -1,0 +1,15 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const GL='#cfe3ee',BL='#2f6fd0';
+const mixc=(u)=>`rgb(${150+67*u|0},${160-88*u|0},${170-123*u|0})`;
+const lidside=(x,y,g,u)=>{const w=250+g;poly([[x-w,y],[x+w,y],[x+w,y+190],[x+w-46,y+190],[x+w-46,y+54],[x-w+46,y+54],[x-w+46,y+190],[x-w,y+190]],mixc(u),INK,11)};
+const jar=(x,y)=>{line([[x-190,y+500],[x-190,y+70]],INK,56);line([[x+190,y+500],[x+190,y+70]],INK,56);line([[x-190,y+500],[x-190,y+70]],GL,36);line([[x+190,y+500],[x+190,y+70]],GL,36)};
+const ring=(R,g,u,r)=>{disc(540,880,R+g+34,mixc(u),INK,11);disc(540,880,R+g,'#f6f1e6',INK,8);disc(540,880,R-6,GL,INK,9);txt('glass',540,900,56,INK)};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('WARM MEANS BIGGER',S(0,.3,R));let u=k(.15,.7);disc(540,860,190+44*u,mixc(u),INK,12);X.save();X.setLineDash([22,18]);X.beginPath();X.arc(540,860,190,0,7);X.strokeStyle=INK;X.lineWidth=6;X.stroke();X.restore();for(let i=0;i<4;i++){let a=.785+i*1.571;arrow(540+(265)*Math.cos(a),860+265*Math.sin(a),540+(355)*Math.cos(a),860+355*Math.sin(a),RED,20,u)}},
+ (r,d,k)=>{head('STEEL WARMS UP FIRST',S(0,.4,r));let u=k(.15,.7);jar(540,640);lidside(540,620,0,u);for(let i=0;i<4;i++){let P=[],y=640+i*50;for(let j=0;j<=12;j++)P.push([90+j*13,y+10*Math.sin(j*.8-r*7)]);line(P,RED,9)}txt('steel',900,720,56,INK);txt('glass',900,1000,56,INK);txt('warm',900,780,46,RED,'center',k(.4,.55));txt('cool',900,1060,46,BL,'center',k(.4,.55))},
+ (r,d,k)=>{head('A TINY BIT WIDER',S(0,.4,r));let u=k(.15,.6);jar(540,640);lidside(540,620,20*u,u);arrow(250-20*u,560,160-20*u,560,RED,22,u);arrow(830+20*u,560,920+20*u,560,RED,22,u);txt('+0.02 mm',540,1275,80,RED,'center',k(.5,.65))},
+ (r,d,k)=>{head('THE GRIP FADES',S(0,.4,r));let u=k(.2,.7);ring(200,12*u,u,r);for(let i=0;i<8;i++){let a=i*.785+.39,L=110*(1-.68*u);arrow(540+(262+L)*Math.cos(a),880+(262+L)*Math.sin(a),540+258*Math.cos(a),880+258*Math.sin(a),BL,18)}},
+ (r,d,k)=>{head('NOW IT TURNS',S(0,.4,r));let u=k(.3,.95),a=-u*1.6;disc(540,880,250,'#d9482f',INK,12);for(let i=0;i<6;i++){let b=a+i*1.047;line([[540+90*Math.cos(b),880+90*Math.sin(b)],[540+215*Math.cos(b),880+215*Math.sin(b)]],'#f6f1e6',22)}let P=[];for(let j=0;j<=12;j++){let b=.9-j*.11;P.push([540+320*Math.cos(b),880+320*Math.sin(b)])}line(P,INK,18);let e=P[12];poly([[e[0]-32,e[1]+6],[e[0]+30,e[1]+4],[e[0]-8,e[1]-52]],INK)},
+ (r,d,k)=>{head('WARM WATER, THEN TWIST',S(0,.4,r));line([[250,520],[560,520],[560,590]],INK,70);line([[250,520],[560,520],[560,590]],'#aab3bb',46);let u=k(.05,.2);al(u*(1-k(.7,.8)),()=>{line([[560,625],[560,790]],'#8fc3ea',34);for(let i=0;i<4;i++){let q=(r*1.4+i/4)%1;for(const s of[-1,1])disc(560+s*(150+20*q),830+300*q,11,'#8fc3ea',BL,4)}});rect(410,800,300,90,'#d9482f',14,INK,11);rect(430,890,260,330,GL,34,INK,11);txt('30 s',860,850,80,RED,'center',k(.3,.45))}
+])}
+</script>
