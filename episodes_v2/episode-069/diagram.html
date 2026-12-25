@@ -1,0 +1,17 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const BL='#2f6fd0',WA='#a9d3ee',SK='#efbf9a',fr=(i,a)=>(i*a)%1;
+const mol=(x,y,a,s=.55,c=BL)=>{X.save();X.translate(x,y);X.rotate(a);X.scale(s,s);disc(-34,30,24,'#fff',INK,7);disc(34,30,24,'#fff',INK,7);disc(0,0,42,c,INK,8);X.restore()};
+const P=[];for(let j=0;j<4;j++)for(let i=0;i<8;i++)P.push([175+i*104+(j%2?26:0),900+j*92]);
+const water=()=>{rect(110,850,860,390,'#d6ebf7',20,INK,11)};
+const pool=(r,v,c)=>P.forEach(([x,y],i)=>mol(x+9*v*Math.sin(r*6*v+i*2),y+8*v*Math.cos(r*5*v+i),i*1.3+.2*Math.sin(r*4+i),.5,c));
+const fly=(i,r)=>{let u=(r*.38+fr(i,.618))%1;return[210+660*fr(i,.755)+40*Math.sin(u*5+i),850-u*330,u]};
+const th=(x,u,c)=>{rect(x-34,560,68,500,'#fff',34,INK,10);disc(x,1100,64,c,INK,10);let y=700+240*u;rect(x-17,y,34,1070-y,c)};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('HOLDING ON',S(0,.3,R));water();for(let i=0;i<P.length;i++)if((i+1)%8)line([P[i],P[i+1]],'#7fb0de',7);for(let i=0;i<24;i++)line([P[i],P[i+8]],'#7fb0de',7);pool(r,.8,BL)},
+ (r,d,k)=>{head('THE FASTEST ESCAPE',S(0,.4,r));water();pool(r,1,BL);al(k(.1,.25),()=>{for(let i=0;i<5;i++){let[x,y,u]=fly(i,r);al(Math.min(1,5*u,5*(1-u)),()=>{line([[x,y+90],[x,y+48]],RED,9);mol(x,y,i+r*3,.5,RED)})}})},
+ (r,d,k)=>{head('THE REST IS COLDER',S(0,.4,r));water();let u=k(.1,.7);pool(r,1.1-.8*u,u>.5?'#1d4fa0':BL);al(1-u*.6,()=>{for(let i=0;i<4;i++){let[x,y,w]=fly(i,r);if(x<760)al(Math.min(1,5*w,5*(1-w)),()=>mol(x,y,i+r*3,.5,RED))}});rect(866,500,54,280,'#fff',27,INK,9);disc(893,800,50,u<.5?RED:BL,INK,9);let y=570+140*u;rect(880,y,26,780-y,u<.5?RED:BL)},
+ (r,d,k)=>{head('WIND SWEEPS THEM OFF',S(0,.4,r));water();pool(r,.8,BL);let w=k(.45,.6);for(let i=0;i<8;i++){let x=170+i*105+18*Math.sin(r*2+i),y=700+70*Math.sin(r*1.7+i*2.4),q=w*w*1100;if(x+q<1150)mol(x+q,y-w*40,i+r,.45,RED)}al(w,()=>{for(let i=0;i<3;i++){let y=600+i*85,o=(r*500+i*230)%260;arrow(110+o,y,400+o,y,'#5f6b76',22)}});if(w>.9)for(let i=0;i<5;i++){let u=(r*.9+i/5)%1,x=170+i*150+620*u*u;if(x<960)al(1-u,()=>mol(x,850-150*u,i+r*3,.42,RED))}},
+ (r,d,k)=>{head('WET + WIND = COLD',S(0,.4,r));[[250,'dry',0],[540,'dry + wind',0],[830,'wet + wind',1]].forEach(([x,t,q],i)=>{al(k(.04+i*.08,.14+i*.08),()=>{th(x,q*k(.35,.7),q&&k(.35,.7)>.5?BL:RED);txt(t,x,1255,46,INK)})})},
+ (r,d,k)=>{head('WHICH ONE IS COLD?',S(0,.4,r));[[340,1],[740,0]].forEach(([x,w])=>{rect(x-62,640,124,560,SK,62,INK,11);rect(x-34,668,68,84,'#f9ddc6',30,INK,6);if(w){for(let i=0;i<4;i++){let y=790+((r*70+i*95)%360);disc(x-36+i*24,y,12,WA,BL,5)}}txt(w?'wet':'dry',x,1290,58,w?BL:INK)});for(let i=0;i<3;i++){let y=700+i*150,o=(r*260+i*70)%90;al(k(.1,.25),()=>arrow(80+o,y,215+o,y,'#5f6b76',20))}al(k(.45,.6),()=>txt('cold!',340,590,64,BL))}
+])}
+</script>

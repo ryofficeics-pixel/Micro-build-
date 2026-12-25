@@ -1,0 +1,7 @@
+def soft(bpy): o=bpy.data.objects['bounce']; o.visible_glossy=False
+k=dict(tweak=soft,blend='v4/ep069/wT.blend',N=290,lock_objs=('drytail','wettail','drycolumn','wetcolumn','dryerlamp'),lock=(1,290))
+SHOTS=dict(
+ A=dict(k,cam=lambda f,u:((-.4,-14.6,4.3),(0,0,3.0),30,(0,-.8,2.8),2.8)),
+ W=dict(k,cam=lambda f,u:((1.8,-11.0,3.6),(-.25,0,2.75),31,(0,-.8,2.8),2.6)),
+ X=dict(k,cam=lambda f,u:((1.4,-6.4,3.7),(.80,0,3.15),36,(.8,0,3.1),2.6)),
+ C=dict(k,cam=lambda f,u:((-.5,-8.0,3.4),(.0,0,3.1),35,(0,0,3.1),2.6)))
