@@ -28,11 +28,11 @@ def set_(G):
         for v in o.data.vertices:
             if v.co.x>RB*.94: v.co.x=RB*.94+(v.co.x-RB*.94)*.10
         # matchstick swing: hands hold the stick, two threads meet at the knot
-        l,r=K.fist('Bob','l'),K.fist('Bob','r'); kn=np.array([XW-RB*.955,0,zc-RB*1.40]); lead=26; q=np.arange(K.T)<lead; l=np.where(q[:,None],l[lead],l); r=np.where(q[:,None],r[lead],r); mid=(l+r)/2; d=(l-r)/np.linalg.norm(l-r,axis=1)[:,None]
-        # he hangs from the knot: the stick stays level with his fists
+        l,r=K.fist('Bob','l'),K.fist('Bob','r'); z0=shape(RB)[0][1]; kn=np.array([XW-RB*.955,0,zc+z0-.085*RB]); lead=26; q=np.arange(K.T)<lead; l=np.where(q[:,None],l[lead],l); r=np.where(q[:,None],r[lead],r); mid=(l+r)/2; d=(l-r)/np.linalg.norm(l-r,axis=1)[:,None]
+        # the knot sits in the mouth of the neck; he hangs from it: the stick stays level with his fists
         w=K.wood('match',(.62,.42,.22),(.80,.60,.36),0); n=14; u=np.linspace(-.62,.62,n); K.tube('Bob_stick',mid[:,None]+d[:,None]*u[None,:,None],.034,w,8)
-        th=K.mat('cotton',(.86,.83,.76),rough=.9)
-        for i,sg in enumerate((1,-1)): e=mid+d*.55*sg; s_=np.linspace(0,1,16); K.tube(f'Bob_line{i}',e[:,None]*(1-s_)[None,:,None]+kn[None,None]*s_[None,:,None],.012,th,6)
+        th=K.mat('twine',(.30,.11,.05),rough=.9); K.lathe('Bob_knot',[(.045*math.sin(q),-.045*math.cos(q)) for q in np.linspace(0,math.pi,12)],th,tuple(kn-[0,0,.03]),16)
+        for i,sg in enumerate((1,-1)): e=mid+d*.55*sg; s_=np.linspace(0,1,16); K.tube(f'Bob_line{i}',e[:,None]*(1-s_)[None,:,None]+kn[None,None]*s_[None,:,None],.015,th,6)
     if shot=='R':
         # wool jumper lying flat; the balloon is pushed across it
         px=np.load(W_+'ep007/perf_R.npz')['push_x']; px=np.concatenate([np.full(39,px[0]),px]); sh=-2.2-(-2.2); R=1.95; cx=px+math.sqrt(R*R-(R-.92)**2)+.02

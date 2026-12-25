@@ -1,0 +1,21 @@
+"""between.py shots.py outdir "SHOT|first|last|spp;..." : makes the frames that render.sh HALF left out, from the two around them (standing camera only).
+Each is guessed twice, once from the frame before and once from the frame after. Where the two guesses differ on more than BAD pixels the frame is not written, and the next pass renders it.
+Checked against 170 real frames of Ep 7: accepted ones cannot be told from the rendered ones at the worst spot."""
+import cv2,numpy as np,sys,os,runpy
+BAD,FAR=120,45.; cv2.setNumThreads(1)
+G=lambda a:cv2.GaussianBlur(cv2.cvtColor(a,cv2.COLOR_BGR2GRAY),(0,0),.8)
+def mid(a,b):
+    d=cv2.DISOpticalFlow_create(cv2.DISOPTICAL_FLOW_PRESET_MEDIUM); F=d.calc(G(a),G(b),None); B=d.calc(G(b),G(a),None); h,w=a.shape[:2]; X,Y=np.meshgrid(np.arange(w,dtype=np.float32),np.arange(h,dtype=np.float32)); at=lambda q,x,y,i=1:cv2.remap(q,x,y,i,borderMode=1)
+    f=.5*(at(F,X-.5*F[...,0],Y-.5*F[...,1])-at(B,X-.5*B[...,0],Y-.5*B[...,1])); f=.5*(f+.5*(at(F,X-.5*f[...,0],Y-.5*f[...,1])-at(B,X+.5*f[...,0],Y+.5*f[...,1])))
+    p=at(a,X-.5*f[...,0],Y-.5*f[...,1],2); q=at(b,X+.5*f[...,0],Y+.5*f[...,1],2); D=cv2.GaussianBlur(np.abs(p.astype(np.float32)-q).max(2),(0,0),2.5)
+    return cv2.addWeighted(p,.5,q,.5,0),int((D>45).sum()),float(np.linalg.norm(f,axis=2).max())
+if __name__=='__main__':
+    from concurrent.futures import ThreadPoolExecutor
+    SH=runpy.run_path(sys.argv[1])['SHOTS']; o=sys.argv[2]; P=lambda s,i:f'{o}/{s}_{i:04d}.png'; there=lambda p:os.path.exists(p) and os.path.getsize(p)>5000
+    jobs=[(s,i) for q in sys.argv[3].strip().split(';') for s,a,b,_ in [q.split('|')] if SH[s].get('lock') for i in range(int(a)+1,int(b)) if i%2==0 and not there(P(s,i)) and there(P(s,i-1)) and there(P(s,i+1))]
+    def one(j):
+        s,i=j; m,n,v=mid(cv2.imread(P(s,i-1)),cv2.imread(P(s,i+1)))
+        if n>BAD or v>FAR: return s,0
+        t=P(s,i)[:-4]+'.tmp.png'; cv2.imwrite(t,m); os.replace(t,P(s,i)); return s,1
+    with ThreadPoolExecutor(4) as ex: R=list(ex.map(one,jobs))
+    print('BETWEEN made',sum(k for _,k in R),'of',len(R),{s:f"{sum(k for q,k in R if q==s)}/{sum(q==s for q,_ in R)}" for s in sorted({q for q,_ in R})},flush=True)

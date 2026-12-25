@@ -1,7 +1,7 @@
 import sys; sys.path.insert(0,'pipeline/v4'); from props import dusk
 def soft(bpy):
     dusk(bpy,.42,.25,.5); o=bpy.data.objects['bounce']; o.visible_glossy=False; o.visible_transmission=False; c=bpy.context.scene.cycles; c.transparent_max_bounces=max(c.transparent_max_bounces,24)
-k=dict(tweak=soft,blend='v4/ep119/wT.blend',N=310)
+k=dict(tweak=soft,blend='v4/ep119/wT.blend',N=310,lock=(1,310))
 SHOTS=dict(
  A=dict(k,cam=lambda f,u:((-0.10,-9.83,3.04),(0.10,-0.10,1.90),31,(0,-.7,1.8),2.8)),
  W=dict(k,cam=lambda f,u:((1.30,-10.39,3.14),(0.25,-0.10,1.80),33,(.1,-.6,1.8),2.6)),

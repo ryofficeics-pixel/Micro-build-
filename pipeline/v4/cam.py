@@ -38,7 +38,17 @@ def area(f):
     if not bx: return None
     b=np.array(bx); m=26; x0,y0,x1,y1=int(b[:,0].min())-m,int(b[:,1].min())-m,int(b[:,2].max())+m,int(b[:,3].max())+m; x0,y0,x1,y1=max(x0,0),max(y0,0),min(x1,w_),min(y1,h_)
     return (x0,y0,x1,y1,w_,h_) if x1-x0>30 and y1-y0>30 else None
-LOCK=C.get('lock')
+LOCK=C.get('lock'); STILL=bool(LOCK); HALF=os.environ.get('HALF') and STILL      # HALF: every second frame of a shot with a standing camera (between.py makes the others, or asks for them)
+def moves(o):
+    """animated itself, by a parent, in its material or shape"""
+    q=o
+    while q:
+        if q.animation_data and (q.animation_data.action or q.animation_data.drivers): return True
+        q=q.parent
+    return any(m.type=='MESH_CACHE' for m in o.modifiers) or any(x and x.animation_data and x.animation_data.action for g in o.material_slots if g.material for x in(g.material,g.material.node_tree)) or bool(getattr(o.data,'shape_keys',None))
+LA=[o.name for o in bpy.data.objects if o.type=='LIGHT' and (moves(o) or o.data.animation_data and o.data.animation_data.action)]
+if LOCK and C.get('full'): print('FULL',LA); LOCK=None; [setattr(o,'hide_render',True) for o in bpy.data.objects if o.name=='dust']      # the light changes everywhere: standing camera, whole picture
+elif LOCK and LA: print('WARNING changing light in a locked shot',LA)
 if LOCK:
     import numpy as np; from PIL import Image,ImageFilter; a_,b_=LOCK; OLD=None
     w_=r.resolution_x*r.resolution_percentage//100; h_=r.resolution_y*r.resolution_percentage//100; k=c.lens/c.sensor_width*max(w_,h_); bx=[]
@@ -49,7 +59,7 @@ if LOCK:
     for f in np.linspace(a_,b_,7).astype(int):
         s.frame_set(int(f))
         for o in ot: ps_.setdefault(o.name,[]).append(np.array(o.matrix_world))
-    ex=[o for o in ot if np.ptp(np.array(ps_[o.name]),0).max()>2e-4 or any(m.type=='MESH_CACHE' for m in o.modifiers)]; mv+=ex; print('ALSO MOVES',[o.name for o in ex])
+    ex=[o for o in ot if np.ptp(np.array(ps_[o.name]),0).max()>2e-4 or moves(o)]; mv+=ex; print('ALSO MOVES',[o.name for o in ex])
     for f in sorted({*range(a_,b_+1,6),b_}):
         s.frame_set(f); dg=bpy.context.evaluated_depsgraph_get(); M=np.array(co.matrix_world.inverted())
         for o in mv:
@@ -138,7 +148,9 @@ if LOCK:
         im=Image.fromarray((m*255).astype(np.uint8)).resize((m.shape[1]*CL,m.shape[0]*CL),0).crop((0,0,w_,h_)); er=int(cb+8)|1
         a=np.asarray(im.filter(ImageFilter.BoxBlur(er)),float)      # fully inside only
         a=Image.fromarray((np.clip((a-250)*51,0,255)).astype(np.uint8)).filter(ImageFilter.GaussianBlur(3)); return a,float(m.mean())
-for f in eval(frames):
+FS_=list(eval(frames))
+for f in FS_:
+    if HALF and f%2==0 and f not in(min(FS_),max(FS_)): continue
     p=f'{out}/{v}_{f:04d}.png'
     if os.path.exists(p) and os.path.getsize(p)>5000: continue
     t=time.time(); s.cycles.seed=f*7919%100003; s.frame_set(f); sh=0

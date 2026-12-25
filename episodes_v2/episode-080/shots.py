@@ -1,7 +1,7 @@
 import sys; sys.path.insert(0,'pipeline/v4')
 def eve(bpy):
     from props import dusk; dusk(bpy,.22,.10,.35); o=bpy.data.objects['bounce']; o.visible_glossy=False; o.visible_transmission=False
-k=dict(tweak=eve,blend='v4/ep080/wT.blend',N=290)
+k=dict(tweak=eve,blend='v4/ep080/wT.blend',N=290,lock=(1,290),full=True)
 SHOTS=dict(
  A=dict(k,cam=lambda f,u:((-.4,-13.0,3.7),(0,-.3,1.35),31,(0,-1.4,1.3),2.8)),
  W=dict(k,cam=lambda f,u:((1.4,-11.6,3.9),(.05,-.3,1.35),32,(0,-1.2,1.3),2.6)),

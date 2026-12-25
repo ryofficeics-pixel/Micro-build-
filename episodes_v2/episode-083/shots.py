@@ -1,6 +1,6 @@
 def soft(bpy):
     o=bpy.data.objects['bounce']; o.visible_glossy=False; o.visible_transmission=False; c=bpy.context.scene.cycles; c.transmission_bounces=max(c.transmission_bounces,12); c.max_bounces=max(c.max_bounces,14)
-k=dict(tweak=soft,blend='v4/ep083/wT.blend',N=290)
+k=dict(tweak=soft,blend='v4/ep083/wT.blend',N=290,lock=(1,290))
 SHOTS=dict(
  A=dict(k,cam=lambda f,u:((-.4,-14.6,4.4),(.05,0,2.85),31,(0,-.5,2.6),2.8)),
  W=dict(k,cam=lambda f,u:((1.5,-13.4,3.8),(.10,0,2.85),32,(0,-.5,2.6),2.6)),
