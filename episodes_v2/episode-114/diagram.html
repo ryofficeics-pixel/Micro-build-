@@ -1,0 +1,17 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const GR='#fffdf2',GO='#a9dcc0',BO='#d9503f';
+// grains on a jittered grid; t = squeeze under x=540; boot pushes down by q
+const GP=[];for(let j=0;j<6;j++)for(let i=0;i<9;i++)GP.push([170+i*92+(j%2)*46+18*Math.sin(i*7+j*3),770+j*88+14*Math.cos(i*5+j*11)]);
+const pool_=(f,links)=>{rect(110,700,860,560,GO,6);X.save();X.beginPath();X.rect(110,700,860,560);X.clip();const Q=GP.map(f);if(links)for(let a=0;a<Q.length;a++)for(let b=a+1;b<Q.length;b++){const h=Math.hypot(Q[a][0]-Q[b][0],Q[a][1]-Q[b][1]);if(h<links&&Math.abs(Q[a][0]-540)<60+(Q[a][1]-700)*.75)line([Q[a],Q[b]],BO,14)}Q.forEach(([x,y])=>disc(x,y,34,GR,INK,8));X.restore();line([[110,640],[110,1260],[970,1260],[970,640]],INK,14)};
+const boot=(x,y)=>{rect(x-50,y-190,100,150,BO,12,INK,12);rect(x-50,y-80,190,80,BO,26,INK,12)};
+const slip=(q)=>([x,y])=>{const dx=x-560,w=Math.exp(-((dx/150)**2)),dp=Math.max(0,1-(y-700)/520);return[x+Math.sign(dx||1)*95*q*w*dp,y+(150*q)*w*dp*(Math.abs(dx)<110?1.05:.1)]};
+const jam=(q)=>([x,y])=>{const dx=x-560;return[x-dx*.20*q*Math.exp(-((dx/260)**2)),y-(y-730)*.17*q*Math.exp(-((dx/260)**2))]};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('TINY GRAINS',S(0,.3,R));pool_(p=>p);txt('starch',330,1340,58,INK,'center',k(.15,.25));txt('water',760,1340,58,'#2e9a68','center',k(.35,.45))},
+ (r,d,k)=>{head('SLOW: THEY SLIP',S(0,.4,r));const q=k(.08,.95);pool_(slip(q));boot(520,706+190*q);arrow(800,560,800,660,RED,18)},
+ (r,d,k)=>{head('FAST: THEY JAM',S(0,.4,r));const u=k(.12,.18),q=k(.16,.2);pool_(jam(q),q>.9?86:0);boot(520,480+232*u);if(u<1)for(const s of[-90,0,90])line([[520+s,250+230*u],[520+s,330+230*u]],RED,10)},
+ (r,d,k)=>{head('GRAIN HOLDS GRAIN',S(0,.4,r));pool_(jam(1),86);boot(520,712);for(let i=-1;i<2;i++)arrow(540+i*170,1240,540+i*110,1110,RED,24,k(.15+.1*Math.abs(i),.3+.1*Math.abs(i)))},
+ (r,d,k)=>{head('THE JAM LETS GO',S(0,.4,r));const q=k(.35,.95);pool_(q>0?slip(q):jam(1-k(.1,.35)),q>0||k(.1,.35)>.3?0:86);boot(520,712+190*q)},
+ (r,d,k)=>{head('RUSH = STUCK',S(0,.4,r));for(const y of[[560,800],[960,1240]])line([[700,y[0]],[700,y[1]]],INK,26);const u=k(.05,.4);for(let i=0;i<11;i++){const c=i%4,w=Math.floor(i/4),x=620-w*118-(1-u)*330,y=705+c*116+(w%2)*46,j=u>=1?5*Math.sin(r*22+i*2):0;disc(x+j,y,54,['#2f6fd0','#d9503f','#eeb02a','#5aa469'][i%4],INK,11);disc(x+j+16,y-14,7,INK);disc(x+j+16,y+14,7,INK)}arrow(760,880,900,880,'#a9b0b6',20)}
+])}
+</script>
