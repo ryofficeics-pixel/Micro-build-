@@ -1,0 +1,14 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const BL='#2f6fd0',CR='#d9503f',GY=1200;
+const road=()=>line([[90,GY],[990,GY]],INK,16), wall=x=>rect(x,GY-260,60,252,'#8b9197',6,INK,12);
+const car=(x,q)=>{rect(x-190,GY-150,380,84,CR,24,INK,13);for(const s of[-110,110]){disc(x+s,GY-54,46,'#3a424b',INK,10);const a=q||0;line([[x+s,GY-54],[x+s+28*Math.cos(a+s),GY-54+28*Math.sin(a+s)]],'#fff',8)}line([[x-120,GY-150],[x-140,GY-330]],INK,22)};
+const man=(x,y,a,belt)=>{X.save();X.translate(x,y);X.rotate(a||0);rect(-46,-150,92,150,BL,26,INK,12);disc(0,-205,54,'#f1c8a0',INK,12);if(belt)line([[-40,-118],[42,-40]],'#eeb02a',20);X.restore()};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('KEEP MOVING',S(0,.3,R));road();const x=250+410*k(.02,.98);car(x,r*4);man(x,GY-156);arrow(x+210,GY-240,x+330,GY-240,BL,24)},
+ (r,d,k)=>{head('CAR STOPPED',S(0,.4,r));road();wall(760);const u=k(.05,.35),x=330+235*u;car(x,u*5);man(x,GY-156);if(u>=1)arrow(750,GY-215,640,GY-215,RED,30,k(.36,.45))},
+ (r,d,k)=>{head('RIDER GOES ON',S(0,.4,r));road();wall(700);car(505,1);const u=k(.1,.8);man(505+310*u,GY-156-60*Math.sin(u*2.4),1.1*u);if(u<.7)arrow(505+310*u+90,GY-330,505+310*u+230,GY-330,BL,24)},
+ (r,d,k)=>{head('STOP TOGETHER',S(0,.4,r));road();wall(760);const u=k(.05,.4),x=330+235*u;car(x,u*5);man(x,GY-156,.16*Math.sin(Math.min(1,k(.4,.7))*Math.PI),1);arrow(x-20,GY-480,x-20-150,GY-480,RED,26,k(.42,.52))},
+ (r,d,k)=>{head('A SOFTER STOP',S(0,.4,r));const f_=(y,l,n,c)=>{line([[250,y-120],[250,y+120]],INK,20);let P=[];for(let i=0;i<=40;i++)P.push([250+l*i/40,y+(n?26*Math.sin(i*1.25):0)]);line(P,c,20);disc(250+l+52,y,52,'#f1c8a0',INK,12)};const u=k(.1,.6);f_(700,300,0,'#8b9197');f_(1050,300+200*u*(1-.15*u),1,'#eeb02a');txt('stiff',860,720,58,INK);txt('gives',900,1240,58,INK)},
+ (r,d,k)=>{head('CLICK IT!',S(0,.4,r));const u=k(.35,.6);rect(250,820,250,90,'#eeb02a',10,INK,12);const x=470+90*(1-u)*1;rect(630-0,790,220,150,CR,22,INK,13);txt('PUSH',740,882,46,'#fff');X.save();rect(500+(u<1?-60*(1-u):0),835,130*Math.max(.35,1),60,'#c3cad0',8,INK,10);X.restore();if(u>=1)for(let i=0;i<6;i++){const a=-2.6+i*.42;line([[740+150*Math.cos(a),800+80*Math.sin(a)],[740+210*Math.cos(a),800+140*Math.sin(a)]],RED,12)}}
+])}
+</script>

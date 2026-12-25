@@ -110,7 +110,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 102 | Egg and sheet | Same fall. Why does only one egg break? | Longer stopping time, smaller force | scripted; scenes not tested |
 | 103 | Hammer and feather | Do heavy things fall faster? | Same fall without air | scripted; scenes not tested |
 | 104 | Dropped and thrown | One dropped, one shot sideways. Which lands first? | Sideways motion does not change the fall | scripted; scenes not tested |
-| 105 | Seat belt block | What happens when the car stops and you don't? | Inertia | planned |
+| 105 | Seat belt block | The car stops. Why doesn't the rider? | Inertia | scripted; scenes not tested |
 | 106 | Coin in a cup | Can you drop a coin without touching it? | Inertia and quick pulls | planned |
 | 107 | Nail bed balloon | Can a balloon sit on a hundred nails? | Pressure spreads over many points | planned |
 | 108 | Snowshoe | Why don't snowshoes sink? | Area lowers pressure | planned |
