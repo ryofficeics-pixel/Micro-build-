@@ -34,7 +34,7 @@ def set_(G):
     for i in range(3):
         fr=[]
         for f in TT: h=f if f in pp else f-1 if f-1 in pp else None; fr.append(pp[h][i] if h is not None and (i==0 or f==h) else pp[FR[0]][i]-[0,0,9.])
-        o=K.tube(f'spark{i}',np.array(fr),.011 if i==0 else .005,m,6); o.visible_shadow=False
+        o=K.tube(f'spark{i}',np.array(fr),.011 if i==0 else .005,m,6); o.visible_shadow=False; o.cycles.use_motion_blur=False
     for f in TT: q=1. if f in pp else .28 if f-1 in pp else 0.; g=gap(f); e.inputs[1].default_value=170.*max(q,.01); e.inputs[1].keyframe_insert('default_value',frame=f); l.energy=230.*q*min(1,g/.3); l.keyframe_insert('energy',frame=f); lo.location=(xf+g/2,-.12,ZK+.05); lo.keyframe_insert('location',frame=f)
 def faces(G,shot): watch(G,FR[0]+2,True)
 if __name__=='__main__':

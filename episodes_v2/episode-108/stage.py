@@ -36,6 +36,7 @@ def set_(G_):
         T_=np.stack([X,Y,np.maximum(H,.13)],-1).reshape(-1,3); fr.append(T_)
     ed=[(i,0) for i in range(nx)]+[(nx-1,j) for j in range(1,ny)]+[(i,ny-1) for i in range(nx-2,-1,-1)]+[(0,j) for j in range(ny-2,0,-1)]; ei=[i*ny+j for i,j in ed]; e0=len(fr[0]); m_=len(ei); fr=[np.concatenate([v,np.c_[v[ei][:,:2],np.full(m_,.108)]]) for v in fr]
     F_=[(i*ny+j,(i+1)*ny+j,(i+1)*ny+j+1,i*ny+j+1) for i in range(nx-1) for j in range(ny-1)]+[(ei[(i+1)%m_],ei[i],e0+i,e0+(i+1)%m_) for i in range(m_)]+[tuple(e0+i for i in range(m_))[::-1]]; o=K.mesh('snow',fr[0],F_,m); K.anim(o,fr)
+    for p_ in list(o.data.polygons)[(nx-1)*(ny-1):]: p_.use_smooth=False
     def hiker(nm,x,D,shoe):      # built standing on z = 0 at x = 0, face to the front
         P=[]; add=lambda o,d:([setattr(v,'co',v.co+K.V(d)) for v in o.data.vertices],P.append(o))
         for s in(-1,1): q=K.cyl(f'leg{nm}{s}',LR,LL+.05,(0,0,0),wl,bev=.012); add(q,(s*(.17 if shoe else LY)*(1 if not shoe else .75),0,(LL+.05)/2))

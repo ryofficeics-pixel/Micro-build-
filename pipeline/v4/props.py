@@ -188,8 +188,8 @@ def loft(K,name,L,m,caps=(True,True)):
     return K.mesh(name,V,F,m)
 def lay(P,z): return np.c_[P,np.full(len(P),z)]
 def tank(K,name,hx,hy,H,at=(0,0,0),wall=.06,floor=.10,m=None):
-    """open glass box; hx, hy = inside half sizes"""
-    m=m or K.mat('glass',(.97,.99,.985),rough=0,trans=1,ior=1.47); w=wall; o=loft(K,name,[lay(rrect(hx+w-.03,hy+w-.03,.10),0),lay(rrect(hx+w,hy+w,.12),.03),lay(rrect(hx+w,hy+w,.12),H-.015),lay(rrect(hx+w-.015,hy+w-.015,.11),H),lay(rrect(hx+.015,hy+.015,.08),H),lay(rrect(hx,hy,.07),H-.015),lay(rrect(hx,hy,.07),floor+.03),lay(rrect(hx-.03,hy-.03,.05),floor)],m); o.visible_shadow=False; o.location=at; return o
+    """open glass box; hx, hy = inside half sizes. The extra rings near the rims keep the walls optically flat (smoothed normals)"""
+    m=m or K.mat('glass',(.97,.99,.985),rough=0,trans=1,ior=1.47); w=wall; o=loft(K,name,[lay(rrect(hx+w-.03,hy+w-.03,.10),0),lay(rrect(hx+w,hy+w,.12),.03),lay(rrect(hx+w,hy+w,.12),.04),lay(rrect(hx+w,hy+w,.12),H-.025),lay(rrect(hx+w,hy+w,.12),H-.015),lay(rrect(hx+w-.015,hy+w-.015,.11),H),lay(rrect(hx+.015,hy+.015,.08),H),lay(rrect(hx,hy,.07),H-.015),lay(rrect(hx,hy,.07),H-.025),lay(rrect(hx,hy,.07),floor+.04),lay(rrect(hx,hy,.07),floor+.03),lay(rrect(hx-.03,hy-.03,.05),floor)],m); o.visible_shadow=False; o.location=at; return o
 def pool(K,name,hx,hy,lv,m,at=(0,0,0),floor=.10,hole=None,wave=None,rings=16):
     """water in tank(hx,hy): lv(f) = surface height above the desk. hole(f) = (x,y,[(hx,hy,z)...]) dent of a floating hull, first = at the surface, last = its bottom. wave(f,x,y) = extra height"""
     fr=[]; e=.004; O_=rrect(hx+e,hy+e,.07)

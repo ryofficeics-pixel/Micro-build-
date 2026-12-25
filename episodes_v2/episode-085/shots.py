@@ -1,6 +1,6 @@
 import sys; sys.path.insert(0,'pipeline/v4')
 def eve(bpy):
-    from props import dusk; dusk(bpy,.42,.20,.60); o=bpy.data.objects['bounce']; o.visible_glossy=False; o.visible_transmission=False
+    from props import dusk; dusk(bpy,.58,.32,.80); o=bpy.data.objects['bounce']; o.visible_glossy=False; o.visible_transmission=False
 k=dict(tweak=eve,blend='v4/ep085/wT.blend',N=300,lock=(1,300),full=True,every=True)      # full: the sparks light the whole room
 SHOTS=dict(
  A=dict(k,cam=lambda f,u:((-0.30,-9.71,3.38),(0.05,0.00,2.25),30,(0,-.4,2.4),2.8)),

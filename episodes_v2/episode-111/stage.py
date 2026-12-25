@@ -13,7 +13,7 @@ def jet(i,f):      # speed and reach of spout i
 who=dict(Bob=('ep005:K',(-2.75,-1.5,0,-45),0),Luna=('ep009:U',(-.05,-2.1,0,-175),0)); bn=((-1.2,-6.4,4.2),(0,-.2,2.4),300)
 SHOTS=dict(T=dict(N=N,who=['Bob','Luna'],cast=who,bounce=bn))
 def set_(G_):
-    K=Kit(G_); K.park(); from mathutils import Matrix as M; TT=range(K.F0,K.F0+K.T); wz=K.wood('postz',(.18,.09,.04),(.38,.21,.10),axis=2,rough=.45); wx=K.wood('postw',(.18,.09,.04),(.38,.21,.10),axis=0,rough=.45); br=K.mat('brass',(.80,.56,.20),rough=.2,metal=1); wa=K.mat('water',(.80,.93,.98),rough=0,trans=1,ior=1.333); rd=K.mat('plug',(.75,.03,.02),rough=.45,coat=.2); fo=K.mat('foam',(.93,.97,1.),rough=.25,trans=.5,ior=1.333)
+    K=Kit(G_); K.park(); from mathutils import Matrix as M; TT=range(K.F0,K.F0+K.T); wz=K.wood('postz',(.18,.09,.04),(.38,.21,.10),axis=2,rough=.45); wx=K.wood('postw',(.18,.09,.04),(.38,.21,.10),axis=0,rough=.45); br=K.mat('brass',(.80,.56,.20),rough=.2,metal=1); wa=K.mat('water',(.40,.74,.96),rough=0,trans=1,ior=1.333); rd=K.mat('plug',(.75,.03,.02),rough=.45,coat=.2); fo=K.mat('foam',(.93,.97,1.),rough=.25,trans=.5,ior=1.333)
     for sx in(-1,1):
         for sy in(-1,1): K.box(f'leg{sx}{sy}',(.15,.15,Z0-.10),(XT+sx*.60,sy*.60,(Z0-.10)/2),wz,.02)
         K.box(f'rail{sx}',(.09,1.12,.12),(XT+sx*.60,0,1.45),wx,.015)

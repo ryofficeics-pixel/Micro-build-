@@ -16,7 +16,7 @@ def under():      # the way of the clinging tea, in the pot's own frame: from in
 UP=under(); _c=np.r_[0,np.cumsum(np.hypot(*np.diff(UP,axis=0).T))]; UL=_c[-1]; way=lambda s:np.stack([np.interp(s,_c,UP[:,0]),np.interp(s,_c,UP[:,1])],-1)
 DRIP=(118,150)      # the front has reached the bottom; the pot is tipped back
 front=lambda f:UL*min(1,max(0,(f-S1[1]+6)/(DRIP[0]-S1[1]+6)))**.85
-who=dict(Bob=('ep005:K',(-2.25,-1.9,0,-40),0),Luna=('ep009:U',(.70,-2.0,0,-175),0)); bn=((-1.2,-6.4,4.2),(0,-.2,2.2),300)
+who=dict(Bob=('ep005:K',(-2.25,-1.9,0,-40),0),Luna=('ep009:U',(2.95,-1.7,0,-150),0)); bn=((-1.2,-6.4,4.2),(0,-.2,2.2),300)
 SHOTS=dict(T=dict(N=N,who=['Bob','Luna'],cast=who,bounce=bn))
 def set_(G_):
     K=Kit(G_); K.park(); from mathutils import Matrix as M; TT=range(K.F0,K.F0+K.T); ch=K.mat('china',(.90,.90,.88),rough=.10,coat=.7,sss=.15,sssr=(.08,.08,.08)); bl=K.mat('blueg',(.03,.10,.42),rough=.12,coat=.7); te=K.mat('tea',(.84,.40,.09),rough=0,trans=.95,ior=1.333); br=K.mat('brass',(.80,.56,.20),rough=.2,metal=1); wz=K.wood('postz',(.18,.09,.04),(.38,.21,.10),axis=2,rough=.45); wx=K.wood('postw',(.18,.09,.04),(.38,.21,.10),axis=0,rough=.45)

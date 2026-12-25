@@ -24,7 +24,7 @@ def state(nm,f):
         k=max(0,f-REL); q=HANG if k==0 else HANG+(1-HANG)*(1-math.exp(-k/1.3)*math.cos(k*.9)); z=FA[f+39]; d=max(0,k-16); lean=1.42*sm(0,26,d) if d>0 else .06*math.sin(k*.5)*(k>0)
         return q,-z,-z,lean
     a,b,c,d=PR; up=1.75*(1-sm(a-60,a+2,f)); q=1-sm(a,b,f)*1. if f<b+4 else HANG*(1-math.exp(-(f-b-4)/3.)*math.cos((f-b-4)*.8)); return q,up,up,0.
-who=dict(Bob=('ep005:K',(-1.95,-2.3,0,-30),0),Luna=('ep009:U',(2.00,-2.4,0,-155),0)); bn=((-1.2,-6.4,4.2),(0,-.2,2.2),300)
+who=dict(Bob=('ep005:K',(-2.95,-1.5,0,-40),0),Luna=('ep009:U',(2.95,-1.5,0,-150),0)); bn=((-1.2,-6.4,4.2),(0,-.2,2.2),300)
 SHOTS=dict(T=dict(N=N,who=['Bob','Luna'],cast=who,bounce=bn))
 def set_(G_):
     K=Kit(G_); K.park(); from mathutils import Matrix as M; TT=range(K.F0,K.F0+K.T); wd=K.wood('postw',(.18,.09,.04),(.38,.21,.10),axis=2,rough=.45); wx=K.wood('dstand',(.18,.09,.04),(.38,.21,.10),axis=0,rough=.45); st=K.mat('steel',(.75,.75,.77),rough=.14,metal=1); br=K.mat('brass',(.80,.56,.20),rough=.2,metal=1); gl=K.mat('sheet',(.97,.99,.985),rough=0,trans=1,ior=1.47); ru=K.mat('cuprub',(.86,.22,.06),rough=.22,trans=.45,ior=1.2,sss=.3,sssr=(.3,.1,.05),coat=.3); fe=K.mat('felt',(.045,.10,.075),rough=.95); co=K.mat('cord',(.80,.76,.66),rough=.9)
