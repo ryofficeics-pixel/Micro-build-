@@ -1,0 +1,15 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const BE='#e8cf9c',NU='#a5612c',BL='#2f6fd0';
+const jar_=(dy)=>line([[190,520+dy],[190,1260+dy],[890,1260+dy],[890,520+dy]],INK,14);
+const nut_=(x,y,s)=>{disc(x,y,118*(s||1),NU,INK,12);X.save();X.beginPath();X.arc(x,y,112*(s||1),0,7);X.clip();rect(x-130,y+62*(s||1),260,90,'#d9b27c',0);X.restore();disc(x-34*(s||1),y-10,9,INK);disc(x+34*(s||1),y-10,9,INK);X.beginPath();X.arc(x,y+4,26*(s||1),.35,Math.PI-.35);X.strokeStyle=INK;X.lineWidth=7;X.stroke()};
+// beans packed on rows, leaving room for the nut at (540,ny)
+const beans_=(ny,top,h,hole)=>{for(let r_=0;r_<11;r_++)for(let i=0;i<10;i++){const x=228+i*70+(r_%2)*35,y=1224-r_*61;if(x>860||y<top)continue;const d=Math.hypot(x-540,y-ny);if(d<148)continue;if(hole&&Math.abs(x-540)<100&&y>ny)continue;disc(x,y-(h?h(x,y):0),32,BE,INK,7)}};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('EVERY SHAKE',S(0,.3,R));const h=Math.abs(Math.sin(r*4))*70,j=Math.max(0,Math.sin(r*4-.5))*26;jar_(-j);beans_(1134,800,()=>h);nut_(540,1134-h);arrow(985,1150,985,960,RED,24);arrow(985,960,985,1150,RED,24)},
+ (r,d,k)=>{head('BEANS ROLL IN',S(0,.4,r));jar_(0);const ny=1010,q=k(.25,.8);beans_(ny,700,null,true);nut_(540,ny);for(const s of[-1,1])for(let i=0;i<2;i++){const u=Math.min(1,Math.max(0,q*1.6-.5*i));disc(540+s*(158-(i?70:122)*u*1.),1165+(i?-8:59)*u,32,BE,INK,7)}arrow(330,1330,470,1330,BL,18,k(.1,.25));arrow(750,1330,610,1330,BL,18,k(.1,.25))},
+ (r,d,k)=>{head('ONE STEP UP',S(0,.4,r));jar_(0);const ny=1134-61*k(.1,.4);beans_(ny,740);nut_(540,ny);dash([[200,1252],[880,1252]],RED,6);arrow(985,1240,985,1160,RED,26,k(.4,.55));txt('+1',985,1130,60,RED,'center',k(.4,.55))},
+ (r,d,k)=>{head('A GAP THIS BIG?',S(0,.4,r));jar_(0);beans_(890,700);nut_(540,890);const x=540;X.save();X.globalAlpha=k(.15,.3);disc(x,1130,118,'#fff',RED,10);txt('?',x,1165,120,RED);X.restore();if(k(.5,.6)>0){X.save();X.globalAlpha=k(.5,.6);line([[430,1020],[650,1240]],RED,22);line([[650,1020],[430,1240]],RED,22);X.restore()}},
+ (r,d,k)=>{head('STEP BY STEP',S(0,.4,r));jar_(0);const n=Math.floor(k(.05,.85)*8.99),ny=1134-61*n;beans_(ny,700+0*n);nut_(540,ny);for(let i=0;i<=n;i++)line([[925,1134-61*i],[985,1134-61*i]],RED,12)},
+ (r,d,k)=>{head('YOUR CEREAL BOX',S(0,.4,r));rect(250,500,580,790,'#f5cf45',14,INK,14);rect(310,560,460,120,'#fff',12,INK,8);txt('CRUNCH',540,642,72,RED);rect(320,720,440,520,'#fff8e6',10,INK,10);X.save();X.beginPath();X.rect(326,726,428,508);X.clip();for(let j=0;j<4;j++)for(let i=0;i<5;i++){const x=360+i*96+(j%2)*44,y=800+j*78;disc(x,y,40,'#d99a45',INK,8);disc(x,y,14,'#fff8e6',INK,6)}for(let j=0;j<6;j++)for(let i=0;i<20;i++)disc(334+i*23+(j%2)*11+4*Math.sin(i*9+j*5),1090+j*26,9+4*Math.sin(i*3+j*7),'#b9742c');X.restore()}
+])}
+</script>
