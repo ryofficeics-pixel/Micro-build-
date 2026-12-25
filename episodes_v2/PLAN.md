@@ -96,7 +96,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 88 | Gears | Which of these gears spins faster? | Gear ratio | scripted; scenes not tested |
 | 89 | Belt and wheel | Can one wheel turn another without touching it? | Same rim speed, different turns | scripted; scenes not tested |
 | 90 | Hydraulic syringes | Can this little weight lift that big one? | Pressure is shared, area multiplies | scripted; scenes not tested |
-| 91 | Crane counterweight | Why doesn't a crane tip over? | Balanced turning effects | planned |
+| 91 | Crane counterweight | Why doesn't a crane just fall over? | Balanced turning effects | scripted; scenes not tested |
 | 92 | Leaning tower | How far can books overhang? | Centre of mass over the edge | planned |
 | 93 | Tightrope pole | Why carry a long pole? | Moment of inertia slows the tip | planned |
 | 94 | Falling cat ruler | Which falls first, tall or short? | Taller things tip more slowly | planned |

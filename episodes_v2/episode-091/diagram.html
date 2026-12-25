@@ -1,0 +1,14 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const YE='#f2b52c',BR='#d9a033',IR='#4a535c',BL='#2f6fd0';
+// arm on a pivot at (px,py), tilt a, list of [distance, width, height, color, label]
+const beam=(px,py,a,L)=>{poly([[px,py+10],[px+80,py+250],[px-80,py+250]],'#aab3bb',INK,11);X.save();X.translate(px,py);X.rotate(a);rect(-400,-18,800,36,YE,8,INK,11);for(const[x,w,h,c,t]of L){rect(x-w/2,-18-h,w,h,c,8,INK,10);if(t)txt(t,x,-18-h/2+16,44,'#fff')}X.restore();disc(px,py,16,'#f6f1e6',INK,8)};
+const turn=(x,y,r,a0,a1,c,lw,o)=>{al(o===undefined?1:o,()=>{X.beginPath();X.arc(x,y,r,a0,a1,a1<a0);X.strokeStyle=c;X.lineWidth=lw;X.stroke();const s=a1>a0?1:-1,px=x+r*Math.cos(a1),py=y+r*Math.sin(a1),t=a1+s*Math.PI/2,q=lw*1.5;poly([[px+q*1.4*Math.cos(t),py+q*1.4*Math.sin(t)],[px+q*Math.cos(a1),py+q*Math.sin(a1)],[px-q*Math.cos(a1),py-q*Math.sin(a1)]],c)})};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('WEIGHT x DISTANCE',S(0,.3,R));let u=k(.3,.75),x=120+240*u;beam(540,880,0,[[x,110,110,BR,'']]);line([[540,980],[540+x,980]],RED,0.01);arrow(560,1190,540+x,1190,RED,18);arrow(540+x,560,540+x,730,RED,30);txt('distance',560+x/2,1280,56,RED);txt('weight',540+Math.min(x,300),520,56,RED)},
+ (r,d,k)=>{head('TORQUE',S(0,.4,r));beam(540,880,.16*k(.35,.8)**2,[[330,110,110,BR,'']]);turn(540,880,300,-2.2,-.75,RED,30,k(.1,.3))},
+ (r,d,k)=>{head('3 x 1 = 1 x 3',S(0,.4,r));beam(540,880,0,[[-120,150,180,IR,'3 kg'],[360,110,90,BR,'1 kg']]);al(k(.4,.5),()=>{line([[420,1180],[540,1180]],INK,14);line([[540,1180],[900,1180]],RED,14);for(const x of[420,540,660,780,900])line([[x,1155],[x,1205]],INK,9);txt('1',480,1270,62,INK);txt('3',720,1270,62,RED)})},
+ (r,d,k)=>{head('THE IRON FOLLOWS',S(0,.4,r));let u=k(.15,.8),x=180+180*u;beam(540,880,0,[[-x/3-0,0.1+100,180,IR,''],[x,110,90,BR,'']]);arrow(540+x-90,690,540+x+70,690,RED,18);arrow(540-x/3+10,620,540-x/3-90,620,BL,18)},
+ (r,d,k)=>{head('A STRONG BASE',S(0,.4,r));rect(500,640,60,560,YE,0,INK,10);for(let i=0;i<7;i++)line([[504,1190-i*78],[556,1112-i*78]],INK,6);rect(250,590,720,46,YE,4,INK,10);line([[530,500],[290,590]],INK,7);line([[530,500],[900,590]],INK,7);line([[530,590],[530,495]],INK,16);rect(262,636,110,130,IR,6,INK,10);line([[850,636],[850,820]],INK,7);rect(800,820,100,80,BR,6,INK,9);al(.4+.6*k(.45,.6),()=>rect(370,1200,320,90,'#9aa3ab',8,INK,11));txt('fixed',180,840,52,INK,'center',k(.15,.25));txt('base',800,1265,56,INK,'center',k(.45,.6))},
+ (r,d,k)=>{head('FARTHER = LESS',S(0,.4,r));rect(170,600,60,600,YE,0,INK,10);rect(110,560,890,44,YE,4,INK,10);const L=[[400,170,'6 t'],[600,110,'3 t'],[800,78,'2 t']];L.forEach(([x,s,t],i)=>al(k(.1+.25*i,.2+.25*i),()=>{line([[x,604],[x,800]],INK,7);rect(x-s/2,800,s,s,IR,8,INK,10);txt(t,x,800+s+70,62,INK)}));line([[90,1200],[990,1200]],INK,12)}
+])}
+</script>
