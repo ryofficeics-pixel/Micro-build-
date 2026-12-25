@@ -1,7 +1,7 @@
 STORY=[('A',1,110,[("How can Bob be a giant?",["HOW CAN BOB","*BE A GIANT?"])],None),
  ('W',1,125,[("Lamp far away. His shadow is just a little bigger than him.",["LAMP FAR AWAY.","A SMALL SHADOW."])],None),
  ('X',1,136,[("Now bring the lamp closer. Watch the wall.",["BRING THE LAMP CLOSER.","*WATCH THE WALL."])],None),
- ('C',1,110,[("Luna stands near the wall. Hers hardly grew.",["LUNA IS NEAR","THE WALL.","*HERS HARDLY GREW."])],None),
+ ('C',1,120,[("Luna stands near the wall. Hers hardly grew.",["LUNA IS NEAR","THE WALL.","*HERS HARDLY GREW."])],None),
  ('A',60,120,[("Bob likes this.",["*BOB LIKES THIS."])],None)]
 EXPL=[("Here's why. Light travels in straight lines. Bob blocks some of them.",["HERE'S WHY.","LIGHT GOES STRAIGHT.","*BOB BLOCKS SOME."]),
  ("His shadow is the place on the wall those lines can't reach.",["HIS SHADOW IS","THE PLACE","*LIGHT CAN'T REACH."]),

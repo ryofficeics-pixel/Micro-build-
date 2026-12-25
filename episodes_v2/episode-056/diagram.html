@@ -1,0 +1,16 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const BL='#2f6fd0',WA='#a9d3ee',ST='#aab2ba';
+const water=(y,b=1220,x0=110,x1=970)=>{poly([[x0,y],[x1,y],[x1,b],[x0,b]],WA);line([[x0,y-150],[x0,b],[x1,b],[x1,y-150]],INK,11);line([[x0,y],[x1,y]],BL,8)};
+const ball=(x,y,r=62)=>disc(x,y,r,ST,INK,10);
+const hull=(w,h)=>[[-w,-h],[w,-h],[w*.86,0],[-w*.86,0]];
+const boat=(x,y,w=230,h=190)=>{X.save();X.translate(x,y);poly([[-w*.85,-14],[w*.85,-14],[w*.985,-h],[-w*.985,-h]],'#f3ecdc');line([[-w-16,-h],[-w,-h],[-w*.86,0],[w*.86,0],[w,-h],[w+16,-h]],INK,24);line([[-w-16,-h],[-w,-h],[-w*.86,0],[w*.86,0],[w,-h],[w+16,-h]],ST,10);X.restore()};
+const drops=(x,y,n,col=BL)=>{for(let i=0;i<n;i++){let a=x+(i%7)*52,b=y+Math.floor(i/7)*58;X.beginPath();X.moveTo(a,b-24);X.quadraticCurveTo(a+22,b+6,a,b+16);X.quadraticCurveTo(a-22,b+6,a,b-24);X.fillStyle=col;X.fill();X.strokeStyle=INK;X.lineWidth=4;X.stroke()}};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('PUSHING WATER AWAY',S(0,.3,R));let u=k(.1,.5);water(820-34*u);disc(540,640+360*u,120,ST,INK,11);al(k(.4,.55),()=>[[-1,0],[1,0],[0,1]].forEach(([a,b])=>arrow(540+a*140,1000+b*135,540+a*270,1000+b*200,BL,22)))},
+ (r,d,k)=>{head('WATER PUSHES BACK',S(0,.4,r));water(780);disc(540,960,130,ST,INK,11);[-120,-40,40,120].forEach((x,i)=>arrow(540+x,1195,540+x,1195-Math.sqrt(Math.max(0,150*150-x*x))*.62+0,BL,20,k(.1+.05*i,.25+.05*i)));arrow(540,820,540,610,GRN,32,k(.4,.55));txt('push up',740,680,58,GRN,'center',k(.45,.55))},
+ (r,d,k)=>{head('LITTLE WATER, LITTLE PUSH',S(0,.4,r));water(760);let u=k(.25,.8);ball(540,850+300*u*u,62);arrow(660,940+240*u*u,660,890+240*u*u,GRN,22,k(.1,.2));arrow(420,790+300*u*u,420,960+240*u*u-0,RED,30,k(.15,.25));txt('push',760,930+240*u*u,48,GRN,'center',k(.1,.2));txt('weight',290,880+240*u*u,48,RED,'center',k(.15,.25))},
+ (r,d,k)=>{head('26 TIMES MORE WATER',S(0,.4,r));ball(230,700);boat(700,780,220,180);al(k(.15,.25),()=>drops(230,900,1));let n=Math.floor(26*k(.3,.75));drops(540,900,n);txt('ball',230,580,56,INK);txt('boat, full',700,560,56,INK)},
+ (r,d,k)=>{head('IT SINKS JUST ENOUGH',S(0,.4,r));let u=k(.05,.4),o=80*u+14*Math.exp(-Math.max(0,r-1.4)*2)*Math.sin(Math.max(0,r-1.4)*8);water(860);boat(540,860+o,240,200);al(k(.45,.6),()=>{arrow(420,1140,420,980,GRN,30);arrow(660,985,660,1145,RED,30);txt('push',290,1090,54,GRN);txt('weight',810,1090,54,RED)})},
+ (r,d,k)=>{head('TRY IT AT HOME',S(0,.4,r));water(860);let u=k(.05,.35);disc(290,700+445*u*u,70,'#e0733a',INK,10);al(k(.4,.55),()=>{X.save();X.translate(700,965+6*Math.sin(r*3));X.beginPath();X.moveTo(-170,-150);X.bezierCurveTo(-155,25,155,25,170,-150);X.closePath();X.fillStyle='#f3ecdc';X.fill();X.beginPath();X.moveTo(-190,-150);X.bezierCurveTo(-175,50,175,50,190,-150);X.lineTo(150,-150);X.bezierCurveTo(135,5,-135,5,-150,-150);X.closePath();X.fillStyle='#e0733a';X.fill();X.strokeStyle=INK;X.lineWidth=10;X.stroke();X.restore()});txt('ball',290,1010,54,INK,'center',k(.35,.45));txt('bowl',700,1070,54,INK,'center',k(.5,.6))}
+])}
+</script>

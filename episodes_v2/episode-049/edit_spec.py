@@ -1,5 +1,5 @@
 STORY=[('A',28,140,[("Can something float when you drop it?",["CAN SOMETHING FLOAT","*WHEN YOU DROP IT?"])],None),
- ('W',1,100,[("A spring, and a ball. Let go of both at once.",["A SPRING.","A BALL.","*LET GO OF BOTH."])],None),
+ ('W',1,126,[("A spring, and a ball. Let go of both at once.",["A SPRING.","A BALL.","*LET GO OF BOTH."])],None),
  ('X',36,150,[("The ball falls. The spring's bottom just waits.",["THE BALL FALLS.","THE SPRING'S BOTTOM","*JUST WAITS."])],None),
  ('C',40,128,[("Only the top is falling.",["*ONLY THE TOP","IS FALLING."])],None),
  ('A',60,155,[("Twenty times slower.",["*20 TIMES SLOWER."])],None)]

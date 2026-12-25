@@ -1,5 +1,5 @@
 STORY=[('A',86,197,[("Can sound draw a picture?",["CAN SOUND","*DRAW A PICTURE?"])],None),
- ('W',1,125,[("A steel plate, and some sand. Now play one note.",["A STEEL PLATE.","SOME SAND.","*NOW PLAY A NOTE."])],None),
+ ('W',1,136,[("A steel plate, and some sand. Now play one note.",["A STEEL PLATE.","SOME SAND.","*NOW PLAY A NOTE."])],None),
  ('C',36,122,[("Every grain jumps.",["*EVERY GRAIN JUMPS."])],None),
  ('X',126,240,[("A higher note, and a new picture.",["A HIGHER NOTE.","*A NEW PICTURE."])],None),
  ('A',158,238,[("Nobody drew this.",["*NOBODY DREW THIS."])],None)]

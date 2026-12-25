@@ -174,3 +174,29 @@ def clips(K,name,at,top,rel,grip=.03,ax=1):
         for v in g.data.vertices: v.co.z-=.15
         for f in range(K.F0,K.F0+K.T):
             o=smooth(rel-2,rel+1,f)*.5+.04; g.location=(x+(0 if ax else d*grip),y+(d*grip if ax else 0),h); g.rotation_euler=(d*o,0,0) if ax else (0,-d*o,0); g.keyframe_insert('rotation_euler',frame=f); g.keyframe_insert('location',frame=f)
+def rrect(hx,hy,r,n=96):
+    """n points round a rectangle with rounded corners, evenly matched between sizes"""
+    r=min(r,hx*.999,hy*.999); q=n//4; P=[]
+    for i,(sx,sy) in enumerate(((1,1),(-1,1),(-1,-1),(1,-1))):
+        for j in range(q): a=(i+j/(q-1))*math.pi/2; P.append((sx*(hx-r)+r*math.cos(a),sy*(hy-r)+r*math.sin(a)))
+    return np.array(P)
+def loft(K,name,L,m,caps=(True,True)):
+    """skin through closed loops (each n x 3)"""
+    n=len(L[0]); V=np.concatenate(L); F=[(i*n+j,i*n+(j+1)%n,(i+1)*n+(j+1)%n,(i+1)*n+j) for i in range(len(L)-1) for j in range(n)]
+    if caps[0]: F.append(tuple(range(n))[::-1])
+    if caps[1]: F.append(tuple((len(L)-1)*n+j for j in range(n)))
+    return K.mesh(name,V,F,m)
+def lay(P,z): return np.c_[P,np.full(len(P),z)]
+def tank(K,name,hx,hy,H,at=(0,0,0),wall=.06,floor=.10,m=None):
+    """open glass box; hx, hy = inside half sizes"""
+    m=m or K.mat('glass',(.97,.99,.985),rough=0,trans=1,ior=1.47); w=wall; o=loft(K,name,[lay(rrect(hx+w-.03,hy+w-.03,.10),0),lay(rrect(hx+w,hy+w,.12),.03),lay(rrect(hx+w,hy+w,.12),H-.015),lay(rrect(hx+w-.015,hy+w-.015,.11),H),lay(rrect(hx+.015,hy+.015,.08),H),lay(rrect(hx,hy,.07),H-.015),lay(rrect(hx,hy,.07),floor+.03),lay(rrect(hx-.03,hy-.03,.05),floor)],m); o.visible_shadow=False; o.location=at; return o
+def pool(K,name,hx,hy,lv,m,at=(0,0,0),floor=.10,hole=None,wave=None,rings=16):
+    """water in tank(hx,hy): lv(f) = surface height above the desk. hole(f) = (x,y,[(hx,hy,z)...]) dent of a floating hull, first = at the surface, last = its bottom. wave(f,x,y) = extra height"""
+    fr=[]; e=.004; O_=rrect(hx+e,hy+e,.07)
+    for f in range(K.F0,K.F0+K.T):
+        h=lv(f); L=[lay(rrect(hx-.03,hy-.03,.05),floor-e),lay(O_,floor+.03),lay(O_,h-.05),lay(O_,h+.022),lay(rrect(hx-.02,hy-.02,.06),h+.006)]
+        x,y,D=hole(f) if hole else (0,0,[(.02,.02,h)]); I=rrect(D[0][0],D[0][1],.18)+[x,y]; B=rrect(hx-.05,hy-.05,.06)
+        for u in np.linspace(0,1,rings): P=B*(1-u)+I*u; L.append(np.c_[P,h+(np.array([wave(f,a,b) for a,b in P])*min(1,u*6+.15) if wave else 0*P[:,0])])
+        for a,b,z in D[1:]: L.append(lay(rrect(a,b,.18)+[x,y],z))
+        fr.append(np.concatenate(L)+np.array(at))
+    n=96; k=len(fr[0])//n; o=K.mesh(name,fr[0],[(i*n+j,i*n+(j+1)%n,(i+1)*n+(j+1)%n,(i+1)*n+j) for i in range(k-1) for j in range(n)]+[tuple(range(n))[::-1],tuple((k-1)*n+j for j in range(n))],m); o.visible_shadow=False; K.anim(o,fr); return o
