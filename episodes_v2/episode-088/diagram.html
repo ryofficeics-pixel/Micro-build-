@@ -1,0 +1,14 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const BL='#2f6fd0',BR='#e0b04c',ST='#b9c2ca',TA=Math.PI*2;
+const gear=(x,y,n,m,a,c,mark)=>{let R=m*n/2,P=[];for(let i=0;i<n;i++){let b=a+TA*i/n,w=TA/n;for(const[r,q]of[[R-1.15*m,-.32],[R-.2*m,-.25],[R+.9*m,-.12],[R+.9*m,.12],[R-.2*m,.25],[R-1.15*m,.32]])P.push([x+r*Math.cos(b+q*w),y+r*Math.sin(b+q*w)])}poly(P,c,INK,8);disc(x,y,R*.16,'#f6f1e6',INK,8);if(mark)for(let i=0;i<mark;i++){let b=a+TA*i/n;disc(x+(R-.2*m)*Math.cos(b),y+(R-.2*m)*Math.sin(b),m*.42,RED)}disc(x+R*.62*Math.cos(a),y+R*.62*Math.sin(a),Math.max(12,R*.09),RED,INK,6)};
+const pair=(x,y,m,a,bigc)=>{gear(x,y,40,m,a,BR);gear(x+25*m,y,10,m,Math.PI/10-4*a,ST)};
+const spin=(x,y,r,s,c)=>{X.beginPath();X.arc(x,y,r,s>0?-2.4:-.7,s>0?-.8:-2.3,s<0);X.strokeStyle=c;X.lineWidth=14;X.stroke();let e=s>0?-.8:-2.3,px=x+r*Math.cos(e),py=y+r*Math.sin(e),t=e+s*Math.PI/2;poly([[px+34*Math.cos(t),py+34*Math.sin(t)],[px+24*Math.cos(t+2.1),py+24*Math.sin(t+2.1)],[px+24*Math.cos(t-2.1),py+24*Math.sin(t-2.1)]],c)};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('ONE PUSHES ONE',S(0,.3,R));X.save();X.beginPath();X.rect(60,520,960,740);X.clip();let a=r*.055;gear(-480,890,40,50,a,BR);gear(770,890,10,50,Math.PI/10-4*a,ST);X.restore();rect(60,520,960,740,'rgba(0,0,0,0)',10,INK,11)},
+ (r,d,k)=>{head('10 TEETH = 1 TURN',S(0,.4,r));let u=k(.08,.88),a=TA/4*u;pair(410,860,17,a);let n=Math.min(10,Math.floor(u*10+.001));txt(n+(n==1?' tooth':' teeth'),540,1330,76,INK)},
+ (r,d,k)=>{head('40 / 10 = 4',S(0,.4,r));let u=k(.05,.8),a=TA*u;pair(410,860,17,a);txt('big: '+u.toFixed(2).replace(/0$/,''),330,1330,60,'#a8761a');txt('small: '+(4*u).toFixed(1),760,1330,60,'#5b6872')},
+ (r,d,k)=>{head('FAST BUT WEAK',S(0,.4,r));pair(410,800,15,r*.5);al(k(.15,.25),()=>{txt('speed',250,1190,54,INK);rect(430,1150,110,54,BR,6,INK,7);rect(430,1212,440,54,ST,6,INK,7)});al(k(.5,.6),()=>{txt('force',250,1330,54,INK);rect(430,1290,440,54,BR,6,INK,7);rect(430,1352,110,54,ST,6,INK,7)})},
+ (r,d,k)=>{head('SLOW BUT STRONG',S(0,.4,r));let a=r*.45;gear(640,860,40,17,-a,BR);gear(640-25*17,860,10,17,4*a,ST);spin(215,860,140,1,BL);spin(640,860,195,-1,RED);txt('x 4',640,1330,90,RED,'center',k(.45,.55))},
+ (r,d,k)=>{head('BIKE GEARS',S(0,.4,r));for(const[y,n,l,q,v]of[[690,30,'hills',0,.9],[1130,12,'speed',.45,2.2]])al(k(q,q+.1),()=>{let m=10,Rb=n*m/2,Rf=125,x1=300,x2=760;line([[x1,y-Rb],[x2,y-Rf]],INK,9);line([[x1,y+Rb],[x2,y+Rf]],INK,9);gear(x1,y,n,m,r*250/Rb*.45,ST);gear(x2,y,25,m,r*.9,BR);txt(l,500,y+20,54,INK)});al(k(0,.1),()=>txt('back',300,480,50,INK))}
+])}
+</script>

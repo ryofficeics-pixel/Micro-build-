@@ -93,7 +93,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 85 | Lightning spark | Why does a doorknob bite you? | Air breaks down at high voltage | scripted; scenes not tested |
 | 86 | Screw | What is a screw, really? | A ramp wrapped round a rod | scripted; scenes not tested |
 | 87 | Wedge | How can thin steel split thick wood? | Force turned sideways and multiplied | scripted; scenes not tested |
-| 88 | Gears | Why does the small gear spin faster? | Gear ratio | planned |
+| 88 | Gears | Which of these gears spins faster? | Gear ratio | scripted; scenes not tested |
 | 89 | Belt and wheel | How can one wheel turn another far away? | Same rim speed, different turns | planned |
 | 90 | Hydraulic syringes | Can a tiny push lift a huge weight? | Pressure is shared, area multiplies | planned |
 | 91 | Crane counterweight | Why doesn't a crane tip over? | Balanced turning effects | planned |
