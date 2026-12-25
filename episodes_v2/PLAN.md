@@ -125,4 +125,4 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 117 | Sand pile | Why do all sand piles have the same shape? | Angle of repose | scripted; scenes not tested |
 | 118 | Honey rope | Why does honey coil up like a rope? | Viscous buckling | scripted; scenes not tested |
 | 119 | Polariser pair | How can two clear sheets make darkness? | Polarised light | scripted; scenes not tested |
-| 120 | Everything together | Can one marble set off every law? | Energy changes form, it is never lost | planned |
+| 120 | Everything together | Can one marble light up a lamp? | Energy changes form, it is never lost | scripted; scenes not tested |
