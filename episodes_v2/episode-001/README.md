@@ -1,4 +1,6 @@
-# Ep 1 (v2) "The Paper Bridge": 16 s (8 s story + 8 s explainer), 1080x1920, 30 fps
+# Ep 1 (v2) "The Paper Bridge": 38.7 s (17.0 s animation + 21.7 s explainer), 1080x1920, 30 fps
+
+Current edit: `v4/ep.json` (shots, narration times), cameras `shots.py`, explainer `v4/diagram.html`. The table below is the first 16 s cut.
 
 | Time | Shot | Narration |
 |---|---|---|
