@@ -117,7 +117,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 109 | Suction cup | What really holds a suction cup on? | Outside air pushes | scripted; scenes not tested |
 | 110 | Vacuum marshmallow | What's making this marshmallow man grow? | Lower pressure lets gas expand | scripted; scenes not tested |
 | 111 | Water tower bottle | Three holes. Which one squirts the farthest? | Pressure grows with depth | scripted; scenes not tested |
-| 112 | Whirlpool bottle | Which bottle empties first? | A vortex lets air in | planned |
+| 112 | Whirlpool bottle | Which bottle is empty first? | A vortex lets air in | scripted; scenes not tested |
 | 113 | Teapot effect | Why does tea run down the spout? | Slow flow clings to a surface | planned |
 | 114 | Oobleck | Can you walk on this, but not stand still? | Shear thickening | planned |
 | 115 | Quicksand | How do you get out of quicksand? | Shaking loosens packed grains | planned |
