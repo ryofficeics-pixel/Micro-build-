@@ -1,0 +1,16 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const BL='#2f6fd0',CR='#d9503f',GO='#d9a033',ST='#9aa3ab';
+const nail=(x,y,h,w)=>{w=w||22;poly([[x,y],[x+w/2,y+48],[x+w/2,y+h],[x-w/2,y+h],[x-w/2,y+48]],ST,INK,8)};
+const ell=(x,y,a,b,c)=>{X.beginPath();X.ellipse(x,y,a,b,0,0,7);X.fillStyle=c;X.fill();X.strokeStyle=INK;X.lineWidth=13;X.stroke()};
+const flat=(x,y,a,h,c)=>{X.beginPath();X.moveTo(x-a,y);X.lineTo(x+a,y);X.arc(x+a,y-h/2,h/2,Math.PI/2,-Math.PI/2,true);X.lineTo(x-a,y-h);X.arc(x-a,y-h/2,h/2,-Math.PI/2,Math.PI/2,true);X.closePath();X.fillStyle=c;X.fill();X.strokeStyle=INK;X.lineWidth=13;X.stroke()};
+const wt=(x,y)=>{rect(x-120,y-150,240,150,GO,14,INK,13);rect(x-28,y-186,56,36,GO,6,INK,11)};
+const plank=(y)=>rect(200,y,680,70,'#a9743f',8,INK,13);
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('ONE TINY POINT',S(0,.3,R));nail(540,1030,190);plank(1220);ell(540,860,190,176,CR);wt(540,684);arrow(800,560,800,760,RED,34,k(.2,.35))},
+ (r,d,k)=>{head('TOO MUCH',S(0,.4,r));nail(540,1030,190);plank(1220);const u=k(.3,.42);if(u<=0){X.save();X.beginPath();X.ellipse(540,860,200,186,0,0,7);X.clip();ell(540,860,194,176,CR);X.restore();ell(540,860,194,176,CR);nail(540,1016,40,20)}else{for(let i=0;i<9;i++){const a=i*.698+.2,s=90+150*u;X.save();X.translate(540+s*Math.cos(a),860+s*Math.sin(a)*.9);X.rotate(a+u);poly([[-34,-18],[30,-26],[40,14],[-10,30]],CR,INK,9);X.restore()}txt('BANG!',540,890,120,INK,'center',k(.38,.45))}},
+ (r,d,k)=>{head('SHARING',S(0,.4,r));for(let i=0;i<9;i++)nail(260+i*70,1030,190);plank(1220);flat(540,1034,120,270,BL);wt(540,764);for(let i=2;i<7;i++)arrow(260+i*70,1190,260+i*70,1100,RED,14,k(.25,.4))},
+ (r,d,k)=>{head('ONLY A LITTLE',S(0,.4,r));X.save();X.beginPath();X.rect(120,520,840,760);X.clip();for(let i=0;i<4;i++)nail(210+i*220,900,420,70);let P=[[100,400]];for(let x=100;x<=980;x+=10){let q=930;for(let i=0;i<4;i++)q-=34*Math.exp(-(((x-210-i*220)/36)**2));P.push([x,q])}P.push([980,400]);poly(P,BL,INK,14);X.restore();for(let i=0;i<4;i++)arrow(210+i*220,850,210+i*220,760,'#fff',18,k(.2,.35))},
+ (r,d,k)=>{head('PRESSURE',S(0,.4,r));const q=(x,w,l,c)=>{arrow(x,620,x,840,RED,40);rect(x-w/2,850,w,40,c,4,INK,10);rect(x-170,890,340,90,'#e9e2d2',6,INK,10);const h=w<60?170:26;poly([[x-w/2,896],[x+w/2,896],[x+w/2*.9,896+h*.45],[x-w/2*.9,896+h*.45]],c);txt(l,x,1070,54,INK)};q(310,40,'small area',CR);q(770,290,'big area',BL);txt('high pressure',310,1150,54,CR,'center',k(.4,.5));txt('low pressure',770,1150,54,BL,'center',k(.5,.6))},
+ (r,d,k)=>{head('STRAP OR STRING?',S(0,.4,r));for(const[x,w,c]of[[310,110,BL],[770,16,CR]]){X.beginPath();X.moveTo(x-190,960);X.quadraticCurveTo(x-170,800,x-20,790);X.lineTo(x+20,790);X.quadraticCurveTo(x+170,800,x+190,960);X.lineTo(x+190,1180);X.lineTo(x-190,1180);X.closePath();X.fillStyle='#f1c8a0';X.fill();X.strokeStyle=INK;X.lineWidth=13;X.stroke();const e=w<30?26:0;rect(x-w/2,784+e,w,300,c,5,INK,9);txt(w>30?'strap':'string',x,1270,60,INK)}al(k(.6,.7),()=>{for(const s of[-1,1])line([[770+s*30,770],[770+s*66,730]],RED,13);line([[770,756],[770,706]],RED,13)})}
+])}
+</script>

@@ -112,7 +112,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 104 | Dropped and thrown | One dropped, one shot sideways. Which lands first? | Sideways motion does not change the fall | scripted; scenes not tested |
 | 105 | Seat belt block | The car stops. Why doesn't the rider? | Inertia | scripted; scenes not tested |
 | 106 | Coin in a cup | Can you drop a coin without touching it? | Inertia and quick pulls | scripted; scenes not tested |
-| 107 | Nail bed balloon | Can a balloon sit on a hundred nails? | Pressure spreads over many points | planned |
+| 107 | Nail bed balloon | One nail pops a balloon. What do a hundred do? | Pressure spreads over many points | scripted; scenes not tested |
 | 108 | Snowshoe | Why don't snowshoes sink? | Area lowers pressure | planned |
 | 109 | Suction cup | What holds a suction cup on? | Outside air pushes | planned |
 | 110 | Vacuum marshmallow | What makes a marshmallow grow? | Lower pressure lets gas expand | planned |
