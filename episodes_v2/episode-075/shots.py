@@ -1,0 +1,8 @@
+def soft(bpy):
+    o=bpy.data.objects['bounce']; o.visible_glossy=False; o.visible_transmission=False
+k=dict(tweak=soft,blend='v4/ep075/wT.blend',N=290,lock_objs=('plainneedle','magnetneedle','magnettip','plaintip','plaincork','magnetcork','plainwater','magnetwater','cn*','*twjaw*'),lock=(1,290),grow=30)
+SHOTS=dict(
+ A=dict(k,cam=lambda f,u:((-.3,-13.2,7.4),(0,-.1,.85),29,(0,-.8,.6),2.8)),
+ W=dict(k,cam=lambda f,u:((.9,-10.6,5.2),(0,-.1,1.15),32,(0,-.8,.8),2.6)),
+ X=dict(k,cam=lambda f,u:((2.0,-4.6,4.6),(1.35,-.15,.35),36,(1.6,0,.5),2.4)),
+ C=dict(k,cam=lambda f,u:((-1.9,-4.6,4.6),(-1.35,-.15,.35),36,(-1.6,0,.5),2.4)))

@@ -1,0 +1,14 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const BL='#2f6fd0',fr=(i,a)=>(i*a)%1;
+const mag=(x,y,a,L,w,lw)=>{X.save();X.translate(x,y);X.rotate(a);rect(0,-w/2,L/2,w,RED,3,INK,lw);rect(-L/2,-w/2,L/2,w,'#e9edf0',3,INK,lw);X.restore()};
+const bar=(y,u)=>{rect(120,y-130,840,260,'#d3d9de',40,INK,12);for(let j=0;j<3;j++)for(let i=0;i<9;i++){let q=i+j*9,a=(fr(q,.618)*6.283-3.14)*(1-(typeof u=='function'?u(180+i*90):u));mag(180+i*90,y-78+j*78,a,66,22,5)}};
+const needle=(x,y,a,L)=>{X.save();X.translate(x,y);X.rotate(a);poly([[0,-15],[L/2,0],[0,15]],RED,INK,7);poly([[0,-15],[-L/2,0],[0,15]],'#e9edf0',INK,7);X.restore()};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('TINY MAGNETS INSIDE',S(0,.3,R));bar(860,0)},
+ (r,d,k)=>{head('STROKE: THEY LINE UP',S(0,.4,r));let u=k(.12,.85),x=100+900*u;bar(900,q=>Math.max(0,Math.min(1,(x-q)/110)));mag(x,640,Math.PI/2,220,90,11);arrow(x+80,560,x+190,560,INK,20,1-k(.8,.9))},
+ (r,d,k)=>{head('ONE BIG MAGNET',S(0,.4,r));let u=k(.1,.5);al(1-u,()=>bar(860,1));al(u,()=>{needle(540,860,0,860);txt('S',200,790,80,BL);txt('N',880,790,80,RED)})},
+ (r,d,k)=>{head('EARTH IS A MAGNET',S(0,.4,r));for(const s of[-1,1])for(const w of[330,470,780,1500]){let P=[];for(let j=0;j<=60;j++){let t=j/60*Math.PI,q=w*Math.sin(t)**2,X_=540+s*q*Math.sin(t),Y_=880-q*Math.cos(t);if(q>240&&X_>50&&X_<1030)P.push([X_,Y_]);else if(P.length>1){line(P,'#7d8791',7);P=[]}}if(P.length>1)line(P,'#7d8791',7)}disc(540,880,270,'#8fc3ea',INK,12);X.save();X.beginPath();X.arc(540,880,264,0,7);X.clip();for(const[a,b,s]of[[440,790,95],[500,700,70],[650,860,85],[620,1010,70],[410,1000,60]]){disc(a,b,s,'#8dbb7a')}X.restore();let q=k(.2,.8),a=-Math.PI/2+2.3*Math.exp(-4*q)*Math.cos(9*q);needle(540,880,a,230);txt('north',540,560,56,INK)},
+ (r,d,k)=>{head('A VERY SMALL TUG',S(0,.4,r));let q=k(.1,.8);rect(120,1010,360,40,'#a8743f',8,INK,10);needle(300,985,-.0,250);txt('stuck',300,1150,60,INK);rect(590,960,380,130,'#a9d3ee',18,INK,10);rect(700,915,160,56,'#b98a58',14,INK,9);let a=1.0*Math.exp(-3*q)*Math.cos(8*q);X.save();X.translate(780,890);X.scale(1,.42);X.rotate(a);X.translate(-780,-890);needle(780,890,0,270);X.restore();txt('free',780,1190,60,BL)},
+ (r,d,k)=>{head('NEEDLE ON A LEAF',S(0,.4,r));X.beginPath();X.ellipse(540,900,390,240,0,0,7);X.fillStyle='#a9d3ee';X.fill();X.strokeStyle=INK;X.lineWidth=14;X.stroke();let q=k(.2,.85),a=-.5+1.6*Math.exp(-3.5*q)*Math.cos(8*q);X.save();X.translate(540,900);X.rotate(a);X.beginPath();X.moveTo(-190,0);X.quadraticCurveTo(0,-150,190,0);X.quadraticCurveTo(0,150,-190,0);X.fillStyle='#7fae5e';X.fill();X.strokeStyle=INK;X.lineWidth=9;X.stroke();X.restore();needle(540,900,a,290);txt('50 strokes, one way',540,1250,58,INK)}
+])}
+</script>
