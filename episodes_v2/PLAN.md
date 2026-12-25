@@ -122,7 +122,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 114 | Oobleck | You can run on this. Why can't you stand on it? | Shear thickening | scripted; scenes not tested |
 | 115 | Quicksand | Can quicksand swallow you whole? | Shaking loosens packed grains | scripted; scenes not tested |
 | 116 | Brazil nut jar | Which one goes to the top when you shake it? | Shaken grains fill the gaps below | scripted; scenes not tested |
-| 117 | Sand pile | Why is every sand pile the same shape? | Angle of repose | planned |
+| 117 | Sand pile | Why do all sand piles have the same shape? | Angle of repose | scripted; scenes not tested |
 | 118 | Honey rope | Why does honey coil like a rope? | Viscous buckling | planned |
 | 119 | Polariser pair | How can two clear sheets make darkness? | Polarised light | planned |
 | 120 | Everything together | Can one marble set off every law? | Energy changes form, it is never lost | planned |
