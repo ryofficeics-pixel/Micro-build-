@@ -1,0 +1,15 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const YE='#f2b233',BK='#23262b';
+const sun=(x,y,r)=>{for(let i=0;i<12;i++){let a=i*.5236+r*.3;line([[x+105*Math.cos(a),y+105*Math.sin(a)],[x+140*Math.cos(a),y+140*Math.sin(a)]],YE,14)}disc(x,y,82,YE,INK,11)};
+const plate=(x,c)=>rect(x-34,640,68,560,c,12,INK,12);
+const inn=(x0,x1,y0,y1,r,n,i)=>{let u=(r*.55+i/n)%1;return[x0+(x1-x0)*u,y0+(y1-y0)*u,u]};
+const ray=(x0,y0,x1,y1,r,i,n,w)=>{let L=Math.hypot(x1-x0,y1-y0),dx=(x1-x0)/L,dy=(y1-y0)/L;for(let j=0;j<n;j++){let q=((r*.6+j/n+i*.23)%1)*L;if(q>L-60)continue;line([[x0+dx*q,y0+dy*q],[x0+dx*(q+46),y0+dy*(q+46)]],YE,w)}};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('LIGHT IS ENERGY',S(0,.3,R));sun(260,700,r);for(let i=0;i<3;i++)ray(420,760+i*70,900,960+i*70,r,i,4,16);al(k(.3,.5),()=>txt('energy',790,735,64,RED))},
+ (r,d,k)=>{head('WHITE BOUNCES IT',S(0,.4,r));plate(860,'#ffffff');for(let i=0;i<3;i++){let y=730+i*165;ray(170,y-70,815,y,r,i,4,16);al(k(.2,.35),()=>ray(815,y+14,250,y+92,r,i,3,11))}},
+ (r,d,k)=>{head('BLACK KEEPS IT',S(0,.4,r));plate(860,BK);for(let i=0;i<3;i++){let y=730+i*165;ray(170,y-70,815,y,r,i,4,16);let u=(r*.6+i*.23)%1;disc(860,y,10+16*u,YE)}},
+ (r,d,k)=>{head('LIGHT BECOMES HEAT',S(0,.4,r));let u=k(.1,.7),c=`rgb(${35+150*u|0},${38+10*u|0},${43-8*u|0})`;plate(700,c);for(let i=0;i<3;i++){let y=730+i*165;ray(130,y-60,655,y,r,i,4,16)}al(k(.35,.55),()=>{for(let i=0;i<4;i++){let P=[];for(let j=0;j<=14;j++)P.push([765+j*11,740+i*120+15*Math.sin(j*.8-r*6)]);line(P,RED,10)}txt('hot',860,1290,64,RED)})},
+ (r,d,k)=>{head('55°C MELTS THE WAX',S(0,.4,r));line([[200,1180],[960,1180]],INK,10);line([[200,1180],[200,560]],INK,10);line([[200,700],[940,700]],'#9aa3ab',6);txt('55°C',300,680,48,'#5f6b76');let u=k(.1,.75)*15,B=[],W=[];for(let t=0;t<=u;t+=.25){let q=1-Math.exp(-t*.0181);B.push([200+44*t,1180-(142*q)*14.5]);W.push([200+44*t,1180-(52.3*q)*14.5])}if(B.length>1){line(B,BK,18);line(W,INK,20);line(W,'#fff',10);}al(k(.7,.8),()=>{disc(860,700,22,RED,INK,7);txt('black',540,790,54,BK);txt('white',740,1110,54,'#5f6b76');txt('15 s',860,1255,52,INK)})},
+ (r,d,k)=>{head('TOUCH THEM BOTH',S(0,.4,r));sun(540,560,r);rect(160,860,330,330,BK,10,INK,11);rect(590,860,330,330,'#fff',10,INK,11);al(k(.4,.55),()=>{txt('hot',325,1050,72,'#ff8a70');txt('cooler',755,1050,64,'#2f6fd0')})}
+])}
+</script>
