@@ -27,6 +27,7 @@ if perf:
         if h+'_con' in P.files:
             for s in(0,1): on=P[h+'_con'][:,s]>.6; steps+=[[round(td+(f+1-a)/30,3),.40,.15*(1 if s else -1)] for f in np.where(on[1:]&~on[:-1])[0]+1 if a<=f+1<a+cnt]
 fx=[[k,mv(t),o] for k,t,o in J['fx']]+[['whoosh',td+.0,{}],['whoosh',td+w+t0,dict(d=.6,g=.8)],['pop',td+w+t0+1.6,{}]]; shots=[[s[0],s[1] if s[0]=='diagram' else 'fn',*s[2:]] for s in sh]; shots[di][3:]=[1,round(dl*30)]; shots.insert(di,['r','fn','W',a,cnt])
+import runpy; ZF={p:list(q.get('zoom',(1.,1.07,.5,.45))) for p,q in runpy.run_path('episodes_v2/episode-%03d/shots.py'%n)['SHOTS'].items() if q.get('lock')}; shots=[s+[ZF[s[2]]] if s[2] in ZF and s[0]!='diagram' else s for s in shots]
 J.update(shots=shots,vo=[[round(t,3),x,c] for t,x,c in vo],steps=sorted(steps),fx=sorted(fx,key=lambda q:q[1]),dur=round(sum(s[4] for s in shots)/30,3))
 json.dump(J,open(D+'ep.json','w'),indent=1,ensure_ascii=False); json.dump(J,open(e+'ep.json','w'),indent=1,ensure_ascii=False)
 st=sum(s[4] for s in shots if s[0]!='diagram')/30; print(f'Ep {n}: {J["dur"]} s = {st:.1f} s animation + {J["dur"]-st:.1f} s explainer'); [print(f'  {t:6.2f}-{t+ix[x][1]:5.2f} {x}') for t,x,_ in vo]

@@ -4,7 +4,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 
 | # | Object | Hook question (first 3-4 s) | Law | Status |
 |---|---|---|---|---|
-| 1 | Fold a sheet of paper | Could one sheet of paper hold you? | Bending stiffness grows with height squared | done (38.7 s, 19.8 MB) |
+| 1 | Fold a sheet of paper | Could one sheet of paper hold you? | Bending stiffness grows with height squared | done, approved by operator (38.7 s, 19.8 MB) |
 | 2 | Water drop | Could you walk on water? | Surface tension vs weight | rework: straight neck, 37 s+ |
 | 3 | Craft-stick seesaw | Can you lift something ten times your weight? | Lever arms | rework: straight neck, 37 s+ |
 | 4 | Eggshell | Could you stand on an egg? | Arches and shells turn load into squeeze | rework: straight neck, 37 s+ |

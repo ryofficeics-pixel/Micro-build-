@@ -16,3 +16,13 @@ async function init(A,C){await document.fonts.load(F(60));IMG.A=await Promise.al
 
 const sec=(R,a,b,f)=>{let o=S(a,a+.3,R)*(1-(b?S(b-.25,b+.05,R):0));if(o>0){X.save();X.globalAlpha=o;{let z=1+.012*(R-a);X.translate(540,800);X.scale(z,z);X.translate(-540,-800)}f(o);X.restore()}};
 const line=(P,col,w,close)=>{X.strokeStyle=col;X.lineWidth=w;X.lineJoin=X.lineCap='round';X.beginPath();P.forEach((v,i)=>i?X.lineTo(...v):X.moveTo(...v));if(close)X.closePath();X.stroke()};
+// one drawing per narration line: page loads secs.js (T, DUR), then draw=R=>{bg(R);play(R,[(r,d,k)=>..])}; r seconds into the section, d its length, k(a,b) = smooth ramp between shares a..b of the section
+const play=(R,L)=>L.forEach((f,i)=>{let a=T[i],b=i+1<T.length?T[i+1]:0,d=(b||DUR)-a;sec(R,i?a:-.3,b?b+.05:0,()=>f(R-a,d,(p,q)=>S(p*d,q*d,R-a)))});
+const rect=(x,y,w,h,col,r=14,st,lw=6)=>{X.fillStyle=col;X.beginPath();X.roundRect(x,y,w,h,r);if(col)X.fill();if(st){X.strokeStyle=st;X.lineWidth=lw;X.stroke()}};
+const disc=(x,y,r,col,st,lw=6)=>{X.beginPath();X.arc(x,y,r,0,7);if(col){X.fillStyle=col;X.fill()}if(st){X.strokeStyle=st;X.lineWidth=lw;X.stroke()}};
+const poly=(P,col,st,lw=6)=>{X.beginPath();P.forEach((v,i)=>i?X.lineTo(...v):X.moveTo(...v));X.closePath();if(col){X.fillStyle=col;X.fill()}if(st){X.strokeStyle=st;X.lineWidth=lw;X.lineJoin='round';X.stroke()}};
+const al=(a,f)=>{if(a<=0)return;X.save();X.globalAlpha*=Math.min(1,a);f();X.restore()};
+const at=(x,y,f,s=1,r=0)=>{X.save();X.translate(x,y);X.rotate(r);X.scale(s,s);f();X.restore()};
+const dash=(P,col,w=5,d=16)=>{X.save();X.setLineDash([d,d]);line(P,col,w);X.restore()};
+const chg=(x,y,s,r=20,a=1)=>al(a,()=>{disc(x,y,r,s>0?RED:BLUE);X.strokeStyle='#fff';X.lineWidth=r*.28;X.lineCap='round';X.beginPath();X.moveTo(x-r*.5,y);X.lineTo(x+r*.5,y);if(s>0){X.moveTo(x,y-r*.5);X.lineTo(x,y+r*.5)}X.stroke()});
+const table=(y=1000,x=40,w=1000)=>rect(x,y,w,22,'#8a5a36',6);

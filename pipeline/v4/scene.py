@@ -4,7 +4,12 @@ import os,sys,runpy; W=os.environ['MB_V2_WORK']+'/'; H=os.path.dirname(os.path.a
 from motion import *; from gear import img,nt,lin,PH,setmat,fabric
 import random
 epd,shot=sys.argv[-2:]; EP='ep'+epd.rstrip('/')[-3:]; ED=W+f'v4/{EP}/'; ST=runpy.run_path(epd+'/stage.py'); C_=ST['SHOTS'][shot]; N=C_['N']; PRE=40; T=N+PRE; F0=1-PRE; OUT=ED+'cache/'; os.makedirs(OUT,exist_ok=True)
-SRC=W+'v3/' if C_.get('src')=='v3' else ED; TAKE=C_.get('take',shot); PF=np.load(SRC+f'perf_{TAKE}.npz',allow_pickle=True)
+SRC=W+'v3/' if C_.get('src')=='v3' else ED; TAKE=C_.get('take',shot); PF=np.load(SRC+f'perf_{TAKE}.npz',allow_pickle=True) if not C_.get('cast') else {}
+# cast={name:('ep007:R' or 'v3:B',(x,y,z,turn deg),first frame)}: reuse any solved take, moved, turned about its own start point and time-shifted. x,y = where the pelvis stands on frame 1
+CAST={}
+for nm_,(tk_,mv_,o_) in C_.get('cast',{}).items():
+    d_,k_=tk_.split(':'); d_=W+('v3/' if d_=='v3' else f'v4/{d_}/'); q_=np.load(d_+f'perf_{k_}.npz',allow_pickle=True); P_=q_[nm_+'_pose'].astype(float)[o_:]; P_=np.concatenate([P_,np.repeat(P_[-1:],max(0,T-len(P_)),0)])[:T]; nn_=list(q_[nm_+'_names']); c_=P_[PRE,nn_.index('pelvis'),:3,3].copy(); a_=math.radians(mv_[3]); G_=np.eye(4); G_[:3,:3]=[[math.cos(a_),-math.sin(a_),0],[math.sin(a_),math.cos(a_),0],[0,0,1]]; c_[2]=0; G_[:3,3]=np.array([mv_[0],mv_[1],mv_[2]])-G_[:3,:3]@c_
+    P_=np.array([[M if n_.lower()=='root' else G_@M for n_,M in zip(nn_,F_)] for F_ in P_]); PF[nm_+'_names']=np.array(nn_); PF[nm_+'_pose']=P_; CAST[nm_]=(d_+f'cl_{k_}_{nm_}.npz',G_,o_)
 rng=np.random.default_rng(7); random.seed(7)
 bpy.ops.wm.read_factory_settings(use_empty=True); s=bpy.context.scene; s.render.fps=30; s.frame_start,s.frame_end=1,N; col=s.collection
 def append(path,filt=lambda n:True):
@@ -70,10 +75,13 @@ def load(name):
     append(S+f'v3/{name}.d.blend',lambda n:n==name or n.startswith(name+'.')); bpy.context.view_layer.update(); nm=list(PF[name+'_names']); po=[{n:M for n,M in zip(nm,F)} for F in PF[name+'_pose'].astype(float)]; return bpy.data.objects[name],po
 def clothes(name):
     """simulated garments: vertex caches from cloth3.py, moved back into the shot"""
-    C=np.load(SRC+f'cl_{TAKE}_{name}.npz'); D=C['DRIFT']
+    cp_,G_,o_=CAST.get(name,(SRC+f'cl_{TAKE}_{name}.npz',None,0)); C=np.load(cp_); D=C['DRIFT']
     for k in C.files:
         if k=='DRIFT': continue
-        o=bpy.data.objects[k]; Mi=np.array(o.matrix_world.inverted())[:3,:3]; A=C[k]+(D@Mi.T)[:,None]; o.shape_key_clear() if o.data.shape_keys else None
+        o=bpy.data.objects[k]; Mi=np.array(o.matrix_world.inverted())[:3,:3]; A=C[k]+(D@Mi.T)[:,None]
+        if G_ is not None:
+            Mw=np.array(o.matrix_world); A=((A@Mw[:3,:3].T+Mw[:3,3])@G_[:3,:3].T+G_[:3,3]-Mw[:3,3])@Mi.T; A=A[o_:]; A=np.concatenate([A,np.repeat(A[-1:],max(0,T-len(A)),0)])[:T]
+        o.shape_key_clear() if o.data.shape_keys else None
         for m in list(o.modifiers):
             if m.type in('ARMATURE','CLOTH','COLLISION','MESH_CACHE'): o.modifiers.remove(m)
         p=OUT+f'{shot}_{k}.pc2'; pc2(p,A.astype(np.float32),F0); cache(o,p,F0,True)

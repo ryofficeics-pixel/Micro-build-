@@ -1,0 +1,42 @@
+"""auto.py episode_dir : lays the whole episode out from the recorded line lengths -> ep.json (work + episode folder) and secs.js (section times for diagram.html).
+edit_spec.py: STORY=[(shot, first frame, most frames, [(text,[captions])..], feet or None)], EXPL=[(text,[captions])..] one drawing section per line, PAY=(shot,first,most,text,[captions]),
+CHORDS, FX=[(kind, 'A0' or section number, seconds after it starts, opts)]. feet='ep007:R/Bob' adds footsteps from a solved take. Caption with a leading * is highlighted.
+Keeps the hard rules: animation >=17 s, explainer >=20 s."""
+import sys,os,json,runpy,math,numpy as np
+W=os.environ['MB_V2_WORK']+'/'; epd=sys.argv[-1].rstrip('/'); n=epd[-3:]; ED=W+f'v4/ep{n}/'; P=runpy.run_path(epd+'/edit_spec.py'); SH=runpy.run_path(epd+'/shots.py')['SHOTS']; ix=json.load(open(ED+'vo/index.json')); ln=lambda s:ix[s][1]; cap=lambda q:[[c.lstrip('*'),int(c[0]=='*')] for c in q]
+G1,LEAD,TAIL=.28,.18,.24; S=[]
+for i,(p,a,mx,ls,ft) in enumerate(P['STORY']): need=math.ceil((LEAD+sum(ln(x) for x,_ in ls)+G1*(len(ls)-1)+TAIL)*30) if ls else 45; S.append([p,a,mx,ls,ft,max(45,need)])
+p,a,mx,x,c=P['PAY']; S.append([p,a,mx,[(x,c)],None,max(60,math.ceil((LEAD+ln(x)+.75)*30))])
+for q in S:
+    if q[5]>q[2]: sys.exit(f'shot {q[0]}: needs {q[5]} frames, has {q[2]}')
+short=P.get('MIN',516)-sum(q[5] for q in S)
+while short>0:      # stretch the shots that have frames left
+    r=[q for q in S if q[5]<q[2]]
+    if not r: sys.exit(f'animation {short} frames too short')
+    for q in r:
+        if short>0: q[5]+=1; short-=1
+EX=P['EXPL']; tot=sum(ln(x) for x,_ in EX); g=max(.38,(20.4-tot)/len(EX)); T=[];t=.15
+for x,_ in EX: T.append(round(t-.15,3)); t+=ln(x)+g
+DN=math.ceil(t*30); DUR=DN/30; js=f'const T={json.dumps(T)},DUR={DUR:.4f};\n'; open(epd+'/secs.js','w').write(js)
+shots=[];vo=[];fx=[];steps=[];st={};t=0.
+def foot(ft,a,cnt,t):
+    k,who=ft.split('/'); d,q=k.split(':'); D=np.load(W+('v3/' if d=='v3' else f'v4/{d}/')+f'perf_{q}.npz',allow_pickle=True)
+    for w in who.split(','):
+        for s in(0,1): on=D[w+'_con'][:,s]>.6; steps.extend([round(t+(f+1-a)/30,3),.42,.15*(1 if s else -1)] for f in np.where(on[1:]&~on[:-1])[0]+1 if a<=f+1<a+cnt)
+def shot(q):
+    global t
+    p,a,mx,ls,ft,cnt=q; z=SH[p].get('zoom',(1.,1.07,.5,.45)) if SH[p].get('lock') else None; assert a+cnt-1<=SH[p]['N'],(p,a,cnt); lk=SH[p].get('lock'); assert not lk or(lk[0]<=a and a+cnt-1<=lk[1]),(p,a,cnt,lk); shots.append(['r','fn',p,a,cnt]+([list(z)] if z else [])); st.setdefault(p+str(sum(s[2]==p for s in shots)-1),t)
+    if t: fx.append(['whoosh',round(t,3),{}])
+    slack=cnt/30-LEAD-TAIL-sum(ln(x) for x,_ in ls)-G1*max(0,len(ls)-1); u=t+LEAD+(min(.35,slack*.25) if t else 0); gp=G1+(min(.5,slack*.5/(len(ls)-1)) if len(ls)>1 else 0)
+    for x,c in ls: vo.append([round(u,3),x,cap(c)]); u+=ln(x)+gp
+    if ft: foot(ft,a,cnt,t)
+    t+=cnt/30
+for q in S[:-1]: shot(q)
+td=t; shots.append(['diagram','diag','D',1,DN]); fx.append(['whoosh',round(t,3),{}])
+for i,((x,c),a) in enumerate(zip(EX,T)):
+    vo.append([round(td+a+.15,3),x,cap(c)]); st[str(i)]=td+a
+    if i: fx.append(['whoosh',round(td+a,3),dict(d=.6,g=.8)])
+t+=DUR; shot(S[-1]); [fx.append([k,round(st[str(w)]+dt,3),o]) for k,w,dt,o in P.get('FX',[])]
+J=dict(dur=round(sum(s[4] for s in shots)/30,3),out=f'MICRO_BUILD_EP{n}.mp4',shots=shots,chords=P['CHORDS'],vo=vo,steps=sorted(steps),fx=sorted(fx,key=lambda q:q[1]))
+for f in(ED+'ep.json',epd+'/ep.json'): json.dump(J,open(f,'w'),indent=1,ensure_ascii=False)
+print(f'Ep {n}: {J["dur"]} s = {(J["dur"]-DUR):.1f} s animation + {DUR:.1f} s explainer | render list:',';'.join(f'{s[2]}|{s[3]}|{s[3]+s[4]-1}|{16 if s[2]=="B" else 10}' for s in shots if s[0]=='r'))

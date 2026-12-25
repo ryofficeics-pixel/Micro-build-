@@ -2,9 +2,9 @@
 spec: SHOTS=[(prefix,first,count[,take,who])] in order ('D' = explainer), VO=[(t,text,[captions, '*' = highlighted])], FX=[(kind,t,opts)], CHORDS, optional STEP (sound kind) and DUR.
 Footstep times come from the solved foot contacts of the take; a narration line may not run into the next one."""
 import sys,os,json,runpy,numpy as np
-epd=sys.argv[-1].rstrip('/'); n=epd[-3:]; ED=os.environ['MB_V2_WORK']+f'/v4/ep{n}/'; P=runpy.run_path(epd+'/edit_spec.py'); idx=json.load(open(ED+'vo/index.json')); shots=[];steps=[];t=0.;cuts=[]
+epd=sys.argv[-1].rstrip('/'); n=epd[-3:]; ED=os.environ['MB_V2_WORK']+f'/v4/ep{n}/'; P=runpy.run_path(epd+'/edit_spec.py'); SH=runpy.run_path(epd+'/shots.py')['SHOTS']; ZF={p:q.get('zoom',(1.,1.07,.5,.45)) for p,q in SH.items() if q.get('lock')}; idx=json.load(open(ED+'vo/index.json')); shots=[];steps=[];t=0.;cuts=[]
 for sh in P['SHOTS']:
-    p,first,cnt=sh[:3]; shots.append(['diagram' if p=='D' else 'r','diag' if p=='D' else 'fr',p,first,cnt])
+    p,first,cnt=sh[:3]; shots.append(['diagram' if p=='D' else 'r','diag' if p=='D' else P.get('DIR','fr'),p,first,cnt]+([list(ZF[p])] if p in ZF and p!='D' else []))
     if len(sh)>3:
         D=np.load(ED+f'perf_{sh[3]}.npz',allow_pickle=True)
         for w in sh[4].split(','):

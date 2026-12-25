@@ -1,5 +1,5 @@
 <!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="../../pipeline/v4/dlib.js"></script><script>
-const DUR=20.4,WOOD='#c99a5e';
+const DUR=21.2000,WOOD='#c99a5e';
 const batt=(x,y,s=1)=>{X.save();X.translate(x,y);X.scale(s,s);X.fillStyle='#8d8b86';X.fillRect(-48,-262,34,18);X.fillRect(12,-262,38,18);X.fillStyle='#d6d2c8';X.beginPath();X.roundRect(-70,-246,140,60,[10,10,0,0]);X.fill();X.fillStyle='#e2781c';X.fillRect(-70,-188,140,8);X.fillStyle='#1b4a8c';X.fillRect(-70,-180,140,180);txt('9V',0,-95,74,'#fff');X.restore()};
 // lever: pivot at (px,py), angle a, arms in px
 const lever=(px,py,a,l,r,f)=>{X.save();X.fillStyle=INK;X.beginPath();X.moveTo(px,py+8);X.lineTo(px-52,py+100);X.lineTo(px+52,py+100);X.closePath();X.fill();X.translate(px,py);X.rotate(a);X.fillStyle=WOOD;X.beginPath();X.roundRect(-l,-20,l+r,28,12);X.fill();f&&f();X.restore()};
