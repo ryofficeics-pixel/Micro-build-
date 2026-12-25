@@ -1,0 +1,13 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const BL='#2f6fd0',YE='#efb12e';
+const mag=(x,y,flip,L,h)=>{L=L||300;h=h||130;rect(x-L/2,y-h/2,L/2,h,flip?RED:BL,8,INK,11);rect(x,y-h/2,L/2,h,flip?BL:RED,8,INK,11);txt(flip?'N':'S',x-L/4,y+h*.17,h*.5,'#fff');txt(flip?'S':'N',x+L/4,y+h*.17,h*.5,'#fff')};
+const car=(x,y,c)=>{rect(x-120,y-110,240,90,c,18,INK,11);rect(x-45,y-175,100,70,c,14,INK,11);for(const s of[-70,70])disc(x+s,y-14,32,'#3b444c',INK,9);rect(x-152,y-100,32,70,'#aab3bb',4,INK,8);rect(x+120,y-100,32,70,'#aab3bb',4,INK,8)};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('TWO ENDS',S(0,.3,R));mag(540,860,false,680,240);txt('south',370,1090,60,BL);txt('north',710,1090,60,RED)},
+ (r,d,k)=>{head('PULL OR PUSH',S(0,.4,r));let u=k(.12,.4),v=k(.5,.85);mag(300+68*u,660,false);mag(780-68*u,660,false);txt('pull',540,810,64,INK,'center',k(.3,.4));mag(368-78*v,1030,false);mag(712+78*v,1030,true);txt('push',540,1180,64,INK,'center',k(.6,.7))},
+ (r,d,k)=>{head('AN INVISIBLE FIELD',S(0,.4,r));let u=k(.1,.5);al(u,()=>{for(const m of[-1,1])for(const s of[-1,1])for(const w of[1,1.7,2.5]){let P=[];for(let j=0;j<=30;j++){let t=j/30*Math.PI;P.push([540+m*(270+(j<15?-1:1)*0-132*Math.cos(t)*(1+.12*w)),880+s*(62+105*w*Math.sin(t)*.9)])}line(P,'#7d8791',7)}});mag(270,880,false,270);mag(810,880,true,270)},
+ (r,d,k)=>{head('CLOSER = MUCH HARDER',S(0,.4,r));al(k(.05,.15),()=>{mag(200,660,false,220,100);mag(880,660,true,220,100);arrow(760,560,810,560,RED,14);arrow(320,560,270,560,RED,14);txt('1x',540,690,80,INK)});al(k(.4,.55),()=>{mag(330,1030,false,220,100);mag(750,1030,true,220,100);arrow(640,900,960,900,RED,40);arrow(440,900,120,900,RED,40);txt('16x',540,1060,80,RED)})},
+ (r,d,k)=>{head('MOTION JUMPS ACROSS',S(0,.4,r));line([[60,1010],[1020,1010]],INK,12);let q=k(.1,.9)*2,a=q<1?215+110*q:325+18*(1-Math.exp(-3*(q-1))),b=q<1?695:695+170*(q-1);car(a,1000,RED);car(b,1000,YE);arrow(a-70,760,a-70+190*(q<.7?1:Math.max(.05,1-(q-.7)*1.6)),760,RED,22,q<1.25?1:0);arrow(b-70,760,b-70+190*Math.min(1,Math.max(.05,(q-.7)*1.6)),760,YE,22,q>.8?1:0)},
+ (r,d,k)=>{head('FLOATING TRAINS',S(0,.4,r));let x=30*Math.sin(r*.9),y=6*Math.sin(r*2.2);rect(60,1040,960,70,'#aab3bb',6,INK,11);for(let i=0;i<8;i++)rect(90+i*116,1040,70,34,RED,3,INK,6);X.save();X.translate(x,y);poly([[190,960],[190,740],[620,740],[800,800],[900,900],[900,960]],'#e9edf0',INK,12);for(let i=0;i<4;i++)rect(240+i*105,790,72,66,'#8fc3ea',10,INK,8);for(let i=0;i<6;i++)rect(215+i*112,960,70,30,RED,3,INK,6);X.restore();for(const i of[260,540,820])arrow(i,1035,i,1000,INK,8);txt('air gap',540,1200,60,BL)}
+])}
+</script>
