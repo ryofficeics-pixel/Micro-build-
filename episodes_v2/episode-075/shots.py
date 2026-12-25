@@ -1,5 +1,5 @@
 def soft(bpy):
-    o=bpy.data.objects['bounce']; o.visible_glossy=False; o.visible_transmission=False
+    o=bpy.data.objects['bounce']; o.visible_glossy=False; o.visible_transmission=False; c_=bpy.context.scene.cycles; c_.transmission_bounces=max(c_.transmission_bounces,12); c_.max_bounces=max(c_.max_bounces,14)
 k=dict(tweak=soft,blend='v4/ep075/wT.blend',N=290,lock_objs=('plainneedle','magnetneedle','magnettip','plaintip','plaincork','magnetcork','plainwater','magnetwater','cn*','*twjaw*'),lock=(1,290),grow=30)
 SHOTS=dict(
  A=dict(k,cam=lambda f,u:((-.3,-13.2,7.4),(0,-.1,.85),29,(0,-.8,.6),2.8)),

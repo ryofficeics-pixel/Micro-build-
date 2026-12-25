@@ -12,7 +12,7 @@ def pose(f):      # turn of the wheels (clockwise), axle x, height over the surf
         k=int(np.searchsorted(FT,f,side='right')-1); u=(f-FT[k])/(FT[k+1]-FT[k]); w=.13; a=-AL/2+AL*(u+w*math.sin(2*math.pi*u)/(2*math.pi)*1.)
     px=X0+k*STEP; return k*AL+a,px+RW*math.sin(a),RW*math.cos(a),k      # rolls over the boot that stands at px
 sink=lambda f:SD*(1-math.exp(-max(0,f-FT[-1]-4)/ST)) if f>FT[-1]+4 else 0.
-who=dict(Bob=('ep005:K',(-1.35,-2.05,0,-20),0),Luna=('ep009:U',(1.75,-2.1,0,-160),0)); bn=((-1.2,-6.4,4.2),(0,-.2,1.6),300)
+who=dict(Bob=('ep005:K',(-2.95,-1.75,0,-45),0),Luna=('ep009:U',(2.15,-1.9,0,-155),0)); bn=((-1.2,-6.4,4.2),(0,-.2,1.6),300)
 SHOTS=dict(T=dict(N=N,who=['Bob','Luna'],cast=who,bounce=bn))
 def set_(G_):
     K=Kit(G_); K.park(); from mathutils import Matrix as M; TT=range(K.F0,K.F0+K.T); wx=K.wood('dstand',(.45,.27,.13),(.70,.48,.27),axis=0,rough=.5); wl=K.wood('dollw',(.66,.45,.25),(.88,.68,.44),axis=2,rough=.42); rd=K.mat('redm',(.72,.03,.02),rough=.3,coat=.4); bl=K.mat('bluem',(.03,.15,.55),rough=.3,coat=.4); st=K.mat('steel',(.75,.75,.77),rough=.14,metal=1); goo=K.mat('oobleck',(.50,.83,.66),rough=.20,sss=.55,sssr=(.12,.16,.14),coat=.35); so=K.mat('sole',(.03,.03,.032),rough=.6)
@@ -31,6 +31,7 @@ def set_(G_):
         fr.append(np.stack([X,Y,H],-1).reshape(-1,3))
     ed=[(i,0) for i in range(nx)]+[(nx-1,j) for j in range(1,ny)]+[(i,ny-1) for i in range(nx-2,-1,-1)]+[(0,j) for j in range(ny-2,0,-1)]; ei=[i*ny+j for i,j in ed]; e0=len(fr[0]); m_=len(ei); fr=[np.concatenate([v,np.c_[v[ei][:,:2],np.full(m_,.088)]]) for v in fr]
     o=K.mesh('goo',fr[0],[(i*ny+j,(i+1)*ny+j,(i+1)*ny+j+1,i*ny+j+1) for i in range(nx-1) for j in range(ny-1)]+[(ei[(i+1)%m_],ei[i],e0+i,e0+(i+1)%m_) for i in range(m_)]+[tuple(e0+i for i in range(m_))[::-1]],goo); K.anim(o,fr)
+    for p_ in list(o.data.polygons)[(nx-1)*(ny-1):]: p_.use_smooth=False
     P=[]; put=lambda o,m:(o.data.transform(m),P.append(o)); Ry=lambda a:M.Rotation(a,4,'Y'); T_=lambda *v:M.Translation(v)
     b=K.lathe('barrel',tight([(0,-.235),(.17,-.235),(.21,-.21),(.27,-.08),(.28,0),(.27,.08),(.21,.21),(.17,.235),(0,.235)]),wl,(0,0,0),64); put(b,M.Rotation(math.pi/2,4,'X')); a_=K.cyl('axle',.045,.92,(0,0,0),st,bev=.01); put(a_,M.Rotation(math.pi/2,4,'X'))
     for s in(-1,1):

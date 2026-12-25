@@ -2,8 +2,10 @@
 lock=(first,last): camera stands still at cam(middle). One full plate is rendered, then per frame only the box in which anything moves (movers: names starting Bob/Luna plus lock_objs) is
 rendered and blended in: 2-4x faster. pad=(left,top,right,bottom) in pixels leaves room for shadows. The push-in is added in finish.py. Dust is hidden.
 spp in the lists is the old count: 40 % of it is rendered (SPP_K), with a new random pattern per frame; finish.py takes the noise out with temporal.py. Half the time, same look."""
-import bpy,sys,os,math,time,runpy; from mathutils import Vector
-cfg,v,frames,pct,spp,out=sys.argv[-6:]; C=runpy.run_path(cfg)['SHOTS'][v]; N=C['N']; bpy.ops.wm.open_mainfile(filepath=os.environ['MB_V2_WORK']+'/'+C['blend']); s=bpy.context.scene; co=s.camera; c=co.data
+import bpy,sys,os,re,math,time,runpy; from mathutils import Vector
+cfg,v,frames,pct,spp,out=sys.argv[-6:]; C=runpy.run_path(cfg)['SHOTS'][v]; N=C['N']
+if os.environ.get('QUICK'): C.pop('lock',0); C['blend']=re.sub(r'/w(\w+\.blend)',r'/q\1',C['blend'])      # props-only test scene
+bpy.ops.wm.open_mainfile(filepath=os.environ['MB_V2_WORK']+'/'+C['blend']); s=bpy.context.scene; co=s.camera; c=co.data
 r=s.render; r.resolution_percentage=int(pct); SPP=max(4,round(int(spp)*float(os.environ.get('SPP_K','.4')))); s.cycles.samples=SPP; r.threads_mode='FIXED'; r.threads=int(os.environ.get('TH',2)); os.makedirs(out,exist_ok=True)
 hb=lambda f,a:Vector((math.sin(f*.11)*.6+math.sin(f*.27+1)*.4,math.sin(f*.09+2)*.6+math.sin(f*.31)*.4,math.sin(f*.13+4)*.7+math.sin(f*.23)*.3))*a
 if C.get('cam'):

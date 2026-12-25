@@ -10,10 +10,10 @@ def solve():
 LO=solve(); lev=lambda f:LO[min(max(0,f+39),len(LO)-1)]
 def jet(i,f):      # speed and reach of spout i
     d=max(0,lev(f)-HOLES[i]-.012); v=.97*math.sqrt(2*G*d) if f>=REL else 0.; y=Z0+FL+HOLES[i]-WT; return v,v*math.sqrt(2*y/G)
-who=dict(Bob=('ep005:K',(-1.05,-2.35,0,-15),0),Luna=('ep009:U',(1.95,-2.5,0,-165),0)); bn=((-1.2,-6.4,4.2),(0,-.2,2.4),300)
+who=dict(Bob=('ep005:K',(-2.75,-1.5,0,-45),0),Luna=('ep009:U',(-.05,-2.1,0,-175),0)); bn=((-1.2,-6.4,4.2),(0,-.2,2.4),300)
 SHOTS=dict(T=dict(N=N,who=['Bob','Luna'],cast=who,bounce=bn))
 def set_(G_):
-    K=Kit(G_); K.park(); from mathutils import Matrix as M; TT=range(K.F0,K.F0+K.T); wz=K.wood('postz',(.18,.09,.04),(.38,.21,.10),axis=2,rough=.45); wx=K.wood('postw',(.18,.09,.04),(.38,.21,.10),axis=0,rough=.45); br=K.mat('brass',(.80,.56,.20),rough=.2,metal=1); wa=K.mat('water',(.20,.60,.95),rough=0,trans=1,ior=1.333); rd=K.mat('plug',(.75,.03,.02),rough=.45,coat=.2); fo=K.mat('foam',(.93,.97,1.),rough=.25,trans=.5,ior=1.333)
+    K=Kit(G_); K.park(); from mathutils import Matrix as M; TT=range(K.F0,K.F0+K.T); wz=K.wood('postz',(.18,.09,.04),(.38,.21,.10),axis=2,rough=.45); wx=K.wood('postw',(.18,.09,.04),(.38,.21,.10),axis=0,rough=.45); br=K.mat('brass',(.80,.56,.20),rough=.2,metal=1); wa=K.mat('water',(.80,.93,.98),rough=0,trans=1,ior=1.333); rd=K.mat('plug',(.75,.03,.02),rough=.45,coat=.2); fo=K.mat('foam',(.93,.97,1.),rough=.25,trans=.5,ior=1.333)
     for sx in(-1,1):
         for sy in(-1,1): K.box(f'leg{sx}{sy}',(.15,.15,Z0-.10),(XT+sx*.60,sy*.60,(Z0-.10)/2),wz,.02)
         K.box(f'rail{sx}',(.09,1.12,.12),(XT+sx*.60,0,1.45),wx,.015)
@@ -44,7 +44,7 @@ def set_(G_):
         for f in TT:
             lx,ly,v=land(i,f); V=[]
             for j in range(D):
-                T_=5+6*pa[j,0]; u=(f*1.+pa[j,1]*T_)%T_; cy=int((f+pa[j,1]*T_)//T_); h=np.random.default_rng(1000*i+97*j+cy); an=h.uniform(0,6.28); vz=G*T_/30/2; s=h.uniform(.010,.026); d=h.uniform(.4,2.4)*u/30+.03; z=WT+vz*(u/30)-.5*G*(u/30)**2; V.append(U*s+[lx+d*math.cos(an)+.02,ly+d*math.sin(an),z] if v>3 and f>REL+6 else U*.001+[xm,0,.02])
+                T_=5+6*pa[j,0]; u=(f*1.+pa[j,1]*T_)%T_; cy=int((f+pa[j,1]*T_)//T_); h=np.random.default_rng(100000+1000*i+97*j+cy); an=h.uniform(0,6.28); vz=G*T_/30/2; s=h.uniform(.010,.026); d=h.uniform(.4,2.4)*u/30+.03; z=WT+vz*(u/30)-.5*G*(u/30)**2; V.append(U*s+[lx+d*math.cos(an)+.02,ly+d*math.sin(an),z] if v>3 and f>REL+6 else U*.001+[xm,0,.02])
             fr.append(np.concatenate(V))
         o=K.mesh(f'drops{i}',fr[0],[(j*48+p_*8+q_,j*48+(p_+1)*8+q_,j*48+(p_+1)*8+(q_+1)%8,j*48+p_*8+(q_+1)%8) for j in range(D) for p_ in range(5) for q_ in range(8)],fo); K.anim(o,fr); o.visible_shadow=False
     # the strip with its three plugs is whisked away along +x, then up

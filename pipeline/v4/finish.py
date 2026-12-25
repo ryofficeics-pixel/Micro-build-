@@ -46,7 +46,8 @@ def frame(i):
     else:
         if i in ZM:
             u,j,z0,z1,cx,cy=ZM[i]; z=max(z0+(z1-z0)*u*u*(3-2*u),1.012); w_,h_=im.size; bw,bh=w_/z,h_/z; dx=1.6*np.sin(j*.11)+.9*np.sin(j*.27+1); dy=1.6*np.sin(j*.09+2)+.9*np.sin(j*.31); x=min(max(cx*w_-bw*cx+dx,0),w_-bw); y=min(max(cy*h_-bh*cy+dy,0),h_-bh); im=im.resize((W,H),Image.LANCZOS,box=(x,y,x+bw,y+bh)).filter(ImageFilter.UnsharpMask(1.6,55,2))
-        else: im=im.resize((W,H),Image.LANCZOS).filter(ImageFilter.UnsharpMask(1.6,55,2)); a=np.asarray(im,np.float32)/255; g=np.clip(np.asarray(im.resize((W//8,H//8),Image.BOX),np.float32)/255-.62,0,1)*1.6
+        else: im=im.resize((W,H),Image.LANCZOS).filter(ImageFilter.UnsharpMask(1.6,55,2))
+        a=np.asarray(im,np.float32)/255; g=np.clip(np.asarray(im.resize((W//8,H//8),Image.BOX),np.float32)/255-.62,0,1)*1.6
         gl=np.asarray(Image.fromarray((np.clip(g,0,1)*255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(14)).resize((W,H),Image.BICUBIC),np.float32)/255*np.array([1,.86,.66],np.float32); a=1-(1-a)*(1-.20*gl); l=a.mean(2,keepdims=True); a=l+(a-l)*1.10; a=a+np.array([-.012,-.002,.014],np.float32)*(1-l)**2+np.array([.016,.004,-.014],np.float32)*l**2; a=(a+.10*(a-.45)*(1-np.abs(2*a-1)))*vig
     a=a+grain[i%4]
     if k<6 and i and (kind=='diagram')!=(FR[i-1][0]=='diagram'): w=(k+1)/7; b=np.asarray(Image.open(FR[i-1-k][1]).convert('RGB').resize((W,H)),np.float32)/255; a=a*w+b*(1-w)

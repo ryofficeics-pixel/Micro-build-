@@ -3,7 +3,7 @@ stage.py: SHOTS={SHOT:dict(N, who=[names], src='v3'|None, take=<perf name>, boun
 import os,sys,runpy; W=os.environ['MB_V2_WORK']+'/'; H=os.path.dirname(os.path.abspath(__file__)); sys.path[:0]=[os.path.join(os.path.dirname(H),d) for d in('v3','v2')]
 from motion import *; from gear import img,nt,lin,PH,setmat,fabric
 import random
-epd,shot=sys.argv[-2:]; EP='ep'+epd.rstrip('/')[-3:]; ED=W+f'v4/{EP}/'; ST=runpy.run_path(epd+'/stage.py'); C_=ST['SHOTS'][shot]; N=C_['N']; PRE=40; T=N+PRE; F0=1-PRE; OUT=ED+'cache/'; os.makedirs(OUT,exist_ok=True)
+epd,shot=sys.argv[-2:]; EP='ep'+epd.rstrip('/')[-3:]; ED=W+f'v4/{EP}/'; ST=runpy.run_path(epd+'/stage.py'); C_=ST['SHOTS'][shot]; N=C_['N']; PRE=40; T=N+PRE; F0=1-PRE; QK=os.environ.get('QUICK'); OUT=ED+('qcache/' if QK else 'cache/'); os.makedirs(OUT,exist_ok=True)
 SRC=W+'v3/' if C_.get('src')=='v3' else ED; TAKE=C_.get('take',shot); PF=np.load(SRC+f'perf_{TAKE}.npz',allow_pickle=True) if not C_.get('cast') else {}
 # cast={name:('ep007:R' or 'v3:B',(x,y,z,turn deg),first frame)}: reuse any solved take, moved, turned about its own start point and time-shifted. x,y = where the pelvis stands on frame 1
 CAST={}
@@ -206,8 +206,14 @@ def hair(name,poses,arm,gain,ph):
     S_=np.array(S_); D=np.array(heads); CA=np.einsum('fij,nkj->fnki',D[:,:3,:3],S_)+D[:,None,None,:3,3]; print(name,'groomed',CA.shape)
     strands_object(name+'.groom',CA,F0,OUT+f'{shot}_{name}_groom.pc2',hairmat(name+'.groombsdf',mel,red),rad*.95); bm.free()
 people={}; W1=lambda *a:list(a); GAIN=dict(Bob=(1.1,.3),Luna=(1.2,1.)); objs={}
-for n_ in C_['who']: a_,p_=load(n_); people[n_]=(a_,p_,*GAIN[n_])
-ST['set_'](globals()); ST['faces'](globals(),shot)
+for n_ in ([] if QK else C_['who']): a_,p_=load(n_); people[n_]=(a_,p_,*GAIN[n_])
+ST['set_'](globals())
+if QK:      # stand-ins as big as the people, to judge props and cameras
+    for n_ in C_['who']:
+        for nm_,r_,z0_,z1_,c_ in(('b',.30,-.95,.45,(.05,.25,.08) if n_=='Bob' else (.05,.10,.35)),('h',.20,.45,.85,(.75,.5,.02) if n_=='Bob' else (.85,.85,.85))):
+            q_=PF[n_+'_pose']; i_=list(PF[n_+'_names']).index('pelvis'); bpy.ops.mesh.primitive_cylinder_add(radius=r_,depth=z1_-z0_); o_=bpy.context.object; o_.name=n_+nm_; m_,t_,p_=nt(n_+nm_); p_.inputs['Base Color'].default_value=(*c_,1); o_.data.materials.append(m_)
+            for f_ in range(0,T,6): o_.location=Vector(q_[f_,i_,:3,3])+Vector((0,0,(z0_+z1_)/2)); o_.keyframe_insert('location',frame=F0+f_)
+else: ST['faces'](globals(),shot)
 bpy.context.view_layer.update()
 for o in list(bpy.data.objects):
     if o.name.startswith('book_') and o.matrix_world.to_scale().x<5: print('rm',o.name); bpy.data.objects.remove(o)
@@ -239,5 +245,5 @@ c=bpy.data.cameras.new('cam'); co=bpy.data.objects.new('cam',c); col.objects.lin
 # ---------- render
 r=s.render; r.engine='CYCLES'; cy=s.cycles; cy.use_denoising=True; cy.denoiser='OPENIMAGEDENOISE'; cy.denoising_input_passes='RGB_ALBEDO_NORMAL'; cy.max_bounces=6; cy.diffuse_bounces=3; cy.glossy_bounces=3; cy.transmission_bounces=4; cy.transparent_max_bounces=24; cy.sample_clamp_indirect=6; cy.caustics_reflective=cy.caustics_refractive=False; cy.use_adaptive_sampling=True; cy.adaptive_threshold=.03
 s.view_settings.view_transform='AgX'; s.view_settings.look='AgX - Medium High Contrast'; s.view_settings.exposure=.15; r.use_motion_blur=True; r.motion_blur_shutter=.45; r.use_persistent_data=True; r.resolution_x,r.resolution_y=1080,1920
-bpy.ops.wm.save_as_mainfile(filepath=ED+f'w{shot}.blend'); print('SAVED',shot)
+bpy.ops.wm.save_as_mainfile(filepath=ED+('q' if QK else 'w')+f'{shot}.blend'); print('SAVED',shot)
 
