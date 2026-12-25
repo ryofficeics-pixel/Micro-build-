@@ -1,0 +1,15 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const BL='#2f6fd0',CU='#c8643a',fr=(i,a)=>(i*a)%1;
+const mg=(x,y,a,L,w)=>{X.save();X.translate(x,y);X.rotate(a);rect(0,-w/2,L/2,w,RED,3,INK,5);rect(-L/2,-w/2,L/2,w,'#e9edf0',3,INK,5);X.restore()};
+const nail=(y,u,h)=>{rect(130,y-h/2,770,h,'#cfd6dc',10,INK,11);rect(890,y-h*.85,46,h*1.7,'#cfd6dc',8,INK,11);if(u!==undefined)for(let j=0;j<2;j++)for(let i=0;i<8;i++){let q=i+j*8,a=(fr(q,.618)*6.283-3.14)*(1-u);mg(185+i*92,y+(j-.5)*h*.46,a,70,22)}};
+const coil=(y,h,n,x0,x1,c)=>{for(let i=0;i<n;i++){let x=x0+(x1-x0)*i/(n-1);line([[x-12,y-h/2-18],[x+12,y+h/2+18]],INK,26);line([[x-12,y-h/2-18],[x+12,y+h/2+18]],c||CU,15)}};
+const oval=(x,y,a,b,c,w)=>{X.beginPath();X.ellipse(x,y,a,b,0,0,7);X.strokeStyle=c;X.lineWidth=w;X.stroke()};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('CURRENT MAKES MAGNETISM',S(0,.3,R));let u=k(.2,.6);al(u,()=>{for(const x of[300,540,780])for(const s of[1,1.7])oval(x,880,46*s,130*s,'#7d8791',8)});line([[90,880],[990,880]],INK,44);line([[90,880],[990,880]],CU,28);for(let i=0;i<8;i++)disc(100+((i*112+r*150)%880),880,11,'#ffe27a',INK,4)},
+ (r,d,k)=>{head('LOOPS ADD UP',S(0,.4,r));let n=1+Math.floor(k(.1,.75)*8);for(let i=0;i<n;i++){let x=540+(i-(n-1)/2)*72;oval(x,880,44,150,INK,26);oval(x,880,44,150,CU,15)}let w=60+42*n;arrow(540-w/2-40,880,540+w/2+60,880,BL,10+4*n);txt(n+(n>1?' loops':' loop'),540,1180,70,INK)},
+ (r,d,k)=>{head('TINY MAGNETS IN IRON',S(0,.4,r));nail(880,0,170)},
+ (r,d,k)=>{head('THE COIL LINES THEM UP',S(0,.4,r));let u=k(.15,.5);nail(880,u,170);coil(880,170,9,170,850);al(k(.5,.65),()=>{txt('S',70,905,80,BL);txt('N',1000,905,80,RED)})},
+ (r,d,k)=>{head('SWITCH OFF',S(0,.4,r));let u=k(.3,.45);nail(800,1-u*.93,170);coil(800,170,9,170,850,u>.3?'#a9a19b':CU);for(let i=0;i<5;i++){let q=k(.42+i*.012,.66+i*.012);disc(150+((i*37)%70)-20,935+i%3*46+235*q*q,24,'#aab3bb',INK,7)}line([[90,1290],[420,1290]],INK,12)},
+ (r,d,k)=>{head('SCRAPYARD CRANE',S(0,.4,r));let q=k(.1,.4),z=k(.72,.85),y=1000-190*q,yc=y+(1240-y-125)*z*z;line([[540,460],[540,y-150]],INK,14);line([[90,460],[900,460]],INK,30);line([[540,y-150],[430,y-86]],INK,9);line([[540,y-150],[650,y-86]],INK,9);rect(400,y-86,280,72,z>0?'#8a949d':RED,12,INK,11);poly([[330,yc+50],[340,yc-2],[430,yc-10],[470,yc-14],[640,yc-14],[690,yc-2],[770,yc+10],[780,yc+60],[330,yc+60]],'#efb12e',INK,11);disc(420,yc+62,36,'#3b444c',INK,8);disc(690,yc+62,36,'#3b444c',INK,8);line([[80,1290],[1000,1290]],INK,12)}
+])}
+</script>
