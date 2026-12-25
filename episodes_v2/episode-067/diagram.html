@@ -1,0 +1,14 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const BL='#2f6fd0',IC='#dff0fa',WA='#8fc3ea',CU='#c8743a';
+const ice=()=>rect(200,560,680,660,IC,26,INK,12);
+const ring=(x,y,R,w)=>{disc(x,y,R+w,WA,BL,6);disc(x,y,R,CU,INK,11)};
+const flake=(x,y,s,a)=>al(a,()=>[0,1.05,2.1].forEach(t=>line([[x-s*Math.cos(t),y-s*Math.sin(t)],[x+s*Math.cos(t),y+s*Math.sin(t)]],BL,6)));
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('PRESSURE MELTS ICE',S(0,.3,R));let u=k(.2,.6);rect(200,820,680,400,IC,26,INK,12);poly([[330,820],[750,820],[760,820+34*u],[740,820+88*u],[340,820+88*u],[320,820+34*u]],WA,BL,6*Math.min(1,u*9)+.01);rect(330,690+34*u,420,124,'#9aa3ab',14,INK,11);arrow(540,480,540,660+20*u,RED,34,k(.08,.25));txt('press',700,580,58,RED,'center',k(.15,.3));txt('melts',540,1010,60,BL,'center',k(.55,.7))},
+ (r,d,k)=>{head('ONE NARROW LINE',S(0,.4,r));rect(200,760,680,440,IC,26,INK,12);disc(540,738,26,CU,INK,9);let q=10*Math.sin(r*5);line([[540,500],[540,500]],INK,1);arrow(540,480+q,540,690+q,RED,40,k(.05,.2));let u=k(.3,.5);al(u,()=>{for(let i=-2;i<=2;i++){let a=Math.PI/2+i*.36;line([[540+55*Math.cos(a),738+55*Math.sin(a)],[540+(55+150*u)*Math.cos(a),738+(55+150*u)*Math.sin(a)]],RED,9)}});txt('1 kg',700,560,64,INK,'center',k(.1,.2))},
+ (r,d,k)=>{head('COPPER CARRIES HEAT',S(0,.4,r));rect(300,640,480,480,IC,26,INK,12);line([[110,1160],[110,880],[970,880],[970,1160]],INK,40);line([[110,1160],[110,880],[970,880],[970,1160]],CU,24);for(let i=0;i<4;i++){let v=(r*.45+i/4)%1,x=110+v*330;al(Math.min(1,4*v,4*(1-v))*k(.1,.25),()=>{disc(x,880,20,RED,INK,6);disc(1080-x,880,20,RED,INK,6)})}txt('warm',150,780,54,RED,'center',k(.15,.3));txt('warm',930,780,54,RED,'center',k(.15,.3));txt('ice',540,1040,60,BL)},
+ (r,d,k)=>{head('AROUND, THEN FROZEN',S(0,.4,r));ice();ring(540,900,120,34);for(const s of[-1,1])for(let i=0;i<6;i++){let v=(r*.3+i/6)%1,a=Math.PI/2-s*v*Math.PI;disc(540+137*Math.cos(a),900+137*Math.sin(a),12,'#fff',BL,5)}for(let i=0;i<5;i++)flake(420+i*60,670-20*Math.sin(i*1.7),22,k(.5+i*.05,.62+i*.05));txt('melts',540,1140,54,RED,'center',k(.05,.15));txt('freezes',540,512,54,BL,'center',k(.5,.65))},
+ (r,d,k)=>{head('MELT BELOW, FREEZE ABOVE',S(0,.4,r));ice();let y=640+480*k(.08,.92);for(let i=0;i<9;i++){let q=640+i*52;if(q<y-80)flake(540+14*Math.sin(i*2),q,15,.7)}ring(540,y,46,16);arrow(690,y-50,690,y+50,INK,22)},
+ (r,d,k)=>{head('WIRE, WEIGHT, WAIT',S(0,.4,r));rect(190,800,150,420,'#c99a62',10,INK,10);rect(740,800,150,420,'#c99a62',10,INK,10);rect(230,560,620,240,IC,24,INK,12);let y=560+200*k(.25,.95);line([[540,y],[540,y+290]],INK,16);line([[540,y],[540,y+290]],CU,9);disc(540,y,13,CU,INK,6);for(const s of[-1,1]){let x=540+s*62;rect(x-18,y+280,36,34,RED,6,INK,7);rect(x-46,y+314,92,170,WA,18,INK,9)}}
+])}
+</script>
