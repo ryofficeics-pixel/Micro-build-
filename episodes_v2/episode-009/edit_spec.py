@@ -9,6 +9,6 @@ EXPL=[("Here's why. Rubbing moves electrons, from the wool to the balloon.",["HE
  ("That grip takes hundreds of billions of electrons.",["THAT GRIP TAKES","*HUNDREDS OF BILLIONS","OF ELECTRONS."]),
  ("Storm clouds do it too. Ice rubs on ice, until lightning jumps.",["STORM CLOUDS","DO IT TOO.","ICE RUBS ON ICE,","*UNTIL LIGHTNING JUMPS."]),
  ("Try it. Rub a balloon on your sweater, and press it on a wall.",["*TRY IT.","RUB A BALLOON","ON YOUR SWEATER,","AND PRESS IT ON A WALL."])]
-PAY=('Y',50,61,"What would yours carry?",["*WHAT WOULD YOURS CARRY?"])
+PAY=('Y',44,67,"What would yours carry?",["*WHAT WOULD YOURS CARRY?"])
 CHORDS=[[43,50,55,62],[48,55,60,64],[41,48,57,60],[46,53,58,62]]
 FX=[('rustle','X0',.1,dict(d=2.0,g=.8)),('rustle','X0',2.2,dict(d=1.6,g=.7)),('rustle','C0',1.0,dict(d=1.6,g=.9)),('pop',2,.8,{}),('pop',3,1.2,dict(f=300)),('thud',4,2.6,dict(g=.5))]

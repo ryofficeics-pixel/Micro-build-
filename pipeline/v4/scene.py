@@ -7,8 +7,13 @@ epd,shot=sys.argv[-2:]; EP='ep'+epd.rstrip('/')[-3:]; ED=W+f'v4/{EP}/'; ST=runpy
 SRC=W+'v3/' if C_.get('src')=='v3' else ED; TAKE=C_.get('take',shot); PF=np.load(SRC+f'perf_{TAKE}.npz',allow_pickle=True) if not C_.get('cast') else {}
 # cast={name:('ep007:R' or 'v3:B',(x,y,z,turn deg),first frame)}: reuse any solved take, moved, turned about its own start point and time-shifted. x,y = where the pelvis stands on frame 1
 CAST={}
+def fill(A):
+    """a reused take shorter than the scene eases to a stop and plays back through itself instead of freezing"""
+    n=len(A)
+    if n>=T: return A[:T]
+    i=np.arange(T+24); v=np.abs((i+n-1)%(2*n-2)-(n-1)).astype(float); k=np.exp(-.5*(np.arange(-12,13)/4.5)**2); k/=k.sum(); w=np.convolve(np.pad(v,(12,0),mode='reflect',reflect_type='odd'),k,'valid')[:T]; w[:n-14]=np.arange(n-14); w=np.clip(w,0,n-1); j=np.minimum(w.astype(int),n-2); q=(w-j).reshape(-1,*[1]*(A.ndim-1)); return A[j]*(1-q)+A[j+1]*q
 for nm_,(tk_,mv_,o_,*pin_) in C_.get('cast',{}).items():      # 4th value 'grip': the point between his fists stays (nearly) still, the body swings below it
-    d_,k_=tk_.split(':'); d_=W+('v3/' if d_=='v3' else f'v4/{d_}/'); q_=np.load(d_+f'perf_{k_}.npz',allow_pickle=True); P_=q_[nm_+'_pose'].astype(float)[o_:]; P_=np.concatenate([P_,np.repeat(P_[-1:],max(0,T-len(P_)),0)])[:T]; nn_=list(q_[nm_+'_names']); c_=P_[PRE,nn_.index('pelvis'),:3,3].copy(); a_=math.radians(mv_[3]); G_=np.eye(4); G_[:3,:3]=[[math.cos(a_),-math.sin(a_),0],[math.sin(a_),math.cos(a_),0],[0,0,1]]; c_[2]=0
+    d_,k_=tk_.split(':'); d_=W+('v3/' if d_=='v3' else f'v4/{d_}/'); q_=np.load(d_+f'perf_{k_}.npz',allow_pickle=True); P_=q_[nm_+'_pose'].astype(float)[o_:]; P_=fill(P_); nn_=list(q_[nm_+'_names']); c_=P_[PRE,nn_.index('pelvis'),:3,3].copy(); a_=math.radians(mv_[3]); G_=np.eye(4); G_[:3,:3]=[[math.cos(a_),-math.sin(a_),0],[math.sin(a_),math.cos(a_),0],[0,0,1]]; c_[2]=0
     if len(mv_)>4: b_=math.radians(mv_[4]); G_[:3,:3]=np.array([[math.cos(b_),0,-math.sin(b_)],[0,1,0],[math.sin(b_),0,math.cos(b_)]])@G_[:3,:3]      # 5th value: uphill tilt along +x
     G_[:3,3]=np.array([mv_[0],mv_[1],mv_[2]])-G_[:3,:3]@c_
     P_=np.array([[M if n_.lower()=='root' else G_@M for n_,M in zip(nn_,F_)] for F_ in P_]); of_=np.zeros((T,3))
@@ -95,7 +100,7 @@ def clothes(name):
         if k=='DRIFT': continue
         o=bpy.data.objects[k]; Mi=np.array(o.matrix_world.inverted())[:3,:3]; A=C[k]+(D@Mi.T)[:,None]
         if G_ is not None:
-            Mw=np.array(o.matrix_world); A=((A@Mw[:3,:3].T+Mw[:3,3])@G_[:3,:3].T+G_[:3,3]-Mw[:3,3])@Mi.T; A=A[o_:]; A=np.concatenate([A,np.repeat(A[-1:],max(0,T-len(A)),0)])[:T]+(of_@Mi.T)[:,None]
+            Mw=np.array(o.matrix_world); A=((A@Mw[:3,:3].T+Mw[:3,3])@G_[:3,:3].T+G_[:3,3]-Mw[:3,3])@Mi.T; A=A[o_:]; A=fill(A)+(of_@Mi.T)[:,None]
             if MV_ is not None: A=(np.einsum('fij,fvj->fvi',MV_[:,:3,:3],A@Mw[:3,:3].T+Mw[:3,3])+MV_[:,None,:3,3]-Mw[:3,3])@Mi.T
         o.shape_key_clear() if o.data.shape_keys else None
         for m in list(o.modifiers):

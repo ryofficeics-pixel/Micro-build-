@@ -1,0 +1,473 @@
+{
+ "dur": 48.967,
+ "out": "MICRO_BUILD_EP011.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   1,
+   46,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   1,
+   109,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   128,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   1,
+   128,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "B",
+   1,
+   51,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   922
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   30,
+   85,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   57,
+   60
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Would you stand under this?",
+   [
+    [
+     "WOULD YOU STAND",
+     0
+    ],
+    [
+     "UNDER THIS?",
+     1
+    ]
+   ]
+  ],
+  [
+   1.715,
+   "The glass is upside down. The lid is just a card.",
+   [
+    [
+     "THE GLASS",
+     0
+    ],
+    [
+     "IS UPSIDE DOWN.",
+     0
+    ],
+    [
+     "THE LID IS",
+     0
+    ],
+    [
+     "JUST A CARD.",
+     1
+    ]
+   ]
+  ],
+  [
+   5.349,
+   "No glue. No tape. Bob checked. Twice.",
+   [
+    [
+     "NO GLUE.",
+     0
+    ],
+    [
+     "NO TAPE.",
+     0
+    ],
+    [
+     "BOB CHECKED.",
+     0
+    ],
+    [
+     "TWICE.",
+     1
+    ]
+   ]
+  ],
+  [
+   9.615,
+   "That water weighs as much as sixty five Bobs. Not a drop falls.",
+   [
+    [
+     "THAT WATER WEIGHS",
+     0
+    ],
+    [
+     "AS MUCH AS 65 BOBS.",
+     1
+    ],
+    [
+     "NOT A DROP FALLS.",
+     0
+    ]
+   ]
+  ],
+  [
+   13.884,
+   "So who is holding the card?",
+   [
+    [
+     "SO WHO IS HOLDING",
+     0
+    ],
+    [
+     "THE CARD?",
+     1
+    ]
+   ]
+  ],
+  [
+   15.55,
+   "Here's why. Air has weight, and it presses on everything, from every side.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "AIR HAS WEIGHT,",
+     0
+    ],
+    [
+     "AND IT PRESSES",
+     0
+    ],
+    [
+     "ON EVERYTHING,",
+     0
+    ],
+    [
+     "FROM EVERY SIDE.",
+     1
+    ]
+   ]
+  ],
+  [
+   20.186,
+   "The water pushes the card down. The air pushes it up, over a hundred times harder.",
+   [
+    [
+     "THE WATER PUSHES",
+     0
+    ],
+    [
+     "THE CARD DOWN.",
+     0
+    ],
+    [
+     "THE AIR PUSHES IT UP,",
+     0
+    ],
+    [
+     "OVER 100 TIMES HARDER.",
+     1
+    ]
+   ]
+  ],
+  [
+   25.593,
+   "There's air inside too. But the water slips down a hair, that air stretches, and its push gets weaker.",
+   [
+    [
+     "THERE'S AIR INSIDE TOO.",
+     0
+    ],
+    [
+     "BUT THE WATER",
+     0
+    ],
+    [
+     "SLIPS DOWN A HAIR,",
+     0
+    ],
+    [
+     "THAT AIR STRETCHES,",
+     0
+    ],
+    [
+     "AND ITS PUSH GETS WEAKER.",
+     1
+    ]
+   ]
+  ],
+  [
+   32.487,
+   "Water's own skin seals the edge, so no air sneaks in.",
+   [
+    [
+     "WATER'S OWN SKIN",
+     0
+    ],
+    [
+     "SEALS THE EDGE,",
+     0
+    ],
+    [
+     "SO NO AIR SNEAKS IN.",
+     1
+    ]
+   ]
+  ],
+  [
+   36.534,
+   "Suction cups work this way. The air outside holds them on.",
+   [
+    [
+     "SUCTION CUPS",
+     0
+    ],
+    [
+     "WORK THIS WAY.",
+     0
+    ],
+    [
+     "THE AIR OUTSIDE",
+     1
+    ],
+    [
+     "HOLDS THEM ON.",
+     0
+    ]
+   ]
+  ],
+  [
+   40.734,
+   "Try it over a sink. Fill a glass, hold a card on it, flip it, and let go.",
+   [
+    [
+     "TRY IT OVER A SINK.",
+     1
+    ],
+    [
+     "FILL A GLASS,",
+     0
+    ],
+    [
+     "HOLD A CARD ON IT,",
+     0
+    ],
+    [
+     "FLIP IT,",
+     0
+    ],
+    [
+     "AND LET GO.",
+     0
+    ]
+   ]
+  ],
+  [
+   46.444,
+   "So. Would you stand there now?",
+   [
+    [
+     "SO.",
+     0
+    ],
+    [
+     "WOULD YOU",
+     1
+    ],
+    [
+     "STAND THERE NOW?",
+     0
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   1.533,
+   {}
+  ],
+  [
+   "pop",
+   2.133,
+   {
+    "f": 300
+   }
+  ],
+  [
+   "pop",
+   3.533,
+   {
+    "f": 260
+   }
+  ],
+  [
+   "whoosh",
+   5.167,
+   {}
+  ],
+  [
+   "whoosh",
+   9.433,
+   {}
+  ],
+  [
+   "whoosh",
+   13.7,
+   {}
+  ],
+  [
+   "whoosh",
+   15.4,
+   {}
+  ],
+  [
+   "whoosh",
+   20.036,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "pop",
+   21.036,
+   {
+    "f": 220
+   }
+  ],
+  [
+   "pop",
+   22.836,
+   {}
+  ],
+  [
+   "whoosh",
+   25.443,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   32.337,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   36.384,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "pop",
+   37.984,
+   {
+    "f": 300
+   }
+  ],
+  [
+   "whoosh",
+   40.584,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   46.133,
+   {}
+  ]
+ ]
+}
