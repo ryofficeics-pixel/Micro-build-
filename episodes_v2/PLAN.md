@@ -13,7 +13,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 5 | Drinking straw | What really pushes juice up a straw? | Air pressure | done (40.7 s, 20.0 MB) |
 | 6 | Ice cube | Why does ice float? | Density: about nine tenths sits under water | done (39.4 s, 19.8 MB) |
 | 7 | Pencil rollers | How do you move a giant block? | Rolling resistance vs sliding friction | done (39.5 s, 19.9 MB) |
-| 8 | Tissue parachute | Could a tissue save your fall? | Drag and terminal speed | neck fixed, 37 s+ edit in progress |
+| 8 | Tissue parachute | Could a tissue save your fall? | Drag and terminal speed | done (39.2 s, 19.8 MB) |
 | 9 | Balloon and wool | Can a balloon pull you up a wall? | Static charge | scenes built, waiting to render |
 | 10 | Fridge magnet | Why does a magnet let go so suddenly? | Force falls steeply with distance | scenes and edit written |
 | 11 | Upside-down glass | Can a card hold up a glass of water? | Air pressure vs water weight | scenes and edit written |
