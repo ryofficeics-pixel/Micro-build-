@@ -11,7 +11,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 3 | Craft-stick seesaw | Can you lift something ten times your weight? | Lever arms | done (38.2 s, 19.9 MB) |
 | 4 | Eggshell | Could you stand on an egg? | Arches and shells turn load into squeeze | done (40.2 s, 20.1 MB) |
 | 5 | Drinking straw | What really pushes juice up a straw? | Air pressure | done (40.7 s, 20.0 MB) |
-| 6 | Ice cube | Why does ice float? | Density: about nine tenths sits under water | neck fixed, 37 s+ edit in progress |
+| 6 | Ice cube | Why does ice float? | Density: about nine tenths sits under water | done (39.4 s, 19.8 MB) |
 | 7 | Pencil rollers | How do you move a giant block? | Rolling resistance vs sliding friction | neck fixed, 37 s+ edit in progress |
 | 8 | Tissue parachute | Could a tissue save your fall? | Drag and terminal speed | neck fixed, 37 s+ edit in progress |
 | 9 | Balloon and wool | Can a balloon pull you up a wall? | Static charge | scenes built, waiting to render |
@@ -97,7 +97,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 89 | Belt and wheel | Can one wheel turn another without touching it? | Same rim speed, different turns | scripted; scenes not tested |
 | 90 | Hydraulic syringes | Can this little weight lift that big one? | Pressure is shared, area multiplies | scripted; scenes not tested |
 | 91 | Crane counterweight | Why doesn't a crane just fall over? | Balanced turning effects | scripted; scenes not tested |
-| 92 | Leaning tower | How far can books overhang? | Centre of mass over the edge | planned |
+| 92 | Leaning tower | How far can books hang over an edge? | Centre of mass over the edge | scripted; scenes not tested |
 | 93 | Tightrope pole | Why carry a long pole? | Moment of inertia slows the tip | planned |
 | 94 | Falling cat ruler | Which falls first, tall or short? | Taller things tip more slowly | planned |
 | 95 | Can race | Full or empty: which can rolls faster? | Rolling and moment of inertia | planned |
