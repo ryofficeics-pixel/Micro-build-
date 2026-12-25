@@ -11,4 +11,4 @@ EXPL=[("Here's why. A rope pulls equally hard along its whole length.",["HERE'S 
  ("Try it. Wind a string around two broom handles, and pull a friend closer.",["*TRY IT.","WIND A STRING","AROUND TWO BROOM HANDLES,","*AND PULL A FRIEND CLOSER."])]
 PAY=('Y',1,90,"What would you lift?",["*WHAT WOULD YOU LIFT?"])
 CHORDS=[[43,50,55,59],[41,48,57,60],[45,52,57,64],[40,47,55,59]]
-FX=[('tap','X0',.2,dict(g=.2)),('whoosh','W0',.3,dict(g=.25)),('tap','Z0',1.5,dict(g=.2)),('pop',2,1.8,{})]
+FX=[('pop','X0',.2,dict(g=.2)),('whoosh','W0',.3,dict(g=.25)),('pop','Z0',1.5,dict(g=.2)),('pop',2,1.8,{})]

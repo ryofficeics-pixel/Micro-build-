@@ -17,7 +17,10 @@ for nm_,(tk_,mv_,o_,*pin_) in C_.get('cast',{}).items():      # 4th value 'grip'
     cy_=C_.get('carry',{}).get(nm_); MV_=None      # carry={name: fn(frame)->(dx,dy,dz,turn rad about the world z axis)}: moved along by something (after everything else)
     if cy_:
         MV_=np.zeros((T,4,4))
-        for i_ in range(T): x_,y_,z_,r_=cy_(F0+i_); MV_[i_]=[[math.cos(r_),-math.sin(r_),0,x_],[math.sin(r_),math.cos(r_),0,y_],[0,0,1,z_],[0,0,0,1]]
+        for i_ in range(T):
+            q_=cy_(F0+i_)
+            if len(np.shape(q_))==2: MV_[i_]=np.array(q_); continue      # a full 4x4 is also accepted
+            x_,y_,z_,r_=q_; MV_[i_]=[[math.cos(r_),-math.sin(r_),0,x_],[math.sin(r_),math.cos(r_),0,y_],[0,0,1,z_],[0,0,0,1]]
         for i_,n_ in enumerate(nn_):
             if n_.lower()!='root': P_[:,i_]=MV_@P_[:,i_]
         PF[nm_+'_pose']=P_

@@ -1,6 +1,7 @@
 """props.py : shared set-building kit for stage.py files. K=Kit(G) inside set_(G); units: 1 = 4 cm."""
 import math,numpy as np
-smooth=lambda a,b,x:(lambda t:t*t*(3-2*t))(min(1,max(0,(x-a)/(b-a))))
+def smooth(a,b,x):
+    t=np.clip((np.asarray(x,float)-a)/(b-a),0,1); t=t*t*(3-2*t); return t if t.ndim else float(t)
 class Kit:
     def __init__(s,G): s.G=G; s.bpy,s.V,s.M,s.col,s.nt=(G[k] for k in('bpy','Vector','Matrix','col','nt')); s.F0,s.T=G['F0'],G['T']
     def mat(s,name,c,rough=.5,coat=0,spec=None,metal=0,trans=0,ior=1.45,sss=0,sssr=(.1,.05,.03),emit=None,noise=None,bump=None,alpha=None):
@@ -66,3 +67,21 @@ class Kit:
         for o in s.bpy.data.objects:
             if o.parent is None and not o.name.startswith('Luna'): o.matrix_world=T@o.matrix_world
 B=dict(N=60,who=['Luna'],src='v3',close=1,bounce=((.3,-3.2,2.0),(2.7,.1,1.35),165))      # the standard Luna close-up
+
+def strip(K,name,C,W,H,mat,up=(0,0,1),n=10,p=.55):
+    """solid bar along centre points C with width W[i] and height H[i], rounded cross-section"""
+    C=np.asarray(C,float); T=np.gradient(C,axis=0); T/=np.linalg.norm(T,axis=1)[:,None]; S=np.cross(np.asarray(up,float),T); S/=np.linalg.norm(S,axis=1)[:,None]; U=np.cross(T,S); a=np.linspace(0,2*np.pi,n,endpoint=False)+np.pi/n; c=np.sign(np.cos(a))*np.abs(np.cos(a))**p; s=np.sign(np.sin(a))*np.abs(np.sin(a))**p; W=np.broadcast_to(W,len(C)); H=np.broadcast_to(H,len(C))
+    V=(C[:,None]+S[:,None]*(W[:,None]/2*c)[...,None]+U[:,None]*(H[:,None]/2*s)[...,None]).reshape(-1,3); m=len(C); F=[(i*n+j,i*n+(j+1)%n,(i+1)*n+(j+1)%n,(i+1)*n+j) for i in range(m-1) for j in range(n)]+[tuple(range(n))[::-1],tuple((m-1)*n+j for j in range(n))]; return K.mesh(name,V,F,mat)
+def rot(P,ax,a):
+    """4x4 turn by a about axis ax through point P"""
+    x,y,z=np.asarray(ax,float)/np.linalg.norm(ax); c,s=math.cos(a),math.sin(a); q=1-c; m=np.eye(4); m[:3,:3]=[[c+x*x*q,x*y*q-z*s,x*z*q+y*s],[y*x*q+z*s,c+y*y*q,y*z*q-x*s],[z*x*q-y*s,z*y*q+x*s,c+z*z*q]]; m[:3,3]=np.asarray(P,float)-m[:3,:3]@np.asarray(P,float); return m
+def ride(K,objs,fn):
+    """objects built in world space follow a 4x4 per frame"""
+    r=K.bpy.data.objects.new(objs[0].name+'_root',None); K.col.objects.link(r); r.rotation_mode='QUATERNION'
+    for o in objs: o.parent=r
+    p=None
+    for f in range(K.F0,K.F0+K.T):
+        from mathutils import Matrix; m=Matrix(np.asarray(fn(f)).tolist()); q=m.to_quaternion()
+        if p and p.dot(q)<0: q.negate()
+        p=q.copy(); r.rotation_quaternion=q; r.location=m.to_translation(); r.keyframe_insert('rotation_quaternion',frame=f); r.keyframe_insert('location',frame=f)
+    return r
