@@ -36,7 +36,8 @@ Episode list: `PLAN.md`.
 6. `pipeline/v4/run/ready.sh NNN` lays out, draws and audio-checks; `need.py` lists lines too long for their shot. `master2.sh` then builds, renders, finishes and cleans up in episode order.
 7. Look at the contact sheet and at legs, hands and cloth at full size before sending: the automatic checks do not see a trouser leg that has ridden up. Hard knee bends need `INNER=.045 CQ=8 QL=16 HOLD=16` in `cloth.py`. `PATCH` + `PATCH_OBJS` re-renders just those parts.
 8. Memory: two render processes plus one more Blender is the limit; not together with narration.
-9. Standing cameras (`cam.py`): the background picture is rendered without anything that moves. Every frame then redraws only the outlines of the moving things and of the shadows they throw (sun direction, onto whatever stands still). Glass, water and mirror-like metal stay in the background picture and are always redrawn whole, because what is seen through them changes. `grow=40` widens the outlines when things move behind glass.
+9. Tools in `pipeline/v4/run/` are the copies used in production; paths at their top point to the work folder.
+10. Standing cameras (`cam.py`): the background picture is rendered without anything that moves. Every frame then redraws only the outlines of the moving things and of the shadows they throw (sun direction, onto whatever stands still). Glass, water and mirror-like metal stay in the background picture and are always redrawn whole, because what is seen through them changes. `grow=40` widens the outlines when things move behind glass.
 
 ## Render speed (2026-12-25)
 - `cam.py` renders 40 % of the sample count in the lists (`SPP_K`), each frame with its own random pattern; the still background picture gets 40 samples. `finish.py` removes the noise with `temporal.py`: neighbours moved into place, used only where they agree.
@@ -44,3 +45,19 @@ Episode list: `PLAN.md`.
 - No help, not used: ribbon hair, fewer bounces, no light tree, faster denoiser. Fast GI changes the light (looks wrong).
 - Background jobs next to a render: `nice` alone does nothing (Linux groups processes per session); write 8 to `/proc/$$/autogroup` in the job's shell. Without it frames took twice as long.
 - `edit_spec.py`: the third value of a shot is the MOST frames it may use, not its last frame; `auto.py` also stops at the end of the scene.
+- Standing cameras: `render.sh` renders every second frame, `between.py` computes the ones in between from both neighbours and keeps only those where the two agree; the rest are rendered. Never for moving cameras.
+- Shot keys: `full=True` = standing camera but the light changes, so the whole picture is rendered; `every=True` = never compute frames (one-frame flashes such as a spark).
+
+## Checking and framing
+- `run/quick.sh NNN..` builds an episode with stand-ins (green = Bob, blue = Luna), renders 2-4 small frames per shot in about a minute; `run/stk.sh NNN..` stacks the sheets. Run it on every new or changed scene.
+- `run/frame.py NNN "A=7 W=6.6"` sets how many units fit across the picture. Wide shot 6.4-8.8, medium 5.6-7.8. The experiment fills most of the width.
+- People stand at the sides (|x| about 2.3-3.2) or low in front (y about -2.7) under a raised camera. They must never cover the experiment.
+- Clear water jets and splashes need a tint; dark episodes keep a fill light so props stay readable.
+- `props.tank()`: rings near each rim keep the glass flat. Without them a wall goes black when seen from above.
+- Moving light is found and reported by `cam.py`: give that shot `full=True`.
+
+## Sound names (`edit_spec.py` FX)
+step, whoosh, pop, splash, thud, chime, hum (600 Hz at most, gain .3-.8), rustle. No ticks.
+
+## Drawings (`diagram.html`)
+x 60-1020, y 420-1300, US spelling. Do not reuse names already declared in `dlib.js` (F X al at books chg cl dash disc line load play poly rect sec table arrow bg book head img init pop txt back IMG L S INK RED YEL GRN BLUE).
