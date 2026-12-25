@@ -1,0 +1,15 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const BL='#2f6fd0',LB='#7db7e8',OR='#ef9a2a';
+const dryer=(x,y,s=1)=>{X.save();X.translate(x,y);X.scale(s,s);rect(20,60,230,80,'#1f7f86',26,INK,9);poly([[-110,170],[110,170],[110,40],[60,-40],[-60,-40],[-110,40]],'#1f7f86',INK,9);poly([[-60,-40],[60,-40],[36,-120],[-36,-120]],'#26303a',INK,8);X.restore()};
+const wind=(x,y0,y1,r,w0=26,w1=95,n=18)=>{for(let i=0;i<n;i++){let u=(r*.7+i*.618)%1,o=((i*7)%5-2)/2,q=u**.8;let x_=x+o*(w0+(w1-w0)*q),y_=y0+(y1-y0)*q;X.save();X.globalAlpha*=1-u*.8;line([[x_,y_+22],[x_,y_-22]],LB,9);X.restore()}};
+const flow=(cx,cy,R,r,n,len=230)=>{for(let i=0;i<n;i++){let q=R+26+i*44,a=Math.PI+1.05,P=[];for(let y=1290;y>cy;y-=20)P.push([cx-q,y]);for(let t=Math.PI;t<=a;t+=.05)P.push([cx+q*Math.cos(t),cy+q*Math.sin(t)]);let [x,y]=P[P.length-1];P.push([x-Math.sin(a)*len,y+Math.cos(a)*len]);X.save();X.setLineDash([54,30]);X.lineDashOffset=-r*160;line(P,LB,14);X.restore()}};
+const bez=(P,c,w)=>{X.beginPath();X.moveTo(...P[0]);X.bezierCurveTo(...P[1],...P[2],...P[3]);X.strokeStyle=c;X.lineWidth=w;X.lineCap='round';X.stroke()};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('PUSH UP = PULL DOWN',S(0,.3,R));dryer(540,1130);wind(540,1000,800,r,30,60);let y=690+10*Math.sin(r*3);disc(540,y,95,OR,INK,10);arrow(720,y+80,720,y-120,BL,28,k(.15,.3));arrow(360,y-80,360,y+120,RED,28,k(.35,.5));txt('wind',860,y,58,BL,'center',k(.2,.35));txt('weight',200,y,58,RED,'center',k(.4,.55))},
+ (r,d,k)=>{head('WEAKER HIGHER UP',S(0,.4,r));dryer(420,1180,.9);[[1000,190],[840,140],[680,100],[520,66]].forEach(([y,h],i)=>al(k(.05+.06*i,.15+.06*i),()=>arrow(760,y+h/2,760,y-h/2,BL,24)));let y=745+150*Math.exp(-r*.8)*Math.cos(r*4);wind(420,1060,520,r,24,110);disc(420,y,75,OR,INK,9);dash([[520,745],[800,745]],GRN,8);txt('too weak',930,530,42,INK,'center',k(.45,.55));txt('too strong',930,1010,42,INK,'center',k(.45,.55));txt('just right',930,760,42,GRN,'center',k(.5,.6))},
+ (r,d,k)=>{head('THE AIR CLINGS AND BENDS',S(0,.4,r));disc(640,860,190,OR,INK,11);al(k(.05,.3),()=>flow(640,860,190,r,4));txt('wind',330,1370,58,BL,'center',k(.1,.2))},
+ (r,d,k)=>{head('AIR OUT, BALL IN',S(0,.4,r));disc(640-60*k(.5,.9),860,170,OR,INK,11);flow(640-60*k(.5,.9),860,170,r,3,150);arrow(790,560,900,500,BL,26,k(.15,.3));arrow(560-60*k(.5,.9),860,380,860,RED,34,k(.4,.55));txt('wind goes out',800,440,52,BL,'center',k(.2,.3));txt('ball goes in',190,620,52,RED,'center',k(.45,.6))},
+ (r,d,k)=>{head('IT HOLDS ON',S(0,.4,r));let a=.42*k(.1,.5);X.save();X.translate(420,1130);X.rotate(a);dryer(0,0,.9);wind(0,-110,-520,r,24,90);disc(0-0,-400,72,OR,INK,9);X.restore()},
+ (r,d,k)=>{head('TRY IT AT HOME',S(0,.4,r));dryer(540,1130);let u=k(.2,.4);wind(540,1000,560,r,30,90);disc(540+190*(1-u),700+12*Math.sin(r*3),70,OR,INK,9);disc(560,1230,16,BL,INK,5);txt('cool',310,1250,56,BL,'center',k(.4,.5));txt('ball',760,700,56,INK,'center',k(.45,.55))}
+])}
+</script>

@@ -56,7 +56,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 48 | Two metronomes | How do they agree without talking? | Coupled oscillators synchronise | scripted; scenes not tested |
 | 49 | Slinky drop | Why does the bottom wait to fall? | Falling information travels as a wave | scripted; scenes not tested |
 | 50 | Hover disc (was dry ice puck) | What makes it glide with no wheels? | Air film removes friction | scripted; scenes not tested |
-| 51 | Hair dryer ball | What keeps the ball floating in the air? | Fast air curves round a ball and holds it | planned |
+| 51 | Hair dryer ball | What keeps the ball floating in the air? | Fast air curves round a ball and holds it | scripted; scenes not tested |
 | 52 | Paper strip lift | Can blowing down make paper rise? | Moving air turned by a surface gives lift | planned |
 | 53 | Paper plane | Why won't a flat sheet fly far? | Centre of mass ahead of centre of lift | planned |
 | 54 | Paper helicopter | How does a leaf land softly? | Autorotation | planned |
