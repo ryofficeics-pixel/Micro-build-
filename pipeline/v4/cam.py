@@ -55,10 +55,68 @@ if LOCK:
         s.frame_set((a_+b_)//2); q_=PL[:-4]+f'.{os.getpid()}.tmp.png'; r.filepath=q_; r.use_border=False; bpy.ops.render.render(write_still=True); os.replace(q_,PL) if not os.path.exists(PL) else os.remove(q_)
     PL=Image.open(PL).convert('RGB'); x0,y0,x1,y1=LB; r.use_border=LB!=(0,0,w_,h_); r.use_crop_to_border=False; r.border_min_x,r.border_max_x,r.border_min_y,r.border_max_y=x0/w_,x1/w_,1-y1/h_,1-y0/h_
     g=16; MK=Image.new('L',(w_,h_)); MK.paste(255,(x0+g if x0 else 0,y0+g if y0 else 0,x1-g if x1<w_ else w_,y1-g if y1<h_ else h_)); MK=MK.filter(ImageFilter.GaussianBlur(5)); q=np.zeros((h_,w_),np.uint8); q[y0+2 if y0 else 0:y1-2 if y1<h_ else h_,x0+2 if x0 else 0:x1-2 if x1<w_ else w_]=1; MK=Image.fromarray(np.asarray(MK)*q)
+    # MASK: per frame only the outlines of moving things and of the shadows they throw are rendered. A black card near the lens, with holes cut for them, covers the rest (a ray that meets it costs nothing)
+    from PIL import ImageDraw; from mathutils.geometry import convex_hull_2d; Mi=np.array(co.matrix_world.inverted()); Mw=co.matrix_world.copy(); MV=set(mv); MN={o.name for o in mv}; HU={}; CL=8; GRW=float(C.get('grow',26))
+    sun=next((o for o in bpy.data.objects if o.type=='LIGHT' and o.data.type=='SUN' and not o.hide_render),None); SD=(sun.matrix_world.to_3x3()@Vector((0,0,-1))).normalized() if sun else None
+    foc_=c.dof.focus_distance; CD=1.2; cb=c.lens/1000/(2*c.dof.aperture_fstop)*(1/CD-1/foc_)*k if c.dof.use_dof else 0; blur=lambda z:c.lens/1000/(2*c.dof.aperture_fstop)*abs(1/z-1/foc_)*k if c.dof.use_dof else 0
+    cm=bpy.data.materials.new('mask'); cm.use_nodes=True; nt_=cm.node_tree; nt_.nodes.clear(); em=nt_.nodes.new('ShaderNodeEmission'); em.inputs[1].default_value=0; ou=nt_.nodes.new('ShaderNodeOutputMaterial'); nt_.links.new(em.outputs[0],ou.inputs[0]); card=bpy.data.objects.new('maskcard',bpy.data.meshes.new('maskcard')); s.collection.objects.link(card); card.data.materials.append(cm); card.matrix_world=Mw
+    for q_ in('diffuse','glossy','transmission','shadow','volume_scatter'): setattr(card,'visible_'+q_,False)
+    def hulls(f):
+        """pixel outlines (with blur margin) of every moving part and of its sun shadow on whatever stands still"""
+        if f in HU: return HU[f]
+        s.frame_set(f); dg=bpy.context.evaluated_depsgraph_get(); out_=[]; card.hide_viewport=True
+        def px(P): Q=P@Mi[:3,:3].T+Mi[:3,3]; ok=-Q[:,2]>.15; Q=Q[ok]; return (np.stack([w_/2+k*Q[:,0]/-Q[:,2],h_/2-k*Q[:,1]/-Q[:,2]],1),-Q[:,2]) if len(Q) else (np.zeros((0,2)),np.zeros(0))
+        def add(P,m):
+            p,z=px(P)
+            if len(p)<1: return
+            p=np.clip(p,-300,max(w_,h_)+300); m=m+float(blur(z.mean())); q=[tuple(map(float,a)) for a in p]; h=[q[i] for i in convex_hull_2d(q)] if len(q)>2 else q; out_.append((h,m))
+        for o in mv:
+            e=o.evaluated_get(dg); d_=e.data; n_=len(d_.vertices) if o.type=='MESH' else 0
+            if n_: P_=np.empty(n_*3,np.float32); d_.vertices.foreach_get('co',P_); P_=P_.reshape(-1,3)[::max(1,n_//1500)]
+            else: P_=np.array([tuple(q) for q in e.bound_box])
+            W_=np.array(e.matrix_world); P_=P_@W_[:3,:3].T+W_[:3,3]
+            if P_[:,2].max()<-.5: continue
+            add(P_,GRW)
+            if SD is None or not o.visible_shadow or o.name.endswith(('strands','groom')): continue
+            G_=[]
+            for p in P_[::max(1,len(P_)//160)]:
+                a=Vector(p)+SD*.004
+                for _ in range(10):
+                    hit,loc,nr,ix,ob,mt=s.ray_cast(dg,a,SD,distance=14)
+                    if not hit: break
+                    if ob.name in MN or not ob.visible_shadow and ob.name not in MN: a=loc+SD*.004; continue
+                    G_.append(tuple(loc)); break
+            if G_: 
+                G_=np.array(G_)      # split by height so a shadow that climbs a block does not become one huge outline
+                for lo in np.unique(np.round(G_[:,2]*2)): add(G_[np.round(G_[:,2]*2)==lo],GRW+6)
+        card.hide_viewport=False; HU[f]=out_; return out_
+    def mask(f):
+        im=Image.new('L',(w_//CL+1,h_//CL+1)); D=ImageDraw.Draw(im)
+        for g_ in(f-1,f,f+1):
+            for h,m in hulls(min(max(g_,1),N)):
+                q=[(x/CL,y/CL) for x,y in h]; r_=m/CL
+                if len(q)>2: D.polygon(q,fill=255)
+                D.line(q+q[:1],fill=255,width=max(1,int(round(2*r_)))) if len(q)>1 else None
+                for x,y in q: D.ellipse((x-r_,y-r_,x+r_,y+r_),fill=255)
+        for g_ in [q for q in HU if q<f-1 or q>f+1]: del HU[g_]
+        return np.asarray(im)>127
+    def cut(f):
+        """set the card and the render border for frame f; returns the blend mask"""
+        m=mask(f); s.frame_set(f); V=[];F=[]; X_=lambda x:(x*CL-w_/2)/k*CD; Y_=lambda y:(h_/2-y*CL)/k*CD
+        for y in range(m.shape[0]):
+            r_=np.r_[True,m[y],True]; e=np.flatnonzero(np.diff(r_.astype(int)))
+            for a,b in zip(e[::2],e[1::2]): n=len(V); V+=[(X_(a),Y_(y+1),-CD),(X_(b),Y_(y+1),-CD),(X_(b),Y_(y),-CD),(X_(a),Y_(y),-CD)]; F.append((n,n+1,n+2,n+3))
+        me=card.data; me.clear_geometry(); me.from_pydata(V,[],F); me.update(); ys,xs=np.nonzero(m); a0,a1,b0,b1=max(0,xs.min()*CL),min(w_,(xs.max()+1)*CL),max(0,ys.min()*CL),min(h_,(ys.max()+1)*CL)
+        r.use_border=True; r.border_min_x,r.border_max_x,r.border_min_y,r.border_max_y=a0/w_,a1/w_,1-b1/h_,1-b0/h_
+        im=Image.fromarray((m*255).astype(np.uint8)).resize((m.shape[1]*CL,m.shape[0]*CL),0).crop((0,0,w_,h_)); er=int(cb+8)|1
+        a=np.asarray(im.filter(ImageFilter.BoxBlur(er)),float)      # fully inside only
+        a=Image.fromarray((np.clip((a-250)*51,0,255)).astype(np.uint8)).filter(ImageFilter.GaussianBlur(3)); return a,float(m.mean())
 for f in eval(frames):
     p=f'{out}/{v}_{f:04d}.png'
     if os.path.exists(p) and os.path.getsize(p)>5000: continue
-    t=time.time(); s.frame_set(f); r.filepath=p[:-4]+'.tmp.png'
+    t=time.time(); s.frame_set(f); sh=0
+    if LOCK: MK,sh=cut(f)
+    r.filepath=p[:-4]+'.tmp.png'
     if OLD:
         old=f'{OLD}/{v}_{f:04d}.png'; b=area(f) if os.path.exists(old) else 0      # frame never finished: render all of it
         if b is None: shutil.copy(old,p); print('KEPT',v,f,flush=True); continue
@@ -68,4 +126,4 @@ for f in eval(frames):
     if LOCK and r.use_border: o_=PL.copy(); o_.paste(Image.open(r.filepath).convert('RGB'),(0,0),MK); o_.save(r.filepath)
     if OLD and b:
         n_=Image.open(r.filepath).convert('RGB'); o_=Image.open(old).convert('RGB'); assert n_.size==o_.size==(w_,h_),(n_.size,o_.size); g=16; m=Image.new('L',(w_,h_)); m.paste(255,(x0+g if x0 else 0,y0+g if y0 else 0,x1-g if x1<w_ else w_,y1-g if y1<h_ else h_)); m=m.filter(ImageFilter.GaussianBlur(5)); q=np.zeros((h_,w_),np.uint8); q[y0+2 if y0 else 0:y1-2 if y1<h_ else h_,x0+2 if x0 else 0:x1-2 if x1<w_ else w_]=1; m=Image.fromarray(np.asarray(m)*q); o_.paste(n_,(0,0),m); o_.save(r.filepath)
-    os.replace(p[:-4]+'.tmp.png',p); print('FRAME',v,f,round(time.time()-t,1),flush=True)
+    os.replace(p[:-4]+'.tmp.png',p); print('FRAME',v,f,round(time.time()-t,1),f'share {sh:.2f}' if LOCK else '',flush=True)
