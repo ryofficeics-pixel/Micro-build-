@@ -60,7 +60,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 52 | Paper strip lift | Can blowing down make paper rise? | Moving air turned by a surface gives lift | scripted; scenes not tested |
 | 53 | Paper plane | Why won't a flat sheet fly far? | Centre of mass ahead of centre of lift | scripted; scenes not tested |
 | 54 | Paper helicopter | How does a leaf land softly? | Autorotation | scripted; scenes not tested |
-| 55 | Balloon rocket | Can a balloon become a rocket? | Action and reaction | planned |
+| 55 | Balloon rocket | Can a balloon become a rocket? | Action and reaction | scripted; scenes not tested |
 | 56 | Boat of foil | How can metal float? | Displaced water: shape beats material | planned |
 | 57 | Salt and egg | Can salt lift an egg? | Denser liquid, more buoyancy | planned |
 | 58 | Oil and water | Why won't they stay mixed? | Density and unlike molecules | planned |
