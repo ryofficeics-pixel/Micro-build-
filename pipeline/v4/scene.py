@@ -8,7 +8,9 @@ SRC=W+'v3/' if C_.get('src')=='v3' else ED; TAKE=C_.get('take',shot); PF=np.load
 # cast={name:('ep007:R' or 'v3:B',(x,y,z,turn deg),first frame)}: reuse any solved take, moved, turned about its own start point and time-shifted. x,y = where the pelvis stands on frame 1
 CAST={}
 for nm_,(tk_,mv_,o_) in C_.get('cast',{}).items():
-    d_,k_=tk_.split(':'); d_=W+('v3/' if d_=='v3' else f'v4/{d_}/'); q_=np.load(d_+f'perf_{k_}.npz',allow_pickle=True); P_=q_[nm_+'_pose'].astype(float)[o_:]; P_=np.concatenate([P_,np.repeat(P_[-1:],max(0,T-len(P_)),0)])[:T]; nn_=list(q_[nm_+'_names']); c_=P_[PRE,nn_.index('pelvis'),:3,3].copy(); a_=math.radians(mv_[3]); G_=np.eye(4); G_[:3,:3]=[[math.cos(a_),-math.sin(a_),0],[math.sin(a_),math.cos(a_),0],[0,0,1]]; c_[2]=0; G_[:3,3]=np.array([mv_[0],mv_[1],mv_[2]])-G_[:3,:3]@c_
+    d_,k_=tk_.split(':'); d_=W+('v3/' if d_=='v3' else f'v4/{d_}/'); q_=np.load(d_+f'perf_{k_}.npz',allow_pickle=True); P_=q_[nm_+'_pose'].astype(float)[o_:]; P_=np.concatenate([P_,np.repeat(P_[-1:],max(0,T-len(P_)),0)])[:T]; nn_=list(q_[nm_+'_names']); c_=P_[PRE,nn_.index('pelvis'),:3,3].copy(); a_=math.radians(mv_[3]); G_=np.eye(4); G_[:3,:3]=[[math.cos(a_),-math.sin(a_),0],[math.sin(a_),math.cos(a_),0],[0,0,1]]; c_[2]=0
+    if len(mv_)>4: b_=math.radians(mv_[4]); G_[:3,:3]=np.array([[math.cos(b_),0,-math.sin(b_)],[0,1,0],[math.sin(b_),0,math.cos(b_)]])@G_[:3,:3]      # 5th value: uphill tilt along +x
+    G_[:3,3]=np.array([mv_[0],mv_[1],mv_[2]])-G_[:3,:3]@c_
     P_=np.array([[M if n_.lower()=='root' else G_@M for n_,M in zip(nn_,F_)] for F_ in P_]); PF[nm_+'_names']=np.array(nn_); PF[nm_+'_pose']=P_; CAST[nm_]=(d_+f'cl_{k_}_{nm_}.npz',G_,o_)
 rng=np.random.default_rng(7); random.seed(7)
 bpy.ops.wm.read_factory_settings(use_empty=True); s=bpy.context.scene; s.render.fps=30; s.frame_start,s.frame_end=1,N; col=s.collection
