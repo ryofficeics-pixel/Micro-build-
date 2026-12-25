@@ -12,7 +12,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 4 | Eggshell | Could you stand on an egg? | Arches and shells turn load into squeeze | done (40.2 s, 20.1 MB) |
 | 5 | Drinking straw | What really pushes juice up a straw? | Air pressure | done (40.7 s, 20.0 MB) |
 | 6 | Ice cube | Why does ice float? | Density: about nine tenths sits under water | done (39.4 s, 19.8 MB) |
-| 7 | Pencil rollers | How do you move a giant block? | Rolling resistance vs sliding friction | neck fixed, 37 s+ edit in progress |
+| 7 | Pencil rollers | How do you move a giant block? | Rolling resistance vs sliding friction | done (39.5 s, 19.9 MB) |
 | 8 | Tissue parachute | Could a tissue save your fall? | Drag and terminal speed | neck fixed, 37 s+ edit in progress |
 | 9 | Balloon and wool | Can a balloon pull you up a wall? | Static charge | scenes built, waiting to render |
 | 10 | Fridge magnet | Why does a magnet let go so suddenly? | Force falls steeply with distance | scenes and edit written |

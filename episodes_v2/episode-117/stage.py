@@ -23,7 +23,7 @@ def skirt(n,seed):      # grains that run down round the lifted tube
     for f in range(-39,N+3):
         zg=column(f)[0]; s=(f-T0)/30; P=np.full((n,3),-9.); r=r0+np.minimum(3.6*s,q*zg/TA); k=(s>=0)&(s<.45)&(zg>.02); P[k]=np.c_[X3+r[k]*np.cos(th[k]),r[k]*np.sin(th[k]),ZT+zg-TA*(r[k]-r0)+.008]; out.append(P)
     return np.array(out,'f4')
-who=dict(Bob=('ep005:K',(-1.35,-2.15,0,-25),0),Luna=('ep009:U',(2.35,-2.35,0,-158),0)); bn=((-1.2,-6.4,4.2),(0,-.2,1.5),300)
+who=dict(Bob=('ep005:K',(-2.70,-1.45,0,-42),0),Luna=('ep009:U',(3.05,-1.75,0,-150),0)); bn=((-1.2,-6.4,4.2),(0,-.2,1.5),300)
 SHOTS=dict(T=dict(N=N,who=['Bob','Luna'],cast=who,bounce=bn))
 def set_(G_):
     K=Kit(G_); K.park(); TT=range(K.F0,K.F0+K.T); sd=K.mat('sand',(.74,.55,.31),rough=.82,noise=(42.,(.56,.39,.20),8.),bump=(105.,.6)); gr=K.mat('grain',(.80,.62,.38),rough=.7); br=K.mat('brass',(.80,.56,.20),rough=.2,metal=1); st=K.mat('steel',(.74,.74,.76),rough=.2,metal=1); wx=K.wood('beamw',(.18,.09,.04),(.38,.21,.10),axis=0,rough=.45); wz=K.wood('postw',(.18,.09,.04),(.38,.21,.10),axis=2,rough=.45); nv=K.mat('board',(.018,.045,.12),rough=.55); wh=K.mat('chalk',(.85,.85,.82),rough=.7); tr=K.mat('tray',(.55,.56,.57),rough=.4,coat=.2); co=K.mat('cordm',(.80,.74,.60),rough=.8)

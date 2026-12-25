@@ -96,7 +96,7 @@ def set_(G_):
     bm,t_,p_=K.nt('bulb'); I=p_.inputs; I['Base Color'].default_value=(.93,.92,.88,1); I['Roughness'].default_value=.12; I['Coat Weight'].default_value=.6; I['Emission Color'].default_value=(1.,.66,.30,1)
     bu=K.lathe('bulb',tight([(.105,-.22),(.12,-.16),(.19,-.07),(.245,.03),(.262,.12),(.245,.22),(.19,.31),(.10,.37),(0,.385)],e=.006),bm,(LX,.02,LZ),96); bu.visible_shadow=False; ld=K.bpy.data.lights.new('lamp','POINT'); ld.color=(1.,.70,.38); ld.shadow_soft_size=.12; lo=K.bpy.data.objects.new('lamp',ld); K.col.objects.link(lo); lo.location=(LX,-.02,LZ+.10)
     for f in TT:
-        e=I['Emission Strength']; e.default_value=7.*glow(f); e.keyframe_insert('default_value',frame=f); ld.energy=260*glow(f)+1e-4; ld.keyframe_insert('energy',frame=f)
+        e=I['Emission Strength']; e.default_value=3.6*glow(f); e.keyframe_insert('default_value',frame=f); ld.energy=85*glow(f)+1e-4; ld.keyframe_insert('energy',frame=f)
 def faces(G_,shot): watch(G_,60,True)
 if __name__=='__main__':
     print('ramps',[(k,round(a),round(b)) for k,a,b,*_ in TRK],'hits',round(THIT,1),'speed',round(VHIT,1),'| push',round(TB,1),'edge',round(TE,1),'cup at x',round(XC,2),'arm',PX+AR,'frame',round(TC,1),'| weight',round(VW*4,2),'cm/s, wheel turns/s',round(VW/DRUM/6.283,2),'generator',round(VW/DRUM*WR/GR/6.283,2)); print(np.degrees(dominoes(TB+30)).round()); print([(f,)+tuple(round(float(q),2) for q in marble(f)) for f in(20,30,38,42,44,60,66,80,88)])

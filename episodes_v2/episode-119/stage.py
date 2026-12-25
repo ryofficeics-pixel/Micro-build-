@@ -1,12 +1,12 @@
 """Ep 119: a light panel, a rubber duck, and two polarizing sheets in front of it. The front one turns a quarter: the light goes out. Then a third sheet, held slantwise, is slid in between, and the duck is back. Units: 1 = 4 cm; z 0 = desk."""
 import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,watch,tight
-BOOKS=[]; DESK_Z=0.; TOP=0.; N=310; ZC=1.85; RB=.95; HA=1.16; YP,YD,YA,Y3,YB=1.35,.72,.18,.03,-.12; H3=.46      # centre height; front film; half size of the back film; depths of panel, duck, films; half size of the third sheet
+BOOKS=[]; DESK_Z=0.; TOP=0.; N=310; ZC=1.85; RB=.95; HA=1.16; YP,YD,YA,Y3,YB=1.35,.72,.18,.03,-.12; H3=.58      # centre height; front film; half size of the back film; depths of panel, duck, films; half size of the third sheet
 turn=lambda f:math.pi/2*(.5-.5*math.cos(math.pi*min(1,max(0,(f-34)/70))))      # of the front film
 x3=lambda f:2.42*(1-sm(166,206,f))      # the third sheet slides in
 LEAK=.0025      # what a good crossed pair still lets through
 two=lambda f:LEAK+(1-LEAK)*math.cos(turn(f))**2      # Malus: part of the light left after the front film
 three=lambda f:LEAK+(1-LEAK)*(math.cos(math.pi/4)**2*math.cos(turn(f)-math.pi/4)**2)      # the same with a sheet at 45 degrees between
-who=dict(Bob=('ep005:K',(-1.75,-1.95,0,-35),0),Luna=('ep009:U',(1.70,-2.25,0,-160),0)); bn=((-1.2,-6.4,4.2),(0,-.2,1.6),300)
+who=dict(Bob=('ep005:K',(-1.40,-2.05,0,-28),0),Luna=('ep009:U',(-2.45,-1.45,0,-215),0)); bn=((-1.2,-6.4,4.2),(0,-.2,1.6),300)
 SHOTS=dict(T=dict(N=N,who=['Bob','Luna'],cast=who,bounce=bn))
 def film(K,name,col,s3=None):
     """clear sheet: lets light straight through, tinted, with a faint shine. s3 = sheet in between: the share that gets through is keyed on two numbers, with it and without it"""

@@ -5,13 +5,13 @@ BOOKS=[]; DESK_Z=0.; TOP=0.; N=310; G=245.; RJ=.88; HJ=2.45; NB=520; RS=(.088,.1
 PER=11.; AMP=.45; TS=.5      # film frames per shake, height of a shake, shown at half speed
 WF=.1; AX=0.; PX=17.; MU=.3; KN=0.; KV=3.      # grip of the wall; sideways part of the shaking; friction; bounce between beans
 def side(f): e=sm(S0,S0+12,f)*(1-sm(S1-10,S1,f)); return AX*e*math.sin(2*math.pi*max(0,f-S0)/PX)
-FN=os.environ.get('MB_V2_WORK','/tmp')+'/v4/ep116/beans_v2.npz'
+FN=os.environ.get('MB_V2_WORK','/tmp')+'/v4/ep116/beans_v3.npz'
 def jar(f): e=sm(S0,S0+12,f)*(1-sm(S1-10,S1,f)); u=(max(0,f-S0)/PER)%1; return AMP*e*(u/.25 if u<.25 else .5*(1+math.cos(math.pi*(u-.25)/.75)))      # up at an even speed, stops short, eases back
 ZT=1.43; K0,K1=1,19      # where the ball ends (over the jar floor); jolts during which it climbs
 def base(f):      # resting height of the ball: one small step up per jolt, taken while it is in the air
     u=(f-S0)/PER-.25; k=min(max(u,K0),K1)-K0; n=math.floor(k); return RBIG+(ZT-RBIG)*(n+sm(0,.38,k-n))/(K1-K0)
 def solve(seed=4,log=False):
-    g=np.random.default_rng(seed); n=NB+1; R=np.r_[RBIG,g.uniform(*RS,NB)]; P=np.zeros((n,3)); P[0]=(0.10,-.30,RBIG); th=g.uniform(0,6.28,NB); q=np.sqrt(g.uniform(0,1,NB))*(RJ-.12); P[1:,0]=q*np.cos(th); P[1:,1]=q*np.sin(th); P[1:,2]=.7+np.arange(NB)*.010; W=np.zeros((n,3)); im=1/(R/R[1:].mean())**3; im[0]=0; zb=vb=0.; O=[]; Qr=[]; sub=9; dt=TS/30/sub; mu=MU
+    g=np.random.default_rng(seed); n=NB+1; R=np.r_[RBIG,g.uniform(*RS,NB)]; P=np.zeros((n,3)); P[0]=(0.10,-.50,RBIG); th=g.uniform(0,6.28,NB); q=np.sqrt(g.uniform(0,1,NB))*(RJ-.12); P[1:,0]=q*np.cos(th); P[1:,1]=q*np.sin(th); P[1:,2]=.7+np.arange(NB)*.010; W=np.zeros((n,3)); im=1/(R/R[1:].mean())**3; im[0]=0; zb=vb=0.; O=[]; Qr=[]; sub=9; dt=TS/30/sub; mu=MU
     ang=np.tile([1.,0,0,0],(n,1))
     for f in range(-160,N+3):
         for s_ in range(sub):
@@ -19,14 +19,14 @@ def solve(seed=4,log=False):
             pr=cKDTree(X).query_pairs(2*RS[1]+.004,output_type='ndarray') if True else 0; big=np.where((np.linalg.norm(X[1:]-X[0],axis=1)<RBIG+RS[1]+.02))[0]+1; pr=np.concatenate([pr[(pr[:,0]!=0)],np.c_[np.zeros(len(big),int),big]]).astype(int); i,j=pr.T
             vb-=G*dt; zb+=vb*dt; fl=zj+base(f+s_/sub)
             if zb<fl: vb=max((zj-zp)/dt,0) if S0<f<S1 else 0.; zb=fl
-            X[0]=(.10,-.30,zb)
+            X[0]=(.10,-.50,zb)
             for it in range(6):
                 d=X[j]-X[i]; L=np.linalg.norm(d,axis=1)+1e-9; pen=R[i]+R[j]-L; c=pen>0; nn=d/L[:,None]; w=im[i]+im[j]+1e-9; k=(np.maximum(pen,0)/w)[:,None]*nn; DX=np.zeros_like(X); cn=np.zeros(n); np.add.at(DX,i,-k*im[i][:,None]); np.add.at(DX,j,k*im[j][:,None]); np.add.at(cn,i,c); np.add.at(cn,j,c)
                 # friction: hold back sliding between touching grains
                 dv=(X[j]-P0[j])-(X[i]-P0[i]); tv=dv-(dv*nn).sum(1)[:,None]*nn; tl=np.linalg.norm(tv,axis=1)+1e-9; fr=(np.minimum(1,mu*np.maximum(pen,0)/tl)/w)[:,None]*tv; np.add.at(DX,i,fr*im[i][:,None]); np.add.at(DX,j,-fr*im[j][:,None]); X+=DX/np.maximum(1,cn*.55)[:,None]
                 xj=side(f+s_/sub); X[:,0]-=xj; r=np.hypot(X[:,0],X[:,1]); o=r>RJ-R; X[o,:2]*=((RJ-R[o])/r[o])[:,None]; X[:,0]+=xj; dz=zj-zp; X[o,2]-=WF*np.clip(X[o,2]-P0[o,2]-dz,-.02,.02); lo=X[:,2]<zj+R; X[lo,2]=zj+R[lo]; X[lo,:2]-=.4*(X[lo,:2]-P0[lo,:2])
             W0=W; W=(X-P0)/dt; hit=np.linalg.norm(W-W0,axis=1)[:,None]; W+=KN*np.minimum(hit,8.)*g.normal(0,1,W.shape)*im[:,None]**.33*(1 if S0<f<S1 else 0); sp=np.linalg.norm(W,axis=1); u0,u1=((f+q_/sub-S0)/PER%1 for q_ in(s_-1,s_)); W[0]=0; W[1:]+=(KV*g.normal(0,1,(NB,3))*[1,1,.5]) if S0+4<f<S1-6 and u0<.25<=u1 else 0; W*=np.minimum(1,22./np.maximum(sp,1e-9))[:,None]; P=X
-        if f>=-40: P[0]=(.10,-.30,zb); O.append(P.copy())
+        if f>=-40: P[0]=(.10,-.50,zb); O.append(P.copy())
         if log and f%30==0: print(f,'ball',P[0].round(2),'top of beans',round(float(np.sort(P[1:,2])[-12:].mean()+.1),2),flush=True)
     return np.array(O,'f4'),R
 def beans():

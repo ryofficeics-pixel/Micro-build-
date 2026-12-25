@@ -33,7 +33,7 @@ SHOTS=dict(T=dict(N=N,who=['Bob','Luna'],cast=who,bounce=bn))
 def set_(G_):
     K=Kit(G_); K.park(); from mathutils import Matrix as M; TT=range(K.F0,K.F0+K.T); br=K.mat('brass',(.80,.56,.20),rough=.2,metal=1); st_=K.mat('steel',(.72,.72,.74),rough=.2,metal=1); rd=K.mat('redm',(.72,.03,.02),rough=.3,coat=.4); wl=K.wood('dollw',(.66,.45,.25),(.88,.68,.44),axis=2,rough=.42); bl=K.mat('trous',(.05,.13,.36),rough=.45,coat=.2); bt=K.mat('bootm',(.20,.09,.035),rough=.4,coat=.3); hat=K.mat('hatm',(.62,.45,.24),rough=.7); dk=K.mat('dark',(.02,.018,.018),rough=.35); co=K.mat('cordm',(.80,.74,.60),rough=.8)
     tank(K,'tank',HX,HY,ZS+.20,wall=.05,floor=.08); gantry(K,-.95,.75,ZB,-.75,back=1.75)
-    sd=K.mat('sand',(.70,.53,.31),rough=.78,noise=(38.,(.50,.36,.20),8.),bump=(95.,.55)); pr=next(n for n in sd.node_tree.nodes if n.type=='BSDF_PRINCIPLED')
+    sd=K.mat('sand',(.74,.55,.31),rough=.78,noise=(16.,(.38,.25,.12),12.),bump=(60.,.9)); pr=next(n for n in sd.node_tree.nodes if n.type=='BSDF_PRINCIPLED')
     for f in range(K.F0,K.F0+K.T,4): q=quick(f); w=max(q,.35*(f>OFF)); pr.inputs['Roughness'].default_value=.78-.56*w; pr.inputs['Roughness'].keyframe_insert('default_value',frame=f); pr.inputs['Coat Weight'].default_value=.6*w; pr.inputs['Coat Weight'].keyframe_insert('default_value',frame=f)
     nx,ny=260,130; X,Y=np.meshgrid(np.linspace(-HX+.012,HX-.012,nx),np.linspace(-HY+.012,HY-.012,ny),indexing='ij'); g=np.random.default_rng(11); base=g.normal(0,.0035,X.shape)+.010*np.sin(2.1*X+1)*np.cos(2.7*Y); B=[(g.uniform(-HX+.2,HX-.2),g.uniform(-HY+.15,HY-.15),g.uniform(0,6.28),g.uniform(.06,.12)) for _ in range(26)]; fr=[]
     for f in TT:
@@ -43,6 +43,14 @@ def set_(G_):
         fr.append(np.stack([X,Y,H],-1).reshape(-1,3))
     ei=[i*ny for i in range(nx)]+[(nx-1)*ny+j for j in range(1,ny)]+[i*ny+ny-1 for i in range(nx-2,-1,-1)]+[j for j in range(ny-2,0,-1)]; e0=len(fr[0]); m_=len(ei); rows=14; lv=lambda v,k:np.c_[v[ei][:,:2],.088+(v[ei][:,2]-.088)*(1-k/rows)]; fr=[np.concatenate([v]+[lv(v,k) for k in range(1,rows+1)]) for v in fr]; idx=lambda r,i:ei[i%m_] if r==0 else e0+(r-1)*m_+i%m_
     o=K.mesh('sand',fr[0],[(i*ny+j,(i+1)*ny+j,(i+1)*ny+j+1,i*ny+j+1) for i in range(nx-1) for j in range(ny-1)]+[(idx(r,i+1),idx(r,i),idx(r+1,i),idx(r+1,i+1)) for r in range(rows) for i in range(m_)]+[tuple(e0+(rows-1)*m_+i for i in range(m_))[::-1]],sd); K.anim(o,fr)
+    # pebbles and tufts of grass along the edge
+    g=np.random.default_rng(4); pb=[K.mat(f'peb{i}',c,rough=.6) for i,c in enumerate(((.42,.40,.37),(.24,.21,.19),(.55,.42,.30)))]; gm=K.mat('grass',(.16,.30,.05),rough=.6)
+    for i in range(46):
+        a=g.uniform(0,6.28); r=g.uniform(.024,.075); px,py=(HX-.12)*np.sign(math.cos(a))*abs(math.cos(a))**.45,(HY-.12)*np.sign(math.sin(a))*abs(math.sin(a))**.45; px*=g.uniform(.80,1); py*=g.uniform(.72,1)
+        if math.hypot(px-XM,py)<.55: continue
+        o=K.lathe(f'peb{i}',[(r*math.sin(q),-r*math.cos(q)) for q in np.linspace(0,math.pi,12)],pb[i%3],(px,py,ZS+r*.15),20); o.scale=(1.3,1.,.62); o.rotation_euler=(0,0,g.uniform(0,6))
+    for cx,cy in((-1.65,.68),(1.62,.62),(-1.72,-.60),(1.40,.74)):
+        for i in range(9): h=g.uniform(.28,.62); a=g.uniform(0,6.28); b_=g.uniform(.05,.24); K.tube(f'gr{cx}{i}',[(cx+.05*math.cos(a)+b_*u*u*math.cos(a),cy+.05*math.sin(a)+b_*u*u*math.sin(a)*.6,ZS-.03+h*(u-.25*u*u)) for u in np.linspace(0,1,8)],.011,gm,6)
     # the hiker, built standing with the soles at 0, then moved so that the centre of mass is the origin
     P=[]
     def put(o,m=None): o.data.transform(M.Translation((0,0,-CM))@(m or M())); o.location=(0,0,0); P.append(o); return o
