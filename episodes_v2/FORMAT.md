@@ -42,3 +42,5 @@ Episode list: `PLAN.md`.
 - `cam.py` renders 40 % of the sample count in the lists (`SPP_K`), each frame with its own random pattern; the still background picture gets 40 samples. `finish.py` removes the noise with `temporal.py`: neighbours moved into place, used only where they agree.
 - Measured on Ep 11 shot W against 96 samples (error, 0-255 scale): old 10 samples 1.7, new 4 samples + filter 2.0, 4 samples alone 2.3. Time per frame 14.7 s -> 7.3 s with all 4 cores.
 - No help, not used: ribbon hair, fewer bounces, no light tree, faster denoiser. Fast GI changes the light (looks wrong).
+- Background jobs next to a render: `nice` alone does nothing (Linux groups processes per session); write 8 to `/proc/$$/autogroup` in the job's shell. Without it frames took twice as long.
+- `edit_spec.py`: the third value of a shot is the MOST frames it may use, not its last frame; `auto.py` also stops at the end of the scene.

@@ -1,0 +1,16 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const BL='#2f6fd0',IC='#dff0fa',fr=(i,a)=>(i*a)%1;
+const cube=()=>rect(240,760,600,470,IC,26,INK,12);
+const salt=(n,y,s=16)=>{for(let i=0;i<n;i++){X.save();X.translate(420+fr(i,.618)*240,y-fr(i,.755)*26);X.rotate(i);rect(-s/2,-s/2,s,s,'#fff',3,INK,4);X.restore()}};
+const str=(dy)=>{line([[120,560],[200,640],[330,748+dy],[540,756+dy],[750,748+dy],[830,756]],INK,34);line([[120,560],[200,640],[330,748+dy],[540,756+dy],[750,748+dy],[830,756]],RED,20)};
+const pud=(u,c)=>{X.beginPath();X.ellipse(540,764,250,86*u,0,0,Math.PI);X.fillStyle=c;X.fill();X.strokeStyle=BL;X.lineWidth=7;X.stroke()};
+const th=(x,y0,u,l)=>{rect(x-34,560,68,520,'#fff',34,INK,10);disc(x,1120,64,u<.5?RED:BL,INK,10);let y=720+260*u;rect(x-17,y,34,1090-y,u<.5?RED:BL);txt(l,x,1255,50,INK)};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('SALT MOVES THE LIMIT',S(0,.3,R));[[300,0,'water'],[780,1,'salty water']].forEach(([x,s,t],i)=>{th(x,0,s?k(.4,.75):.0,t);line([[x-80,720],[x+80,720]],INK,7)});txt('0°C',430,738,52,INK);al(k(.7,.8),()=>txt('−21°C',930,1000,52,BL))},
+ (r,d,k)=>{head('THE ICE MELTS',S(0,.4,r));cube();let u=k(.3,.75);if(u>0)pud(u,'#8fc3ea');str(26*u);al(1-k(.55,.8),()=>salt(16,745-160*(1-k(.02,.25))))},
+ (r,d,k)=>{head('MELTING TAKES HEAT',S(0,.4,r));cube();pud(1,'#8fc3ea');str(26);for(let i=0;i<5;i++){let a=.35+i*.61,c=Math.cos(a),s=Math.sin(a),q=10*Math.sin(r*5);arrow(540+c*(330-q),770+s*(300-q),540+c*(210-q),770+s*(170-q),RED,20,k(.1,.3))}txt('heat',540,1190,56,RED,'center',k(.2,.35))},
+ (r,d,k)=>{head('IT FREEZES AGAIN',S(0,.4,r));cube();let u=k(.4,.8);pud(1,u>.5?IC:'#8fc3ea');str(26);al(1-u*.7,()=>{for(let i=0;i<16;i++){let q=1+1.2*k(.05,.6);disc(540+(fr(i,.618)-.5)*190*q,790+fr(i,.755)*40*q,8,'#fff',INK,3)}});al(u,()=>{for(let i=0;i<7;i++){let x=360+i*60,y=800+22*Math.sin(i*1.9);[0,1.05,2.1].forEach(a=>line([[x-17*Math.cos(a),y-17*Math.sin(a)],[x+17*Math.cos(a),y+17*Math.sin(a)]],BL,5))}})},
+ (r,d,k)=>{head('SALT ON WINTER ROADS',S(0,.4,r));poly([[430,560],[650,560],[960,1240],[120,1240]],'#6c7178',INK,10);let u=k(.25,.7);al(1-u,()=>poly([[436,566],[644,566],[944,1234],[136,1234]],'#e6f3fb'));for(let i=0;i<5;i++){let v=(i+.3)/5,y=560+680*v,w=8+18*v;rect(540-w/2,y,w,40+50*v,'#ffd34d',4)}for(let i=0;i<40;i++){let v=.08+.9*fr(i,.755),y=560+680*v,h=110+310*v;disc(540+(fr(i,.618)-.5)*2*h*.92,y,5+7*v,'#fff',INK,3)}},
+ (r,d,k)=>{head('COUNT TO SIXTY',S(0,.4,r));cube();str(20);al(1-k(.45,.6),()=>salt(12,742,14));let n=Math.floor(60*k(.35,.95));disc(850,560,120,'#fff',INK,12);let a=-Math.PI/2+6.283*n/60;line([[850,560],[850+84*Math.cos(a),560+84*Math.sin(a)]],RED,14);txt(''+n,540,1050,110,INK)}
+])}
+</script>
