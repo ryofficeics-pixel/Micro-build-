@@ -1,0 +1,377 @@
+{
+ "dur": 32.4,
+ "out": "MICRO_BUILD_EP008.mp4",
+ "shots": [
+  [
+   "r",
+   "fr",
+   "A",
+   1,
+   72
+  ],
+  [
+   "r",
+   "fr",
+   "B",
+   1,
+   48
+  ],
+  [
+   "r",
+   "fr",
+   "X",
+   66,
+   60
+  ],
+  [
+   "r",
+   "fr",
+   "C",
+   25,
+   60
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   666
+  ],
+  [
+   "r",
+   "fr",
+   "Z",
+   39,
+   66
+  ]
+ ],
+ "chords": [
+  [
+   41,
+   48,
+   53,
+   60
+  ],
+  [
+   45,
+   52,
+   57,
+   64
+  ],
+  [
+   43,
+   50,
+   55,
+   62
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ]
+ ],
+ "vo": [
+  [
+   0.2,
+   "Could a tissue save you from a fall?",
+   [
+    [
+     "COULD A TISSUE",
+     0
+    ],
+    [
+     "SAVE YOU FROM A FALL?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.2,
+   "It's only paper. But look. He floats down at walking pace.",
+   [
+    [
+     "IT'S ONLY PAPER.",
+     0
+    ],
+    [
+     "BUT LOOK.",
+     0
+    ],
+    [
+     "HE FLOATS DOWN",
+     0
+    ],
+    [
+     "AT WALKING PACE.",
+     1
+    ]
+   ]
+  ],
+  [
+   6.55,
+   "And lands on his feet.",
+   [
+    [
+     "AND LANDS",
+     0
+    ],
+    [
+     "ON HIS FEET.",
+     1
+    ]
+   ]
+  ],
+  [
+   8.15,
+   "Here's why. As it drops, the tissue has to shove air aside. And the air pushes back. That's drag.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "AS IT DROPS,",
+     0
+    ],
+    [
+     "THE TISSUE HAS TO",
+     0
+    ],
+    [
+     "SHOVE AIR ASIDE.",
+     0
+    ],
+    [
+     "AND THE AIR PUSHES BACK.",
+     0
+    ],
+    [
+     "THAT'S DRAG.",
+     1
+    ]
+   ]
+  ],
+  [
+   15.25,
+   "Fall faster, and it pushes harder, until the push matches his weight. Then he stops speeding up.",
+   [
+    [
+     "FALL FASTER,",
+     0
+    ],
+    [
+     "AND IT PUSHES HARDER,",
+     0
+    ],
+    [
+     "UNTIL THE PUSH",
+     0
+    ],
+    [
+     "MATCHES HIS WEIGHT.",
+     0
+    ],
+    [
+     "THEN HE STOPS",
+     0
+    ],
+    [
+     "SPEEDING UP.",
+     1
+    ]
+   ]
+  ],
+  [
+   21.45,
+   "That's his terminal speed. With no tissue, it's four times faster.",
+   [
+    [
+     "THAT'S HIS",
+     0
+    ],
+    [
+     "TERMINAL SPEED.",
+     1
+    ],
+    [
+     "WITH NO TISSUE,",
+     0
+    ],
+    [
+     "IT'S 4 TIMES FASTER.",
+     1
+    ]
+   ]
+  ],
+  [
+   25.65,
+   "But you're thousands of times heavier. You'd need a tissue bigger than a tennis court.",
+   [
+    [
+     "BUT YOU'RE THOUSANDS",
+     0
+    ],
+    [
+     "OF TIMES HEAVIER.",
+     0
+    ],
+    [
+     "YOU'D NEED A TISSUE",
+     0
+    ],
+    [
+     "BIGGER THAN A TENNIS COURT.",
+     1
+    ]
+   ]
+  ],
+  [
+   30.5,
+   "What would you use as a parachute?",
+   [
+    [
+     "WHAT WOULD YOU USE",
+     0
+    ],
+    [
+     "AS A PARACHUTE?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   7.0,
+   0.42,
+   -0.15
+  ],
+  [
+   7.0,
+   0.42,
+   0.15
+  ],
+  [
+   30.733,
+   0.42,
+   -0.15
+  ],
+  [
+   30.733,
+   0.42,
+   0.15
+  ]
+ ],
+ "fx": [
+  [
+   "whoosh",
+   2.4,
+   {}
+  ],
+  [
+   "whoosh",
+   4.0,
+   {}
+  ],
+  [
+   "whoosh",
+   6.0,
+   {}
+  ],
+  [
+   "whoosh",
+   8.0,
+   {}
+  ],
+  [
+   "whoosh",
+   30.2,
+   {}
+  ],
+  [
+   "rustle",
+   0.1,
+   {
+    "d": 1.6,
+    "g": 0.7
+   }
+  ],
+  [
+   "rustle",
+   4.1,
+   {
+    "d": 1.8,
+    "g": 0.8
+   }
+  ],
+  [
+   "thud",
+   6.5,
+   {
+    "g": 0.5
+   }
+  ],
+  [
+   "pop",
+   14.4,
+   {
+    "f": 300
+   }
+  ],
+  [
+   "whoosh",
+   15.1,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "pop",
+   18.6,
+   {}
+  ],
+  [
+   "whoosh",
+   21.3,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "pop",
+   21.95,
+   {}
+  ],
+  [
+   "pop",
+   23.85,
+   {
+    "f": 200
+   }
+  ],
+  [
+   "whoosh",
+   25.5,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "pop",
+   28.7,
+   {}
+  ],
+  [
+   "rustle",
+   30.6,
+   {
+    "d": 1.5,
+    "g": 0.9
+   }
+  ]
+ ]
+}
