@@ -108,7 +108,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 100 | Figure skater | Why does she spin faster? | Angular momentum is kept | scripted; scenes not tested |
 | 101 | Bouncing balls stack | Can a ball bounce higher than it fell from? | Energy handed to the lighter ball | scripted; scenes not tested |
 | 102 | Egg and sheet | Same fall. Why does only one egg break? | Longer stopping time, smaller force | scripted; scenes not tested |
-| 103 | Hammer and feather | Do heavy things fall faster? | Same fall without air | planned |
+| 103 | Hammer and feather | Do heavy things fall faster? | Same fall without air | scripted; scenes not tested |
 | 104 | Dropped and thrown | Which lands first? | Sideways motion does not change the fall | planned |
 | 105 | Seat belt block | What happens when the car stops and you don't? | Inertia | planned |
 | 106 | Coin in a cup | Can you drop a coin without touching it? | Inertia and quick pulls | planned |

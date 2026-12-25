@@ -1,0 +1,14 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const BL='#2f6fd0',ST='#9aa3ab';
+const ballS=(x,y)=>{disc(x,y,70,ST,INK,13);disc(x-22,y-24,14,'#fff')};
+const fthr=(x,y,a)=>{X.save();X.translate(x,y);X.rotate(a||0);X.beginPath();X.moveTo(-110,14);X.quadraticCurveTo(-20,-66,120,-12);X.quadraticCurveTo(20,58,-110,14);X.fillStyle='#fff';X.fill();X.strokeStyle=INK;X.lineWidth=10;X.lineJoin='round';X.stroke();line([[-150,28],[90,-8]],INK,7);X.restore()};
+const gnd=(y,c)=>line([[130,y],[950,y]],c||INK,16);
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('PULLED HARDER',S(0,.3,R));ballS(330,680);fthr(750,680);arrow(330,770,330,770+400*k(.15,.45),RED,56);arrow(750,730,750,730+80*k(.15,.45),RED,16)},
+ (r,d,k)=>{head('HARDER TO MOVE',S(0,.4,r));for(const[y,h,l,m]of[[720,1,'ball',150],[1080,0,'feather',26]]){rect(200,y-m/2,m*1.9,m,'#d9a033',8,INK,10);txt('weight',200+m*.95,y+m/2+60,50,INK);txt('=',560,y+20,90,INK,'center',k(.4,.5));arrow(660,y,660+(h?250:60),y,RED,h?50:14,k(.05,.2));txt('pull',h?770:720,y+(h?110:70),50,RED)}},
+ (r,d,k)=>{head('ALL FALL THE SAME',S(0,.4,r));gnd(1240);const u=k(.1,.7),y=600+560*u*u;dash([[180,y+72],[900,y+72]],INK,6);ballS(330,y);fthr(750,y+40)},
+ (r,d,k)=>{head('AIR HOLDS IT UP',S(0,.4,r));fthr(540,840+40*r/d*3,.18*Math.sin(r*3));{const y=840+40*r/d*3;arrow(540,y+45,540,y+140,RED,20)};txt('weight',700,1000,54,RED);for(let i=-1;i<2;i++)arrow(540+i*80,1220,540+i*80,1130,BL,16,k(.2,.35));txt('air',760,1190,58,BL,'center',k(.2,.35))},
+ (r,d,k)=>{head('TOO HEAVY FOR AIR',S(0,.4,r));ballS(540,760);arrow(540,850,540,1180,RED,56);for(const s of[-1,1])arrow(540+s*130,900,540+s*130,820,BL,14);txt('weight',760,1090,58,RED);txt('air',790,870,58,BL)},
+ (r,d,k)=>{head('ON THE MOON',S(0,.4,r));rect(110,460,860,850,'#1b2430',18,INK,12);for(const[a,b]of[[200,560],[420,520],[660,600],[860,540],[300,700],[880,760],[560,660]])disc(a,b,5,'#fff');X.beginPath();X.ellipse(540,1330,428,150,0,Math.PI,0);X.fillStyle='#b9bcc0';X.fill();for(const[a,b,w]of[[330,1270,50],[600,1240,40],[760,1285,46]]){X.beginPath();X.ellipse(a,b,w,14,0,0,7);X.fillStyle='#8f949a';X.fill()}const u=k(.3,.85),y=620+500*u*u;X.save();X.translate(370,y);line([[0,0],[0,90]],'#d9a033',22);rect(-62,-36,124,44,ST,8,INK,8);X.restore();fthr(700,y+62)}
+])}
+</script>
