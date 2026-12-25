@@ -45,7 +45,7 @@ def set_(G):
         return XB,0,[(half(d)[0]+e,half(d)[1]+e,h)]+[(half(d*u)[0]+e,half(d*u)[1]+e,z+d*u) for u in(.66,.33,.0)]
     pool(K,'water',HX,HY,lambda f:LV+s(f)[3],wt,hole=hole,wave=wave)
     t=.022; L=[lay(rrect(A0[0]-.06,A0[1]-.06,.14),0),lay(rrect(*half(.02),.18),.02),lay(rrect(*half(HB*.5),.18),HB*.5),lay(rrect(*half(HB-.03),.18),HB-.03),lay(rrect(A1[0]+.035,A1[1]+.035,.21),HB-.03),lay(rrect(A1[0]+.045,A1[1]+.045,.22),HB-.01),lay(rrect(A1[0]+.03,A1[1]+.03,.21),HB),lay(rrect(A1[0]-t,A1[1]-t,.16),HB),lay(rrect(half(HB*.5)[0]-t,half(HB*.5)[1]-t,.16),HB*.5),lay(rrect(A0[0]-t,A0[1]-t,.16),.05),lay(rrect(A0[0]-.09,A0[1]-.09,.12),t)]
-    b=loft(K,'boat',L,sh); pr=[(RB*math.cos(q),RB*math.sin(q)) for q in np.linspace(-math.pi/2,math.pi/2,41)[1:-1]]; A,C=[K.lathe(n,[(0,-RB)]+pr+[(0,RB)],st,(0,0,0),72) for n in('ballA','ballC')]
+    b=loft(K,'boat',L,sh); b.data.materials.append(K.mat('hullred',(.70,.045,.03),rough=.35,coat=.4)); _n=len(L[0]); b.data.polygons.foreach_set('material_index',[1 if i<3*_n or i==(len(L)-1)*_n else 0 for i in range(len(b.data.polygons))]); pr=[(RB*math.cos(q),RB*math.sin(q)) for q in np.linspace(-math.pi/2,math.pi/2,41)[1:-1]]; A,C=[K.lathe(n,[(0,-RB)]+pr+[(0,RB)],st,(0,0,0),72) for n in('ballA','ballC')]
     for f in TT:
         z,a,c,_=s(f)
         for o,p in((b,(XB,0,z)),(A,(XA,0,a)),(C,(XB,0,c))): o.location=p; o.keyframe_insert('location',frame=f)
