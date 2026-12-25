@@ -25,12 +25,12 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 19 | Two books | Why can't you pull two books apart? | Friction adds up page by page | scenes and edit written |
 | 20 | Rubber band | Where does the energy hide? | Elastic energy grows with stretch squared | scenes and edit written |
 | 21 | Metal vs wooden spoon | Why does metal feel colder? | Heat conduction | scenes and edit written |
-| 22 | Pepper and soap | Why does pepper run from soap? | Soap weakens surface tension | planned |
-| 23 | Paper towel | How can water climb upwards? | Capillary action | planned |
-| 24 | Tablecloth pull | Can you pull it without a crash? | Inertia and short contact time | planned |
-| 25 | Dancing raisins | What makes raisins dance? | Bubbles add buoyancy | planned |
-| 26 | Cup telephone | Can string carry your voice? | Vibration travels along a tight string | planned |
-| 27 | Sugar cube | What makes sugar vanish faster? | Surface area | planned |
-| 28 | Ketchup | Why is ketchup stuck, then everywhere? | Shear thinning | planned |
-| 29 | Mirror periscope | Can you see around a corner? | Reflection angles | planned |
-| 30 | Toothpick tower | Which shape never folds? | Triangles are rigid | planned |
+| 22 | Pepper and soap | Why does pepper run from soap? | Soap weakens surface tension | scenes and edit written |
+| 23 | Paper towel | How can water climb upwards? | Capillary action | scenes and edit written |
+| 24 | Tablecloth pull | Can you pull it without a crash? | Inertia and short contact time | scenes and edit written |
+| 25 | Dancing raisins | What makes raisins dance? | Bubbles add buoyancy | scenes and edit written |
+| 26 | Cup telephone | Can string carry your voice? | Vibration travels along a tight string | scenes and edit written |
+| 27 | Sugar cube | What makes sugar vanish faster? | Surface area | scenes and edit written |
+| 28 | Ketchup | Why is ketchup stuck, then everywhere? | Shear thinning | scenes and edit written |
+| 29 | Mirror periscope | Can you see around a corner? | Reflection angles | scenes and edit written |
+| 30 | Toothpick tower | Which shape never folds? | Triangles are rigid | scenes and edit written |
