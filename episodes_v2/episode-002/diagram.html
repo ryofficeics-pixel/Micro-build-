@@ -1,5 +1,5 @@
 <!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="../../pipeline/v4/dlib.js"></script><script>
-const DUR=21.3,WAT='#6fb7cf',DEEP='#2f7fb7';
+const DUR=21.8000,WAT='#6fb7cf',DEEP='#2f7fb7';
 const water=(y,f,a=1)=>{X.save();X.globalAlpha*=a;X.beginPath();X.moveTo(0,1290);for(let x=0;x<=1080;x+=8)X.lineTo(x,y+f(x));X.lineTo(1080,1290);X.closePath();X.fillStyle='rgba(111,183,207,.55)';X.fill();let P=[];for(let x=0;x<=1080;x+=8)P.push([x,y+f(x)]);line(P,DEEP,12);X.restore()};
 // boot sole outline, centred
 const sole=(x,y,s)=>{X.beginPath();X.save();X.translate(x,y);X.scale(s,s);X.moveTo(-38,-150);X.bezierCurveTo(-70,-90,-40,-30,-36,20);X.bezierCurveTo(-44,80,-50,140,0,150);X.bezierCurveTo(50,140,40,80,36,20);X.bezierCurveTo(50,-30,72,-90,40,-150);X.bezierCurveTo(20,-185,-20,-185,-38,-150);X.closePath();X.restore()};
