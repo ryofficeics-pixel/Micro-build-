@@ -41,6 +41,12 @@ if LOCK:
     w_=r.resolution_x*r.resolution_percentage//100; h_=r.resolution_y*r.resolution_percentage//100; k=c.lens/c.sensor_width*max(w_,h_); bx=[]
     if 'dust' in bpy.data.objects: bpy.data.objects['dust'].hide_render=True
     mv=[o for o in bpy.data.objects if o.type in('MESH','CURVES','CURVE') and not o.hide_render and (o.name.startswith(('Bob','Luna')) or o.name in C.get('lock_objs',()) or any(o.name.startswith(q[:-1]) for q in C.get('lock_objs',()) if q[-1]=='*'))]
+    # anything else that moves in this shot, listed or not
+    ot=[o for o in bpy.data.objects if o.type in('MESH','CURVES','CURVE') and not o.hide_render and o not in mv and o.name!='dust']; ps_={}
+    for f in np.linspace(a_,b_,7).astype(int):
+        s.frame_set(int(f))
+        for o in ot: ps_.setdefault(o.name,[]).append(np.array(o.matrix_world))
+    ex=[o for o in ot if np.ptp(np.array(ps_[o.name]),0).max()>2e-4 or any(m.type=='MESH_CACHE' for m in o.modifiers)]; mv+=ex; print('ALSO MOVES',[o.name for o in ex])
     for f in sorted({*range(a_,b_+1,6),b_}):
         s.frame_set(f); dg=bpy.context.evaluated_depsgraph_get(); M=np.array(co.matrix_world.inverted())
         for o in mv:
@@ -50,9 +56,23 @@ if LOCK:
             P_=P_@np.array(e.matrix_world)[:3,:3].T+np.array(e.matrix_world)[:3,3]; Q_=P_@M[:3,:3].T+M[:3,3]; ok=-Q_[:,2]>.15
             if ok.any(): z_=-Q_[ok,2]; x_=w_/2+k*Q_[ok,0]/z_; y_=h_/2-k*Q_[ok,1]/z_; bx.append((x_.min(),y_.min(),x_.max(),y_.max()))
     b=np.array(bx); pd=C.get('pad',(60,40,60,60)); LB=(max(0,int(b[:,0].min())-pd[0]),max(0,int(b[:,1].min())-pd[1]),min(w_,int(b[:,2].max())+pd[2]),min(h_,int(b[:,3].max())+pd[3])); print('LOCK',v,'box',LB,'share',round((LB[2]-LB[0])*(LB[3]-LB[1])/w_/h_,2),flush=True)
-    PL=f'{out}/plate_{v}.png'
+    def lens(o):
+        """clear or mirror-like things close by: what is seen through or in them changes with the people, so they stay in the background picture and are always redrawn whole"""
+        if o.type!='MESH' or o.hide_render or o.name.startswith(('Bob','Luna')) or max(o.dimensions)>12: return False
+        c_=o.matrix_world@(sum((Vector(q) for q in o.bound_box),Vector())/8)
+        if c_.length>9: return False
+        for q in o.material_slots:
+            for n in(q.material.node_tree.nodes if q.material and q.material.node_tree else ()):
+                if n.type in('BSDF_GLASS','BSDF_REFRACTION') or n.type=='BSDF_PRINCIPLED' and (n.inputs['Transmission Weight'].default_value>.5 or n.inputs['Metallic'].default_value>.5 and n.inputs['Roughness'].default_value<.22 and not n.inputs['Metallic'].is_linked): return True
+        return False
+    s.frame_set((a_+b_)//2); LE=[o for o in bpy.data.objects if lens(o)]; print('CLEAR',[o.name for o in LE][:14])
+    PL=f'{out}/plate0_{v}.png'      # the room without anything that moves (an older moving thing must never stay behind in it)
     if not os.path.exists(PL):
-        s.frame_set((a_+b_)//2); q_=PL[:-4]+f'.{os.getpid()}.tmp.png'; r.filepath=q_; r.use_border=False; bpy.ops.render.render(write_still=True); os.replace(q_,PL) if not os.path.exists(PL) else os.remove(q_)
+        s.frame_set((a_+b_)//2); q_=PL[:-4]+f'.{os.getpid()}.tmp.png'; r.filepath=q_; r.use_border=False
+        for o in mv: o.hide_render=o not in LE
+        bpy.ops.render.render(write_still=True)
+        for o in mv: o.hide_render=False
+        os.replace(q_,PL) if not os.path.exists(PL) else os.remove(q_)
     PL=Image.open(PL).convert('RGB'); x0,y0,x1,y1=LB; r.use_border=LB!=(0,0,w_,h_); r.use_crop_to_border=False; r.border_min_x,r.border_max_x,r.border_min_y,r.border_max_y=x0/w_,x1/w_,1-y1/h_,1-y0/h_
     g=16; MK=Image.new('L',(w_,h_)); MK.paste(255,(x0+g if x0 else 0,y0+g if y0 else 0,x1-g if x1<w_ else w_,y1-g if y1<h_ else h_)); MK=MK.filter(ImageFilter.GaussianBlur(5)); q=np.zeros((h_,w_),np.uint8); q[y0+2 if y0 else 0:y1-2 if y1<h_ else h_,x0+2 if x0 else 0:x1-2 if x1<w_ else w_]=1; MK=Image.fromarray(np.asarray(MK)*q)
     # MASK: per frame only the outlines of moving things and of the shadows they throw are rendered. A black card near the lens, with holes cut for them, covers the rest (a ray that meets it costs nothing)
@@ -61,16 +81,17 @@ if LOCK:
     foc_=c.dof.focus_distance; CD=1.2; cb=c.lens/1000/(2*c.dof.aperture_fstop)*(1/CD-1/foc_)*k if c.dof.use_dof else 0; blur=lambda z:c.lens/1000/(2*c.dof.aperture_fstop)*abs(1/z-1/foc_)*k if c.dof.use_dof else 0
     cm=bpy.data.materials.new('mask'); cm.use_nodes=True; nt_=cm.node_tree; nt_.nodes.clear(); em=nt_.nodes.new('ShaderNodeEmission'); em.inputs[1].default_value=0; ou=nt_.nodes.new('ShaderNodeOutputMaterial'); nt_.links.new(em.outputs[0],ou.inputs[0]); card=bpy.data.objects.new('maskcard',bpy.data.meshes.new('maskcard')); s.collection.objects.link(card); card.data.materials.append(cm); card.matrix_world=Mw
     for q_ in('diffuse','glossy','transmission','shadow','volume_scatter'): setattr(card,'visible_'+q_,False)
-    def hulls(f):
+    ALW=[]
+    def hulls(f,only=None):
         """pixel outlines (with blur margin) of every moving part and of its sun shadow on whatever stands still"""
-        if f in HU: return HU[f]
+        if f in HU and only is None: return HU[f]
         s.frame_set(f); dg=bpy.context.evaluated_depsgraph_get(); out_=[]; card.hide_viewport=True
         def px(P): Q=P@Mi[:3,:3].T+Mi[:3,3]; ok=-Q[:,2]>.15; Q=Q[ok]; return (np.stack([w_/2+k*Q[:,0]/-Q[:,2],h_/2-k*Q[:,1]/-Q[:,2]],1),-Q[:,2]) if len(Q) else (np.zeros((0,2)),np.zeros(0))
         def add(P,m):
             p,z=px(P)
             if len(p)<1: return
             p=np.clip(p,-300,max(w_,h_)+300); m=m+float(blur(z.mean())); q=[tuple(map(float,a)) for a in p]; h=[q[i] for i in convex_hull_2d(q)] if len(q)>2 else q; out_.append((h,m))
-        for o in mv:
+        for o in(only if only is not None else mv):
             e=o.evaluated_get(dg); d_=e.data; n_=len(d_.vertices) if o.type=='MESH' else 0
             if n_: P_=np.empty(n_*3,np.float32); d_.vertices.foreach_get('co',P_); P_=P_.reshape(-1,3)[::max(1,n_//1500)]
             else: P_=np.array([tuple(q) for q in e.bound_box])
@@ -89,11 +110,14 @@ if LOCK:
             if G_: 
                 G_=np.array(G_)      # split by height so a shadow that climbs a block does not become one huge outline
                 for lo in np.unique(np.round(G_[:,2]*2)): add(G_[np.round(G_[:,2]*2)==lo],GRW+6)
-        card.hide_viewport=False; HU[f]=out_; return out_
+        card.hide_viewport=False
+        if only is not None: return out_
+        HU[f]=out_; return out_
+    ALW+=hulls((a_+b_)//2,LE)      # always redraw them where the background picture shows them; where they are now comes from hulls(f)
     def mask(f):
         im=Image.new('L',(w_//CL+1,h_//CL+1)); D=ImageDraw.Draw(im)
         for g_ in(f-1,f,f+1):
-            for h,m in hulls(min(max(g_,1),N)):
+            for h,m in hulls(min(max(g_,1),N))+(ALW if g_==f else []):
                 q=[(x/CL,y/CL) for x,y in h]; r_=m/CL
                 if len(q)>2: D.polygon(q,fill=255)
                 D.line(q+q[:1],fill=255,width=max(1,int(round(2*r_)))) if len(q)>1 else None

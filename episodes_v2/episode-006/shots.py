@@ -9,6 +9,7 @@ def camC(f,u): u=(f-55)/107; k=sm(u); return L((-1.7,-4.6,2.0),(-2.5,-6.0,3.6),k
 def camY(f,u): u=(f-1)/107; return L((-1.9,-5.2,2.5),(-1.35,-5.3,2.2),sm(u)),L((0,0,.30),(0,0,.34),sm(u)),36,(.2,-.2,.7),.6
 def clearer(bpy): c=bpy.context.scene.cycles; c.transmission_bounces=10; c.max_bounces=12; o=bpy.data.objects['bounce']; o.visible_glossy=False; o.visible_transmission=False
 J=dict(tweak=clearer,blend='v4/ep006/wJ.blend',N=162); K=dict(tweak=clearer,blend='v4/ep006/wK.blend',N=108)
-SHOTS=dict(A=dict(J,cam=camA),X=dict(J,cam=camX),C=dict(J,cam=camC),Y=dict(K,cam=camY),B=dict(blend='v4/ep006/wB.blend',N=60,shake=.006,cam=camB))
+M_=('ice','water','bubbles')
+SHOTS=dict(A=dict(J,cam=camA,lock=(91,162),lock_objs=M_),X=dict(J,cam=camX),C=dict(J,cam=camC,lock=(55,162),lock_objs=M_),Y=dict(K,cam=camY,lock=(1,108),lock_objs=M_),B=dict(blend='v4/ep006/wB.blend',N=60,shake=.006,cam=camB))
 Q_=path('v4/ep006/perf_K.npz'); W_c=orbit(Q_,28,3.0,up=.2,drop=.35,lens=44,fs=.6)
 SHOTS['W']=dict(K,cam=W_c)      # added close-up
