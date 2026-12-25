@@ -73,7 +73,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 65 | Salted ice string | Can a string pick up an ice cube? | Salt lowers the freezing point | scripted; scenes not tested |
 | 66 | Supercooled water | Can water freeze in five seconds? | Supercooling needs a seed | scripted; scenes not tested |
 | 67 | Ice under a wire | Can a wire pass through ice and leave it whole? | Pressure melts, water refreezes | scripted; scenes not tested |
-| 68 | Hot and cold dye | Which glass spreads colour faster? | Diffusion speeds up with heat | planned |
+| 68 | Hot and cold dye | Which glass mixes itself? | Heat makes molecules faster and drives convection | scripted; scenes not tested |
 | 69 | Wet finger wind | Why does a wet finger feel the wind? | Evaporation takes heat | planned |
 | 70 | Black and white cup | Which cup warms up first in the sun? | Dark surfaces absorb more light | planned |
 | 71 | Thermos | How does a flask keep both hot and cold? | Vacuum stops conduction and convection | planned |
