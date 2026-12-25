@@ -68,7 +68,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 60 | Fizz lamp (was lava lamp) | What makes the blob go round and round? | Gas lifts, then lets go: density changes | scripted; scenes not tested |
 | 61 | Cloud in a jar | Can you make a cloud at home? | Expanding air cools and water condenses | scripted; scenes not tested |
 | 62 | Crushed can | What can crush a can without touching it? | Steam condenses, air pressure wins | scripted; scenes not tested |
-| 63 | Egg in a bottle | Who pushes the egg inside? | Cooling air lowers pressure | planned |
+| 63 | Egg in a bottle | Who pushes the egg inside? | Cooling air lowers pressure | scripted; scenes not tested |
 | 64 | Frost on a can | Where did this ice come from? | Water vapour turns straight to frost | planned |
 | 65 | Salted ice string | Can a string pick up an ice cube? | Salt lowers the freezing point | planned |
 | 66 | Supercooled water | Can water freeze in one tap? | Supercooling needs a seed | planned |

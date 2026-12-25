@@ -1,0 +1,15 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const BL='#2f6fd0',HO='#f0915a',B=[[448,640],[448,800],[330,930],[330,1230],[750,1230],[750,930],[632,800],[632,640]];
+const bottle=(c)=>{poly(B,c||'rgba(200,225,240,.45)');line(B,INK,13)};
+const egg=(y,w=1)=>{X.beginPath();X.ellipse(540,y,102*w,128/Math.pow(w,1.6),0,0,7);X.fillStyle='#fbf6ea';X.fill();X.strokeStyle=INK;X.lineWidth=10;X.stroke()};
+const mol=(n,r,v,c)=>{for(let i=0;i<n;i++){let x=362+((i*.618)%1)*356,y=955+((i*.755+.2)%1)*245;disc(x+v*Math.sin(r*(3+i%3)*v/14+i*2),y+v*Math.cos(r*(2.6+i%4)*v/14+i),12,c,INK,4)}};
+const ice=(q)=>al(q,()=>{rect(180,1130,720,120,'rgba(169,211,238,.75)',16,INK,9);[[210,1110],[265,1150],[790,1112],[835,1155]].forEach(([x,y],i)=>{X.save();X.translate(x+28,y+28);X.rotate(i*.4);rect(-30,-30,60,60,'#eef7fd',10,INK,7);X.restore()})});
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('HOT AIR PUSHES HARD',S(0,.3,R));bottle('rgba(250,200,170,.5)');egg(560);mol(22,r,20,HO);al(k(.25,.45),()=>{arrow(540,880,540,740,GRN,26);arrow(400,1090,345,1090,GRN,18);arrow(680,1090,735,1090,GRN,18)})},
+ (r,d,k)=>{head('COLD AIR PUSHES LESS',S(0,.4,r));let u=k(.2,.6);ice(1);bottle(u<.5?'rgba(235,210,200,.5)':'rgba(200,225,240,.6)');egg(560);mol(22,r,20-15*u,u<.5?HO:BL);arrow(540,880,540,740+80*u,GRN,26-10*u)},
+ (r,d,k)=>{head('OUTSIDE NEVER RESTS',S(0,.4,r));ice(1);bottle();egg(575+10*k(.3,.8));mol(22,r,5,BL);let b=8*Math.sin(r*5);arrow(540,300+b-0+20,540,430+b,RED,34,k(.05,.2));arrow(380,370+b,450,470+b,RED,24,k(.1,.25));arrow(700,370+b,630,470+b,RED,24,k(.1,.25));arrow(540,880,540,820,GRN,16)},
+ (r,d,k)=>{head('PUSHED, NOT SUCKED',S(0,.4,r));ice(1);bottle();let u=k(.1,.7);egg(585+130*u,1-.13*Math.min(1,u*2));mol(22,r,5,BL);arrow(540,310+130*u,540,440+120*u,RED,34)},
+ (r,d,k)=>{head('SOFT, SO IT FITS',S(0,.4,r));bottle();let u=k(.1,.75),y=560+540*u,w=1-.16*Math.max(0,Math.min(1,(y-560)/60))*Math.max(0,Math.min(1,(930-y)/70));egg(Math.min(y,1095),w)},
+ (r,d,k)=>{head('TRY IT WITH A GROWN-UP',S(0,.4,r));ice(k(.35,.5));bottle('rgba(250,200,170,'+(.5*(1-k(.5,.8)))+')');al(k(.15,.3),()=>egg(560+30*k(.6,.95),1-.1*k(.6,.95)));for(let i=0;i<3;i++){let P=[];for(let j=0;j<=14;j++)P.push([460+i*80+14*Math.sin(j*.6+r*3+i),620-j*12]);al(1-k(.12,.25),()=>line(P,'rgba(120,130,140,.6)',12))}}
+])}
+</script>
