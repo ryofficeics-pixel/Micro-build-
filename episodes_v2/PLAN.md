@@ -10,7 +10,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 2 | Water drop | Could you walk on water? | Surface tension vs weight | done (39.2 s, 19.6 MB) |
 | 3 | Craft-stick seesaw | Can you lift something ten times your weight? | Lever arms | done (38.2 s, 19.9 MB) |
 | 4 | Eggshell | Could you stand on an egg? | Arches and shells turn load into squeeze | done (40.2 s, 20.1 MB) |
-| 5 | Drinking straw | What really pushes juice up a straw? | Air pressure | neck fixed, 37 s+ edit in progress |
+| 5 | Drinking straw | What really pushes juice up a straw? | Air pressure | done (40.7 s, 20.0 MB) |
 | 6 | Ice cube | Why does ice float? | Density: about nine tenths sits under water | neck fixed, 37 s+ edit in progress |
 | 7 | Pencil rollers | How do you move a giant block? | Rolling resistance vs sliding friction | neck fixed, 37 s+ edit in progress |
 | 8 | Tissue parachute | Could a tissue save your fall? | Drag and terminal speed | neck fixed, 37 s+ edit in progress |
@@ -47,14 +47,14 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 39 | Disappearing coin | Where did the coin go? | Total internal reflection | scripted; scenes tested |
 | 40 | Laser in a stream | Can water carry light? | Light pipes | scripted; scenes tested |
 | 41 | Soap film colours | Why do bubbles have rainbows? | Thin film interference | scripted; scenes tested |
-| 42 | Pinhole box | Can a tiny hole take a picture? | Pinhole images are upside down | planned |
-| 43 | Shadow size | How can you be a giant? | Shadow size and light distance | planned |
-| 44 | Water glass xylophone | Why does more water sound lower? | Resonance and mass | planned |
-| 45 | Bottle flute | How does a bottle sing? | Helmholtz resonance | planned |
-| 46 | Spoon bell | Can you hear church bells in a spoon? | Solids carry sound better than air | planned |
-| 47 | Sand on a drum | Can sound draw a picture? | Standing waves | planned |
-| 48 | Two metronomes | How do they agree without talking? | Coupled oscillators synchronise | planned |
-| 49 | Slinky drop | Why does the bottom wait to fall? | Falling information travels as a wave | planned |
+| 42 | Pinhole box | Can a tiny hole take a picture? | Pinhole images are upside down | scripted; scenes not tested |
+| 43 | Shadow size | How can you be a giant? | Shadow size and light distance | scripted; scenes not tested |
+| 44 | Water glass xylophone | Why does more water sound lower? | Resonance and mass | scripted; scenes not tested |
+| 45 | Bottle flute | How does a bottle sing? | Helmholtz resonance | scripted; scenes not tested |
+| 46 | Spoon bell | Can you hear church bells in a spoon? | Solids carry sound better than air | scripted; scenes not tested |
+| 47 | Sand on a drum | Can sound draw a picture? | Standing waves | scripted; scenes not tested |
+| 48 | Two metronomes | How do they agree without talking? | Coupled oscillators synchronise | scripted; scenes not tested |
+| 49 | Slinky drop | Why does the bottom wait to fall? | Falling information travels as a wave | scripted; scenes not tested |
 | 50 | Dry ice puck | What makes it glide with no wheels? | Gas film removes friction | planned |
 | 51 | Hair dryer ball | What keeps the ball floating in the air? | Fast air curves round a ball and holds it | planned |
 | 52 | Paper strip lift | Can blowing down make paper rise? | Moving air turned by a surface gives lift | planned |
