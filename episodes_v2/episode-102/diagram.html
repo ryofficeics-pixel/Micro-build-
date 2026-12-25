@@ -1,0 +1,14 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const BL='#2f6fd0',EG='#e8c39a';
+const egg=(x,y,s,crack)=>{s=s||1;X.save();X.translate(x,y);X.scale(s,s);X.beginPath();X.moveTo(0,-92);X.bezierCurveTo(62,-92,92,-8,82,34);X.bezierCurveTo(68,100,-68,100,-82,34);X.bezierCurveTo(-92,-8,-62,-92,0,-92);X.fillStyle=EG;X.fill();X.strokeStyle=INK;X.lineWidth=12;X.lineJoin='round';X.stroke();if(crack)line([[-74,40],[-44,12],[-20,44],[6,8],[32,42],[52,14],[76,38]],INK,9);X.restore()};
+const stone=(x,w)=>rect(x-w/2,1150,w,120,'#8b9197',10,INK,13);
+const cloth=(x,w,y0,dip)=>{let P=[];for(let i=0;i<=30;i++){const u=i/15-1;P.push([x+u*w/2,y0+dip*(1-Math.abs(u)**1.7)])}line([[x-w/2,y0],[x-w/2,1270]],INK,16);line([[x+w/2,y0],[x+w/2,1270]],INK,16);line(P,INK,20);line(P,'#7fa3cf',9)};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('SAME SPEED',S(0,.3,R));const u=k(.1,.55);stone(300,340);cloth(780,340,960,120);const y=620+200*u*u;egg(300,y);egg(780,y);arrow(440,y-60,440,y+100,RED,22);arrow(640,y-60,640,y+100,RED,22)},
+ (r,d,k)=>{head('STOPS AT ONCE',S(0,.4,r));stone(540,620);const u=k(.05,.32);egg(540,560+498*u*u,1,u>=1);if(u<1)arrow(720,480+498*u*u,720,650+498*u*u,RED,24)},
+ (r,d,k)=>{head('A HUGE PUSH',S(0,.4,r));stone(540,620);egg(540,1058,1,true);arrow(540,1140-0,540,1140-520*k(.1,.4)-60,RED,56)},
+ (r,d,k)=>{head('IT TAKES ITS TIME',S(0,.4,r));const u=k(.08,.8),q=1-(1-u)*(1-u);cloth(540,640,860,70+250*q);egg(540,860-26+252*q-60);if(u<.95)arrow(720,700+252*q,720,700+252*q+190*(1-u)+40,RED,24)},
+ (r,d,k)=>{head('SMALL PUSH, LONGER',S(0,.4,r));line([[170,560],[170,1200],[930,1200]],INK,12);txt('push',250,540,54,INK);txt('time',880,1270,54,INK);const a=k(.1,.3),b=k(.35,.8);rect(230,1194-600*a,40,600*a,RED,2);rect(400,1194-50,480*b,50,BL,2);txt('stone',360,660,58,RED,'center',k(.2,.3));txt('sheet',640,1080,58,BL,'center',k(.5,.6))},
+ (r,d,k)=>{head('GIVE WAY, STAY SAFE',S(0,.4,r));const u=k(.05,.4);disc(330,800,70,'#f1c8a0',INK,12);poly([[250,890],[400,890],[420,1130],[230,1130]],RED,INK,12);const w=30+95*u;X.beginPath();X.ellipse(415+w,850,w,150*Math.max(.25,u),0,0,7);X.fillStyle='#fff';X.fill();X.strokeStyle=INK;X.lineWidth=12;X.stroke();txt('air bag',400,1290,58,INK);al(k(.5,.6),()=>{const q=k(.62,.85),y=700+130*q,h=1170;disc(830,y,52,'#f1c8a0',INK,11);line([[830,y+60],[830-20*q,y+230]],BL,60);const hx=830-20*q,hy=y+240,kx=830+75*q;line([[hx,hy],[kx,(hy+h)/2],[820,h]],INK,28);line([[760,1190],[930,1190]],INK,14);txt('knees',835,1290,58,INK)})}
+])}
+</script>
