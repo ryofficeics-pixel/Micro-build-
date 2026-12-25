@@ -16,6 +16,14 @@ class Kit:
         if bump:
             q=n('ShaderNodeTexNoise'); q.inputs['Scale'].default_value=bump[0]; q.inputs['Detail'].default_value=6; L(tc.outputs['Object'],q.inputs['Vector']); b=n('ShaderNodeBump'); b.inputs['Strength'].default_value=bump[1]; b.inputs['Distance'].default_value=.02; L(q.outputs[0],b.inputs['Height']); L(b.outputs[0],I['Normal'])
         return m
+    def bands(s,name,cols,edges,rough=.2,coat=.8,axis=0,mirror=True):
+        """painted bands across an object axis: cols[i] from edges[i] on (edges in units, first 0)"""
+        m,t,p=s.nt(name); n=t.nodes.new; L=t.links.new; tc=n('ShaderNodeTexCoord'); sx=n('ShaderNodeSeparateXYZ'); L(tc.outputs['Object'],sx.inputs[0]); v=sx.outputs[axis]
+        if mirror: a=n('ShaderNodeMath'); a.operation='ABSOLUTE'; L(v,a.inputs[0]); v=a.outputs[0]
+        r=n('ShaderNodeValToRGB'); r.color_ramp.interpolation='CONSTANT'; e=r.color_ramp.elements
+        while len(e)<len(cols): e.new(.5)
+        for i,(c,x) in enumerate(zip(cols,edges)): e[i].position=x; e[i].color=(*c,1)
+        L(v,r.inputs[0]); L(r.outputs[0],p.inputs['Base Color']); p.inputs['Roughness'].default_value=rough; p.inputs['Coat Weight'].default_value=coat; p.inputs['Coat Roughness'].default_value=.08; return m
     def wood(s,name,a=(.40,.215,.09),b=(.70,.46,.245),axis=0,rough=.52,scale=1.):
         m,t,p=s.nt(name); n=t.nodes.new; L=t.links.new; tc=n('ShaderNodeTexCoord'); mp=n('ShaderNodeMapping'); v=[5.5*scale]*3; v[axis]=.5*scale; mp.inputs['Scale'].default_value=v; L(tc.outputs['Object'],mp.inputs[0]); w=n('ShaderNodeTexNoise'); w.inputs['Scale'].default_value=2.2; w.inputs['Detail'].default_value=9; w.inputs['Distortion'].default_value=.5; L(mp.outputs[0],w.inputs[0]); r=n('ShaderNodeValToRGB'); e=r.color_ramp.elements; e[0].position=.3; e[0].color=(*a,1); e[1].position=.68; e[1].color=(*b,1); L(w.outputs[0],r.inputs[0]); L(r.outputs[0],p.inputs['Base Color']); p.inputs['Roughness'].default_value=rough; bu=n('ShaderNodeBump'); bu.inputs['Strength'].default_value=.15; bu.inputs['Distance'].default_value=.01; L(w.outputs[0],bu.inputs['Height']); L(bu.outputs[0],p.inputs['Normal']); return m
     def mesh(s,name,V,F,m=None,sm=True,at=(0,0,0)):

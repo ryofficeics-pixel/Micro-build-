@@ -4,7 +4,7 @@ def soft(bpy): o=bpy.data.objects['bounce']; o.visible_glossy=False; o.visible_t
 def nostrip(bpy): soft(bpy); bpy.data.objects['strip'].hide_render=True
 H=dict(tweak=nostrip,blend='v4/ep010/wH.blend',N=130); P=dict(tweak=soft,blend='v4/ep010/wP.blend',N=108); U=dict(tweak=soft,blend='v4/ep010/wU.blend',N=108)
 SHOTS=dict(
- A=dict(H,lock=(1,130),pad=(40,30,60,60),cam=lambda f,u:((-2.4,-9.4,1.9),(.0,0,2.75),31,(0,0,2.8),1.5)),
+ A=dict(H,lock=(1,130),pad=(40,30,60,60),cam=lambda f,u:((-2.2,-7.9,1.9),(.0,0,2.95),31,(0,0,2.8),1.5)),
  W=dict(H,tweak=soft,lock=(1,130),lock_objs=('strip',),pad=(30,30,30,30),cam=lambda f,u:((-1.3,-3.9,3.4),(.0,0,3.62),38,(0,-.1,3.5),.9)),
  Y=dict(H,lock=(1,130),pad=(30,30,30,30),cam=lambda f,u:((1.7,-4.6,2.5),(.0,0,3.2),36,(0,-.1,3.2),.9)),
  C=dict(P,lock=(1,108),lock_objs=('clip','thr0','thr1','magnet'),pad=(40,40,60,60),cam=lambda f,u:((-.5,-7.6,1.15),(.05,0,1.95),30,(0,.1,1.4),1.6)),

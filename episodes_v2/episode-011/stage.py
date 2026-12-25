@@ -6,7 +6,7 @@ SHOTS=dict(P=dict(N=108,who=['Bob','Luna'],cast=dict(Bob=('ep005:K',(.52,-.10,0,
  V=dict(N=104,who=['Bob','Luna'],cast=dict(Bob=('v3:C',(-2.35,.30,0,0),0),Luna=('v3:C',(-1.12,-.26,0,0),0)),bounce=bn))
 def set_(G):
     K=Kit(G); bpy=K.bpy; K.park(); rnd=np.random.default_rng(3)
-    gl=K.mat('glass',(1,1,1),rough=.0,trans=1,ior=1.47,spec=.5); wa=K.mat('water',(.93,.985,1),rough=.0,trans=1,ior=1.33); t=.045
+    gl=K.mat('glass',(1,1,1),rough=.0,trans=1,ior=1.47,spec=.5); wa=K.mat('water',(.60,.86,.98),rough=.0,trans=1,ior=1.33); t=.045
     for m in(gl,wa): m.use_screen_refraction=False if hasattr(m,'use_screen_refraction') else False
     R=lambda z:RR+(RB_-RR)*z/HG      # inside of the glass runs from the rim (z=0, below) up to the base
     out=[(R(0)+t*.35,.0),(R(0)+t*.9,.012),(R(0)+t,.04)]+[(R(z)+t,z) for z in np.linspace(.12,HG,14)]+[(R(HG)+t-.03,HG+.13),(R(HG)-.02,HG+.17),(0,HG+.17)]

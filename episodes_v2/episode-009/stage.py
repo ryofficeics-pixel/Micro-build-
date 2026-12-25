@@ -5,7 +5,7 @@ XW=2.35; RB=2.35; UPZ=2.3              # wall plane, balloon radius (19 cm acros
 flat=lambda f,x,y:(0.,np.array([0,0,1.]))
 TAKES=dict(U=dict(N=110,cast=dict(Luna=dict(clip='Neutral_ID',start=150,x=0,y=0,stand=(0,0),aim=-50,wide=10,floor=flat,keys=lambda f:(6*sm(30,60,f),6+36*sm(8,34,f),0)))))
 bn=((-1.2,-5.2,4.6),(0,0,3.2),340)
-SHOTS=dict(H=dict(N=130,who=['Bob'],cast=dict(Bob=('ep008:D',(0,0,UPZ,0),0)),bounce=bn),
+SHOTS=dict(H=dict(N=130,who=['Bob'],cast=dict(Bob=('ep008:D',(0,0,UPZ,0),0,'grip')),bounce=bn),
  R=dict(N=130,who=['Bob'],cast=dict(Bob=('ep007:R',(-2.2,0,0,0),0)),bounce=((1.8,-4.8,2.6),(0,0,1.2),320)),
  U=dict(N=110,who=['Luna'],cast=dict(Luna=('ep009:U',(0,0,0,-38),0)),bounce=((1.6,-4.4,2.4),(0,0,1.2),300)),B=props.B)
 def shape(R,n=70,sq=0.):

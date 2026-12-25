@@ -23,11 +23,8 @@ def set_(G):
     cov=K.mat('cover',(.055,.16,.13),rough=.62,bump=(90,.25)); pg=K.mat('pages',(.74,.68,.54),rough=.85,noise=(2,(.80,.75,.62))); gilt=K.mat('gilt',(.72,.50,.18),rough=.3,metal=1); L_,D_=5.6,7.4; cx=XB+L_/2; cy=1.2; t=.075
     K.box('cover0',(L_,D_,t),(cx,cy,t/2),cov,.02); K.box('cover1',(L_,D_,t),(cx,cy,RISE-t/2),cov,.02); K.box('back',(L_,t,RISE),(cx,cy+D_/2,RISE/2),cov,.02); K.box('block',(L_-.24,D_-.16,RISE-2*t),(cx,cy+.04,RISE/2),pg,.01)
     for i in range(26): z=t+.02+(RISE-2*t-.04)*i/25; K.box(f'leaf{i}',(L_-.232,D_-.152,.006),(cx,cy+.04,z),pg,0)
-    ball_m=K.mat('ball',(.50,.018,.025),rough=.20,coat=.8,sss=.08,sssr=(.2,.03,.02)); star=K.mat('stripe',(.88,.80,.62),rough=.25,coat=.8)
-    bpy.ops.mesh.primitive_uv_sphere_add(segments=128,ring_count=64,radius=RB); ball=bpy.context.object; ball.name='ball'; me=ball.data; me.materials.append(ball_m); me.materials.append(star); me.polygons.foreach_set('use_smooth',[True]*len(me.polygons))
-    for p in me.polygons:      # two painted bands show that it rolls
-        c=p.center.normalized(); 
-        if abs(c.x)<.085 or .30<abs(c.x)<.34: p.material_index=1
+    R_,W0=(.50,.018,.025),(.88,.80,.62); ball_m=K.bands('ball',[W0,R_,W0,R_],[0,.085,.30,.345])
+    bpy.ops.mesh.primitive_uv_sphere_add(segments=128,ring_count=64,radius=RB); ball=bpy.context.object; ball.name='ball'; me=ball.data; me.materials.append(ball_m); me.polygons.foreach_set('use_smooth',[True]*len(me.polygons))
     if shot=='S':
         w=K.wood('plank',axis=0); ln=RISE/math.sin(STEEP); x1=XB; x0=XB-ln*math.cos(STEEP); K.box('plank',(ln+.12,1.7,.09),((x0+x1)/2+.03*math.sin(STEEP),0,RISE/2-.045*math.cos(STEEP)+.02),w,.02,(0,-STEEP,0))
         print('BOB x',BX,'ball',XS); K.key(ball,lambda f:((XS+.012*math.sin(f*.19),0,RB+.006),(0,.015*math.sin(f*.19)+.4,.35)))

@@ -1,7 +1,7 @@
 """Ep 10: a jumbo paper clip floats under a horseshoe magnet, tied down by two threads, and Bob hangs from it. Units: 1 = 4 cm; z 0 = desk."""
 import sys,math,os,numpy as np; sys.path.insert(0,'pipeline/v4'); import props; from props import Kit,smooth as sm
 BOOKS=[]; DESK_Z=0.; TOP=0.; UPZ=1.7; GAP=.13; ZP=2.75      # ZP: clip height in the shot without Bob
-SHOTS=dict(H=dict(N=130,who=['Bob'],cast=dict(Bob=('ep008:D',(0,0,UPZ,0),0)),bounce=((-1.4,-5.0,4.2),(0,0,3.0),320)),
+SHOTS=dict(H=dict(N=130,who=['Bob'],cast=dict(Bob=('ep008:D',(0,0,UPZ,0),0,'grip')),bounce=((-1.4,-5.0,4.2),(0,0,3.0),320)),
  P=dict(N=108,who=['Bob','Luna'],cast=dict(Bob=('ep005:K',(1.05,-.35,0,-110),0),Luna=('ep009:U',(-1.05,-.1,0,-20),0)),bounce=((1.4,-5.0,2.8),(0,0,1.4),320)),
  U=dict(N=108,who=['Luna'],cast=dict(Luna=('ep009:U',(0,0,0,-30),0)),bounce=((1.4,-4.6,2.4),(0,0,1.3),260)))
 def gem(L=1.25,H=.24,r=.02):
@@ -26,7 +26,7 @@ def set_(G):
     if shot=='U': return
     if shot=='H':
         l,r=K.fist('Bob','l'),K.fist('Bob','r'); q=np.arange(K.T)<26; l=np.where(q[:,None],l[26],l); r=np.where(q[:,None],r[26],r); mid=(l+r)/2; d=l-r; d/=np.linalg.norm(d,axis=1)[:,None]; print('CLIP wobble',np.ptp(mid[40:],0).round(3),'z',mid[40:,2].mean().round(2))
-        m0=mid[40:].mean(0); dm=d[40:].mean(0); dm/=np.linalg.norm(dm); up=np.array([0,0,1.])
+        m0=mid[40:].mean(0); aa=np.degrees(np.arctan2(d[:,1],d[:,0])); print('ANGLE',np.ptp(aa[40:]).round(1),'tilt',np.degrees(np.arcsin(d[40:,2])).min().round(1),np.degrees(np.arcsin(d[40:,2])).max().round(1)); dm=d[40:].mean(0); dm/=np.linalg.norm(dm); dm[2]=0; dm/=np.linalg.norm(dm); d=dm+(d-dm)*.12; d/=np.linalg.norm(d,axis=1)[:,None]; up=np.array([0,0,1.])
     else:
         # the magnet is lifted a little; past the edge the clip drops (slow motion, 1/3 speed)
         dm=np.array([1,.0,0]); dm/=np.linalg.norm(dm); m0=np.array([0,.35,ZP]); up=np.array([0,0,1.]); f=np.arange(K.F0,K.F0+K.T); t0=62; g_=245/900/9; u=np.maximum(f-t0,0.); z=ZP-.5*g_*u*u; tl=math.sqrt(2*(ZP-.05)/g_)

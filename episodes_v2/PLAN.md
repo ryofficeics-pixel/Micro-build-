@@ -5,18 +5,18 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | # | Object | Hook question (first 3-4 s) | Law | Status |
 |---|---|---|---|---|
 | 1 | Fold a sheet of paper | Could one sheet of paper hold you? | Bending stiffness grows with height squared | done, approved by operator (38.7 s, 19.8 MB) |
-| 2 | Water drop | Could you walk on water? | Surface tension vs weight | rework: straight neck, 37 s+ |
+| 2 | Water drop | Could you walk on water? | Surface tension vs weight | done (39.2 s, 19.6 MB) |
 | 3 | Craft-stick seesaw | Can you lift something ten times your weight? | Lever arms | rework: straight neck, 37 s+ |
 | 4 | Eggshell | Could you stand on an egg? | Arches and shells turn load into squeeze | rework: straight neck, 37 s+ |
 | 5 | Drinking straw | What really pushes juice up a straw? | Air pressure | neck fixed, 37 s+ edit in progress |
 | 6 | Ice cube | Why does ice float? | Density: about nine tenths sits under water | neck fixed, 37 s+ edit in progress |
 | 7 | Pencil rollers | How do you move a giant block? | Rolling resistance vs sliding friction | neck fixed, 37 s+ edit in progress |
 | 8 | Tissue parachute | Could a tissue save your fall? | Drag and terminal speed | neck fixed, 37 s+ edit in progress |
-| 9 | Balloon and wool | Can a balloon pull you up a wall? | Static charge | planned |
-| 10 | Fridge magnet | Why does a magnet let go so suddenly? | Force falls steeply with distance | planned |
-| 11 | Upside-down glass | Can a card hold up a glass of water? | Air pressure vs water weight | planned |
-| 12 | Ruler ramp | Why is a long ramp easier? | Same work, smaller force | planned |
-| 13 | Dominoes | Can a tiny domino topple a giant one? | Stored energy grows at every step | planned |
+| 9 | Balloon and wool | Can a balloon pull you up a wall? | Static charge | scenes built, waiting to render |
+| 10 | Fridge magnet | Why does a magnet let go so suddenly? | Force falls steeply with distance | scenes and edit written |
+| 11 | Upside-down glass | Can a card hold up a glass of water? | Air pressure vs water weight | scenes and edit written |
+| 12 | Ruler ramp | Why is a long ramp easier? | Same work, smaller force | scenes and edit written |
+| 13 | Dominoes | Can a tiny domino topple a giant one? | Stored energy grows at every step | scenes and edit written |
 | 14 | Candle spinner | Can a candle make something spin? | Warm air rises | planned |
 | 15 | Thread pulley | Can string make you stronger? | Pulleys trade distance for force | planned |
 | 16 | Spinning coin | Why doesn't a spinning coin fall? | Angular momentum | planned |
