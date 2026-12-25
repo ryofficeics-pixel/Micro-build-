@@ -63,14 +63,17 @@ def set_(G):
         return obj(name,V,F,m)
     ring=lambda hx,hy,r,z:[(x,y,z) for x,y in rrect(hx,hy,r)]
     # dish: one closed glass shell
-    w=.09; loft('dish',[ring(TX+w-.05,TY+w-.05,.55,zb+.002),ring(TX+w,TY+w,.6,zb+.06),ring(TX+w,TY+w,.6,TT-.03),ring(TX+w-.02,TY+w-.02,.58,TT),ring(TX+.02,TY+.02,.53,TT),ring(TX,TY,.51,TT-.03),ring(TX,TY,.51,TB+.08),ring(TX-.06,TY-.06,.46,TB)],dielectric('dishglass',1.47,(.96,.99,.98,1)))
+    w=.09; RS=[ring(TX+w-.05,TY+w-.05,.55,zb+.002),ring(TX+w,TY+w,.6,zb+.06),ring(TX+w,TY+w,.6,TT-.03),ring(TX+w-.02,TY+w-.02,.58,TT),ring(TX+.02,TY+.02,.53,TT),ring(TX,TY,.51,TT-.03),ring(TX,TY,.51,TB+.08),ring(TX-.06,TY-.06,.46,TB)]; in_=lambda q,s:[(x*s,y*s,z) for x,y,z in q]; RS=[in_(RS[0],.985)]+RS+[in_(RS[-1],.985)]; R2=[RS[0]]
+    for A_,B_ in zip(RS,RS[1:]):      # support rings near both ends of long walls keep the glass flat
+        L_=abs(A_[0][2]-B_[0][2]); mix=lambda e:[tuple(p+(q-p)*e for p,q in zip(a_,b_)) for a_,b_ in zip(A_,B_)]; R2+=([mix(.012/L_),mix(1-.012/L_)] if L_>.2 else [])+[B_]
+    loft('dish',R2,dielectric('dishglass',1.47,(.96,.99,.98,1)))
     # water: walls just inside the glass, rippled top with the slab cut out
     g=.012; nx,ny=150,110; xs=np.linspace(-TX+g,TX-g,nx); ys=np.linspace(-TY+g,TY-g,ny); X,Y=np.meshgrid(xs,ys,indexing='ij'); r=.50
     qx,qy=np.abs(X)-(TX-g-r),np.abs(Y)-(TY-g-r); out_=(qx>0)&(qy>0)&(np.hypot(qx,qy)>r); s_=np.where(out_,r/np.maximum(np.hypot(qx,qy),1e-6),1); X=np.where(out_,np.sign(X)*((TX-g-r)+qx*s_),X); Y=np.where(out_,np.sign(Y)*((TY-g-r)+qy*s_),Y)
     ex,ey=np.maximum(np.abs(X)-SX,0),np.maximum(np.abs(Y)-SY,0); D=np.hypot(ex,ey); keep=lambda a,b:not(abs(X[a,b])<SX-.09 and abs(Y[a,b])<SY-.09 and abs(X[a+1,b+1])<SX-.09 and abs(Y[a+1,b+1])<SY-.09)
     F=[(a*ny+b,(a+1)*ny+b,(a+1)*ny+b+1,a*ny+b+1) for a in range(nx-1) for b in range(ny-1) if keep(a,b)]
-    edge=[(a,0) for a in range(nx)]+[(nx-1,b) for b in range(1,ny)]+[(a,ny-1) for a in range(nx-2,-1,-1)]+[(0,b) for b in range(ny-2,0,-1)]; e=[a*ny+b for a,b in edge]; K=nx*ny; ne=len(e); low=[(X[a,b],Y[a,b],TB+.012) for a,b in edge]
-    F+=[(e[i],K+i,K+(i+1)%ne,e[(i+1)%ne]) for i in range(ne)]+[tuple(range(K,K+ne))[::-1]]
+    edge=[(a,0) for a in range(nx)]+[(nx-1,b) for b in range(1,ny)]+[(a,ny-1) for a in range(nx-2,-1,-1)]+[(0,b) for b in range(ny-2,0,-1)]; e=[a*ny+b for a,b in edge]; K=nx*ny; ne=len(e); low=[(X[a,b]*s_,Y[a,b]*s_,z_) for s_,z_ in((1,WL-.045),(1,TB+.030),(1,TB+.012),(.985,TB+.012)) for a,b in edge]
+    F+=[(e[i],K+i,K+(i+1)%ne,e[(i+1)%ne]) for i in range(ne)]+[(K+q_*ne+i,K+(q_+1)*ne+i,K+(q_+1)*ne+(i+1)%ne,K+q_*ne+(i+1)%ne) for q_ in range(3) for i in range(ne)]+[tuple(range(K+3*ne,K+4*ne))[::-1]]
     def wave(f):
         h=.0022*np.sin(3.1*X+2.0*Y+f*.10)+.0018*np.sin(-2.3*X+3.7*Y+f*.085); h+=.010*np.exp(-(D/.055)**1.0)       # small swell, water creeping up the ice
         if tk=='J':

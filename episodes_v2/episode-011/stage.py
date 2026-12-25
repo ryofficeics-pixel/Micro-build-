@@ -2,7 +2,7 @@
 import sys,math,os,numpy as np; sys.path.insert(0,'pipeline/v4'); import props; from props import Kit,smooth as sm
 BOOKS=[]; DESK_Z=0.; TOP=0.; ZC=2.45; RR=.88; RB_=.70; HG=2.75; WH=2.25      # card height, rim and base radius, glass height (11 cm), water depth (9 cm)
 bn=((1.6,-5.0,3.0),(0,0,1.6),320)
-SHOTS=dict(P=dict(N=108,who=['Bob','Luna'],cast=dict(Bob=('ep005:K',(.52,-.10,0,-122),0),Luna=('ep009:U',(-.50,.05,0,-22),0)),bounce=bn),
+SHOTS=dict(P=dict(N=116,who=['Bob','Luna'],cast=dict(Bob=('ep005:K',(.52,-.10,0,-122),0),Luna=('ep009:U',(-.50,.05,0,-22),0)),bounce=bn),
  V=dict(N=104,who=['Bob','Luna'],cast=dict(Bob=('v3:C',(-2.35,.30,0,0),0),Luna=('v3:C',(-1.12,-.26,0,0),0)),bounce=bn))
 def set_(G):
     K=Kit(G); bpy=K.bpy; K.park(); rnd=np.random.default_rng(3)

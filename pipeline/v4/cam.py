@@ -15,9 +15,16 @@ if C.get('cam'):
 if C.get('tweak'): C['tweak'](bpy)
 OLD=os.environ.get('PATCH')      # folder with finished frames: only the area around Bob's old and new head is rendered and blended into them
 if OLD:
-    import numpy as np,shutil; from PIL import Image,ImageFilter; NK=np.load(os.environ['MB_V2_WORK']+'/'+C['blend'][:-6]+'.neck.npz'); r.film_transparent=False
+    import numpy as np,shutil; from PIL import Image,ImageFilter; PO_=[q for q in os.environ.get('PATCH_OBJS','').split(',') if q]; NK=None if PO_ else np.load(os.environ['MB_V2_WORK']+'/'+C['blend'][:-6]+'.neck.npz'); r.film_transparent=False
 def area(f):
-    """pixel box round the head and neck, or None when they are out of the picture"""
+    """pixel box round the head and neck, or None when they are out of the picture; PATCH_OBJS=prefix,..: the box round those objects instead"""
+    if PO_:
+        w_=r.resolution_x*r.resolution_percentage//100; h_=r.resolution_y*r.resolution_percentage//100; k=c.lens/c.sensor_width*max(w_,h_); dg=bpy.context.evaluated_depsgraph_get(); M=np.array(co.matrix_world.inverted()); bx=[]
+        for o in bpy.data.objects:
+            if o.type!='MESH' or o.hide_render or not any(o.name.startswith(q) for q in PO_): continue
+            e=o.evaluated_get(dg); n_=len(e.data.vertices); P_=np.empty(n_*3,np.float32); e.data.vertices.foreach_get('co',P_); P_=P_.reshape(-1,3)[::4]@np.array(e.matrix_world)[:3,:3].T+np.array(e.matrix_world)[:3,3]; Q_=P_@M[:3,:3].T+M[:3,3]; ok=-Q_[:,2]>.1
+            if ok.any(): z_=-Q_[ok,2]; x_=w_/2+k*Q_[ok,0]/z_; y_=h_/2-k*Q_[ok,1]/z_; bx.append((x_.min(),y_.min(),x_.max(),y_.max()))
+        b=np.array(bx); m=44; x0,y0,x1,y1=max(0,int(b[:,0].min())-m),max(0,int(b[:,1].min())-m),min(w_,int(b[:,2].max())+m),min(h_,int(b[:,3].max())+m); return (x0,y0,x1,y1,w_,h_) if x1-x0>30 and y1-y0>30 else None
     i=f-int(NK['f0']); M=np.array(co.matrix_world.inverted()); asp=r.resolution_x/r.resolution_y; w_=r.resolution_x*r.resolution_percentage//100; h_=r.resolution_y*r.resolution_percentage//100; k=c.lens/c.sensor_width*max(w_,h_); bx=[]
     for j in(0,1):
         for g in(-1,0,1):
