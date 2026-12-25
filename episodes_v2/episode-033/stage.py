@@ -1,7 +1,7 @@
 """Ep 33: Newton's cradle. Five steel balls on V threads; every collision solved pair by pair (restitution .97), shown SLOW times slower. Units: 1 = 4 cm; z 0 = desk."""
 import sys,math,os,numpy as np; sys.path.insert(0,'pipeline/v4'); import props; from props import Kit,smooth as sm
 BOOKS=[]; DESK_Z=0.; TOP=0.; HR=2.45; RB=.24; LL=1.62; SLOW=4.; START=12; WY=.80; HX=2.05; N=5; BZ=.14
-who=dict(Bob=('ep005:K',(-2.75,-1.25,0,60),0),Luna=('ep009:U',(2.75,-1.20,0,-60),0)); bn=((-1.2,-6.6,4.2),(0,-.2,1.2),300)
+who=dict(Bob=('ep005:K',(-2.75,-1.25,0,-55),0),Luna=('ep009:U',(2.75,-1.20,0,-140),0)); bn=((-1.2,-6.6,4.2),(0,-.2,1.2),300)
 SHOTS={s:dict(N=n,who=['Bob','Luna'],cast=who,bounce=bn) for s,n in(('H',150),('T',150))}
 def solve(lift,A0=.72,f0=START,n=200,e=.97):
     """lift: how many balls are pulled back. Returns angles (frames x 5) and the frames where the far side leaves"""

@@ -1,7 +1,7 @@
 """Ep 34: a boiled and a raw egg are spun by the same fingers; then both are stopped and let go. Shell and liquid solved as two bodies that drag on each other, shown SLOW times slower. Units: 1 = 4 cm; z 0 = desk."""
 import sys,math,os,numpy as np; sys.path.insert(0,'pipeline/v4'); import props; from props import Kit,smooth as sm
 BOOKS=[]; DESK_Z=0.; TOP=0.; XE=1.18; SLOW=4.; W0=2*math.pi*4.; IL=.62; TAU=.25; FR=.30; T1,T2,T3=16,24,40      # liquid share of the turning mass, drag time, slowing on the desk; pencil lands, eggs stopped, pencil lifts
-who=dict(Bob=('ep005:K',(-2.75,-1.10,0,60),0),Luna=('ep009:U',(2.75,-1.05,0,-60),0)); bn=((-1.2,-6.4,4.0),(0,-.2,1.0),300)
+who=dict(Bob=('ep005:K',(-2.35,-1.30,0,-55),0),Luna=('ep009:U',(2.35,-1.30,0,-140),0)); bn=((-1.2,-6.4,4.0),(0,-.2,1.0),300)
 SHOTS={s:dict(N=n,who=['Bob','Luna'],cast=who,bounce=bn) for s,n in(('H',150),('T',150))}
 def spin(raw,shot,n=200):
     """turn angle of the shell per frame. Fingers bring both shells to the same speed over ten frames"""
@@ -31,9 +31,9 @@ def set_(G):
     for nm,raw,x,c0,c1,bnd,a0 in(('boiled',False,-XE,(.50,.27,.15),(.60,.36,.22),(.03,.12,.42),.4),('raw',True,XE,(.52,.29,.17),(.62,.38,.24),(.52,.03,.02),.4)):
         o=K.lathe('egg'+nm,prof,egg(nm,c0,c1,bnd),(x,0,B),96); o.rotation_mode='XYZ'; a=spin(raw,shot)
         for i in range(K.T): o.rotation_euler=(0,math.pi/2,a0+a[min(i,len(a)-1)]); o.keyframe_insert('rotation_euler',frame=K.F0+i)
-        P=[K.lathe('pencil'+nm+'E',[(0,0),(.07,.0),(.105,.03),(.11,.07),(.11,.22)],er,(x,0,0),40),K.lathe('pencil'+nm+'F',[(.115,.20),(.12,.21),(.12,.27),(.112,.29),(.12,.31),(.12,.40),(.115,.41)],fe,(x,0,0),40),K.lathe('pencil'+nm+'B',[(.118,.40),(.118,5.)],bd,(x,0,0),6)]
+        P=[K.lathe('pencil'+nm+'E',[(0,0),(.07,.0),(.105,.03),(.11,.07),(.11,.22)],er,(x,0,0),40),K.lathe('pencil'+nm+'F',[(.115,.20),(.12,.21),(.12,.27),(.112,.29),(.12,.31),(.12,.40),(.115,.41)],fe,(x,0,0),40),K.lathe('pencil'+nm+'B',[(.118,.40),(.118,14.)],bd,(x,0,0),6)]
         for f in range(K.F0,K.F0+K.T):
-            h=5. if shot=='H' else 2*B+.004+1.7*(1-sm(-14,T1,f))**2+1.7*sm(T3,T3+22,f)
+            h=40. if shot=='H' else 2*B+.004+1.7*(1-sm(-14,T1,f))**2+1.7*sm(T3,T3+22,f)
             for p in P: p.location.z=h; p.keyframe_insert('location',index=2,frame=f)
 def faces(G,shot):
     face,eyes,blink=G['face'],G['eyes'],G['blink']; w=lambda *a:list(a); T=shot=='T'
