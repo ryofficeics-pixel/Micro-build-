@@ -22,7 +22,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 14 | Candle spinner | Can a candle make something spin? | Warm air rises | done (42.0 s, 20.1 MB) |
 | 15 | Thread pulley | Can string make you stronger? | Pulleys trade distance for force | done (41.1 s, 20.0 MB) |
 | 16 | Spinning coin | Why doesn't a spinning coin fall? | Angular momentum | done (42.1 s, 19.9 MB) |
-| 17 | Fork and cork | How can this balance on a pin? | Centre of mass below the support | scenes and edit written |
+| 17 | Fork and cork | How can this balance on a pin? | Centre of mass below the support | done (42.1 s, 20.0 MB) |
 | 18 | Water-drop lens | Can a water drop make things bigger? | Curved surfaces bend light | scenes and edit written |
 | 19 | Two books | Why can't you pull two books apart? | Friction adds up page by page | scenes and edit written |
 | 20 | Rubber band | Where does the energy hide? | Elastic energy grows with stretch squared | scenes and edit written |
