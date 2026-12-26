@@ -49,7 +49,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 41 | Soap film colours | Why do bubbles have rainbows? | Thin film interference | done (45.6 s, 20.0 MB) |
 | 42 | Pinhole box | Can a tiny hole take a picture? | Pinhole images are upside down | scripted; scenes not tested |
 | 43 | Shadow size | How can you be a giant? | Shadow size and light distance | done (45.2 s, 20.1 MB) |
-| 44 | Water glass xylophone | Why does more water sound lower? | Resonance and mass | scripted; scenes not tested |
+| 44 | Water glass xylophone | Why does more water sound lower? | Resonance and mass | done (42.9 s, 19.9 MB) |
 | 45 | Bottle flute | How does a bottle sing? | Helmholtz resonance | scripted; scenes not tested |
 | 46 | Spoon bell | Can you hear church bells in a spoon? | Solids carry sound better than air | scripted; scenes not tested |
 | 47 | Sand on a drum | Can sound draw a picture? | Standing waves | scripted; scenes not tested |
