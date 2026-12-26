@@ -14,7 +14,12 @@ if __name__=='__main__':
     SH=runpy.run_path(sys.argv[1])['SHOTS']; o=sys.argv[2]; P=lambda s,i:f'{o}/{s}_{i:04d}.png'; there=lambda p:os.path.exists(p) and os.path.getsize(p)>5000
     jobs=[(s,i) for q in sys.argv[3].strip().split(';') for s,a,b,_ in [q.split('|')] if SH[s].get('lock') and not SH[s].get('every') for i in range(int(a)+1,int(b)) if i%2==0 and not there(P(s,i)) and there(P(s,i-1)) and there(P(s,i+1))]
     def one(j):
-        s,i=j; m,n,v,D=mid(cv2.imread(P(s,i-1)),cv2.imread(P(s,i+1)))
+        s,i=j; A,B=(cv2.imread(P(s,k)) for k in(i-1,i+1))
+        if A is None or B is None:      # damaged file: remove it, the next pass renders it again
+            for k,q in((i-1,A),(i+1,B)):
+                if q is None and os.path.exists(P(s,k)): print('BAD',P(s,k),flush=True); os.remove(P(s,k))
+            return s,0
+        m,n,v,D=mid(A,B)
         if v>FAR: return s,0
         if n>BAD:
             M=o.rstrip('/')+'_mid'; os.makedirs(M,exist_ok=True); k=8; h,w=D.shape; g=np.zeros((h//k+1,w//k+1),np.uint8); y,x=np.nonzero(D); np.add.at(g,(y//k,x//k),1); g=(g>0).astype(np.uint8)
