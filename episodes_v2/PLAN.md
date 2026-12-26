@@ -15,7 +15,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 7 | Pencil rollers | How do you move a giant block? | Rolling resistance vs sliding friction | done (39.5 s, 19.9 MB) |
 | 8 | Tissue parachute | Could a tissue save your fall? | Drag and terminal speed | done (39.2 s, 19.8 MB) |
 | 9 | Balloon and wool | Can a balloon pull you up a wall? | Static charge | done (42.8 s, 20.0 MB) |
-| 10 | Fridge magnet | Why does a magnet let go so suddenly? | Force falls steeply with distance | scenes and edit written |
+| 10 | Fridge magnet | Why does a magnet let go so suddenly? | Force falls steeply with distance | done (41.9 s, 20.0 MB) |
 | 11 | Upside-down glass | Can a card hold up a glass of water? | Air pressure vs water weight | scenes and edit written |
 | 12 | Ruler ramp | Why is a long ramp easier? | Same work, smaller force | scenes and edit written |
 | 13 | Dominoes | Can a tiny domino topple a giant one? | Stored energy grows at every step | scenes and edit written |
