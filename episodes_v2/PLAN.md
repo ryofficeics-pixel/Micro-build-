@@ -30,7 +30,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 22 | Pepper and soap | Why does pepper run from soap? | Soap weakens surface tension | done (42.9 s, 20.0 MB) |
 | 23 | Paper towel | How can water climb upwards? | Capillary action | done (43.6 s, 19.9 MB) |
 | 24 | Tablecloth pull | Can you pull it without a crash? | Inertia and short contact time | done (45.7 s, 20.0 MB) |
-| 25 | Dancing raisins | What makes raisins dance? | Bubbles add buoyancy | scenes and edit written |
+| 25 | Dancing raisins | What makes raisins dance? | Bubbles add buoyancy | done (44.7 s, 19.7 MB) |
 | 26 | Cup telephone | Can string carry your voice? | Vibration travels along a tight string | scenes and edit written |
 | 27 | Sugar cube | What makes sugar vanish faster? | Surface area | scenes and edit written |
 | 28 | Ketchup | Why is ketchup stuck, then everywhere? | Shear thinning | scenes and edit written |
