@@ -1,0 +1,394 @@
+{
+ "dur": 45.167,
+ "out": "MICRO_BUILD_EP043.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   1,
+   62,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   117,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   1,
+   87
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   1,
+   110,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   60,
+   48,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   839
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   1,
+   92,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   41,
+   48,
+   53,
+   56
+  ],
+  [
+   43,
+   50,
+   55,
+   58
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   48,
+   55,
+   60,
+   63
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "How can Bob be a giant?",
+   [
+    [
+     "HOW CAN BOB",
+     0
+    ],
+    [
+     "BE A GIANT?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.285,
+   "Lamp far away. His shadow is just a little bigger than him.",
+   [
+    [
+     "LAMP FAR AWAY.",
+     0
+    ],
+    [
+     "A SMALL SHADOW.",
+     0
+    ]
+   ]
+  ],
+  [
+   6.176,
+   "Now bring the lamp closer. Watch the wall.",
+   [
+    [
+     "BRING THE LAMP CLOSER.",
+     0
+    ],
+    [
+     "WATCH THE WALL.",
+     1
+    ]
+   ]
+  ],
+  [
+   9.076,
+   "Luna stands near the wall. Hers hardly grew.",
+   [
+    [
+     "LUNA IS NEAR",
+     0
+    ],
+    [
+     "THE WALL.",
+     0
+    ],
+    [
+     "HERS HARDLY GREW.",
+     1
+    ]
+   ]
+  ],
+  [
+   12.783,
+   "Bob likes this.",
+   [
+    [
+     "BOB LIKES THIS.",
+     1
+    ]
+   ]
+  ],
+  [
+   14.283,
+   "Here's why. Light travels in straight lines. Bob blocks some of them.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "LIGHT GOES STRAIGHT.",
+     0
+    ],
+    [
+     "BOB BLOCKS SOME.",
+     1
+    ]
+   ]
+  ],
+  [
+   19.203,
+   "His shadow is the place on the wall those lines can't reach.",
+   [
+    [
+     "HIS SHADOW IS",
+     0
+    ],
+    [
+     "THE PLACE",
+     0
+    ],
+    [
+     "LIGHT CAN'T REACH.",
+     1
+    ]
+   ]
+  ],
+  [
+   22.661,
+   "Lines from the lamp spread out. The farther they go, the wider they get.",
+   [
+    [
+     "THE LINES",
+     0
+    ],
+    [
+     "SPREAD OUT.",
+     0
+    ],
+    [
+     "FARTHER MEANS",
+     1
+    ],
+    [
+     "WIDER.",
+     0
+    ]
+   ]
+  ],
+  [
+   27.226,
+   "Move the lamp close to Bob, and he blocks a much wider fan.",
+   [
+    [
+     "LAMP CLOSE:",
+     0
+    ],
+    [
+     "HE BLOCKS A",
+     1
+    ],
+    [
+     "MUCH WIDER FAN.",
+     0
+    ]
+   ]
+  ],
+  [
+   31.423,
+   "The sun is so far away that its lines hardly spread. So your shadow on a wall stays your size.",
+   [
+    [
+     "THE SUN IS SO FAR,",
+     0
+    ],
+    [
+     "ITS LINES",
+     0
+    ],
+    [
+     "HARDLY SPREAD.",
+     0
+    ],
+    [
+     "SAME SIZE.",
+     1
+    ]
+   ]
+  ],
+  [
+   37.975,
+   "Try it. A phone light, a dark room, and your hands.",
+   [
+    [
+     "TRY IT.",
+     1
+    ],
+    [
+     "A PHONE LIGHT,",
+     0
+    ],
+    [
+     "A DARK ROOM,",
+     0
+    ],
+    [
+     "AND YOUR HANDS.",
+     1
+    ]
+   ]
+  ],
+  [
+   42.437,
+   "Can you make a shadow smaller than the thing?",
+   [
+    [
+     "CAN A SHADOW BE",
+     0
+    ],
+    [
+     "SMALLER THAN",
+     1
+    ],
+    [
+     "THE THING?",
+     0
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   2.067,
+   {}
+  ],
+  [
+   "whoosh",
+   5.967,
+   {}
+  ],
+  [
+   "whoosh",
+   8.867,
+   {}
+  ],
+  [
+   "whoosh",
+   12.533,
+   {}
+  ],
+  [
+   "whoosh",
+   14.133,
+   {}
+  ],
+  [
+   "whoosh",
+   19.053,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   22.511,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   27.076,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   31.273,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   37.825,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   42.1,
+   {}
+  ]
+ ]
+}
