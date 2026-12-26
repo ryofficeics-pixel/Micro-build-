@@ -24,7 +24,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 16 | Spinning coin | Why doesn't a spinning coin fall? | Angular momentum | done (42.1 s, 19.9 MB) |
 | 17 | Fork and cork | How can this balance on a pin? | Centre of mass below the support | done (42.1 s, 20.0 MB) |
 | 18 | Water-drop lens | Can a water drop make things bigger? | Curved surfaces bend light | done (43.1 s, 20.0 MB) |
-| 19 | Two books | Why can't you pull two books apart? | Friction adds up page by page | scenes and edit written |
+| 19 | Two books | Why can't you pull two books apart? | Friction adds up page by page | done (43.4 s, 20.0 MB) |
 | 20 | Rubber band | Where does the energy hide? | Elastic energy grows with stretch squared | scenes and edit written |
 | 21 | Metal vs wooden spoon | Why does metal feel colder? | Heat conduction | scenes and edit written |
 | 22 | Pepper and soap | Why does pepper run from soap? | Soap weakens surface tension | scenes and edit written |
