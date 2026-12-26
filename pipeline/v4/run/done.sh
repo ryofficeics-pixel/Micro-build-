@@ -10,3 +10,4 @@ git add -A; git commit -qm "Ep $((10#$1)) done
 
 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_01EUvN2Bh2XCwbZnNq2FLcQ8"; git push -q origin HEAD; git show --stat HEAD | tail -2; grep -E "^\| 0*$((10#$1)) \|" episodes_v2/PLAN.md
+nohup $S/pack.sh $1 >> $S/pack.log 2>&1 &   # raw frames -> lossless video, a fifth of the disk space
