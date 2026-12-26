@@ -38,6 +38,11 @@ def area(f):
     if not bx: return None
     b=np.array(bx); m=26; x0,y0,x1,y1=int(b[:,0].min())-m,int(b[:,1].min())-m,int(b[:,2].max())+m,int(b[:,3].max())+m; x0,y0,x1,y1=max(x0,0),max(y0,0),min(x1,w_),min(y1,h_)
     return (x0,y0,x1,y1,w_,h_) if x1-x0>30 and y1-y0>30 else None
+def dense(d_,P):
+    """points along the long edges of a simple mesh: a pencil has corners only at its two ends, and one of them can be far outside the picture"""
+    if len(d_.vertices)>1500 or not len(d_.edges): return P[:0]
+    E=np.empty(len(d_.edges)*2,np.int32); d_.edges.foreach_get('vertices',E); E=E.reshape(-1,2); A,B=P[E[:,0]],P[E[:,1]]; E=np.linalg.norm(A-B,axis=1)>1.; A,B=A[E][:400],B[E][:400]
+    return np.concatenate([A+(B-A)*u for u in np.linspace(0,1,61)]) if len(A) else P[:0]
 LOCK=C.get('lock'); STILL=bool(LOCK); HALF=os.environ.get('HALF') and STILL and not C.get('every')      # HALF: every second frame of a shot with a standing camera (between.py makes the others, or asks for them)
 def moves(o):
     """animated itself, by a parent, in its material or shape"""
@@ -66,7 +71,7 @@ if LOCK:
             e=o.evaluated_get(dg); d_=e.data; n_=len(d_.vertices) if o.type=='MESH' else 0
             if n_: P_=np.empty(n_*3,np.float32); d_.vertices.foreach_get('co',P_); P_=P_.reshape(-1,3)[::max(1,n_//1500)]
             else: P_=np.array([tuple(q) for q in e.bound_box])
-            P_=P_@np.array(e.matrix_world)[:3,:3].T+np.array(e.matrix_world)[:3,3]; Q_=P_@M[:3,:3].T+M[:3,3]; ok=-Q_[:,2]>.15
+            P_=P_@np.array(e.matrix_world)[:3,:3].T+np.array(e.matrix_world)[:3,3]; P_=np.concatenate([P_,dense(d_,P_)]) if n_ and n_<=1500 else P_; Q_=P_@M[:3,:3].T+M[:3,3]; ok=-Q_[:,2]>.15
             if ok.any(): z_=-Q_[ok,2]; x_=w_/2+k*Q_[ok,0]/z_; y_=h_/2-k*Q_[ok,1]/z_; bx.append((x_.min(),y_.min(),x_.max(),y_.max()))
     b=np.array(bx); pd=C.get('pad',(60,40,60,60)); LB=(max(0,int(b[:,0].min())-pd[0]),max(0,int(b[:,1].min())-pd[1]),min(w_,int(b[:,2].max())+pd[2]),min(h_,int(b[:,3].max())+pd[3])); print('LOCK',v,'box',LB,'share',round((LB[2]-LB[0])*(LB[3]-LB[1])/w_/h_,2),flush=True)
     def lens(o):
@@ -111,6 +116,10 @@ if LOCK:
             W_=np.array(e.matrix_world); P_=P_@W_[:3,:3].T+W_[:3,3]
             if P_[:,2].max()<-.5: continue
             add(P_,GRW)
+            if n_ and n_<=1500 and (X_:=dense(d_,P_)).size:
+                q_,z_=px(X_); i_=(q_[:,0]>-200)&(q_[:,0]<w_+200)&(q_[:,1]>-200)&(q_[:,1]<h_+200)
+                if i_.any():
+                    h=[tuple(map(float,q)) for q in q_[i_]]; out_.append(([h[i] for i in convex_hull_2d(h)],GRW+float(blur(z_[i_].min()))))
             if SD is None or not o.visible_shadow or o.name.endswith(('strands','groom')): continue
             G_=[]
             for p in P_[::max(1,len(P_)//160)]:
