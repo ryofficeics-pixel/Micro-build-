@@ -31,7 +31,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 23 | Paper towel | How can water climb upwards? | Capillary action | done (43.6 s, 19.9 MB) |
 | 24 | Tablecloth pull | Can you pull it without a crash? | Inertia and short contact time | done (45.7 s, 20.0 MB) |
 | 25 | Dancing raisins | What makes raisins dance? | Bubbles add buoyancy | done (44.7 s, 19.7 MB) |
-| 26 | Cup telephone | Can string carry your voice? | Vibration travels along a tight string | scenes and edit written |
+| 26 | Cup telephone | Can string carry your voice? | Vibration travels along a tight string | done (44.5 s, 20.1 MB) |
 | 27 | Sugar cube | What makes sugar vanish faster? | Surface area | scenes and edit written |
 | 28 | Ketchup | Why is ketchup stuck, then everywhere? | Shear thinning | scenes and edit written |
 | 29 | Mirror periscope | Can you see around a corner? | Reflection angles | scenes and edit written |
