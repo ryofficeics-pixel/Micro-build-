@@ -28,7 +28,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 20 | Rubber band | Where does the energy hide? | Elastic energy grows with stretch squared | done (41.4 s, 20.0 MB) |
 | 21 | Metal vs wooden spoon | Why does metal feel colder? | Heat conduction | done (43.3 s, 20.0 MB) |
 | 22 | Pepper and soap | Why does pepper run from soap? | Soap weakens surface tension | done (42.9 s, 20.0 MB) |
-| 23 | Paper towel | How can water climb upwards? | Capillary action | scenes and edit written |
+| 23 | Paper towel | How can water climb upwards? | Capillary action | done (43.6 s, 19.9 MB) |
 | 24 | Tablecloth pull | Can you pull it without a crash? | Inertia and short contact time | scenes and edit written |
 | 25 | Dancing raisins | What makes raisins dance? | Bubbles add buoyancy | scenes and edit written |
 | 26 | Cup telephone | Can string carry your voice? | Vibration travels along a tight string | scenes and edit written |
