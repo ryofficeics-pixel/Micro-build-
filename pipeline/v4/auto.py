@@ -39,7 +39,14 @@ for i,((x,c),a) in enumerate(zip(EX,T)):
     if i: fx.append(['whoosh',round(td+a,3),dict(d=.6,g=.8)])
 t+=DUR; shot(S[-1])
 # a plain number: Eps 1-43 explainer section, from Ep 44 on the story shot (0 = first; the number after the last one = closing shot). A sound that would start after its shot has ended is left out
-for k,w,dt,o in P.get('FX',[]):
+FX=list(P.get('FX',[])); ST,PY=P['STORY'],P['PAY']
+if int(n)>=44 and not any(f[1]==len(ST) for f in FX):      # the closing shot replays an action from the story: give it that action's sound too, a little softer
+    seen=set()
+    for k,w,dt,o in list(FX):
+        if isinstance(w,int) and w<len(ST) and ST[w][0]==PY[0]:
+            f=round(ST[w][1]+dt*30)
+            if PY[1]<=f<=PY[2] and (k,f) not in seen: seen.add((k,f)); FX.append((k,len(ST),(f-PY[1])/30,{**o,'g':round(.8*o.get('g',1.),3)}))
+for k,w,dt,o in FX:
     if isinstance(w,int) and int(n)>=44:
         t0,len_=BEAT[w]
         if dt<len_-.05: fx.append([k,round(t0+dt,3),o])

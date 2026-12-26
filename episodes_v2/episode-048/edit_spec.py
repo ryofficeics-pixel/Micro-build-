@@ -13,4 +13,4 @@ EXPL=[("Here's why. When a pendulum swings right, it pushes the board left.",["H
  ("Fireflies do it with light. And you do it when you clap in a crowd.",["FIREFLIES DO IT","WITH LIGHT.","*YOU DO IT","WHEN YOU CLAP."])]
 PAY=('C',214,322,"Have you ever walked in step by accident?",["EVER WALKED IN STEP","*BY ACCIDENT?"])
 CHORDS=[[45,52,57,60],[43,50,55,59],[41,48,53,57],[48,55,60,64]]
-FX=[('pop',i,(f-s[1])/30,dict(f=(250,275,300)[j],g=.34,pan=(-.4,0.,.4)[j])) for i,s in enumerate(STORY) for f,j in _T(s[1],s[2]-3)]
+FX=[('pop',i,(f-s[1])/30,dict(f=(250,275,300)[j],g=.34,pan=(-.4,0.,.4)[j])) for i,s in enumerate(STORY+[PAY]) for f,j in _T(s[1],s[2]-3)]

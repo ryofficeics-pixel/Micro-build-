@@ -11,4 +11,4 @@ EXPL=[("Here's why. The note shakes the plate. But not everywhere.",["HERE'S WHY
  ("Try it. Cling film over a bowl, some rice, and hum close to it.",["*TRY IT.","CLING FILM ON A BOWL,","SOME RICE.","*HUM CLOSE TO IT."])]
 PAY=('X',150,240,"What would your voice draw?",["WHAT WOULD","*YOUR VOICE DRAW?"])
 CHORDS=[[45,52,57,60],[41,48,53,57],[43,50,55,59],[45,52,57,64]]
-FX=[('hum',0,1.4,dict(f=330,d=2.2,g=.6)),('hum',1,24/30,dict(f=220,d=3.2,g=.7)),('hum',2,.1,dict(f=220,d=2.6,g=.7)),('hum',3,.1,dict(f=330,d=3.6,g=.6))]
+FX=[('hum',0,1.4,dict(f=330,d=2.2,g=.6)),('hum',1,24/30,dict(f=220,d=3.2,g=.7)),('hum',2,.1,dict(f=220,d=2.6,g=.7)),('hum',3,.1,dict(f=330,d=3.6,g=.6)),('hum',5,.1,dict(f=330,d=2.4,g=.5))]

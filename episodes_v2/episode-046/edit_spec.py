@@ -10,4 +10,4 @@ EXPL=[("Here's why. A tapped spoon shakes for a long time.",["HERE'S WHY.","A TA
  ("Try it. Tie a spoon to a string. Hold the ends against your ears, and tap.",["*TRY IT.","SPOON ON A STRING,","ENDS AT YOUR EARS.","*THEN TAP."])]
 PAY=('X',100,215,"What else could you ring?",["WHAT ELSE","*COULD YOU RING?"])
 CHORDS=[[43,50,55,59],[48,52,55,60],[45,52,57,60],[41,48,53,57]]
-FX=[('chime',0,35/30,dict(f=523,g=.5)),('chime',1,26/30,dict(f=523,g=.6)),('chime',2,20/30,dict(f=523,g=.6)),('chime',2,110/30,dict(f=523,g=.6)),('chime',3,66/30,dict(f=523,g=.6))]
+FX=[('chime',0,35/30,dict(f=523,g=.5)),('chime',1,26/30,dict(f=523,g=.6)),('chime',2,20/30,dict(f=523,g=.6)),('chime',2,110/30,dict(f=523,g=.6)),('chime',3,66/30,dict(f=523,g=.6)),('chime',4,26/30,dict(f=523,g=.5))]
