@@ -9,6 +9,6 @@ function draw(R){bg(R);play(R,[
  (r,d,k)=>{head('40 / 10 = 4',S(0,.4,r));let u=k(.05,.8),a=TA*u;pair(410,860,17,a);txt('big: '+u.toFixed(2).replace(/0$/,''),330,1330,60,'#a8761a');txt('small: '+(4*u).toFixed(1),760,1330,60,'#5b6872')},
  (r,d,k)=>{head('FAST BUT WEAK',S(0,.4,r));pair(410,800,15,r*.5);al(k(.15,.25),()=>{txt('speed',250,1190,54,INK);rect(430,1150,110,54,BR,6,INK,7);rect(430,1212,440,54,ST,6,INK,7)});al(k(.5,.6),()=>{txt('force',250,1330,54,INK);rect(430,1290,440,54,BR,6,INK,7);rect(430,1352,110,54,ST,6,INK,7)})},
  (r,d,k)=>{head('SLOW BUT STRONG',S(0,.4,r));let a=r*.45;gear(640,860,40,17,-a,BR);gear(640-25*17,860,10,17,4*a,ST);spin(215,860,140,1,BL);spin(640,860,195,-1,RED);txt('x 4',640,1330,90,RED,'center',k(.45,.55))},
- (r,d,k)=>{head('BIKE GEARS',S(0,.4,r));for(const[y,n,l,q,v]of[[690,30,'hills',0,.9],[1130,12,'speed',.45,2.2]])al(k(q,q+.1),()=>{let m=10,Rb=n*m/2,Rf=125,x1=300,x2=760;line([[x1,y-Rb],[x2,y-Rf]],INK,9);line([[x1,y+Rb],[x2,y+Rf]],INK,9);gear(x1,y,n,m,r*250/Rb*.45,ST);gear(x2,y,25,m,r*.9,BR);txt(l,500,y+20,54,INK)});al(k(0,.1),()=>txt('back',300,480,50,INK))}
+ (r,d,k)=>{head('BIKE GEARS',S(0,.4,r));for(const[y,n,l,q,v]of[[690,30,'hills',0,.9],[1130,12,'speed',.45,2.2]])al(k(q,q+.1),()=>{let m=10,Rb=n*m/2,Rf=125,x1=300,x2=760;line([[x1,y-Rb],[x2,y-Rf]],INK,9);line([[x1,y+Rb],[x2,y+Rf]],INK,9);gear(x1,y,n,m,r*250/Rb*.45,ST);gear(x2,y,25,m,r*.9,BR);txt(l,n>20?525:500,y+20,n>20?46:54,INK)});al(k(0,.1),()=>txt('back',300,480,50,INK))}
 ])}
 </script>

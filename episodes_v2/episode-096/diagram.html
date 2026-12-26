@@ -11,6 +11,6 @@ function draw(R){bg(R);play(R,[
  (r,d,k)=>{head('JUST ENOUGH',S(0,.4,r));loop(540,900,300);const R_=245;para(540,655,R_,1,BL,12,k(.1,.6)*1.35);const w=Math.min(1,k(.15,.9)),a=w*2.4;ball(540-R_*Math.sin(a),900-R_*Math.cos(a))},
  (r,d,k)=>{head('TOO SLOW',S(0,.4,r));loop(540,900,300);const R_=245,T=k(.1,.65)*1.95,v=.42;para(540,655,R_,v,RED,12,Math.max(.01,T));ball(540-R_*v*T,655+R_*T*T/2);arrow(480,560,400,560,BL,20)},
  (r,d,k)=>{head('THE LOOP IS 2R HIGH',S(0,.4,r));ramp(3.4,TR);const x=880;for(let i=0;i<3;i++)line([[x-22,1200-i*130],[x+22,1200-i*130]],INK,9);line([[x,1200],[x,940]],INK,9);txt('1R',x+75,1085,52,INK);txt('2R',x+75,955,52,INK);al(k(.4,.55),()=>{dash([[150,940],[620,940]],INK,7);arrow(215,930,215,790,BL,22);txt('extra',370,800,58,BL)})},
- (r,d,k)=>{head('2.7R + A BIT',S(0,.4,r));ramp(3.4,TR);const y=1200-2.7*130;dash([[150,y],[960,y]],RED,9);txt('2.7R',850,y-28,66,RED);const u=k(.25,.95),Z=u*u;let x,yy;if(u<.55){const q=(u/.55)**1.6,e=.06+.94*q;x=150+490*e;yy=1200-3.4*130*(1-e)*(1-e)-44}else{const a=(u-.55)/.45*2*Math.PI;x=640+92*Math.sin(a);yy=1070+92*Math.cos(a)}ball(x,yy,24)}
+ (r,d,k)=>{head('2.7R + A BIT',S(0,.4,r));ramp(3.4,TR);const y=1200-2.7*130;dash([[150,y],[960,y]],RED,9);txt('2.7R',850,y-42,66,RED);const u=k(.25,.95),Z=u*u;let x,yy;if(u<.55){const q=(u/.55)**1.6,e=.06+.94*q;x=150+490*e;yy=1200-3.4*130*(1-e)*(1-e)-44}else{const a=(u-.55)/.45*2*Math.PI;x=640+92*Math.sin(a);yy=1070+92*Math.cos(a)}ball(x,yy,24)}
 ])}
 </script>

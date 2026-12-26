@@ -5,7 +5,7 @@ const path=(x,y)=>{X.beginPath();X.moveTo(x-75,y-690);X.lineTo(x-75,y-480);X.bez
 const spring=(x,y0,y1,w,c)=>{let P=[[x,y0]],n=9;for(let i=0;i<n;i++)P.push([x+(i%2?w:-w),y0+(y1-y0)*(i+.5)/n]);P.push([x,y1]);line(P,c,12)};
 const bot=(x,y,d,o={})=>{X.save();path(x,y);X.clip();X.fillStyle=AI;X.fillRect(x-200,y-700,400,700);if(o.w){X.fillStyle=WB;X.fillRect(x-200,y-o.w,400,o.w)}X.restore();rect(x-68,y-660+d,136,170,PL,10,INK,6);if(o.sp)spring(x,y-484+d,y-(o.w||0)-8,o.sw||70,'#2f6fd0');path(x,y);X.strokeStyle=INK;X.lineWidth=12;X.stroke()};
 function draw(R){bg(R);const Y=1230;play(R,[
- (r,d,k)=>{head('A PLUG OF AIR',S(0,.3,R));bot(540,Y,0);arrow(850,655,640,655,RED,26,k(.25,.4));txt('air with weight',830,575,54,RED,'center',k(.35,.5))},
+ (r,d,k)=>{head('A PLUG OF AIR',S(0,.3,R));bot(540,Y,0);arrow(850,655,640,655,RED,26,k(.25,.4));txt('air with weight',845,565,54,RED,'center',k(.35,.5))},
  (r,d,k)=>{head('A SPRING OF AIR',S(0,.4,r));let u=k(.4,.6)*(1-k(.7,.82));bot(540,Y,70*u,{sp:1});if(u>.05)arrow(540,420,540,520+60*u,RED,28);al(k(.7,.8),()=>arrow(760,760,760,600,GRN,28));txt('pushes back',820,550,50,GRN,'center',k(.7,.8))},
  (r,d,k)=>{head('IT BOUNCES',S(0,.4,r));bot(540,Y,62*Math.sin(r*8),{sp:1});al(k(.5,.65),()=>{txt('200',880,800,110,RED);txt('per second',880,870,48,RED)})},
  (r,d,k)=>{head('YOUR BREATH HELPS',S(0,.4,r));let q=Math.sin(r*4);bot(540,Y,58*q);let e=Math.cos(r*4);let P=[];for(let i=0;i<=30;i++){let x=110+i*28,v=Math.max(0,(x-480)/500);P.push([x,505+e*190*v*v*1.7])}line(P,'#6aa9d8',26);poly([[P[30][0]+40,P[30][1]+e*22],[P[30][0]-14,P[30][1]-30],[P[30][0]-14,P[30][1]+30]],'#6aa9d8');txt('breath',190,450,54,'#2f6fb0')},
