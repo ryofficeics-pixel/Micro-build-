@@ -42,7 +42,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 34 | Spinning egg | Raw or boiled? Spin it and see. | Liquid inside lags behind | done (41.9 s, 20.0 MB) |
 | 35 | Siphon tube | Can water climb out and never stop? | Siphon: height difference drives the flow | done (42.1 s, 19.9 MB) |
 | 36 | Cartesian diver | Can a squeeze sink a diver? | Squeezed air, less buoyancy | done (44.8 s, 20.0 MB) |
-| 37 | Rainbow glass | How do seven colours hide in white light? | Dispersion | scripted; scenes tested |
+| 37 | Rainbow glass | How do seven colours hide in white light? | Dispersion | done (43.2 s, 20.0 MB) |
 | 38 | Bent pencil | Did water break this pencil? | Refraction | scripted; scenes tested |
 | 39 | Disappearing coin | Where did the coin go? | Total internal reflection | scripted; scenes tested |
 | 40 | Laser in a stream | Can water carry light? | Light pipes | scripted; scenes tested |
