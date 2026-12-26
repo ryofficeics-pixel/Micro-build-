@@ -26,7 +26,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 18 | Water-drop lens | Can a water drop make things bigger? | Curved surfaces bend light | done (43.1 s, 20.0 MB) |
 | 19 | Two books | Why can't you pull two books apart? | Friction adds up page by page | done (43.4 s, 20.0 MB) |
 | 20 | Rubber band | Where does the energy hide? | Elastic energy grows with stretch squared | done (41.4 s, 20.0 MB) |
-| 21 | Metal vs wooden spoon | Why does metal feel colder? | Heat conduction | scenes and edit written |
+| 21 | Metal vs wooden spoon | Why does metal feel colder? | Heat conduction | done (43.3 s, 20.0 MB) |
 | 22 | Pepper and soap | Why does pepper run from soap? | Soap weakens surface tension | scenes and edit written |
 | 23 | Paper towel | How can water climb upwards? | Capillary action | scenes and edit written |
 | 24 | Tablecloth pull | Can you pull it without a crash? | Inertia and short contact time | scenes and edit written |
