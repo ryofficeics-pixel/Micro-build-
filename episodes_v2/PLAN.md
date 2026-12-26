@@ -20,7 +20,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 12 | Ruler ramp | Why is a long ramp easier? | Same work, smaller force | done (44.3 s, 20.0 MB) |
 | 13 | Dominoes | Can a tiny domino topple a giant one? | Stored energy grows at every step | done (42.8 s, 20.0 MB) |
 | 14 | Candle spinner | Can a candle make something spin? | Warm air rises | done (42.0 s, 20.1 MB) |
-| 15 | Thread pulley | Can string make you stronger? | Pulleys trade distance for force | scenes and edit written |
+| 15 | Thread pulley | Can string make you stronger? | Pulleys trade distance for force | done (41.1 s, 20.0 MB) |
 | 16 | Spinning coin | Why doesn't a spinning coin fall? | Angular momentum | scenes and edit written |
 | 17 | Fork and cork | How can this balance on a pin? | Centre of mass below the support | scenes and edit written |
 | 18 | Water-drop lens | Can a water drop make things bigger? | Curved surfaces bend light | scenes and edit written |
