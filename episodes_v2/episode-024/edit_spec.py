@@ -2,7 +2,7 @@ STORY=[('A',1,120,[("Can you pull the cloth, and leave Bob standing?",["CAN YOU 
  ('B',1,96,[("He has his doubts.",["*HE HAS HIS DOUBTS."])],None),
  ('W',1,130,[("One pull. Slowed down forty times.",["ONE PULL.","*SLOWED DOWN","40 TIMES."])],None),
  ('X',14,110,[("The cloth is gone, before he can follow.",["THE CLOTH IS GONE,","*BEFORE HE CAN FOLLOW."])],None),
- ('Y',1,108,[("He slid half a centimetre.",["HE SLID","*HALF A CENTIMETRE."])],None)]
+ ('Y',1,108,[("He slid half a centimetre.",["HE SLID","*HALF A CENTIMETER."])],None)]
 EXPL=[("Here's why. Things at rest stay at rest, until something pushes them. That's inertia.",["HERE'S WHY.","THINGS AT REST","STAY AT REST,","UNTIL SOMETHING","PUSHES THEM.","*THAT'S INERTIA."]),
  ("Here, the only push is rubbing from the cloth. And it's weak.",["HERE, THE ONLY PUSH","IS RUBBING","FROM THE CLOTH.","*AND IT'S WEAK."]),
  ("Pull fast, and it rubs for just a twentieth of a second.",["PULL FAST,","AND IT RUBS FOR JUST","*A 20TH OF A SECOND."]),

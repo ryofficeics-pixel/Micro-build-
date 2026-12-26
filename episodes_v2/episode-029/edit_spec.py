@@ -6,7 +6,7 @@ EXPL=[("Here's why. Light travels in straight lines, so the wall blocks it.",["H
  ("But a mirror bounces light at the same angle it came in.",["BUT A MIRROR","BOUNCES LIGHT","*AT THE SAME ANGLE","IT CAME IN."]),
  ("Tilt it forty five degrees, and light turns a perfect corner.",["TILT IT 45 DEGREES,","*AND LIGHT TURNS","A PERFECT CORNER."]),
  ("Two mirrors, two corners. Over the wall, then across to her eyes.",["TWO MIRRORS,","TWO CORNERS.","OVER THE WALL,","*THEN ACROSS","TO HER EYES."]),
- ("To her, Bob looks twenty four centimetres away. That's the whole path of the light.",["TO HER, BOB LOOKS","*24 CENTIMETRES AWAY.","THAT'S THE WHOLE PATH","OF THE LIGHT."]),
+ ("To her, Bob looks twenty four centimetres away. That's the whole path of the light.",["TO HER, BOB LOOKS","*24 CENTIMETERS AWAY.","THAT'S THE WHOLE PATH","OF THE LIGHT."]),
  ("Submarines used this to look above the waves.",["SUBMARINES USED THIS","*TO LOOK ABOVE","THE WAVES."]),
  ("Try it. Two small mirrors, and a tall juice carton.",["*TRY IT.","TWO SMALL MIRRORS,","*AND A TALL","JUICE CARTON."])]
 PAY=('Y',1,120,"Where would you hide one?",["*WHERE WOULD YOU HIDE ONE?"])
