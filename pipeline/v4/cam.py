@@ -137,9 +137,14 @@ if LOCK:
                 for x,y in q: D.ellipse((x-r_,y-r_,x+r_,y+r_),fill=255)
         for g_ in [q for q in HU if q<f-1 or q>f+1]: del HU[g_]
         return np.asarray(im)>127
-    def cut(f):
+    def spots(f):
+        """between.py guessed this frame and marked the spots where it was unsure: (guess, spots widened for the soft edge) or None"""
+        q=f'{out.rstrip("/")}_mid/{v}_{f:04d}'
+        if HALF or not os.path.exists(q+'.png'): return None
+        g=np.asarray(Image.open(q+'.m.png'))>127; n=int(math.ceil((cb+22)/CL)); g=np.asarray(Image.fromarray((g*255).astype(np.uint8)).filter(ImageFilter.MaxFilter(2*n+1)))>127; return Image.open(q+'.png').convert('RGB'),g
+    def cut(f,sp=None):
         """set the card and the render border for frame f; returns the blend mask"""
-        m=mask(f); s.frame_set(f); V=[];F=[]; X_=lambda x:(x*CL-w_/2)/k*CD; Y_=lambda y:(h_/2-y*CL)/k*CD
+        m=mask(f) if sp is None else sp; s.frame_set(f); V=[];F=[]; X_=lambda x:(x*CL-w_/2)/k*CD; Y_=lambda y:(h_/2-y*CL)/k*CD
         for y in range(m.shape[0]):
             r_=np.r_[True,m[y],True]; e=np.flatnonzero(np.diff(r_.astype(int)))
             for a,b in zip(e[::2],e[1::2]): n=len(V); V+=[(X_(a),Y_(y+1),-CD),(X_(b),Y_(y+1),-CD),(X_(b),Y_(y),-CD),(X_(a),Y_(y),-CD)]; F.append((n,n+1,n+2,n+3))
@@ -154,7 +159,7 @@ for f in FS_:
     p=f'{out}/{v}_{f:04d}.png'
     if os.path.exists(p) and os.path.getsize(p)>5000: continue
     t=time.time(); s.cycles.seed=f*7919%100003; s.frame_set(f); sh=0
-    if LOCK: MK,sh=cut(f)
+    if LOCK: SPT=spots(f); MK,sh=cut(f,SPT and SPT[1])
     r.filepath=p[:-4]+'.tmp.png'
     if OLD:
         old=f'{OLD}/{v}_{f:04d}.png'; b=area(f) if os.path.exists(old) else 0      # frame never finished: render all of it
@@ -162,7 +167,8 @@ for f in FS_:
         r.use_border=bool(b)
         if b: x0,y0,x1,y1,w_,h_=b; r.use_crop_to_border=False; r.border_min_x,r.border_max_x,r.border_min_y,r.border_max_y=x0/w_,x1/w_,1-y1/h_,1-y0/h_
     bpy.ops.render.render(write_still=True)
-    if LOCK and r.use_border: o_=PL.copy(); o_.paste(Image.open(r.filepath).convert('RGB'),(0,0),MK); o_.save(r.filepath)
+    if LOCK and r.use_border: o_=(SPT[0] if SPT else PL).copy(); o_.paste(Image.open(r.filepath).convert('RGB'),(0,0),MK); o_.save(r.filepath)
     if OLD and b:
         n_=Image.open(r.filepath).convert('RGB'); o_=Image.open(old).convert('RGB'); assert n_.size==o_.size==(w_,h_),(n_.size,o_.size); g=16; m=Image.new('L',(w_,h_)); m.paste(255,(x0+g if x0 else 0,y0+g if y0 else 0,x1-g if x1<w_ else w_,y1-g if y1<h_ else h_)); m=m.filter(ImageFilter.GaussianBlur(5)); q=np.zeros((h_,w_),np.uint8); q[y0+2 if y0 else 0:y1-2 if y1<h_ else h_,x0+2 if x0 else 0:x1-2 if x1<w_ else w_]=1; m=Image.fromarray(np.asarray(m)*q); o_.paste(n_,(0,0),m); o_.save(r.filepath)
-    os.replace(p[:-4]+'.tmp.png',p); print('FRAME',v,f,round(time.time()-t,1),f'share {sh:.2f}' if LOCK else '',flush=True)
+    os.replace(p[:-4]+'.tmp.png',p); print('FRAME',v,f,round(time.time()-t,1),f'share {sh:.2f}'+(' spots' if SPT else '') if LOCK else '',flush=True)
+    if LOCK and SPT: [os.remove(f'{out.rstrip("/")}_mid/{v}_{f:04d}{q}') for q in('.png','.m.png')]

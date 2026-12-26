@@ -15,4 +15,4 @@ sys.exit(1 if m else 0)
 P
  [ $(df -m $S | awk 'NR==2{print $4}') -lt 2500 ] && { echo 'DISK LOW'; sleep 60; continue; }
  [ -d $w/diag ] || node pipeline/v4/diagram.js $ep/diagram.html $w/diag $S/v3/cut 2>&1 | tail -1
- touch $w/RENDERED; .venv/bin/python pipeline/v4/finish.py $w 2>&1 | grep -vE "^\[\(" > $w/finish.log; date "+rendered $n %T $(tail -1 $w/finish.log)"; grep -q PASS $w/finish.log && rm -rf $w/cache $w/w*.blend* $w/diag $w/fn_old $w/fr; done
+ touch $w/RENDERED; .venv/bin/python pipeline/v4/finish.py $w 2>&1 | grep -vE "^\[\(" > $w/finish.log; date "+rendered $n %T $(tail -1 $w/finish.log)"; grep -q PASS $w/finish.log && rm -rf $w/cache $w/w*.blend* $w/diag $w/fn_mid $w/fn_old $w/fr; done

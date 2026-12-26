@@ -45,7 +45,7 @@ Episode list: `PLAN.md`.
 - No help, not used: ribbon hair, fewer bounces, no light tree, faster denoiser. Fast GI changes the light (looks wrong).
 - Background jobs next to a render: `nice` alone does nothing (Linux groups processes per session); write 8 to `/proc/$$/autogroup` in the job's shell. Without it frames took twice as long.
 - `edit_spec.py`: the third value of a shot is the MOST frames it may use, not its last frame; `auto.py` also stops at the end of the scene.
-- Standing cameras: `render.sh` renders every second frame, `between.py` computes the ones in between from both neighbours and keeps only those where the two agree; the rest are rendered. Never for moving cameras.
+- Standing cameras: `render.sh` renders every second frame, `between.py` computes the ones in between from both neighbours and keeps them where the two agree; elsewhere only the uncertain spots are rendered (Ep 11 X: 15 s -> 7 s, no visible difference to a full frame). Never for moving cameras.
 - Shot keys: `full=True` = standing camera but the light changes, so the whole picture is rendered; `every=True` = never compute frames (one-frame flashes such as a spark).
 
 ## Checking and framing
