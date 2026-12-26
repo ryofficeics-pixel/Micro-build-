@@ -51,7 +51,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 43 | Shadow size | How can you be a giant? | Shadow size and light distance | done (45.2 s, 20.1 MB) |
 | 44 | Water glass xylophone | Why does more water sound lower? | Resonance and mass | done (42.9 s, 19.9 MB) |
 | 45 | Bottle flute | How does a bottle sing? | Helmholtz resonance | done (43.6 s, 20.0 MB) |
-| 46 | Spoon bell | Can you hear church bells in a spoon? | Solids carry sound better than air | scripted; scenes not tested |
+| 46 | Spoon bell | Can you hear church bells in a spoon? | Solids carry sound better than air | done (43.2 s, 19.9 MB) |
 | 47 | Sand on a drum | Can sound draw a picture? | Standing waves | scripted; scenes not tested |
 | 48 | Two metronomes | How do they agree without talking? | Coupled oscillators synchronise | scripted; scenes not tested |
 | 49 | Slinky drop | Why does the bottom wait to fall? | Falling information travels as a wave | scripted; scenes not tested |
