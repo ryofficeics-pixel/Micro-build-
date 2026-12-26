@@ -18,7 +18,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 10 | Fridge magnet | Why does a magnet let go so suddenly? | Force falls steeply with distance | done (41.9 s, 20.0 MB) |
 | 11 | Upside-down glass | Can a card hold up a glass of water? | Air pressure vs water weight | done (49.0 s, 20.0 MB) |
 | 12 | Ruler ramp | Why is a long ramp easier? | Same work, smaller force | done (44.3 s, 20.0 MB) |
-| 13 | Dominoes | Can a tiny domino topple a giant one? | Stored energy grows at every step | scenes and edit written |
+| 13 | Dominoes | Can a tiny domino topple a giant one? | Stored energy grows at every step | done (42.8 s, 20.0 MB) |
 | 14 | Candle spinner | Can a candle make something spin? | Warm air rises | scenes and edit written |
 | 15 | Thread pulley | Can string make you stronger? | Pulleys trade distance for force | scenes and edit written |
 | 16 | Spinning coin | Why doesn't a spinning coin fall? | Angular momentum | scenes and edit written |
