@@ -69,7 +69,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 61 | Cloud in a jar | Can you make a cloud at home? | Expanding air cools and water condenses | done (45.0 s, 20.0 MB) |
 | 62 | Crushed can | What can crush a can without touching it? | Steam condenses, air pressure wins | done (43.3 s, 20.0 MB) |
 | 63 | Egg in a bottle | Who pushes the egg inside? | Cooling air lowers pressure | done (42.9 s, 19.8 MB) |
-| 64 | Frost on a can | Where did this ice come from? | Water vapour turns straight to frost | scripted; scenes not tested |
+| 64 | Frost on a can | Where did this ice come from? | Water vapour turns straight to frost | done (49.9 s, 19.7 MB) |
 | 65 | Salted ice string | Can a string pick up an ice cube? | Salt lowers the freezing point | scripted; scenes not tested |
 | 66 | Supercooled water | Can water freeze in five seconds? | Supercooling needs a seed | scripted; scenes not tested |
 | 67 | Ice under a wire | Can a wire pass through ice and leave it whole? | Pressure melts, water refreezes | scripted; scenes not tested |
