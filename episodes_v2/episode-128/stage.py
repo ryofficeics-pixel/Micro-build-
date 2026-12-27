@@ -1,6 +1,6 @@
 """Ep 128: a ball swings on a thread above a turntable. The table and the stand turn, the swing keeps its direction. Units: 1 = 4 cm; z 0 = desk."""
 import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,watch,tight
-BOOKS=[]; DESK_Z=0.; TOP=0.; N=450; TS=140; SLOW=1.6; G_=245.; L,A,RB=2.55,1.12,.20; ZD=.42; ZP=ZD+.36+L; RD=2.10; RP=1.72; W=math.pi/190; RW=.34; AW=math.radians(38)      # thread, swing to each side, ball; table top, hook, table radius, posts; table speed per frame; drive wheel and where it stands
+BOOKS=[]; DESK_Z=0.; TOP=0.; N=450; TS=140; SLOW=1.6; G_=245.; L,A,RB=2.55,1.12,.20; ZD=.42; ZP=ZD+.36+L; RD=2.10; RP=1.72; W=math.pi/190; RW=.34; AW=math.radians(38); AP=math.radians(55)      # thread, swing to each side, ball; table top, hook, table radius, posts; table speed per frame; drive wheel and where it stands; angle of the stand to the red line (so no post hides the ball at the start)
 PER=2*math.pi*math.sqrt(L/G_)*(1+math.asin(A/L)**2/16)*30*SLOW
 sw=lambda f:math.asin(A/L)*math.cos(2*math.pi*(f-1)/PER)      # angle of the swing, always along x
 def turn(f):
@@ -17,7 +17,7 @@ def set_(G):
     for i in range(24):
         a=i*math.pi/12
         if i%12: T.append(K.box(f'tick{i}',(.18 if i%6 else .30,.035,.010),((RD-.20)*math.cos(a),(RD-.20)*math.sin(a),ZD+.004),wh,.003,(0,0,a)))
-    T+=[K.box(f'post{d}',(.16,.16,ZP-ZD+.12),(0,d*RP,ZD+(ZP-ZD+.12)/2),wz,.025) for d in(-1,1)]; T.append(K.box('beam',(.18,2*RP+.34,.18),(0,0,ZP+.15),wz,.03)); T+=[K.cyl('hook',.05,.14,(0,0,ZP+.02),br,bev=.012,n=32)]
+    T+=[K.box(f'post{d}',(.16,.16,ZP-ZD+.12),(d*RP*math.cos(AP),d*RP*math.sin(AP),ZD+(ZP-ZD+.12)/2),wz,.025,(0,0,AP)) for d in(-1,1)]; T.append(K.box('beam',(2*RP+.34,.18,.18),(0,0,ZP+.15),wz,.03,(0,0,AP))); T+=[K.cyl('hook',.05,.14,(0,0,ZP+.02),br,bev=.012,n=32)]
     for o in T: o.data.transform(M.LocRotScale(o.location,o.rotation_euler,None)); o.location=(0,0,0); o.rotation_euler=(0,0,0)
     # hand wheel that drives the rim
     P=((RD+RW)*math.cos(AW),(RD+RW)*math.sin(AW)); w=[K.cyl('drive',RW,.16,(0,0,ZD-.10),br,bev=.02,n=72),K.cyl('tyre',RW+.004,.09,(0,0,ZD-.10),rb,bev=.02,n=72),K.cyl('knob',.055,.30,(RW*.62,0,ZD+.12),wz,bev=.015,n=32)]; K.cyl('axle',.06,ZD+.16,(P[0],P[1],(ZD+.16)/2),br,bev=.012,n=32)
