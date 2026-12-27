@@ -2,7 +2,7 @@
 import sys,math,os,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,watch,glassware,layer,clips,gantry,liquid
 BOOKS=[]; DESK_Z=0.; TOP=0.; SLOW=2.; RG,HG=1.50,4.75; FLR=.14; N=250; R=.21; ZB=4.95
 LIQ=[('honey',1.42,80.,.95,(.96,.60,.12),1.49),('soap',1.06,4.,.95,(.10,.62,.22),1.38),('water',1.00,.01,.95,(.16,.50,.93),1.333),('oil',.92,.7,.95,(.98,.78,.16),1.47)]      # name, density, thickness (poise), depth in units, color, ior
-BALL=[('steel',7.8,-1.0,(.74,.74,.75)),('acrylic',1.18,-.5,(.78,.03,.05)),('styrene',1.03,0.,(.93,.93,.90)),('wood',.96,.5,(.45,.24,.10)),('cork',.24,1.0,(.72,.50,.30))]; REL=[14,50,86,122,150]
+BALL=[('steel',7.8,0.,(.86,.86,.88)),('acrylic',1.18,-.44,(.78,.03,.05)),('styrene',1.03,.5,(.93,.93,.90)),('wood',.96,-.88,(.45,.24,.10)),('cork',.24,1.0,(.72,.50,.30))]; REL=[14,50,86,122,150]
 Z_=np.r_[0,np.cumsum([l[3] for l in LIQ])]+FLR; ZT=Z_[-1]
 who=dict(Bob=('ep005:K',(-2.30,-1.40,0,-50),0),Luna=('ep009:U',(2.45,-1.40,0,-145),0)); bn=((-1.2,-6.4,4.2),(0,-.2,2.),300)
 SHOTS=dict(T=dict(N=N,who=['Bob','Luna'],cast=who,bounce=bn))
@@ -30,7 +30,7 @@ def set_(G):
         else: layer(K,n,(0,0,0),RG,HG,lambda f,i=i:Z_[i]-FLR,lambda f,i=i:Z_[i+1]-FLR,m,wave=wave if i==3 else None)
     pr=[(R*math.cos(q),R*math.sin(q)) for q in np.linspace(-math.pi/2,math.pi/2,33)[1:-1]]
     for i,(n,_,x,c) in enumerate(BALL):
-        m=K.wood('ballwood',(.40,.20,.08),(.60,.35,.16),axis=2,rough=.5,scale=3.) if n=='wood' else K.mat('ball'+n,c,rough=.14 if n=='steel' else .3 if n!='cork' else .85,metal=1 if n=='steel' else 0,noise=(30.,(.45,.27,.14),5.) if n=='cork' else None,coat=.4 if n in('acrylic','styrene') else 0); o=K.lathe('ball'+n,[(0,-R)]+pr+[(0,R)],m,(x,0,ZB),64)
+        m=K.wood('ballwood',(.24,.10,.035),(.42,.21,.08),axis=2,rough=.5,scale=3.) if n=='wood' else K.mat('ball'+n,c,rough=.24 if n=='steel' else .3 if n!='cork' else .85,metal=1 if n=='steel' else 0,noise=(30.,(.45,.27,.14),5.) if n=='cork' else None,coat=.4 if n in('acrylic','styrene') else 0); o=K.lathe('ball'+n,[(0,-R)]+pr+[(0,R)],m,(x,0,ZB),64)
         for f in TT: o.location=(x,0,SO[i,min(f+39,SO.shape[1]-1)]); o.rotation_euler=(.4+i,.3*i,0); o.keyframe_insert('location',frame=f)
         clips(K,f'c{i}',(x,0,ZB+.05),6.30,REL[i],R+.02)
     gantry(K,-1.5,3.2,6.42,3.05)
