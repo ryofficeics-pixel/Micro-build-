@@ -179,7 +179,7 @@ for f in FS_:
     if os.path.exists(p) and os.path.getsize(p)>5000: continue
     t=time.time(); s.cycles.seed=f*7919%100003; s.frame_set(f); sh=0
     if LOCK: SPT=spots(f); MK,sh=cut(f,SPT and SPT[1])
-    r.filepath=p[:-4]+'.tmp.png'
+    r.filepath=p[:-4]+f'.{os.getpid()}.tmp.png'
     if OLD:
         old=f'{OLD}/{v}_{f:04d}.png'; b=area(f) if os.path.exists(old) else 0      # frame never finished: render all of it
         if b is None: shutil.copy(old,p); print('KEPT',v,f,flush=True); continue
@@ -189,5 +189,5 @@ for f in FS_:
     if LOCK and r.use_border: o_=(SPT[0] if SPT else PL).copy(); o_.paste(Image.open(r.filepath).convert('RGB'),(0,0),MK); o_.save(r.filepath)
     if OLD and b:
         n_=Image.open(r.filepath).convert('RGB'); o_=Image.open(old).convert('RGB'); assert n_.size==o_.size==(w_,h_),(n_.size,o_.size); g=16; m=Image.new('L',(w_,h_)); m.paste(255,(x0+g if x0 else 0,y0+g if y0 else 0,x1-g if x1<w_ else w_,y1-g if y1<h_ else h_)); m=m.filter(ImageFilter.GaussianBlur(5)); q=np.zeros((h_,w_),np.uint8); q[y0+2 if y0 else 0:y1-2 if y1<h_ else h_,x0+2 if x0 else 0:x1-2 if x1<w_ else w_]=1; m=Image.fromarray(np.asarray(m)*q); o_.paste(n_,(0,0),m); o_.save(r.filepath)
-    os.replace(p[:-4]+'.tmp.png',p); print('FRAME',v,f,round(time.time()-t,1),f'share {sh:.2f}'+(' spots' if SPT else '') if LOCK else '',flush=True)
+    os.replace(p[:-4]+f'.{os.getpid()}.tmp.png',p); print('FRAME',v,f,round(time.time()-t,1),f'share {sh:.2f}'+(' spots' if SPT else '') if LOCK else '',flush=True)
     if LOCK and SPT: [os.remove(f'{out.rstrip("/")}_mid/{v}_{f:04d}{q}') for q in('.png','.m.png')]
