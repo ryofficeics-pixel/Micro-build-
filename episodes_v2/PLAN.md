@@ -126,11 +126,11 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 118 | Honey rope | Why does honey coil up like a rope? | Viscous buckling | scripted; scenes not tested |
 | 119 | Polariser pair | How can two clear sheets make darkness? | Polarised light | scripted; scenes not tested |
 | 120 | Everything together | Can one marble light up a lamp? | Energy changes form, it is never lost | scripted; scenes not tested |
-| 121 | Yo-yo | How does a yo-yo climb back up? | Falling energy hides in spin | planned |
+| 121 | Yo-yo | How does a yo-yo climb back up? | Falling energy hides in spin | scripted |
 | 122 | Tippe top | Why does this top flip itself over? | Friction tips a spinning body | planned |
 | 123 | Rattleback | Why won't it spin the other way? | Uneven shape turns spin into wobble | planned |
-| 124 | Two fingers, one ruler | Why do two fingers always meet in the middle? | Friction follows weight | planned |
-| 125 | Double cone | Can something roll uphill? | The centre of mass still goes down | planned |
+| 124 | Two fingers, one ruler | Can you find the middle with your eyes closed? | Friction follows weight | scripted |
+| 125 | Double cone | Can something roll uphill? | The centre of mass still goes down | scripted |
 | 126 | Three slides | Which slide is fastest: straight, steep or curved? | Curve of fastest descent | planned |
 | 127 | Pendulum wave | How do fifteen balls turn into a snake? | Each length keeps its own time | planned |
 | 128 | Foucault pendulum | Can a swing prove the Earth turns? | The swing keeps its direction | planned |
