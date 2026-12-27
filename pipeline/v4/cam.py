@@ -94,7 +94,7 @@ if LOCK:
     PL=Image.open(PL).convert('RGB'); x0,y0,x1,y1=LB; r.use_border=LB!=(0,0,w_,h_); r.use_crop_to_border=False; r.border_min_x,r.border_max_x,r.border_min_y,r.border_max_y=x0/w_,x1/w_,1-y1/h_,1-y0/h_
     g=16; MK=Image.new('L',(w_,h_)); MK.paste(255,(x0+g if x0 else 0,y0+g if y0 else 0,x1-g if x1<w_ else w_,y1-g if y1<h_ else h_)); MK=MK.filter(ImageFilter.GaussianBlur(5)); q=np.zeros((h_,w_),np.uint8); q[y0+2 if y0 else 0:y1-2 if y1<h_ else h_,x0+2 if x0 else 0:x1-2 if x1<w_ else w_]=1; MK=Image.fromarray(np.asarray(MK)*q)
     # MASK: per frame only the outlines of moving things and of the shadows they throw are rendered. A black card near the lens, with holes cut for them, covers the rest (a ray that meets it costs nothing)
-    from PIL import ImageDraw; from mathutils.geometry import convex_hull_2d; Mi=np.array(co.matrix_world.inverted()); Mw=co.matrix_world.copy(); MV=set(mv); MN={o.name for o in mv}; HU={}; CL=8; GRW=float(C.get('grow',26))
+    from PIL import ImageDraw; from mathutils.geometry import convex_hull_2d; Mi=np.array(co.matrix_world.inverted()); Mw=co.matrix_world.copy(); MV=set(mv); MN={o.name for o in mv}; LN={o.name for o in LE}; HU={}; CL=8; GRW=float(C.get('grow',26))
     sun=next((o for o in bpy.data.objects if o.type=='LIGHT' and o.data.type=='SUN' and not o.hide_render),None); SD=(sun.matrix_world.to_3x3()@Vector((0,0,-1))).normalized() if sun else None
     foc_=c.dof.focus_distance; CD=1.2; cb=c.lens/1000/(2*c.dof.aperture_fstop)*(1/CD-1/foc_)*k if c.dof.use_dof else 0; blur=lambda z:c.lens/1000/(2*c.dof.aperture_fstop)*abs(1/z-1/foc_)*k if c.dof.use_dof else 0
     cm=bpy.data.materials.new('mask'); cm.use_nodes=True; nt_=cm.node_tree; nt_.nodes.clear(); em=nt_.nodes.new('ShaderNodeEmission'); em.inputs[1].default_value=0; ou=nt_.nodes.new('ShaderNodeOutputMaterial'); nt_.links.new(em.outputs[0],ou.inputs[0]); card=bpy.data.objects.new('maskcard',bpy.data.meshes.new('maskcard')); s.collection.objects.link(card); card.data.materials.append(cm); card.matrix_world=Mw
@@ -134,11 +134,13 @@ if LOCK:
             G_=[]
             for p in np.concatenate([P_[::max(1,len(P_)//160)],faces_(d_,W_)] if n_ and n_<=1500 else [P_[::max(1,len(P_)//160)]]):
                 a=Vector(p)+SD*.004
-                for _ in range(10):
+                for _ in range(16):
                     hit,loc,nr,ix,ob,mt=s.ray_cast(dg,a,SD,distance=14)
                     if not hit: break
                     if ob.name in MN or not ob.visible_shadow and ob.name not in MN: a=loc+SD*.004; continue
-                    G_.append(tuple(loc)); break
+                    G_.append(tuple(loc))
+                    if ob.name in LN: a=loc+SD*.004; continue      # sunlight goes on through glass: the shadow of snow in a glass tray lies on the desk behind it (Ep 108)
+                    break
             if G_: 
                 G_=np.array(G_)      # split by height so a shadow that climbs a block does not become one huge outline
                 for lo in np.unique(np.round(G_[:,2]*2)): add(G_[np.round(G_[:,2]*2)==lo],GRW+6)

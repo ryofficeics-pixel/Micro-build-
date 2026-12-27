@@ -12,3 +12,4 @@ EXPL=[("Here's why. Snow is mostly air. Press on it, and it squashes together.",
 PAY=('W',237,114,"What would high heels do on a lawn?",["WHAT WOULD","HIGH HEELS DO","*ON A LAWN?"])
 CHORDS=[[48,55,60,64],[43,50,55,59],[45,52,57,60],[41,48,53,57]]
 FX=[('rustle',0,9/30,dict(g=.4)),('thud',0,14/30,dict(g=.3)),('rustle',2,6/30,dict(g=.45)),('thud',2,12/30,dict(g=.35)),('whoosh',4,.4,dict(d=1.4,g=.15,f=360))]
+CAPY=dict(X=290)      # at the top: at the usual height the words would cover Bob's face
