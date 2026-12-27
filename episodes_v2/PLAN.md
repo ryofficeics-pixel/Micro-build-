@@ -65,7 +65,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 57 | Salt and egg | Can salt lift an egg? | Denser liquid, more buoyancy | done (45.4 s, 19.8 MB) |
 | 58 | Oil and water | Why won't they stay mixed? | Density and unlike molecules | done (47.1 s, 19.8 MB) |
 | 59 | Layered glass | Can liquids stack like a cake? | Density layers | done (47.8 s, 19.7 MB) |
-| 60 | Fizz lamp (was lava lamp) | What makes the blob go round and round? | Gas lifts, then lets go: density changes | scripted; scenes not tested |
+| 60 | Fizz lamp (was lava lamp) | What makes the blob go round and round? | Gas lifts, then lets go: density changes | done (43.0 s, 19.5 MB) |
 | 61 | Cloud in a jar | Can you make a cloud at home? | Expanding air cools and water condenses | scripted; scenes not tested |
 | 62 | Crushed can | What can crush a can without touching it? | Steam condenses, air pressure wins | scripted; scenes not tested |
 | 63 | Egg in a bottle | Who pushes the egg inside? | Cooling air lowers pressure | scripted; scenes not tested |
