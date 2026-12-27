@@ -5,7 +5,7 @@ FLUX=250*.9/(4*math.pi*(D*.04)**2); CAP=2700*.0005*900; HL=22.; TA,TM=22.,55.; A
 temp=lambda c,f:TA+FLUX*AB[c]/HL*(1-math.exp(-max(0,f-ON)/30*LAPSE*HL/CAP))
 def lets_go(c): return next((f for f in range(ON,2000) if temp(c,f)>=TM),9999)
 REL={c:lets_go(c) for c in AB}
-who=dict(Bob=('ep005:K',(-2.15,-1.75,0,-50),0),Luna=('ep009:U',(2.15,-1.75,0,-145),0)); bn=((-1.2,-6.4,4.2),(0,-.2,2.),300)
+who=dict(Bob=('ep005:K',(-2.20,-1.97,0,-50),0),Luna=('ep009:U',(2.15,-1.75,0,-145),0)); bn=((-1.2,-6.4,4.2),(0,-.2,2.),300)
 SHOTS=dict(T=dict(N=N,who=['Bob','Luna'],cast=who,bounce=bn))
 def fall(rel,z0):
     """coin seen from the side: a stick of length 2 RC in the plane (away from the plate, up), knocking on plate and desk"""
