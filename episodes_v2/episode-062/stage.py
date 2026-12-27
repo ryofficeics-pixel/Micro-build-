@@ -28,7 +28,7 @@ def set_(G):
         for f in TT: q.location=(x+s*op(f),0,z+zt(f)); q.keyframe_insert('location',frame=f)
     wd=K.wood('postw',(.45,.27,.13),(.70,.48,.27),axis=2,rough=.5); wx=K.wood('beamw',(.45,.27,.13),(.70,.48,.27),axis=0,rough=.5); zb=7.6
     for y in(-.18,.18): K.box('beam%d'%(y>0),(5.4,.22,.28),(1.3,y,zb),wx,.02)
-    K.box('post',(.32,.58,zb+.14),(3.85,.0,(zb+.14)/2),wd,.02); K.box('foot',(1.3,2.0,.16),(3.85,.2,.08),wx,.03)
+    K.box('post',(.32,.54,zb-.13),(3.82,.0,(zb-.13)/2),wd,.02); K.box('foot',(1.3,2.0,.16),(3.85,.2,.08),wx,.03)
 def faces(G,shot): watch(G,FC+4,True)
 if __name__=='__main__':
     S=sim(); print(S.shape,'space inside',[round(crush.vol(S[i])/crush.vol(S[0]),2) for i in range(0,50,7)]); r=np.hypot(S[...,0],S[...,1]); print('widest',r.max().round(2),'low z',S[...,2].min().round(3))

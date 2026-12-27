@@ -40,7 +40,7 @@ def set_(G):
         for q,d in((rod,2.05),(kn,.02),(kt,4.0)): q.location=(0,0,z+d); q.keyframe_insert('location',frame=f)
     wx=K.wood('beam',(.45,.27,.13),(.70,.48,.27),axis=0,rough=.5); zb=HG+2.75
     for y in(-.16,.16): K.box('beam%d'%(y>0),(4.9,.20,.26),(.85,y,zb),wx,.02)
-    K.box('post',(.30,.52,zb+.13),(3.15,0,(zb+.13)/2),wd,.02); K.box('foot',(1.3,1.9,.16),(3.15,0,.08),wx,.03)
+    K.box('post',(.30,.50,zb-.12),(3.13,0,(zb-.12)/2),wd,.02); K.box('foot',(1.3,1.9,.16),(3.15,0,.08),wx,.03)
 def faces(G,shot): watch(G,52,True)
 if __name__=='__main__':
     for f in range(0,250,12): print(f,'lift',round(pull(f),2),'volume',round(SO[f+39,0],3),'air C',round(SO[f+39,1],1),'fog g/kg',round(SO[f+39,2],2))
