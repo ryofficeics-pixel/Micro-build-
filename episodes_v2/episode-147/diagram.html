@@ -1,0 +1,13 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const WA='#6db3e0',W0=95,wd=(y,a=.011)=>W0/Math.pow(1+a*y,.5);
+const tap=(x,y)=>{rect(x-240,y-150,200,86,'#d9a441',6,INK,9);poly([[x-60,y-150],[x+60,y-150],[x+106,y-100],[x+106,y],[x-106,y],[x-106,y-64],[x-60,y-64]],'#d9a441',INK,9);rect(x-150,y-190,30,42,'#d9a441',4,INK,8);rect(x-215,y-216,160,34,RED,16,INK,8)};
+const stream=(x,y,L,s=1)=>{let P=[],Q=[];for(let i=0;i<=40;i++){let d=L*i/40;P.push([x-s*wd(d),y+d]);Q.unshift([x+s*wd(d),y+d])}poly([...P,...Q],WA,INK,8)};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('WATER SPEEDS UP',S(0,.3,R));tap(480,480);stream(480,485,660);for(let i=0;i<3;i++)al(k(.15+i*.18,.27+i*.18),()=>{let y=[530,700,880][i],L=[70,140,230][i];arrow(690,y,690,y+L,RED,28);txt(['slow','faster','fast!'][i],850,y+L/2,58,RED)})},
+ (r,d,k)=>{head('SAME AMOUNT EVERY SECOND',S(0,.4,r));tap(480,480);stream(480,485,660);al(k(.2,.35),()=>{rect(480-W0-14,500,2*W0+28,60,null,6,RED,13);txt('1 cup / second',800,530,50,RED)});al(k(.5,.65),()=>{rect(480-wd(600)-14,1060,2*wd(600)+28,60,null,6,RED,13);txt('1 cup / second',800,1090,50,RED)})},
+ (r,d,k)=>{head('WIDE AND SLOW, NARROW AND FAST',S(0,.4,r));let u=k(.1,.3);rect(200,560,260,90,WA,4,INK,9);arrow(330,680,330,780,RED,26);txt('slow',330,860,64,INK);al(k(.4,.55),()=>{rect(705,560,90,260,WA,4,INK,9);arrow(750,850,750,1090,RED,26);txt('fast',750,1160,64,INK)});al(k(.7,.82),()=>txt('same water!',540,440,66,BLUE))},
+ (r,d,k)=>{head('STRETCHED OUT',S(0,.4,r));tap(480,480);stream(480,485,660);X.save();for(let i=0;i<7;i++){let t=(i+(r*1.1)%1)*.75,y=55*t+16*t*t*1.35;if(y<640)disc(480,490+y,22,RED,INK,6)}X.restore()},
+ (r,d,k)=>{head('IT BREAKS INTO DROPS',S(0,.4,r));tap(480,480);let L=430,P=[],Q=[];for(let i=0;i<=60;i++){let y=L*i/60,w=wd(y)*(1-.45*S(.45,1,i/60)*(1+Math.sin(y*.075-r*4))*.9);w*=i>57?(60-i)/3:1;P.push([480-w,485+y]);Q.unshift([480+w,485+y])}poly([...P,...Q],WA,INK,8);for(let i=0;i<4;i++){let y=((i*95+r*150)%380);disc(480,945+y,32+3*Math.sin(r*7+i),WA,INK,8)}},
+ (r,d,k)=>{head('THUMB ON THE HOSE',S(0,.4,r));let u=k(.25,.5);rect(60,700,480,170,GRN,10,INK,10);rect(60,730,480,110,WA,0);let sp=(h,v,x1)=>{let a=[],b=[];for(let i=0;i<=30;i++){let t=i/30*x1/v,x=540+v*t,y=785+(h?-55*u:0)+300*t*t;a.push([x,y-55*(1-.72*u)]);b.unshift([x,y+55*(1-.72*u)])}poly([...a,...b],WA,INK,8)};sp(1,330+900*u,470);al(u,()=>{rect(505,735,74,190,'#f0c39c',34,INK,9);rect(505,860,74,200,'#f0c39c',20,INK,9)});al(k(.55,.68),()=>txt('fast!',820,560,80,RED))}
+])}
+</script>

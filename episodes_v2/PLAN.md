@@ -145,14 +145,14 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 137 | Glass teardrop | Why can't a hammer break this glass? | Squeezed skin, stretched core | planned |
 | 138 | Spaghetti snap | Why does spaghetti never break in two? | A second wave breaks it again | planned |
 | 139 | Whip | What makes a whip crack? | Energy runs into an ever lighter tip | planned |
-| 140 | Trebuchet | How did castles get hit from so far away? | A falling weight and a long arm | planned |
+| 140 | Trebuchet | How did castles get hit from so far away? | A falling weight and a long arm | scripted |
 | 141 | Heron's fountain | Can a fountain run with no pump? | Falling water squeezes air | planned |
 | 142 | Archimedes screw | Can a screw lift water? | A turning ramp carries water up | planned |
 | 143 | Water wheel | Can falling water do your work? | Height turns into turning force | planned |
 | 144 | Narrow pipe | Where does water push the least? | Faster flow, lower pressure | planned |
 | 145 | Smoke ring | Can you throw a piece of air? | Vortex rings hold together | planned |
 | 146 | Cup glider | Why does a spinning cup fly? | Spin bends the air: Magnus effect | planned |
-| 147 | Tap stream | Why does falling water get thinner? | Same flow, higher speed | planned |
+| 147 | Tap stream | Why does falling water get thinner? | Same flow, higher speed | scripted |
 | 148 | Splash crown | What makes a drop wear a crown? | Surface tension breaks up the rim | planned |
 | 149 | Hot pan drop | Why does water skate on a hot pan? | Leidenfrost steam cushion | planned |
 | 150 | Soap film cube | What shape does soap choose? | The smallest surface wins | planned |
