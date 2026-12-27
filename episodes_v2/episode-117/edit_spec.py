@@ -1,8 +1,8 @@
 STORY=[('A',40,95,[("Why do all sand piles have the same shape?",["WHY DO ALL SAND PILES","*HAVE THE","SAME SHAPE?"])],None),
  ('W',76,90,[("Pour a little, pour a lot. Look at the slopes!",["POUR A LITTLE,","POUR A LOT.","*LOOK AT THE SLOPES!"])],None),
  ('X',160,95,[("Now lift a tube off a tall column of sand.",["A TALL COLUMN.","*LIFT THE TUBE..."])],None),
- ('C',246,75,[("The very same slope again!",["*THE SAME SLOPE","AGAIN!"])],None),
- ('A',206,95,[("Three piles, three sizes, one angle.",["THREE PILES,","THREE SIZES,","*ONE ANGLE."])],None)]
+ ('C',246,75,[("The same slope again!",["*THE SAME SLOPE","AGAIN!"])],None),
+ ('A',206,95,[("Three sizes, one angle.",["THREE SIZES,","*ONE ANGLE."])],None)]
 EXPL=[("Here's why. Every grain wants to slide down. Rubbing holds it back.",["HERE'S WHY.","A GRAIN WANTS DOWN.","*RUBBING HOLDS IT."]),
  ("On a gentle slope, the rubbing wins. The grain stays put.",["GENTLE SLOPE:","*IT STAYS."]),
  ("Too steep, and the grain slips. A little landslide!",["TOO STEEP:","*IT SLIDES!"]),

@@ -1,5 +1,5 @@
 STORY=[('A',20,95,[("Three holes. Which one squirts the farthest?",["THREE HOLES.","WHICH ONE SQUIRTS","*THE FARTHEST?"])],None),
- ('X',16,80,[("Same water, same holes. Plugs out!",["SAME WATER,","SAME HOLES.","*PLUGS OUT!"])],None),
+ ('X',16,80,[("Plugs out! Same water, same holes.",["PLUGS OUT!","SAME WATER,","*SAME HOLES."])],None),
  ('C',60,85,[("The lowest one wins.",["*THE LOWEST","ONE WINS!"])],None),
  ('W',110,110,[("As the water sinks, every squirt gets shorter.",["AS THE WATER SINKS","*EVERY SQUIRT","GETS SHORTER."])],None),
  ('X',185,85,[("And the top one gives up.",["*THE TOP ONE","GIVES UP."])],None)]

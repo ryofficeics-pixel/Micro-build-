@@ -1,7 +1,7 @@
 STORY=[('A',2,100,[("Can one marble light up a lamp?",["CAN ONE MARBLE","*LIGHT UP A LAMP?"])],None),
- ('W',16,75,[("Let it go. Down it rolls, faster and faster!",["LET IT GO!","*FASTER AND FASTER."])],None),
+ ('W',16,75,[("Let it go. Down it rolls!",["LET IT GO.","*DOWN IT ROLLS!"])],None),
  ('C',74,75,[("Dominoes! A steel ball! A seesaw!",["DOMINOES!","A STEEL BALL!","*A SEESAW!"])],None),
- ('X',100,110,[("The brake lifts. A weight sinks and turns the wheel. Light!",["THE BRAKE LIFTS.","A WEIGHT SINKS.","*LIGHT!"])],None),
+ ('X',100,110,[("The weight sinks. The wheel turns. Light!",["THE WEIGHT SINKS.","THE WHEEL TURNS.","*LIGHT!"])],None),
  ('A',180,95,[("One little marble started all of it.",["ONE LITTLE MARBLE","*STARTED IT ALL."])],None)]
 EXPL=[("Here's why. Things held up high have energy stored in them.",["HERE'S WHY.","UP HIGH =","*STORED ENERGY."]),
  ("Let go, and it turns into motion. That's the marble, rolling.",["LET GO:","*IT TURNS","INTO MOTION."]),

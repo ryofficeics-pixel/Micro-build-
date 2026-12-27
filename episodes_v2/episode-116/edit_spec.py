@@ -1,8 +1,8 @@
 STORY=[('A',14,95,[("Which one goes to the top when you shake it?",["SHAKE THE JAR.","*WHO GETS","TO THE TOP?"])],None),
- ('W',4,80,[("One big nut, right at the bottom. Hundreds of beans on it.",["ONE BIG NUT","*AT THE BOTTOM."])],None),
+ ('W',4,80,[("One big ball under hundreds of beans.",["ONE BIG BALL","*UNDER HUNDREDS","OF BEANS."])],None),
  ('X',52,100,[("Shake, shake, shake. Up it climbs!",["SHAKE, SHAKE...","*UP IT CLIMBS!"])],None),
  ('C',176,95,[("There it is, looking out of the beans!",["*THERE IT IS!"])],None),
- ('A',216,90,[("The biggest and heaviest one ends up on top.",["THE HEAVIEST ONE","*ENDS UP ON TOP."])],None)]
+ ('A',216,90,[("The biggest one ends up on top.",["THE BIGGEST ONE","*ENDS UP ON TOP."])],None)]
 EXPL=[("Here's why. Every shake throws everything up a little.",["HERE'S WHY.","*EVERY SHAKE","THROWS THEM UP."]),
  ("Now there's a gap under the big nut. And little beans roll in.",["A GAP UNDERNEATH.","*BEANS ROLL IN."]),
  ("So the nut can't fall all the way back. It has gone up one small step.",["IT CAN'T GO BACK.","*ONE STEP UP."]),

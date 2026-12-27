@@ -1,8 +1,8 @@
 STORY=[('A',84,95,[("Why does tea run down the spout?",["WHY DOES TEA RUN","*DOWN THE SPOUT?"])],None),
  ('W',20,70,[("Tip the pot just a little.",["TIP THE POT","*JUST A LITTLE."])],None),
- ('X',62,85,[("It creeps round the lip, and all along the bottom!",["ROUND THE LIP,","*ALONG THE BOTTOM!"])],None),
+ ('X',62,85,[("It creeps along underneath!",["IT CREEPS ALONG","*UNDERNEATH!"])],None),
  ('C',172,95,[("Now tip it more. A clean pour!",["NOW TIP IT MORE.","*A CLEAN POUR!"])],None),
- ('A',216,90,[("Fast tea hits the glass. Slow tea hits the table.",["FAST: THE GLASS.","*SLOW: THE TABLE."])],None)]
+ ('A',216,90,[("Fast hits the glass. Slow hits the table.",["FAST: THE GLASS.","*SLOW: THE TABLE."])],None)]
 EXPL=[("Here's why. Tea likes to cling to the pot. You can see it: a drop hangs on.",["HERE'S WHY.","TEA CLINGS","*TO THE POT."]),
  ("Slow tea just follows the spout around its edge, and keeps on holding.",["SLOW TEA FOLLOWS","*THE EDGE AROUND."]),
  ("The air outside helps, and presses the bending tea against the spout.",["THE AIR HELPS:","*IT PRESSES","THE TEA ON."]),

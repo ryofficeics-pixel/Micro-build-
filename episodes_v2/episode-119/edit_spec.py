@@ -1,7 +1,7 @@
 STORY=[('X',28,100,[("How can two clear sheets make darkness?",["HOW CAN","TWO CLEAR SHEETS","*MAKE DARKNESS?"])],None),
- ('A',6,95,[("A lamp, a duck, two sheets you can see through.",["A LAMP. A DUCK.","*TWO CLEAR SHEETS."])],None),
+ ('A',6,95,[("A lamp, a duck, two clear sheets.",["A LAMP. A DUCK.","*TWO CLEAR SHEETS."])],None),
  ('W',74,80,[("Turn one a quarter. Lights out!",["TURN ONE A QUARTER.","*LIGHTS OUT!"])],None),
- ('C',150,105,[("Now slide in a third sheet, slantwise. Even darker?",["A THIRD SHEET,","SLANTWISE.","*EVEN DARKER?"])],None),
+ ('C',150,105,[("Now a third, slantwise. Darker?",["NOW A THIRD,","SLANTWISE.","*DARKER?"])],None),
  ('X',212,90,[("No! The duck is back!",["*THE DUCK","IS BACK!"])],None)]
 EXPL=[("Here's why. Light is a wave, and it wiggles in every direction.",["HERE'S WHY.","LIGHT IS A WAVE.","*IT WIGGLES","EVERY WAY."]),
  ("These sheets work like a picket fence. Only one direction gets through.",["LIKE A FENCE:","*ONE WAY","GETS THROUGH."]),

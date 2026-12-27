@@ -1,5 +1,5 @@
 STORY=[('A',26,105,[("You can run on this. Why can't you stand on it?",["YOU CAN RUN ON IT.","WHY CAN'T YOU","*STAND ON IT?"])],None),
- ('W',4,90,[("Corn starch and water. The boots just trot across.",["CORN STARCH","AND WATER.","*IT TROTS ACROSS."])],None),
+ ('W',4,90,[("Corn starch and water. Trot, trot!",["CORN STARCH","AND WATER.","*TROT, TROT!"])],None),
  ('C',100,75,[("Now it runs out of speed...",["*IT RUNS OUT","OF SPEED..."])],None),
  ('X',158,105,[("And slowly, slowly, down it goes.",["AND SLOWLY...","*DOWN IT GOES."])],None),
  ('A',210,95,[("Hard as a road one moment, soup the next!",["HARD AS A ROAD,","*THEN SOUP!"])],None)]

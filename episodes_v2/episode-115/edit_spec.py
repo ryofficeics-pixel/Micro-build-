@@ -1,8 +1,8 @@
 STORY=[('A',14,95,[("Can quicksand swallow you whole?",["CAN QUICKSAND","*SWALLOW YOU WHOLE?"])],None),
  ('X',30,85,[("Down he goes... but only to the waist!",["DOWN HE GOES...","*BUT ONLY","TO THE WAIST!"])],None),
- ('W',100,75,[("Now pull. Hard! He won't move at all.",["NOW PULL. HARD!","*HE WON'T MOVE."])],None),
+ ('W',100,75,[("Now pull. Hard! He won't move.",["NOW PULL. HARD!","*HE WON'T MOVE."])],None),
  ('C',168,105,[("So he leans back, and up come his legs.",["SO HE LEANS BACK...","*UP COME","HIS LEGS!"])],None),
- ('A',220,90,[("And he floats on the sand, like a boat.",["*HE FLOATS","LIKE A BOAT."])],None)]
+ ('A',220,90,[("Now he floats, like a boat.",["*NOW HE FLOATS,","LIKE A BOAT."])],None)]
 EXPL=[("Here's why. In dry sand, the grains press on each other. So they carry you.",["HERE'S WHY.","GRAINS TOUCH.","*THEY CARRY YOU."]),
  ("Now water pushes up from below. The grains drift apart, and the sand turns runny.",["WATER PUSHES UP:","*THE GRAINS","COME APART."]),
  ("But wet sand is twice as heavy as you. So you float in it, halfway up.",["WET SAND: HEAVY.","*YOU FLOAT."]),

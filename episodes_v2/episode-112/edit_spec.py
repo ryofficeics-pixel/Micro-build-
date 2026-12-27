@@ -1,8 +1,8 @@
 STORY=[('A',44,90,[("Which bottle is empty first?",["*WHICH BOTTLE","IS EMPTY FIRST?"])],None),
- ('W',0,85,[("Same water. But the right one gets a swirl.",["SAME WATER.","*THE RIGHT ONE","GETS A SWIRL."])],None),
+ ('W',0,85,[("Same water. The right one gets a swirl.",["SAME WATER.","*THE RIGHT ONE","GETS A SWIRL."])],None),
  ('C',56,95,[("Left: glug, glug, glug.",["LEFT:","*GLUG, GLUG,","GLUG."])],None),
  ('X',70,95,[("Right: a whirlpool, all the way down!",["RIGHT:","*A WHIRLPOOL!"])],None),
- ('A',150,120,[("The whirlpool wins. The other one isn't even half done.",["THE WHIRLPOOL WINS!","*THE OTHER ISN'T","EVEN HALF DONE."])],None)]
+ ('A',150,120,[("The whirlpool wins, by far.",["*THE WHIRLPOOL WINS,","BY FAR."])],None)]
 EXPL=[("Here's why. Water can only get out if air gets in to take its place.",["HERE'S WHY.","WATER OUT?","*AIR MUST COME IN."]),
  ("In the first bottle, both squeeze through the same small hole. So they take turns.",["ONE SMALL HOLE.","*THEY TAKE TURNS."]),
  ("Swirl the water, and it swings outward, against the wall.",["SWIRL IT:","*IT SWINGS OUT","TO THE WALL."]),
