@@ -11,4 +11,4 @@ EXPL=[("Here's why. Light leaves every spot of Bob, in every direction.",["HERE'
  ("Try it. A box, a pinhole, and baking paper. Point it at a bright window.",["*TRY IT.","A BOX, A PINHOLE,","AND BAKING PAPER.","*FACE A BRIGHT","WINDOW."])]
 PAY=('C',30,140,"What if you make two holes?",["WHAT IF YOU MAKE","*TWO HOLES?"])
 CHORDS=[[43,50,55,59],[45,52,57,60],[48,55,60,64],[41,48,53,57]]
-FX=[('pop',1,.8,{})]
+FX=[('rustle','C0',.1,dict(d=2.8,g=.35)),('pop',1,.8,{})]
