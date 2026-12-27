@@ -1,0 +1,456 @@
+{
+ "dur": 44.5,
+ "out": "MICRO_BUILD_EP094.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   63,
+   98,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   28,
+   92,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   106,
+   70,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   146,
+   69,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   132,
+   90,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   813
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   90,
+   103,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Three sticks. Which one hits the ground first?",
+   [
+    [
+     "THREE STICKS.",
+     0
+    ],
+    [
+     "WHICH ONE LANDS",
+     1
+    ],
+    [
+     "FIRST?",
+     0
+    ]
+   ]
+  ],
+  [
+   3.451,
+   "Same lean. Same moment. Go!",
+   [
+    [
+     "SAME LEAN.",
+     0
+    ],
+    [
+     "SAME MOMENT.",
+     0
+    ],
+    [
+     "GO!",
+     1
+    ]
+   ]
+  ],
+  [
+   6.517,
+   "The short one! Then the middle one.",
+   [
+    [
+     "THE SHORT ONE!",
+     1
+    ],
+    [
+     "THEN THE MIDDLE.",
+     0
+    ]
+   ]
+  ],
+  [
+   8.847,
+   "And the tall one takes twice as long.",
+   [
+    [
+     "THE TALL ONE:",
+     0
+    ],
+    [
+     "TWICE AS LONG.",
+     1
+    ]
+   ]
+  ],
+  [
+   11.152,
+   "But watch its tip. It lands the hardest!",
+   [
+    [
+     "BUT ITS TIP",
+     0
+    ],
+    [
+     "LANDS HARDEST!",
+     1
+    ]
+   ]
+  ],
+  [
+   14.117,
+   "Here's why. Every tip has a curved path to the ground.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "EVERY TIP FALLS",
+     0
+    ],
+    [
+     "ALONG A CURVE.",
+     1
+    ]
+   ]
+  ],
+  [
+   18.135,
+   "The tall one has much farther to go. Four times as far as the short one.",
+   [
+    [
+     "TALL ONE:",
+     0
+    ],
+    [
+     "4 TIMES AS FAR.",
+     1
+    ]
+   ]
+  ],
+  [
+   22.88,
+   "But gravity pulls no harder on it. So it can't keep up.",
+   [
+    [
+     "GRAVITY IS",
+     0
+    ],
+    [
+     "NOT STRONGER",
+     1
+    ],
+    [
+     "FOR TALL THINGS.",
+     0
+    ]
+   ]
+  ],
+  [
+   26.607,
+   "Four times as tall, twice as long to fall. It goes with the square root.",
+   [
+    [
+     "4 TIMES AS TALL,",
+     0
+    ],
+    [
+     "2 TIMES AS LONG.",
+     1
+    ]
+   ]
+  ],
+  [
+   31.087,
+   "And on that long way, the tip keeps speeding up. It lands twice as fast.",
+   [
+    [
+     "LONG WAY,",
+     0
+    ],
+    [
+     "MORE SPEED.",
+     0
+    ],
+    [
+     "TIP: 2x FASTER.",
+     1
+    ]
+   ]
+  ],
+  [
+   35.807,
+   "Try it! Balance a broom on your hand. Then a pencil. The broom gives you time.",
+   [
+    [
+     "TRY IT:",
+     0
+    ],
+    [
+     "A BROOM IS EASY.",
+     0
+    ],
+    [
+     "A PENCIL ISN'T.",
+     1
+    ]
+   ]
+  ],
+  [
+   41.377,
+   "Which is easier: broom up, or broom down?",
+   [
+    [
+     "BROOM HEAD UP,",
+     0
+    ],
+    [
+     "OR DOWN?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   3.267,
+   {}
+  ],
+  [
+   "pop",
+   5.8,
+   {
+    "f": 300,
+    "g": 0.25
+   }
+  ],
+  [
+   "whoosh",
+   6.333,
+   {}
+  ],
+  [
+   "thud",
+   7.8,
+   {
+    "g": 0.35
+   }
+  ],
+  [
+   "thud",
+   8.433,
+   {
+    "g": 0.55
+   }
+  ],
+  [
+   "whoosh",
+   8.667,
+   {}
+  ],
+  [
+   "thud",
+   8.8,
+   {
+    "g": 0.35
+   }
+  ],
+  [
+   "thud",
+   9.433,
+   {
+    "g": 0.55
+   }
+  ],
+  [
+   "thud",
+   10.333,
+   {
+    "g": 0.75
+   }
+  ],
+  [
+   "whoosh",
+   10.967,
+   {}
+  ],
+  [
+   "thud",
+   11.567,
+   {
+    "g": 0.35
+   }
+  ],
+  [
+   "thud",
+   12.2,
+   {
+    "g": 0.55
+   }
+  ],
+  [
+   "thud",
+   13.1,
+   {
+    "g": 0.75
+   }
+  ],
+  [
+   "whoosh",
+   13.967,
+   {}
+  ],
+  [
+   "whoosh",
+   17.985,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   22.73,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   26.457,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   30.937,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   35.657,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   41.067,
+   {}
+  ],
+  [
+   "pop",
+   41.533,
+   {
+    "f": 300,
+    "g": 0.2
+   }
+  ]
+ ]
+}

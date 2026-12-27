@@ -1,7 +1,7 @@
 STORY=[('A',34,134,[("Can a ball bounce higher than it fell from?",["CAN A BALL BOUNCE","HIGHER THAN","*IT FELL FROM?"])],None),
  ('W',0,111,[("Same height. One rides a big ball.",["SAME HEIGHT.","*ONE RIDES A BIG BALL."])],None),
  ('C',32,95,[("Drop them. Look at that!",["DROP THEM.","*LOOK AT THAT!"])],None),
- ('X',204,85,[("Once more, slowly. Boom!",["ONCE MORE, SLOWLY.","*BOOM!"])],None),
+ ('X',204,98,[("Once more, slowly. Boom!",["ONCE MORE, SLOWLY.","*BOOM!"])],None),
  ('A',66,150,[("Alone, it never gets back up to where it started.",["ALONE?","*IT NEVER GETS","BACK UP."])],None)]
 EXPL=[("Here's why. The big ball lands first, and bounces back up.",["HERE'S WHY.","THE BIG BALL","*BOUNCES FIRST."]),
  ("But the little ball is still coming down. They crash, head on!",["LITTLE BALL","STILL COMING DOWN.","*CRASH!"]),

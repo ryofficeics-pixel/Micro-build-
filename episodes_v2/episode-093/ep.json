@@ -1,0 +1,412 @@
+{
+ "dur": 44.0,
+ "out": "MICRO_BUILD_EP093.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   75,
+   83,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   28,
+   101,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   148,
+   69,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   136,
+   79,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   168,
+   97,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   804
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   104,
+   87,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Why do tightrope walkers carry a long pole?",
+   [
+    [
+     "WHY DO TIGHTROPE",
+     0
+    ],
+    [
+     "WALKERS CARRY",
+     0
+    ],
+    [
+     "A LONG POLE?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.958,
+   "Two dolls. Both lean the same. Let go!",
+   [
+    [
+     "TWO DOLLS.",
+     0
+    ],
+    [
+     "SAME LEAN.",
+     0
+    ],
+    [
+     "LET GO!",
+     1
+    ]
+   ]
+  ],
+  [
+   6.313,
+   "No pole. Down already.",
+   [
+    [
+     "NO POLE:",
+     0
+    ],
+    [
+     "DOWN ALREADY.",
+     1
+    ]
+   ]
+  ],
+  [
+   8.619,
+   "With the pole? It has hardly moved.",
+   [
+    [
+     "WITH THE POLE?",
+     0
+    ],
+    [
+     "HARDLY MOVED.",
+     1
+    ]
+   ]
+  ],
+  [
+   11.247,
+   "It falls, too. But it takes twice as long.",
+   [
+    [
+     "IT FALLS, TOO.",
+     0
+    ],
+    [
+     "BUT TWICE",
+     1
+    ],
+    [
+     "AS SLOWLY.",
+     0
+    ]
+   ]
+  ],
+  [
+   14.45,
+   "Here's why. To tip over, you have to start turning.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "TIPPING IS",
+     0
+    ],
+    [
+     "TURNING.",
+     1
+    ]
+   ]
+  ],
+  [
+   17.977,
+   "Weight that's far from the wire is hard to turn. Twice as far, four times as hard.",
+   [
+    [
+     "FAR WEIGHT IS",
+     0
+    ],
+    [
+     "HARD TO TURN.",
+     0
+    ],
+    [
+     "2x FAR = 4x HARD.",
+     1
+    ]
+   ]
+  ],
+  [
+   22.675,
+   "The pole puts weight far out on both sides. So everything happens slowly.",
+   [
+    [
+     "WEIGHT FAR OUT.",
+     0
+    ],
+    [
+     "SO IT'S ALL SLOW.",
+     1
+    ]
+   ]
+  ],
+  [
+   27.311,
+   "And slow means time. Time to notice, and to step back over the wire.",
+   [
+    [
+     "SLOW MEANS TIME.",
+     0
+    ],
+    [
+     "TIME TO FIX IT.",
+     1
+    ]
+   ]
+  ],
+  [
+   32.068,
+   "Real walkers push on the pole, too. Turn it one way, and your body turns the other way.",
+   [
+    [
+     "TURN THE POLE",
+     0
+    ],
+    [
+     "ONE WAY,",
+     0
+    ],
+    [
+     "YOU GO THE OTHER.",
+     1
+    ]
+   ]
+  ],
+  [
+   37.248,
+   "You do the same without a pole. That's why you stretch out your arms!",
+   [
+    [
+     "NO POLE?",
+     0
+    ],
+    [
+     "STRETCH OUT",
+     1
+    ],
+    [
+     "YOUR ARMS!",
+     0
+    ]
+   ]
+  ],
+  [
+   41.414,
+   "What if the pole bends down at the ends?",
+   [
+    [
+     "WHAT IF THE POLE",
+     0
+    ],
+    [
+     "BENDS DOWN?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   2.767,
+   {}
+  ],
+  [
+   "pop",
+   5.633,
+   {
+    "f": 300,
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   6.133,
+   {}
+  ],
+  [
+   "thud",
+   7.8,
+   {
+    "g": 0.6
+   }
+  ],
+  [
+   "whoosh",
+   8.433,
+   {}
+  ],
+  [
+   "whoosh",
+   11.067,
+   {}
+  ],
+  [
+   "whoosh",
+   13.667,
+   {
+    "d": 0.9,
+    "g": 0.2,
+    "f": 420
+   }
+  ],
+  [
+   "whoosh",
+   14.3,
+   {}
+  ],
+  [
+   "whoosh",
+   17.827,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   22.525,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   27.161,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   31.918,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   37.098,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   41.1,
+   {}
+  ]
+ ]
+}

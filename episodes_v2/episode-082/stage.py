@@ -1,6 +1,6 @@
 """Ep 82: a battery, a lamp and a gap. A pencil draws a thick line across the gap and the lamp glows: graphite carries electricity. Then a probe slides along the line; the shorter the path through graphite, the brighter the lamp. Units: 1 = 4 cm; z 0 = desk."""
 import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,watch,tight
-BOOKS=[]; DESK_Z=0.; TOP=0.; N=324; XA,XB=-1.62,1.62; WL=.17; DR=(16,112); ZP=.075; UB,UL,RS=9.,1.75,330.; RHO=850./.01      # ends of the line, its width; frames of drawing; paper top; volts of battery and lamp, ohms in the lamp's foot; ohms per meter of line
+BOOKS=[]; DESK_Z=0.; TOP=0.; N=324; XA,XB=-1.62,1.62; WL=.17; DR=(16,120); ZP=.075; UB,UL,RS=9.,1.75,330.; RHO=850./.01      # ends of the line, its width; frames of drawing; paper top; volts of battery and lamp, ohms in the lamp's foot; ohms per meter of line
 tipx=lambda f: XA+(XB-XA)*min(1,max(0,(f-DR[0])/(DR[1]-DR[0])))
 slide=lambda f: XB-2.55*sm(140,205,f)+2.25*sm(246,298,f)
 def amps(f): return 0. if f<DR[1] else (UB-UL)/(RS+RHO*(slide(f)-XA)*.04)

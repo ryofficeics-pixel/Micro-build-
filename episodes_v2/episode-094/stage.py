@@ -1,6 +1,6 @@
 """Ep 94: three wooden sticks, each twice as tall as the one before, lean by the same 4 degrees against one bar. The bar drops away and all three fall: the short one is down first, the tall one last, although its tip hits hardest. Units: 1 = 4 cm; z 0 = desk."""
 import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,watch,tight
-BOOKS=[]; DESK_Z=0.; TOP=0.; N=190; SLOW=7.; G=245.; LEN=[1.2,2.4,4.8]; YS=[-.62,0.,.62]; X0=-1.95; HB=.14; REL=42; A0=math.radians(4.); R=.075; ZBAR=.85      # lengths, places; feet; board; release; lean; stick radius; height of the bar
+BOOKS=[]; DESK_Z=0.; TOP=0.; N=252; SLOW=7.; G=245.; LEN=[1.2,2.4,4.8]; YS=[-.62,0.,.62]; X0=-1.95; HB=.14; REL=104; A0=math.radians(4.); R=.075; ZBAR=.85      # lengths, places; feet; board; release; lean; stick radius; height of the bar
 AMAX=math.pi/2-.0      # the stick lies on the board
 def solve(L):
     a,w=A0,0.; O=[]; hit=None; v=0.; sub=60; dt=1/30/SLOW/sub

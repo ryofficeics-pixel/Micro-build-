@@ -1,0 +1,428 @@
+{
+ "dur": 43.7,
+ "out": "MICRO_BUILD_EP086.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   150,
+   63,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   6,
+   88,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   44,
+   95,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   124,
+   133,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   210,
+   68,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   795
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   150,
+   69,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   43,
+   50,
+   55,
+   62
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "What is a screw, really?",
+   [
+    [
+     "WHAT IS A SCREW,",
+     1
+    ],
+    [
+     "REALLY?",
+     0
+    ]
+   ]
+  ],
+  [
+   2.29,
+   "Take a ramp. Just a paper triangle.",
+   [
+    [
+     "TAKE A RAMP.",
+     0
+    ],
+    [
+     "JUST A PAPER",
+     1
+    ],
+    [
+     "TRIANGLE.",
+     0
+    ]
+   ]
+  ],
+  [
+   5.214,
+   "Now wind it around a rod. See the red edge?",
+   [
+    [
+     "WIND IT",
+     0
+    ],
+    [
+     "AROUND A ROD.",
+     0
+    ],
+    [
+     "SEE THE RED EDGE?",
+     1
+    ]
+   ]
+  ],
+  [
+   8.383,
+   "That's a screw! A ramp that goes around. And it lifts iron.",
+   [
+    [
+     "THAT'S A SCREW!",
+     0
+    ],
+    [
+     "A RAMP GOING ROUND.",
+     0
+    ],
+    [
+     "IT LIFTS IRON.",
+     1
+    ]
+   ]
+  ],
+  [
+   12.821,
+   "Gently. Turn by turn.",
+   [
+    [
+     "GENTLY.",
+     1
+    ],
+    [
+     "TURN BY TURN.",
+     0
+    ]
+   ]
+  ],
+  [
+   15.05,
+   "Here's why. Lifting something heavy straight up is hard.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "STRAIGHT UP",
+     0
+    ],
+    [
+     "IS HARD.",
+     1
+    ]
+   ]
+  ],
+  [
+   18.786,
+   "A ramp makes it easier. You push less, but you go farther.",
+   [
+    [
+     "A RAMP IS EASIER.",
+     0
+    ],
+    [
+     "LESS PUSH,",
+     1
+    ],
+    [
+     "MORE DISTANCE.",
+     0
+    ]
+   ]
+  ],
+  [
+   23.065,
+   "Wrap that ramp around a rod, and the long way fits in your hand.",
+   [
+    [
+     "WRAP IT UP:",
+     0
+    ],
+    [
+     "A LONG WAY",
+     1
+    ],
+    [
+     "IN A SMALL SPACE.",
+     0
+    ]
+   ]
+  ],
+  [
+   27.821,
+   "One full turn of this handle, and the nut climbs just a little.",
+   [
+    [
+     "ONE FULL TURN.",
+     0
+    ],
+    [
+     "ONLY A LITTLE UP.",
+     1
+    ]
+   ]
+  ],
+  [
+   31.613,
+   "Ten times the distance means about a tenth of the force. Friction takes a share, too.",
+   [
+    [
+     "10 TIMES AS FAR,",
+     0
+    ],
+    [
+     "A TENTH OF",
+     1
+    ],
+    [
+     "THE FORCE.",
+     0
+    ],
+    [
+     "FRICTION TAKES A SHARE.",
+     0
+    ]
+   ]
+  ],
+  [
+   36.627,
+   "Jar lids, faucets, car jacks. They're all little ramps going round.",
+   [
+    [
+     "JAR LIDS. FAUCETS.",
+     0
+    ],
+    [
+     "CAR JACKS.",
+     0
+    ],
+    [
+     "RAMPS GOING ROUND.",
+     1
+    ]
+   ]
+  ],
+  [
+   41.71,
+   "What if the ramp were steeper?",
+   [
+    [
+     "WHAT IF THE RAMP",
+     0
+    ],
+    [
+     "WERE STEEPER?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "hum",
+   0.1,
+   {
+    "f": 150,
+    "d": 2.4,
+    "g": 0.4
+   }
+  ],
+  [
+   "whoosh",
+   2.1,
+   {}
+  ],
+  [
+   "rustle",
+   2.7,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   5.033,
+   {}
+  ],
+  [
+   "rustle",
+   5.233,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   8.2,
+   {}
+  ],
+  [
+   "hum",
+   8.4,
+   {
+    "f": 150,
+    "d": 3.0,
+    "g": 0.5
+   }
+  ],
+  [
+   "whoosh",
+   12.633,
+   {}
+  ],
+  [
+   "whoosh",
+   14.9,
+   {}
+  ],
+  [
+   "whoosh",
+   18.636,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   22.915,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   27.671,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   31.463,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   36.477,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   41.4,
+   {}
+  ]
+ ]
+}

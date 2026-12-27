@@ -1,0 +1,433 @@
+{
+ "dur": 43.5,
+ "out": "MICRO_BUILD_EP092.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   170,
+   74,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   22,
+   137,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   146,
+   75,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   226,
+   78,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   300,
+   71,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   789
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   228,
+   81,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "How far can books hang over an edge?",
+   [
+    [
+     "HOW FAR CAN BOOKS",
+     0
+    ],
+    [
+     "HANG OVER AN EDGE?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.683,
+   "The top one goes out by half. The top two, by a quarter.",
+   [
+    [
+     "TOP ONE: HALF.",
+     0
+    ],
+    [
+     "TOP TWO:",
+     1
+    ],
+    [
+     "A QUARTER.",
+     0
+    ]
+   ]
+  ],
+  [
+   7.253,
+   "A sixth. An eighth. A tenth.",
+   [
+    [
+     "A SIXTH.",
+     0
+    ],
+    [
+     "AN EIGHTH.",
+     0
+    ],
+    [
+     "A TENTH.",
+     1
+    ]
+   ]
+  ],
+  [
+   9.755,
+   "The top book is right past the edge!",
+   [
+    [
+     "THE TOP BOOK IS",
+     0
+    ],
+    [
+     "PAST THE EDGE!",
+     1
+    ]
+   ]
+  ],
+  [
+   12.348,
+   "And now one nudge too many.",
+   [
+    [
+     "ONE NUDGE",
+     1
+    ],
+    [
+     "TOO MANY...",
+     0
+    ]
+   ]
+  ],
+  [
+   14.65,
+   "Here's why. Every book has a balance point, right in its middle.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "A BALANCE POINT",
+     0
+    ],
+    [
+     "IN THE MIDDLE.",
+     1
+    ]
+   ]
+  ],
+  [
+   18.996,
+   "As long as that point is over something solid, the book stays put.",
+   [
+    [
+     "OVER SOMETHING SOLID?",
+     0
+    ],
+    [
+     "IT STAYS.",
+     1
+    ]
+   ]
+  ],
+  [
+   23.202,
+   "So one book can go out by half. Not a hair more.",
+   [
+    [
+     "ONE BOOK:",
+     0
+    ],
+    [
+     "HALFWAY OUT.",
+     1
+    ]
+   ]
+  ],
+  [
+   26.757,
+   "Two books share a balance point. It must stay over the edge, too.",
+   [
+    [
+     "TWO BOOKS SHARE ONE.",
+     0
+    ],
+    [
+     "IT MUST STAY",
+     1
+    ],
+    [
+     "OVER THE EDGE.",
+     0
+    ]
+   ]
+  ],
+  [
+   30.946,
+   "That gives a half, a quarter, a sixth, an eighth. Four books already reach a whole length.",
+   [
+    [
+     "1/2 + 1/4 + 1/6 + 1/8",
+     0
+    ],
+    [
+     "MORE THAN",
+     1
+    ],
+    [
+     "A WHOLE BOOK!",
+     0
+    ]
+   ]
+  ],
+  [
+   36.537,
+   "And it never ends. With enough books, you could reach as far as you like.",
+   [
+    [
+     "IT NEVER ENDS.",
+     0
+    ],
+    [
+     "ENOUGH BOOKS REACH",
+     1
+    ],
+    [
+     "ANY DISTANCE.",
+     0
+    ]
+   ]
+  ],
+  [
+   41.142,
+   "How many books for twice as far?",
+   [
+    [
+     "HOW MANY BOOKS",
+     0
+    ],
+    [
+     "FOR TWICE AS FAR?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   2.467,
+   {}
+  ],
+  [
+   "rustle",
+   2.667,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "rustle",
+   4.533,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   7.033,
+   {}
+  ],
+  [
+   "rustle",
+   7.167,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "rustle",
+   8.1,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "rustle",
+   9.033,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   9.533,
+   {}
+  ],
+  [
+   "whoosh",
+   12.133,
+   {}
+  ],
+  [
+   "thud",
+   13.667,
+   {
+    "g": 0.6
+   }
+  ],
+  [
+   "thud",
+   14.133,
+   {
+    "g": 0.5
+   }
+  ],
+  [
+   "whoosh",
+   14.5,
+   {}
+  ],
+  [
+   "whoosh",
+   18.846,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   23.052,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   26.607,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   30.796,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   36.387,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   40.8,
+   {}
+  ]
+ ]
+}

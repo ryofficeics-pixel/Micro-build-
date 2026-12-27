@@ -1,6 +1,6 @@
 """Ep 93: two equal wooden dolls stand on steel wires, both leaning by 2 degrees. The upper one holds a long pole with brass balls at its ends. Both are let go at the same moment: the lower one is down long before the upper one has really begun to tip. Units: 1 = 4 cm; z 0 = desk."""
 import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,watch,tight
-BOOKS=[]; DESK_Z=0.; TOP=0.; N=200; SLOW=8.; G=245.; H=1.25; ZA,ZB=1.55,3.45; REL=40; A0=math.radians(2.); RW=.035; ZP=.70; LP=2.05      # doll height, heights of the two wires, release, lean at the start, wire; pole height on the doll and half length
+BOOKS=[]; DESK_Z=0.; TOP=0.; N=274; SLOW=8.; G=245.; H=1.25; ZA,ZB=1.55,3.45; REL=114; A0=math.radians(2.); RW=.035; ZP=.70; LP=2.05      # doll height, heights of the two wires, release, lean at the start, wire; pole height on the doll and half length
 MD,MP,MBL=7.,2.,6.      # grams: doll, pole, each ball
 def body(pole):      # moment of inertia about the feet, weight moment, mass, height of the middle of mass
     I=MD*H*H/3; T=MD*H*.48; M=MD

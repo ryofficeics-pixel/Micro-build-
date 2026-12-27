@@ -1,0 +1,426 @@
+{
+ "dur": 44.5,
+ "out": "MICRO_BUILD_EP084.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   149,
+   74,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   4,
+   97,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   79,
+   85,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   129,
+   114,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   233,
+   67,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   819
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   203,
+   79,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   43,
+   50,
+   55,
+   62
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Can you make something float with a stick?",
+   [
+    [
+     "CAN YOU FLOAT",
+     0
+    ],
+    [
+     "THINGS WITH",
+     1
+    ],
+    [
+     "A STICK?",
+     0
+    ]
+   ]
+  ],
+  [
+   2.702,
+   "Thin foil. A rubbed stick. Drop!",
+   [
+    [
+     "THIN FOIL.",
+     0
+    ],
+    [
+     "A RUBBED STICK.",
+     0
+    ],
+    [
+     "DROP!",
+     1
+    ]
+   ]
+  ],
+  [
+   5.931,
+   "It touches. And jumps away!",
+   [
+    [
+     "IT TOUCHES...",
+     0
+    ],
+    [
+     "AND JUMPS AWAY!",
+     1
+    ]
+   ]
+  ],
+  [
+   8.758,
+   "Now it can't come down. The stick pushes it from below.",
+   [
+    [
+     "IT CAN'T COME DOWN.",
+     0
+    ],
+    [
+     "THE STICK PUSHES",
+     1
+    ],
+    [
+     "FROM BELOW.",
+     0
+    ]
+   ]
+  ],
+  [
+   12.557,
+   "You can even take it for a walk.",
+   [
+    [
+     "TAKE IT",
+     1
+    ],
+    [
+     "FOR A WALK.",
+     0
+    ]
+   ]
+  ],
+  [
+   14.717,
+   "Here's why. Rub plastic with wool, and extra electrons stick to it.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "RUBBED PLASTIC HAS",
+     0
+    ],
+    [
+     "EXTRA ELECTRONS.",
+     1
+    ]
+   ]
+  ],
+  [
+   19.184,
+   "At first the stick pulls the foil in. Then they touch.",
+   [
+    [
+     "FIRST IT PULLS.",
+     0
+    ],
+    [
+     "THEN THEY TOUCH.",
+     1
+    ]
+   ]
+  ],
+  [
+   22.876,
+   "In that instant, electrons jump over to the foil. Now both are negative.",
+   [
+    [
+     "ELECTRONS JUMP OVER.",
+     0
+    ],
+    [
+     "NOW BOTH ARE",
+     1
+    ],
+    [
+     "NEGATIVE.",
+     0
+    ]
+   ]
+  ],
+  [
+   27.913,
+   "And the same charges push each other away. That's why the strips spread out, too!",
+   [
+    [
+     "SAME CHARGES",
+     0
+    ],
+    [
+     "PUSH APART.",
+     1
+    ],
+    [
+     "THE STRIPS TOO!",
+     0
+    ]
+   ]
+  ],
+  [
+   32.885,
+   "Up goes the push, down goes the weight. When they're equal, it floats.",
+   [
+    [
+     "PUSH UP,",
+     0
+    ],
+    [
+     "WEIGHT DOWN.",
+     0
+    ],
+    [
+     "EQUAL: IT FLOATS.",
+     1
+    ]
+   ]
+  ],
+  [
+   37.627,
+   "Foil this thin weighs almost nothing. With a coin, this would never work.",
+   [
+    [
+     "THIN FOIL WEIGHS",
+     0
+    ],
+    [
+     "ALMOST NOTHING.",
+     0
+    ],
+    [
+     "A COIN WON'T FLOAT.",
+     1
+    ]
+   ]
+  ],
+  [
+   42.22,
+   "Why does it stick to your face?",
+   [
+    [
+     "WHY DOES IT",
+     0
+    ],
+    [
+     "STICK TO YOUR FACE?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   2.467,
+   {}
+  ],
+  [
+   "pop",
+   5.4,
+   {
+    "f": 300,
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   5.7,
+   {}
+  ],
+  [
+   "pop",
+   6.133,
+   {
+    "f": 300,
+    "g": 0.35
+   }
+  ],
+  [
+   "whoosh",
+   6.167,
+   {
+    "d": 1.2,
+    "g": 0.25,
+    "f": 480
+   }
+  ],
+  [
+   "whoosh",
+   8.533,
+   {}
+  ],
+  [
+   "whoosh",
+   12.333,
+   {}
+  ],
+  [
+   "whoosh",
+   13.333,
+   {
+    "d": 2.0,
+    "g": 0.15,
+    "f": 420
+   }
+  ],
+  [
+   "whoosh",
+   14.567,
+   {}
+  ],
+  [
+   "whoosh",
+   19.034,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   22.726,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   27.763,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   32.735,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   37.477,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   41.867,
+   {}
+  ]
+ ]
+}

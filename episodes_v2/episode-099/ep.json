@@ -1,0 +1,431 @@
+{
+ "dur": 43.633,
+ "out": "MICRO_BUILD_EP099.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   72,
+   79,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   22,
+   83,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   36,
+   101,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   90,
+   97,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   185,
+   71,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   793
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   210,
+   85,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Why doesn't this spinning wheel fall down?",
+   [
+    [
+     "WHY DOESN'T",
+     0
+    ],
+    [
+     "THIS SPINNING WHEEL",
+     0
+    ],
+    [
+     "FALL DOWN?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.849,
+   "Two wheels. Take the props away!",
+   [
+    [
+     "TWO WHEELS.",
+     0
+    ],
+    [
+     "PROPS AWAY!",
+     1
+    ]
+   ]
+  ],
+  [
+   5.615,
+   "The still one flops. The spinning one stays up!",
+   [
+    [
+     "THE STILL ONE FLOPS.",
+     0
+    ],
+    [
+     "THE SPINNING ONE",
+     1
+    ],
+    [
+     "STAYS UP!",
+     0
+    ]
+   ]
+  ],
+  [
+   8.985,
+   "And it walks around in a circle. All by itself.",
+   [
+    [
+     "IT WALKS",
+     0
+    ],
+    [
+     "AROUND IN",
+     1
+    ],
+    [
+     "A CIRCLE.",
+     0
+    ]
+   ]
+  ],
+  [
+   12.213,
+   "Hanging from one single string.",
+   [
+    [
+     "FROM ONE",
+     1
+    ],
+    [
+     "SINGLE STRING.",
+     0
+    ]
+   ]
+  ],
+  [
+   14.517,
+   "Here's why. Gravity tries to tip the wheel over.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "GRAVITY TRIES",
+     0
+    ],
+    [
+     "TO TIP IT.",
+     1
+    ]
+   ]
+  ],
+  [
+   17.685,
+   "The still wheel just gives in. It starts to turn downward.",
+   [
+    [
+     "STILL WHEEL:",
+     0
+    ],
+    [
+     "IT GIVES IN.",
+     1
+    ]
+   ]
+  ],
+  [
+   21.598,
+   "But the spinning wheel already has a turn of its own. A big one.",
+   [
+    [
+     "SPINNING WHEEL:",
+     0
+    ],
+    [
+     "IT ALREADY TURNS.",
+     1
+    ]
+   ]
+  ],
+  [
+   25.276,
+   "Gravity can only add a tiny bit of turn, sideways to it. So the axle swings sideways, not down.",
+   [
+    [
+     "GRAVITY ADDS",
+     0
+    ],
+    [
+     "A LITTLE, SIDEWAYS.",
+     0
+    ],
+    [
+     "SO IT SWINGS",
+     1
+    ],
+    [
+     "SIDEWAYS.",
+     0
+    ]
+   ]
+  ],
+  [
+   32.635,
+   "The faster it spins, the less gravity can do.",
+   [
+    [
+     "FASTER SPIN?",
+     0
+    ],
+    [
+     "GRAVITY MATTERS",
+     1
+    ],
+    [
+     "LESS.",
+     0
+    ]
+   ]
+  ],
+  [
+   35.45,
+   "Spinning tops, footballs, satellites. They all keep their direction by spinning.",
+   [
+    [
+     "TOPS. FOOTBALLS.",
+     0
+    ],
+    [
+     "SATELLITES.",
+     0
+    ],
+    [
+     "SPIN KEEPS THEM",
+     1
+    ],
+    [
+     "STEADY.",
+     0
+    ]
+   ]
+  ],
+  [
+   41.148,
+   "What happens when it slows down?",
+   [
+    [
+     "WHAT HAPPENS WHEN",
+     0
+    ],
+    [
+     "IT SLOWS DOWN?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "hum",
+   0.2,
+   {
+    "f": 160,
+    "d": 3.4,
+    "g": 0.35
+   }
+  ],
+  [
+   "whoosh",
+   2.633,
+   {}
+  ],
+  [
+   "pop",
+   3.1,
+   {
+    "f": 280,
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   5.4,
+   {}
+  ],
+  [
+   "whoosh",
+   5.6,
+   {
+    "d": 1.0,
+    "g": 0.22,
+    "f": 400
+   }
+  ],
+  [
+   "whoosh",
+   8.767,
+   {}
+  ],
+  [
+   "hum",
+   8.867,
+   {
+    "f": 160,
+    "d": 4.0,
+    "g": 0.35
+   }
+  ],
+  [
+   "whoosh",
+   12.0,
+   {}
+  ],
+  [
+   "whoosh",
+   14.367,
+   {}
+  ],
+  [
+   "whoosh",
+   17.535,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   21.448,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   25.126,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   32.485,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   35.3,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   40.8,
+   {}
+  ]
+ ]
+}

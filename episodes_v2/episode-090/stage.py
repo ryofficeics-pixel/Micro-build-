@@ -1,6 +1,6 @@
 """Ep 90: two water cylinders joined by a hose, one three times as wide as the other. 100 g of brass on the narrow piston lifts 800 g of iron on the wide one. Units: 1 = 4 cm; z 0 = desk."""
 import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,watch,tight,clips
-BOOKS=[]; DESK_Z=0.; TOP=0.; N=300; R1,R2=.30,.90; X1,X2=-1.25,.80; F0=.34; H1,H2=2.10,.55; REL=44; M1,M2=100.,800.      # inner radii, places, floor of the water, water depths at the start; release; grams
+BOOKS=[]; DESK_Z=0.; TOP=0.; N=392; R1,R2=.30,.90; X1,X2=-1.25,.80; F0=.34; H1,H2=2.10,.55; REL=136; M1,M2=100.,800.      # inner radii, places, floor of the water, water depths at the start; release; grams
 T1,T2=.16,.20; L1,L2=2.02,.62; TOP1,TOP2=F0+H1+T1+.22,F0+H2+T2+.46      # piston thickness, rod length, top of each glass
 A1,A2=math.pi*(R1*4)**2,math.pi*(R2*4)**2; FR=.9; RES=.0165      # areas (cm2); seal friction (g/cm2); how much the hose slows the flow
 def solve():

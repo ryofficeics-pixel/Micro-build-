@@ -1,0 +1,420 @@
+{
+ "dur": 49.233,
+ "out": "MICRO_BUILD_EP082.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   56,
+   70,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   2,
+   108,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   66,
+   87,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   136,
+   120,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   238,
+   65,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   933
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   150,
+   94,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   43,
+   50,
+   55,
+   62
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Can a pencil line carry electricity?",
+   [
+    [
+     "CAN A PENCIL LINE",
+     0
+    ],
+    [
+     "CARRY ELECTRICITY?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.52,
+   "A lamp. A gap. So we draw a wire.",
+   [
+    [
+     "A LAMP. A GAP.",
+     0
+    ],
+    [
+     "WE DRAW A WIRE.",
+     1
+    ]
+   ]
+  ],
+  [
+   6.118,
+   "Almost there. Touch! It glows.",
+   [
+    [
+     "ALMOST THERE...",
+     0
+    ],
+    [
+     "IT GLOWS!",
+     1
+    ]
+   ]
+  ],
+  [
+   9.019,
+   "Now slide the contact. Shorter line, brighter lamp.",
+   [
+    [
+     "SLIDE THE CONTACT.",
+     0
+    ],
+    [
+     "SHORTER LINE,",
+     1
+    ],
+    [
+     "BRIGHTER LAMP.",
+     0
+    ]
+   ]
+  ],
+  [
+   13.017,
+   "Longer line. Dim again.",
+   [
+    [
+     "LONGER LINE.",
+     0
+    ],
+    [
+     "DIM AGAIN.",
+     1
+    ]
+   ]
+  ],
+  [
+   15.15,
+   "Here's why. Pencil lead isn't lead at all. It's graphite: carbon, in thin, flat sheets.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "PENCIL LEAD IS",
+     0
+    ],
+    [
+     "GRAPHITE.",
+     1
+    ]
+   ]
+  ],
+  [
+   22.636,
+   "Some electrons in those sheets are free to move. So electricity can flow, a bit like in metal.",
+   [
+    [
+     "SOME ELECTRONS",
+     0
+    ],
+    [
+     "ARE FREE.",
+     0
+    ],
+    [
+     "ELECTRICITY FLOWS.",
+     1
+    ]
+   ]
+  ],
+  [
+   28.52,
+   "But your line is a patchy layer of flakes. Electrons have to squeeze from flake to flake.",
+   [
+    [
+     "A LINE IS JUST FLAKES.",
+     0
+    ],
+    [
+     "A BUMPY PATH.",
+     1
+    ]
+   ]
+  ],
+  [
+   34.076,
+   "That holds them back. We call it resistance.",
+   [
+    [
+     "THAT HOLDS",
+     0
+    ],
+    [
+     "THEM BACK.",
+     0
+    ],
+    [
+     "RESISTANCE.",
+     1
+    ]
+   ]
+  ],
+  [
+   36.72,
+   "Twice the length, twice the resistance. So less electricity gets through.",
+   [
+    [
+     "TWICE THE LENGTH,",
+     0
+    ],
+    [
+     "TWICE THE",
+     1
+    ],
+    [
+     "RESISTANCE.",
+     0
+    ]
+   ]
+  ],
+  [
+   41.374,
+   "Old volume knobs work like this. A contact slides along a strip of carbon.",
+   [
+    [
+     "OLD VOLUME KNOBS",
+     0
+    ],
+    [
+     "SLIDE ALONG",
+     1
+    ],
+    [
+     "CARBON TOO.",
+     0
+    ]
+   ]
+  ],
+  [
+   46.413,
+   "What if you draw the line twice as wide?",
+   [
+    [
+     "WHAT IF THE LINE",
+     0
+    ],
+    [
+     "IS TWICE AS WIDE?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "rustle",
+   0.1,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   2.333,
+   {}
+  ],
+  [
+   "rustle",
+   2.833,
+   {
+    "g": 0.35
+   }
+  ],
+  [
+   "rustle",
+   3.733,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   5.933,
+   {}
+  ],
+  [
+   "rustle",
+   6.133,
+   {
+    "g": 0.35
+   }
+  ],
+  [
+   "pop",
+   7.733,
+   {
+    "f": 300,
+    "g": 0.35
+   }
+  ],
+  [
+   "whoosh",
+   8.833,
+   {}
+  ],
+  [
+   "whoosh",
+   12.833,
+   {}
+  ],
+  [
+   "whoosh",
+   15.0,
+   {}
+  ],
+  [
+   "whoosh",
+   22.486,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   28.37,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   33.926,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   36.57,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   41.224,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   46.1,
+   {}
+  ]
+ ]
+}

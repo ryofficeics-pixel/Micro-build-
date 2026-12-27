@@ -1,6 +1,6 @@
 """Ep 88: a big gear with 40 teeth turns a small one with 10. Teeth pass one for one, so the small one goes round four times for each turn of the big one. Involute teeth, so they roll on each other without gaps. Units: 1 = 4 cm; z 0 = desk."""
 import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,watch,tight
-BOOKS=[]; DESK_Z=0.; TOP=0.; N=300; M=.09; N1,N2=40,10; R1,R2=M*N1/2,M*N2/2; AL=math.radians(28); C1=(-.55,2.22); C2=(C1[0]+R1+R2,C1[1]); T0,PER=40,120      # tooth size (module), teeth, rolling radii, pressure angle, gear centers (x,z); start, frames per turn of the big gear
+BOOKS=[]; DESK_Z=0.; TOP=0.; N=401; M=.09; N1,N2=40,10; R1,R2=M*N1/2,M*N2/2; AL=math.radians(28); C1=(-.55,2.22); C2=(C1[0]+R1+R2,C1[1]); T0,PER=141,120      # tooth size (module), teeth, rolling radii, pressure angle, gear centers (x,z); start, frames per turn of the big gear
 big=lambda f: 2*math.pi/PER*(max(0,f-T0)-12*(1-math.exp(-max(0,f-T0)/12)))
 small=lambda f: -big(f)*N1/N2
 inv=lambda a: math.tan(a)-a
@@ -43,4 +43,4 @@ def set_(G):
             if hub: continue
             o.rotation_euler=(0,t+off,0); o.keyframe_insert('rotation_euler',frame=f)
 def faces(G,shot): watch(G,T0+4,True)
-if __name__=='__main__': print('points inside the other gear over one tooth:',[overlap(f) for f in range(0,200,7)],'turns',round(big(300)/6.283,2),round(small(300)/6.283,2))
+if __name__=='__main__': print('points inside the other gear over one tooth:',[overlap(f) for f in range(101,301,7)],'turns',round(big(401)/6.283,2),round(small(401)/6.283,2))

@@ -1,8 +1,8 @@
 """Ep 84: a tuft of thin foil is dropped onto a charged stick. It is pulled in, touches, takes on the same charge, puffs up and shoots away; then it floats over the stick, which is moved about to keep it up. Units: 1 = 4 cm; z 0 = desk."""
 import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,watch,clips
-BOOKS=[]; DESK_Z=0.; TOP=0.; N=300; SLOW=2.; REL=30; ZS=1.75; Z0=4.35; RS=.11; LQ=1.6; G=245.; VT=22.      # release frame; stick height, foil's start; stick radius, charged length; gravity; how fast the foil falls at most (units/s)
+BOOKS=[]; DESK_Z=0.; TOP=0.; N=353; SLOW=2.; REL=83; ZS=1.75; Z0=4.35; RS=.11; LQ=1.6; G=245.; VT=22.      # release frame; stick height, foil's start; stick radius, charged length; gravity; how fast the foil falls at most (units/s)
 HOV=1.55; LF=.5      # floating height over the stick when at rest
-want=lambda f: (-.75*sm(100,150,f)+1.55*sm(165,215,f)-.8*sm(232,280,f),0.,ZS+HOV+.35*sm(150,215,f)-.35*sm(230,275,f))
+want=lambda f: (-.75*sm(153,203,f)+1.55*sm(218,268,f)-.8*sm(285,333,f),0.,ZS+HOV+.35*sm(203,268,f)-.35*sm(283,328,f))
 seg=np.linspace(-LQ/2,LQ/2,15)
 def push(p,s):      # field direction and strength of the charged end, scaled so that it holds the foil at HOV
     d=p[None]-np.stack([s[0]+seg,0*seg+s[1],0*seg+s[2]],1); r=np.linalg.norm(d,axis=1)[:,None]; return (d/r**3).mean(0)
@@ -47,4 +47,4 @@ def set_(G_):
 def faces(G_,shot): watch(G_,HIT+6,True)
 if __name__=='__main__':
     print('touch',HIT)
-    for f in list(range(30,60,5))+list(range(60,300,15)): a=at(f); print(f,'foil %.2f %.2f'%(a[0],a[2]),'stick %.2f %.2f'%(a[3],a[5]),'gap %.2f'%math.hypot(a[0]-a[3],a[2]-a[5]),'charge %.2f puff %.2f'%(a[6],a[7]))
+    for f in list(range(83,113,5))+list(range(113,353,15)): a=at(f); print(f,'foil %.2f %.2f'%(a[0],a[2]),'stick %.2f %.2f'%(a[3],a[5]),'gap %.2f'%math.hypot(a[0]-a[3],a[2]-a[5]),'charge %.2f puff %.2f'%(a[6],a[7]))

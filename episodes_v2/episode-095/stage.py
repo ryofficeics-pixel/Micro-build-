@@ -1,6 +1,6 @@
 """Ep 95: two equal clear plastic jars roll down a ramp, one empty, one full of water. The full one wins: its water slides along without having to turn, while nearly all of the empty jar is rim that must be spun up. Units: 1 = 4 cm; z 0 = desk."""
 import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,watch,tight
-BOOKS=[]; DESK_Z=0.; TOP=0.; N=200; SLOW=5.5; G=245.; TH=math.radians(16.); R,LJ,W=.70,1.30,.025; REL=40; TRAVEL=4.8; YB,Z0B=-1.75,.30; XF,XE=-.82,.82      # ramp angle; jar radius, length, wall; release; way; foot of the ramp; lanes: full, empty
+BOOKS=[]; DESK_Z=0.; TOP=0.; N=278; SLOW=5.5; G=245.; TH=math.radians(16.); R,LJ,W=.70,1.30,.025; REL=118; TRAVEL=4.8; YB,Z0B=-1.75,.30; XF,XE=-.82,.82      # ramp angle; jar radius, length, wall; release; way; foot of the ramp; lanes: full, empty
 ms=2*math.pi*(R*4)*(LJ*4)*(W*4)*1.2; me=2*math.pi*(R*4)**2*(W*4)*1.2; mw=math.pi*((R-W)*4)**2*((LJ-2*W)*4); film=2*math.pi*(R*4)*(LJ*4)*.055*1.      # grams: wall, both ends, water; water that the wall drags along (a skin of half a millimeter)
 IJ=ms+me/2; AF=(ms+me+mw)/(ms+me+mw+IJ+film); AE=(ms+me)/(ms+me+IJ)      # share of g sin(angle) that each jar gets
 def solve(k):
