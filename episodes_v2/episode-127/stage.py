@@ -8,7 +8,7 @@ def length(n):
     return L
 LN=[length(N0+i) for i in range(M_)]; XS=np.linspace(-XW,XW,M_); END=REL+TC*30*SLOW
 def ang(i,f): t=max(0.,(f-REL)/30/SLOW); return -math.asin(A/LN[i])*math.exp(-t/90)*math.cos(2*math.pi*(N0+i)*t/TC)
-who=dict(Bob=('ep005:K',(-2.55,-1.95,0,-50),0),Luna=('ep009:U',(2.60,-1.95,0,-145),0)); bn=((-1.2,-6.4,4.2),(0,-.2,2.),300)
+who=dict(Bob=('ep005:K',(-2.80,-.95,0,-50),0),Luna=('ep009:U',(2.80,-.95,0,-145),0)); bn=((-1.2,-6.4,4.2),(0,-.2,2.),300)
 SHOTS=dict(T=dict(N=N,who=['Bob','Luna'],cast=who,bounce=bn))
 def set_(G):
     import colorsys

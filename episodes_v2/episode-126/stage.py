@@ -18,7 +18,7 @@ def ball(k,f):
     t=max(0,(f-REL)/30/SLOW); P,s=TR[k]
     if t<TE[k]: return float(np.interp(t,TI[k],s))
     v=math.sqrt(2*G_*H); return float(s[-1]+min(EX,(t-TE[k])*v))
-who=dict(Bob=('ep005:K',(-2.65,-2.45,0,-50),0),Luna=('ep009:U',(2.75,-2.35,0,-145),0)); bn=((-1.2,-6.4,4.2),(0,-.2,2.),300)
+who=dict(Bob=('ep005:K',(-2.80,-1.70,0,-50),0),Luna=('ep009:U',(3.22,-.95,0,-145),0)); bn=((-1.2,-6.4,4.2),(0,-.2,2.),300)
 SHOTS=dict(T=dict(N=N,who=['Bob','Luna'],cast=who,bounce=bn))
 def set_(G):
     K=Kit(G); K.park(); TT=range(K.F0,K.F0+K.T); wd=K.wood('stand',(.40,.22,.10),(.62,.40,.21),axis=0,rough=.5); wz=K.wood('postw',(.40,.22,.10),(.62,.40,.21),axis=2,rough=.5); wh=K.mat('white',(.86,.86,.83),rough=.35,coat=.3); br=K.mat('brass',(.80,.56,.20),rough=.2,metal=1)
@@ -30,8 +30,9 @@ def set_(G):
         K.mesh('slide'+k,V,[(n*i+j,n*i+(j+1)%n,n*(i+1)+(j+1)%n,n*(i+1)+j) for i in range(c-1) for j in range(n)]+[tuple(range(n))[::-1],tuple((c-1)*n+j for j in range(n))],m,False)
         for i,u in enumerate((.02,.33,.66,.985)):
             x=u*W; z=ZE+H+float(np.interp(x,P[:,0],P[:,1])) if k!='steep' or i else ZE+H-.12; K.box(f'leg{k}{i}',(.10,.12,z-.10),(XL+x,y,.10+(z-.10)/2),wz,.015)
-        K.box('end'+k,(.08,.46,.34),(XL+W+EX+RM+.05,y,ZE+.12),wz,.015); B=[K.lathe('ball'+k,sp(RM),m,(0,0,0),56),K.lathe('ring'+k,[(RM*math.cos(q)+.0015,RM*math.sin(q)) for q in np.linspace(-.24,.24,9)],wh,(0,0,0),56)]
+        K.box('end'+k,(.08,.46,.34),(XL+W+EX+RM+.05,y,ZE+.12),wz,.015); B=[K.lathe('ball'+k,sp(RM),wh,(0,0,0),56),K.lathe('ring'+k,[(RM*math.cos(q)+.0015,RM*math.sin(q)) for q in np.linspace(-.34,.34,9)],m,(0,0,0),56)]
         gate=K.box('gate'+k,(.035,.30,.30),(0,0,0),br,.008); d0=P[8]-P[0]; d0/=np.linalg.norm(d0); n0=np.array([-d0[1],d0[0]]); gp=d0*(RM+.03)
+        g0,g1=gp+n0*.0,gp+n0*.80; K.tube('gr'+k,[(XL+q[0],y+.19,ZE+H+q[1]) for q in(g0,(g0+g1)/2,g1)],.018,br,10)
         L=np.r_[P,np.c_[W+np.linspace(.01,EX+.02,20),np.full(20,-H)]]; sl=np.r_[0,np.cumsum(np.linalg.norm(np.diff(L,axis=0),axis=1))]
         for f in TT:
             e=ball(k,f); a=lambda q:np.array([np.interp(q,sl,L[:,0]),np.interp(q,sl,L[:,1])]); p=a(e); t=a(min(e+.02,sl[-1]))-a(max(0,e-.02)); t/=np.linalg.norm(t); c_=p+np.array([-t[1],t[0]])*(RM+.008)
