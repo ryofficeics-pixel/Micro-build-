@@ -80,8 +80,16 @@ def set_(G_):
     for f in TT: i=min(f+39,len(P)-1); egg.location=c[i]+[XC,0,0]; egg.rotation_quaternion=q[i]; egg.keyframe_insert('location',frame=f); egg.keyframe_insert('rotation_quaternion',frame=f)
     F,place=shards(0.); fr=[]
     for f in TT:
-        dz=zs-EA-(.5*G*((max(0,min(f,HIT)-REL))/30/SLOW)**2); V=place(f-HIT); V[:,2]+=dz if f<HIT else zc; fr.append(V+[XE,0,0])
+        V=place(f-HIT); V[:,2]+=zc; fr.append(V+[XE,0,0])
     o=K.mesh('egga',fr[0],F,sh,True); K.anim(o,fr); md=o.modifiers.new('t','SOLIDIFY'); md.thickness=.018
+    # until the hit a whole, smooth egg stands in for the bits (their joints would show as cracks); the one not in use waits inside the stone
+    wh=K.lathe('eggw',list(zip(r,z)),sh,(0,0,0),96)
+    for f in TT: wh.location=(XE,0,zs-(.5*G*((max(0,min(f,HIT)-REL))/30/SLOW)**2)); wh.keyframe_insert('location',frame=f)
+    for ob,early in((wh,0.),(o,-2*EA-.1)):
+        for f,v in((K.F0-50,early),(math.floor(HIT)+.5,-2*EA-.1-early)): ob.delta_location=(0,0,v); ob.keyframe_insert('delta_location',frame=f)
+        for fc in ob.animation_data.action.layers[0].strips[0].channelbags[0].fcurves:
+            if fc.data_path=='delta_location':
+                for q_ in fc.keyframe_points: q_.interpolation='CONSTANT'
     # white and yolk
     ww=K.mat('eggwhite',(.96,.93,.78),rough=.04,trans=.88,ior=1.36); yo=K.mat('yolk',(.93,.36,.012),rough=.12,sss=.35,sssr=(.4,.2,.03),coat=.6); na,nr=96,16; an=np.linspace(0,2*np.pi,na,endpoint=False); R0=1.06*(1+.09*np.sin(2*an+.6)+.06*np.sin(3*an+2)+.035*np.sin(7*an)); rr=np.linspace(0,1,nr)[1:]; fr=[]; yk=[]
     dome=[(0.,-.02)]+[(.36*math.cos(a)**.8,.27*math.sin(a)) for a in np.linspace(0,math.pi/2-.05,18)]+[(0,.27)]; y_=K.lathe('yolk',dome,yo,(0,0,0),64)
