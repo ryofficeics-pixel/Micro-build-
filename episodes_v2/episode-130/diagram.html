@@ -1,0 +1,15 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const A0=.62,L0=600,PX_=440,PY=430;
+const pend=(a,o={})=>{let x=PX_+L0*Math.sin(a),y=PY+L0*Math.cos(a);line([[PX_,PY],[x,y]],'#a98a5a',9);disc(PX_,PY,16,'#d9a441',INK,7);disc(x,y,62,'#9aa5ad',INK,10);disc(x-20,y-22,13,'#fff');return[x,y]};
+const arc=(a,b,col,w=6)=>{let P=[];for(let i=0;i<=40;i++){let q=a+(b-a)*i/40;P.push([PX_+L0*Math.sin(q),PY+L0*Math.cos(q)])}dash(P,col,w)};
+const bar=(x,v,col,s)=>{rect(x-50,1340-190,100,190,'#fff8ea',10,INK,7);if(v>.02)rect(x-46,1340-186*v,92,186*v-4,col,6);txt(s,x,1385,46,INK)};
+const face=(x,y,s=1)=>at(x,y,()=>{disc(0,0,72,'#f0c39c',INK,9);X.beginPath();X.arc(0,-14,80,Math.PI,0);X.fillStyle='#fff';X.fill();X.lineWidth=9;X.strokeStyle=INK;X.stroke();line([[-98,-14],[88,-14]],INK,12);disc(-28,14,9,INK);line([[-70,20],[-88,32],[-68,38]],INK,8);line([[-44,50],[-18,54]],INK,7)},s);
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('HEIGHT IS ENERGY',S(0,.3,R));let u=k(.2,.7),a=A0*u;arc(-A0,A0,'#b9ad95');let p=pend(a);line([[150,PY+L0],[930,PY+L0]],INK,6);let h=L0*(1-Math.cos(a));if(h>20)arrow(p[0]+110,PY+L0,p[0]+110,p[1],RED,18);bar(250,u*u,RED,'height')},
+ (r,d,k)=>{head('HEIGHT, SPEED, HEIGHT',S(0,.4,r));let a=A0*Math.cos(r*2.4);arc(-A0,A0,'#b9ad95');pend(a);let e=(1-Math.cos(a))/(1-Math.cos(A0));bar(400,e,RED,'height');bar(680,1-e,BLUE,'speed')},
+ (r,d,k)=>{head('NEVER HIGHER',S(0,.4,r));let a=A0*Math.cos(r*2.4),y=PY+L0*Math.cos(A0);dash([[60,y],[1020,y]],RED,9);txt('start height',860,y-50,50,RED);arc(-A0,A0,'#b9ad95');pend(a)},
+ (r,d,k)=>{head('A LITTLE LESS EACH TIME',S(0,.4,r));for(let i=0;i<5;i++)al(k(.08+i*.13,.16+i*.13),()=>{let h=430*Math.pow(.86,i),x=200+i*170;rect(x-52,1090-h,104,h,i?'#e58a78':RED,8,INK,8);txt(i?String(i):'start',x,1140,46,INK)});dash([[120,660],[980,660]],INK,6);txt('swing',540,1210,50,INK)},
+ (r,d,k)=>{head('NO PUSH!',S(0,.4,r));let t=Math.max(0,r-d*.28),on=t>0,a=on?A0*Math.cos(2.4*t)*(1+.32*Math.min(1,t/2.4)):A0,y=PY+L0*Math.cos(A0);dash([[60,y],[1020,y]],'#b9ad95',7);let p=pend(a);al(1-k(.34,.42),()=>arrow(p[0]+250,p[1]-70,p[0]+90,p[1]-15,RED,28));face(PX_+L0*Math.sin(A0)+150,y,.9);if(a>A0*1.1)pop('ouch!',780,480,84,RED,1)},
+ (r,d,k)=>{head('TRY IT WITH A SOCK',S(0,.4,r));let a=.62*Math.cos(r*2.4)*Math.exp(-r*.04),x=PX_+L0*Math.sin(a),y=PY+L0*Math.cos(a);line([[200,PY-20],[680,PY-20]],'#8a5a36',26);line([[PX_,PY],[x,y-40]],'#a98a5a',9);at(x,y,()=>{disc(0,0,66,'#e9e2d2',INK,10);line([[-52,-26],[0,-46],[52,-26]],RED,14);line([[-62,6],[0,-12],[62,6]],BLUE,14);line([[-20,34],[8,20],[26,36]],INK,7)},1,-a);face(PX_+L0*Math.sin(.62)+155,PY+L0*Math.cos(.62),1)}
+])}
+</script>

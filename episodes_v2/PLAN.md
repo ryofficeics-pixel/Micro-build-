@@ -135,10 +135,10 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 127 | Pendulum wave | How do twelve balls turn into a snake? | Each length keeps its own time | scripted |
 | 128 | Foucault pendulum | Can a swing prove that the Earth turns? | The swing keeps its direction | scripted |
 | 129 | Double pendulum | Why can't anyone predict this swing? | Chaos: tiny differences grow | scripted |
-| 130 | Heavy ball and nose | Would you dare to stand here? | A free swing never comes back higher | planned |
-| 131 | Chain fountain | Why does this chain leap out of the glass? | The links kick off the pile | planned |
+| 130 | Heavy ball and nose | Would you dare to stand here? | A free swing never comes back higher | scripted |
+| 131 | Chain fountain | Why does this chain leap out of the glass? | The links kick off the pile | scripted |
 | 132 | Rope round a post | Can a tiny bead hold up a giant weight? | Rope friction multiplies with every turn | scripted |
-| 133 | Arch bridge | Can a bridge stand with no glue? | Weight squeezes the stones together | planned |
+| 133 | Arch bridge | Can a bridge stand with no glue? | Weight squeezes the stones together | scripted |
 | 134 | Leonardo bridge | Can sticks hold you with no nails? | Woven beams lock under load | planned |
 | 135 | Suspension bridge | How can string hold up a road? | Cables carry pull to the towers | planned |
 | 136 | Tensegrity table | What is holding this table up? | Strings in tension | planned |
