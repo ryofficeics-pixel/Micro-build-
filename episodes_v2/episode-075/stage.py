@@ -1,6 +1,6 @@
 """Ep 75: two sewing needles, each on a slice of cork in a dish of water. One was stroked with a magnet. Let go, it swings round and points north, like the compass between them; the other stays where it is. Units: 1 = 4 cm; z 0 = desk."""
 import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,watch,clips,tight
-BOOKS=[]; DESK_Z=0.; TOP=0.; N=290; REL=40; NORTH=math.radians(62); DX=1.62; RD,HD=1.22,.50; LV=.33; RC,TC=.40,.10; LN=1.20      # dish, water height, cork, needle length
+BOOKS=[]; DESK_Z=0.; TOP=0.; N=394; REL=144; NORTH=math.radians(62); DX=1.62; RD,HD=1.22,.50; LV=.33; RC,TC=.40,.10; LN=1.20      # dish, water height, cork, needle length
 M_=.018; BH=25e-6; MN=.5e-3; MC=math.pi*(RC*.04)**2*TC*.04*200; I_=MN*(LN*.04)**2/12+MC*(RC*.04)**2/2+.45*MC*5*(RC*.04)**2*.2; W2=M_*BH/I_; CD=.30*2*math.sqrt(W2)
 def solve(a0,m,sub=40):
     a,w=a0,0.; O=[]

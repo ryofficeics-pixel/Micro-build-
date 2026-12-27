@@ -1,6 +1,6 @@
 """Ep 70: a black and a white metal plate at the same distance from one hot lamp. A coin is stuck to each with wax. The black plate gets hot first and drops its coin. Units: 1 = 4 cm; z 0 = desk."""
 import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,watch,coin,tight
-BOOKS=[]; DESK_Z=0.; TOP=0.; N=290; ON=40; LAPSE=4.; PX,LY,LZ=1.0,1.55,2.45; HW=.72; RC,HC=.30,.045; G_=245/900; D=math.hypot(PX,LY)
+BOOKS=[]; DESK_Z=0.; TOP=0.; N=310; ON=60; LAPSE=4.; PX,LY,LZ=1.0,1.55,2.45; HW=.72; RC,HC=.30,.045; G_=245/900; D=math.hypot(PX,LY)
 FLUX=250*.9/(4*math.pi*(D*.04)**2); CAP=2700*.0005*900; HL=22.; TA,TM=22.,55.; AB=dict(black=.95,white=.35)      # W/m2; J/m2K of 0.5 mm aluminium; loss both sides; room, wax melts; share absorbed (white paint, lamp light with much infrared)
 temp=lambda c,f:TA+FLUX*AB[c]/HL*(1-math.exp(-max(0,f-ON)/30*LAPSE*HL/CAP))
 def lets_go(c): return next((f for f in range(ON,2000) if temp(c,f)>=TM),9999)

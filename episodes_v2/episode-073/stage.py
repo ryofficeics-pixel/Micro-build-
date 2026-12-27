@@ -1,6 +1,6 @@
 """Ep 73: a strip of two metals, brass below, invar on top, over a small flame. Brass grows more, so the strip curls up, touches a contact, and a lamp lights. Flame out: it cools, straightens, and the lamp goes off. Units: 1 = 4 cm; z 0 = desk."""
 import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,watch,tight
-BOOKS=[]; DESK_Z=0.; TOP=0.; N=300; X0,LS,ZS=-1.95,2.9,2.30; TK=.0006; HC=1.15; XF=-.75; FL=.62; GAP=.44; LAPSE=6.; LIT,OUTF=30,172      # clamp, free length, height of the strip; thickness in m; candle; gap to the contact; flame burns between these frames
+BOOKS=[]; DESK_Z=0.; TOP=0.; N=326; X0,LS,ZS=-1.95,2.9,2.30; TK=.0006; HC=1.15; XF=-.75; FL=.62; GAP=.44; LAPSE=6.; LIT,OUTF=56,198      # clamp, free length, height of the strip; thickness in m; candle; gap to the contact; flame burns between these frames
 DA=(19.-1.5)*1e-6; RCP=.5*(8500*380+8100*515); KM=.5*(115+11); HL=34.; Q=62e3; TA=22.; M=59
 def solve():
     dx=LS*.04/(M-1); x=np.linspace(0,LS*.04,M); T=np.full(M,TA); O=[]; sub=300; dt=LAPSE/30/sub; q=Q*np.exp(-((x-(XF-X0)*.04)/.0075)**2)

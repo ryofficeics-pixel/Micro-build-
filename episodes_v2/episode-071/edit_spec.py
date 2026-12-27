@@ -1,8 +1,8 @@
 STORY=[('A',30,120,[("Why won't this ice melt?",["WHY WON'T","*THIS ICE MELT?"])],None),
- ('W',4,120,[("Same ice in both. A plain glass, and a flask.",["SAME ICE.","A PLAIN GLASS,","*AND A FLASK."])],None),
+ ('W',4,124,[("Same ice in both. A plain glass, and a flask.",["SAME ICE.","A PLAIN GLASS,","*AND A FLASK."])],None),
  ('X',90,140,[("Watch the clock. In the plain glass, it shrinks.",["PLAIN GLASS:","*IT SHRINKS."])],None),
  ('C',150,130,[("In the flask? It hardly changed.",["IN THE FLASK?","*HARDLY CHANGED."])],None),
- ('A',180,110,[("After an hour and a half. One puddle, one ice cube.",["1 AND A HALF HOURS:","ONE PUDDLE,","*ONE ICE CUBE."])],None)]
+ ('A',146,143,[("After an hour and a half. One puddle, one ice cube.",["1 AND A HALF HOURS:","ONE PUDDLE,","*ONE ICE CUBE."])],None)]
 EXPL=[("Here's why. Heat travels in three ways.",["HERE'S WHY.","HEAT TRAVELS","*IN 3 WAYS."]),
  ("One. It gets passed along, from neighbor to neighbor.",["1. PASSED ALONG,","*NEIGHBOR TO","NEIGHBOR."]),
  ("Two. Moving air carries it.",["*2. MOVING AIR","CARRIES IT."]),

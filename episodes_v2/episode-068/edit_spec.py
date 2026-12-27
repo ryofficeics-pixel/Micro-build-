@@ -1,6 +1,6 @@
 STORY=[('A',30,120,[("Which glass mixes itself?",["WHICH GLASS","*MIXES ITSELF?"])],None),
- ('W',20,130,[("Blue mat, cold water. Red mat, hot. Same three drops of ink.",["BLUE MAT: COLD.","RED MAT: HOT.","*SAME INK."])],None),
- ('C',60,130,[("In the cold, the ink just sinks. And sits there.",["COLD:","THE INK SINKS.","*AND SITS THERE."])],None),
+ ('W',20,168,[("Blue mat, cold water. Red mat, hot. Same three drops of ink.",["BLUE MAT: COLD.","RED MAT: HOT.","*SAME INK."])],None),
+ ('C',60,133,[("In the cold, the ink just sinks. And sits there.",["COLD:","THE INK SINKS.","*AND SITS THERE."])],None),
  ('X',90,140,[("In the hot, nobody stirs. But look at it go.",["HOT:","NOBODY STIRS.","*LOOK AT IT GO."])],None),
  ('A',180,100,[("Hot wins. No spoon.",["HOT WINS.","*NO SPOON."])],None)]
 EXPL=[("Here's why. Water looks still. But its molecules never stop moving.",["HERE'S WHY.","WATER LOOKS STILL.","*ITS MOLECULES","NEVER STOP."]),

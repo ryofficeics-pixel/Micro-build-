@@ -1,8 +1,8 @@
 """Ep 72: two balloons come down onto candle flames. The one full of air pops at once; the one with water in it does not. Units: 1 = 4 cm; z 0 = desk."""
 import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,watch,gantry
-BOOKS=[]; DESK_Z=0.; TOP=0.; N=270; GX=1.18; HC=1.05; RB=.84; Z1,Z0=2.75,1.50; FL=.62; TIP=HC+.045+FL; G_=245/900      # candle height, balloon size, height of its lowest point: start, end; flame length
-bot=lambda f:Z1+(Z0-Z1)*sm(24,82,f)
-TOUCH=next(f for f in range(24,N) if bot(f)<TIP)
+BOOKS=[]; DESK_Z=0.; TOP=0.; N=286; GX=1.18; HC=1.05; RB=.84; Z1,Z0=2.75,1.50; FL=.62; TIP=HC+.045+FL; G_=245/900      # candle height, balloon size, height of its lowest point: start, end; flame length
+bot=lambda f:Z1+(Z0-Z1)*sm(40,98,f)
+TOUCH=next(f for f in range(40,N) if bot(f)<TIP)
 # heat: flame gives ~50 kW/m2; rubber stretched to 0.04 mm
 Q=50e3; TH=.04e-3; TR=.15; CAP=920*TH*1900; HW=800.
 def heat():

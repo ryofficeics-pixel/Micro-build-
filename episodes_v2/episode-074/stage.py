@@ -1,6 +1,6 @@
 """Ep 74: a jar lid is stuck. A string round it, over a wheel to a weight, pulls all the time and cannot turn it. Warm air heats the lid; steel grows more than glass, the grip fades, the lid turns. Units: 1 = 4 cm; z 0 = desk."""
 import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,watch,dryer,tight
-BOOKS=[]; DESK_Z=0.; TOP=0.; N=290; ON=50; LAPSE=4.; RJ,HJ=1.0,2.55; RL=.86; ZL=2.36; HL=.36; RW=.32; PX=2.25; ZT=ZL+HL*.45; WM=.40; RM=.30; HM=.62
+BOOKS=[]; DESK_Z=0.; TOP=0.; N=370; ON=130; LAPSE=4.; RJ,HJ=1.0,2.55; RL=.86; ZL=2.36; HL=.36; RW=.32; PX=2.25; ZT=ZL+HL*.45; WM=.40; RM=.30; HM=.62
 AS,AG=12e-6,9e-6; TAIR,HA=88.,85.; CAP=.22e-3*7850*490+650; TA=22.      # steel, glass; blower air, its heat transfer; lid + rubber ring J/m2K
 GRIP0=52e-6; TORQUE=WM*9.81*RL*.04; DROP=1.42      # how much too tight the lid is (diameter, m); weight's pull; how far the weight can go
 def solve():

@@ -1,6 +1,6 @@
 """Ep 77: iron filings on a white card. A bar magnet rises beneath it; each filing becomes a small magnet, turns along the field, and links to its neighbours. Light taps let them hop. Nobody draws the lines. Units: 1 = 4 cm; z 0 = desk."""
 import sys,math,os,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,watch
-BOOKS=[]; DESK_Z=0.; TOP=0.; N=260; HL=1.85; ZP=1.42; NG=5200; ML,MW,MH=1.70,.46,.30; UP=30,76; TAPS=list(range(82,224,14)); LF=.062      # half side, card height, filings; magnet; lift; taps; filing length
+BOOKS=[]; DESK_Z=0.; TOP=0.; N=310; HL=1.85; ZP=1.42; NG=5200; ML,MW,MH=1.70,.46,.30; UP=80,126; TAPS=list(range(132,274,14)); LF=.062      # half side, card height, filings; magnet; lift; taps; filing length
 depth=lambda f:.075+MH/2+.80*(1-sm(*UP,f))      # magnet middle below the card's top
 Q=[(sx*ML/2,sy*MW*.38,sz*MH*.3,sx/9.) for sx in(-1,1) for sy in(-1,0,1) for sz in(-1,0,1)]
 def field(X,d):
@@ -44,7 +44,7 @@ def set_(G):
             for a,b in sg: V.append(p+d*(e*L/2)[:,None]+(s*a+t*b)*w*(1.0 if e<0 else .75))
         fr.append((np.stack(V,1)+[0,0,ZP]).reshape(-1,3))
     F=[(2,1,0),(3,4,5),(0,1,4,3),(1,2,5,4),(2,0,3,5)]; o=K.mesh('filings',fr[0],[tuple(v+6*j for v in q) for j in range(NG) for q in F],fe,False); K.anim(o,fr)
-def faces(G,shot): watch(G,80,True)
+def faces(G,shot): watch(G,130,True)
 if __name__=='__main__':
     from PIL import Image,ImageDraw; P,D,L=solve(); W=Image.new('RGB',(2400,600))
     for j,f in enumerate((1,78,130,255)):

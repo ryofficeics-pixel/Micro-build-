@@ -1,0 +1,415 @@
+{
+ "dur": 49.2,
+ "out": "MICRO_BUILD_EP075.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   154,
+   68,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   139,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   140,
+   78,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   164,
+   90,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   294,
+   73,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   956
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   254,
+   72,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   43,
+   50,
+   55,
+   62
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Can a sewing needle find north?",
+   [
+    [
+     "CAN A SEWING NEEDLE",
+     0
+    ],
+    [
+     "FIND NORTH?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.45,
+   "Two needles, floating on cork. The right one was stroked with a magnet.",
+   [
+    [
+     "TWO NEEDLES",
+     0
+    ],
+    [
+     "ON CORK.",
+     0
+    ],
+    [
+     "THE RIGHT ONE MET",
+     1
+    ],
+    [
+     "A MAGNET.",
+     0
+    ]
+   ]
+  ],
+  [
+   7.088,
+   "Let go. The plain one just floats.",
+   [
+    [
+     "LET GO.",
+     0
+    ],
+    [
+     "THE PLAIN ONE",
+     1
+    ],
+    [
+     "JUST FLOATS.",
+     0
+    ]
+   ]
+  ],
+  [
+   9.68,
+   "But this one turns. All by itself.",
+   [
+    [
+     "THIS ONE TURNS.",
+     0
+    ],
+    [
+     "ALL BY ITSELF.",
+     1
+    ]
+   ]
+  ],
+  [
+   12.688,
+   "Same way as the compass. North.",
+   [
+    [
+     "SAME AS",
+     0
+    ],
+    [
+     "THE COMPASS.",
+     0
+    ],
+    [
+     "NORTH.",
+     1
+    ]
+   ]
+  ],
+  [
+   15.083,
+   "Here's why. Steel is full of tiny magnets. Normally they point every which way.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "STEEL IS FULL OF",
+     0
+    ],
+    [
+     "TINY MAGNETS.",
+     1
+    ]
+   ]
+  ],
+  [
+   20.781,
+   "Stroke it with a magnet, always the same way, and they line up.",
+   [
+    [
+     "STROKE IT",
+     0
+    ],
+    [
+     "THE SAME WAY.",
+     0
+    ],
+    [
+     "THEY LINE UP.",
+     1
+    ]
+   ]
+  ],
+  [
+   23.974,
+   "Now the whole needle is one magnet, with a north end and a south end.",
+   [
+    [
+     "NOW THE NEEDLE",
+     0
+    ],
+    [
+     "IS ONE MAGNET.",
+     1
+    ]
+   ]
+  ],
+  [
+   28.573,
+   "And the Earth is a magnet too. A huge one. It tugs on both ends, until the needle lines up.",
+   [
+    [
+     "THE EARTH IS",
+     0
+    ],
+    [
+     "A MAGNET TOO.",
+     0
+    ],
+    [
+     "IT TUGS THE NEEDLE",
+     1
+    ],
+    [
+     "INTO LINE.",
+     0
+    ]
+   ]
+  ],
+  [
+   35.313,
+   "The tug is tiny. That's why it has to float. On a table, friction would win.",
+   [
+    [
+     "THE TUG IS TINY.",
+     0
+    ],
+    [
+     "FLOATING MEANS",
+     1
+    ],
+    [
+     "ALMOST NO FRICTION.",
+     0
+    ]
+   ]
+  ],
+  [
+   40.407,
+   "Try it with a grown-up. Stroke a needle fifty times, same way. Lay it on a floating leaf.",
+   [
+    [
+     "TRY IT.",
+     1
+    ],
+    [
+     "STROKE 50 TIMES,",
+     0
+    ],
+    [
+     "SAME WAY.",
+     0
+    ],
+    [
+     "FLOAT IT",
+     1
+    ],
+    [
+     "ON A LEAF.",
+     0
+    ]
+   ]
+  ],
+  [
+   47.112,
+   "What happens at the North Pole?",
+   [
+    [
+     "WHAT HAPPENS AT",
+     0
+    ],
+    [
+     "THE NORTH POLE?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   2.267,
+   {}
+  ],
+  [
+   "whoosh",
+   6.9,
+   {}
+  ],
+  [
+   "splash",
+   7.033,
+   {
+    "g": 0.25
+   }
+  ],
+  [
+   "whoosh",
+   9.5,
+   {}
+  ],
+  [
+   "whoosh",
+   12.5,
+   {}
+  ],
+  [
+   "whoosh",
+   14.933,
+   {}
+  ],
+  [
+   "whoosh",
+   20.631,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   23.824,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   28.423,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   35.163,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   40.257,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   46.8,
+   {}
+  ]
+ ]
+}

@@ -1,0 +1,428 @@
+{
+ "dur": 46.033,
+ "out": "MICRO_BUILD_EP070.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   40,
+   102,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   4,
+   152,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   70,
+   76,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   144,
+   70,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   190,
+   55,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   865
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   200,
+   61,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Which coin drops first? Black, or white?",
+   [
+    [
+     "WHICH COIN",
+     0
+    ],
+    [
+     "DROPS FIRST?",
+     0
+    ],
+    [
+     "BLACK OR WHITE?",
+     1
+    ]
+   ]
+  ],
+  [
+   3.592,
+   "Same plates. Same lamp in the middle. The coins are stuck on with wax.",
+   [
+    [
+     "SAME PLATES,",
+     0
+    ],
+    [
+     "SAME LAMP.",
+     0
+    ],
+    [
+     "COINS STUCK",
+     1
+    ],
+    [
+     "WITH WAX.",
+     0
+    ]
+   ]
+  ],
+  [
+   8.66,
+   "Same light on both. Wait for it.",
+   [
+    [
+     "SAME LIGHT.",
+     0
+    ],
+    [
+     "WAIT FOR IT.",
+     1
+    ]
+   ]
+  ],
+  [
+   11.191,
+   "Black! And the wax is running.",
+   [
+    [
+     "BLACK!",
+     1
+    ],
+    [
+     "THE WAX RUNS.",
+     0
+    ]
+   ]
+  ],
+  [
+   13.526,
+   "White is still holding on.",
+   [
+    [
+     "WHITE IS STILL",
+     1
+    ],
+    [
+     "HOLDING ON.",
+     0
+    ]
+   ]
+  ],
+  [
+   15.317,
+   "Here's why. Light carries energy.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "LIGHT CARRIES",
+     1
+    ],
+    [
+     "ENERGY.",
+     0
+    ]
+   ]
+  ],
+  [
+   18.436,
+   "White paint bounces most of it away. That's why it looks white.",
+   [
+    [
+     "WHITE BOUNCES",
+     0
+    ],
+    [
+     "MOST OF IT AWAY.",
+     0
+    ],
+    [
+     "SO IT LOOKS WHITE.",
+     1
+    ]
+   ]
+  ],
+  [
+   22.592,
+   "Black keeps almost all of it. Nothing comes back to your eye. That's why it looks black.",
+   [
+    [
+     "BLACK KEEPS",
+     0
+    ],
+    [
+     "ALMOST ALL OF IT.",
+     0
+    ],
+    [
+     "SO IT LOOKS BLACK.",
+     1
+    ]
+   ]
+  ],
+  [
+   27.7,
+   "And the light it keeps turns into heat. So the black plate gets hot fast.",
+   [
+    [
+     "THE LIGHT IT KEEPS",
+     0
+    ],
+    [
+     "TURNS INTO HEAT.",
+     0
+    ],
+    [
+     "BLACK GETS",
+     1
+    ],
+    [
+     "HOT FAST.",
+     0
+    ]
+   ]
+  ],
+  [
+   32.119,
+   "Wax melts at about fifty five degrees. Black got there in fifteen seconds. White was still at thirty five.",
+   [
+    [
+     "WAX MELTS AT 55°C.",
+     0
+    ],
+    [
+     "BLACK: 15 SECONDS.",
+     0
+    ],
+    [
+     "WHITE: STILL 35°C.",
+     1
+    ]
+   ]
+  ],
+  [
+   39.122,
+   "Try it. Put a black and a white sheet of paper in the sun. Then touch them both.",
+   [
+    [
+     "TRY IT.",
+     1
+    ],
+    [
+     "BLACK PAPER,",
+     0
+    ],
+    [
+     "WHITE PAPER, SUN.",
+     0
+    ],
+    [
+     "THEN TOUCH.",
+     1
+    ]
+   ]
+  ],
+  [
+   44.378,
+   "What about a mirror?",
+   [
+    [
+     "WHAT ABOUT",
+     0
+    ],
+    [
+     "A MIRROR?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   3.4,
+   {}
+  ],
+  [
+   "hum",
+   4.6,
+   {
+    "f": 100,
+    "g": 0.05,
+    "d": 2.5
+   }
+  ],
+  [
+   "whoosh",
+   8.467,
+   {}
+  ],
+  [
+   "whoosh",
+   11.0,
+   {}
+  ],
+  [
+   "pop",
+   12.0,
+   {
+    "f": 520,
+    "g": 0.45
+   }
+  ],
+  [
+   "thud",
+   12.2,
+   {
+    "g": 0.35
+   }
+  ],
+  [
+   "whoosh",
+   13.333,
+   {}
+  ],
+  [
+   "whoosh",
+   15.167,
+   {}
+  ],
+  [
+   "whoosh",
+   18.286,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   22.442,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   27.55,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   31.969,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   38.972,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   44.0,
+   {}
+  ]
+ ]
+}

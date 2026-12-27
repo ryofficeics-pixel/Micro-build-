@@ -1,5 +1,5 @@
 STORY=[('A',184,117,[("Where did this ice come from?",["WHERE DID","*THIS ICE","COME FROM?"])],None),
- ('X',1,130,[("Crushed ice and salt, in a dry tin can. Now twenty minutes, in five seconds.",["ICE AND SALT,","IN A DRY CAN.","*TWENTY MINUTES","IN 5 SECONDS."])],None),
+ ('X',1,204,[("Crushed ice and salt, in a dry tin can. Now twenty minutes, in five seconds.",["ICE AND SALT,","IN A DRY CAN.","*TWENTY MINUTES","IN 5 SECONDS."])],None),
  ('C',30,130,[("Feathers. Growing out of nothing.",["FEATHERS.","*GROWING OUT","OF NOTHING."])],None),
  ('W',180,121,[("The can doesn't leak. This came from outside.",["THE CAN","DOESN'T LEAK.","*IT CAME FROM","OUTSIDE."])],None),
  ('C',140,120,[("Above the line, only dew.",["ABOVE THE LINE,","*ONLY DEW."])],None)]

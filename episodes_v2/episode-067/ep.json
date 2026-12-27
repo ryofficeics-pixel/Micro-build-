@@ -1,0 +1,422 @@
+{
+ "dur": 46.1,
+ "out": "MICRO_BUILD_EP067.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   30,
+   81,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   117,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   70,
+   126,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   150,
+   74,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   200,
+   50,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   867
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   180,
+   68,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   43,
+   50,
+   55,
+   62
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Can a wire pass through ice and leave it whole?",
+   [
+    [
+     "CAN A WIRE PASS",
+     0
+    ],
+    [
+     "THROUGH ICE",
+     0
+    ],
+    [
+     "AND LEAVE IT WHOLE?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.932,
+   "A block of ice. A copper wire. One kilo.",
+   [
+    [
+     "A BLOCK OF ICE.",
+     0
+    ],
+    [
+     "A COPPER WIRE.",
+     0
+    ],
+    [
+     "ONE KILO.",
+     1
+    ]
+   ]
+  ],
+  [
+   6.829,
+   "Now one hour, in five seconds. Down it goes.",
+   [
+    [
+     "ONE HOUR,",
+     0
+    ],
+    [
+     "IN FIVE SECONDS.",
+     0
+    ],
+    [
+     "DOWN IT GOES.",
+     1
+    ]
+   ]
+  ],
+  [
+   11.023,
+   "It's through! But look above it.",
+   [
+    [
+     "IT'S THROUGH!",
+     0
+    ],
+    [
+     "LOOK ABOVE IT.",
+     1
+    ]
+   ]
+  ],
+  [
+   13.516,
+   "Still one piece.",
+   [
+    [
+     "STILL ONE PIECE.",
+     1
+    ]
+   ]
+  ],
+  [
+   15.083,
+   "Here's why. Press hard on ice, and it melts a little below zero.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "PRESS HARD ON ICE,",
+     0
+    ],
+    [
+     "IT MELTS",
+     1
+    ],
+    [
+     "BELOW ZERO.",
+     0
+    ]
+   ]
+  ],
+  [
+   19.261,
+   "The wire is thin, so all the weight sits on one narrow line.",
+   [
+    [
+     "THE WIRE IS THIN.",
+     0
+    ],
+    [
+     "ALL THE WEIGHT",
+     1
+    ],
+    [
+     "ON ONE NARROW LINE.",
+     0
+    ]
+   ]
+  ],
+  [
+   23.737,
+   "Copper helps too. It carries warmth from the room into the ice.",
+   [
+    [
+     "COPPER HELPS.",
+     0
+    ],
+    [
+     "IT CARRIES",
+     1
+    ],
+    [
+     "WARMTH IN.",
+     0
+    ]
+   ]
+  ],
+  [
+   27.697,
+   "The melted water slips around the wire. Above it, nothing presses anymore. So it freezes again.",
+   [
+    [
+     "WATER SLIPS",
+     0
+    ],
+    [
+     "AROUND THE WIRE.",
+     0
+    ],
+    [
+     "NO MORE PRESSURE:",
+     0
+    ],
+    [
+     "IT FREEZES AGAIN.",
+     1
+    ]
+   ]
+  ],
+  [
+   33.961,
+   "Melt below, freeze above. That's how the wire walks through.",
+   [
+    [
+     "MELT BELOW,",
+     0
+    ],
+    [
+     "FREEZE ABOVE.",
+     0
+    ],
+    [
+     "THE WIRE",
+     1
+    ],
+    [
+     "WALKS THROUGH.",
+     0
+    ]
+   ]
+  ],
+  [
+   38.219,
+   "Try it with a grown-up. An ice block, thin wire, and two full bottles. Then wait.",
+   [
+    [
+     "TRY IT.",
+     1
+    ],
+    [
+     "ICE BLOCK, THIN WIRE,",
+     0
+    ],
+    [
+     "TWO FULL BOTTLES.",
+     0
+    ],
+    [
+     "THEN WAIT.",
+     1
+    ]
+   ]
+  ],
+  [
+   44.185,
+   "Would a string work too?",
+   [
+    [
+     "WOULD A STRING",
+     0
+    ],
+    [
+     "WORK TOO?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   2.7,
+   {}
+  ],
+  [
+   "whoosh",
+   6.6,
+   {}
+  ],
+  [
+   "whoosh",
+   10.8,
+   {}
+  ],
+  [
+   "thud",
+   12.833,
+   {
+    "g": 0.5
+   }
+  ],
+  [
+   "whoosh",
+   13.267,
+   {}
+  ],
+  [
+   "thud",
+   13.633,
+   {
+    "g": 0.4
+   }
+  ],
+  [
+   "whoosh",
+   14.933,
+   {}
+  ],
+  [
+   "whoosh",
+   19.111,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   23.587,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   27.547,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   33.811,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   38.069,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   43.833,
+   {}
+  ]
+ ]
+}

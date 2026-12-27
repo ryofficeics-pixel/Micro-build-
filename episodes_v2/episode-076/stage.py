@@ -1,6 +1,6 @@
 """Ep 76: a toy car rolls down a ramp at another one. Both carry magnets with like poles facing, so they never touch: the push goes through the gap, and the second car bounces off a third magnet the same way. Units: 1 = 4 cm; z 0 = desk."""
 import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,watch
-BOOKS=[]; DESK_Z=0.; TOP=0.; N=300; REL=34; SLOW=6.; H=.52; X0,XR=-3.15,-1.35; XE=2.75; LC=.86; HB=.16; RWH=.13; B0=.22; X2=.30      # ramp height, its ends; face of the end magnet; car length (magnet face to magnet face); wheels; base; place of car 2
+BOOKS=[]; DESK_Z=0.; TOP=0.; N=384; REL=118; SLOW=6.; H=.52; X0,XR=-3.15,-1.35; XE=2.75; LC=.86; HB=.16; RWH=.13; B0=.22; X2=.30      # ramp height, its ends; face of the end magnet; car length (magnet face to magnet face); wheels; base; place of car 2
 MC,MM,MU=.022,.20,.010; KF=3*4e-7*math.pi*MM**2/(2*math.pi)/.04**5/MC      # car kg, magnet A m2, rolling drag; push = KF/d^4 in units/s^2, d between magnet middles
 hz=lambda x:H*(1-sm(X0+.25,XR,x)); sl=lambda x:(hz(x+.01)-hz(x-.01))/.02; G=245.; MT=.10      # half the thickness of a magnet added on both sides
 def solve():

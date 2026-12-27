@@ -1,0 +1,414 @@
+{
+ "dur": 47.933,
+ "out": "MICRO_BUILD_EP071.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   30,
+   53,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   4,
+   114,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   90,
+   119,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   150,
+   88,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   146,
+   135,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   863
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   160,
+   66,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   43,
+   50,
+   55,
+   62
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Why won't this ice melt?",
+   [
+    [
+     "WHY WON'T",
+     0
+    ],
+    [
+     "THIS ICE MELT?",
+     1
+    ]
+   ]
+  ],
+  [
+   1.947,
+   "Same ice in both. A plain glass, and a flask.",
+   [
+    [
+     "SAME ICE.",
+     0
+    ],
+    [
+     "A PLAIN GLASS,",
+     0
+    ],
+    [
+     "AND A FLASK.",
+     1
+    ]
+   ]
+  ],
+  [
+   5.748,
+   "Watch the clock. In the plain glass, it shrinks.",
+   [
+    [
+     "PLAIN GLASS:",
+     0
+    ],
+    [
+     "IT SHRINKS.",
+     1
+    ]
+   ]
+  ],
+  [
+   9.721,
+   "In the flask? It hardly changed.",
+   [
+    [
+     "IN THE FLASK?",
+     0
+    ],
+    [
+     "HARDLY CHANGED.",
+     1
+    ]
+   ]
+  ],
+  [
+   12.654,
+   "After an hour and a half. One puddle, one ice cube.",
+   [
+    [
+     "1 AND A HALF HOURS:",
+     0
+    ],
+    [
+     "ONE PUDDLE,",
+     0
+    ],
+    [
+     "ONE ICE CUBE.",
+     1
+    ]
+   ]
+  ],
+  [
+   17.117,
+   "Here's why. Heat travels in three ways.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "HEAT TRAVELS",
+     0
+    ],
+    [
+     "IN 3 WAYS.",
+     1
+    ]
+   ]
+  ],
+  [
+   20.409,
+   "One. It gets passed along, from neighbor to neighbor.",
+   [
+    [
+     "1. PASSED ALONG,",
+     0
+    ],
+    [
+     "NEIGHBOR TO",
+     1
+    ],
+    [
+     "NEIGHBOR.",
+     0
+    ]
+   ]
+  ],
+  [
+   23.888,
+   "Two. Moving air carries it.",
+   [
+    [
+     "2. MOVING AIR",
+     1
+    ],
+    [
+     "CARRIES IT.",
+     0
+    ]
+   ]
+  ],
+  [
+   26.643,
+   "Three. It shines, like the warmth of a fire.",
+   [
+    [
+     "3. IT SHINES,",
+     1
+    ],
+    [
+     "LIKE A FIRE.",
+     0
+    ]
+   ]
+  ],
+  [
+   30.311,
+   "The flask has two walls, and nothing in between. No air at all. So one and two are blocked.",
+   [
+    [
+     "TWO WALLS,",
+     0
+    ],
+    [
+     "NOTHING BETWEEN.",
+     0
+    ],
+    [
+     "1 AND 2",
+     1
+    ],
+    [
+     "ARE BLOCKED.",
+     0
+    ]
+   ]
+  ],
+  [
+   36.811,
+   "And the silver coat? It bounces the shine back. That's number three.",
+   [
+    [
+     "THE SILVER COAT",
+     0
+    ],
+    [
+     "BOUNCES IT BACK.",
+     0
+    ],
+    [
+     "NUMBER 3.",
+     1
+    ]
+   ]
+  ],
+  [
+   41.444,
+   "So heat can't get in. And it can't get out. That's why your tea stays hot.",
+   [
+    [
+     "HEAT CAN'T GET IN,",
+     0
+    ],
+    [
+     "OR OUT.",
+     0
+    ],
+    [
+     "TEA STAYS HOT.",
+     1
+    ]
+   ]
+  ],
+  [
+   46.049,
+   "How long would yours last?",
+   [
+    [
+     "HOW LONG WOULD",
+     0
+    ],
+    [
+     "YOURS LAST?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   1.767,
+   {}
+  ],
+  [
+   "whoosh",
+   5.567,
+   {}
+  ],
+  [
+   "whoosh",
+   9.533,
+   {}
+  ],
+  [
+   "whoosh",
+   12.467,
+   {}
+  ],
+  [
+   "whoosh",
+   16.967,
+   {}
+  ],
+  [
+   "whoosh",
+   20.259,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   23.738,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   26.493,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   30.161,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   36.661,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   41.294,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   45.733,
+   {}
+  ]
+ ]
+}

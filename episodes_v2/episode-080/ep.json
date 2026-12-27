@@ -1,0 +1,424 @@
+{
+ "dur": 47.933,
+ "out": "MICRO_BUILD_EP080.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   292,
+   67,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   8,
+   152,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   158,
+   79,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   226,
+   63,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   286,
+   79,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   922
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   300,
+   76,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   43,
+   50,
+   55,
+   62
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Can a lemon light a lamp?",
+   [
+    [
+     "CAN A LEMON",
+     0
+    ],
+    [
+     "LIGHT A LAMP?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.42,
+   "Copper on one side, zinc on the other. One lemon. Nothing.",
+   [
+    [
+     "COPPER AND ZINC.",
+     0
+    ],
+    [
+     "ONE LEMON.",
+     0
+    ],
+    [
+     "NOTHING.",
+     1
+    ]
+   ]
+  ],
+  [
+   7.55,
+   "Two lemons. A tiny glow!",
+   [
+    [
+     "TWO LEMONS.",
+     0
+    ],
+    [
+     "A TINY GLOW!",
+     1
+    ]
+   ]
+  ],
+  [
+   10.228,
+   "Three. Brighter.",
+   [
+    [
+     "THREE.",
+     0
+    ],
+    [
+     "BRIGHTER.",
+     1
+    ]
+   ]
+  ],
+  [
+   12.323,
+   "Four lemons. Now that's a lamp.",
+   [
+    [
+     "FOUR LEMONS.",
+     0
+    ],
+    [
+     "A REAL LAMP!",
+     1
+    ]
+   ]
+  ],
+  [
+   14.817,
+   "Here's why. Zinc likes to dissolve in sour lemon juice. And it leaves electrons behind.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "ZINC DISSOLVES.",
+     0
+    ],
+    [
+     "IT LEAVES",
+     1
+    ],
+    [
+     "ELECTRONS BEHIND.",
+     0
+    ]
+   ]
+  ],
+  [
+   21.06,
+   "Copper doesn't. So the zinc strip gets crowded with electrons, and they want out.",
+   [
+    [
+     "THE ZINC GETS",
+     0
+    ],
+    [
+     "CROWDED WITH",
+     1
+    ],
+    [
+     "ELECTRONS.",
+     0
+    ]
+   ]
+  ],
+  [
+   25.907,
+   "Give them a wire, and they run across to the copper. That's electricity.",
+   [
+    [
+     "GIVE THEM A WIRE",
+     0
+    ],
+    [
+     "AND THEY RUN.",
+     1
+    ]
+   ]
+  ],
+  [
+   30.387,
+   "One lemon pushes with just under one volt. This lamp needs almost two.",
+   [
+    [
+     "ONE LEMON: 0.9 VOLTS",
+     0
+    ],
+    [
+     "THE LAMP NEEDS",
+     0
+    ],
+    [
+     "ALMOST TWO.",
+     1
+    ]
+   ]
+  ],
+  [
+   35.635,
+   "In a row, the pushes add up. That's why more lemons work.",
+   [
+    [
+     "IN A ROW,",
+     0
+    ],
+    [
+     "THE PUSHES ADD UP.",
+     1
+    ]
+   ]
+  ],
+  [
+   39.634,
+   "And the lemon isn't the fuel. The zinc is. It gets used up, a little at a time.",
+   [
+    [
+     "THE LEMON ISN'T",
+     0
+    ],
+    [
+     "THE FUEL.",
+     0
+    ],
+    [
+     "THE ZINC IS.",
+     1
+    ]
+   ]
+  ],
+  [
+   45.787,
+   "Would a potato work too?",
+   [
+    [
+     "WOULD A POTATO",
+     0
+    ],
+    [
+     "WORK TOO?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "pop",
+   0.333,
+   {
+    "f": 310,
+    "g": 0.35
+   }
+  ],
+  [
+   "whoosh",
+   2.233,
+   {}
+  ],
+  [
+   "pop",
+   4.9,
+   {
+    "f": 220,
+    "g": 0.35
+   }
+  ],
+  [
+   "whoosh",
+   7.3,
+   {}
+  ],
+  [
+   "pop",
+   7.633,
+   {
+    "f": 250,
+    "g": 0.35
+   }
+  ],
+  [
+   "whoosh",
+   9.933,
+   {}
+  ],
+  [
+   "pop",
+   10.4,
+   {
+    "f": 280,
+    "g": 0.35
+   }
+  ],
+  [
+   "whoosh",
+   12.033,
+   {}
+  ],
+  [
+   "pop",
+   12.567,
+   {
+    "f": 310,
+    "g": 0.4
+   }
+  ],
+  [
+   "whoosh",
+   14.667,
+   {}
+  ],
+  [
+   "whoosh",
+   20.91,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   25.757,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   30.237,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   35.485,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   39.484,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   45.4,
+   {}
+  ]
+ ]
+}

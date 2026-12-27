@@ -1,0 +1,436 @@
+{
+ "dur": 49.867,
+ "out": "MICRO_BUILD_EP064.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   184,
+   62,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   1,
+   196,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   30,
+   66,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   180,
+   96,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   140,
+   70,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   930
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   186,
+   76,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   64
+  ],
+  [
+   41,
+   48,
+   57,
+   60
+  ],
+  [
+   43,
+   50,
+   59,
+   62
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Where did this ice come from?",
+   [
+    [
+     "WHERE DID",
+     0
+    ],
+    [
+     "THIS ICE",
+     1
+    ],
+    [
+     "COME FROM?",
+     0
+    ]
+   ]
+  ],
+  [
+   2.253,
+   "Crushed ice and salt, in a dry tin can. Now twenty minutes, in five seconds.",
+   [
+    [
+     "ICE AND SALT,",
+     0
+    ],
+    [
+     "IN A DRY CAN.",
+     0
+    ],
+    [
+     "TWENTY MINUTES",
+     1
+    ],
+    [
+     "IN 5 SECONDS.",
+     0
+    ]
+   ]
+  ],
+  [
+   8.785,
+   "Feathers. Growing out of nothing.",
+   [
+    [
+     "FEATHERS.",
+     0
+    ],
+    [
+     "GROWING OUT",
+     1
+    ],
+    [
+     "OF NOTHING.",
+     0
+    ]
+   ]
+  ],
+  [
+   10.986,
+   "The can doesn't leak. This came from outside.",
+   [
+    [
+     "THE CAN",
+     0
+    ],
+    [
+     "DOESN'T LEAK.",
+     0
+    ],
+    [
+     "IT CAME FROM",
+     1
+    ],
+    [
+     "OUTSIDE.",
+     0
+    ]
+   ]
+  ],
+  [
+   14.183,
+   "Above the line, only dew.",
+   [
+    [
+     "ABOVE THE LINE,",
+     0
+    ],
+    [
+     "ONLY DEW.",
+     1
+    ]
+   ]
+  ],
+  [
+   16.483,
+   "Here's why. There is water in the air around you. You just can't see it.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "THE AIR HOLDS",
+     0
+    ],
+    [
+     "WATER YOU",
+     1
+    ],
+    [
+     "CAN'T SEE.",
+     0
+    ]
+   ]
+  ],
+  [
+   21.131,
+   "Salt makes ice melt, and melting takes heat. The can gets far colder than freezing.",
+   [
+    [
+     "SALT MELTS ICE.",
+     0
+    ],
+    [
+     "MELTING TAKES HEAT.",
+     0
+    ],
+    [
+     "COLDER THAN",
+     1
+    ],
+    [
+     "FREEZING.",
+     0
+    ]
+   ]
+  ],
+  [
+   26.835,
+   "Water from the air hits that wall, and skips a step. It never turns liquid.",
+   [
+    [
+     "IT HITS THE WALL",
+     0
+    ],
+    [
+     "AND SKIPS",
+     1
+    ],
+    [
+     "A STEP.",
+     0
+    ]
+   ]
+  ],
+  [
+   31.393,
+   "Straight from gas to ice. That's frost.",
+   [
+    [
+     "GAS TO ICE.",
+     1
+    ],
+    [
+     "THAT'S FROST.",
+     0
+    ]
+   ]
+  ],
+  [
+   34.399,
+   "Higher up, the wall is cold, but not freezing. There, you get dew.",
+   [
+    [
+     "HIGHER UP,",
+     0
+    ],
+    [
+     "NOT FREEZING.",
+     0
+    ],
+    [
+     "YOU GET DEW.",
+     1
+    ]
+   ]
+  ],
+  [
+   39.579,
+   "Try it. A tin can, crushed ice, and plenty of salt. But don't touch the frost with wet fingers. They stick.",
+   [
+    [
+     "TRY IT.",
+     1
+    ],
+    [
+     "TIN CAN, ICE, SALT.",
+     0
+    ],
+    [
+     "NO WET FINGERS.",
+     1
+    ],
+    [
+     "THEY STICK.",
+     0
+    ]
+   ]
+  ],
+  [
+   47.647,
+   "What else grows frost at night?",
+   [
+    [
+     "WHAT ELSE",
+     0
+    ],
+    [
+     "GROWS FROST",
+     1
+    ],
+    [
+     "AT NIGHT?",
+     0
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   2.067,
+   {}
+  ],
+  [
+   "whoosh",
+   8.6,
+   {}
+  ],
+  [
+   "chime",
+   9.1,
+   {
+    "f": 520,
+    "g": 0.12
+   }
+  ],
+  [
+   "chime",
+   10.6,
+   {
+    "f": 590,
+    "g": 0.1
+   }
+  ],
+  [
+   "whoosh",
+   10.8,
+   {}
+  ],
+  [
+   "whoosh",
+   14.0,
+   {}
+  ],
+  [
+   "whoosh",
+   16.333,
+   {}
+  ],
+  [
+   "whoosh",
+   20.981,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   26.685,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   31.243,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   34.249,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   39.429,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   47.333,
+   {}
+  ]
+ ]
+}

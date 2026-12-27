@@ -1,0 +1,454 @@
+{
+ "dur": 49.0,
+ "out": "MICRO_BUILD_EP068.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   30,
+   71,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   20,
+   160,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   60,
+   125,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   90,
+   101,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   180,
+   66,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   873
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   150,
+   74,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Which glass mixes itself?",
+   [
+    [
+     "WHICH GLASS",
+     0
+    ],
+    [
+     "MIXES ITSELF?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.551,
+   "Blue mat, cold water. Red mat, hot. Same three drops of ink.",
+   [
+    [
+     "BLUE MAT: COLD.",
+     0
+    ],
+    [
+     "RED MAT: HOT.",
+     0
+    ],
+    [
+     "SAME INK.",
+     1
+    ]
+   ]
+  ],
+  [
+   7.887,
+   "In the cold, the ink just sinks. And sits there.",
+   [
+    [
+     "COLD:",
+     0
+    ],
+    [
+     "THE INK SINKS.",
+     0
+    ],
+    [
+     "AND SITS THERE.",
+     1
+    ]
+   ]
+  ],
+  [
+   12.048,
+   "In the hot, nobody stirs. But look at it go.",
+   [
+    [
+     "HOT:",
+     0
+    ],
+    [
+     "NOBODY STIRS.",
+     0
+    ],
+    [
+     "LOOK AT IT GO.",
+     1
+    ]
+   ]
+  ],
+  [
+   15.422,
+   "Hot wins. No spoon.",
+   [
+    [
+     "HOT WINS.",
+     0
+    ],
+    [
+     "NO SPOON.",
+     1
+    ]
+   ]
+  ],
+  [
+   17.583,
+   "Here's why. Water looks still. But its molecules never stop moving.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "WATER LOOKS STILL.",
+     0
+    ],
+    [
+     "ITS MOLECULES",
+     1
+    ],
+    [
+     "NEVER STOP.",
+     0
+    ]
+   ]
+  ],
+  [
+   21.876,
+   "Hot means they move faster. So they bump the ink around more.",
+   [
+    [
+     "HOT MEANS FASTER.",
+     0
+    ],
+    [
+     "THEY BUMP",
+     1
+    ],
+    [
+     "THE INK MORE.",
+     0
+    ]
+   ]
+  ],
+  [
+   25.664,
+   "And there's a bigger mover. At the top, hot water cools, gets heavier, and sinks.",
+   [
+    [
+     "A BIGGER MOVER:",
+     0
+    ],
+    [
+     "THE TOP COOLS,",
+     0
+    ],
+    [
+     "GETS HEAVIER,",
+     0
+    ],
+    [
+     "AND SINKS.",
+     1
+    ]
+   ]
+  ],
+  [
+   30.724,
+   "Warm water rises to take its place. Round and round. The glass stirs itself.",
+   [
+    [
+     "WARM WATER RISES.",
+     0
+    ],
+    [
+     "ROUND AND ROUND.",
+     0
+    ],
+    [
+     "IT STIRS ITSELF.",
+     1
+    ]
+   ]
+  ],
+  [
+   35.953,
+   "Cold water has no such engine. The ink is a bit heavier, so it goes down and stays.",
+   [
+    [
+     "COLD WATER HAS",
+     0
+    ],
+    [
+     "NO ENGINE.",
+     0
+    ],
+    [
+     "THE INK SINKS",
+     1
+    ],
+    [
+     "AND STAYS.",
+     0
+    ]
+   ]
+  ],
+  [
+   40.893,
+   "Try it with a grown-up. One glass cold, one glass hot, and a drop of food coloring in each.",
+   [
+    [
+     "TRY IT.",
+     1
+    ],
+    [
+     "ONE COLD, ONE HOT.",
+     0
+    ],
+    [
+     "A DROP OF",
+     1
+    ],
+    [
+     "FOOD COLORING.",
+     0
+    ]
+   ]
+  ],
+  [
+   46.847,
+   "What if you use ice water?",
+   [
+    [
+     "WHAT ABOUT",
+     0
+    ],
+    [
+     "ICE WATER?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "splash",
+   0.467,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "splash",
+   0.767,
+   {
+    "g": 0.25
+   }
+  ],
+  [
+   "splash",
+   1.067,
+   {
+    "g": 0.25
+   }
+  ],
+  [
+   "whoosh",
+   2.367,
+   {}
+  ],
+  [
+   "splash",
+   3.167,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "splash",
+   3.467,
+   {
+    "g": 0.25
+   }
+  ],
+  [
+   "splash",
+   3.767,
+   {
+    "g": 0.25
+   }
+  ],
+  [
+   "whoosh",
+   7.7,
+   {}
+  ],
+  [
+   "whoosh",
+   11.867,
+   {}
+  ],
+  [
+   "whoosh",
+   15.233,
+   {}
+  ],
+  [
+   "whoosh",
+   17.433,
+   {}
+  ],
+  [
+   "whoosh",
+   21.726,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   25.514,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   30.574,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   35.803,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   40.743,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   46.533,
+   {}
+  ]
+ ]
+}

@@ -1,5 +1,5 @@
 STORY=[('A',30,120,[("Can wind make a thermometer colder?",["CAN WIND MAKE","A THERMOMETER","*COLDER?"])],None),
- ('W',24,130,[("Two of them. Same wind. One cloth is dry, one is wet.",["SAME WIND.","ONE CLOTH DRY,","*ONE CLOTH WET."])],None),
+ ('W',24,148,[("Two of them. Same wind. One cloth is dry, one is wet.",["SAME WIND.","ONE CLOTH DRY,","*ONE CLOTH WET."])],None),
  ('C',80,130,[("The dry one doesn't move. Not one degree.",["THE DRY ONE","*DOESN'T MOVE."])],None),
  ('X',100,140,[("But the wet one falls. And falls.",["THE WET ONE FALLS.","*AND FALLS."])],None),
  ('A',190,100,[("Seven degrees, in two minutes.",["*7 DEGREES","IN TWO MINUTES."])],None)]

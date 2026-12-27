@@ -1,0 +1,450 @@
+{
+ "dur": 49.9,
+ "out": "MICRO_BUILD_EP066.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   30,
+   72,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   124,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   36,
+   49,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   62,
+   79,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   118,
+   97,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   981
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   90,
+   95,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   64
+  ],
+  [
+   41,
+   48,
+   57,
+   60
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Can water freeze in five seconds?",
+   [
+    [
+     "CAN WATER FREEZE",
+     0
+    ],
+    [
+     "IN FIVE SECONDS?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.615,
+   "This is water. Colder than freezing. And still liquid.",
+   [
+    [
+     "THIS IS WATER.",
+     0
+    ],
+    [
+     "BELOW FREEZING.",
+     0
+    ],
+    [
+     "STILL LIQUID.",
+     1
+    ]
+   ]
+  ],
+  [
+   6.757,
+   "One crumb of ice.",
+   [
+    [
+     "ONE CRUMB OF ICE.",
+     1
+    ]
+   ]
+  ],
+  [
+   8.381,
+   "And the whole glass turns to feathers.",
+   [
+    [
+     "AND THE WHOLE GLASS",
+     0
+    ],
+    [
+     "TURNS TO FEATHERS.",
+     1
+    ]
+   ]
+  ],
+  [
+   11.018,
+   "No magic. Just very cold water.",
+   [
+    [
+     "NO MAGIC.",
+     0
+    ],
+    [
+     "JUST VERY",
+     1
+    ],
+    [
+     "COLD WATER.",
+     0
+    ]
+   ]
+  ],
+  [
+   14.183,
+   "Here's why. Ice is water, standing in neat rows.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "ICE IS WATER",
+     0
+    ],
+    [
+     "IN NEAT ROWS.",
+     1
+    ]
+   ]
+  ],
+  [
+   18.408,
+   "But somebody has to start the first row. In very clean, very still water, nobody does.",
+   [
+    [
+     "SOMEBODY HAS TO",
+     0
+    ],
+    [
+     "START THE FIRST ROW.",
+     0
+    ],
+    [
+     "IN CLEAN WATER,",
+     1
+    ],
+    [
+     "NOBODY DOES.",
+     0
+    ]
+   ]
+  ],
+  [
+   24.288,
+   "So it stays liquid, even below freezing. It's just waiting.",
+   [
+    [
+     "STILL LIQUID,",
+     0
+    ],
+    [
+     "BELOW FREEZING.",
+     0
+    ],
+    [
+     "JUST WAITING.",
+     1
+    ]
+   ]
+  ],
+  [
+   28.55,
+   "A crumb of ice shows the pattern. Everybody lines up, row after row.",
+   [
+    [
+     "A CRUMB SHOWS",
+     0
+    ],
+    [
+     "THE PATTERN.",
+     0
+    ],
+    [
+     "EVERYBODY LINES UP.",
+     1
+    ]
+   ]
+  ],
+  [
+   33.249,
+   "Freezing gives off heat. So the water warms up to zero, and only part of it freezes. You get slush.",
+   [
+    [
+     "FREEZING GIVES",
+     0
+    ],
+    [
+     "OFF HEAT.",
+     0
+    ],
+    [
+     "YOU GET SLUSH.",
+     1
+    ]
+   ]
+  ],
+  [
+   39.589,
+   "Try it. A sealed bottle of pure water, about two hours in the freezer. Take it out gently, then tap it.",
+   [
+    [
+     "TRY IT.",
+     1
+    ],
+    [
+     "PURE WATER,",
+     0
+    ],
+    [
+     "2 HOURS IN",
+     0
+    ],
+    [
+     "THE FREEZER.",
+     0
+    ],
+    [
+     "THEN TAP.",
+     1
+    ]
+   ]
+  ],
+  [
+   47.069,
+   "How cold can water get and stay wet?",
+   [
+    [
+     "HOW COLD CAN",
+     0
+    ],
+    [
+     "WATER GET",
+     0
+    ],
+    [
+     "AND STAY WET?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "splash",
+   0.6,
+   {
+    "g": 0.35
+   }
+  ],
+  [
+   "whoosh",
+   2.4,
+   {}
+  ],
+  [
+   "whoosh",
+   6.533,
+   {}
+  ],
+  [
+   "splash",
+   6.933,
+   {
+    "g": 0.4
+   }
+  ],
+  [
+   "chime",
+   7.133,
+   {
+    "f": 520,
+    "g": 0.12
+   }
+  ],
+  [
+   "whoosh",
+   8.167,
+   {}
+  ],
+  [
+   "chime",
+   8.767,
+   {
+    "f": 590,
+    "g": 0.1
+   }
+  ],
+  [
+   "chime",
+   9.967,
+   {
+    "f": 660,
+    "g": 0.08
+   }
+  ],
+  [
+   "whoosh",
+   10.8,
+   {}
+  ],
+  [
+   "whoosh",
+   14.033,
+   {}
+  ],
+  [
+   "whoosh",
+   18.258,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   24.138,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   28.4,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   33.099,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   39.439,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   46.733,
+   {}
+  ],
+  [
+   "chime",
+   47.6,
+   {
+    "f": 660,
+    "g": 0.064
+   }
+  ]
+ ]
+}

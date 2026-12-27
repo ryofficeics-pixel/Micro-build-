@@ -1,0 +1,452 @@
+{
+ "dur": 48.033,
+ "out": "MICRO_BUILD_EP069.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   30,
+   64,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   24,
+   140,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   80,
+   98,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   100,
+   90,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   190,
+   71,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   903
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   160,
+   75,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Can wind make a thermometer colder?",
+   [
+    [
+     "CAN WIND MAKE",
+     0
+    ],
+    [
+     "A THERMOMETER",
+     0
+    ],
+    [
+     "COLDER?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.318,
+   "Two of them. Same wind. One cloth is dry, one is wet.",
+   [
+    [
+     "SAME WIND.",
+     0
+    ],
+    [
+     "ONE CLOTH DRY,",
+     0
+    ],
+    [
+     "ONE CLOTH WET.",
+     1
+    ]
+   ]
+  ],
+  [
+   6.982,
+   "The dry one doesn't move. Not one degree.",
+   [
+    [
+     "THE DRY ONE",
+     0
+    ],
+    [
+     "DOESN'T MOVE.",
+     1
+    ]
+   ]
+  ],
+  [
+   10.253,
+   "But the wet one falls. And falls.",
+   [
+    [
+     "THE WET ONE FALLS.",
+     0
+    ],
+    [
+     "AND FALLS.",
+     1
+    ]
+   ]
+  ],
+  [
+   13.254,
+   "Seven degrees, in two minutes.",
+   [
+    [
+     "7 DEGREES",
+     1
+    ],
+    [
+     "IN TWO MINUTES.",
+     0
+    ]
+   ]
+  ],
+  [
+   15.583,
+   "Here's why. Water molecules hold on to each other.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "WATER MOLECULES",
+     0
+    ],
+    [
+     "HOLD ON TO",
+     1
+    ],
+    [
+     "EACH OTHER.",
+     0
+    ]
+   ]
+  ],
+  [
+   18.974,
+   "Only the fastest ones break free and fly off. That's drying.",
+   [
+    [
+     "ONLY THE FASTEST",
+     0
+    ],
+    [
+     "BREAK FREE.",
+     0
+    ],
+    [
+     "THAT'S DRYING.",
+     1
+    ]
+   ]
+  ],
+  [
+   23.671,
+   "They take their energy with them. What stays behind is slower. And slower means colder.",
+   [
+    [
+     "THEY TAKE THEIR",
+     0
+    ],
+    [
+     "ENERGY ALONG.",
+     0
+    ],
+    [
+     "WHAT STAYS",
+     1
+    ],
+    [
+     "IS COLDER.",
+     0
+    ]
+   ]
+  ],
+  [
+   28.851,
+   "In still air, damp air hangs around, and some molecules come back. Wind sweeps them away.",
+   [
+    [
+     "STILL AIR:",
+     0
+    ],
+    [
+     "SOME COME BACK.",
+     0
+    ],
+    [
+     "WIND SWEEPS",
+     1
+    ],
+    [
+     "THEM AWAY.",
+     0
+    ]
+   ]
+  ],
+  [
+   35.19,
+   "So wet plus wind is the cold one. That's why you shiver when you step out of a pool.",
+   [
+    [
+     "WET + WIND = COLD.",
+     0
+    ],
+    [
+     "THAT'S WHY YOU",
+     1
+    ],
+    [
+     "SHIVER AFTER",
+     0
+    ],
+    [
+     "A SWIM.",
+     0
+    ]
+   ]
+  ],
+  [
+   40.488,
+   "Try it. Wet one finger, leave one dry, and hold them both up in the wind.",
+   [
+    [
+     "TRY IT.",
+     1
+    ],
+    [
+     "ONE WET FINGER,",
+     0
+    ],
+    [
+     "ONE DRY.",
+     0
+    ],
+    [
+     "FEEL THE WIND.",
+     1
+    ]
+   ]
+  ],
+  [
+   45.843,
+   "Would it work in a steamy bathroom?",
+   [
+    [
+     "WOULD IT WORK",
+     0
+    ],
+    [
+     "IN A STEAMY",
+     0
+    ],
+    [
+     "BATHROOM?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   1.4,
+   {
+    "d": 2.6,
+    "g": 0.4,
+    "f": 500
+   }
+  ],
+  [
+   "whoosh",
+   2.133,
+   {}
+  ],
+  [
+   "whoosh",
+   4.533,
+   {
+    "d": 3.0,
+    "g": 0.4,
+    "f": 500
+   }
+  ],
+  [
+   "whoosh",
+   6.8,
+   {}
+  ],
+  [
+   "whoosh",
+   8.8,
+   {
+    "d": 4.0,
+    "g": 0.35,
+    "f": 500
+   }
+  ],
+  [
+   "whoosh",
+   10.067,
+   {}
+  ],
+  [
+   "whoosh",
+   12.067,
+   {
+    "d": 4.0,
+    "g": 0.35,
+    "f": 500
+   }
+  ],
+  [
+   "whoosh",
+   13.067,
+   {}
+  ],
+  [
+   "whoosh",
+   15.433,
+   {}
+  ],
+  [
+   "whoosh",
+   18.824,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   23.521,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   28.701,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   35.04,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   40.338,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   45.533,
+   {}
+  ]
+ ]
+}

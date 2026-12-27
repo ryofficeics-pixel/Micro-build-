@@ -1,0 +1,424 @@
+{
+ "dur": 46.033,
+ "out": "MICRO_BUILD_EP076.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   104,
+   59,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   140,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   128,
+   59,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   154,
+   63,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   244,
+   126,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   858
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   128,
+   76,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   43,
+   50,
+   55,
+   62
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Can you push something without touching it?",
+   [
+    [
+     "CAN YOU PUSH",
+     0
+    ],
+    [
+     "WITHOUT TOUCHING?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.152,
+   "Two little cars, with a magnet on each end. Let the red one go.",
+   [
+    [
+     "TWO CARS.",
+     0
+    ],
+    [
+     "MAGNETS ON THE ENDS.",
+     0
+    ],
+    [
+     "LET THE RED ONE GO.",
+     1
+    ]
+   ]
+  ],
+  [
+   6.821,
+   "Look. They never touch.",
+   [
+    [
+     "LOOK.",
+     0
+    ],
+    [
+     "THEY NEVER TOUCH.",
+     1
+    ]
+   ]
+  ],
+  [
+   8.78,
+   "And the yellow one doesn't hit the wall.",
+   [
+    [
+     "AND THE YELLOW ONE",
+     0
+    ],
+    [
+     "DOESN'T HIT",
+     1
+    ],
+    [
+     "THE WALL.",
+     0
+    ]
+   ]
+  ],
+  [
+   10.884,
+   "Back it comes, and pushes the red one away. Still no touching.",
+   [
+    [
+     "BACK IT COMES.",
+     0
+    ],
+    [
+     "STILL NO",
+     1
+    ],
+    [
+     "TOUCHING.",
+     0
+    ]
+   ]
+  ],
+  [
+   15.05,
+   "Here's why. Every magnet has two ends. A north, and a south.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "EVERY MAGNET HAS",
+     0
+    ],
+    [
+     "NORTH AND SOUTH.",
+     1
+    ]
+   ]
+  ],
+  [
+   19.499,
+   "Different ends pull together. Same ends push apart.",
+   [
+    [
+     "DIFFERENT: PULL.",
+     0
+    ],
+    [
+     "SAME: PUSH.",
+     1
+    ]
+   ]
+  ],
+  [
+   23.534,
+   "Around each magnet is an invisible field. That's what does the pushing.",
+   [
+    [
+     "AN INVISIBLE FIELD",
+     0
+    ],
+    [
+     "DOES THE PUSHING.",
+     1
+    ]
+   ]
+  ],
+  [
+   28.07,
+   "The closer they get, the harder it pushes. At half the distance, about sixteen times harder.",
+   [
+    [
+     "HALF THE DISTANCE:",
+     0
+    ],
+    [
+     "ABOUT 16 TIMES",
+     1
+    ],
+    [
+     "THE PUSH.",
+     0
+    ]
+   ]
+  ],
+  [
+   33.564,
+   "So the red car slows down, and the yellow one speeds up. The motion jumps across the gap.",
+   [
+    [
+     "RED SLOWS DOWN.",
+     0
+    ],
+    [
+     "YELLOW SPEEDS UP.",
+     0
+    ],
+    [
+     "MOTION JUMPS",
+     1
+    ],
+    [
+     "THE GAP.",
+     0
+    ]
+   ]
+  ],
+  [
+   39.201,
+   "Some real trains float on magnets like this. Nothing touches the track.",
+   [
+    [
+     "SOME REAL TRAINS",
+     0
+    ],
+    [
+     "FLOAT ON MAGNETS.",
+     1
+    ]
+   ]
+  ],
+  [
+   43.811,
+   "What if you turn one car around?",
+   [
+    [
+     "WHAT IF YOU TURN",
+     0
+    ],
+    [
+     "ONE CAR AROUND?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   0.6,
+   {
+    "d": 2.0,
+    "g": 0.25,
+    "f": 450
+   }
+  ],
+  [
+   "whoosh",
+   1.967,
+   {}
+  ],
+  [
+   "whoosh",
+   5.867,
+   {
+    "d": 1.0,
+    "g": 0.3,
+    "f": 450
+   }
+  ],
+  [
+   "whoosh",
+   6.633,
+   {}
+  ],
+  [
+   "whoosh",
+   6.833,
+   {
+    "d": 1.6,
+    "g": 0.25,
+    "f": 450
+   }
+  ],
+  [
+   "whoosh",
+   8.6,
+   {}
+  ],
+  [
+   "whoosh",
+   10.7,
+   {}
+  ],
+  [
+   "whoosh",
+   11.3,
+   {
+    "d": 2.4,
+    "g": 0.25,
+    "f": 450
+   }
+  ],
+  [
+   "whoosh",
+   14.9,
+   {}
+  ],
+  [
+   "whoosh",
+   19.349,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   23.384,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   27.92,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   33.414,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   39.051,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   43.5,
+   {}
+  ]
+ ]
+}

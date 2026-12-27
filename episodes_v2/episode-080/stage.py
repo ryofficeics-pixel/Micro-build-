@@ -1,6 +1,6 @@
 """Ep 80: four lemons in a row, each with a strip of copper and a strip of zinc, wired one to the next. A probe hops along: one lemon, two, three, four. The little lamp (an LED) needs about 1.7 volts, so one lemon is not enough. Units: 1 = 4 cm; z 0 = desk."""
 import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,watch,tight
-BOOKS=[]; DESK_Z=0.; TOP=0.; N=290; XL=[-1.74,-.58,.58,1.74]; RL,HL_=.47,.70; ZT=1.34; C=[(28,72),(94,134),(154,196),(216,400)]; VC,RI=.92,900.; LX,LY,LZ=0.,-1.45,1.22      # lemons, their half thickness and half length; top of the strips; contact times; volts and ohms of one lemon; lamp
+BOOKS=[]; DESK_Z=0.; TOP=0.; N=376; XL=[-1.74,-.58,.58,1.74]; RL,HL_=.47,.70; ZT=1.34; C=[(88,146),(168,220),(240,282),(302,490)]; VC,RI=.92,900.; LX,LY,LZ=0.,-1.45,1.22      # lemons, their half thickness and half length; top of the strips; contact times; volts and ohms of one lemon; lamp
 def led(n):      # current of n lemons in a row through a red LED (A)
     if n==0: return 0.
     a,b=0.,.01

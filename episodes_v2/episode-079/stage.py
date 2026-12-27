@@ -1,7 +1,7 @@
 """Ep 79: a nail wrapped in wire is lowered into steel balls. Switch on: the balls become magnets themselves and cling. The nail lifts them. Switch off: they all let go at once. Every ball is solved. Units: 1 = 4 cm; z 0 = desk."""
 import sys,math,os,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,watch,tight
-BOOKS=[]; DESK_Z=0.; TOP=0.; N=270; SLOW=2.; NB=85; RB=.062; RN=.10; RD,ZD,HW=.80,.10,.34; ON,OFF=74,188; G=245.; QP=24.      # balls and their radius (2.5 mm), nail radius, dish; switch frames; pole strength of the nail's tip in A m
-tip=lambda f: 1.62-1.36*sm(16,62,f)+1.18*sm(92,150,f)      # height of the nail's lower end
+BOOKS=[]; DESK_Z=0.; TOP=0.; N=328; SLOW=2.; NB=85; RB=.062; RN=.10; RD,ZD,HW=.80,.10,.34; ON,OFF=132,246; G=245.; QP=24.      # balls and their radius (2.5 mm), nail radius, dish; switch frames; pole strength of the nail's tip in A m
+tip=lambda f: 1.62-1.36*sm(74,120,f)+1.18*sm(150,208,f)      # height of the nail's lower end
 cur=lambda f: float(np.clip((f-ON)/1.,0,1)*(1-np.clip((f-OFF)/1.,0,1)))
 def solve():
     c=os.environ.get('MB_V2_WORK','.')+'/v4/ep079/solve.npz'
