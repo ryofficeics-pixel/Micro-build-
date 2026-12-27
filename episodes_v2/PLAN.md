@@ -53,7 +53,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 45 | Bottle flute | How does a bottle sing? | Helmholtz resonance | done (43.6 s, 20.0 MB) |
 | 46 | Spoon bell | Can you hear church bells in a spoon? | Solids carry sound better than air | done (43.2 s, 19.9 MB) |
 | 47 | Sand on a drum | Can sound draw a picture? | Standing waves | done (43.8 s, 19.8 MB) |
-| 48 | Two metronomes | How do they agree without talking? | Coupled oscillators synchronise | scripted; scenes not tested |
+| 48 | Two metronomes | How do they agree without talking? | Coupled oscillators synchronise | done (41.1 s, 19.9 MB) |
 | 49 | Slinky drop | Why does the bottom wait to fall? | Falling information travels as a wave | done (42.0 s, 19.9 MB) |
 | 50 | Hover disc (was dry ice puck) | What makes it glide with no wheels? | Air film removes friction | scripted; scenes not tested |
 | 51 | Hair dryer ball | What keeps the ball floating in the air? | Fast air curves round a ball and holds it | scripted; scenes not tested |
