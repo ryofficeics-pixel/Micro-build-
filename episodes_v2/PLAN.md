@@ -57,7 +57,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 49 | Slinky drop | Why does the bottom wait to fall? | Falling information travels as a wave | done (42.0 s, 19.9 MB) |
 | 50 | Hover disc (was dry ice puck) | What makes it glide with no wheels? | Air film removes friction | done (42.5 s, 19.9 MB) |
 | 51 | Hair dryer ball | What keeps the ball floating in the air? | Fast air curves round a ball and holds it | done (44.4 s, 20.0 MB) |
-| 52 | Paper strip lift | Can blowing down make paper rise? | Moving air turned by a surface gives lift | scripted; scenes not tested |
+| 52 | Paper strip lift | Can blowing down make paper rise? | Moving air turned by a surface gives lift | done (44.1 s, 20.0 MB) |
 | 53 | Paper plane | Why won't a flat sheet fly far? | Centre of mass ahead of centre of lift | scripted; scenes not tested |
 | 54 | Paper helicopter | How does a leaf land softly? | Autorotation | scripted; scenes not tested |
 | 55 | Balloon rocket | Can a balloon become a rocket? | Action and reaction | scripted; scenes not tested |
