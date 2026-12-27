@@ -12,3 +12,4 @@ EXPL=[("Here's why. Gravity pulls both balls down in the same way.",["HERE'S WHY
 PAY=('X',184,111,"Try it with two coins and a ruler!",["TRY IT WITH","*TWO COINS","AND A RULER!"])
 CHORDS=[[43,50,55,59],[45,52,57,60],[41,48,53,57],[48,55,60,64]]
 FX=[('pop',0,8/30,dict(f=300,g=.35)),('thud',0,40/30,dict(g=.35)),('pop',1,32/30,dict(f=300,g=.35)),('pop',2,6/30,dict(f=300,g=.35)),('thud',2,38/30,dict(g=.35)),('pop',3,10/30,dict(f=320,g=.35)),('thud',3,42/30,dict(g=.35))]
+CAPY=dict(W=465)      # above the action: at the usual height the words would cover a face

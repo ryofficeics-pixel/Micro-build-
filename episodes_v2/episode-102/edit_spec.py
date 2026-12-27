@@ -12,3 +12,4 @@ EXPL=[("Here's why. Both eggs land at the same speed. And both have to stop.",["
 PAY=('X',188,114,"Would it work with a water balloon?",["WOULD IT WORK","WITH A","*WATER BALLOON?"])
 CHORDS=[[45,52,57,60],[41,48,53,57],[48,55,60,64],[43,50,55,59]]
 FX=[('thud',0,20/30,dict(g=.4)),('splash',0,21/30,dict(g=.3)),('thud',2,20/30,dict(g=.45)),('splash',2,21/30,dict(g=.4)),('rustle',3,17/30,dict(g=.35))]
+CAPY=dict(X=290)      # above the action: at the usual height the words would cover a face
