@@ -1,7 +1,7 @@
 """Ep 109: two suction cups hang under a thick sheet of glass, a brass weight on each. A thread lifts the edge of the left one: air gets in, the cup pops open and drops. Then a new one is pushed up against the glass, let go, and holds. Units: 1 = 4 cm; z 0 = desk."""
 import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,watch,tight
-BOOKS=[]; DESK_Z=0.; TOP=0.; N=300; G=245.; SLOW=5.; ZG=3.55; XL,XR_=-1.12,1.12; REL=40; CUT=150; ZW=1.72; HW=.78; PAD=.14      # underside of the glass; places; edge lifted; second part; middle of a hanging weight, its height; felt pad on the desk
-PR=(166,190,206,232)      # the new cup: comes up, is flat, relaxes and is let go, holder is down
+BOOKS=[]; DESK_Z=0.; TOP=0.; N=357; G=245.; SLOW=5.; ZG=3.55; XL,XR_=-1.12,1.12; REL=97; CUT=207; ZW=1.72; HW=.78; PAD=.14      # underside of the glass; places; edge lifted; second part; middle of a hanging weight, its height; felt pad on the desk
+PR=(223,247,263,289)      # the new cup: comes up, is flat, relaxes and is let go, holder is down
 def cup(q,n=26):
     """section of a cup stuck to a ceiling at z = 0, mouth up: q 0 = pressed flat, 1 = open bell. Inner then outer side, (radius, height)"""
     R=.70-.10*q; H=.045+.36*q; u=np.linspace(0,1,n); zi=-H*(1-u**2.4); ri=R*u; th=.085*(1-u)**.8+.014; ro=ri+th*.55*u; zo=zi-th*(1-.35*u); zo[-1]=-.006; ro[-1]=R+.012; return ri,zi,ro,zo

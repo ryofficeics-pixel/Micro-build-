@@ -1,0 +1,442 @@
+{
+ "dur": 44.167,
+ "out": "MICRO_BUILD_EP110.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   44,
+   75,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   6,
+   99,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   78,
+   113,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   182,
+   79,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   192,
+   75,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   809
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   150,
+   75,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "What's making this marshmallow man grow?",
+   [
+    [
+     "WHAT MAKES THIS",
+     0
+    ],
+    [
+     "MARSHMALLOW MAN",
+     0
+    ],
+    [
+     "GROW?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.745,
+   "Every stroke of the pump takes some air away.",
+   [
+    [
+     "EVERY STROKE",
+     0
+    ],
+    [
+     "TAKES AIR AWAY.",
+     1
+    ]
+   ]
+  ],
+  [
+   6.046,
+   "Bigger, and bigger. Hello, big guy!",
+   [
+    [
+     "BIGGER...",
+     0
+    ],
+    [
+     "HELLO, BIG GUY!",
+     1
+    ]
+   ]
+  ],
+  [
+   9.802,
+   "Now let the air back in. Uh-oh.",
+   [
+    [
+     "LET THE AIR IN...",
+     0
+    ],
+    [
+     "UH-OH.",
+     1
+    ]
+   ]
+  ],
+  [
+   12.435,
+   "Now he's small, and all wrinkled.",
+   [
+    [
+     "NOW HE'S SMALL.",
+     0
+    ],
+    [
+     "ALL WRINKLED.",
+     1
+    ]
+   ]
+  ],
+  [
+   14.85,
+   "Here's why. A marshmallow is mostly air, in tiny bubbles.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "A MARSHMALLOW IS",
+     0
+    ],
+    [
+     "TINY BUBBLES.",
+     1
+    ]
+   ]
+  ],
+  [
+   19.301,
+   "The air in the bubbles pushes out. The air around it pushes in. It's a tie.",
+   [
+    [
+     "INSIDE PUSHES OUT.",
+     0
+    ],
+    [
+     "OUTSIDE PUSHES IN.",
+     0
+    ],
+    [
+     "IT'S A TIE.",
+     1
+    ]
+   ]
+  ],
+  [
+   24.936,
+   "Then the pump takes the outside air away. Now nothing pushes back.",
+   [
+    [
+     "NO AIR OUTSIDE?",
+     0
+    ],
+    [
+     "NOTHING",
+     1
+    ],
+    [
+     "PUSHES BACK.",
+     0
+    ]
+   ]
+  ],
+  [
+   29.438,
+   "So every little bubble swells up. And he grows.",
+   [
+    [
+     "EVERY BUBBLE SWELLS.",
+     0
+    ],
+    [
+     "HE GROWS.",
+     1
+    ]
+   ]
+  ],
+  [
+   32.794,
+   "Let the air back in, and it squeezes them small again. Some bubbles have popped, so he wrinkles.",
+   [
+    [
+     "AIR COMES BACK:",
+     0
+    ],
+    [
+     "SQUEEZED SMALL.",
+     1
+    ],
+    [
+     "SOME POPPED.",
+     0
+    ]
+   ]
+  ],
+  [
+   38.346,
+   "A bag of chips does the same high up on a mountain.",
+   [
+    [
+     "CHIP BAG ON",
+     0
+    ],
+    [
+     "A MOUNTAIN?",
+     0
+    ],
+    [
+     "IT PUFFS UP.",
+     1
+    ]
+   ]
+  ],
+  [
+   42.027,
+   "What would a balloon do in there?",
+   [
+    [
+     "WHAT WOULD",
+     0
+    ],
+    [
+     "A BALLOON DO",
+     0
+    ],
+    [
+     "IN THERE?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "hum",
+   0.1,
+   {
+    "f": 130,
+    "d": 1.8,
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   2.5,
+   {}
+  ],
+  [
+   "whoosh",
+   3.1,
+   {
+    "d": 0.6,
+    "g": 0.15,
+    "f": 340
+   }
+  ],
+  [
+   "whoosh",
+   3.9,
+   {
+    "d": 0.6,
+    "g": 0.15,
+    "f": 340
+   }
+  ],
+  [
+   "whoosh",
+   4.7,
+   {
+    "d": 0.6,
+    "g": 0.15,
+    "f": 340
+   }
+  ],
+  [
+   "whoosh",
+   5.8,
+   {}
+  ],
+  [
+   "hum",
+   5.9,
+   {
+    "f": 130,
+    "d": 1.6,
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   9.567,
+   {}
+  ],
+  [
+   "whoosh",
+   10.033,
+   {
+    "d": 1.5,
+    "g": 0.28,
+    "f": 460
+   }
+  ],
+  [
+   "whoosh",
+   12.2,
+   {}
+  ],
+  [
+   "whoosh",
+   14.7,
+   {}
+  ],
+  [
+   "whoosh",
+   19.151,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   24.786,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   29.288,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   32.644,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   38.196,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   41.667,
+   {}
+  ]
+ ]
+}

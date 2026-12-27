@@ -1,0 +1,421 @@
+{
+ "dur": 41.5,
+ "out": "MICRO_BUILD_EP108.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   28,
+   65,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   4,
+   100,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   32,
+   80,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   70,
+   90,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   200,
+   86,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   729
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   187,
+   95,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Why don't snowshoes sink?",
+   [
+    [
+     "WHY DON'T",
+     0
+    ],
+    [
+     "SNOWSHOES SINK?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.445,
+   "Same hiker, same weight. Other shoes.",
+   [
+    [
+     "SAME HIKER.",
+     0
+    ],
+    [
+     "SAME WEIGHT.",
+     0
+    ],
+    [
+     "OTHER SHOES.",
+     1
+    ]
+   ]
+  ],
+  [
+   5.771,
+   "Oh dear. Up to his belly!",
+   [
+    [
+     "OH DEAR.",
+     0
+    ],
+    [
+     "UP TO HIS BELLY!",
+     1
+    ]
+   ]
+  ],
+  [
+   8.432,
+   "With snowshoes? He just stands there.",
+   [
+    [
+     "WITH SNOWSHOES?",
+     0
+    ],
+    [
+     "HE JUST STANDS.",
+     1
+    ]
+   ]
+  ],
+  [
+   11.435,
+   "Deep prints. Shallow prints.",
+   [
+    [
+     "DEEP PRINTS.",
+     0
+    ],
+    [
+     "SHALLOW PRINTS.",
+     1
+    ]
+   ]
+  ],
+  [
+   14.183,
+   "Here's why. Snow is mostly air. Press on it, and it squashes together.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "SNOW IS MOSTLY AIR.",
+     0
+    ],
+    [
+     "IT SQUASHES.",
+     1
+    ]
+   ]
+  ],
+  [
+   18.652,
+   "Bare feet press the whole weight on two small spots.",
+   [
+    [
+     "BARE FEET:",
+     0
+    ],
+    [
+     "TWO SMALL SPOTS.",
+     1
+    ]
+   ]
+  ],
+  [
+   21.8,
+   "So the snow below gives way, until enough of it is packed hard.",
+   [
+    [
+     "THE SNOW GIVES WAY,",
+     0
+    ],
+    [
+     "UNTIL IT'S",
+     1
+    ],
+    [
+     "PACKED HARD.",
+     0
+    ]
+   ]
+  ],
+  [
+   26.252,
+   "Snowshoes spread the same weight over fifteen times the area.",
+   [
+    [
+     "SNOWSHOES:",
+     0
+    ],
+    [
+     "15 TIMES",
+     1
+    ],
+    [
+     "THE AREA.",
+     0
+    ]
+   ]
+  ],
+  [
+   29.739,
+   "Each bit of snow only gets a small push. It can take that.",
+   [
+    [
+     "EACH BIT OF SNOW:",
+     0
+    ],
+    [
+     "ONLY A SMALL PUSH.",
+     1
+    ]
+   ]
+  ],
+  [
+   33.479,
+   "Camels have wide feet for sand. And tractors have wide tires for mud.",
+   [
+    [
+     "CAMELS: WIDE FEET.",
+     0
+    ],
+    [
+     "TRACTORS:",
+     1
+    ],
+    [
+     "WIDE TIRES.",
+     0
+    ]
+   ]
+  ],
+  [
+   38.732,
+   "What would high heels do on a lawn?",
+   [
+    [
+     "WHAT WOULD",
+     0
+    ],
+    [
+     "HIGH HEELS DO",
+     0
+    ],
+    [
+     "ON A LAWN?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "rustle",
+   0.3,
+   {
+    "g": 0.4
+   }
+  ],
+  [
+   "thud",
+   0.467,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   2.167,
+   {}
+  ],
+  [
+   "whoosh",
+   5.5,
+   {}
+  ],
+  [
+   "rustle",
+   5.7,
+   {
+    "g": 0.45
+   }
+  ],
+  [
+   "thud",
+   5.9,
+   {
+    "g": 0.35
+   }
+  ],
+  [
+   "whoosh",
+   8.167,
+   {}
+  ],
+  [
+   "whoosh",
+   11.167,
+   {}
+  ],
+  [
+   "whoosh",
+   11.567,
+   {
+    "d": 1.4,
+    "g": 0.15,
+    "f": 360
+   }
+  ],
+  [
+   "whoosh",
+   14.033,
+   {}
+  ],
+  [
+   "whoosh",
+   18.502,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   21.65,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   26.102,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   29.589,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   33.329,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   38.333,
+   {}
+  ]
+ ]
+}

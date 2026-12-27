@@ -1,5 +1,5 @@
-STORY=[('A',0,124,[("One nail pops it. What do a hundred do?",["ONE NAIL POPS IT.","*WHAT DO 100 DO?"])],None),
- ('W',22,85,[("One nail. Bang!",["ONE NAIL.","*BANG!"])],None),
+STORY=[('A',1,124,[("One nail pops it. What do a hundred do?",["ONE NAIL POPS IT.","*WHAT DO 100 DO?"])],None),
+ ('W',8,85,[("One nail. Bang!",["ONE NAIL.","*BANG!"])],None),
  ('X',62,114,[("A hundred nails. It just gets flat!",["A HUNDRED NAILS:","*JUST FLAT!"])],None),
  ('C',164,93,[("Put a second weight on top.",["ONE MORE WEIGHT","*ON TOP."])],None),
  ('A',172,129,[("Two pounds on a bed of nails. Still fine!",["TWO POUNDS","ON NAILS.","*STILL FINE!"])],None)]
@@ -11,4 +11,4 @@ EXPL=[("Here's why. A single nail has to hold up everything, on one tiny point."
  ("That's why a wide backpack strap feels fine, and a thin string cuts into your shoulder.",["WIDE STRAP: FINE.","*THIN STRING: OUCH."])]
 PAY=('X',190,111,"What if there were only ten nails?",["WHAT IF THERE WERE","*ONLY TEN NAILS?"])
 CHORDS=[[45,52,57,60],[43,50,55,59],[48,55,60,64],[41,48,53,57]]
-FX=[('thud',0,46/30,dict(g=.45)),('whoosh',0,48/30,dict(d=.6,g=.25,f=480)),('thud',1,24/30,dict(g=.5)),('whoosh',1,26/30,dict(d=.7,g=.28,f=480)),('rustle',2,.3,dict(d=1.,g=.2)),('thud',3,40/30,dict(g=.4))]
+FX=[('thud',0,46/30,dict(g=.45)),('whoosh',0,48/30,dict(d=.6,g=.25,f=480)),('thud',1,38/30,dict(g=.5)),('whoosh',1,40/30,dict(d=.7,g=.28,f=480)),('rustle',2,.3,dict(d=1.,g=.2)),('thud',3,40/30,dict(g=.4))]

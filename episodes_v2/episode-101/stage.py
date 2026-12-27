@@ -1,7 +1,7 @@
 """Ep 101: two rods. On the left one a small rubber ball, on the right one the same small ball sitting on a big heavy one. The small balls start at the same height; pins are pulled, both fall. Alone it comes back lower than it started; from the big ball's back it shoots up to the top. Second half: the crash once more, slower. Units: 1 = 4 cm; z 0 = desk."""
 import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,watch,tight
-BOOKS=[]; DESK_Z=0.; TOP=0.; N=330; G=245.; ZB=.20; R,r=.50,.20; H=.90; E=.85; MR=(R/r)**3; XL,XR_=-1.05,.95; ROD=6.35      # base top; balls; drop of the big ball; bounce; mass ratio; rods and their height
-RUN=[(-40,186,36,7.),(186,400,200,16.)]      # first and last frame, release, times slowed
+BOOKS=[]; DESK_Z=0.; TOP=0.; N=358; G=245.; ZB=.20; R,r=.50,.20; H=.90; E=.85; MR=(R/r)**3; XL,XR_=-1.05,.95; ROD=6.35      # base top; balls; drop of the big ball; bounce; mass ratio; rods and their height
+RUN=[(-40,186,36,7.),(186,400,228,16.)]      # first and last frame, release, times slowed
 ZS=ZB+H+2*R+r      # start of both small balls' middles
 def solve():
     O={}

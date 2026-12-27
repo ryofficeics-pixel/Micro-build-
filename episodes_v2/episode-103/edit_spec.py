@@ -1,5 +1,5 @@
 STORY=[('A',30,100,[("Do heavy things fall faster?",["DO HEAVY THINGS","*FALL FASTER?"])],None),
- ('W',0,114,[("Ball, feather. One tube has no air.",["BALL. FEATHER.","*ONE TUBE HAS NO AIR."])],None),
+ ('W',1,114,[("Ball, feather. One tube has no air.",["BALL. FEATHER.","*ONE TUBE HAS NO AIR."])],None),
  ('C',32,109,[("In air, the ball wins. Of course.",["IN AIR:","*THE BALL WINS."])],None),
  ('X',36,90,[("No air? Side by side!",["NO AIR?","*SIDE BY SIDE!"])],None),
  ('A',62,127,[("The feather over there is still falling.",["*THE OTHER FEATHER","IS STILL FALLING."])],None)]
