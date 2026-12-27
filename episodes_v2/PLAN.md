@@ -76,7 +76,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 68 | Hot and cold dye | Which glass mixes itself? | Heat makes molecules faster and drives convection | done (49.0 s, 19.8 MB) |
 | 69 | Wet thermometer in the wind | Can wind make a thermometer colder? | Evaporation takes heat | done (48.0 s, 19.9 MB) |
 | 70 | Black and white plates | Which coin drops first, black or white? | Dark surfaces absorb more light | scripted; scenes not tested |
-| 71 | Thermos | Why won't this ice melt? | Vacuum stops conduction and convection | scripted; scenes not tested |
+| 71 | Thermos | Why won't this ice melt? | Vacuum stops conduction and convection | done (47.9 s, 19.8 MB) |
 | 72 | Balloon over a flame | Why doesn't this balloon pop? | Water carries the heat away | scripted; scenes not tested |
 | 73 | Bimetal strip | Can metal bend all by itself? | Metals expand by different amounts | scripted; scenes not tested |
 | 74 | Hot lid | Why does heat open a stuck jar? | Thermal expansion | scripted; scenes not tested |
