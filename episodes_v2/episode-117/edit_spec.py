@@ -1,5 +1,5 @@
 STORY=[('A',40,95,[("Why do all sand piles have the same shape?",["WHY DO ALL SAND PILES","*HAVE THE","SAME SHAPE?"])],None),
- ('W',76,90,[("Pour a little, pour a lot. Look at the slopes!",["POUR A LITTLE,","POUR A LOT.","*LOOK AT THE SLOPES!"])],None),
+ ('W',76,111,[("Pour a little, pour a lot. Look at the slopes!",["POUR A LITTLE,","POUR A LOT.","*LOOK AT THE SLOPES!"])],None),
  ('X',160,95,[("Now lift a tube off a tall column of sand.",["A TALL COLUMN.","*LIFT THE TUBE..."])],None),
  ('C',246,75,[("The same slope again!",["*THE SAME SLOPE","AGAIN!"])],None),
  ('A',206,95,[("Three sizes, one angle.",["THREE SIZES,","*ONE ANGLE."])],None)]

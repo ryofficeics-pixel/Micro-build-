@@ -1,5 +1,5 @@
 STORY=[('A',44,90,[("Which bottle is empty first?",["*WHICH BOTTLE","IS EMPTY FIRST?"])],None),
- ('W',0,85,[("Same water. The right one gets a swirl.",["SAME WATER.","*THE RIGHT ONE","GETS A SWIRL."])],None),
+ ('W',1,103,[("Same water. The right one gets a swirl.",["SAME WATER.","*THE RIGHT ONE","GETS A SWIRL."])],None),
  ('C',56,95,[("Left: glug, glug, glug.",["LEFT:","*GLUG, GLUG,","GLUG."])],None),
  ('X',70,95,[("Right: a whirlpool, all the way down!",["RIGHT:","*A WHIRLPOOL!"])],None),
  ('A',150,120,[("The whirlpool wins, by far.",["*THE WHIRLPOOL WINS,","BY FAR."])],None)]
