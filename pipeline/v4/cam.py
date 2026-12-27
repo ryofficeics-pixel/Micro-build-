@@ -69,7 +69,7 @@ if LOCK:
         s.frame_set(f); dg=bpy.context.evaluated_depsgraph_get(); M=np.array(co.matrix_world.inverted())
         for o in mv:
             e=o.evaluated_get(dg); d_=e.data; n_=len(d_.vertices) if o.type=='MESH' else 0
-            if n_: P_=np.empty(n_*3,np.float32); d_.vertices.foreach_get('co',P_); P_=P_.reshape(-1,3)[::max(1,n_//1500)]
+            if n_: P_=np.empty(n_*3,np.float32); d_.vertices.foreach_get('co',P_); P_=P_.reshape(-1,3); P_=P_[np.random.RandomState(7).permutation(n_)[:60000]] if n_>1500 else P_
             else: P_=np.array([tuple(q) for q in e.bound_box])
             P_=P_@np.array(e.matrix_world)[:3,:3].T+np.array(e.matrix_world)[:3,3]; P_=np.concatenate([P_,dense(d_,P_)]) if n_ and n_<=1500 else P_; Q_=P_@M[:3,:3].T+M[:3,3]; ok=-Q_[:,2]>.15
             if ok.any(): z_=-Q_[ok,2]; x_=w_/2+k*Q_[ok,0]/z_; y_=h_/2-k*Q_[ok,1]/z_; bx.append((x_.min(),y_.min(),x_.max(),y_.max()))
@@ -100,6 +100,16 @@ if LOCK:
     cm=bpy.data.materials.new('mask'); cm.use_nodes=True; nt_=cm.node_tree; nt_.nodes.clear(); em=nt_.nodes.new('ShaderNodeEmission'); em.inputs[1].default_value=0; ou=nt_.nodes.new('ShaderNodeOutputMaterial'); nt_.links.new(em.outputs[0],ou.inputs[0]); card=bpy.data.objects.new('maskcard',bpy.data.meshes.new('maskcard')); s.collection.objects.link(card); card.data.materials.append(cm); card.matrix_world=Mw
     for q_ in('diffuse','glossy','transmission','shadow','volume_scatter'): setattr(card,'visible_'+q_,False)
     ALW=[]
+    def faces_(d_,W_,mx=700):
+        """points spread over the big faces of a simple mesh: with the corners alone, a shadow that partly runs off the desk lost the part on the desk (Ep 13)"""
+        o_=[]; s_=float(np.abs(np.linalg.det(W_[:3,:3])))**(1/3) or 1.
+        for q in sorted(d_.polygons,key=lambda q:-q.area)[:60]:
+            c=np.array([d_.vertices[i].co[:] for i in q.vertices]); e=c.mean(0); L=float(np.linalg.norm(c-e,axis=1).max())*s_; n=int(min(8,L/.12))
+            if n<2: break
+            for a_,b_ in zip(c,np.roll(c,-1,0)): o_+=[e+(a_+(b_-a_)*v-e)*u for u in np.linspace(.2,1.,n) for v in np.linspace(0,1,n,endpoint=False)]
+        if not o_: return np.zeros((0,3))
+        o_=np.array(o_); o_=o_[::max(1,len(o_)//mx)]; return o_@W_[:3,:3].T+W_[:3,3]
+    DIR=np.stack([np.cos(np.arange(96)*np.pi/48),np.sin(np.arange(96)*np.pi/48)])      # outermost points in 96 directions. Every few-th point of a paper strip was always one on its inner edge, so the outer edge was cut (Ep 14)
     def hulls(f,only=None):
         """pixel outlines (with blur margin) of every moving part and of its sun shadow on whatever stands still"""
         if f in HU and only is None: return HU[f]
@@ -108,10 +118,10 @@ if LOCK:
         def add(P,m):
             p,z=px(P)
             if len(p)<1: return
-            p=np.clip(p,-300,max(w_,h_)+300); m=m+float(blur(z.mean())); q=[tuple(map(float,a)) for a in p]; h=[q[i] for i in convex_hull_2d(q)] if len(q)>2 else q; out_.append((h,m))
+            p=np.clip(p,-300,max(w_,h_)+300); m=m+float(blur(z.mean())); p=p[np.unique((p@DIR).argmax(0))] if len(p)>200 else p; q=[tuple(map(float,a)) for a in p]; h=[q[i] for i in convex_hull_2d(q)] if len(q)>2 else q; out_.append((h,m))
         for o in(only if only is not None else mv):
             e=o.evaluated_get(dg); d_=e.data; n_=len(d_.vertices) if o.type=='MESH' else 0
-            if n_: P_=np.empty(n_*3,np.float32); d_.vertices.foreach_get('co',P_); P_=P_.reshape(-1,3)[::max(1,n_//1500)]
+            if n_: P_=np.empty(n_*3,np.float32); d_.vertices.foreach_get('co',P_); P_=P_.reshape(-1,3); P_=P_[np.random.RandomState(7).permutation(n_)[:60000]] if n_>1500 else P_
             else: P_=np.array([tuple(q) for q in e.bound_box])
             W_=np.array(e.matrix_world); P_=P_@W_[:3,:3].T+W_[:3,3]
             if P_[:,2].max()<-.5: continue
@@ -122,7 +132,7 @@ if LOCK:
                     h=[tuple(map(float,q)) for q in q_[i_]]; out_.append(([h[i] for i in convex_hull_2d(h)],GRW+float(blur(z_[i_].min()))))
             if SD is None or not o.visible_shadow or o.name.endswith(('strands','groom')): continue
             G_=[]
-            for p in P_[::max(1,len(P_)//160)]:
+            for p in np.concatenate([P_[::max(1,len(P_)//160)],faces_(d_,W_)] if n_ and n_<=1500 else [P_[::max(1,len(P_)//160)]]):
                 a=Vector(p)+SD*.004
                 for _ in range(10):
                     hit,loc,nr,ix,ob,mt=s.ray_cast(dg,a,SD,distance=14)
