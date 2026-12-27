@@ -245,5 +245,6 @@ c=bpy.data.cameras.new('cam'); co=bpy.data.objects.new('cam',c); col.objects.lin
 # ---------- render
 r=s.render; r.engine='CYCLES'; cy=s.cycles; cy.use_denoising=True; cy.denoiser='OPENIMAGEDENOISE'; cy.denoising_input_passes='RGB_ALBEDO_NORMAL'; cy.max_bounces=6; cy.diffuse_bounces=3; cy.glossy_bounces=3; cy.transmission_bounces=4; cy.transparent_max_bounces=24; cy.sample_clamp_indirect=6; cy.caustics_reflective=cy.caustics_refractive=False; cy.use_adaptive_sampling=True; cy.adaptive_threshold=.03
 s.view_settings.view_transform='AgX'; s.view_settings.look='AgX - Medium High Contrast'; s.view_settings.exposure=.15; r.use_motion_blur=True; r.motion_blur_shutter=.45; r.use_persistent_data=True; r.resolution_x,r.resolution_y=1080,1920
+import unwrap; q_=unwrap.fix(bpy); print('UNWRAP',len(q_),q_[:4]) if q_ else None
 bpy.ops.wm.save_as_mainfile(filepath=ED+('q' if QK else 'w')+f'{shot}.blend'); print('SAVED',shot)
 
