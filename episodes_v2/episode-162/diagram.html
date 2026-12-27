@@ -1,0 +1,18 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const LR='#e5322d',LG='#27b84a',LB='#2f62e8',YE='#ffd92e',PK='#ff4fd0',CY='#35dff0';
+const lamp=(x,y,c,on=1)=>{rect(x-38,y,76,96,INK,14);c&&disc(x,y,38,on?c:'#8a8f96',INK,9)};
+const beam=(x,y,x1,x2,yw,c,a=.34)=>al(a,()=>{X.fillStyle=c;X.beginPath();X.moveTo(x,y);X.lineTo(x1,yw);X.lineTo(x2,yw);X.closePath();X.fill()});
+const wall=()=>rect(120,440,840,46,'#fff',6,INK,9);
+const COL=[LR,LG,LB];
+const patch=(x,c,w=150)=>rect(x-w/2,446,w,34,c,4);
+const ball=(x=540,y=760,r=62)=>disc(x,y,r,'#a9adb3',INK,10);
+const chips=(a,b,c,y=700)=>{disc(270,y,110,a,INK,10);txt('+',430,y,110,INK);disc(590,y,110,b,INK,10);txt('=',745,y,110,INK);rect(815,y-105,200,210,c,20,INK,10)};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('LIGHT ADDS UP',S(0,.3,R));const c=[[430,640,LR],[650,640,LG],[540,820,LB]];X.save();disc(540,715,400,'#1a2430');X.globalCompositeOperation='lighter';c.forEach(([x,y,q],i)=>al(k(.08+i*.16,.2+i*.16),()=>{X.fillStyle=['#f00','#0f0','#00f'][i];X.beginPath();X.arc(x,y,205,0,7);X.fill()}));X.restore();al(k(.65,.78),()=>txt('white',540,703,64,INK))},
+ (r,d,k)=>{head('ONE LAMP IS BLOCKED',S(0,.4,r));wall();lamp(540,1080,LG,0);beam(250,1080,130,950,486,LR,.26);beam(830,1080,130,950,486,LB,.26);lamp(250,1080,LR);lamp(830,1080,LB);lamp(540,1080,LG);al(k(.15,.3),()=>line([[540,1040],[540,835]],LG,18));ball();al(k(.35,.5),()=>line([[250,1040],[250+290*k(.35,.6),1040-554*k(.35,.6)]],LR,18));al(k(.35,.5),()=>line([[830,1040],[830-290*k(.35,.6),1040-554*k(.35,.6)]],LB,18));al(k(.62,.75),()=>patch(540,PK))},
+ (r,d,k)=>{head('NO BLUE',S(0,.4,r));al(k(.05,.15),()=>chips(LR,LG,k(.45,.6)>.5?YE:'#fff'))},
+ (r,d,k)=>{head('NO GREEN, NO RED',S(0,.4,r));al(k(.03,.12),()=>chips(LR,LB,k(.25,.35)>.5?PK:'#fff',560));al(k(.45,.55),()=>chips(LG,LB,k(.7,.78)>.5?CY:'#fff',900))},
+ (r,d,k)=>{head('ALL THREE BLOCKED',S(0,.4,r));wall();[430,540,650].forEach((x,i)=>{line([[x,1040],[540+(x-540)*.35,836]],COL[i],18);lamp(x,1080,COL[i])});ball(540,770,74);patch(470,YE,60);patch(610,CY,60);al(k(.3,.45),()=>patch(540,'#111',100))},
+ (r,d,k)=>{head('EVERY DOT ON YOUR SCREEN',S(0,.4,r));rect(330,400,420,740,'#222b36',44,INK,12);rect(360,450,360,640,'#fff',10);let z=k(.25,.5);al(z,()=>{disc(540,770,215,'#111',INK,14);COL.forEach((c,i)=>rect(540-150+i*104,640,88,260,c,12))})}
+])}
+</script>

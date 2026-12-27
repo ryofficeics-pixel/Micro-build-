@@ -167,7 +167,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 159 | Metal cage | Why does the radio go silent in here? | Charges in metal cancel the field | planned |
 | 160 | Cup speaker | Can a paper cup play music? | Coil and magnet shake the air | planned |
 | 161 | Solar cell | How does sunlight turn a wheel? | Light sets charges moving | planned |
-| 162 | Colored shadows | Why does one ball have three colored shadows? | Red, green and blue light add up | planned |
+| 162 | Colored shadows | Why does one ball have three colored shadows? | Red, green and blue light add up | scripted |
 | 163 | Infinity mirror | How deep is this mirror? | Light bounces between two mirrors | planned |
 | 164 | Curved mirror | Can a mirror cook an egg? | A bowl shape sends light to one point | planned |
 | 165 | Vanishing glass | Where did the glass go? | Equal bending makes glass invisible | planned |
