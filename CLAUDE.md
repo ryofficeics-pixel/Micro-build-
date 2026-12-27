@@ -8,3 +8,4 @@
 - v2 (current direction): `episodes_v2/FORMAT.md`, `pipeline/v2/`; Luna + Bob only, realistic. **Hard rules: animation >=17 s + explainer >=20 s = total >=37 s; no jittery or sudden high-pitched sound; question/topic in first 3-4 s; ~20 MB.** Finish with `pipeline/v4/finish.py` (enforces them). List: `episodes_v2/PLAN.md` (target: Eps 1-255, "until the physics laws run out", operator 2026-12-27; look at every contact sheet before sending). The 1350-frame rules above are for v1 only.
 - Prototype characters tagged `mb_status=PROTOTYPE-NOT-APPROVED`; don't mark production-ready.
 - Branch: `ccr-1b6e8146-lxehy7`. No PR unless asked.
+- Every finished v2 episode also goes to the operator's Drive folder `1tQUeurdpba8EEzi7lcfVbll27mMIysvE` (operator 2026-12-27). Connector limit ~7 MB: `pipeline/v4/small.sh IN OUT`, upload as `MICRO_BUILD_EPNNN_small.mp4`; the ~20 MB master is sent in chat.
