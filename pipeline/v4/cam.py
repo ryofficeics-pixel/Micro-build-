@@ -110,6 +110,7 @@ if LOCK:
         if not o_: return np.zeros((0,3))
         o_=np.array(o_); o_=o_[::max(1,len(o_)//mx)]; return o_@W_[:3,:3].T+W_[:3,3]
     DIR=np.stack([np.cos(np.arange(96)*np.pi/48),np.sin(np.arange(96)*np.pi/48)])      # outermost points in 96 directions. Every few-th point of a paper strip was always one on its inner edge, so the outer edge was cut (Ep 14)
+    D3=np.random.RandomState(3).normal(0,1,(3,120)); D3=np.concatenate([D3,np.array([(x,y,-z) for x in(-1,0,1) for y in(-1,0,1) for z in(.05,.3,1)]).T],1)      # directions for the outermost points: of a dense mesh the random ones all lay on its top, so the shadow of its foot was lost (Ep 108)
     def hulls(f,only=None):
         """pixel outlines (with blur margin) of every moving part and of its sun shadow on whatever stands still"""
         if f in HU and only is None: return HU[f]
@@ -132,7 +133,7 @@ if LOCK:
                     h=[tuple(map(float,q)) for q in q_[i_]]; out_.append(([h[i] for i in convex_hull_2d(h)],GRW+float(blur(z_[i_].min()))))
             if SD is None or not o.visible_shadow or o.name.endswith(('strands','groom')): continue
             G_=[]
-            for p in np.concatenate([P_[::max(1,len(P_)//160)],faces_(d_,W_)] if n_ and n_<=1500 else [P_[::max(1,len(P_)//160)]]):
+            for p in np.concatenate([P_[::max(1,len(P_)//160)],faces_(d_,W_)] if n_ and n_<=1500 else [P_[::max(1,len(P_)//160)],P_[np.unique((P_@D3).argmax(0))]]):
                 a=Vector(p)+SD*.004
                 for _ in range(16):
                     hit,loc,nr,ix,ob,mt=s.ray_cast(dg,a,SD,distance=14)
