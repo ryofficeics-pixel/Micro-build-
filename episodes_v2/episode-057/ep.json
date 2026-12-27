@@ -1,0 +1,421 @@
+{
+ "dur": 45.4,
+ "out": "MICRO_BUILD_EP057.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   100,
+   61,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   1,
+   103,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   24,
+   127,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   118,
+   89,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   180,
+   59,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   846
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   130,
+   77,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   60
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Can salt lift an egg?",
+   [
+    [
+     "CAN SALT",
+     0
+    ],
+    [
+     "LIFT AN EGG?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.312,
+   "Two eggs in fresh water. Both lie on the bottom.",
+   [
+    [
+     "TWO EGGS,",
+     0
+    ],
+    [
+     "FRESH WATER.",
+     0
+    ],
+    [
+     "BOTH SINK.",
+     1
+    ]
+   ]
+  ],
+  [
+   5.733,
+   "Left, more fresh water. Right, very salty water.",
+   [
+    [
+     "LEFT: FRESH WATER.",
+     0
+    ],
+    [
+     "RIGHT: VERY",
+     1
+    ],
+    [
+     "SALTY WATER.",
+     0
+    ]
+   ]
+  ],
+  [
+   9.972,
+   "Look. The right egg lets go of the floor.",
+   [
+    [
+     "LOOK.",
+     0
+    ],
+    [
+     "THE RIGHT EGG",
+     1
+    ],
+    [
+     "LETS GO.",
+     0
+    ]
+   ]
+  ],
+  [
+   12.936,
+   "The left one stays.",
+   [
+    [
+     "THE LEFT ONE STAYS.",
+     1
+    ]
+   ]
+  ],
+  [
+   14.783,
+   "Here's why. Take one egg, and the same space of water. The egg is a bit heavier.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "SAME SPACE:",
+     0
+    ],
+    [
+     "EGG VS WATER.",
+     0
+    ],
+    [
+     "THE EGG IS HEAVIER.",
+     1
+    ]
+   ]
+  ],
+  [
+   20.32,
+   "So fresh water can't quite hold it up. The egg sinks.",
+   [
+    [
+     "FRESH WATER",
+     0
+    ],
+    [
+     "CAN'T HOLD IT.",
+     0
+    ],
+    [
+     "IT SINKS.",
+     1
+    ]
+   ]
+  ],
+  [
+   23.86,
+   "Salt slips in between the water. The same space now weighs more.",
+   [
+    [
+     "SALT SLIPS IN.",
+     0
+    ],
+    [
+     "SAME SPACE,",
+     1
+    ],
+    [
+     "MORE WEIGHT.",
+     0
+    ]
+   ]
+  ],
+  [
+   28.14,
+   "Salty water is now heavier than the egg. So the egg gets pushed up.",
+   [
+    [
+     "NOW THE WATER",
+     0
+    ],
+    [
+     "IS HEAVIER.",
+     0
+    ],
+    [
+     "THE EGG GOES UP.",
+     1
+    ]
+   ]
+  ],
+  [
+   32.445,
+   "The Dead Sea is so salty that people float with no effort.",
+   [
+    [
+     "THE DEAD SEA",
+     0
+    ],
+    [
+     "IS SO SALTY,",
+     0
+    ],
+    [
+     "PEOPLE JUST FLOAT.",
+     1
+    ]
+   ]
+  ],
+  [
+   36.391,
+   "Try it. One glass, one egg, and about six spoons of salt. Stir, and wait.",
+   [
+    [
+     "TRY IT.",
+     1
+    ],
+    [
+     "GLASS, EGG,",
+     0
+    ],
+    [
+     "6 SPOONS OF SALT.",
+     0
+    ],
+    [
+     "STIR, AND WAIT.",
+     1
+    ]
+   ]
+  ],
+  [
+   43.228,
+   "Would a potato float too?",
+   [
+    [
+     "WOULD A POTATO",
+     0
+    ],
+    [
+     "FLOAT TOO?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "splash",
+   0.1,
+   {
+    "g": 0.25
+   }
+  ],
+  [
+   "whoosh",
+   2.033,
+   {}
+  ],
+  [
+   "whoosh",
+   5.467,
+   {}
+  ],
+  [
+   "splash",
+   5.933,
+   {
+    "g": 0.4
+   }
+  ],
+  [
+   "splash",
+   6.867,
+   {
+    "g": 0.25
+   }
+  ],
+  [
+   "whoosh",
+   9.7,
+   {}
+  ],
+  [
+   "whoosh",
+   12.667,
+   {}
+  ],
+  [
+   "whoosh",
+   14.633,
+   {}
+  ],
+  [
+   "whoosh",
+   20.17,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   23.71,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   27.99,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   32.295,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   36.241,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   42.833,
+   {}
+  ]
+ ]
+}

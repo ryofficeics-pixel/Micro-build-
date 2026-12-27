@@ -1,5 +1,5 @@
 STORY=[('A',38,120,[("What can crush a can without touching it?",["WHAT CAN","CRUSH A CAN","*WITHOUT TOUCHING IT?"])],None),
- ('W',1,150,[("This can is hot, and full of steam. Down it goes, into cold water.",["HOT CAN,","FULL OF STEAM.","*INTO COLD WATER."])],None),
+ ('W',1,156,[("This can is hot, and full of steam. Down it goes, into cold water.",["HOT CAN,","FULL OF STEAM.","*INTO COLD WATER."])],None),
  ('X',50,130,[("Wait for it.",["*WAIT FOR IT."])],None),
  ('C',58,130,[("Nobody touched it. Crushed flat.",["NOBODY TOUCHED IT.","*CRUSHED."])],None),
  ('A',110,130,[("So who did it?",["*SO WHO DID IT?"])],None)]

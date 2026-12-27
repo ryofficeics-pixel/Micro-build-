@@ -1,0 +1,503 @@
+{
+ "dur": 47.8,
+ "out": "MICRO_BUILD_EP059.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   104,
+   66,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   137,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   12,
+   105,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   80,
+   106,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   150,
+   57,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   897
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   50,
+   66,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   43,
+   50,
+   55,
+   62
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Can liquids stack like a cake?",
+   [
+    [
+     "CAN LIQUIDS",
+     0
+    ],
+    [
+     "STACK LIKE A CAKE?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.388,
+   "Honey, dish soap, water, oil. Now drop five balls.",
+   [
+    [
+     "HONEY, DISH SOAP,",
+     0
+    ],
+    [
+     "WATER, OIL.",
+     0
+    ],
+    [
+     "NOW DROP FIVE BALLS.",
+     1
+    ]
+   ]
+  ],
+  [
+   6.949,
+   "Steel goes to the floor. Red stops on the honey.",
+   [
+    [
+     "STEEL: THE FLOOR.",
+     0
+    ],
+    [
+     "RED: ON THE HONEY.",
+     1
+    ]
+   ]
+  ],
+  [
+   10.448,
+   "White, wood, cork. A new floor for each.",
+   [
+    [
+     "WHITE. WOOD. CORK.",
+     0
+    ],
+    [
+     "A NEW FLOOR",
+     1
+    ],
+    [
+     "FOR EACH.",
+     0
+    ]
+   ]
+  ],
+  [
+   13.98,
+   "Five balls, five floors.",
+   [
+    [
+     "FIVE BALLS,",
+     1
+    ],
+    [
+     "FIVE FLOORS.",
+     0
+    ]
+   ]
+  ],
+  [
+   15.85,
+   "Here's why. Fill the same cup with each liquid, and weigh it. Honey is the heaviest.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "SAME CUP,",
+     0
+    ],
+    [
+     "DIFFERENT WEIGHT.",
+     0
+    ],
+    [
+     "HONEY WINS.",
+     1
+    ]
+   ]
+  ],
+  [
+   21.95,
+   "That's density. How much stuff is packed into the same space.",
+   [
+    [
+     "THAT'S DENSITY.",
+     0
+    ],
+    [
+     "HOW MUCH STUFF",
+     1
+    ],
+    [
+     "IN THE SAME SPACE.",
+     0
+    ]
+   ]
+  ],
+  [
+   26.03,
+   "Heavier liquid slides under lighter liquid. So the layers sort themselves.",
+   [
+    [
+     "HEAVY SLIDES",
+     0
+    ],
+    [
+     "UNDER LIGHT.",
+     0
+    ],
+    [
+     "LAYERS SORT",
+     1
+    ],
+    [
+     "THEMSELVES.",
+     0
+    ]
+   ]
+  ],
+  [
+   30.56,
+   "A ball falls until the liquid below is denser than the ball. Then it stops.",
+   [
+    [
+     "A BALL FALLS UNTIL",
+     0
+    ],
+    [
+     "THE LIQUID BELOW",
+     0
+    ],
+    [
+     "IS DENSER.",
+     1
+    ]
+   ]
+  ],
+  [
+   35.36,
+   "The sea does this too. Cold, salty water hides under warm water.",
+   [
+    [
+     "THE SEA DOES IT.",
+     0
+    ],
+    [
+     "WARM ON TOP,",
+     0
+    ],
+    [
+     "COLD, SALTY",
+     1
+    ],
+    [
+     "WATER BELOW.",
+     0
+    ]
+   ]
+  ],
+  [
+   40.091,
+   "Try it. Pour slowly, over the back of a spoon. Honey first, oil last.",
+   [
+    [
+     "TRY IT.",
+     1
+    ],
+    [
+     "POUR SLOWLY,",
+     0
+    ],
+    [
+     "OVER A SPOON.",
+     0
+    ],
+    [
+     "HONEY FIRST,",
+     1
+    ],
+    [
+     "OIL LAST.",
+     0
+    ]
+   ]
+  ],
+  [
+   45.907,
+   "Where would a grape stop?",
+   [
+    [
+     "WHERE WOULD",
+     0
+    ],
+    [
+     "A GRAPE STOP?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "splash",
+   0.767,
+   {
+    "g": 0.4
+   }
+  ],
+  [
+   "splash",
+   1.7,
+   {
+    "g": 0.4
+   }
+  ],
+  [
+   "whoosh",
+   2.2,
+   {}
+  ],
+  [
+   "splash",
+   2.8,
+   {
+    "g": 0.4
+   }
+  ],
+  [
+   "splash",
+   4.0,
+   {
+    "g": 0.4
+   }
+  ],
+  [
+   "splash",
+   5.2,
+   {
+    "g": 0.4
+   }
+  ],
+  [
+   "whoosh",
+   6.767,
+   {}
+  ],
+  [
+   "splash",
+   7.0,
+   {
+    "g": 0.4
+   }
+  ],
+  [
+   "splash",
+   8.2,
+   {
+    "g": 0.4
+   }
+  ],
+  [
+   "splash",
+   9.4,
+   {
+    "g": 0.4
+   }
+  ],
+  [
+   "whoosh",
+   10.267,
+   {}
+  ],
+  [
+   "splash",
+   10.633,
+   {
+    "g": 0.4
+   }
+  ],
+  [
+   "splash",
+   11.833,
+   {
+    "g": 0.4
+   }
+  ],
+  [
+   "splash",
+   12.767,
+   {
+    "g": 0.4
+   }
+  ],
+  [
+   "whoosh",
+   13.8,
+   {}
+  ],
+  [
+   "whoosh",
+   15.7,
+   {}
+  ],
+  [
+   "whoosh",
+   21.8,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   25.88,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   30.41,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   35.21,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   39.941,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   45.6,
+   {}
+  ],
+  [
+   "splash",
+   45.767,
+   {
+    "g": 0.32
+   }
+  ],
+  [
+   "splash",
+   46.967,
+   {
+    "g": 0.32
+   }
+  ]
+ ]
+}

@@ -1,0 +1,439 @@
+{
+ "dur": 45.233,
+ "out": "MICRO_BUILD_EP053.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   24,
+   75,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   1,
+   124,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   50,
+   96,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   104,
+   92,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   56,
+   54,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   841
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   44,
+   75,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   45,
+   52,
+   57,
+   64
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Why won't a flat sheet fly far?",
+   [
+    [
+     "WHY WON'T",
+     0
+    ],
+    [
+     "A FLAT SHEET",
+     0
+    ],
+    [
+     "FLY FAR?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.744,
+   "Same paper, same size. One is folded.",
+   [
+    [
+     "SAME PAPER,",
+     0
+    ],
+    [
+     "SAME SIZE.",
+     0
+    ],
+    [
+     "ONE IS FOLDED.",
+     1
+    ]
+   ]
+  ],
+  [
+   6.878,
+   "The folded one dives, and swoops.",
+   [
+    [
+     "THE FOLDED ONE",
+     0
+    ],
+    [
+     "DIVES, AND SWOOPS.",
+     1
+    ]
+   ]
+  ],
+  [
+   10.077,
+   "The flat one rocks, tips, and drops.",
+   [
+    [
+     "THE FLAT ONE",
+     0
+    ],
+    [
+     "ROCKS, TIPS,",
+     0
+    ],
+    [
+     "AND DROPS.",
+     1
+    ]
+   ]
+  ],
+  [
+   13.132,
+   "Look at that nose.",
+   [
+    [
+     "LOOK AT THAT NOSE.",
+     1
+    ]
+   ]
+  ],
+  [
+   14.85,
+   "Here's why. A sheet has its weight in the middle. But the air pushes near the front edge.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "WEIGHT IN THE MIDDLE,",
+     0
+    ],
+    [
+     "AIR PUSHES",
+     1
+    ],
+    [
+     "NEAR THE FRONT.",
+     0
+    ]
+   ]
+  ],
+  [
+   20.303,
+   "So the air tips it up. It stalls, slides back, and tips the other way.",
+   [
+    [
+     "THE AIR TIPS IT UP.",
+     0
+    ],
+    [
+     "IT STALLS,",
+     0
+    ],
+    [
+     "SLIDES BACK,",
+     0
+    ],
+    [
+     "AND TIPS AGAIN.",
+     1
+    ]
+   ]
+  ],
+  [
+   25.133,
+   "Folding puts many layers in the nose. Now the weight sits in front.",
+   [
+    [
+     "FOLDS PUT LAYERS",
+     0
+    ],
+    [
+     "IN THE NOSE.",
+     0
+    ],
+    [
+     "WEIGHT IN FRONT.",
+     1
+    ]
+   ]
+  ],
+  [
+   29.156,
+   "If the nose swings up, the air pushes the tail back in line. Like an arrow.",
+   [
+    [
+     "NOSE SWINGS UP?",
+     0
+    ],
+    [
+     "AIR PUSHES THE TAIL",
+     1
+    ],
+    [
+     "BACK IN LINE.",
+     0
+    ]
+   ]
+  ],
+  [
+   33.875,
+   "Kept straight, the wings can trade falling for flying.",
+   [
+    [
+     "KEPT STRAIGHT,",
+     0
+    ],
+    [
+     "WINGS TRADE FALLING",
+     1
+    ],
+    [
+     "FOR FLYING.",
+     0
+    ]
+   ]
+  ],
+  [
+   37.246,
+   "Try it. Drop a flat sheet and a paper plane. Then add a paper clip to the nose.",
+   [
+    [
+     "TRY IT.",
+     1
+    ],
+    [
+     "FLAT SHEET VS PLANE.",
+     0
+    ],
+    [
+     "THEN ADD A PAPER",
+     1
+    ],
+    [
+     "CLIP TO THE NOSE.",
+     0
+    ]
+   ]
+  ],
+  [
+   43.097,
+   "How far does yours fly?",
+   [
+    [
+     "HOW FAR",
+     0
+    ],
+    [
+     "DOES YOURS FLY?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   2.5,
+   {}
+  ],
+  [
+   "pop",
+   3.467,
+   {
+    "f": 260,
+    "g": 0.6
+   }
+  ],
+  [
+   "whoosh",
+   6.633,
+   {}
+  ],
+  [
+   "whoosh",
+   8.3,
+   {
+    "d": 1.4,
+    "g": 0.7,
+    "f": 700
+   }
+  ],
+  [
+   "whoosh",
+   9.833,
+   {}
+  ],
+  [
+   "whoosh",
+   12.9,
+   {}
+  ],
+  [
+   "whoosh",
+   14.3,
+   {
+    "d": 1.4,
+    "g": 0.6,
+    "f": 700
+   }
+  ],
+  [
+   "whoosh",
+   14.7,
+   {}
+  ],
+  [
+   "whoosh",
+   20.153,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   24.983,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   29.006,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   33.725,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   37.096,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   42.733,
+   {}
+  ],
+  [
+   "whoosh",
+   44.6,
+   {
+    "d": 1.4,
+    "g": 0.56,
+    "f": 700
+   }
+  ]
+ ]
+}

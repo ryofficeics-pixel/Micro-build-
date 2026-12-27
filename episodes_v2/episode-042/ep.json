@@ -1,0 +1,413 @@
+{
+ "dur": 43.967,
+ "out": "MICRO_BUILD_EP042.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   1,
+   63,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   1,
+   101,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   122,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   36,
+   100,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   60,
+   53,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   803
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   30,
+   77,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Can a tiny hole take a picture?",
+   [
+    [
+     "CAN A TINY HOLE",
+     0
+    ],
+    [
+     "TAKE A PICTURE?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.352,
+   "No lens. And there is Bob, upside down.",
+   [
+    [
+     "NO LENS.",
+     0
+    ],
+    [
+     "BOB, UPSIDE DOWN.",
+     1
+    ]
+   ]
+  ],
+  [
+   5.714,
+   "Follow the light. His hat goes low, his boots go high.",
+   [
+    [
+     "FOLLOW THE LIGHT.",
+     0
+    ],
+    [
+     "HAT GOES LOW,",
+     0
+    ],
+    [
+     "BOOTS GO HIGH.",
+     1
+    ]
+   ]
+  ],
+  [
+   9.787,
+   "Pull the paper back. The picture grows.",
+   [
+    [
+     "PULL THE PAPER BACK.",
+     0
+    ],
+    [
+     "THE PICTURE",
+     1
+    ],
+    [
+     "GROWS.",
+     0
+    ]
+   ]
+  ],
+  [
+   13.17,
+   "And he moves!",
+   [
+    [
+     "AND HE MOVES!",
+     1
+    ]
+   ]
+  ],
+  [
+   14.783,
+   "Here's why. Light leaves every spot of Bob, in every direction.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "LIGHT LEAVES",
+     0
+    ],
+    [
+     "EVERY SPOT.",
+     0
+    ],
+    [
+     "IN EVERY DIRECTION.",
+     1
+    ]
+   ]
+  ],
+  [
+   19.436,
+   "On bare paper it all lands everywhere. So you just see a blur of light.",
+   [
+    [
+     "ON BARE PAPER",
+     0
+    ],
+    [
+     "IT ALL MIXES.",
+     0
+    ],
+    [
+     "NO PICTURE.",
+     1
+    ]
+   ]
+  ],
+  [
+   24.238,
+   "The tiny hole lets only one thin ray through from each spot.",
+   [
+    [
+     "THE HOLE LETS",
+     0
+    ],
+    [
+     "ONE THIN RAY",
+     1
+    ],
+    [
+     "FROM EACH SPOT.",
+     0
+    ]
+   ]
+  ],
+  [
+   28.198,
+   "Straight lines cross in the hole. So top becomes bottom.",
+   [
+    [
+     "STRAIGHT LINES",
+     0
+    ],
+    [
+     "CROSS IN THE HOLE.",
+     0
+    ],
+    [
+     "TOP BECOMES",
+     1
+    ],
+    [
+     "BOTTOM.",
+     0
+    ]
+   ]
+  ],
+  [
+   32.177,
+   "Your eye does this too. Your brain turns the picture back up.",
+   [
+    [
+     "YOUR EYE",
+     0
+    ],
+    [
+     "DOES IT TOO.",
+     0
+    ],
+    [
+     "YOUR BRAIN",
+     1
+    ],
+    [
+     "TURNS IT BACK.",
+     0
+    ]
+   ]
+  ],
+  [
+   35.773,
+   "Try it. A box, a pinhole, and baking paper. Point it at a bright window.",
+   [
+    [
+     "TRY IT.",
+     1
+    ],
+    [
+     "A BOX, A PINHOLE,",
+     0
+    ],
+    [
+     "AND BAKING PAPER.",
+     0
+    ],
+    [
+     "FACE A BRIGHT",
+     1
+    ],
+    [
+     "WINDOW.",
+     0
+    ]
+   ]
+  ],
+  [
+   41.767,
+   "What if you make two holes?",
+   [
+    [
+     "WHAT IF YOU MAKE",
+     0
+    ],
+    [
+     "TWO HOLES?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   2.1,
+   {}
+  ],
+  [
+   "whoosh",
+   5.467,
+   {}
+  ],
+  [
+   "whoosh",
+   9.533,
+   {}
+  ],
+  [
+   "whoosh",
+   12.867,
+   {}
+  ],
+  [
+   "whoosh",
+   14.633,
+   {}
+  ],
+  [
+   "whoosh",
+   19.286,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "pop",
+   20.086,
+   {}
+  ],
+  [
+   "whoosh",
+   24.088,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   28.048,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   32.027,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   35.623,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   41.4,
+   {}
+  ]
+ ]
+}
