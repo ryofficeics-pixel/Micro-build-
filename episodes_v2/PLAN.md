@@ -1,6 +1,6 @@
-# Episodes 1-120
+# Episodes 1-180
 
-Target extended to Ep 120 by the operator on 2026-12-25. Same hard rules.
+Target extended to Ep 120 by the operator on 2026-12-25, to Ep 180 on 2026-12-27. Same hard rules.
 
 Luna and Bob only. One law each. The number shown on screen is calculated per episode and written in its README before rendering.
 
@@ -126,3 +126,63 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 118 | Honey rope | Why does honey coil up like a rope? | Viscous buckling | scripted; scenes not tested |
 | 119 | Polariser pair | How can two clear sheets make darkness? | Polarised light | scripted; scenes not tested |
 | 120 | Everything together | Can one marble light up a lamp? | Energy changes form, it is never lost | scripted; scenes not tested |
+| 121 | Yo-yo | How does a yo-yo climb back up? | Falling energy hides in spin | planned |
+| 122 | Tippe top | Why does this top flip itself over? | Friction tips a spinning body | planned |
+| 123 | Rattleback | Why won't it spin the other way? | Uneven shape turns spin into wobble | planned |
+| 124 | Two fingers, one ruler | Why do two fingers always meet in the middle? | Friction follows weight | planned |
+| 125 | Double cone | Can something roll uphill? | The centre of mass still goes down | planned |
+| 126 | Three slides | Which slide is fastest: straight, steep or curved? | Curve of fastest descent | planned |
+| 127 | Pendulum wave | How do fifteen balls turn into a snake? | Each length keeps its own time | planned |
+| 128 | Foucault pendulum | Can a swing prove the Earth turns? | The swing keeps its direction | planned |
+| 129 | Double pendulum | Why can't anyone predict this swing? | Chaos: tiny differences grow | planned |
+| 130 | Heavy ball and nose | Would you dare to stand here? | A free swing never comes back higher | planned |
+| 131 | Chain fountain | Why does this chain leap out of the glass? | The links kick off the pile | planned |
+| 132 | Rope round a post | Can one thumb hold back a giant? | Rope friction multiplies with every turn | planned |
+| 133 | Arch bridge | Can a bridge stand with no glue? | Weight squeezes the stones together | planned |
+| 134 | Leonardo bridge | Can sticks hold you with no nails? | Woven beams lock under load | planned |
+| 135 | Suspension bridge | How can string hold up a road? | Cables carry pull to the towers | planned |
+| 136 | Tensegrity table | What is holding this table up? | Strings in tension | planned |
+| 137 | Glass teardrop | Why can't a hammer break this glass? | Squeezed skin, stretched core | planned |
+| 138 | Spaghetti snap | Why does spaghetti never break in two? | A second wave breaks it again | planned |
+| 139 | Whip | What makes a whip crack? | Energy runs into an ever lighter tip | planned |
+| 140 | Trebuchet | How did castles get hit from so far away? | A falling weight and a long arm | planned |
+| 141 | Heron's fountain | Can a fountain run with no pump? | Falling water squeezes air | planned |
+| 142 | Archimedes screw | Can a screw lift water? | A turning ramp carries water up | planned |
+| 143 | Water wheel | Can falling water do your work? | Height turns into turning force | planned |
+| 144 | Narrow pipe | Where does water push the least? | Faster flow, lower pressure | planned |
+| 145 | Smoke ring | Can you throw a piece of air? | Vortex rings hold together | planned |
+| 146 | Cup glider | Why does a spinning cup fly? | Spin bends the air: Magnus effect | planned |
+| 147 | Tap stream | Why does falling water get thinner? | Same flow, higher speed | planned |
+| 148 | Splash crown | What makes a drop wear a crown? | Surface tension breaks up the rim | planned |
+| 149 | Hot pan drop | Why does water skate on a hot pan? | Leidenfrost steam cushion | planned |
+| 150 | Soap film cube | What shape does soap choose? | The smallest surface wins | planned |
+| 151 | Two balloons | Small and big joined: which one shrinks? | Small bubbles press harder | planned |
+| 152 | Floating cereal | Why do floating bits find each other? | Curved water pulls them together | planned |
+| 153 | Soap boat | Can soap drive a boat? | Uneven surface tension pulls | planned |
+| 154 | Ferrofluid | Can a liquid grow spikes? | Magnetism against surface tension | planned |
+| 155 | Floating graphite | Can something float forever with no power? | Diamagnetism pushes away | planned |
+| 156 | Magnet cannon | Slow ball in: why does a fast one come out? | Magnetic energy turns into speed | planned |
+| 157 | Shake torch | Can shaking make light? | A moving magnet drives a current | planned |
+| 158 | Lamp with no wire | Can a lamp glow with no wire? | A changing field crosses the gap | planned |
+| 159 | Metal cage | Why does the radio go silent in here? | Charges in metal cancel the field | planned |
+| 160 | Cup speaker | Can a paper cup play music? | Coil and magnet shake the air | planned |
+| 161 | Solar cell | How does sunlight turn a wheel? | Light sets charges moving | planned |
+| 162 | Colored shadows | Why does one ball have three colored shadows? | Red, green and blue light add up | planned |
+| 163 | Infinity mirror | How deep is this mirror? | Light bounces between two mirrors | planned |
+| 164 | Curved mirror | Can a mirror cook an egg? | A bowl shape sends light to one point | planned |
+| 165 | Vanishing glass | Where did the glass go? | Equal bending makes glass invisible | planned |
+| 166 | Moire lines | Where do these moving waves come from? | Two patterns beat together | planned |
+| 167 | Backward wheel | Why does this wheel turn backwards? | Flashes sample the motion | planned |
+| 168 | Zoetrope | How do still pictures come alive? | The eye joins quick pictures | planned |
+| 169 | Glow stick | Which one glows brighter, hot or cold? | Heat speeds up reactions | planned |
+| 170 | Sky in a glass | Can you make a sunset in a glass? | Small bits scatter blue most | planned |
+| 171 | Glowing tonic | Why does this drink glow? | Fluorescence turns UV into blue | planned |
+| 172 | Passing siren | Why does a siren drop as it passes? | Doppler effect | planned |
+| 173 | Two notes | Why do two notes wobble together? | Beats | planned |
+| 174 | Singing glass | Can one finger make a glass sing? | Stick and slip feed a resonance | planned |
+| 175 | Whisper dishes | Can you hear a whisper across a room? | Curved dishes focus sound | planned |
+| 176 | Little pushes | Can tiny pushes move a giant? | Resonance: push in time | planned |
+| 177 | Popcorn | What makes popcorn pop? | Trapped steam bursts the shell | planned |
+| 178 | Hand warmer | How can a liquid freeze and get hot? | Crystals give back their heat | planned |
+| 179 | Rice and stick | Can one stick lift a jar of rice? | Packed grains jam and grip | planned |
+| 180 | Coffee cup engine | Can a hot cup run a machine? | Stirling engine: heat flowing to cold does work | planned |
