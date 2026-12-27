@@ -1,6 +1,6 @@
 """Ep 99: two equal wheels, each hung by a string at one end of its axle and propped level at the other. The left one stands still, the right one spins. The props are drawn away: the left one flops down, the right one stays up and walks round in a circle. Units: 1 = 4 cm; z 0 = desk."""
 import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,watch,tight
-BOOKS=[]; DESK_Z=0.; TOP=0.; N=300; SLOW=3.; G=245.; RW=.92; D=.52; ZP=3.35; XL,XR_=-1.38,1.38; REL=36; OM=48.; ZT=5.35      # wheel radius; string to wheel; height of the string's end; places; release; spin (rad/s); crossbar
+BOOKS=[]; DESK_Z=0.; TOP=0.; N=333; SLOW=3.; G=245.; RW=.92; D=.52; ZP=3.35; XL,XR_=-1.38,1.38; REL=69; OM=48.; ZT=5.35      # wheel radius; string to wheel; height of the string's end; places; release; spin (rad/s); crossbar
 I3=.90*RW**2; I1=.5*I3+D*D+.01      # per gram: about the axle, across it at the string's end
 def solve(om):
     n=np.array([0.,-1.,0.]); R=np.array([[1.,0,0],[0,0,-1],[0,1,0]]).T; L=I3*om*n; O=[]; sub=120; dt=1/30/SLOW/sub; g=np.array([0,0,-G])      # R's third column = axle

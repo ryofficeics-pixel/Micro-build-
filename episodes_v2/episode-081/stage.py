@@ -1,6 +1,6 @@
 """Ep 81: a battery stands on a magnet; a bent copper wire balances on top and brushes the magnet below. Current runs down the wire through the magnet's field and is pushed sideways: it spins. The second motor has its magnet turned over and spins the other way. Units: 1 = 4 cm; z 0 = desk."""
 import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,watch,clips,curve,tight
-BOOKS=[]; DESK_Z=0.; TOP=0.; N=290; SLOW=2.; DX=1.28; REL=(46,132); RB,HB,RM,HM,ZB=.39,1.42,.42,.24,.08; ZN=ZB+HM+HB+.07; RW=.020      # motors; release frames; battery, magnet, board; top of the battery's nub; wire
+BOOKS=[]; DESK_Z=0.; TOP=0.; N=363; SLOW=2.; DX=1.28; REL=(119,205); RB,HB,RM,HM,ZB=.39,1.42,.42,.24,.08; ZN=ZB+HM+HB+.07; RW=.020      # motors; release frames; battery, magnet, board; top of the battery's nub; wire
 VB,RO=1.45,.42; PHI=.33*math.pi*(RM*.04)**2; LEN=.20; MW=math.pi*(RW*.04)**2*LEN*8900; IW=MW*(.82*.04)**2*.72; FR=5.0e-5; CR=2.6e-6      # volts, ohms; flux of the magnet; wire's mass and inertia; rubbing and air drag
 def solve(rel,sg):
     a=w=0.; O=[]
