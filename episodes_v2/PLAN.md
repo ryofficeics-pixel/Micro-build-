@@ -131,8 +131,8 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 123 | Rattleback | Why won't it spin the other way? | Uneven shape turns spin into wobble | planned |
 | 124 | Two fingers, one ruler | Can you find the middle with your eyes closed? | Friction follows weight | scripted |
 | 125 | Double cone | Can something roll uphill? | The centre of mass still goes down | scripted |
-| 126 | Three slides | Which slide is fastest: straight, steep or curved? | Curve of fastest descent | planned |
-| 127 | Pendulum wave | How do fifteen balls turn into a snake? | Each length keeps its own time | planned |
+| 126 | Three slides | Which slide is fastest: straight, steep or curved? | Curve of fastest descent | scripted |
+| 127 | Pendulum wave | How do twelve balls turn into a snake? | Each length keeps its own time | scripted |
 | 128 | Foucault pendulum | Can a swing prove the Earth turns? | The swing keeps its direction | planned |
 | 129 | Double pendulum | Why can't anyone predict this swing? | Chaos: tiny differences grow | planned |
 | 130 | Heavy ball and nose | Would you dare to stand here? | A free swing never comes back higher | planned |
