@@ -1,6 +1,6 @@
 """Ep 102: two eggs fall from the same height: one onto a stone block, one into a loose sheet held at its corners by four springy rods. The stone breaks its egg; the sheet gives way, stops the other egg gently and rocks it. Units: 1 = 4 cm; z 0 = desk."""
 import sys,os,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,watch,tight
-BOOKS=[]; DESK_Z=0.; TOP=0.; N=300; SLOW=5.; G=245.; REL=34; EA,EB=.70,.545; XE,XC=-1.55,1.55; D0=1.04; HP=2.95      # egg half length, half width; places; half distance of the rods; their height
+BOOKS=[]; DESK_Z=0.; TOP=0.; N=338; SLOW=5.; G=245.; REL=72; EA,EB=.70,.545; XE,XC=-1.55,1.55; D0=1.04; HP=2.95      # egg half length, half width; places; half distance of the rods; their height
 NG=33; SIDE=2.75; MC=6.; ME=57.; KP=16000.; WP=300.      # sheet: points a side, length, grams (a little heavy, for the sums); egg grams; rod stiffness (g/s2) and way it is damped
 CACHE=os.path.join(os.environ.get('MB_V2_WORK','/tmp'),'v4/ep102/sheet_v3.npz')
 def rq(q): w,x,y,z=q; return np.array([[1-2*(y*y+z*z),2*(x*y-z*w),2*(x*z+y*w)],[2*(x*y+z*w),1-2*(x*x+z*z),2*(y*z-x*w)],[2*(x*z-y*w),2*(y*z+x*w),1-2*(x*x+y*y)]])

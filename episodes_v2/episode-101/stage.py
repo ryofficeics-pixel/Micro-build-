@@ -1,7 +1,7 @@
 """Ep 101: two rods. On the left one a small rubber ball, on the right one the same small ball sitting on a big heavy one. The small balls start at the same height; pins are pulled, both fall. Alone it comes back lower than it started; from the big ball's back it shoots up to the top. Second half: the crash once more, slower. Units: 1 = 4 cm; z 0 = desk."""
 import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,watch,tight
-BOOKS=[]; DESK_Z=0.; TOP=0.; N=358; G=245.; ZB=.20; R,r=.50,.20; H=.90; E=.85; MR=(R/r)**3; XL,XR_=-1.05,.95; ROD=6.35      # base top; balls; drop of the big ball; bounce; mass ratio; rods and their height
-RUN=[(-40,186,36,7.),(186,400,228,16.)]      # first and last frame, release, times slowed
+BOOKS=[]; DESK_Z=0.; TOP=0.; N=408; G=245.; ZB=.20; R,r=.50,.20; H=.90; E=.85; MR=(R/r)**3; XL,XR_=-1.05,.95; ROD=6.35      # base top; balls; drop of the big ball; bounce; mass ratio; rods and their height
+RUN=[(-40,236,86,7.),(236,450,278,16.)]      # first and last frame, release, times slowed
 ZS=ZB+H+2*R+r      # start of both small balls' middles
 def solve():
     O={}
@@ -18,7 +18,7 @@ def solve():
                     z[2]=z[1]+R+r; e=E if v[1]-v[2]>2 else 0.; p=MR*v[1]+v[2]; d=v[2]-v[1]; v[1]=(p+e*d)/(MR+1); v[2]=v[1]-e*d
                 if f>=rel+4: v*=1-.12*dt      # rubbing on the rod
     return O
-SO=solve(); at=lambda f:SO[min(max(-39,f),399)]
+SO=solve(); at=lambda f:SO[min(max(-39,f),449)]
 who=dict(Bob=('ep005:K',(-2.35,-1.5,0,-50),0),Luna=('ep009:U',(2.30,-1.55,0,-145),0)); bn=((-1.2,-6.4,4.2),(0,-.2,2.4),300)
 SHOTS=dict(T=dict(N=N,who=['Bob','Luna'],cast=who,bounce=bn))
 def set_(G_):
@@ -34,10 +34,10 @@ def set_(G_):
         K.cyl('rod'+nm,.026,ROD,(x,0,ZB+ROD/2),st,bev=.006); K.lathe('knob'+nm,[(0,-.09)]+[(.09*math.cos(t),.09*math.sin(t)) for t in np.linspace(-1.4,1.4,20)]+[(0,.09)],rd,(x,0,ZB+ROD+.05),40)
         K.box('back'+nm,(.17,.17,zp-ZB+.20),(x,.92,ZB-.05+(zp-ZB+.20)/2),wz,.02); K.cyl('sleeve'+nm,.055,.42,(x,.92,zp),br,(math.pi/2,0,0),.01); p=K.cyl('pin'+nm,.022,1.30,(x,.60,zp),st,(math.pi/2,0,0),.006); k=K.cyl('pull'+nm,.06,.07,(x,1.28,zp),rd,(math.pi/2,0,0),.012)
         for f in TT:
-            rel=RUN[0][2] if f<186 else RUN[1][2]; d=.80*sm(rel-3,rel+1,f)
+            rel=RUN[0][2] if f<236 else RUN[1][2]; d=.80*sm(rel-3,rel+1,f)
             for o,y in((p,.60),(k,1.28)): o.location=(x,y+d,zp); o.keyframe_insert('location',frame=f)
     # white ring on the back wall height: a thin marker at the start height on both rods' line
     K.cyl('mark',.012,2.0+.5,(-.05,.92,ZS),wh,(0,math.pi/2,0),.003)
 def faces(G_,shot): watch(G_,60,True)
 if __name__=='__main__':
-    print('mass ratio',round(MR,1),'start',ZS,'rod top',ZB+ROD); print([(f,)+tuple(round(q,2) for q in at(f)) for f in list(range(34,186,8))]); print([(f,)+tuple(round(q,2) for q in at(f)) for f in range(200,330,8)]); t=max(at(f)[2] for f in range(36,186)); a=max(at(f)[0] for f in range(75,186)); print('small rises to',round(t,2),'=',round((t-ZS)/H,1),'drops above the start; alone',round(a,2))
+    print('mass ratio',round(MR,1),'start',ZS,'rod top',ZB+ROD); print([(f,)+tuple(round(q,2) for q in at(f)) for f in list(range(84,236,8))]); print([(f,)+tuple(round(q,2) for q in at(f)) for f in range(278,400,8)]); t=max(at(f)[2] for f in range(86,236)); a=max(at(f)[0] for f in range(125,236)); print('small rises to',round(t,2),'=',round((t-ZS)/H,1),'drops above the start; alone',round(a,2))

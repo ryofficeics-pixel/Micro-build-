@@ -1,6 +1,6 @@
 """Ep 105: a wooden cart with two wooden peg people runs down a ramp into a rubber stop. The one behind wears a belt and stays; the one in front has none, keeps going, slides off the cart and lands on a cushion. Then once more with two belts: both stay. Units: 1 = 4 cm; z 0 = desk."""
 import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,watch,tight
-BOOKS=[]; DESK_Z=0.; TOP=0.; N=290; SLOW=5.; G=245.; REL=12; RWH=.24; CL=2.05; DK=.62; XSTOP=.55      # wheel radius; cart length; deck height; front of the cart when it meets the stop
+BOOKS=[]; DESK_Z=0.; TOP=0.; N=322; SLOW=5.; G=245.; REL=44; RWH=.24; CL=2.05; DK=.62; XSTOP=.55      # wheel radius; cart length; deck height; front of the cart when it meets the stop
 H1=.90; XR0,XR1=-4.45,-2.55      # ramp: height, from, to (place of the cart's middle)
 PW,PH,HR=.40,.60,.205; CUS=(XSTOP+.62,XSTOP+3.05,.42)      # peg: body width, height, head; cushion x from, to, height
 def ramp(x): u=min(1,max(0,(XR1-x)/(XR1-XR0))); return H1*(u*u*(2-u)) , -H1*(4*u-3*u*u)/(XR1-XR0)*(x<XR1)
@@ -32,7 +32,7 @@ def solve():
                         p=(z1-w[1],w[0]-x0,x1-w[0]); j=int(np.argmin(p)); n=((0,1),(-1,0),(1,0))[j]; n=np.array(n,float); r=w-x; vp=u+om*np.array([-r[1],r[0]])-(np.array([v,0]) if x0==-9. and z1==DK else 0); vn=vp@n; kk=k/4; fn=max(0,kk*p[j]-(.9 if k>1e6 else .55)*2*math.sqrt(kk*M/4)*vn); t=vp-vn*n; ft=-mu*fn*t/(np.linalg.norm(t)+.4); f_=fn*n+ft; F+=f_; T+=r[0]*f_[1]-r[1]*f_[0]
                 u=u+F/M*dt; om+=T/I*dt; om*=1-.6*dt; x=x+u*dt; th+=om*dt
     return np.array(O),hit,vmax
-CM=.42; SO,HIT,VM=solve(); CUT=150; BACK=136; at=lambda f:SO[min(max(0,(f if f<CUT else f-BACK)+39),len(SO)-1)]      # after CUT: the same run again, now both belted
+CM=.42; SO,HIT,VM=solve(); CUT=182; BACK=136; at=lambda f:SO[min(max(0,(f if f<CUT else f-BACK)+39),len(SO)-1)]      # after CUT: the same run again, now both belted
 who=dict(Bob=('ep005:K',(-1.95,-3.0,0,-30),0),Luna=('ep009:U',(2.05,-3.0,0,-155),0)); bn=((-1.2,-6.4,4.2),(0,-.2,1.6),300)
 SHOTS=dict(T=dict(N=N,who=['Bob','Luna'],cast=who,bounce=bn))
 def set_(G_):

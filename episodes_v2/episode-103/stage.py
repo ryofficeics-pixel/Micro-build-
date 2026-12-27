@@ -1,6 +1,6 @@
 """Ep 103: two sealed glass tubes, in each a steel ball and a feather on a little trapdoor. The left one is full of air, the right one is pumped empty. Both doors open together: on the left the ball wins easily; on the right ball and feather fall side by side. Units: 1 = 4 cm; z 0 = desk."""
 import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,watch,tight
-BOOKS=[]; DESK_Z=0.; TOP=0.; N=300; SLOW=6.; G=245.; REL=36; XL,XR_=-1.22,1.22; RT=.66; Z0,Z1=.42,5.75; ZF=Z0+.10; ZD=5.02; RB=.17; VT=9.5; XB,XV=-.36,.12      # tube places, inner radius, bottom and top; felt; trapdoor; ball; feather's speed in air (0.38 m/s); ball and feather beside the axis
+BOOKS=[]; DESK_Z=0.; TOP=0.; N=354; SLOW=6.; G=245.; REL=90; XL,XR_=-1.22,1.22; RT=.66; Z0,Z1=.42,5.75; ZF=Z0+.10; ZD=5.02; RB=.17; VT=9.5; XB,XV=-.36,.12      # tube places, inner radius, bottom and top; felt; trapdoor; ball; feather's speed in air (0.38 m/s); ball and feather beside the axis
 def solve():
     zb,vb=ZD+RB+.01,0.; zv=ZD+.10; vv=0.; za,va=zv,0.; T=0.; O=[]; sub=100; dt=1/30/SLOW/sub; hb=0
     for f in range(-39,N+6):
@@ -51,4 +51,4 @@ def set_(G_):
         na=-a; q=K.box('needle'+nm,(.018,.008,.15),(x+.055*math.sin(na),-RT-.268,.33+.055*math.cos(na)),rd,.002,rot=(0,na,0))
     K.cyl('tap',.05,.30,(XR_+RT+.28,0,.30),br,(0,math.pi/2,0),.01); K.box('tapk',(.05,.24,.05),(XR_+RT+.36,0,.38),rd,.012)
 def faces(G_,shot): watch(G_,60,True)
-if __name__=='__main__': print([(f,)+tuple(SO[f+39].round(2)) for f in list(range(36,76,4))+list(range(76,140,8))]); print('steel ball lands',next(f for f in range(300) if at(f)[0]<ZF+RB+.01),'feather, no air',next(f for f in range(300) if at(f)[1]<ZF+.051),'feather, air',next(f for f in range(300) if at(f)[2]<ZF+.051))
+if __name__=='__main__': print([(f,)+tuple(SO[f+39].round(2)) for f in list(range(90,130,4))+list(range(130,194,8))]); print('steel ball lands',next(f for f in range(354) if at(f)[0]<ZF+RB+.01),'feather, no air',next(f for f in range(354) if at(f)[1]<ZF+.051),'feather, air',next(f for f in range(354) if at(f)[2]<ZF+.051))

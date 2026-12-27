@@ -1,9 +1,9 @@
 """Ep 108: two equal wooden hikers are let go just above soft snow in a tray, one on his bare feet, one on snowshoes. The first sinks in up to his belly, the second hardly marks the snow. Then both are lifted out and leave their prints. Units: 1 = 4 cm; z 0 = desk."""
 import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,watch,tight,tank
-BOOKS=[]; DESK_Z=0.; TOP=0.; N=300; SLOW=4.; G=245.; REL=34; ZS=1.42; XL,XR_=-1.15,1.15; YP=-.15      # snow surface; places
+BOOKS=[]; DESK_Z=0.; TOP=0.; N=350; SLOW=4.; G=245.; REL=84; ZS=1.42; XL,XR_=-1.15,1.15; YP=-.15      # snow surface; places
 LR,LL,LY=.065,.50,.12; BR=.20; SA,SB=.52,.125; GAP=.10      # leg radius, length, half distance; body radius; snowshoe half length and width; start height
 C=1.18      # push of the snow per area and depth, in hiker's weights
-UP=(196,262)      # lifted out again
+UP=(246,312)      # lifted out again
 A1=2*math.pi*LR**2; A2=2*math.pi*SA*SB; AB=math.pi*BR**2
 def solve(shoe):
     d=-GAP; v=0.; O=[]; sub=60; dt=1/30/SLOW/sub; mx=0.
