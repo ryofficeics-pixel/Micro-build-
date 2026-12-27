@@ -1,6 +1,6 @@
-# Episodes 1-180
+# Episodes 1-255
 
-Target extended to Ep 120 by the operator on 2026-12-25, to Ep 180 on 2026-12-27. Same hard rules.
+Target extended to Ep 120 by the operator on 2026-12-25, to Ep 180 on 2026-12-27, then the same day to "until the physics laws run out". Ep 255 is that limit: every law here is different and can be shown by two thumb-sized people with an object on a table. Left out: laws that would only repeat an episode, and those with nothing to film (relativity, most of quantum physics). Same hard rules.
 
 Luna and Bob only. One law each. The number shown on screen is calculated per episode and written in its README before rendering.
 
@@ -186,3 +186,78 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 178 | Hand warmer | How can a liquid freeze and get hot? | Crystals give back their heat | planned |
 | 179 | Rice and stick | Can one stick lift a jar of rice? | Packed grains jam and grip | planned |
 | 180 | Coffee cup engine | Can a hot cup run a machine? | Stirling engine: heat flowing to cold does work | planned |
+| 181 | Hourglass | Why does sand never speed up? | Grains carry each other: flow does not depend on height | planned |
+| 182 | Drinking bird | Who keeps this bird drinking? | Evaporation drives a heat engine | planned |
+| 183 | Light mill | Can light push a wheel? | Warm faces kick thin air harder | planned |
+| 184 | Kelvin's dripper | Can dripping water make a spark? | Charge separates and feeds itself | planned |
+| 185 | Lightning jar | Can a jar store lightning? | Capacitor: charges held apart | planned |
+| 186 | Two hot wires | Can a flame push electricity? | Seebeck effect | planned |
+| 187 | Hot magnet | Can heat switch a magnet off? | Curie point | planned |
+| 188 | Superconductor | What pins this magnet in mid-air? | Flux pinning | planned |
+| 189 | Jumping ring | Why does this ring jump? | Lenz's law | planned |
+| 190 | Squeezed crystal | Can a squeeze make a spark? | Piezoelectricity | planned |
+| 191 | Shiny disc | Why is there a rainbow on a disc? | Diffraction | planned |
+| 192 | Two slits | Can light plus light make dark? | Interference | planned |
+| 193 | Charged plate and lamp | Can light knock charge away? | Photoelectric effect | planned |
+| 194 | Cloud chamber | What just flew through here? | Particle tracks | planned |
+| 195 | Hundred dice | Nobody knows which. How do we know how many? | Half-life | planned |
+| 196 | Glow star | Where does it keep the light? | Phosphorescence stores energy | planned |
+| 197 | Road mirage | Is that water, or hot air? | Warm air bends light | planned |
+| 198 | Two dishes, one heater | Can heat jump across a gap? | Infrared travels like light | planned |
+| 199 | Greenhouse jar | Why is it hotter under glass? | Light gets in, heat stays | planned |
+| 200 | Two lenses | How do two bits of glass bring far things near? | Telescope | planned |
+| 201 | Dust in a tube | Can sound build hills? | Standing sound waves in a tube | planned |
+| 202 | Half a string | Why does half a string sound higher? | String length sets the note | planned |
+| 203 | Bell in a vacuum | Can you hear without air? | Sound needs something to travel in | planned |
+| 204 | Echo wall | How does a bat see in the dark? | Echo time tells distance | planned |
+| 205 | Bow wave | Why does a boat drag a V behind it? | Faster than its own waves | planned |
+| 206 | Foam room | Where does a shout go? | Porous walls turn sound into heat | planned |
+| 207 | Two ripples | Can two waves cancel out? | Water waves add and cancel | planned |
+| 208 | Beach wave | Why do waves grow at the beach? | Waves slow down and pile up | planned |
+| 209 | Sink ring | What makes the ring in your sink? | Hydraulic jump | planned |
+| 210 | Breaking stream | Why does a stream turn into drops? | Plateau-Rayleigh instability | planned |
+| 211 | Leaping shampoo | Why does shampoo leap? | A slippery layer lets it bounce: Kaye effect | planned |
+| 212 | Coffee ring | Why is a coffee stain a ring? | Edges dry first and pull grains out | planned |
+| 213 | Lotus leaf | Why does this leaf never get wet? | Rough, water-hating surface | planned |
+| 214 | Growing gummy | What made this bear grow? | Osmosis | planned |
+| 215 | Ink in jelly | How does color walk with no wind? | Diffusion | planned |
+| 216 | Jittery specks | Who keeps pushing these specks? | Brownian motion | planned |
+| 217 | Honey and water race | Which ball sinks first? | Viscosity slows a fall | planned |
+| 218 | Mud in a jar | Why does sand settle before clay? | Small grains sink slowly | planned |
+| 219 | Smooth or wild tap | Why does water suddenly go wild? | From laminar to turbulent flow | planned |
+| 220 | Drop or disc | Which shape slips through air best? | Streamlining | planned |
+| 221 | Humming wire | Why does wind make a wire sing? | Vortex street | planned |
+| 222 | Golf ball | Why does a golf ball have dimples? | A rough skin shrinks the wake | planned |
+| 223 | Sail boat | Can wind pull you toward it? | A sail works as a wing | planned |
+| 224 | Propeller | What does a propeller push on? | Throw air back, go forward | planned |
+| 225 | Crystal garden | Can a stone grow? | Atoms join in order | planned |
+| 226 | Frozen pond | Why do ponds freeze from the top? | Water is heaviest at 4 C | planned |
+| 227 | Burst bottle | What broke the bottle in the freezer? | Ice takes more room | planned |
+| 228 | Dry ice | Where did the puddle go? | Sublimation | planned |
+| 229 | Cold boil | Can water boil without heat? | Lower pressure, lower boiling point | planned |
+| 230 | Boiling pot | Why won't boiling water get hotter? | Latent heat | planned |
+| 231 | Hot balls on wax | Same heat, same size: which sinks deeper? | Heat capacity | planned |
+| 232 | Feather coat | How can air keep you warm? | Trapped air insulates | planned |
+| 233 | Shaken colors | Why does it never unmix? | Entropy | planned |
+| 234 | Fire piston | Can squeezed air start a fire? | Fast squeezing heats a gas | planned |
+| 235 | Wire that remembers | How does metal remember its shape? | Shape-memory crystals | planned |
+| 236 | Paperclip | Why does it break at the tenth bend? | Metal fatigue | planned |
+| 237 | Spring scale | How does a spring know your weight? | Hooke's law | planned |
+| 238 | Fat when stretched | Can something get wider when you pull it? | Auxetic shapes | planned |
+| 239 | Tiny notch | Why does a tiny cut open the bag? | Stress gathers at a notch | planned |
+| 240 | Straw column | Why does a tall straw fold first? | Buckling | planned |
+| 241 | Paper ice | Can paper make ice stronger? | Fibers stop cracks | planned |
+| 242 | Stretched sheet | How does the Sun hold the planets? | Orbits: falling and missing | planned |
+| 243 | Two bulges | Why are there two tides a day? | Gravity fades with distance | planned |
+| 244 | Falling cup | Why does the leak stop when it falls? | Free fall is weightless | planned |
+| 245 | Spinning water | Why does spinning water make a bowl? | Spin and gravity share the surface | planned |
+| 246 | Balloon in a cart | Why does the balloon lean forward? | Heavier air falls back first | planned |
+| 247 | Ball from a moving cart | Will the ball land back in the cart? | Motion is shared: relative motion | planned |
+| 248 | Big ant | Why can't an ant be as big as you? | Weight grows faster than strength | planned |
+| 249 | Flywheel | Can a wheel store your push? | Energy kept in rotation | planned |
+| 250 | Pendulum clock | How does a swing count time? | An escapement hands out equal steps | planned |
+| 251 | Thin wire | Which wire gives up first? | Current heats a thin wire most: fuse | planned |
+| 252 | Two rows of lamps | One lamp out: why do the others stay on? | Series and parallel circuits | planned |
+| 253 | One-way gate | Can electricity go only one way? | Diode | planned |
+| 254 | Tiny tap | Can a tiny current rule a big one? | Transistor | planned |
+| 255 | Radio with no battery | Where does this radio get its power? | Radio waves carry energy | planned |
