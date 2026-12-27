@@ -1,6 +1,6 @@
 STORY=[('A',60,120,[("Why doesn't this balloon pop?",["WHY DOESN'T","THIS BALLOON","*POP?"])],None),
  ('W',1,81,[("Red has air. Blue has water.",["RED: AIR.","*BLUE: WATER."])],None),
- ('X',50,115,[("Down onto the candles. Bang. There goes the air one.",["ONTO THE CANDLES.","*BANG."])],None),
+ ('X',30,115,[("Down onto the candles. Bang. There goes the air one.",["ONTO THE CANDLES.","*BANG."])],None),
  ('C',126,150,[("And the water one? It just sits in the flame.",["THE WATER ONE?","*IT SITS","IN THE FLAME."])],None),
  ('A',176,110,[("It only got a bit sooty.",["*ONLY A BIT SOOTY."])],None)]
 EXPL=[("Here's why. A stretched balloon is very thin. When rubber gets hot, it gets weak.",["HERE'S WHY.","THIN RUBBER.","*HOT RUBBER","IS WEAK."]),
@@ -11,4 +11,4 @@ EXPL=[("Here's why. A stretched balloon is very thin. When rubber gets hot, it g
  ("Only try this with a grown-up. A bit of water in a balloon, over a sink, and one candle.",["*WITH A GROWN-UP:","WATER IN A BALLOON,","OVER A SINK,","ONE CANDLE."])]
 PAY=('C',146,130,"What if the flame touches above the water?",["FLAME ABOVE","*THE WATER LINE?"])
 CHORDS=[[45,52,57,60],[41,48,53,57],[43,50,55,59],[48,55,60,64]]
-FX=[('pop',0,(72-44)/30,dict(f=210,g=.8)),('thud',0,(72-44)/30,dict(g=.45)),('pop',2,(72-34)/30,dict(f=210,g=.9)),('thud',2,(72-34)/30,dict(g=.5))]
+FX=[('pop',0,(72-44)/30,dict(f=210,g=.8)),('thud',0,(72-44)/30,dict(g=.45)),('pop',2,(88-30)/30,dict(f=210,g=.9)),('thud',2,(88-30)/30,dict(g=.5))]

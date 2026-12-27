@@ -1,7 +1,7 @@
 STORY=[('A',40,120,[("Which coin drops first? Black, or white?",["WHICH COIN","DROPS FIRST?","*BLACK OR WHITE?"])],None),
  ('W',4,159,[("Same plates. Same lamp in the middle. The coins are stuck on with wax.",["SAME PLATES,","SAME LAMP.","*COINS STUCK","WITH WAX."])],None),
  ('C',70,100,[("Same light on both. Wait for it.",["SAME LIGHT.","*WAIT FOR IT."])],None),
- ('X',144,120,[("Black! And the wax is running.",["*BLACK!","THE WAX RUNS."])],None),
+ ('X',160,120,[("Black! And the wax is running.",["*BLACK!","THE WAX RUNS."])],None),
  ('A',190,120,[("White is still holding on.",["*WHITE IS STILL","HOLDING ON."])],None)]
 EXPL=[("Here's why. Light carries energy.",["HERE'S WHY.","*LIGHT CARRIES","ENERGY."]),
  ("White paint bounces most of it away. That's why it looks white.",["WHITE BOUNCES","MOST OF IT AWAY.","*SO IT LOOKS WHITE."]),
@@ -11,4 +11,4 @@ EXPL=[("Here's why. Light carries energy.",["HERE'S WHY.","*LIGHT CARRIES","ENER
  ("Try it. Put a black and a white sheet of paper in the sun. Then touch them both.",["*TRY IT.","BLACK PAPER,","WHITE PAPER, SUN.","*THEN TOUCH."])]
 PAY=('C',200,110,"What about a mirror?",["WHAT ABOUT","*A MIRROR?"])
 CHORDS=[[43,50,55,59],[45,52,57,60],[48,55,60,64],[41,48,53,57]]
-FX=[('pop',3,(154-124)/30,dict(f=520,g=.45)),('thud',3,(160-124)/30,dict(g=.35)),('hum',1,(40-4)/30,dict(f=100,g=.05,d=2.5))]
+FX=[('pop',3,(174-160)/30,dict(f=520,g=.45)),('thud',3,(180-160)/30,dict(g=.35)),('hum',1,(40-4)/30,dict(f=100,g=.05,d=2.5))]
