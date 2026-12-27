@@ -1,6 +1,6 @@
 """Ep 133: loose wedge stones make an arch, loose square stones a flat row. Both wooden forms under them are lowered; then a brass weight drops on the arch. Units: 1 = 4 cm; z 0 = desk."""
 import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,watch,clips
-BOOKS=[]; DESK_Z=0.; TOP=0.; N=450; LOW=(66,140); REL=246; SLOW=4.; g_=245/(30*SLOW)**2; R1,R2,D,NS=.90,1.32,.95,9; XA,XF=-1.15,1.42; ZB=.16; ZS=ZB+.72; ZF=ZB+1.30; W=.38; DROP=.46      # arch radii, depth, number of stones; places of arch and flat row; board top, spring line, underside of the flat row, square stone, way the forms go down
+BOOKS=[]; DESK_Z=0.; TOP=0.; N=520; LOW=(136,210); REL=316; SLOW=4.; g_=245/(30*SLOW)**2; R1,R2,D,NS=.90,1.32,.95,9; XA,XF=-1.15,1.42; ZB=.16; ZS=ZB+.72; ZF=ZB+1.30; W=.38; DROP=.46      # arch radii, depth, number of stones; places of arch and flat row; board top, spring line, underside of the flat row, square stone, way the forms go down
 WR,WH=.27,.42; HOVER=.42; ztop=ZS+R2-WR*WR/2/R2*.6
 low=lambda f:DROP*sm(*LOW,f)
 def weight(f):
