@@ -12,3 +12,4 @@ EXPL=[("Here's why. Water molecules hold on to each other.",["HERE'S WHY.","WATE
 PAY=('C',160,130,"Would it work in a steamy bathroom?",["WOULD IT WORK","IN A STEAMY","*BATHROOM?"])
 CHORDS=[[45,52,57,60],[48,55,60,64],[43,50,55,59],[41,48,53,57]]
 FX=[('whoosh',0,1.4,dict(d=2.6,g=.4,f=500)),('whoosh',1,2.4,dict(d=3.0,g=.4,f=500)),('whoosh',2,2.0,dict(d=4.0,g=.35,f=500)),('whoosh',3,2.0,dict(d=4.0,g=.35,f=500))]
+CAPY=dict(C=290)      # at the top: at the usual height the words would cover Bob's face

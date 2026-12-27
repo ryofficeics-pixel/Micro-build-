@@ -52,6 +52,6 @@ for k,w,dt,o in FX:
         if dt<len_-.05: fx.append([k,round(t0+dt,3),o])
         else: print('sound left out: shot',w,'is only',round(len_,2),'s long,',k,'at',round(dt,2))
     else: fx.append([k,round(st[str(w)]+dt,3),o])
-J=dict(dur=round(sum(s[4] for s in shots)/30,3),out=f'MICRO_BUILD_EP{n}.mp4',shots=shots,chords=P['CHORDS'],vo=vo,steps=sorted(steps),fx=sorted(fx,key=lambda q:q[1]))
+J=dict(dur=round(sum(s[4] for s in shots)/30,3),out=f'MICRO_BUILD_EP{n}.mp4',shots=shots,chords=P['CHORDS'],vo=vo,steps=sorted(steps),fx=sorted(fx,key=lambda q:q[1]),capy=P.get('CAPY',{}))
 for f in(ED+'ep.json',epd+'/ep.json'): json.dump(J,open(f,'w'),indent=1,ensure_ascii=False)
 print(f'Ep {n}: {J["dur"]} s = {(J["dur"]-DUR):.1f} s animation + {DUR:.1f} s explainer | render list:',';'.join(f'{s[2]}|{s[3]}|{s[3]+s[4]-1}|{16 if s[2]=="B" else 10}' for s in shots if s[0]=='r'))

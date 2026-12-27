@@ -12,3 +12,4 @@ EXPL=[("Here's why. Water looks still. But its molecules never stop moving.",["H
 PAY=('X',150,130,"What if you use ice water?",["WHAT ABOUT","*ICE WATER?"])
 CHORDS=[[48,55,60,64],[45,52,57,60],[41,48,53,57],[43,50,55,59]]
 FX=[('splash',0,(44-30)/30,dict(g=.3)),('splash',0,(53-30)/30,dict(g=.25)),('splash',0,(62-30)/30,dict(g=.25)),('splash',1,(44-20)/30,dict(g=.3)),('splash',1,(53-20)/30,dict(g=.25)),('splash',1,(62-20)/30,dict(g=.25))]
+CAPY=dict(C=905,X=905)      # above the glass: at the usual height the words would cover their faces

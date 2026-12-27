@@ -53,7 +53,7 @@ def frame(i):
     if k<6 and i and (kind=='diagram')!=(FR[i-1][0]=='diagram'): w=(k+1)/7; b=np.asarray(Image.open(FR[i-1-k][1]).convert('RGB').resize((W,H)),np.float32)/255; a=a*w+b*(1-w)
     fr=Image.fromarray((np.clip(a,0,1)*255+.5).astype(np.uint8)); t=i/30
     for c0,c1,tx,hot in caps:
-        if c0<=t<c1: u=int((t-c0)*30); c=cap(tx,hot,(.82,1.07,1.03)[u] if u<3 else 1); fr.paste(c,(0,1370),c)
+        if c0<=t<c1: u=int((t-c0)*30); c=cap(tx,hot,(.82,1.07,1.03)[u] if u<3 else 1); fr.paste(c,(0,J.get('capy',{}).get(Path(p).stem.split('_')[0],1500)-130 if kind!='diagram' else 1370),c)      # CAPY in edit_spec.py: caption height of a shot where the usual place covers a face
     return fr.tobytes()
 if __name__=='__main__':
     from concurrent.futures import ThreadPoolExecutor; out=E/J['out']; tmp=E/'master.mkv'; col='-colorspace bt709 -color_primaries bt709 -color_trc bt709'.split(); run=lambda *a:subprocess.run(['ffmpeg','-v','error','-y',*map(str,a)],check=True)
