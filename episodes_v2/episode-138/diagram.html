@@ -1,0 +1,16 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const PA='#e3b04a';
+const curveP=(x,y,a0,kf,L,n=60)=>{let P=[[x,y]],a=a0;for(let i=0;i<n;i++){a+=kf(i/n)*L/n;x+=L/n*Math.cos(a);y+=L/n*Math.sin(a);P.push([x,y])}return P};
+const stick=(P,w=26,col=PA)=>{line(P,INK,w+14);line(P,col,w)};
+const clampb=(x,y)=>rect(x-52,y-44,104,88,'#d9a441',10,INK,9);
+const half=(u,o={})=>{let L=820,k0=1.15,P=curveP(170,1010,-1.02,q=>{let s=q-(1-u);let base=k0*(1-S(-.05,.05,s));let hump=u>0?k0*.55*Math.exp(-(((q-(1-u)+.03)/.07)**2)):0;return(base+hump)/L},L);return P};
+const hot=(P,q,r=70)=>{let i=Math.round(q*60);disc(P[i][0],P[i][1],r,null,RED,13)};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('A LOADED SPRING',S(0,.3,R));let b=1.9*k(.1,.65)+.02,L=690,a=-b/2,P=curveP(0,0,a,()=>b/L,L),w=P[60][0];P=P.map(p=>[p[0]+540-w/2,p[1]+980]);stick(P);clampb(...P[0]);clampb(...P[60]);al(k(.3,.42),()=>{arrow(P[0][0]-170,980,P[0][0]-60,980,BLUE,28);arrow(P[60][0]+170,980,P[60][0]+60,980,BLUE,28)})},
+ (r,d,k)=>{head('THE FREE END WHIPS STRAIGHT',S(0,.4,r));let P=half(.45*k(.3,.8));stick(P);clampb(170,1010);let e=P[60];al(k(.25,.35),()=>arrow(e[0]+20,e[1]+190,e[0]+20,e[1]+60,RED,26))},
+ (r,d,k)=>{head('STILL BENT HERE',S(0,.4,r));let P=half(.45);stick(P);clampb(170,1010);line(P.slice(3,30),RED,20);al(k(.2,.35),()=>txt('still bent',620,960,68,RED));al(k(.45,.6),()=>txt('straight',820,430,60,INK))},
+ (r,d,k)=>{head('THE WAVE BENDS IT MORE',S(0,.4,r));let u=.12+.55*k(.1,.9),P=half(u);stick(P);clampb(170,1010);hot(P,1-u-.02,78);al(k(.35,.45),()=>txt('bent 1.4 times as much',560,1210,64,RED))},
+ (r,d,k)=>{head('SNAP!',S(0,.4,r));let u=.67,P=half(u),i=20,g=170*k(.3,.9);stick(P.slice(0,i+1));clampb(170,1010);at(0,0,()=>stick(P.slice(i+1).map(p=>[p[0]+g*.7,p[1]-g*.6])));let z=k(.22,.3)*(1-k(.6,.8));al(z,()=>{for(let j=0;j<8;j++){let a=j*Math.PI/4;line([[P[i][0]+50*Math.cos(a),P[i][1]+50*Math.sin(a)],[P[i][0]+105*Math.cos(a),P[i][1]+105*Math.sin(a)]],RED,14)}})},
+ (r,d,k)=>{head('A FAMOUS PUZZLE',S(0,.4,r));for(let i=0;i<4;i++)al(k(.05+i*.09,.13+i*.09),()=>{let x=[190,430,640,860][i],L=[250,120,150,250][i];at(x,720+[0,-50,40,0][i],()=>stick([[-L/2,0],[L/2,0]]),1,[.06,-.35,.4,-.05][i])});al(k(.5,.62),()=>pop('?',540,480,200,BLUE,back(d*.5,d*.6,r)));al(k(.7,.82),()=>txt('solved: 2005',540,1000,92,RED))}
+])}
+</script>
