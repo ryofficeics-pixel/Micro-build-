@@ -11,4 +11,4 @@ EXPL=[("Here's why. Red, green, and blue light together look white.",["HERE'S WH
  ("Your screen does the same. Every dot on it is just red, green, and blue.",["YOUR SCREEN DOES THIS.","EVERY DOT:","*RED, GREEN, BLUE."])]
 PAY=('C',206,120,"Which color is your shadow?",["WHICH COLOR","*IS YOUR SHADOW?"])
 CHORDS=[[45,52,57,60],[41,48,53,57],[48,55,60,64],[43,50,55,59]]
-FX=[('pop',1,16/30,dict(f=300,g=.35)),('pop',1,70/30,dict(f=300,g=.35)),('pop',2,24/30,dict(f=300,g=.35)),('chime',2,30/30,dict(g=.2)),('rustle',4,.7,dict(d=1.8,g=.15))]
+FX=[('pop',1,16/30,dict(f=300,g=.35)),('pop',1,70/30,dict(f=300,g=.35)),('pop',2,24/30,dict(f=300,g=.35)),('chime',2,30/30,dict(f=523,g=.2)),('rustle',4,.7,dict(d=1.8,g=.15))]

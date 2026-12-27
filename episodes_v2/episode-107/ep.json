@@ -7,7 +7,7 @@
    "fn",
    "A",
    1,
-   98,
+   100,
    [
     1.0,
     1.07,
@@ -20,7 +20,7 @@
    "fn",
    "W",
    8,
-   70,
+   62,
    [
     1.0,
     1.07,
@@ -33,7 +33,7 @@
    "fn",
    "X",
    62,
-   93,
+   94,
    [
     1.0,
     1.07,
@@ -46,7 +46,7 @@
    "fn",
    "C",
    164,
-   68,
+   69,
    [
     1.0,
     1.07,
@@ -59,7 +59,7 @@
    "fn",
    "A",
    172,
-   93,
+   95,
    [
     1.0,
     1.07,
@@ -79,7 +79,7 @@
    "fn",
    "X",
    190,
-   94,
+   96,
    [
     1.0,
     1.07,
@@ -130,7 +130,7 @@
    ]
   ],
   [
-   3.53,
+   3.619,
    "One nail. Bang!",
    [
     [
@@ -144,7 +144,7 @@
    ]
   ],
   [
-   5.868,
+   5.677,
    "A hundred nails. It just gets flat!",
    [
     [
@@ -158,7 +158,7 @@
    ]
   ],
   [
-   8.965,
+   8.807,
    "Put a second weight on top.",
    [
     [
@@ -172,7 +172,7 @@
    ]
   ],
   [
-   11.222,
+   11.105,
    "Two pounds on a bed of nails. Still fine!",
    [
     [
@@ -190,7 +190,7 @@
    ]
   ],
   [
-   14.217,
+   14.15,
    "Here's why. A single nail has to hold up everything, on one tiny point.",
    [
     [
@@ -208,7 +208,7 @@
    ]
   ],
   [
-   19.506,
+   19.439,
    "All that push on such a small spot is too much. The rubber tears.",
    [
     [
@@ -226,7 +226,7 @@
    ]
   ],
   [
-   23.917,
+   23.85,
    "On the bed of nails, many points share the weight.",
    [
     [
@@ -244,7 +244,7 @@
    ]
   ],
   [
-   27.16,
+   27.093,
    "So each nail pushes only a little. Not enough to break through.",
    [
     [
@@ -258,7 +258,7 @@
    ]
   ],
   [
-   30.8,
+   30.733,
    "Push divided by area: that's called pressure. More area, less pressure.",
    [
     [
@@ -276,7 +276,7 @@
    ]
   ],
   [
-   35.352,
+   35.285,
    "That's why a wide backpack strap feels fine, and a thin string cuts into your shoulder.",
    [
     [
@@ -290,7 +290,7 @@
    ]
   ],
   [
-   40.924,
+   40.874,
    "What if there were only ten nails?",
    [
     [
@@ -324,19 +324,19 @@
   ],
   [
    "whoosh",
-   3.267,
+   3.333,
    {}
   ],
   [
    "thud",
-   4.533,
+   4.6,
    {
     "g": 0.5
    }
   ],
   [
    "whoosh",
-   4.6,
+   4.667,
    {
     "d": 0.7,
     "g": 0.28,
@@ -345,12 +345,12 @@
   ],
   [
    "whoosh",
-   5.6,
+   5.4,
    {}
   ],
   [
    "rustle",
-   5.9,
+   5.7,
    {
     "d": 1.0,
     "g": 0.2
@@ -358,29 +358,29 @@
   ],
   [
    "whoosh",
-   8.7,
+   8.533,
    {}
   ],
   [
    "thud",
-   10.033,
+   9.867,
    {
     "g": 0.4
    }
   ],
   [
    "whoosh",
-   10.967,
+   10.833,
    {}
   ],
   [
    "whoosh",
-   14.067,
+   14.0,
    {}
   ],
   [
    "whoosh",
-   19.356,
+   19.289,
    {
     "d": 0.6,
     "g": 0.8
@@ -388,7 +388,7 @@
   ],
   [
    "whoosh",
-   23.767,
+   23.7,
    {
     "d": 0.6,
     "g": 0.8
@@ -396,7 +396,7 @@
   ],
   [
    "whoosh",
-   27.01,
+   26.943,
    {
     "d": 0.6,
     "g": 0.8
@@ -404,7 +404,7 @@
   ],
   [
    "whoosh",
-   30.65,
+   30.583,
    {
     "d": 0.6,
     "g": 0.8
@@ -412,7 +412,7 @@
   ],
   [
    "whoosh",
-   35.202,
+   35.135,
    {
     "d": 0.6,
     "g": 0.8
@@ -420,8 +420,9 @@
   ],
   [
    "whoosh",
-   40.533,
+   40.467,
    {}
   ]
- ]
+ ],
+ "capy": {}
 }

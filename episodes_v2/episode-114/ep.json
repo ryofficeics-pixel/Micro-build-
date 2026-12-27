@@ -1,0 +1,517 @@
+{
+ "dur": 44.4,
+ "out": "MICRO_BUILD_EP114.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   26,
+   88,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   4,
+   99,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   100,
+   56,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   158,
+   83,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   204,
+   94,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   800
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   30,
+   112,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "You can run on this. Why can't you stand on it?",
+   [
+    [
+     "YOU CAN RUN ON IT.",
+     0
+    ],
+    [
+     "WHY CAN'T YOU",
+     0
+    ],
+    [
+     "STAND ON IT?",
+     1
+    ]
+   ]
+  ],
+  [
+   3.113,
+   "Corn starch and water. Trot, trot!",
+   [
+    [
+     "CORN STARCH",
+     0
+    ],
+    [
+     "AND WATER.",
+     0
+    ],
+    [
+     "TROT, TROT!",
+     1
+    ]
+   ]
+  ],
+  [
+   6.418,
+   "Now it runs out of speed...",
+   [
+    [
+     "IT RUNS OUT",
+     1
+    ],
+    [
+     "OF SPEED...",
+     0
+    ]
+   ]
+  ],
+  [
+   8.287,
+   "And slowly, slowly, down it goes.",
+   [
+    [
+     "AND SLOWLY...",
+     0
+    ],
+    [
+     "DOWN IT GOES.",
+     1
+    ]
+   ]
+  ],
+  [
+   11.05,
+   "Hard as a road one moment, soup the next!",
+   [
+    [
+     "HARD AS A ROAD,",
+     0
+    ],
+    [
+     "THEN SOUP!",
+     1
+    ]
+   ]
+  ],
+  [
+   14.15,
+   "Here's why. It's full of tiny starch grains, with just a little water between them.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "TINY GRAINS,",
+     0
+    ],
+    [
+     "A LITTLE WATER.",
+     1
+    ]
+   ]
+  ],
+  [
+   19.015,
+   "Push slowly, and the grains slip out of the way. It flows like syrup.",
+   [
+    [
+     "PUSH SLOWLY:",
+     0
+    ],
+    [
+     "THE GRAINS SLIP.",
+     1
+    ]
+   ]
+  ],
+  [
+   23.312,
+   "Hit it fast, and they have no time. They jam together.",
+   [
+    [
+     "HIT IT FAST:",
+     0
+    ],
+    [
+     "THEY JAM.",
+     1
+    ]
+   ]
+  ],
+  [
+   27.606,
+   "Then the push goes from grain to grain, and it's solid for a moment.",
+   [
+    [
+     "GRAIN HOLDS GRAIN.",
+     0
+    ],
+    [
+     "SOLID",
+     1
+    ],
+    [
+     "FOR A MOMENT.",
+     0
+    ]
+   ]
+  ],
+  [
+   32.013,
+   "But when you stand still, the jam lets go. And you sink.",
+   [
+    [
+     "STAND STILL?",
+     0
+    ],
+    [
+     "THE JAM LETS GO.",
+     0
+    ],
+    [
+     "YOU SINK.",
+     1
+    ]
+   ]
+  ],
+  [
+   35.947,
+   "It's a traffic jam. Everyone in a rush, and nobody gets through.",
+   [
+    [
+     "LIKE A CROWD",
+     0
+    ],
+    [
+     "AT A DOOR:",
+     0
+    ],
+    [
+     "RUSH = STUCK.",
+     1
+    ]
+   ]
+  ],
+  [
+   40.98,
+   "Mix two cups of corn starch with one cup of water!",
+   [
+    [
+     "TRY IT:",
+     0
+    ],
+    [
+     "2 CUPS CORN STARCH,",
+     0
+    ],
+    [
+     "1 CUP WATER.",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "step",
+   0.233,
+   {
+    "g": 0.4
+   }
+  ],
+  [
+   "step",
+   0.733,
+   {
+    "g": 0.4
+   }
+  ],
+  [
+   "step",
+   1.267,
+   {
+    "g": 0.4
+   }
+  ],
+  [
+   "step",
+   1.867,
+   {
+    "g": 0.4
+   }
+  ],
+  [
+   "step",
+   2.567,
+   {
+    "g": 0.4
+   }
+  ],
+  [
+   "whoosh",
+   2.933,
+   {}
+  ],
+  [
+   "step",
+   3.467,
+   {
+    "g": 0.4
+   }
+  ],
+  [
+   "step",
+   3.9,
+   {
+    "g": 0.4
+   }
+  ],
+  [
+   "step",
+   4.4,
+   {
+    "g": 0.4
+   }
+  ],
+  [
+   "step",
+   4.933,
+   {
+    "g": 0.4
+   }
+  ],
+  [
+   "step",
+   5.533,
+   {
+    "g": 0.4
+   }
+  ],
+  [
+   "whoosh",
+   6.233,
+   {}
+  ],
+  [
+   "step",
+   6.333,
+   {
+    "g": 0.4
+   }
+  ],
+  [
+   "step",
+   7.067,
+   {
+    "g": 0.4
+   }
+  ],
+  [
+   "step",
+   7.9,
+   {
+    "g": 0.35
+   }
+  ],
+  [
+   "whoosh",
+   8.1,
+   {}
+  ],
+  [
+   "hum",
+   8.3,
+   {
+    "f": 85,
+    "d": 2.6,
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   10.867,
+   {}
+  ],
+  [
+   "whoosh",
+   14.0,
+   {}
+  ],
+  [
+   "whoosh",
+   18.865,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   23.162,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   27.456,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   31.863,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   35.797,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   40.667,
+   {}
+  ],
+  [
+   "step",
+   40.767,
+   {
+    "g": 0.32
+   }
+  ],
+  [
+   "step",
+   41.267,
+   {
+    "g": 0.32
+   }
+  ],
+  [
+   "step",
+   41.8,
+   {
+    "g": 0.32
+   }
+  ],
+  [
+   "step",
+   42.4,
+   {
+    "g": 0.32
+   }
+  ]
+ ],
+ "capy": {}
+}

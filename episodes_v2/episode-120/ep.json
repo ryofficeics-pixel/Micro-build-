@@ -1,0 +1,503 @@
+{
+ "dur": 45.4,
+ "out": "MICRO_BUILD_EP120.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   2,
+   74,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   16,
+   64,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   74,
+   112,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   100,
+   105,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   180,
+   72,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   846
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   190,
+   89,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Can one marble light up a lamp?",
+   [
+    [
+     "CAN ONE MARBLE",
+     0
+    ],
+    [
+     "LIGHT UP A LAMP?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.7,
+   "Let it go. Down it rolls!",
+   [
+    [
+     "LET IT GO.",
+     0
+    ],
+    [
+     "DOWN IT ROLLS!",
+     1
+    ]
+   ]
+  ],
+  [
+   4.831,
+   "Dominoes! A steel ball! A seesaw!",
+   [
+    [
+     "DOMINOES!",
+     0
+    ],
+    [
+     "A STEEL BALL!",
+     0
+    ],
+    [
+     "A SEESAW!",
+     1
+    ]
+   ]
+  ],
+  [
+   8.564,
+   "The weight sinks. The wheel turns. Light!",
+   [
+    [
+     "THE WEIGHT SINKS.",
+     0
+    ],
+    [
+     "THE WHEEL TURNS.",
+     0
+    ],
+    [
+     "LIGHT!",
+     1
+    ]
+   ]
+  ],
+  [
+   12.07,
+   "One little marble started all of it.",
+   [
+    [
+     "ONE LITTLE MARBLE",
+     0
+    ],
+    [
+     "STARTED IT ALL.",
+     1
+    ]
+   ]
+  ],
+  [
+   14.383,
+   "Here's why. Things held up high have energy stored in them.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "UP HIGH =",
+     0
+    ],
+    [
+     "STORED ENERGY.",
+     1
+    ]
+   ]
+  ],
+  [
+   18.184,
+   "Let go, and it turns into motion. That's the marble, rolling.",
+   [
+    [
+     "LET GO:",
+     0
+    ],
+    [
+     "IT TURNS",
+     1
+    ],
+    [
+     "INTO MOTION.",
+     0
+    ]
+   ]
+  ],
+  [
+   22.804,
+   "Each domino was standing up, with its own little store. One small push sets it free.",
+   [
+    [
+     "EACH DOMINO",
+     0
+    ],
+    [
+     "HAS ITS OWN STORE.",
+     0
+    ],
+    [
+     "ONE PUSH FREES IT.",
+     1
+    ]
+   ]
+  ],
+  [
+   28.624,
+   "The seesaw only opens the brake. The weight does the real work.",
+   [
+    [
+     "THE BALL OPENS",
+     0
+    ],
+    [
+     "THE BRAKE.",
+     0
+    ],
+    [
+     "THE WEIGHT WORKS.",
+     1
+    ]
+   ]
+  ],
+  [
+   32.878,
+   "The generator turns motion into electricity, and the lamp turns that into light.",
+   [
+    [
+     "MOTION",
+     0
+    ],
+    [
+     "BECOMES CURRENT,",
+     0
+    ],
+    [
+     "CURRENT",
+     1
+    ],
+    [
+     "BECOMES LIGHT.",
+     0
+    ]
+   ]
+  ],
+  [
+   37.63,
+   "Energy changes its shape, again and again. But it's never lost.",
+   [
+    [
+     "ENERGY CHANGES.",
+     0
+    ],
+    [
+     "IT IS NEVER LOST.",
+     1
+    ]
+   ]
+  ],
+  [
+   42.799,
+   "What would you build to start it all again?",
+   [
+    [
+     "WHAT WOULD YOU BUILD",
+     0
+    ],
+    [
+     "TO START IT",
+     1
+    ],
+    [
+     "ALL AGAIN?",
+     0
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   0.8,
+   {
+    "d": 1.6,
+    "g": 0.12,
+    "f": 300
+   }
+  ],
+  [
+   "whoosh",
+   2.467,
+   {}
+  ],
+  [
+   "whoosh",
+   2.667,
+   {
+    "d": 0.8,
+    "g": 0.14,
+    "f": 320
+   }
+  ],
+  [
+   "step",
+   3.5,
+   {
+    "g": 0.4
+   }
+  ],
+  [
+   "step",
+   4.267,
+   {
+    "g": 0.4
+   }
+  ],
+  [
+   "whoosh",
+   4.6,
+   {}
+  ],
+  [
+   "rustle",
+   4.75,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "step",
+   4.85,
+   {
+    "g": 0.4
+   }
+  ],
+  [
+   "step",
+   5.15,
+   {
+    "g": 0.4
+   }
+  ],
+  [
+   "step",
+   5.45,
+   {
+    "g": 0.4
+   }
+  ],
+  [
+   "pop",
+   5.767,
+   {
+    "f": 260,
+    "g": 0.35
+   }
+  ],
+  [
+   "thud",
+   6.0,
+   {
+    "g": 0.35
+   }
+  ],
+  [
+   "whoosh",
+   8.333,
+   {}
+  ],
+  [
+   "hum",
+   8.833,
+   {
+    "f": 140,
+    "d": 3.0,
+    "g": 0.35
+   }
+  ],
+  [
+   "chime",
+   10.533,
+   {
+    "f": 523,
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   11.833,
+   {}
+  ],
+  [
+   "chime",
+   12.233,
+   {
+    "f": 523,
+    "g": 0.25
+   }
+  ],
+  [
+   "whoosh",
+   14.233,
+   {}
+  ],
+  [
+   "whoosh",
+   18.034,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   22.654,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   28.474,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   32.728,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   37.48,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   42.433,
+   {}
+  ]
+ ],
+ "capy": {}
+}

@@ -40,8 +40,8 @@ def ball2(f):
     if f<=TC: s=(f-TE)/30; return XS1+VB*s,ZS+RS-.5*G*s*s
     a=tilt(f); r=XC-PX; h=.07+RS; return PX+r*math.cos(a)+h*math.sin(a),PZ-r*math.sin(a)+h*math.cos(a)
 T1=TC+3; VW=(ZW0-ZW1)/((302-T1)/30)      # brake off; steady speed of the weight, held back by the generator
-def down(f): s=max(0,f-T1)/30; ta=.35; return min(ZW0-ZW1,VW*(s-ta*(1-math.exp(-s/ta))))
-def glow(f): s=max(0,f-T1)/30; return (1-math.exp(-s/.35))**2*(f<303)
+def down(f): s=max(0,f-T1)/30; ta=1.1; return min(ZW0-ZW1,VW*(s-ta*(1-math.exp(-s/ta))))
+def glow(f): s=max(0,f-T1)/30; return (1-math.exp(-s/1.1))**2*(f<303)
 who=dict(Bob=('ep005:K',(-1.75,-1.75,0,-35),0),Luna=('ep009:U',(2.45,-1.9,0,-160),0)); bn=((-1.2,-6.4,4.2),(0,-.2,2.4),300)
 SHOTS=dict(T=dict(N=N,who=['Bob','Luna'],cast=who,bounce=bn))
 def set_(G_):

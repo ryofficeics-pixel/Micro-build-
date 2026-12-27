@@ -1,7 +1,7 @@
 """Ep 116: a jar of beans with one walnut-sized ball at the bottom, shaken up and down by a crank. Every jump leaves a gap under the ball; beans roll in, the ball can't go back, and it climbs to the top. The beans are solved as hard round grains; the ball's own climb per jolt is set. Units: 1 = 4 cm; z 0 = desk."""
 import sys,math,os,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,watch,tight,glassware
 from scipy.spatial import cKDTree
-BOOKS=[]; DESK_Z=0.; TOP=0.; N=310; G=245.; RJ=.88; HJ=2.45; NB=520; RS=(.088,.104); RBIG=.31; Z0=.62; S0,S1=30,268      # jar inside radius, height; beans; big ball; jar floor; shaking from, to
+BOOKS=[]; DESK_Z=0.; TOP=0.; N=360; G=245.; RJ=.88; HJ=2.45; NB=520; RS=(.088,.104); RBIG=.31; Z0=.62; S0,S1=80,318      # jar inside radius, height; beans; big ball; jar floor; shaking from, to
 PER=11.; AMP=.45; TS=.5      # film frames per shake, height of a shake, shown at half speed
 WF=.1; AX=0.; PX=17.; MU=.3; KN=0.; KV=3.      # grip of the wall; sideways part of the shaking; friction; bounce between beans
 def side(f): e=sm(S0,S0+12,f)*(1-sm(S1-10,S1,f)); return AX*e*math.sin(2*math.pi*max(0,f-S0)/PX)

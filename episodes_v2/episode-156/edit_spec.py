@@ -11,4 +11,4 @@ EXPL=[("Here's why. The magnet pulls the ball in. Right at the end, very hard.",
  ("And that costs you more than you ever got out.",["*THAT COSTS MORE","THAN YOU GOT."])]
 PAY=('C',196,130,"What would ten magnets do?",["WHAT WOULD","*TEN MAGNETS DO?"])
 CHORDS=[[45,52,57,60],[41,48,53,57],[48,55,60,64],[43,50,55,59]]
-FX=[('pop',0,35/30,dict(g=.45)),('chime',0,50/30,dict(g=.25)),('pop',1,74/30,dict(g=.45)),('chime',1,89/30,dict(g=.25)),('pop',2,25/30,dict(g=.5)),('chime',2,40/30,dict(g=.28)),('pop',3,29/30,dict(g=.5)),('chime',3,43/30,dict(g=.3)),('pop',4,23/30,dict(g=.45)),('chime',4,37/30,dict(g=.25))]
+FX=[('pop',0,35/30,dict(g=.45)),('chime',0,50/30,dict(f=523,g=.25)),('pop',1,74/30,dict(g=.45)),('chime',1,89/30,dict(f=523,g=.25)),('pop',2,25/30,dict(g=.5)),('chime',2,40/30,dict(f=523,g=.28)),('pop',3,29/30,dict(g=.5)),('chime',3,43/30,dict(f=523,g=.3)),('pop',4,23/30,dict(g=.45)),('chime',4,37/30,dict(f=523,g=.25))]

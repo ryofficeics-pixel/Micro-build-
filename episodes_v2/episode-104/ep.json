@@ -1,5 +1,5 @@
 {
- "dur": 40.833,
+ "dur": 40.767,
  "out": "MICRO_BUILD_EP104.mp4",
  "shots": [
   [
@@ -72,7 +72,7 @@
    "diag",
    "D",
    1,
-   709
+   707
   ],
   [
    "r",
@@ -272,7 +272,7 @@
    ]
   ],
   [
-   31.663,
+   31.589,
    "Shoot really fast, five miles every second, and the ground curves away below. Now you're in orbit!",
    [
     [
@@ -294,7 +294,7 @@
    ]
   ],
   [
-   38.139,
+   38.073,
    "Try it with two coins and a ruler!",
    [
     [
@@ -426,7 +426,7 @@
   ],
   [
    "whoosh",
-   31.513,
+   31.439,
    {
     "d": 0.6,
     "g": 0.8
@@ -434,8 +434,11 @@
   ],
   [
    "whoosh",
-   37.8,
+   37.733,
    {}
   ]
- ]
+ ],
+ "capy": {
+  "W": 465
+ }
 }

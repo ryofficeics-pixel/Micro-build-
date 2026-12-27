@@ -1,6 +1,6 @@
 """Ep 112: two equal bottles hang upside down, full of water, corked. The right one gets a swirl. Both corks are pulled: the left one glugs, water and air taking turns; in the right one a whirlpool opens a tunnel for the air, and it is empty in half the time. Units: 1 = 4 cm; z 0 = desk."""
 import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,watch,tight,tank,pool
-BOOKS=[]; DESK_Z=0.; TOP=0.; N=310; G=245.; REL=40; XL,XR_=-1.15,1.15; ZN=1.62; RB,RNK=.66,.165; HB=2.75; L0=2.35; WT=.34; TR,TL=4.7,9.6      # corks out; places; height of the mouths; bottle, neck; length; water height over the mouth; tray water; seconds to empty
+BOOKS=[]; DESK_Z=0.; TOP=0.; N=362; G=245.; REL=92; XL,XR_=-1.15,1.15; ZN=1.62; RB,RNK=.66,.165; HB=2.75; L0=2.35; WT=.34; TR,TL=4.7,9.6      # corks out; places; height of the mouths; bottle, neck; length; water height over the mouth; tray water; seconds to empty
 def wall(z):      # inside radius at height z over the mouth
     z=np.asarray(z,float); u=np.clip((z-.42)/.62,0,1); return RNK+(RB-RNK)*(u*u*(3-2*u))
 zz=np.linspace(0,HB,600); VV=np.r_[0,np.cumsum(np.pi*wall((zz[1:]+zz[:-1])/2)**2*np.diff(zz))]; V0=float(np.interp(L0,zz,VV)); lvl=lambda v:float(np.interp(v,VV,zz))

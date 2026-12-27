@@ -11,4 +11,4 @@ EXPL=[("Here's why. In dry sand, the grains press on each other. So they carry y
  ("Then wiggle slowly to the edge. Slow is the trick.",["WIGGLE TO THE EDGE.","*SLOW IS THE TRICK."])]
 PAY=('X',44,104,"Next time a movie shows this, you'll know better!",["NEXT TIME","IN A MOVIE...","*YOU KNOW BETTER!"])
 CHORDS=[[45,52,57,60],[43,50,55,59],[41,48,53,57],[48,55,60,64]]
-FX=[('rustle',0,.6,dict(g=.3)),('hum',1,.1,dict(f=90,d=2.4,g=.3)),('whoosh',2,.3,dict(d=1.4,g=.12,f=300)),('pop',3,4/30,dict(f=280,g=.3)),('whoosh',3,.6,dict(d=1.4,g=.12,f=320)),('rustle',3,1.3,dict(g=.3)),('chime',4,.4,dict(g=.25))]
+FX=[('rustle',0,.6,dict(g=.3)),('hum',1,.1,dict(f=90,d=2.4,g=.3)),('whoosh',2,.3,dict(d=1.4,g=.12,f=300)),('pop',3,4/30,dict(f=280,g=.3)),('whoosh',3,.6,dict(d=1.4,g=.12,f=320)),('rustle',3,1.3,dict(g=.3)),('chime',4,.4,dict(f=523,g=.25))]

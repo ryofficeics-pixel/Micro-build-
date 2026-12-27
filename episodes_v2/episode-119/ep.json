@@ -1,0 +1,445 @@
+{
+ "dur": 42.867,
+ "out": "MICRO_BUILD_EP119.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "X",
+   28,
+   77,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   6,
+   101,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   74,
+   78,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   150,
+   112,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   212,
+   63,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   770
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   30,
+   85,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "How can two clear sheets make darkness?",
+   [
+    [
+     "HOW CAN",
+     0
+    ],
+    [
+     "TWO CLEAR SHEETS",
+     0
+    ],
+    [
+     "MAKE DARKNESS?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.765,
+   "A lamp, a duck, two clear sheets.",
+   [
+    [
+     "A LAMP. A DUCK.",
+     0
+    ],
+    [
+     "TWO CLEAR SHEETS.",
+     1
+    ]
+   ]
+  ],
+  [
+   6.125,
+   "Turn one a quarter. Lights out!",
+   [
+    [
+     "TURN ONE A QUARTER.",
+     0
+    ],
+    [
+     "LIGHTS OUT!",
+     1
+    ]
+   ]
+  ],
+  [
+   8.723,
+   "Now a third, slantwise. Darker?",
+   [
+    [
+     "NOW A THIRD,",
+     0
+    ],
+    [
+     "SLANTWISE.",
+     0
+    ],
+    [
+     "DARKER?",
+     1
+    ]
+   ]
+  ],
+  [
+   12.459,
+   "No! The duck is back!",
+   [
+    [
+     "THE DUCK",
+     1
+    ],
+    [
+     "IS BACK!",
+     0
+    ]
+   ]
+  ],
+  [
+   14.517,
+   "Here's why. Light is a wave, and it wiggles in every direction.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "LIGHT IS A WAVE.",
+     0
+    ],
+    [
+     "IT WIGGLES",
+     1
+    ],
+    [
+     "EVERY WAY.",
+     0
+    ]
+   ]
+  ],
+  [
+   18.756,
+   "These sheets work like a picket fence. Only one direction gets through.",
+   [
+    [
+     "LIKE A FENCE:",
+     0
+    ],
+    [
+     "ONE WAY",
+     1
+    ],
+    [
+     "GETS THROUGH.",
+     0
+    ]
+   ]
+  ],
+  [
+   23.136,
+   "The second fence lies on its side. Now that one is blocked too. Dark!",
+   [
+    [
+     "FENCE TWO, SIDEWAYS:",
+     0
+    ],
+    [
+     "ALL BLOCKED.",
+     1
+    ]
+   ]
+  ],
+  [
+   28.072,
+   "But a slanted fence in between turns the wiggle, a bit at a time.",
+   [
+    [
+     "A SLANTED ONE",
+     0
+    ],
+    [
+     "IN BETWEEN",
+     0
+    ],
+    [
+     "TURNS THE WIGGLE.",
+     1
+    ]
+   ]
+  ],
+  [
+   32.508,
+   "So a part of the light gets through the last one after all.",
+   [
+    [
+     "SOME LIGHT",
+     1
+    ],
+    [
+     "GETS THROUGH!",
+     0
+    ]
+   ]
+  ],
+  [
+   35.423,
+   "Polarized sunglasses use this to block the glare off water and roads.",
+   [
+    [
+     "SUNGLASSES",
+     0
+    ],
+    [
+     "BLOCK THE GLARE.",
+     1
+    ]
+   ]
+  ],
+  [
+   40.351,
+   "Turn your sunglasses in front of a screen!",
+   [
+    [
+     "TRY IT:",
+     0
+    ],
+    [
+     "SUNGLASSES",
+     0
+    ],
+    [
+     "IN FRONT OF",
+     1
+    ],
+    [
+     "A SCREEN.",
+     0
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "hum",
+   0.3,
+   {
+    "f": 150,
+    "d": 2.2,
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   2.567,
+   {}
+  ],
+  [
+   "whoosh",
+   5.933,
+   {}
+  ],
+  [
+   "whoosh",
+   5.983,
+   {
+    "d": 0.9,
+    "g": 0.12,
+    "f": 320
+   }
+  ],
+  [
+   "pop",
+   6.933,
+   {
+    "f": 220,
+    "g": 0.35
+   }
+  ],
+  [
+   "whoosh",
+   8.533,
+   {}
+  ],
+  [
+   "whoosh",
+   9.133,
+   {
+    "d": 1.3,
+    "g": 0.12,
+    "f": 340
+   }
+  ],
+  [
+   "whoosh",
+   12.267,
+   {}
+  ],
+  [
+   "chime",
+   12.467,
+   {
+    "f": 523,
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   14.367,
+   {}
+  ],
+  [
+   "whoosh",
+   18.606,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   22.986,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   27.922,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   32.358,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   35.273,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   40.033,
+   {}
+  ],
+  [
+   "whoosh",
+   41.567,
+   {
+    "d": 0.9,
+    "g": 0.096,
+    "f": 320
+   }
+  ]
+ ],
+ "capy": {}
+}

@@ -11,4 +11,4 @@ EXPL=[("Here's why. A swing's time depends only on the length of its thread.",["
  ("After about seven seconds, everybody has finished a whole swing. Back together!",["AFTER 7 SECONDS:","*ALL TOGETHER AGAIN."])]
 PAY=('X',302,120,"Can you find three rows?",["CAN YOU FIND","*THREE ROWS?"])
 CHORDS=[[45,52,57,60],[48,55,60,64],[41,48,53,57],[43,50,55,59]]
-FX=[('hum',0,.3,dict(f=130,d=2.2,g=.3)),('whoosh',1,112/30,dict(d=.7,g=.22,f=360)),('hum',2,.3,dict(f=130,d=2.6,g=.3)),('hum',3,.3,dict(f=140,d=2.4,g=.3)),('chime',4,73/30,dict(g=.25))]
+FX=[('hum',0,.3,dict(f=130,d=2.2,g=.3)),('whoosh',1,112/30,dict(d=.7,g=.22,f=360)),('hum',2,.3,dict(f=130,d=2.6,g=.3)),('hum',3,.3,dict(f=140,d=2.4,g=.3)),('chime',4,73/30,dict(f=523,g=.25))]
