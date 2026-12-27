@@ -156,7 +156,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 148 | Splash crown | What makes a drop wear a crown? | Surface tension breaks up the rim | planned |
 | 149 | Hot pan drop | Why does water skate on a hot pan? | Leidenfrost steam cushion | planned |
 | 150 | Soap film cube | What shape does soap choose? | The smallest surface wins | planned |
-| 151 | Two balloons | Small and big joined: which one shrinks? | Small bubbles press harder | planned |
+| 151 | Two balloons | Small and big joined: which one shrinks? | Small bubbles press harder | scripted |
 | 152 | Floating cereal | Why do floating bits find each other? | Curved water pulls them together | planned |
 | 153 | Soap boat | Can soap drive a boat? | Uneven surface tension pulls | planned |
 | 154 | Ferrofluid | Can a liquid grow spikes? | Magnetism against surface tension | planned |
