@@ -140,8 +140,8 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 132 | Rope round a post | Can a tiny bead hold up a giant weight? | Rope friction multiplies with every turn | scripted |
 | 133 | Arch bridge | Can a bridge stand with no glue? | Weight squeezes the stones together | scripted |
 | 134 | Leonardo bridge | Can sticks hold you with no nails? | Woven beams lock under load | planned |
-| 135 | Suspension bridge | How can string hold up a road? | Cables carry pull to the towers | planned |
-| 136 | Tensegrity table | What is holding this table up? | Strings in tension | planned |
+| 135 | Suspension bridge | How can string hold up a road? | Cables carry pull to the towers | scripted |
+| 136 | Tensegrity table | What is holding this table up? | Strings in tension | scripted |
 | 137 | Glass teardrop | Why can't a hammer break this glass? | Squeezed skin, stretched core | planned |
 | 138 | Spaghetti snap | Why does spaghetti never break in two? | A second wave breaks it again | planned |
 | 139 | Whip | What makes a whip crack? | Energy runs into an ever lighter tip | planned |

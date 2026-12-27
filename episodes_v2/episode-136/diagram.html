@@ -1,0 +1,14 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const LO=(y=0)=>{rect(200,1120+y,680,46,'#8a5a36',8,INK,9);rect(300,740+y,52,384,'#8a5a36',4,INK,9);rect(300,740+y,270,52,'#8a5a36',4,INK,9)};
+const UP=(y=0,r=0)=>at(540,900,()=>at(-540,-900+y,()=>{rect(200,520,680,46,'#d9a868',8,INK,9);rect(728,562,52,420,'#d9a868',4,INK,9);rect(510,930,270,52,'#d9a868',4,INK,9)}),1,r);
+const RS=(w=13,y=0)=>line([[540,794],[540,930+y]],RED,w);
+const BS=(w=9)=>{for(let x of[225,855])line([[x,566],[x,1120]],BLUE,w);line([[620,566],[620,1120]],BLUE,w*.75)};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('TWO ARMS, CROSSED OVER',S(0,.3,R));LO();al(k(.25,.45),()=>UP(-160*(1-k(.25,.6))));al(k(.7,.8),()=>{disc(540,862,130,null,RED,12)})},
+ (r,d,k)=>{head('HANGING FROM RED',S(0,.4,r));LO();UP();RS(18+4*Math.sin(r*6));al(k(.3,.42),()=>arrow(430,960,430,810,RED,26));al(k(.55,.68),()=>{arrow(540,330,540,500,INK,26);txt('weight',540,290,60,INK)})},
+ (r,d,k)=>{head('IT WOULD TIP OVER',S(0,.4,r));LO();let a=.42*k(.3,.75);at(540,800,()=>at(-540,-800,()=>{rect(200,520,680,46,'#d9a868',8,INK,9);rect(728,562,52,420,'#d9a868',4,INK,9);rect(510,930,270,52,'#d9a868',4,INK,9);RS(16)}),1,a);if(k(.7,.8)>0)pop('oops!',250,560,84,RED,k(.7,.8))},
+ (r,d,k)=>{head('BLUE STOPS THE TIPPING',S(0,.4,r));LO();UP();RS(16);al(k(.1,.25),()=>BS(14));al(k(.4,.55),()=>{for(let x of[140,940])arrow(x,600,x,780,BLUE,26)})},
+ (r,d,k)=>{head('ALL STRINGS PULL',S(0,.4,r));let g=5*Math.sin(r*7);LO(0);UP();RS(16+g*.5);BS(12+g*.4);al(k(.3,.45),()=>{arrow(440,800,440,930,RED,20);arrow(640,930,640,800,RED,20);arrow(150,1090,150,930,BLUE,20);arrow(150,600,150,760,BLUE,20);arrow(930,1090,930,930,BLUE,20);arrow(930,600,930,760,BLUE,20)})},
+ (r,d,k)=>{head('BONES AND TENDONS',S(0,.4,r));let a=.18*Math.sin(r*2);let bone=(x,y,q,L)=>at(x,y,()=>{rect(-26,0,52,L,'#f6efdf',20,INK,10);disc(-20,0,30,'#f6efdf',INK,10);disc(20,0,30,'#f6efdf',INK,10);disc(-20,L,30,'#f6efdf',INK,10);disc(20,L,30,'#f6efdf',INK,10);rect(-20,8,40,L-16,'#f6efdf',10)},1,q);bone(420,480,0,340);bone(440,880,-1.15-a,360);let e=[440+360*Math.sin(1.15+a),880+360*Math.cos(1.15+a)];line([[470,500],[590+30*a,700],[440+130*Math.sin(1.15+a)+20,880+130*Math.cos(1.15+a)-40]],RED,46);line([[370,500],[330,820],[400,930]],BLUE,22);al(k(.3,.42),()=>txt('push',250,650,58,INK));al(k(.55,.67),()=>txt('pull',740,620,58,RED))}
+])}
+</script>
