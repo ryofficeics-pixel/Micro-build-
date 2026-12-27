@@ -11,7 +11,7 @@ while :; do e=; for d in $S/v4/ep[01]??/list.txt; do q=$(dirname $d); [ -f $q/RE
  if [ -d $w/fn_old ]; then PATCH=$w/fn_old PATCH_OBJS=Bob.mindfront,Bob.boots pipeline/v4/render.sh $ep $w/fn "$(cat $w/list.txt)"
  elif [ $n -le 7 ]; then bash $S/v4/queue.sh ${n#00}; else pipeline/v4/render.sh $ep $w/fn "$(cat $w/list.txt)"; fi
  .venv/bin/python $S/v4/badpng.py $w/fn | grep BAD && continue
- BLACK=--del .venv/bin/python $S/v4/black.py $w/fn | grep BAD && continue      # half-made frames
+ [ -f $w/BLACKSEEN ] || { touch $w/BLACKSEEN; BLACK=--del .venv/bin/python $S/v4/black.py $w/fn | grep BAD && continue; }      # half-made frames
  .venv/bin/python - $w "$(cat $w/list.txt)" <<'P' || { echo "missing frames $n"; X_=$((${X_:-0}+1)); [ $X_ -ge 3 ] && exit 1; sleep 20; continue; }
 import sys,os
 m=[1 for q in sys.argv[2].strip().split(';') for s,a,b,_ in [q.split('|')] for i in range(int(a),int(b)+1) if not os.path.exists(f'{sys.argv[1]}/fn/{s}_{i:04d}.png')]
