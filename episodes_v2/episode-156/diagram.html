@@ -1,0 +1,11 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const Y=800,R0=62,ball=(x,y=Y,c='#b9bfc7')=>disc(x,y,R0,c,INK,11),mag=(x,y=Y)=>rect(x-62,y-62,124,124,RED,10,INK,11),rail=(y=Y)=>rect(70,y+68,940,30,'#c89a62',8,INK,9);
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('PULLED IN',S(0,.3,R));rail();let u=k(.1,.75),x=150+246*u*u*u;mag(520);ball(644);ball(768);ball(x);al(k(.05,.15),()=>arrow(x-10,Y-120,x+50+90*u*u,Y-120,RED,18+16*u*u))},
+ (r,d,k)=>{head('THE PUSH RUNS THROUGH',S(0,.4,r));rail();mag(520);ball(396);ball(644);let u=k(.55,.95);ball(768+165*u);let q=k(.2,.55);al(q>0&&q<1?1:0,()=>disc(396+372*q,Y,96,null,YEL,16));al(u>0?1:0,()=>arrow(768+165*u-30,Y-120,768+165*u+70,Y-120,BLUE,26))},
+ (r,d,k)=>{head('NEAR AND FAR',S(0,.4,r));rail();mag(520);ball(396);ball(644);ball(768);al(k(.1,.25),()=>{arrow(330,Y-150,470,Y-150,RED,44);txt('strong',300,Y-230,66,RED)});al(k(.4,.55),()=>{arrow(800,Y-150,730,Y-150,BLUE,16);txt('weak',800,Y-230,66,BLUE)})},
+ (r,d,k)=>{head('DEEP IN, SHORT OUT',S(0,.4,r));let P=[];for(let i=0;i<=60;i++){let x=110+i*7;P.push([x,560+480*Math.exp(-(530-x)/60)])}P.push([530,1040],[640,1040]);let Q=[];for(let i=0;i<=50;i++){let x=640+i*7.4;Q.push([x,560+150*Math.exp(-(x-640)/60)])}line(P,INK,12);line([[640,1040],[640,710]],INK,12);line(Q,INK,12);let u=k(.08,.4),i=Math.round(60*u);at(0,0,()=>ball(P[i][0]-20,P[i][1]-72));let w=k(.5,.85),j=Math.round(50*w);ball(Q[j][0]-20,Q[j][1]-72,'#dfe4ea');al(k(.4,.5),()=>{arrow(420,650,420,1010,RED,24)});al(k(.8,.9),()=>txt('speed!',840,380,76,BLUE))},
+ (r,d,k)=>{head('NOW IT IS STUCK',S(0,.4,r));rail();mag(520);ball(644);let u=k(.45,.9);ball(396-170*u);al(k(.4,.5),()=>arrow(396-170*u-70,Y-120,396-170*u-190,Y-120,BLUE,40));al(k(.6,.75),()=>txt('your work',300,1040,72,BLUE))},
+ (r,d,k)=>{head('NOTHING FOR FREE',S(0,.4,r));rect(210,1060-560*k(.05,.35),240,560*k(.05,.35),BLUE,12,INK,11);rect(630,1060-330*k(.35,.6),240,330*k(.35,.6),RED,12,INK,11);al(k(.2,.35),()=>txt('you put in',330,1130,62,INK));al(k(.5,.65),()=>txt('you get out',750,1130,62,INK))}
+])}
+</script>
