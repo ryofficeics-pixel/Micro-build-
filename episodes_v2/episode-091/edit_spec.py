@@ -1,6 +1,6 @@
 STORY=[('A',20,120,[("Why doesn't a crane just fall over?",["WHY DOESN'T A CRANE","*FALL OVER?"])],None),
- ('W',36,100,[("The load rolls out. And the crane stays perfectly level.",["THE LOAD ROLLS OUT.","*STILL LEVEL!"])],None),
- ('X',40,100,[("See why? Behind it, heavy iron moves out, too.",["SEE WHY?","*IRON MOVES OUT,","TOO."])],None),
+ ('W',20,124,[("The load rolls out. And the crane stays perfectly level.",["THE LOAD ROLLS OUT.","*STILL LEVEL!"])],None),
+ ('X',24,120,[("See why? Behind it, heavy iron moves out, too.",["SEE WHY?","*IRON MOVES OUT,","TOO."])],None),
  ('C',140,120,[("Now only the load goes on. Too far!",["NOW ONLY THE LOAD","GOES ON...","*TOO FAR!"])],None),
  ('A',164,130,[("Same weight. Just a little farther out.",["SAME WEIGHT.","*JUST FARTHER OUT."])],None)]
 EXPL=[("Here's why. What counts is the weight, times how far out it is.",["HERE'S WHY.","WEIGHT TIMES","*DISTANCE."]),

@@ -1,6 +1,6 @@
-STORY=[('A',206,100,[("Does this puck go straight, or in a curve?",["STRAIGHT,","*OR IN A CURVE?"])],None),
- ('W',28,86,[("First, the disc stands still. A straight line.",["DISC STANDS STILL:","*A STRAIGHT LINE."])],None),
- ('C',172,96,[("Now it turns. Same push, same puck.",["NOW IT TURNS.","*SAME PUSH,","SAME PUCK."])],None),
+STORY=[('A',206,108,[("Does this puck go straight, or in a curve?",["STRAIGHT,","*OR IN A CURVE?"])],None),
+ ('W',28,108,[("First, the disc stands still. A straight line.",["DISC STANDS STILL:","*A STRAIGHT LINE."])],None),
+ ('C',172,114,[("Now it turns. Same push, same puck.",["NOW IT TURNS.","*SAME PUSH,","SAME PUCK."])],None),
  ('X',206,130,[("Look at that line! It's a curve.",["LOOK AT THAT LINE!","*A CURVE."])],None),
  ('A',220,115,[("And nothing pushed it sideways.",["*NOTHING PUSHED IT","SIDEWAYS."])],None)]
 EXPL=[("Here's why. The puck floats on gas, so the disc can't grab it.",["HERE'S WHY.","THE PUCK FLOATS.","*THE DISC CAN'T","GRAB IT."]),

@@ -1,7 +1,7 @@
 STORY=[('A',30,120,[("Can one wheel turn another without touching it?",["CAN ONE WHEEL TURN","ANOTHER WITHOUT","*TOUCHING IT?"])],None),
  ('W',36,100,[("Easy. Put a belt around both of them.",["EASY.","*USE A BELT."])],None),
- ('X',100,110,[("The small wheel goes twice as fast. Watch the red marks.",["SMALL WHEEL:","TWICE AS FAST.","*WATCH THE MARKS."])],None),
- ('C',150,130,[("And here? The belt is crossed. This wheel turns backward!",["CROSSED BELT?","*IT TURNS BACKWARD!"])],None),
+ ('X',100,121,[("The small wheel goes twice as fast. Watch the red marks.",["SMALL WHEEL:","TWICE AS FAST.","*WATCH THE MARKS."])],None),
+ ('C',150,140,[("And here? The belt is crossed. This wheel turns backward!",["CROSSED BELT?","*IT TURNS BACKWARD!"])],None),
  ('A',210,90,[("One wheel drives them both.",["*ONE WHEEL","DRIVES BOTH."])],None)]
 EXPL=[("Here's why. The belt grips the wheel, and the wheel carries it along.",["HERE'S WHY.","THE BELT GRIPS.","*THE WHEEL CARRIES IT."]),
  ("A belt can't stretch much. So every part of it moves at the same speed.",["THE BELT MOVES","AT ONE SPEED.","*EVERYWHERE."]),

@@ -1,5 +1,5 @@
 STORY=[('A',1,110,[("Full jar or empty jar. Which rolls down faster?",["FULL OR EMPTY?","*WHICH ROLLS FASTER?"])],None),
- ('W',26,110,[("Same jar, same ramp. Three, two, one, go!",["SAME JAR.","SAME RAMP.","*GO!"])],None),
+ ('W',26,127,[("Same jar, same ramp. Three, two, one, go!",["SAME JAR.","SAME RAMP.","*GO!"])],None),
  ('X',52,90,[("The full one pulls away!",["*THE FULL ONE","PULLS AWAY!"])],None),
  ('C',70,120,[("And wins, clearly. But not because it's heavy.",["IT WINS!","*BUT NOT BECAUSE","IT'S HEAVY."])],None),
  ('A',60,130,[("Watch the empty one. It's so slow to get going.",["THE EMPTY ONE","*IS SLOW TO START."])],None)]

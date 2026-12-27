@@ -1,8 +1,8 @@
 """Ep 92: five books on a block. They slide out one after the other: the top one by half its length, then the top two by a quarter, then a sixth, an eighth, a tenth. In the end the top book is completely past the edge. One nudge more, and they fall (contact simulation). Units: 1 = 4 cm; z 0 = desk."""
 import sys,math,os,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,watch
-BOOKS=[]; DESK_Z=0.; TOP=0.; N=310; NB,L,TH,WD=5,2.1,.30,1.5; EDGE,HZ=-.80,2.70; SAFE=.96; T0,STEP,LEN=28,28,20; NUDGE,FALL=(222,232),232; SLOW=2.1; G=245.; MU,MUD=.35,.45
+BOOKS=[]; DESK_Z=0.; TOP=0.; N=398; NB,L,TH,WD=5,2.1,.30,1.5; EDGE,HZ=-.80,2.70; SAFE=.96; ST,LEN=(28,84,150,178,206),20; NUDGE,FALL=(310,320),320; SLOW=2.1; G=245.; MU,MUD=.35,.45
 # book 0 lies on the block, book 4 on top. The move number n takes the top n books out by L/(2n)
-shift=lambda f,i: sum(SAFE*L/(2*n)*sm(T0+STEP*(n-1),T0+STEP*(n-1)+LEN,f) for n in range(NB-i,NB+1))+.085*L*sm(*NUDGE,f)
+shift=lambda f,i: sum(SAFE*L/(2*n)*sm(ST[n-1],ST[n-1]+LEN,f) for n in range(NB-i,NB+1))+.085*L*sm(*NUDGE,f)
 X0=EDGE-L/2-.03
 def fallsim():
     p=np.array([[X0+shift(FALL,i),HZ+TH*(i+.5),0.] for i in range(NB)]); v=np.zeros((NB,3)); I=(L*L+TH*TH)/12; hx,hz=L/2,TH/2; C=np.array([(-hx,-hz),(hx,-hz),(hx,hz),(-hx,hz)]); sub=100; dt=1/30/SLOW/sub; k,c=2.2e5,170.; O=[]; bl=np.array([EDGE-1.6,HZ/2,0.]); bh=(1.6,HZ/2)
@@ -53,4 +53,4 @@ def faces(G_,shot): watch(G_,FALL+14,True)
 if __name__=='__main__':
     print('top book past the edge by',round(X0+shift(200,4)-L/2-EDGE,2),'reach',round(shift(200,4)/L,3)); 
     for n in range(1,NB+1): m=np.mean([X0+shift(200,i) for i in range(NB-n,NB)]); e=EDGE if n==NB else X0+shift(200,NB-n-1)+L/2; print('top',n,'middle of mass inside the edge below by',round(e-m,3))
-    for f in(232,245,255,265,275,290,309): print(f,[(round(x,2),round(z,2),round(math.degrees(a))) for x,z,a in SIM[f-FALL]])
+    for f in(320,333,343,353,363,378,397): print(f,[(round(x,2),round(z,2),round(math.degrees(a))) for x,z,a in SIM[f-FALL]])

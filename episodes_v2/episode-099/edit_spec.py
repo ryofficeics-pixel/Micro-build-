@@ -1,6 +1,6 @@
 STORY=[('A',72,110,[("Why doesn't this spinning wheel fall down?",["WHY DOESN'T","THIS SPINNING WHEEL","*FALL DOWN?"])],None),
- ('W',22,90,[("Two wheels, held at one end. Take the props away!",["TWO WHEELS,","HELD AT ONE END.","*PROPS AWAY!"])],None),
- ('C',36,90,[("The still one flops. The spinning one stays up!",["THE STILL ONE FLOPS.","*THE SPINNING ONE","STAYS UP!"])],None),
+ ('W',22,94,[("Two wheels. Take the props away!",["TWO WHEELS.","*PROPS AWAY!"])],None),
+ ('C',36,110,[("The still one flops. The spinning one stays up!",["THE STILL ONE FLOPS.","*THE SPINNING ONE","STAYS UP!"])],None),
  ('X',90,130,[("And it walks around in a circle. All by itself.",["IT WALKS","*AROUND IN","A CIRCLE."])],None),
  ('A',185,115,[("Hanging from one single string.",["*FROM ONE","SINGLE STRING."])],None)]
 EXPL=[("Here's why. Gravity tries to tip the wheel over.",["HERE'S WHY.","GRAVITY TRIES","*TO TIP IT."]),

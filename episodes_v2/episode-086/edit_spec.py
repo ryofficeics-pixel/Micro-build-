@@ -1,6 +1,6 @@
 STORY=[('A',150,100,[("What is a screw, really?",["*WHAT IS A SCREW,","REALLY?"])],None),
- ('W',6,90,[("Take a ramp. Just a paper triangle.",["TAKE A RAMP.","*JUST A PAPER","TRIANGLE."])],None),
- ('X',44,90,[("Now wind it around a rod. See the red edge?",["WIND IT","AROUND A ROD.","*SEE THE RED EDGE?"])],None),
+ ('W',6,100,[("Take a ramp. Just a paper triangle.",["TAKE A RAMP.","*JUST A PAPER","TRIANGLE."])],None),
+ ('X',44,106,[("Now wind it around a rod. See the red edge?",["WIND IT","AROUND A ROD.","*SEE THE RED EDGE?"])],None),
  ('C',124,150,[("That's a screw! A ramp that goes around. And it lifts iron.",["THAT'S A SCREW!","A RAMP GOING ROUND.","*IT LIFTS IRON."])],None),
  ('A',210,90,[("Gently. Turn by turn.",["*GENTLY.","TURN BY TURN."])],None)]
 EXPL=[("Here's why. Lifting something heavy straight up is hard.",["HERE'S WHY.","STRAIGHT UP","*IS HARD."]),

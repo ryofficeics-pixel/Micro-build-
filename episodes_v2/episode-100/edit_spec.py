@@ -1,7 +1,7 @@
 STORY=[('A',84,105,[("Nobody pushes her. Why does she spin faster?",["NOBODY PUSHES HER.","*WHY DOES SHE","SPIN FASTER?"])],None),
- ('W',18,84,[("A slow turn, with the weights far out.",["A SLOW TURN.","*WEIGHTS FAR OUT."])],None),
+ ('W',1,104,[("A slow turn, with the weights far out.",["A SLOW TURN.","*WEIGHTS FAR OUT."])],None),
  ('X',88,95,[("Now pull them in. Whoa!",["PULL THEM IN.","*WHOA!"])],None),
- ('C',150,60,[("Eight times faster!",["*8 TIMES","FASTER!"])],None),
+ ('C',150,62,[("Eight times faster!",["*8 TIMES","FASTER!"])],None),
  ('A',204,110,[("Let them out again, and she slows right down.",["LET THEM OUT...","*SHE SLOWS DOWN."])],None)]
 EXPL=[("Here's why. A weight far out has a long way to go around.",["HERE'S WHY.","FAR OUT:","*A LONG WAY AROUND."]),
  ("Close in, the circle is tiny. The same weight gets around much sooner.",["CLOSE IN:","*A TINY CIRCLE."]),

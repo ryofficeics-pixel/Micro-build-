@@ -1,5 +1,5 @@
 STORY=[('A',90,110,[("Can one piece of wire spin all by itself?",["CAN ONE WIRE","*SPIN BY ITSELF?"])],None),
- ('W',8,110,[("One battery. One magnet. One bent wire. Let go.",["ONE BATTERY.","ONE MAGNET.","ONE WIRE.","*LET GO."])],None),
+ ('W',8,140,[("One battery. One magnet. One bent wire. Let go.",["ONE BATTERY.","ONE MAGNET.","ONE WIRE.","*LET GO."])],None),
  ('X',50,90,[("It's a motor!",["*IT'S A MOTOR!"])],None),
  ('C',108,120,[("And if we flip the magnet? It spins the other way.",["FLIP THE MAGNET...","*IT SPINS THE","OTHER WAY."])],None),
  ('A',170,110,[("Three parts. Nothing else.",["*THREE PARTS.","NOTHING ELSE."])],None)]

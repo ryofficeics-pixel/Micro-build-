@@ -1,6 +1,6 @@
 STORY=[('A',96,110,[("Can you make something float with a stick?",["CAN YOU FLOAT","*THINGS WITH","A STICK?"])],None),
- ('W',4,80,[("A tuft of thin foil. A rubbed plastic stick. Drop!",["THIN FOIL.","A RUBBED STICK.","*DROP!"])],None),
- ('X',26,70,[("It touches. And jumps away!",["IT TOUCHES...","*AND JUMPS AWAY!"])],None),
+ ('W',4,90,[("Thin foil. A rubbed stick. Drop!",["THIN FOIL.","A RUBBED STICK.","*DROP!"])],None),
+ ('X',26,92,[("It touches. And jumps away!",["IT TOUCHES...","*AND JUMPS AWAY!"])],None),
  ('C',76,120,[("Now it can't come down. The stick pushes it from below.",["IT CAN'T COME DOWN.","*THE STICK PUSHES","FROM BELOW."])],None),
  ('A',180,120,[("You can even take it for a walk.",["*TAKE IT","FOR A WALK."])],None)]
 EXPL=[("Here's why. Rub plastic with wool, and extra electrons stick to it.",["HERE'S WHY.","RUBBED PLASTIC HAS","*EXTRA ELECTRONS."]),

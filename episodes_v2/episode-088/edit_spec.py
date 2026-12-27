@@ -1,7 +1,7 @@
 STORY=[('A',120,110,[("Which of these gears spins faster?",["WHICH GEAR","*SPINS FASTER?"])],None),
- ('W',20,110,[("Big gear, forty teeth. Small gear, ten. And turn!",["BIG: 40 TEETH.","SMALL: 10.","*AND TURN!"])],None),
- ('X',70,90,[("The teeth lock together. One for one.",["TEETH LOCK.","*ONE FOR ONE."])],None),
- ('C',160,130,[("Count the red balls. One turn of the big one, four of the small one.",["COUNT THE BALLS.","1 BIG TURN =","*4 SMALL TURNS."])],None),
+ ('W',20,155,[("Big gear, forty teeth. Small gear, ten. And turn!",["BIG: 40 TEETH.","SMALL: 10.","*AND TURN!"])],None),
+ ('X',70,96,[("The teeth lock together. One for one.",["TEETH LOCK.","*ONE FOR ONE."])],None),
+ ('C',160,140,[("Count the red balls. One turn of the big one, four of the small one.",["COUNT THE BALLS.","1 BIG TURN =","*4 SMALL TURNS."])],None),
  ('A',210,90,[("And they always turn opposite ways.",["*OPPOSITE WAYS,","ALWAYS."])],None)]
 EXPL=[("Here's why. Every tooth pushes exactly one tooth.",["HERE'S WHY.","*ONE TOOTH PUSHES","ONE TOOTH."]),
  ("Ten teeth go by, and the small gear is all the way round.",["10 TEETH GO BY:","*SMALL GEAR IS","ALL THE WAY ROUND."]),

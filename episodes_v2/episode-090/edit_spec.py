@@ -1,6 +1,6 @@
 STORY=[('A',10,120,[("Can this little weight lift that big one?",["CAN THE LITTLE ONE","*LIFT THE BIG ONE?"])],None),
- ('W',22,110,[("A hundred grams of brass. Eight hundred of iron. Let go!",["100 g OF BRASS.","800 g OF IRON.","*LET GO!"])],None),
- ('X',46,110,[("It's going up! Slowly. Watch the red pointer.",["IT'S GOING UP!","*WATCH THE POINTER."])],None),
+ ('W',22,139,[("A hundred grams of brass. Eight hundred of iron. Let go!",["100 g OF BRASS.","800 g OF IRON.","*LET GO!"])],None),
+ ('X',46,117,[("It's going up! Slowly. Watch the red pointer.",["IT'S GOING UP!","*WATCH THE POINTER."])],None),
  ('C',100,130,[("There's only water between them.",["*ONLY WATER","BETWEEN THEM."])],None),
  ('A',180,110,[("Eight times heavier. And up it went.",["8 TIMES HEAVIER.","*AND UP IT WENT."])],None)]
 EXPL=[("Here's why. Push on trapped water, and it pushes back in every direction.",["HERE'S WHY.","*WATER PUSHES","EVERY WAY."]),
