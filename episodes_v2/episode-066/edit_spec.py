@@ -1,5 +1,5 @@
 STORY=[('A',30,120,[("Can water freeze in five seconds?",["CAN WATER FREEZE","*IN FIVE SECONDS?"])],None),
- ('W',1,130,[("This is water. Colder than freezing. And still liquid.",["THIS IS WATER.","BELOW FREEZING.","*STILL LIQUID."])],None),
+ ('V',1,130,[("This is water. Colder than freezing. And still liquid.",["THIS IS WATER.","BELOW FREEZING.","*STILL LIQUID."])],None),
  ('C',36,120,[("One crumb of ice.",["*ONE CRUMB OF ICE."])],None),
  ('X',62,130,[("And the whole glass turns to feathers.",["AND THE WHOLE GLASS","*TURNS TO FEATHERS."])],None),
  ('W',118,130,[("No magic. Just very cold water.",["NO MAGIC.","*JUST VERY","COLD WATER."])],None)]
