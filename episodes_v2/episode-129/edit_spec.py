@@ -1,8 +1,8 @@
 STORY=[('X',262,95,[("Why can't anyone predict this swing?",["WHY CAN'T ANYONE","*PREDICT THIS SWING?"])],None),
  ('W',1,160,[("Two twin swings. The red one starts half a millimeter higher.",["TWO TWIN SWINGS.","RED STARTS","*HALF A MM HIGHER."])],None),
  ('X',136,92,[("Let go. At first, they dance together.",["LET GO.","*THEY DANCE TOGETHER."])],None),
- ('A',224,105,[("And then? They want nothing to do with each other!",["AND THEN?","*TOTALLY DIFFERENT!"])],None),
- ('C',318,125,[("Same parts, same moment. And two different drawings.",["SAME PARTS.","SAME MOMENT.","*DIFFERENT DRAWINGS."])],None)]
+ ('A',224,105,[("And then? They go their own ways!",["AND THEN?","*THEY GO","THEIR OWN WAYS!"])],None),
+ ('C',318,125,[("Same parts, same moment. Two different drawings.",["SAME PARTS,","SAME MOMENT.","*TWO DRAWINGS."])],None)]
 EXPL=[("Here's why. One arm hangs from the other, and each keeps pulling the other around.",["HERE'S WHY.","EACH ARM PULLS","*THE OTHER."]),
  ("So a tiny difference in one arm pushes the next. And comes back bigger.",["A TINY DIFFERENCE","*COMES BACK BIGGER."]),
  ("Half a millimeter at the start. One second later: seven centimeters.",["START: HALF A MM.","1 SECOND LATER:","*7 CENTIMETERS."]),

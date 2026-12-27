@@ -1,8 +1,8 @@
 STORY=[('C',222,95,[("Can a bridge stand with no glue?",["CAN A BRIDGE STAND","*WITH NO GLUE?"])],None),
  ('W',1,140,[("Loose stones. Only two wooden forms hold them up.",["LOOSE STONES.","*TWO WOODEN FORMS","HOLD THEM UP."])],None),
- ('X',62,140,[("Lower both forms. The flat row sinks. But the arch stays up!",["LOWER BOTH FORMS.","THE FLAT ROW SINKS.","*THE ARCH STAYS!"])],None),
+ ('X',62,140,[("Lower the forms. The flat row sinks. The arch stays!",["LOWER THE FORMS.","THE FLAT ROW SINKS.","*THE ARCH STAYS!"])],None),
  ('C',222,115,[("Now drop a heavy brass weight on top.",["NOW DROP","*A HEAVY WEIGHT."])],None),
- ('A',290,130,[("Not one stone moves. The load even helps hold it together!",["NOT ONE STONE MOVES.","*THE LOAD HELPS!"])],None)]
+ ('A',290,130,[("Not one stone moves. The load even helps!",["NOT ONE STONE MOVES.","*THE LOAD EVEN HELPS!"])],None)]
 EXPL=[("Here's why. Each stone is a wedge, wider at the top. It can't slip down between its neighbors.",["HERE'S WHY.","EACH STONE","*IS A WEDGE."]),
  ("So it leans on them. And they lean on the next ones.",["EACH ONE LEANS","*ON THE NEXT."]),
  ("The weight travels around the curve, and down into the ground.",["THE WEIGHT TRAVELS","*AROUND THE CURVE."]),

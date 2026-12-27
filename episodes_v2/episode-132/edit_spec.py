@@ -1,8 +1,8 @@
 STORY=[('C',146,95,[("Can a tiny bead hold up a giant weight?",["CAN A TINY BEAD HOLD","*A GIANT WEIGHT?"])],None),
- ('W',1,155,[("Two weights, two ropes. And on each other end, just a little wooden bead.",["2 WEIGHTS, 2 ROPES.","ON THE OTHER END:","*ONE WOODEN BEAD."])],None),
- ('A',142,105,[("Red goes half a turn round the post. Whoosh! No chance.",["RED: HALF A TURN.","*NO CHANCE!"])],None),
- ('X',190,115,[("Blue goes round three more times. And nothing moves!",["BLUE: 3 MORE TURNS.","*NOTHING MOVES!"])],None),
- ('C',290,115,[("The weight is two hundred times heavier than the bead.",["THE WEIGHT IS","*200 TIMES HEAVIER."])],None)]
+ ('W',1,155,[("Two weights, two ropes. On each other end, a wooden bead.",["TWO WEIGHTS.","TWO ROPES.","ON EACH OTHER END,","*A WOODEN BEAD."])],None),
+ ('A',142,105,[("Whoosh! Half a turn can't hold it.",["*WHOOSH!","HALF A TURN","CAN'T HOLD IT."])],None),
+ ('X',190,115,[("Blue goes round three more times. And holds!",["BLUE GOES ROUND","THREE MORE TIMES.","*AND HOLDS!"])],None),
+ ('C',290,115,[("It's two hundred times heavier than the bead.",["*200 TIMES","HEAVIER THAN","THE BEAD."])],None)]
 EXPL=[("Here's why. The rope presses on the post, and the post grips the rope.",["HERE'S WHY.","*THE POST GRIPS","THE ROPE."]),
  ("Every bit of the way round takes away a part of the pull.",["EVERY BIT TAKES","*A PART OF THE PULL."]),
  ("And the next bit takes a part of what is left. So the pull melts away.",["THEN A PART OF","WHAT IS LEFT.","*THE PULL MELTS AWAY."]),

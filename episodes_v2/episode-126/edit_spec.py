@@ -1,6 +1,6 @@
 STORY=[('A',116,95,[("Which slide is the fastest?",["WHICH SLIDE","*IS THE FASTEST?"])],None),
- ('W',1,190,[("Same start, same finish. One is straight, one drops steeply, one is curved. Pick one!",["SAME START.","SAME FINISH.","STRAIGHT? STEEP? CURVED?","*PICK ONE!"])],None),
- ('X',114,100,[("Straight is the shortest way. So blue must win.",["STRAIGHT = SHORTEST.","*BLUE MUST WIN?"])],None),
+ ('W',1,190,[("Straight, steep, or curved? Pick one!",["STRAIGHT,","STEEP,","OR CURVED?","*PICK ONE!"])],None),
+ ('X',114,100,[("Straight is shortest. So blue must win.",["STRAIGHT IS SHORTEST.","*SO BLUE MUST WIN."])],None),
  ('C',150,100,[("No! Red. Then yellow. Blue is last!",["*RED WINS!","BLUE IS LAST!"])],None),
  ('X',118,100,[("Once more. Watch the red one go.",["ONCE MORE.","*WATCH RED."])],None)]
 EXPL=[("Here's why. On the straight slide, the ball speeds up slowly, all the way.",["HERE'S WHY.","STRAIGHT:","*SLOW START."]),

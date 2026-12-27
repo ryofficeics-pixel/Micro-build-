@@ -1,8 +1,8 @@
 STORY=[('A',196,95,[("Can a swing prove that the Earth turns?",["CAN A SWING PROVE","*THE EARTH TURNS?"])],None),
- ('W',1,150,[("This ball swings along the red line. Now we turn the table.",["IT SWINGS ALONG","THE RED LINE.","*NOW TURN THE TABLE."])],None),
- ('A',146,105,[("The table turns, the stand turns. The swing doesn't care!",["THE TABLE TURNS.","*THE SWING DOESN'T!"])],None),
+ ('W',1,150,[("This ball swings along the red line. Now turn the table.",["IT SWINGS ALONG","THE RED LINE.","*NOW TURN","THE TABLE."])],None),
+ ('A',146,105,[("The table turns. The swing doesn't care!",["THE TABLE TURNS.","*THE SWING","DOESN'T CARE!"])],None),
  ('C',222,95,[("Look: it swings right across the line.",["LOOK:","*ACROSS THE LINE!"])],None),
- ('R',290,112,[("But if you ride along, it looks like the swing is turning.",["BUT RIDE ALONG:","*THE SWING TURNS?!"])],None)]
+ ('R',290,112,[("Ride along, and the swing seems to turn.",["RIDE ALONG,","*AND THE SWING","SEEMS TO TURN."])],None)]
 EXPL=[("Here's why. The thread only pulls toward the middle. Nothing pushes the ball sideways.",["HERE'S WHY.","*NOTHING PUSHES","IT SIDEWAYS."]),
  ("So the swing keeps its direction, whatever the floor below is doing.",["THE SWING KEEPS","*ITS DIRECTION."]),
  ("The Earth is a table like that. We ride along, so we see the swing turn.",["THE EARTH TURNS.","*WE RIDE ALONG."]),

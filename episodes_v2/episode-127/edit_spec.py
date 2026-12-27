@@ -1,8 +1,8 @@
 STORY=[('X',146,95,[("How do twelve balls turn into a snake?",["HOW DO 12 BALLS","*TURN INTO A SNAKE?"])],None),
- ('W',1,150,[("Twelve balls, and each has a shorter thread. All let go together.",["12 BALLS.","SHORTER AND SHORTER.","*ALL LET GO TOGETHER."])],None),
+ ('W',1,150,[("Twelve balls, each on a shorter thread. Go!",["TWELVE BALLS,","EACH ON A","SHORTER THREAD.","*GO!"])],None),
  ('X',150,110,[("At first they follow each other. Look, a wave!",["THEY FOLLOW.","*A WAVE!"])],None),
  ('C',232,100,[("Then chaos? No. Now it's two rows!",["CHAOS?","*NO: TWO ROWS!"])],None),
- ('A',330,100,[("And back in line, as if nothing happened.",["*BACK IN LINE."])],None)]
+ ('A',330,100,[("And now, all back in one line!",["AND NOW,","*ALL BACK IN ONE LINE!"])],None)]
 EXPL=[("Here's why. A swing's time depends only on the length of its thread.",["HERE'S WHY.","THREAD LENGTH","*SETS THE TIME."]),
  ("Not on the weight, and hardly on how far you pull it back.",["NOT THE WEIGHT.","*NOT THE PULL."]),
  ("A short thread swings fast. A long one swings slowly.",["SHORT: FAST.","*LONG: SLOW."]),

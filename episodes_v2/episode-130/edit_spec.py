@@ -1,8 +1,8 @@
 STORY=[('C',178,95,[("Would you dare to stand here?",["WOULD YOU DARE","*TO STAND HERE?"])],None),
  ('W',1,160,[("A heavy steel ball on a string. It starts right at her nose.",["A STEEL BALL","ON A STRING.","*RIGHT AT HER NOSE."])],None),
  ('X',134,95,[("Let go. No push. It swings far away.",["LET GO. NO PUSH.","*IT SWINGS AWAY."])],None),
- ('C',226,125,[("Here it comes back! And Luna doesn't move at all.",["HERE IT COMES BACK!","*LUNA DOESN'T MOVE."])],None),
- ('A',318,125,[("It stops just short of her nose. Every single time.",["IT STOPS JUST SHORT.","*EVERY SINGLE TIME."])],None)]
+ ('C',226,125,[("Here it comes back! Luna doesn't move.",["HERE IT COMES BACK!","*LUNA DOESN'T MOVE."])],None),
+ ('A',318,125,[("It stops just short of her nose. Every time.",["IT STOPS JUST","SHORT OF HER NOSE.","*EVERY TIME."])],None)]
 EXPL=[("Here's why. Lifting the ball stores energy. The higher it is, the more it has.",["HERE'S WHY.","HEIGHT IS","*STORED ENERGY."]),
  ("On the way down, height turns into speed. On the way up, speed turns back into height.",["DOWN: SPEED.","*UP: HEIGHT AGAIN."]),
  ("So it can climb back to where it started. But never higher.",["BACK TO THE START.","*NEVER HIGHER."]),

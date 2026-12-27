@@ -1,6 +1,6 @@
 """Ep 131: a bead chain runs out of a glass bowl on a tall stand and leaps up above the rim before it falls (chain fountain). Units: 1 = 4 cm; z 0 = desk."""
 import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,watch,glassware
-BOOKS=[]; DESK_Z=0.; TOP=0.; N=450; REL=70; SLOW=23.; G_=245.; ZT=4.95; RG,HG=.76,.60; ZP=ZT+.14+.32; AL,BE=.12,.11; RB=.056; SP=.16; XA=.74; VF=math.sqrt(G_*ZP/(1-AL-BE)); g=np.random.default_rng(3)      # stand height, glass bowl, top of the pile, kick from the pile and pull at the desk (shares of the moving chain's force, as measured by Biggins and Warner), bead radius and spacing, where the top of the arc is
+BOOKS=[]; DESK_Z=0.; TOP=0.; N=535; REL=155; SLOW=23.; G_=245.; ZT=4.95; RG,HG=.76,.60; ZP=ZT+.14+.32; AL,BE=.12,.11; RB=.056; SP=.16; XA=.74; VF=math.sqrt(G_*ZP/(1-AL-BE)); g=np.random.default_rng(3)      # stand height, glass bowl, top of the pile, kick from the pile and pull at the desk (shares of the moving chain's force, as measured by Biggins and Warner), bead radius and spacing, where the top of the arc is
 def run():
     s,v,O=1.35,0.,[]
     for f in range(1,N+8):

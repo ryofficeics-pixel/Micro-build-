@@ -1,6 +1,6 @@
 STORY=[('X',150,95,[("Can you find the middle with your eyes closed?",["CAN YOU FIND","THE MIDDLE","*WITH EYES CLOSED?"])],None),
- ('W',1,170,[("One ruler, two posts. And it's not even on straight. Now push them together.",["ONE RULER, TWO POSTS.","NOT EVEN CENTERED.","*PUSH TOGETHER!"])],None),
- ('A',118,110,[("Only one slides. Then the other. They take turns!",["ONE SLIDES.","THEN THE OTHER.","*THEY TAKE TURNS!"])],None),
+ ('W',1,170,[("One ruler, two posts, not even centered. Now push.",["ONE RULER.","TWO POSTS.","NOT EVEN CENTERED.","*NOW PUSH."])],None),
+ ('A',118,110,[("One slides. Then the other. In turns!",["ONE SLIDES.","THEN THE OTHER.","*IN TURNS!"])],None),
  ('C',196,110,[("And they stop right under the red mark.",["THEY STOP","*UNDER THE RED MARK."])],None),
  ('A',252,95,[("The exact middle. Nobody measured it.",["*THE EXACT MIDDLE."])],None)]
 EXPL=[("Here's why. The post closer to the middle carries more of the ruler.",["HERE'S WHY.","CLOSER TO THE MIDDLE:","*MORE WEIGHT."]),
