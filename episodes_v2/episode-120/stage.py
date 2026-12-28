@@ -57,7 +57,8 @@ def set_(G_):
         for q in(.2,.8): K.cyl(f'pin{i}{q}',.022,.20,(X0+(x1-X0)*q,.25,Z0+(z1-Z0)*q-.05),br,(hp,0,0),.004)
         if i<2: s=1 if x1>x0 else -1; K.box(f'stop{i}',(.05,.32,.62),(RAMPS[i+1][0]+s*(RM+.03),.02,(z1+RAMPS[i+1][1])/2+.12),wx,.012)
     K.box('shelf',(XS1-XS0,.34,.06),((XS0+XS1)/2,.02,ZS-.03),wx,.012); [K.cyl(f'spin{i}',.022,.20,(x,.25,ZS-.06),br,(hp,0,0),.004) for i,x in enumerate((-.9,.2,1.25))]
-    g=K.box('gate',(.03,.24,.24),(0,0,0),rd,.006)
+    g=K.box('gate',(.03,.24,.24),(0,0,0),rd,.006); gx,gz=RAMPS[0][0]+RM+.022,RAMPS[0][1]      # the gate slides up in a small wooden frame
+    [K.box(f'gatef{s}',(.05,.036,.70),(gx,.02+s*.147,gz+.30),wz,.008) for s in(-1,1)]; K.box('gatet',(.06,.34,.045),(gx,.02,gz+.665),wz,.008)
     for f in TT: g.location=(RAMPS[0][0]+RM+.022,.02,RAMPS[0][1]+.12+.34*sm(REL-3,REL,f)); g.keyframe_insert('location',frame=f)
     m=K.lathe('marble',sph(RM),K.mat('marblem',(.80,.02,.015),rough=.05,coat=.6,noise=(13.,(.95,.90,.82),1.)),(0,0,0),64); tr=0.; px=None
     for f in TT:

@@ -33,10 +33,14 @@ def set_(G_):
             i=np.minimum(np.arange(k),max(0,np.searchsorted(F,f)-1)); zz=z if f>=F[0] else -.05; A=P[i]; O_=o[i]; one=np.ones(k)*zz; fr.append(np.concatenate([np.c_[A-O_*w,one],np.c_[A+O_*w,one]])); e1.append(np.c_[A-O_*(w+.012),one-.002]); e2.append(np.c_[A+O_*(w+.012),one-.002])
         q=K.mesh('line'+nm,fr[0],[(i,i+1,k+i+1,k+i) for i in range(k-1)],sl,False); K.anim(q,fr); q.location=(0,0,ZD); disc.append(q)
         for j,e in enumerate((e1,e2)): q=K.tube(f'ridge{nm}{j}',np.array(e)[:,::2],.017,fl,6); q.location=(0,0,ZD); disc.append(q)
-        pk=K.lathe('puck'+nm,tight([(0,0),(RP-.025,0),(RP,.025),(RP,HP_-.03),(RP-.03,HP_),(0,HP_)]),ice,(0,0,0),64); pi=K.cyl('gate'+nm,.018,.52,(0,0,0),st,(math.pi/2,0,0),.004); gx,gz=chute(0)[0]+RP+.03,H0
+        pk=K.lathe('puck'+nm,tight([(0,0),(RP-.025,0),(RP,.025),(RP,HP_-.03),(RP-.03,HP_),(0,HP_)]),ice,(0,0,0),64); gx,gz=chute(0)[0]+RP+.03,H0
+        if nm=='one': pi=K.cyl('gate',.018,.80,(0,0,0),st,(math.pi/2,0,0),.004); kn=K.cyl('gatek',.045,.09,(0,0,0),rd,(math.pi/2,0,0),.012); K.box('gatep',(.11,.11,ZD+gz+.17),(gx,.36,(ZD+gz+.17)/2),wd,.015)      # one pin holds both pucks; it slides in the top of its post
         for f in TT:
             x,z_,_=at(B,f); dead=nm=='one' and f>150      # taken away while the disc gets going
-            up=2.2*sm(150,166,f)*(nm=='one')-0; wait=(nm=='two') and f<R2-22; pk.location=(x,0,ZD+.012+z_+6.*(sm(150,172,f) if nm=='one' else 1-sm(R2-22,R2-7,f))); pk.rotation_euler=(0,math.atan(2*H0*max(0,(-RD-.10-x)/LC)/LC) if x<-RD-.10 else 0,0); pk.keyframe_insert('location',frame=f); pk.keyframe_insert('rotation_euler',frame=f); pi.location=(gx,.62*sm(rel-2,rel+1,f)+(0 if nm=='one' or f>60 else .62),ZD+.10+gz); pi.keyframe_insert('location',frame=f)
+            up=2.2*sm(150,166,f)*(nm=='one')-0; wait=(nm=='two') and f<R2-22; pk.location=(x,0,ZD+.012+z_+6.*(sm(150,172,f) if nm=='one' else 1-sm(R2-22,R2-7,f))); pk.rotation_euler=(0,math.atan(2*H0*max(0,(-RD-.10-x)/LC)/LC) if x<-RD-.10 else 0,0); pk.keyframe_insert('location',frame=f); pk.keyframe_insert('rotation_euler',frame=f)
+            if nm=='one':
+                d=.60*(sm(R1-2,R1+1,f)*(1-sm(150,160,f))+sm(R2-2,R2+1,f))
+                for o,y in((pi,.14),(kn,.56)): o.location=(gx,y+d,ZD+.10+gz); o.keyframe_insert('location',frame=f)
     # a wire takes the first puck up, and brings the second one down
     cy=K.cyl('wire',.012,8.,(0,0,0),st,bev=.002); cu=K.cyl('suck',.09,.10,(0,0,0),K.mat('rubber',(.02,.02,.022),rough=.5),bev=.03)
     for f in TT:
