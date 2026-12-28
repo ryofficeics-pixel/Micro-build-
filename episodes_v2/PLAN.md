@@ -90,7 +90,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 82 | Graphite circuit | Can a pencil line carry electricity? | Resistance grows with length | done (49.2 s, 20.0 MB) |
 | 83 | Static comb stream | Can a comb bend water without touching it? | Charge pulls on polar water | done (46.1 s, 19.9 MB) |
 | 84 | Foil bee | Can you make something float with a stick? | Like charges repel | done (44.5 s, 20.0 MB) |
-| 85 | Lightning spark | Why does a doorknob bite you? | Air breaks down at high voltage | scripted; scenes not tested |
+| 85 | Lightning spark | Why does a doorknob bite you? | Air breaks down at high voltage | done (46.5 s, 20.0 MB) |
 | 86 | Screw | What is a screw, really? | A ramp wrapped round a rod | scripted; scenes not tested |
 | 87 | Wedge | How can thin steel split thick wood? | Force turned sideways and multiplied | scripted; scenes not tested |
 | 88 | Gears | Which of these gears spins faster? | Gear ratio | scripted; scenes not tested |
