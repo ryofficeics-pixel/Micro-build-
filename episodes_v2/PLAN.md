@@ -94,7 +94,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 86 | Screw | What is a screw, really? | A ramp wrapped round a rod | done (43.7 s, 19.9 MB) |
 | 87 | Wedge | How can thin steel split thick wood? | Force turned sideways and multiplied | done (42.0 s, 20.0 MB) |
 | 88 | Gears | Which of these gears spins faster? | Gear ratio | done (50.4 s, 19.6 MB) |
-| 89 | Belt and wheel | Can one wheel turn another without touching it? | Same rim speed, different turns | scripted; scenes not tested |
+| 89 | Belt and wheel | Can one wheel turn another without touching it? | Same rim speed, different turns | done (44.7 s, 19.9 MB) |
 | 90 | Hydraulic syringes | Can this little weight lift that big one? | Pressure is shared, area multiplies | scripted; scenes not tested |
 | 91 | Crane counterweight | Why doesn't a crane just fall over? | Balanced turning effects | scripted; scenes not tested |
 | 92 | Leaning tower | How far can books hang over an edge? | Centre of mass over the edge | scripted; scenes not tested |
