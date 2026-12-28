@@ -44,8 +44,8 @@ def set_(G_):
     K.box('block',(2.35,1.9,HZ),(EDGE-1.175,.0,HZ/2),wd,.04); K.box('line',(.03,.012,HZ),(EDGE-.02,-.955,HZ/2),rd,.003)
     col=[(.42,.05,.04),(.03,.13,.30),(.60,.33,.04),(.04,.20,.11),(.55,.48,.38)]
     for i in range(NB):
-        c=K.mat(f'cover{i}',col[i],rough=.55,bump=(60.,.12)); e=.035; q=[K.box(f'pg{i}',(L-.07,WD-.09,TH-2*e+.004),(0,0,0),pg,.004),K.box(f'cb{i}',(L,WD,e),(0,0,0),c,.012),K.box(f'ct{i}',(L,WD,e),(0,0,0),c,.012),K.box(f'cs{i}',(L,.04,TH),(0,0,0),c,.014),K.box(f'lab{i}',(L*.42,.012,TH*.42),(0,0,0),K.mat('gold',(.80,.60,.25),rough=.3,metal=1),.004)]
-        for o,d in zip(q,((0,0,0),(0,0,-TH/2+e/2),(0,0,TH/2-e/2),(0,-WD/2+.02,0),(0,-WD/2-.002,0))): [setattr(v,'co',v.co+K.V(d)) for v in o.data.vertices]
+        c=K.mat(f'cover{i}',col[i],rough=.55,bump=(60.,.12)); e=.035; q=[K.box(f'pg{i}',(L-.07,WD-.09,TH-2*e+.004),(0,0,0),pg,.004),K.box(f'cb{i}',(L,WD,e),(0,0,0),c,.012),K.box(f'ct{i}',(L,WD,e),(0,0,0),c,.012),K.box(f'cs{i}',(L-.008,.04,TH-.008),(0,0,0),c,.014),K.box(f'lab{i}',(L*.42,.012,TH*.42),(0,0,0),K.mat('gold',(.80,.60,.25),rough=.3,metal=1),.004)]
+        for o,d in zip(q,((0,0,0),(0,0,-TH/2+e/2),(0,0,TH/2-e/2),(0,-WD/2+.014,0),(0,-WD/2-.008,0))): [setattr(v,'co',v.co+K.V(d)) for v in o.data.vertices]
         for f in TT:
             x,z,a=pose(f,i)
             for o in q: o.location=(x,0,z); o.rotation_euler=(0,-a,0); o.keyframe_insert('location',frame=f); o.keyframe_insert('rotation_euler',frame=f)
