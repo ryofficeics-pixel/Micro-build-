@@ -97,7 +97,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 89 | Belt and wheel | Can one wheel turn another without touching it? | Same rim speed, different turns | done (44.7 s, 19.9 MB) |
 | 90 | Hydraulic syringes | Can this little weight lift that big one? | Pressure is shared, area multiplies | done (48.4 s, 20.0 MB) |
 | 91 | Crane counterweight | Why doesn't a crane just fall over? | Balanced turning effects | done (45.1 s, 19.9 MB) |
-| 92 | Leaning tower | How far can books hang over an edge? | Centre of mass over the edge | scripted; scenes not tested |
+| 92 | Leaning tower | How far can books hang over an edge? | Centre of mass over the edge | done (43.5 s, 20.0 MB) |
 | 93 | Tightrope pole | Why do tightrope walkers carry a long pole? | Moment of inertia slows the tip | done (44.0 s, 19.9 MB) |
 | 94 | Falling cat ruler | Which stick hits the ground first? | Taller things tip more slowly | scripted; scenes not tested |
 | 95 | Can race | Full jar or empty jar: which rolls faster? | Rolling and moment of inertia | scripted; scenes not tested |
