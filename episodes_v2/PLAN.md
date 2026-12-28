@@ -75,7 +75,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 67 | Ice under a wire | Can a wire pass through ice and leave it whole? | Pressure melts, water refreezes | done (46.1 s, 19.9 MB) |
 | 68 | Hot and cold dye | Which glass mixes itself? | Heat makes molecules faster and drives convection | done (49.0 s, 19.8 MB) |
 | 69 | Wet thermometer in the wind | Can wind make a thermometer colder? | Evaporation takes heat | done (48.0 s, 19.9 MB) |
-| 70 | Black and white plates | Which coin drops first, black or white? | Dark surfaces absorb more light | scripted; scenes not tested |
+| 70 | Black and white plates | Which coin drops first, black or white? | Dark surfaces absorb more light | done (46.0 s, 20.0 MB) |
 | 71 | Thermos | Why won't this ice melt? | Vacuum stops conduction and convection | done (47.9 s, 19.8 MB) |
 | 72 | Balloon over a flame | Why doesn't this balloon pop? | Water carries the heat away | scripted; scenes not tested |
 | 73 | Bimetal strip | Can metal bend all by itself? | Metals expand by different amounts | scripted; scenes not tested |
