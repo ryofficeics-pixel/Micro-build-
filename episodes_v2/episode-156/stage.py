@@ -1,9 +1,9 @@
 """Ep 156: a slow steel ball rolls to a magnet with two balls behind it; the last ball shoots off. Above it three such magnets in a row: every one adds speed. A hanging plate shows how fast each ball arrives. One-dimensional motion solved. Units: 1 = 4 cm; z 0 = desk."""
 import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,watch
-BOOKS=[]; DESK_Z=0.; TOP=0.; N=360; SLOW=10.; U=.04; RB=.15; HM=.15; XT=1.95; LP=.92; XSTOP=2.75      # ten times slower than real; ball radius, half the magnet; plate and its length; end of the rail
+BOOKS=[]; DESK_Z=0.; TOP=0.; N=400; SLOW=10.; U=.04; RB=.15; HM=.15; XT=1.95; LP=.92; XSTOP=2.75      # ten times slower than real; ball radius, half the magnet; plate and its length; end of the rail
 MB=.0071; F1,A1=12.,.004; F2,A2=1.,.005; EFF=.80; MP=.040; EB=.3; V0=.20      # ball kg; pull on a ball at the magnet and its reach (N, m); the same one ball further out; share of the energy that gets through the row; plate kg; bounce; start speed m/s
 YS,ZS=(-.62,.62),(.55,1.75)      # the two rails: place and height
-RUN=dict(a=dict(mag=[-1.05],x0=-2.45,f0=26),b=dict(mag=[-1.75,-.45,.85],x0=-2.62,f0=196))
+RUN=dict(a=dict(mag=[-1.05],x0=-2.45,f0=66),b=dict(mag=[-1.75,-.45,.85],x0=-2.62,f0=236))
 def solve(r):
     """places of all balls per frame, plate angle per frame, events"""
     M=r['mag']; X=[[r['x0']]]+[[m+HM+RB,m+HM+3*RB] for m in M]; pos=[p for q in X for p in q]; v=np.zeros(len(pos)); mv=0; stage=0; v[0]=0; O=[]; ev=[]; th=w=0.; sub=200; dt=1/30/SLOW/sub; hit=False; I=MP*(LP*U)**2/3

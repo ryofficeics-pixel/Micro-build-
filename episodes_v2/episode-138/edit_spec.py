@@ -1,7 +1,7 @@
-STORY=[('C',150,95,[("Why does spaghetti never break in two?",["WHY DOES SPAGHETTI","*NEVER BREAK IN TWO?"])],None),
+STORY=[('C',150,95,[("Why can't spaghetti break in two?",["WHY CAN'T SPAGHETTI", "*BREAK IN TWO?"])],None),
  ('W',44,140,[("One dry stick. Bend it slowly, more and more.",["ONE DRY STICK.","*BEND IT SLOWLY."])],None),
- ('X',150,105,[("Snap! But keep watching the two halves.",["SNAP!","*WATCH THE HALVES."])],None),
- ('X',172,125,[("Snap, snap! A thousandth of a second later, they break again.",["SNAP, SNAP!","*A THOUSANDTH OF","A SECOND LATER."])],None),
+ ('X',150,105,[("Snap! Keep watching the two halves.",["SNAP!","*WATCH THE HALVES."])],None),
+ ('X',172,125,[("Snap, snap! A thousandth of a second later!",["SNAP, SNAP!","*A THOUSANDTH OF","A SECOND LATER."])],None),
  ('A',240,140,[("Now there are four pieces. Two of them fly away.",["FOUR PIECES.","*TWO FLY AWAY."])],None)]
 EXPL=[("Here's why. A bent stick is a loaded spring. It's bent the most just before it breaks.",["HERE'S WHY.","A BENT STICK","*IS A LOADED SPRING."]),
  ("Snap! Now each half has a free end. And that end whips straight.",["EACH HALF","*WHIPS STRAIGHT."]),

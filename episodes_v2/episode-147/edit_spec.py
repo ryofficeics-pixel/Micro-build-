@@ -1,8 +1,8 @@
-STORY=[('X',300,95,[("Why does falling water get thinner?",["WHY DOES WATER","*GET THINNER?"])],None),
- ('W',46,150,[("Open the tap. At the top, the stream is as wide as a thumb.",["OPEN THE TAP.","AT THE TOP:","*WIDE AS A THUMB."])],None),
+STORY=[('X',300,105,[("Why does falling water get thinner?",["WHY DOES WATER","*GET THINNER?"])],None),
+ ('W',46,150,[("Open the tap. At the top, it's as wide as a thumb.",["OPEN THE TAP.","AT THE TOP:","*WIDE AS A THUMB."])],None),
  ('C',150,140,[("This ring just fits around it. Now slide it down.",["THE RING JUST FITS.","*SLIDE IT DOWN."])],None),
- ('X',270,120,[("Look at that gap! Half the water is missing. Or is it?",["LOOK AT THAT GAP!","*WHERE'S THE WATER?"])],None),
- ('A',330,120,[("Watch the red beads. They pull farther and farther apart.",["WATCH THE BEADS.","*THEY SPREAD APART."])],None)]
+ ('X',270,120,[("Look at that gap! Where did the water go?",["LOOK AT THAT GAP!", "*WHERE DID IT GO?"])],None),
+ ('A',330,120,[("Watch the red beads. They spread apart.",["WATCH THE RED BEADS.", "*THEY SPREAD APART."])],None)]
 EXPL=[("Here's why. Falling things speed up. And that's true for water, too.",["HERE'S WHY.","FALLING WATER","*SPEEDS UP."]),
  ("Every second, the same amount of water leaves the tap and lands in the bowl.",["EVERY SECOND:","*THE SAME AMOUNT","TOP AND BOTTOM."]),
  ("Slow water needs a wide stream to do that. Fast water only needs a narrow one.",["SLOW: WIDE.","*FAST: NARROW."]),

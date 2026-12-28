@@ -1,7 +1,7 @@
-STORY=[('A',60,98,[("Small one, big one, joined. Which one shrinks?",["SMALL ONE, BIG ONE.","*WHICH ONE SHRINKS?"])],None),
- ('W',1,125,[("Two balloons on one pipe. The tap is still closed.",["TWO BALLOONS.","ONE PIPE.","*THE TAP IS CLOSED."])],None),
- ('X',92,120,[("Open it. The big one fills the small one, right?",["OPEN IT.","*BIG FILLS SMALL. RIGHT?"])],None),
- ('C',126,120,[("Wrong! The small one empties into the big one.",["WRONG!","*SMALL EMPTIES INTO BIG."])],None),
+STORY=[('A',60,106,[("Small or big: which balloon shrinks?",["SMALL OR BIG:", "*WHICH BALLOON SHRINKS?"])],None),
+ ('W',1,125,[("Two balloons, one pipe. The tap is closed.",["TWO BALLOONS.","ONE PIPE.","*THE TAP IS CLOSED."])],None),
+ ('X',92,120,[("Open it. Big fills small, right?",["OPEN IT.","*BIG FILLS SMALL. RIGHT?"])],None),
+ ('C',126,120,[("Wrong! The small one fills the big one.",["WRONG!", "*SMALL FILLS BIG."])],None),
  ('A',172,110,[("The big one just got even bigger.",["*THE BIG ONE","GOT EVEN BIGGER."])],None)]
 EXPL=[("Here's why. The air goes from high pressure to low pressure. Always.",["HERE'S WHY.","AIR GOES FROM HIGH","*TO LOW PRESSURE."]),
  ("And the small balloon has more pressure. Its skin is curved more tightly.",["THE SMALL ONE","*HAS MORE PRESSURE."]),

@@ -1,7 +1,7 @@
 STORY=[('A',180,90,[("What is holding this table up?",["WHAT IS HOLDING","*THIS TABLE UP?"])],None),
  ('W',1,150,[("Only strings touch the top. And strings can't push!",["ONLY STRINGS","TOUCH THE TOP.","*STRINGS CAN'T PUSH!"])],None),
- ('C',86,130,[("Put a brass weight on it. It doesn't even wobble.",["ADD A BRASS WEIGHT.","*IT HOLDS."])],None),
- ('X',200,130,[("The secret is the short red one, right in the middle.",["THE SECRET:","*THE SHORT RED ONE."])],None),
+ ('C',86,130,[("Add a brass weight. It doesn't even wobble.",["ADD A BRASS WEIGHT.", "*NO WOBBLE."])],None),
+ ('X',200,130,[("The secret: the short red one, in the middle.",["THE SECRET:","*THE SHORT RED ONE."])],None),
  ('X',340,100,[("Cut it. And down it comes!",["CUT IT.","*DOWN IT COMES!"])],None)]
 EXPL=[("Here's why. Two arms reach past each other. The top's arm ends below the bottom's arm.",["HERE'S WHY.","TWO ARMS REACH","*PAST EACH OTHER."]),
  ("So the red string runs from the high arm down to the low one. The top hangs from it.",["THE TOP HANGS","*FROM THE RED STRING."]),

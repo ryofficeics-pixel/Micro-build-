@@ -1,8 +1,8 @@
-STORY=[('A',170,90,[("How did castles get hit from so far away?",["HOW DID CASTLES","*GET HIT","FROM SO FAR?"])],None),
- ('W',1,140,[("With this. A heavy weight on the short arm. A little ball on the long one.",["HEAVY WEIGHT,","SHORT ARM.","*LITTLE BALL,","LONG ARM."])],None),
- ('X',134,130,[("Let go! The weight drops, and the sling whips the ball over.",["LET GO!","*THE SLING WHIPS","THE BALL OVER."])],None),
+STORY=[('A',170,105,[("How were castles hit from far away?",["HOW WERE CASTLES HIT", "*FROM FAR AWAY?"])],None),
+ ('W',1,140,[("Heavy weight, short arm. Little ball, long arm.",["HEAVY WEIGHT,","SHORT ARM.","*LITTLE BALL,","LONG ARM."])],None),
+ ('X',134,130,[("Let go! The sling whips the ball over.",["LET GO!","*THE SLING WHIPS","THE BALL OVER."])],None),
  ('C',198,90,[("Bull's-eye. Off comes the top!",["*BULL'S-EYE!"])],None),
- ('A',148,130,[("The weight fell only three centimeters. The ball flew over twenty!",["WEIGHT: 3 CM DOWN.","*BALL: 20 CM FAR!"])],None)]
+ ('A',148,130,[("Three centimeters down. Twenty across!",["3 CM DOWN.", "*20 CM ACROSS!"])],None)]
 EXPL=[("Here's why. The weight falls a little way, but with a lot of force.",["HERE'S WHY.","A SHORT FALL,","*A LOT OF FORCE."]),
  ("The long arm turns that around. Its far end moves almost four times as fast.",["THE LONG ARM:","*4 TIMES FASTER."]),
  ("And the sling adds one more arm. It swings around even faster.",["THE SLING IS","*ONE MORE ARM."]),

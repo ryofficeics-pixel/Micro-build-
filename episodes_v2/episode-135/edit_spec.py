@@ -1,8 +1,8 @@
 STORY=[('C',290,95,[("How can string hold up a road?",["HOW CAN STRING","*HOLD UP A ROAD?"])],None),
- ('W',1,150,[("Two roads, thin as cardboard. One has strings. One has nothing.",["TWO THIN ROADS.","ONE HAS STRINGS.","*ONE HAS NOTHING."])],None),
- ('X',150,125,[("The blue truck goes first. And the road just gives up.",["BLUE TRUCK FIRST.","*THE ROAD GIVES UP."])],None),
- ('X',270,140,[("Now the yellow one. Same road, same truck. But this one hangs on strings.",["NOW THE YELLOW ONE.","*THIS ROAD HANGS","ON STRINGS."])],None),
- ('A',335,120,[("It hardly moves. And the truck rolls right across!",["IT HARDLY MOVES.","*RIGHT ACROSS!"])],None)]
+ ('W',1,150,[("Two thin roads. Only one has strings.",["TWO THIN ROADS.", "*ONLY ONE HAS STRINGS."])],None),
+ ('X',150,125,[("Blue truck first. The road gives up.",["BLUE TRUCK FIRST.","*THE ROAD GIVES UP."])],None),
+ ('X',270,140,[("Now the yellow one. This road hangs on strings.",["NOW THE YELLOW ONE.","*THIS ROAD HANGS","ON STRINGS."])],None),
+ ('A',335,120,[("It hardly moves. The truck rolls across!",["IT HARDLY MOVES.", "*IT ROLLS ACROSS!"])],None)]
 EXPL=[("Here's why. A thin road bends easily. But a string is hard to tear.",["HERE'S WHY.","EASY TO BEND,","*HARD TO TEAR."]),
  ("So every bit of the road hangs from its own little string.",["EVERY BIT HANGS","*FROM ITS OWN STRING."]),
  ("The little strings pull on the big cable. The cable pulls on the towers.",["LITTLE STRINGS","PULL THE CABLE.","*THE CABLE PULLS","THE TOWERS."]),
