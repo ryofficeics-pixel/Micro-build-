@@ -47,13 +47,13 @@ def set_(G_):
     K=Kit(G_); K.park(); TT=range(K.F0,K.F0+K.T); wx=K.wood('dstand',(.45,.27,.13),(.70,.48,.27),axis=0,rough=.5); wd=K.wood('postw',(.18,.09,.04),(.38,.21,.10),axis=2,rough=.45); st=K.mat('steel',(.70,.70,.72),rough=.08,metal=1); br=K.mat('brass',(.85,.58,.18),rough=.10,metal=1); re=K.mat('trackm',(.72,.045,.02),rough=.28,coat=.5); fe=K.mat('felt',(.045,.10,.075),rough=.95)
     K.box('board',(6.4,1.9,.08),(.10,.15,.04),wx,.02); K.mesh('track',*track(),re)
     def post(nm,x,y,z,w=.12): K.box(nm,(w,w,z-.06),(x,y,(z-.06)/2+.07),wd,.015)
-    for i,s in enumerate((.55,1.9,3.1)): q=pos(s); z=ZL+q[1]-.36; post(f'pr{i}',q[0]+.05,YO+.36,z+.42,.11); K.box(f'ar{i}',(.09,.36,.07),(q[0]+.05,YO+.17,z+.02),wd,.01)
+    for i,s in enumerate((shigh(H2)+RB+.022-.114,shigh(H1)+RB+.022-.114,3.1)): q=pos(s); z=ZL+q[1]-.36; post(f'pr{i}',q[0]+.05,YO+.36,ZL+pos(s+.114)[1]+.05 if i<2 else z+.42,.11); K.box(f'ar{i}',(.09,.36,.07),(q[0]+.05,YO+.17,z+.02),wd,.01)
     post('pl',0,.80,ZL+2*RHO+.42,.15); K.box('al',(.09,.82,.08),(0,.40,ZL+2*RHO+RB+.10),wd,.01); K.box('alb',(.10,.95,.07),(0,.34,ZL-RB-.10),wd,.01); post('pe',1.75,-YO,ZL-.17-RB-.03+.0,.11)
     K.lathe('cup',tight([(0,.08),(.34,.08),(.365,.10),(.385,.70),(.375,.72),(.355,.70),(.335,.12),(0,.12)]),st,(XEND+.36,-YO,0),64); K.box('back',(.05,.62,.78),(XEND+.62,-YO,ZL-.30),fe,.01); K.box('backp',(.07,.10,ZL-.6),(XEND+.79,-YO,(ZL-.6)/2+.07),wd,.01); K.box('backa',(.14,.10,.07),(XEND+.70,-YO,ZL-.62),wd,.01)
     for nm,B,m,rel,h in(('one',B1,st,REL1,H1),('two',B2,br,REL2,H2)):
-        o=K.lathe('ball'+nm,[(0,-RB)]+[(RB*math.cos(t),RB*math.sin(t)) for t in np.linspace(-1.5,1.5,40)]+[(0,RB)],m,(0,0,0),64); q=pos(shigh(h)+RB+.022); g=K.cyl('pin'+nm,.02,.62,(0,0,0),st,(math.pi/2,0,0),.004); kn=K.cyl('kn'+nm,.055,.10,(0,0,0),m,(math.pi/2,0,0),.015)
+        o=K.lathe('ball'+nm,[(0,-RB)]+[(RB*math.cos(t),RB*math.sin(t)) for t in np.linspace(-1.5,1.5,40)]+[(0,RB)],m,(0,0,0),64); q=pos(shigh(h)+RB+.022); g=K.cyl('pin'+nm,.02,.80,(0,0,0),st,(math.pi/2,0,0),.004); kn=K.cyl('kn'+nm,.055,.10,(0,0,0),m,(math.pi/2,0,0),.015)
         for f in TT:
-            x,y,z,r,_=at(B,f); o.location=(x,y,z); o.rotation_euler=(0,r,0); o.keyframe_insert('location',frame=f); o.keyframe_insert('rotation_euler',frame=f); d=.55*sm(rel-2,rel+1,f); g.location=(q[0],YO+.05+d,ZL+q[1]); kn.location=(q[0],YO+.40+d,ZL+q[1]); g.keyframe_insert('location',frame=f); kn.keyframe_insert('location',frame=f)
+            x,y,z,r,_=at(B,f); o.location=(x,y,z); o.rotation_euler=(0,r,0); o.keyframe_insert('location',frame=f); o.keyframe_insert('rotation_euler',frame=f); d=.55*sm(rel-2,rel+1,f); g.location=(q[0],YO+.14+d,ZL+q[1]); kn.location=(q[0],YO+.56+d,ZL+q[1]); g.keyframe_insert('location',frame=f); kn.keyframe_insert('location',frame=f)
 def faces(G_,shot): watch(G_,90,True)
 if __name__=='__main__':
     print('smallest height for a solid ball',round(2.7,2),'x radius'); print(E1[:8],E2[:8]); print('one',[(f,round(at(B1,f)[0],2),round(at(B1,f)[2]-ZL,2)) for f in range(36,240,10)]); print('two',[(f,round(at(B2,f)[0],2),round(at(B2,f)[2]-ZL,2)) for f in range(176,330,10)],'x top',PA[0])
