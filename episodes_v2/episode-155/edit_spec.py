@@ -1,8 +1,8 @@
-STORY=[('C',340,110,[("Can something float forever, with no power?",["CAN SOMETHING FLOAT","*WITH NO POWER?"])],None),
- ('W',1,135,[("Same magnets. One plastic sheet, one graphite sheet.",["SAME MAGNETS.","ONE PLASTIC SHEET,","*ONE GRAPHITE."])],None),
- ('X',128,115,[("Let go. Plastic lies flat. Graphite never lands!",["LET GO.","PLASTIC LIES FLAT.","*GRAPHITE NEVER LANDS!"])],None),
+STORY=[('C',340,122,[("Can something float forever, with no power?",["CAN SOMETHING FLOAT","*WITH NO POWER?"])],None),
+ ('W',1,144,[("Same magnets. One plastic sheet, one graphite sheet.",["SAME MAGNETS.","ONE PLASTIC SHEET,","*ONE GRAPHITE."])],None),
+ ('X',128,115,[("Let go. Plastic lands. Graphite doesn't!",["LET GO.","PLASTIC LANDS.","*GRAPHITE DOESN'T!"])],None),
  ('C',206,120,[("You can slide a card right underneath it.",["SLIDE A CARD","*RIGHT UNDER IT."])],None),
- ('A',328,125,[("A tiny push, and it glides. It always comes back.",["A TINY PUSH:","*IT GLIDES AND","COMES BACK."])],None)]
+ ('A',328,137,[("A tiny push, and it glides. It always comes back.",["A TINY PUSH:","*IT GLIDES AND","COMES BACK."])],None)]
 EXPL=[("Graphite is what's inside your pencil. And it hates magnets, just a little.",["GRAPHITE: PENCIL STUFF.","*IT HATES MAGNETS."]),
  ("Bring a magnet close, and its electrons start to circle. They make a tiny magnet of their own.",["ELECTRONS CIRCLE.","*A TINY MAGNET."]),
  ("And it always points the wrong way. So it gets pushed out.",["ALWAYS THE WRONG WAY.","*PUSHED OUT."]),

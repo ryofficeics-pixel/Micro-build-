@@ -1,4 +1,4 @@
-STORY=[('C',276,98,[("Can loose sticks carry this weight?",["CAN LOOSE STICKS","*CARRY THIS WEIGHT?"])],None),
+STORY=[('C',276,104,[("Can loose sticks carry this weight?",["CAN LOOSE STICKS","*CARRY THIS WEIGHT?"])],None),
  ('W',1,140,[("No nails. No glue. Just sticks, over and under.",["NO NAILS. NO GLUE.","*OVER AND UNDER."])],None),
  ('X',136,130,[("Take the support away. It stands by itself!",["SUPPORT AWAY.","*IT STANDS!"])],None),
  ('C',270,125,[("Now drop a block of solid brass on it.",["NOW DROP","*SOLID BRASS."])],None),
