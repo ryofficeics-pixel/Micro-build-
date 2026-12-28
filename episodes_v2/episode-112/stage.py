@@ -20,7 +20,7 @@ def set_(G_):
     zg=np.r_[0,np.linspace(.03,HB-.30,60)]; o_=[(float(wall(z))+.045+.03*(z<.10)*(z>0),z) for z in zg]; q=np.linspace(0,math.pi/2,16)[1:]; o_+=[((RB+.045-.28)+.28*math.cos(a) if a<1.57 else RB-.24,HB-.30+.30*math.sin(a)) for a in q]+[(0,HB)]; i_=[(0,HB-.05)]+[(RB-.26+.26*math.cos(a) if a<1.57 else RB-.26,HB-.31+.26*math.sin(a)) for a in q[::-1]]+[(float(wall(z)),z) for z in zg[::-1]]
     for nm,x in(('L',XL),('R',XR_)):
         g=K.lathe('bottle'+nm,tight(o_+i_+[o_[0]]),K.mat('bglass',(.985,.99,.985),rough=0,trans=1,ior=1.46),(x,0,ZN),96); g.visible_shadow=False
-        K.lathe('ring'+nm,tight([(RB+.05,1.10),(RB+.15,1.10),(RB+.15,1.22),(RB+.05,1.22),(RB+.05,1.10)]),br,(x,0,ZN),96); K.box('arm'+nm,(.16,.62,.12),(x,RB+.42,ZN+1.16),br,.02)
+        K.lathe('ring'+nm,tight([(RB+.05,1.10),(RB+.15,1.10),(RB+.15,1.22),(RB+.05,1.22),(RB+.05,1.10)]),br,(x,0,ZN),96); K.box('arm'+nm,(.16,.62,.105),(x,RB+.42,ZN+1.16),br,.02)
         if nm=='R':      # it is swung round in small circles before the corks go
             for f in TT: k=.045*sm(-30,-15,f)*(1-sm(20,34,f)); g.location=(x+k*math.cos(f*.42),k*math.sin(f*.42),ZN); g.keyframe_insert('location',frame=f)
     for s in(-1,1): K.box(f'post{s}',(.24,.24,3.3),(s*2.35,1.42,1.65),wz,.03)

@@ -213,4 +213,4 @@ def layer(K,name,at,R,H,lo,hi,m,wall=.045,floor=.14,wave=None,seg=72,rings=9):
     k=len(fr[0])//seg; o=K.mesh(name,fr[0],[(i*seg+j,i*seg+(j+1)%seg,(i+1)*seg+(j+1)%seg,(i+1)*seg+j) for i in range(k-1) for j in range(seg)],m); o.visible_shadow=False; K.anim(o,fr); return o
 def gantry(K,x0,x1,z,xp,y=0.,back=1.8):
     """wooden stand: a beam along x at height z from x0 to x1, on a post behind at x = xp"""
-    wd=K.wood('post',(.45,.27,.13),(.70,.48,.27),axis=2,rough=.5); wx=K.wood('beam',(.45,.27,.13),(.70,.48,.27),axis=0,rough=.5); K.box('beam',(x1-x0,.28,.26),((x0+x1)/2,y,z),wx,.02); K.box('beamb',(.26,back+.2,.24),(xp,y+back/2,z),wd,.02); K.box('post',(.32,.32,z+.12),(xp,y+back,(z+.12)/2),wd,.02); K.box('foot',(1.8,1.8,.16),(xp,y+back,.08),wx,.03)
+    wd=K.wood('post',(.45,.27,.13),(.70,.48,.27),axis=2,rough=.5); wx=K.wood('beam',(.45,.27,.13),(.70,.48,.27),axis=0,rough=.5); K.box('beam',(x1-x0,.28,.26),((x0+x1)/2,y,z),wx,.02); K.box('beamb',(.26,back+.2,.24),(xp,y+back/2,z),wd,.02); K.box('post',(.32,.32,z+.108),(xp,y+back,(z+.108)/2),wd,.02); K.box('foot',(1.8,1.8,.16),(xp,y+back,.08),wx,.03)

@@ -36,7 +36,7 @@ def set_(G_):
         for s in(-1,1): K.cyl(f'rod{nm}{s}',.035,5.35,(x+s*1.17,0,2.95),st,bev=.01); K.cyl(f'col{nm}{s}',.075,.10,(x+s*1.17,0,ZT+.80),br,bev=.015)
         K.box('cross'+nm,(2.55,.16,.13),(x,0,5.62),wd,.02)
     def rig(nm,x,zf):      # plate, weight, cords
-        p=K.box('pl'+nm,(2.55,.62,.07),(x,0,0),ac,.012); c_=K.cyl('disc'+nm,.86,.07,(x,0,0),ac,bev=.012,n=96); w=K.cyl('w1'+nm,.62,.74,(x,0,0),br,bev=.04,n=96); kb=K.lathe('kn'+nm,tight([(0,0),(.10,0),(.07,.05),(.07,.09),(.13,.13),(.13,.18),(.08,.21),(0,.21)]),br,(x,0,0),48); C=[]
+        p=K.box('pl'+nm,(2.55,.62,.07),(x,0,0),ac,.012); c_=K.cyl('disc'+nm,.86,.082,(x,0,0),ac,bev=.012,n=96); w=K.cyl('w1'+nm,.62,.74,(x,0,0),br,bev=.04,n=96); kb=K.lathe('kn'+nm,tight([(0,0),(.10,0),(.07,.05),(.07,.09),(.13,.13),(.13,.18),(.08,.21),(0,.21)]),br,(x,0,0),48); C=[]
         for f in TT:
             z=ZT+zf(f)
             for o,d in((p,.035),(c_,.035),(w,.44),(kb,.81)): o.location=(x,0,z+d); o.keyframe_insert('location',frame=f)

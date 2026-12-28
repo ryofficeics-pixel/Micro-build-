@@ -52,7 +52,7 @@ def set_(G):
         K.box(f'rail{e}',(2.9,.13,.14),(XP-.30,e*.36,.07),wd,.02)
         for d in(-1,1): L=math.hypot(.72,ZP-.10); K.box(f'leg{e}{d}',(.12,.11,L),(XP+d*.36,e*.36,.12+(ZP-.10)/2),wz,.02,(0,-d*math.atan2(.72,ZP-.10),0))
         K.cyl(f'bear{e}',.13,.10,(XP,e*.36,ZP),br,q,.015,40)
-    K.cyl('axle',.055,.95,(XP,0,ZP),br,q,.012,32); K.box('cross1',(.13,.85,.12),(XP-1.55,0,.08),wd,.02); K.box('cross2',(.13,.85,.12),(XP+1.0,0,.08),wd,.02); K.box('trough',(2.0,.34,.05),(XP-.55,0,.115),wb,.012)
+    K.cyl('axle',.055,.95,(XP,0,ZP),br,q,.012,32); K.box('cross1',(.13,.85,.106),(XP-1.55,0,.08),wd,.02); K.box('cross2',(.13,.85,.106),(XP+1.0,0,.08),wd,.02); K.box('trough',(2.0,.34,.05),(XP-.55,0,.115),wb,.012)
     bm=K.box('beam',(A+B+.16,.13,.13),(0,0,0),wb,.02); w=K.box('weight',(.40,.34,.36),(0,0,0),br,.04); hn=[K.box(f'hang{e}',(.05,.025,HG),(0,0,0),br,.006) for e in(-1,1)]; pn=K.cyl('weightpin',.035,.30,(0,0,0),br,q,.006,20)
     def pose(f):
         t,p,s=st(f); E=np.array([math.cos(t),math.sin(t)]); P=np.array([XP,ZP]); return t,p,s,P+E*(A-B)/2,P+A*E,P-B*E

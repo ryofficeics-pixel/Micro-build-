@@ -53,7 +53,7 @@ def set_(G_):
     for i,(x0,z0,x1,z1) in enumerate(RAMPS):
         L=math.hypot(x1-x0,z1-z0); an=math.atan2(z0-z1,x1-x0); xs=-.22 if x1>x0 else .22; X0=x0+xs; Z0=z0-(z1-z0)/(x1-x0)*0-(z1-z0)*(-xs)/(x1-x0)*0+(z1-z0)/(x1-x0)*xs; cx,cz=(X0+x1)/2,(Z0+z1)/2; l=math.hypot(x1-X0,z1-Z0); a_=math.atan2(-(z1-Z0),(x1-X0)) if x1>x0 else math.atan2((z1-Z0),-(x1-X0))
         u,w=math.sin(a_),math.cos(a_); K.box(f'ramp{i}',(l,.34,.055),(cx-.0275*u,0+.02,cz-.0275*w),wx,.012,rot=(0,a_,0))
-        for s in(-1,1): K.box(f'lip{i}{s}',(l,.03,.085),(cx-.012*u,.02+s*.155,cz-.012*w),wx,.008,rot=(0,a_,0))
+        for s in(-1,1): K.box(f'lip{i}{s}',(l+.012,.03,.081),(cx-.012*u,.02+s*.159,cz-.012*w),wx,.008,rot=(0,a_,0))
         for q in(.2,.8): K.cyl(f'pin{i}{q}',.022,.20,(X0+(x1-X0)*q,.25,Z0+(z1-Z0)*q-.05),br,(hp,0,0),.004)
         if i<2: s=1 if x1>x0 else -1; K.box(f'stop{i}',(.05,.32,.62),(RAMPS[i+1][0]+s*(RM+.03),.02,(z1+RAMPS[i+1][1])/2+.12),wx,.012)
     K.box('shelf',(XS1-XS0,.34,.06),((XS0+XS1)/2,.02,ZS-.03),wx,.012); [K.cyl(f'spin{i}',.022,.20,(x,.25,ZS-.06),br,(hp,0,0),.004) for i,x in enumerate((-.9,.2,1.25))]
@@ -63,7 +63,7 @@ def set_(G_):
     for f in TT:
         x,z=marble(f); tr+=0 if px is None else (x-px)/RM; px=x; m.location=(x,.02,z); m.rotation_euler=(0,tr,0); m.keyframe_insert('location',frame=f); m.keyframe_insert('rotation_euler',frame=f)
     cols=[K.mat(f'dom{i}',c,rough=.25,coat=.4) for i,c in enumerate(((.75,.05,.03),(.90,.38,.03),(.92,.68,.05),(.10,.42,.14),(.05,.20,.62)))]; D=[]
-    for i in range(ND): o=K.box(f'domino{i}',(DW,.24,DH),(0,0,0),cols[i%5],.010); o.data.transform(M.Translation((-DW/2,0,DH/2))); o.location=(XD+i*DD,.02,ZS+.001); D.append(o)
+    for i in range(ND): o=K.box(f'domino{i}',(DW,.24-.006*(i%2),DH),(0,0,0),cols[i%5],.010); o.data.transform(M.Translation((-DW/2,0,DH/2))); o.location=(XD+i*DD,.02,ZS+.001); D.append(o)
     for f in TT:
         for o,q in zip(D,dominoes(f)): o.rotation_euler=(0,float(q),0); o.keyframe_insert('rotation_euler',frame=f)
     b=K.lathe('ball',sph(RS),st,(0,0,0),64)
@@ -92,7 +92,7 @@ def set_(G_):
     r1,r2=.342,GR+.006; c1,c2=np.array([WX,WZ]),np.array([GX,GZ]); d=c2-c1; L=np.linalg.norm(d); ph=math.atan2(d[1],d[0]); be=math.acos((r1-r2)/L); pt=lambda c,r,q:c+r*np.array([math.cos(q),math.sin(q)]); A1=[pt(c1,r1,q) for q in np.linspace(ph+be,ph+2*math.pi-be,40)]; A2=[pt(c2,r2,q) for q in np.linspace(ph-be,ph+be,20)]; C=np.array(A1+A2+A1[:2]); K.tube('belt',[(x,.02+.12,z) for x,z in C],.014,bk,8)
     from scipy.interpolate import CubicSpline
     for i,(c,o_) in enumerate(((rd,0),(bk,.07))): q=CubicSpline([0,.3,.7,1],[(GX+.20,.20,GZ-.02-o_),(GX+.42,.29,GZ-.22-o_),(LX-.35,.29,LZ-.62-o_*.8),(LX-.05+o_,.10,LZ-.44)]); K.tube(f'wire{i}',q(np.linspace(0,1,50)),.014,c,8)
-    K.box('lbase',(.44,.44,.08),(LX,.05,LZ-.50),wz,.02); K.box('larm',(.10,.20,.08),(LX,.26,LZ-.50),br,.01); K.lathe('socket',tight([(0,-.46),(.13,-.46),(.13,-.24),(.115,-.20),(0,-.20)]),br,(LX,.02,LZ),64)
+    K.box('lbase',(.44,.44,.08),(LX,.05,LZ-.50),wz,.02); K.box('larm',(.10,.20,.066),(LX,.26,LZ-.50),br,.01); K.lathe('socket',tight([(0,-.46),(.13,-.46),(.13,-.24),(.115,-.20),(0,-.20)]),br,(LX,.02,LZ),64)
     bm,t_,p_=K.nt('bulb'); I=p_.inputs; I['Base Color'].default_value=(.93,.92,.88,1); I['Roughness'].default_value=.12; I['Coat Weight'].default_value=.6; I['Emission Color'].default_value=(1.,.66,.30,1)
     bu=K.lathe('bulb',tight([(.105,-.22),(.12,-.16),(.19,-.07),(.245,.03),(.262,.12),(.245,.22),(.19,.31),(.10,.37),(0,.385)],e=.006),bm,(LX,.02,LZ),96); bu.visible_shadow=False; ld=K.bpy.data.lights.new('lamp','POINT'); ld.color=(1.,.70,.38); ld.shadow_soft_size=.12; lo=K.bpy.data.objects.new('lamp',ld); K.col.objects.link(lo); lo.location=(LX,-.02,LZ+.10)
     for f in TT:

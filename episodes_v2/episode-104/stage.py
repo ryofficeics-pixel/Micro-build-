@@ -20,13 +20,13 @@ who=dict(Bob=('ep005:K',(-3.05,-1.5,0,-40),0),Luna=('ep009:U',(3.15,-1.5,0,-150)
 SHOTS=dict(T=dict(N=N,who=['Bob','Luna'],cast=who,bounce=bn))
 def set_(G_):
     K=Kit(G_); K.park(); from mathutils import Matrix as M; TT=range(K.F0,K.F0+K.T); wd=K.wood('postw',(.18,.09,.04),(.38,.21,.10),axis=0,rough=.45); wz=K.wood('postz',(.18,.09,.04),(.38,.21,.10),axis=2,rough=.45); st=K.mat('steel',(.75,.75,.77),rough=.12,metal=1); br=K.mat('brass',(.80,.56,.20),rough=.2,metal=1); wh=K.mat('board',(.84,.84,.81),rough=.65); ln=K.mat('line',(.16,.24,.36),rough=.7); sl=K.mat('slate',(.05,.055,.06),rough=.45); rd=K.mat('redm',(.74,.03,.02),rough=.22,coat=.5); bl=K.mat('bluem',(.03,.15,.60),rough=.22,coat=.5); fe=K.mat('felt',(.045,.10,.075),rough=.95)
-    K.box('tray',(5.6,1.5,.12),(.02,0,.06),sl,.015); K.box('wall',(.10,1.5,.50),(XW+.05,0,.25),fe,.02); K.box('board',(5.5,.08,4.9),(.0,.82,2.45),wh,.015); K.box('btop',(5.6,.14,.12),(0,.82,4.94),wd,.02); [K.box(f'bs{s}',(.10,.14,4.95),(s*2.76,.82,2.47),wz,.02) for s in(-1,1)]
+    K.box('tray',(5.6,1.5,.12),(.02,0,.06),sl,.015); K.box('wall',(.10,1.488,.50),(XW+.05,0,.25),fe,.02); K.box('board',(5.5,.08,4.9),(.0,.82,2.45),wh,.015); K.box('btop',(5.6,.14,.12),(0,.82,4.94),wd,.02); [K.box(f'bs{s}',(.10,.14,4.95),(s*2.76,.82,2.47),wz,.02) for s in(-1,1)]
     for i in range(1,10): K.box(f'ln{i}',(5.40,.006,.018),(0,.778,.12+.46*i),ln,.001)
     # launcher: bracket on the board, a sleeve, and the plunger that runs through the blue ball's hole
-    zt=ZT; K.box('brk',(.46,.50,.13),(-1.74,.54,zt+.36),wd,.02); K.box('brk2',(.13,.14,.42),(-1.80,.0,zt+.24),st,.012); K.box('brk3',(.13,.60,.10),(-1.74,.25,zt+.40),st,.012)
+    zt=ZT; K.box('brk',(.46,.50,.13),(-1.74,.54,zt+.36),wd,.02); K.box('brk2',(.13,.14,.40),(-1.80,.0,zt+.24),st,.012); K.box('brk3',(.13,.60,.10),(-1.74,.25,zt+.40),st,.012)
     s_=K.cyl('sleeve',.085,.26,(-1.80,0,zt),br,(0,math.pi/2,0),.01)
     RL=(XA-R-.026)-(XB+R+.02); rod=K.cyl('rod',.035,RL,(0,0,0),st,(0,math.pi/2,0),.006); tip=K.cyl('tip',.085,.05,(0,0,0),br,(0,math.pi/2,0),.01); kn=K.lathe('stop',[(0,-.07),(.07,-.05),(.07,.05),(0,.07)],br,(0,0,0),32); kn.rotation_euler=(0,math.pi/2,0)
-    K.box('shelf',(.34,.40,.03),(XA-.17,.08,zt-R-.017),st,.006); K.box('shelfa',(.05,.05,.62),(XA-.20,.24,zt+.14),st,.008); K.box('shelfb',(.36,.05,.05),(XA-.36,.24,zt+.42),st,.008)
+    K.box('shelf',(.34,.40,.03),(XA-.17,.08,zt-R-.017),st,.006); K.box('shelfa',(.05,.05,.62),(XA-.20,.24,zt+.14),st,.008); K.box('shelfb',(.36,.058,.05),(XA-.36,.24,zt+.42),st,.008)
     a0=math.asin(.042/R); ar=np.linspace(-math.pi/2,math.pi/2,60); red=K.lathe('red',[(R*math.cos(a),R*math.sin(a)) for a in ar],rd,(0,0,0),64); ah=np.linspace(-math.pi/2+a0,math.pi/2-a0,50); blu=K.lathe('blue',tight([(.042,-R*math.cos(a0))]+[(R*math.cos(a),R*math.sin(a)) for a in ah]+[(.042,R*math.cos(a0)),(.042,-R*math.cos(a0))]),bl,(0,0,0),64); blu.data.transform(M.Rotation(math.pi/2,4,'Y'))
     for f in TT:
         (A,B),_=at(f); d=at(f)[1]

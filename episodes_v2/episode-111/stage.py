@@ -48,7 +48,7 @@ def set_(G_):
             fr.append(np.concatenate(V))
         o=K.mesh(f'drops{i}',fr[0],[(j*48+p_*8+q_,j*48+(p_+1)*8+q_,j*48+(p_+1)*8+(q_+1)%8,j*48+p_*8+(q_+1)%8) for j in range(D) for p_ in range(5) for q_ in range(8)],fo); K.anim(o,fr); o.visible_shadow=False
     # the strip with its three plugs is whisked away along +x, then up
-    P=[K.box('strip',(.035,.72,.13),(0,0,0),rd,.012),K.box('strip2',(.035,.13,1.35),(0,0,0),rd,.012)]+[K.cyl(f'plug{i}',.042,.10,(0,0,0),rd,(0,math.pi/2,0),.01) for i in range(3)]+[K.box(f'cross{i}',(.035,.30,.10),(0,0,0),rd,.012) for i in range(3)]
+    P=[K.box('strip',(.035,.72,.13),(0,0,0),rd,.012),K.box('strip2',(.029,.13,1.35),(0,0,0),rd,.012)]+[K.cyl(f'plug{i}',.042,.10,(0,0,0),rd,(0,math.pi/2,0),.01) for i in range(3)]+[K.box(f'cross{i}',(.041,.30,.10),(0,0,0),rd,.012) for i in range(3)]
     base=[(.05,0,.70),(.05,0,.70)]+[(0,YS[i],HOLES[i]) for i in range(3)]+[(.05,YS[i]*.55,HOLES[i]) for i in range(3)]
     for f in TT:
         k=max(0,f-REL+1); dx,dy=.16*min(k,2)+.05*k,-.0-.36*max(0,k-1)
