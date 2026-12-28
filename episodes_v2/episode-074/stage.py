@@ -34,15 +34,15 @@ def set_(G):
     rd=K.mat('lidred',(.70,.04,.03),rough=.28,coat=.6); wh=K.mat('lidwhite',(.90,.89,.85),rough=.3,coat=.5); lid=K.mesh('lid',np.concatenate(V).tolist(),[(j*240+i,j*240+(i+1)%240,(j+1)*240+(i+1)%240,(j+1)*240+i) for j in range(len(pr)-1) for i in range(240)],rd); lid.data.materials.append(wh); lid.data.polygons.foreach_set('material_index',[1 if (i//15)%2 and j>=8 else 0 for j in range(len(pr)-1) for i in range(240)])
     pn=K.box('lidmark',(.05,.012,HL-.10),(0,-RL-.004,HL/2),wh,.003)
     # string: turns round the lid with it, leaves at the front, runs to the wheel and down to the weight
-    RS=RL+.018; wr=K.tube('wrap',np.array([(RS*math.cos(t),RS*math.sin(t),.15+.030*(t/(2*math.pi))) for t in np.linspace(-math.pi/2-2*2*math.pi,-math.pi/2,220)]),.014,sg,6); fr=[]; z0=ZT; wg=K.cyl('weight',RM,HM,(0,0,0),br); hk=K.cyl('weighthook',.03,.16,(0,0,0),st); yw=-RS
+    RS=RL+.018; wr=K.tube('wrap',np.array([(RS*math.cos(t),RS*math.sin(t),.15+.030*(t/(2*math.pi))) for t in np.linspace(-math.pi/2-2.5*2*math.pi,-math.pi/2,275)]),.014,sg,6); fr=[]; z0=ZT; wg=K.cyl('weight',RM,HM,(0,0,0),br); hk=K.cyl('weighthook',.03,.16,(0,0,0),st); yw=-RS
     wh_=K.lathe('wheel',[(.05,-.05),(RW+.05,-.055),(RW+.05,-.035),(RW-.015,-.012),(RW-.015,.012),(RW+.05,.035),(RW+.05,.055),(.05,.05)],K.mat('wheelm',(.80,.60,.22),rough=.35,metal=1),(PX,yw,ZT-RW),64,(math.pi/2,0,0)); dots=[K.cyl(f'wdot{i}',.045,.125,(0,0,0),st) for i in range(3)]
     K.box('wpost',(.20,.20,ZT-RW+.10),(PX,yw+.26,(ZT-RW+.10)/2),wd,.02); K.box('wfoot',(.95,.95,.12),(PX,yw+.35,.06),wx,.03); K.cyl('axle',.045,.42,(PX,yw+.10,ZT-RW),st,(math.pi/2,0,0)); zw0=1.52+.18
     for f in TT:
         TL,TG,gp,x=s(f); th=x/RS; lift=th/(2*math.pi)*.30
         for o in(lid,): o.location=(0,0,ZL+lift); o.rotation_euler=(0,0,th); o.keyframe_insert('location',frame=f); o.keyframe_insert('rotation_euler',frame=f)
-        pn.location=(RL*math.sin(th)*1.004,-RL*math.cos(th)*1.004,ZL+lift+0*HL); pn.rotation_euler=(0,0,th); pn.keyframe_insert('location',frame=f); pn.keyframe_insert('rotation_euler',frame=f); wr.location=(0,0,ZL+lift); wr.rotation_euler=(0,0,0); wr.keyframe_insert('location',frame=f)
+        pn.location=(RL*math.sin(th)*1.004,-RL*math.cos(th)*1.004,ZL+lift+HL/2); pn.rotation_euler=(0,0,th); pn.keyframe_insert('location',frame=f); pn.keyframe_insert('rotation_euler',frame=f); wr.location=(0,0,ZL+lift); wr.rotation_euler=(0,0,0); wr.keyframe_insert('location',frame=f)
         zt=zw0-x; wg.location=(PX+RW,yw,zt-HM/2-.12); hk.location=(PX+RW,yw,zt-.06); [o.keyframe_insert('location',frame=f) for o in(wg,hk)]
-        a_=np.linspace(math.pi/2,0,14); fr.append(np.array([(u*PX,yw,ZL+lift+.18+(ZT+.014-ZL-lift-.18)*u) for u in np.linspace(0,1,12)[:-1]]+[(PX+(RW+.014)*math.cos(t),yw,ZT-RW+(RW+.014)*math.sin(t)) for t in a_]+[(PX+RW+.014*(1-u),yw,ZT-RW+(zt-ZT+RW)*u) for u in np.linspace(0,1,10)[1:]]))
+        a_=np.linspace(math.pi/2,0,14); fr.append(np.array([(u*PX,yw,ZL+lift+.1425+(ZT+.014-ZL-lift-.1425)*u) for u in np.linspace(0,1,12)[:-1]]+[(PX+(RW+.014)*math.cos(t),yw,ZT-RW+(RW+.014)*math.sin(t)) for t in a_]+[(PX+RW+.014*(1-u),yw,ZT-RW+(zt-ZT+RW)*u) for u in np.linspace(0,1,10)[1:]]))
         for i,o in enumerate(dots): t=-x/RW+i*2*math.pi/3; o.location=(PX+.19*math.cos(t),yw,ZT-RW+.19*math.sin(t)); o.rotation_euler=(math.pi/2,0,0); o.keyframe_insert('location',frame=f)
     K.tube('line',np.array(fr),.014,sg,6)
     zd=ZL+HL/2; K.box('dblock',(2.6,1.7,zd-1.0),(-4.0,.25,(zd-1.0)/2),wx,.05); dryer(K,[(0,0,1,-5.15),(1,0,0,.12),(0,1,0,zd),(0,0,0,1)],[(ON,N+5)])

@@ -49,7 +49,7 @@ def set_(G):
     for d in(-1,1):      # blade from the pivot (x 0) to the tip (x 1.2), handle ring behind the pivot
         P=[(-.42,-.13),(-.05,-.06),(1.15,.0),(1.22,.02),(.05,.075),(-.40,-.05)]; V=[(x,y+d*.013,z) for y in(-.011,.011) for x,z in P]; F=[tuple(range(6)),tuple(range(11,5,-1))]+[(i,i+6,(i+1)%6+6,(i+1)%6) for i in range(6)]
         n0=len(V); V+=[(-.60+(.20+.035*math.cos(b))*math.cos(a),d*.013+.035*math.sin(b),-.17+(.15+.035*math.cos(b))*math.sin(a)) for a in an for b in q8]; F+=[(n0+i*8+k,n0+((i+1)%28)*8+k,n0+((i+1)%28)*8+(k+1)%8,n0+i*8+(k+1)%8) for i in range(28) for k in range(8)]
-        o=K.mesh(f'blade{d}',[(x,y,z*(-d)) for x,y,z in V],F,st,True); o.data.materials.append(C[1])
+        o=K.mesh(f'blade{d}',[(x,y,z*(-d)) for x,y,z in V],F,K.mat('blade',(.74,.76,.79),rough=.42,metal=.25),True); o.data.materials.append(C[1])
         for f in o.data.polygons:
             f.material_index=int(f.index>=8); f.use_smooth=f.index>=8
         r=lambda f:1.05+7.5*(1-sm(CUT-70,CUT-20,f))+7.5*sm(CUT+12,CUT+62,f); K.key(o,lambda f,d=d:((r(f)*math.cos(aim),r(f)*math.sin(aim),zc),(0,d*(.02+.20*(1-sm(CUT-9,CUT,f))),aim+math.pi)))
