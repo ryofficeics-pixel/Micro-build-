@@ -160,7 +160,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 152 | Floating cereal | Why do floating bits find each other? | Curved water pulls them together | planned |
 | 153 | Soap boat | Can soap drive a boat? | Uneven surface tension pulls | planned |
 | 154 | Ferrofluid | Can a liquid grow spikes? | Magnetism against surface tension | planned |
-| 155 | Floating graphite | Can something float forever with no power? | Diamagnetism pushes away | planned |
+| 155 | Floating graphite | Can something float forever with no power? | Diamagnetism pushes away | scripted |
 | 156 | Magnet cannon | Slow ball in: why does a fast one come out? | Magnetic energy turns into speed | scripted |
 | 157 | Shake torch | Can shaking make light? | A moving magnet drives a current | planned |
 | 158 | Lamp with no wire | Can a lamp glow with no wire? | A changing field crosses the gap | planned |
