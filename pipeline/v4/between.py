@@ -3,7 +3,7 @@ Shots marked every=True (sparks, flashes of a single frame) are left to the rend
 Both guesses assume even movement, so they can agree on a wrong place where something speeds up, turns or bounces: turn() measures that from the frames further out, and marks those spots too (found on Ep 48's rocking board, checked against 5 real frames: nothing wrong left outside the spots).
 Checked against 170 real frames of Ep 7: accepted ones cannot be told from the rendered ones at the worst spot."""
 import cv2,numpy as np,sys,os,runpy
-BAD,FAR,SPOT,TURN,FAST=120,45.,32,10,16.; cv2.setNumThreads(1)
+BAD,FAR,SPOT,TURN,FAST=120,45.,32,10,6.; cv2.setNumThreads(1)
 G=lambda a:cv2.GaussianBlur(cv2.cvtColor(a,cv2.COLOR_BGR2GRAY),(0,0),.8)
 def mid(a,b):
     d=cv2.DISOpticalFlow_create(cv2.DISOPTICAL_FLOW_PRESET_MEDIUM); F=d.calc(G(a),G(b),None); B=d.calc(G(b),G(a),None); h,w=a.shape[:2]; X,Y=np.meshgrid(np.arange(w,dtype=np.float32),np.arange(h,dtype=np.float32)); at=lambda q,x,y,i=1:cv2.remap(q,x,y,i,borderMode=1)
