@@ -105,7 +105,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 97 | Swinging bucket | Upside down: why doesn't the water fall out? | Circular motion | done (44.3 s, 19.8 MB) |
 | 98 | Dry ice on a turntable | Does it go straight, or in a curve? | Rotating frames | done (43.5 s, 19.9 MB) |
 | 99 | Bicycle wheel | Why doesn't this spinning wheel fall down? | Gyroscopic precession | done (43.6 s, 19.9 MB) |
-| 100 | Figure skater | Why does she spin faster? | Angular momentum is kept | scripted; scenes not tested |
+| 100 | Figure skater | Why does she spin faster? | Angular momentum is kept | done (42.2 s, 19.9 MB) |
 | 101 | Bouncing balls stack | Can a ball bounce higher than it fell from? | Energy handed to the lighter ball | scripted; scenes not tested |
 | 102 | Egg and sheet | Same fall. Why does only one egg break? | Longer stopping time, smaller force | scripted; scenes not tested |
 | 103 | Hammer and feather | Do heavy things fall faster? | Same fall without air | scripted; scenes not tested |
