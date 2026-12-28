@@ -12,3 +12,4 @@ EXPL=[("Here's why. The rope presses on the post, and the post grips the rope.",
 PAY=('A',300,110,"How many turns would you need to hold a car?",["HOW MANY TURNS","*TO HOLD A CAR?"])
 CHORDS=[[43,50,55,59],[45,52,57,60],[48,55,60,64],[41,48,53,57]]
 FX=[('whoosh',2,8/30,dict(d=.6,g=.3,f=360)),('thud',2,15/30,dict(g=.4)),('hum',3,.2,dict(f=120,d=2.8,g=.3)),('hum',4,.2,dict(f=130,d=2.6,g=.3))]
+CAPY=dict(X=290)      # above the drums, so Luna stays visible
