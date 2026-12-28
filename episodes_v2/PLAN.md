@@ -84,7 +84,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 76 | Magnet train | Can you push something without touching it? | Like poles repel | done (46.0 s, 20.0 MB) |
 | 77 | Iron filings | Can you see an invisible force? | Magnetic field lines | done (47.1 s, 19.7 MB) |
 | 78 | Magnet in a pipe | Why does this magnet fall in slow motion? | Eddy currents | scripted; scenes not tested |
-| 79 | Electromagnet nail | Can a battery make a magnet? | Current makes a magnetic field | scripted; scenes not tested |
+| 79 | Electromagnet nail | Can a battery make a magnet? | Current makes a magnetic field | done (45.6 s, 19.9 MB) |
 | 80 | Lemon battery | Can a lemon light a lamp? | Different metals push charge | scripted; scenes not tested |
 | 81 | Simplest motor | Can one piece of wire spin all by itself? | Force on a current in a field | scripted; scenes not tested |
 | 82 | Graphite circuit | Can a pencil line carry electricity? | Resistance grows with length | scripted; scenes not tested |
