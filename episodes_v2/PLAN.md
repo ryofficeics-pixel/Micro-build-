@@ -81,7 +81,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 73 | Bimetal strip | Can metal bend all by itself? | Metals expand by different amounts | done (45.4 s, 19.9 MB) |
 | 74 | Hot lid | Why does heat open a stuck jar? | Thermal expansion | done (45.6 s, 20.0 MB) |
 | 75 | Compass needle | Can a sewing needle find north? | Magnetised steel lines up with Earth | done (49.2 s, 20.0 MB) |
-| 76 | Magnet train | Can you push something without touching it? | Like poles repel | scripted; scenes not tested |
+| 76 | Magnet train | Can you push something without touching it? | Like poles repel | done (46.0 s, 20.0 MB) |
 | 77 | Iron filings | Can you see an invisible force? | Magnetic field lines | scripted; scenes not tested |
 | 78 | Magnet in a pipe | Why does this magnet fall in slow motion? | Eddy currents | scripted; scenes not tested |
 | 79 | Electromagnet nail | Can a battery make a magnet? | Current makes a magnetic field | scripted; scenes not tested |
