@@ -5,7 +5,7 @@ BOOKS=[]; DESK_Z=0.; TOP=0.; N=360; G=245.; RJ=.88; HJ=2.45; NB=520; RS=(.088,.1
 PER=11.; AMP=.45; TS=.5      # film frames per shake, height of a shake, shown at half speed
 WF=.1; AX=0.; PX=17.; MU=.3; KN=0.; KV=3.      # grip of the wall; sideways part of the shaking; friction; bounce between beans
 def side(f): e=sm(S0,S0+12,f)*(1-sm(S1-10,S1,f)); return AX*e*math.sin(2*math.pi*max(0,f-S0)/PX)
-FN=os.environ.get('MB_V2_WORK','/tmp')+'/v4/ep116/beans_v3.npz'
+FN=os.environ.get('MB_V2_WORK','/tmp')+'/v4/ep116/beans_v4.npz'
 def jar(f): e=sm(S0,S0+12,f)*(1-sm(S1-10,S1,f)); u=(max(0,f-S0)/PER)%1; return AMP*e*(u/.25 if u<.25 else .5*(1+math.cos(math.pi*(u-.25)/.75)))      # up at an even speed, stops short, eases back
 ZT=1.43; K0,K1=1,19      # where the ball ends (over the jar floor); jolts during which it climbs
 def base(f):      # resting height of the ball: one small step up per jolt, taken while it is in the air
