@@ -166,14 +166,15 @@ def dryer(K,M,led=None):
     K.bpy.context.view_layer.update()
     for o in O: o.matrix_world=K.M(M)@o.matrix_world
     return O
-def clips(K,name,at,top,rel,grip=.03,ax=1):
-    """two small steel jaws on a rod hanging from height top; they hold a thing at point at and open at frame rel. ax: 1 = open along y, 0 = along x"""
-    st=K.mat('clipsteel',(.7,.7,.72),rough=.25,metal=1); x,y,z=at; h=z+.30; K.cyl(name+'rod',.03,top-h,(x,y,(top+h)/2),st); K.box(name+'yoke',(.12,.12,.10),(x,y,h),st,.02)
+def clips(K,name,at,top,rel,grip=.03,ax=1,lift=0):
+    """two small steel jaws on a rod hanging from height top; they hold a thing at point at and open at frame rel. ax: 1 = open along y, 0 = along x. lift: how far the whole clip rises out of the way after letting go"""
+    st=K.mat('clipsteel',(.7,.7,.72),rough=.25,metal=1); x,y,z=at; h=z+.30; rd=K.cyl(name+'rod',.03,top-h,(x,y,(top+h)/2),st); yk=K.box(name+'yoke',(.12,.12,.10),(x,y,h),st,.02); up=lambda f:lift*smooth(rel+2,rel+34,f)
+    if lift: [K.key(o,lambda f,o=o,c=c:((x,y,c+up(f)),None)) for o,c in((rd,(top+h)/2),(yk,h))]
     for d in(-1,1):
         g=K.box(f'{name}jaw{d}',(.12,.05,.36) if ax else (.05,.12,.36),(0,0,0),st,.012)
         for v in g.data.vertices: v.co.z-=.15
         for f in range(K.F0,K.F0+K.T):
-            o=smooth(rel-2,rel+1,f)*.5+.04; g.location=(x+(0 if ax else d*grip),y+(d*grip if ax else 0),h); g.rotation_euler=(d*o,0,0) if ax else (0,-d*o,0); g.keyframe_insert('rotation_euler',frame=f); g.keyframe_insert('location',frame=f)
+            o=smooth(rel-2,rel+1,f)*.5+.04; g.location=(x+(0 if ax else d*grip),y+(d*grip if ax else 0),h+up(f)); g.rotation_euler=(d*o,0,0) if ax else (0,-d*o,0); g.keyframe_insert('rotation_euler',frame=f); g.keyframe_insert('location',frame=f)
 def rrect(hx,hy,r,n=96):
     """n points round a rectangle with rounded corners, evenly matched between sizes"""
     r=min(r,hx*.999,hy*.999); q=n//4; P=[]

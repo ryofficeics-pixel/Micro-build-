@@ -24,7 +24,7 @@ def set_(G):
             q=s(f); up=.0 if f<REL else .006*math.exp(-(f-REL)/18)*math.sin((f-REL)*.6); z=LV+TC*.28+up; c.location=(x,0,z); c.rotation_euler=(0,0,q); [o.keyframe_insert(p,frame=f) for o in(c,) for p in('location','rotation_euler')]
             for o in(nd,tp): o.rotation_mode='QUATERNION'; o.rotation_quaternion=K.V((math.cos(q),math.sin(q),0)).to_track_quat('Z','Y'); o.location=(x,0,z+TC/2+.017); o.keyframe_insert('location',frame=f); o.keyframe_insert('rotation_quaternion',frame=f)
             eye.location=(x-math.cos(q)*(LN/2-.07),-math.sin(q)*(LN/2-.07),z+TC/2+.017); eye.keyframe_insert('location',frame=f)
-        clips(K,nm+'tw',(x,0,LV+TC*.78+.017),6.8,REL,.035)
+        clips(K,nm+'tw',(x,0,LV+TC*.78+.017),6.8,REL,.035,ax=int(nm=='plain'),lift=5.)
     # compass in the middle
     cy=-.62; K.lathe('case',[(0,0),(.60,0),(.66,.04),(.68,.10),(.68,.26),(.64,.30),(.60,.28),(.60,.12),(0,.12)],br,(0,cy,0),96); K.lathe('dial',[(0,.135),(.595,.135),(.595,.125)],pap,(0,cy,0),96); K.lathe('cglass',[(0,.262),(.60,.262),(.60,.272),(0,.272)],K.mat('cg',(.98,.99,.99),rough=0,trans=1,ior=1.45),(0,cy,0),64).visible_shadow=False; K.cyl('pivot',.03,.10,(0,cy,.18),br)
     for i in range(24): t=NORTH+i*math.pi/12; L=.13 if i%6==0 else .07; r=.55-L/2; K.box(f'ct{i}',(L,.022 if i%6==0 else .010,.004),(r*math.cos(t),cy+r*math.sin(t),.137),ik,.001,(0,0,t))
