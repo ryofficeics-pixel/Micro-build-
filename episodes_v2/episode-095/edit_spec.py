@@ -12,4 +12,4 @@ EXPL=[("Here's why. A rolling jar must do two things. Move, and spin.",["HERE'S 
 PAY=('X',98,100,"What if the jar is only half full?",["WHAT IF IT'S","*ONLY HALF FULL?"])
 CHORDS=[[48,55,60,64],[45,52,57,60],[43,50,55,59],[41,48,53,57]]
 H_=(184,202)
-FX=[('pop',1,(40-26)/30+78/30,dict(f=300,g=.3)),('hum',1,.6+78/30,dict(f=95,d=.8,g=.3)),('hum',2,.1,dict(f=95,d=1.8,g=.4))]+[('thud',i,(h-s)/30,dict(g=.8 if h==184 else .4)) for i,s,n in((1,26,100),(2,130,80),(3,148,110),(4,138,115)) for h in H_ if 0<h-s<n]
+FX=[('pop',1,(40-26)/30+78/30,dict(f=300,g=.3)),('hum',1,.6+78/30,dict(f=95,d=.8,g=.3)),('hum',2,.1,dict(f=95,d=1.8,g=.4))]+[('thud',i,(h-s)/30,dict(g=.8 if h==184 else .4)) for i,s,n in((1,26,100),(2,130,62),(3,148,110),(4,138,115)) for h in H_ if 0<h-s<n]

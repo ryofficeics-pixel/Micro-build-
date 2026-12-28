@@ -11,4 +11,4 @@ EXPL=[("Here's why. A magnet that moves past metal pushes on the electrons insid
  ("Some roller coasters stop this way. Magnets and metal, and nothing touches.",["ROLLER COASTERS","*BRAKE LIKE THIS.","NOTHING TOUCHES."])]
 PAY=('X',46,110,"What if the rings were cut open?",["WHAT IF YOU CUT","*THE RINGS OPEN?"])
 CHORDS=[[45,52,57,60],[43,50,55,59],[41,48,53,57],[43,50,55,62]]
-FX=[('thud',0,(59-42)/30,dict(g=.3)),('thud',0,(133-42)/30,dict(g=.25)),('thud',1,(59-1)/30,dict(g=.4)),('thud',1,(133-1)/30,dict(g=.35)),('thud',3,(59-52)/30,dict(g=.4)),('thud',3,(133-52)/30,dict(g=.35)),('thud',4,(59-46)/30,dict(g=.3)),('thud',4,(133-46)/30,dict(g=.25))]
+FX=[('thud',0,(59-42)/30,dict(g=.3)),('thud',1,(59-1)/30,dict(g=.4)),('thud',3,(59-52)/30,dict(g=.4)),('thud',3,(133-52)/30,dict(g=.35)),('thud',4,(59-46)/30,dict(g=.3))]

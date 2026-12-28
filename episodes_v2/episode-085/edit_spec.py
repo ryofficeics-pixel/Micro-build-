@@ -12,4 +12,4 @@ EXPL=[("Here's why. Your shoes rub electrons off the carpet, and they pile up on
  ("Lightning is the same thing, just much, much bigger. And for the doorknob? Touch it with a key first.",["LIGHTNING:","SAME, BUT HUGE.","*DOORKNOB TIP:","TOUCH IT WITH","A KEY FIRST."])]
 PAY=('X',196,100,"Why does it zap more in winter?",["WHY MORE ZAPS","*IN WINTER?"])
 CHORDS=[[45,52,57,60],[41,48,53,57],[43,50,55,59],[43,50,55,62]]
-FX=[('pop',i,(t-s)/30,dict(f=190,g=.5 if i==2 else .35)) for i,(s,n) in enumerate(((70,60),(1,95),(74,74),(118,90),(190,109))) for t in T_ if 0<=t-s<n]
+FX=[('pop',i,(t-s)/30,dict(f=190,g=.5 if i==2 else .35)) for i,(s,n) in enumerate(((70,60),(1,78),(74,74),(118,90),(190,109))) for t in T_ if 0<=t-s<n]

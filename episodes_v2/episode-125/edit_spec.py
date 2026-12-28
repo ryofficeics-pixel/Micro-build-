@@ -11,4 +11,4 @@ EXPL=[("Here's why. The rails go up, but they also spread apart.",["HERE'S WHY."
  ("Try it with two funnels taped together, on two broomsticks.",["TRY IT:","*TWO FUNNELS,","TWO STICKS."])]
 PAY=('C',150,110,"What if the rails didn't spread apart?",["WHAT IF THE RAILS","*DIDN'T SPREAD?"])
 CHORDS=[[48,55,60,64],[45,52,57,60],[41,48,53,57],[43,50,55,59]]
-FX=[('hum',0,.4,dict(f=120,d=2.0,g=.3)),('whoosh',1,122/30,dict(d=.6,g=.2,f=360)),('hum',2,.4,dict(f=120,d=2.4,g=.35)),('hum',3,.2,dict(f=130,d=2.6,g=.3)),('hum',4,.2,dict(f=130,d=2.6,g=.3))]
+FX=[('hum',0,.4,dict(f=120,d=2.0,g=.3)),('hum',2,.4,dict(f=120,d=2.4,g=.35)),('hum',3,.2,dict(f=130,d=2.6,g=.3)),('hum',4,.2,dict(f=130,d=2.6,g=.3))]
