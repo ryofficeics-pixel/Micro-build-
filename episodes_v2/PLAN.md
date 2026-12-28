@@ -101,7 +101,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 93 | Tightrope pole | Why do tightrope walkers carry a long pole? | Moment of inertia slows the tip | done (44.0 s, 19.9 MB) |
 | 94 | Falling cat ruler | Which stick hits the ground first? | Taller things tip more slowly | done (44.5 s, 20.0 MB) |
 | 95 | Can race | Full jar or empty jar: which rolls faster? | Rolling and moment of inertia | done (45.5 s, 19.8 MB) |
-| 96 | Loop the loop | How high must a ball start to loop the loop? | Centripetal force and energy | scripted; scenes not tested |
+| 96 | Loop the loop | How high must a ball start to loop the loop? | Centripetal force and energy | done (49.6 s, 19.9 MB) |
 | 97 | Swinging bucket | Upside down: why doesn't the water fall out? | Circular motion | done (44.3 s, 19.8 MB) |
 | 98 | Dry ice on a turntable | Does it go straight, or in a curve? | Rotating frames | scripted; scenes not tested |
 | 99 | Bicycle wheel | Why doesn't this spinning wheel fall down? | Gyroscopic precession | scripted; scenes not tested |
