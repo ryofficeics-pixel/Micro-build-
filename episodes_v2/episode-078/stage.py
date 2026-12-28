@@ -33,7 +33,7 @@ def set_(G_):
         for f in TT:
             z=SO[min(max(0,f+39),len(SO)-1)]
             for q in(o,b): q.location=(x,0,z); q.keyframe_insert('location',frame=f)
-        clips(K,f'tw{s}',(x,0,ZH),6.7,REL,RM)
+        clips(K,f'tw{s}',(x,0,ZH),12.,REL,RM)
 def faces(G_,shot): watch(G_,REL+4,True)
 if __name__=='__main__':
     print('mass %.1f g moment %.2f'%(MASS*1000,MOM),'land',LAND,'drag mid',round(drag(3.0),2),round(drag(3.14),2),'speed cm/s',round((SC[139]-SC[169])*4,1)); print([(f,round(SC[f+39],2),round(SF[f+39],2)) for f in range(48,265,18)])

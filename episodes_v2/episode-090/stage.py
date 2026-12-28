@@ -35,6 +35,6 @@ def set_(G):
     zp=F0+H2+T2+L2+.035; K.box('scalepost',(.36,.05,1.5),(X2+1.42,.10,zp-.0),wh,.01); [K.box(f'tk{i}',(.20 if i%2 else .30,.012,.016),(X2+1.42,.07,zp-.4+.125*i),ru,.002) for i in range(9)]; K.box('scalefoot',(.10,.10,zp-.7),(X2+1.42,.14,(zp-.7)/2+.13),st,.01)
     # hose from foot to foot, in front
     t=np.linspace(0,1,60)[:,None]; P0,P1,P2,P3=[np.array(q) for q in((X1,-R1-.20,.26),(X1+.05,-1.55,.24),(X2-.45,-1.9,.24),(X2,-R2-.20,.26))]; C=(1-t)**3*P0+3*(1-t)**2*t*P1+3*(1-t)*t*t*P2+t**3*P3; ho=K.mat('hose',(.98,.42,.16),rough=.03,trans=1,ior=1.36); K.tube('hose',C,.095,ho,20); [K.cyl(f'nip{i}',.13,.16,(x,-r-.24,.26),br,(math.pi/2,0,0),.02) for i,x,r in((1,X1,R1),(2,X2,R2))]
-    clips(K,'tw',(X1,0,F0+H1+T1+L1+.07+.78),7.2,REL,.12)
+    clips(K,'tw',(X1,0,F0+H1+T1+L1+.07+.78),12.,REL,.12)
 def faces(G,shot): watch(G,REL+20,True)
 if __name__=='__main__': print('pressures',round(M1/A1,1),round(M2/A2,1),'area ratio',A2/A1); print([(f,round(lev(f)[0],2),round((lev(f)[1]-H2)*40,1)) for f in(0,44,60,80,100,130,160,200,250,299)])

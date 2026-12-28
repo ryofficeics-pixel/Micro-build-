@@ -20,7 +20,7 @@ def set_(G):
         x=s*DX; tp,lo=(rd,bu) if i==0 else (bu,rd)
         for nm,m,a,b in(('lo',lo,0,HM/2),('hi',tp,HM/2,HM)): K.lathe(f'mag{nm}{i}',tight([(0,a),(RM-.015,a),(RM,a+.015),(RM,b-.015),(RM-.015,b),(0,b)]),nk,(x,0,ZB),72); K.lathe(f'band{nm}{i}',[(RM+.001,a+.022),(RM+.003,a+.026),(RM+.003,b-.026),(RM+.001,b-.022)],m,(x,0,ZB),72)
         zz=ZB+HM; K.lathe(f'cell{i}',tight([(0,0),(RB-.05,0),(RB,.03),(RB,HB*.66)]),bk,(x,0,zz),72); K.lathe(f'cellt{i}',tight([(RB,HB*.66),(RB,HB-.04),(RB-.04,HB),(.17,HB),(.15,HB-.0)]),go,(x,0,zz),72); K.lathe(f'nub{i}',[(.16,HB-.002),(.13,HB+.05),(.10,HB+.07),(.03,HB+.066),(0,HB+.062)],st,(x,0,zz),40)
-        o=K.tube(f'wire{i}',P-[0,0,0],RW,cu,10); clips(K,f'tw{i}',(x,0,ZN+.10),4.9,REL[i],.035)
+        o=K.tube(f'wire{i}',P-[0,0,0],RW,cu,10); clips(K,f'tw{i}',(x,0,ZN+.10),12.,REL[i],.035)
         for f in TT:
             a,w=SO[i][min(max(0,f+39),len(SO[i])-1)]; k=min(1,abs(w)/20)*.012; o.location=(x,0,0); o.rotation_euler=(k*math.cos(a*.73),k*math.sin(a*.73),a+.10); o.keyframe_insert('location',frame=f); o.keyframe_insert('rotation_euler',frame=f)
 def faces(G,shot): watch(G,REL[0]+8,True)

@@ -43,7 +43,7 @@ def set_(G_):
         x,y,z,sx,sy,sz,q,pf=at(f); H=.98-.36*pf
         for o_,s_ in zip(kn,(-1,1)): o_.location=(x,y,z+s_*H/2); o_.keyframe_insert('location',frame=f)
         st.location=(sx,sy,sz); st.keyframe_insert('location',frame=f); hd.location=(sx+4.6,sy,sz); hd.keyframe_insert('location',frame=f)
-    clips(K,'tw',(.10,0,Z0+.49),6.9,REL,.035)
+    clips(K,'tw',(.10,0,Z0+.49),12.,REL,.035)
 def faces(G_,shot): watch(G_,HIT+6,True)
 if __name__=='__main__':
     print('touch',HIT)
