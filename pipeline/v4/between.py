@@ -10,6 +10,9 @@ def mid(a,b):
     f=.5*(at(F,X-.5*F[...,0],Y-.5*F[...,1])-at(B,X-.5*B[...,0],Y-.5*B[...,1])); f=.5*(f+.5*(at(F,X-.5*f[...,0],Y-.5*f[...,1])-at(B,X+.5*f[...,0],Y+.5*f[...,1])))
     p=at(a,X-.5*f[...,0],Y-.5*f[...,1],2); q=at(b,X+.5*f[...,0],Y+.5*f[...,1],2); D=cv2.GaussianBlur(np.abs(p.astype(np.float32)-q).max(2),(0,0),2.5)
     return cv2.addWeighted(p,.5,q,.5,0),int((D>45).sum()),float(np.linalg.norm(f,axis=2).max()),D>SPOT,f
+def drag(a,b,m):
+    """a thin line moving over a patterned background drags the background with it (book lettering behind Ep 91's hoist rope). Where the frames before and after agree the picture should stand still: marks where the guess does not"""
+    a,b=a.astype(np.float32),b.astype(np.float32); g=lambda q:cv2.GaussianBlur(np.abs(q).max(2),(0,0),1.5); return (g(a-b)<5)&(g(m-.5*(a+b))>11)
 def whole(D,f):
     """fast movement (a spinning wire): spots alone leave the rest of the thing at its guessed place, broken where they meet (Ep 81). Take every moving patch a spot touches, whole"""
     mv=cv2.dilate((np.linalg.norm(f,axis=2)>3.).astype(np.uint8)|D.astype(np.uint8),np.ones((25,25),np.uint8)); _,L=cv2.connectedComponents(mv); ids=np.unique(L[D]); return np.isin(L,ids[ids>0])
@@ -32,7 +35,7 @@ if __name__=='__main__':
             return s,0
         m,n,v,D,f=mid(A,B)
         if v>FAR: return s,0
-        Z,C=(cv2.imread(P(s,k)) if there(P(s,k)) else None for k in(i-3,i+3)); U=turn(Z,A,B,C,f,m); n=max(n,int((U>1.4*TURN).sum())); D=D|(U>TURN)
+        Z,C=(cv2.imread(P(s,k)) if there(P(s,k)) else None for k in(i-3,i+3)); U=turn(Z,A,B,C,f,m); n=max(n,int((U>1.4*TURN).sum())); D=D|(U>TURN); R_=drag(A,B,m); n=max(n,2*int(R_.sum())); D=D|cv2.dilate(R_.astype(np.uint8),np.ones((9,9),np.uint8)).astype(bool)
         if n>BAD:
             if v>FAST: D=whole(D,f)
             M=o.rstrip('/')+'_mid'; os.makedirs(M,exist_ok=True); k=8; h,w=D.shape; g=np.zeros((h//k+1,w//k+1),np.uint8); y,x=np.nonzero(D); np.add.at(g,(y//k,x//k),1); g=(g>0).astype(np.uint8)
