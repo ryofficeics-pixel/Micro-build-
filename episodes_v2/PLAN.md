@@ -80,7 +80,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 72 | Balloon over a flame | Why doesn't this balloon pop? | Water carries the heat away | done (49.6 s, 20.0 MB) |
 | 73 | Bimetal strip | Can metal bend all by itself? | Metals expand by different amounts | done (45.4 s, 19.9 MB) |
 | 74 | Hot lid | Why does heat open a stuck jar? | Thermal expansion | done (45.6 s, 20.0 MB) |
-| 75 | Compass needle | Can a sewing needle find north? | Magnetised steel lines up with Earth | scripted; scenes not tested |
+| 75 | Compass needle | Can a sewing needle find north? | Magnetised steel lines up with Earth | done (49.2 s, 20.0 MB) |
 | 76 | Magnet train | Can you push something without touching it? | Like poles repel | scripted; scenes not tested |
 | 77 | Iron filings | Can you see an invisible force? | Magnetic field lines | scripted; scenes not tested |
 | 78 | Magnet in a pipe | Why does this magnet fall in slow motion? | Eddy currents | scripted; scenes not tested |
