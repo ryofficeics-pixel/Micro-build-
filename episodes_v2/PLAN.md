@@ -103,7 +103,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 95 | Can race | Full jar or empty jar: which rolls faster? | Rolling and moment of inertia | done (45.5 s, 19.8 MB) |
 | 96 | Loop the loop | How high must a ball start to loop the loop? | Centripetal force and energy | done (49.6 s, 19.9 MB) |
 | 97 | Swinging bucket | Upside down: why doesn't the water fall out? | Circular motion | done (44.3 s, 19.8 MB) |
-| 98 | Dry ice on a turntable | Does it go straight, or in a curve? | Rotating frames | scripted; scenes not tested |
+| 98 | Dry ice on a turntable | Does it go straight, or in a curve? | Rotating frames | done (43.5 s, 19.9 MB) |
 | 99 | Bicycle wheel | Why doesn't this spinning wheel fall down? | Gyroscopic precession | scripted; scenes not tested |
 | 100 | Figure skater | Why does she spin faster? | Angular momentum is kept | scripted; scenes not tested |
 | 101 | Bouncing balls stack | Can a ball bounce higher than it fell from? | Energy handed to the lighter ball | scripted; scenes not tested |
