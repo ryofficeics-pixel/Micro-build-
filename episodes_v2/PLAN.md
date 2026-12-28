@@ -86,7 +86,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 78 | Magnet in a pipe | Why does this magnet fall in slow motion? | Eddy currents | done (46.2 s, 19.9 MB) |
 | 79 | Electromagnet nail | Can a battery make a magnet? | Current makes a magnetic field | done (45.6 s, 19.9 MB) |
 | 80 | Lemon battery | Can a lemon light a lamp? | Different metals push charge | done (47.9 s, 20.0 MB) |
-| 81 | Simplest motor | Can one piece of wire spin all by itself? | Force on a current in a field | scripted; scenes not tested |
+| 81 | Simplest motor | Can one piece of wire spin all by itself? | Force on a current in a field | done (45.7 s, 19.8 MB) |
 | 82 | Graphite circuit | Can a pencil line carry electricity? | Resistance grows with length | done (49.2 s, 20.0 MB) |
 | 83 | Static comb stream | Can a comb bend water without touching it? | Charge pulls on polar water | scripted; scenes not tested |
 | 84 | Foil bee | Can you make something float with a stick? | Like charges repel | scripted; scenes not tested |
