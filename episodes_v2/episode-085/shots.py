@@ -2,7 +2,7 @@ import sys; sys.path.insert(0,'pipeline/v4')
 def eve(bpy):
     from props import dusk; dusk(bpy,.58,.32,.80); o=bpy.data.objects['bounce']; o.visible_glossy=False; o.visible_transmission=False
 def no(who):       # someone only half in the picture: leave them out of this shot
-    def g(bpy): soft(bpy); [setattr(o,'hide_render',True) for o in bpy.data.objects if o.name.startswith(who)]
+    def g(bpy): eve(bpy); [setattr(o,'hide_render',True) for o in bpy.data.objects if o.name.startswith(who)]
     return g
 k=dict(tweak=eve,blend='v4/ep085/wT.blend',N=300,lock=(1,300),full=True,every=True)      # full: the sparks light the whole room
 SHOTS=dict(
