@@ -1,0 +1,428 @@
+{
+ "dur": 46.2,
+ "out": "MICRO_BUILD_EP140.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   170,
+   75,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   129,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   134,
+   92,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   198,
+   79,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   148,
+   90,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   848
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   262,
+   73,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "How were castles hit from far away?",
+   [
+    [
+     "HOW WERE CASTLES HIT",
+     0
+    ],
+    [
+     "FROM FAR AWAY?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.685,
+   "Heavy weight, short arm. Little ball, long arm.",
+   [
+    [
+     "HEAVY WEIGHT,",
+     0
+    ],
+    [
+     "SHORT ARM.",
+     0
+    ],
+    [
+     "LITTLE BALL,",
+     1
+    ],
+    [
+     "LONG ARM.",
+     0
+    ]
+   ]
+  ],
+  [
+   6.986,
+   "Let go! The sling whips the ball over.",
+   [
+    [
+     "LET GO!",
+     0
+    ],
+    [
+     "THE SLING WHIPS",
+     1
+    ],
+    [
+     "THE BALL OVER.",
+     0
+    ]
+   ]
+  ],
+  [
+   10.049,
+   "Bull's-eye. Off comes the top!",
+   [
+    [
+     "BULL'S-EYE!",
+     1
+    ]
+   ]
+  ],
+  [
+   12.687,
+   "Three centimeters down. Twenty across!",
+   [
+    [
+     "3 CM DOWN.",
+     0
+    ],
+    [
+     "20 CM ACROSS!",
+     1
+    ]
+   ]
+  ],
+  [
+   15.65,
+   "Here's why. The weight falls a little way, but with a lot of force.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "A SHORT FALL,",
+     0
+    ],
+    [
+     "A LOT OF FORCE.",
+     1
+    ]
+   ]
+  ],
+  [
+   20.082,
+   "The long arm turns that around. Its far end moves almost four times as fast.",
+   [
+    [
+     "THE LONG ARM:",
+     0
+    ],
+    [
+     "4 TIMES FASTER.",
+     1
+    ]
+   ]
+  ],
+  [
+   26.076,
+   "And the sling adds one more arm. It swings around even faster.",
+   [
+    [
+     "THE SLING IS",
+     0
+    ],
+    [
+     "ONE MORE ARM.",
+     1
+    ]
+   ]
+  ],
+  [
+   30.748,
+   "Then one end slips off its hook, at just the right moment. And the ball flies free.",
+   [
+    [
+     "IT SLIPS OFF",
+     0
+    ],
+    [
+     "AT THE RIGHT MOMENT.",
+     1
+    ]
+   ]
+  ],
+  [
+   35.562,
+   "Too early, and it goes straight up. Too late, and it hits the ground in front.",
+   [
+    [
+     "TOO EARLY: UP.",
+     0
+    ],
+    [
+     "TOO LATE: DOWN.",
+     1
+    ]
+   ]
+  ],
+  [
+   40.08,
+   "The big ones threw stones of a hundred kilos over two hundred meters.",
+   [
+    [
+     "THE BIG ONES:",
+     0
+    ],
+    [
+     "100 KG, 200 METERS!",
+     1
+    ]
+   ]
+  ],
+  [
+   44.075,
+   "Which block would you aim at?",
+   [
+    [
+     "WHICH BLOCK",
+     0
+    ],
+    [
+     "WOULD YOU AIM AT?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   0.333,
+   {
+    "d": 0.6,
+    "g": 0.24,
+    "f": 360
+   }
+  ],
+  [
+   "thud",
+   1.6,
+   {
+    "g": 0.35
+   }
+  ],
+  [
+   "whoosh",
+   2.5,
+   {}
+  ],
+  [
+   "whoosh",
+   6.8,
+   {}
+  ],
+  [
+   "whoosh",
+   8.067,
+   {
+    "d": 0.7,
+    "g": 0.3,
+    "f": 360
+   }
+  ],
+  [
+   "whoosh",
+   9.867,
+   {}
+  ],
+  [
+   "thud",
+   10.533,
+   {
+    "g": 0.45
+   }
+  ],
+  [
+   "thud",
+   11.467,
+   {
+    "g": 0.35
+   }
+  ],
+  [
+   "whoosh",
+   12.5,
+   {}
+  ],
+  [
+   "whoosh",
+   13.5,
+   {
+    "d": 0.7,
+    "g": 0.26,
+    "f": 360
+   }
+  ],
+  [
+   "thud",
+   14.833,
+   {
+    "g": 0.35
+   }
+  ],
+  [
+   "whoosh",
+   15.5,
+   {}
+  ],
+  [
+   "whoosh",
+   19.932,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   25.926,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   30.598,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   35.412,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   39.93,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   43.767,
+   {}
+  ]
+ ],
+ "capy": {}
+}

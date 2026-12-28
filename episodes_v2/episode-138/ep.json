@@ -1,0 +1,430 @@
+{
+ "dur": 48.633,
+ "out": "MICRO_BUILD_EP138.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "C",
+   150,
+   68,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   44,
+   116,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   150,
+   84,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   172,
+   116,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   240,
+   106,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   897
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   300,
+   72,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Why can't spaghetti break in two?",
+   [
+    [
+     "WHY CAN'T SPAGHETTI",
+     0
+    ],
+    [
+     "BREAK IN TWO?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.453,
+   "One dry stick. Bend it slowly, more and more.",
+   [
+    [
+     "ONE DRY STICK.",
+     0
+    ],
+    [
+     "BEND IT SLOWLY.",
+     1
+    ]
+   ]
+  ],
+  [
+   6.313,
+   "Snap! Keep watching the two halves.",
+   [
+    [
+     "SNAP!",
+     0
+    ],
+    [
+     "WATCH THE HALVES.",
+     1
+    ]
+   ]
+  ],
+  [
+   9.121,
+   "Snap, snap! A thousandth of a second later!",
+   [
+    [
+     "SNAP, SNAP!",
+     0
+    ],
+    [
+     "A THOUSANDTH OF",
+     1
+    ],
+    [
+     "A SECOND LATER.",
+     0
+    ]
+   ]
+  ],
+  [
+   12.981,
+   "Now there are four pieces. Two of them fly away.",
+   [
+    [
+     "FOUR PIECES.",
+     0
+    ],
+    [
+     "TWO FLY AWAY.",
+     1
+    ]
+   ]
+  ],
+  [
+   16.483,
+   "Here's why. A bent stick is a loaded spring. It's bent the most just before it breaks.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "A BENT STICK",
+     0
+    ],
+    [
+     "IS A LOADED SPRING.",
+     1
+    ]
+   ]
+  ],
+  [
+   23.203,
+   "Snap! Now each half has a free end. And that end whips straight.",
+   [
+    [
+     "EACH HALF",
+     0
+    ],
+    [
+     "WHIPS STRAIGHT.",
+     1
+    ]
+   ]
+  ],
+  [
+   28.697,
+   "But the rest of the stick doesn't know that yet. It is still bent.",
+   [
+    [
+     "THE REST",
+     0
+    ],
+    [
+     "IS STILL BENT.",
+     1
+    ]
+   ]
+  ],
+  [
+   32.557,
+   "So a wave of bending runs down the stick. And on its way, it bends the stick even more than before.",
+   [
+    [
+     "A BENDING WAVE",
+     0
+    ],
+    [
+     "RUNS DOWN THE STICK.",
+     0
+    ],
+    [
+     "IT BENDS IT EVEN MORE.",
+     1
+    ]
+   ]
+  ],
+  [
+   38.754,
+   "Too much. And it snaps a second time.",
+   [
+    [
+     "TOO MUCH.",
+     0
+    ],
+    [
+     "SNAP NUMBER TWO.",
+     1
+    ]
+   ]
+  ],
+  [
+   41.555,
+   "This puzzle even beat famous physicists. It was solved in two thousand and five.",
+   [
+    [
+     "IT PUZZLED EVEN",
+     0
+    ],
+    [
+     "FAMOUS PHYSICISTS.",
+     0
+    ],
+    [
+     "SOLVED IN 2005.",
+     1
+    ]
+   ]
+  ],
+  [
+   46.547,
+   "How many pieces will you get?",
+   [
+    [
+     "HOW MANY PIECES",
+     0
+    ],
+    [
+     "WILL YOU GET?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "pop",
+   0.667,
+   {
+    "g": 0.5
+   }
+  ],
+  [
+   "pop",
+   1.033,
+   {
+    "g": 0.35
+   }
+  ],
+  [
+   "whoosh",
+   2.267,
+   {}
+  ],
+  [
+   "hum",
+   3.467,
+   {
+    "f": 130,
+    "d": 3.0,
+    "g": 0.25
+   }
+  ],
+  [
+   "whoosh",
+   6.133,
+   {}
+  ],
+  [
+   "pop",
+   6.8,
+   {
+    "g": 0.5
+   }
+  ],
+  [
+   "whoosh",
+   8.933,
+   {}
+  ],
+  [
+   "pop",
+   9.167,
+   {
+    "g": 0.45
+   }
+  ],
+  [
+   "pop",
+   9.367,
+   {
+    "g": 0.45
+   }
+  ],
+  [
+   "whoosh",
+   12.8,
+   {}
+  ],
+  [
+   "whoosh",
+   13.4,
+   {
+    "d": 0.8,
+    "g": 0.2,
+    "f": 330
+   }
+  ],
+  [
+   "whoosh",
+   16.333,
+   {}
+  ],
+  [
+   "whoosh",
+   23.053,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   28.547,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   32.407,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   38.604,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   41.405,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   46.233,
+   {}
+  ]
+ ],
+ "capy": {}
+}

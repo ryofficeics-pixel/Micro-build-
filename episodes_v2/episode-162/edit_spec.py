@@ -1,7 +1,7 @@
 STORY=[('A',176,95,[("Can a shadow be yellow?",["CAN A SHADOW", "*BE YELLOW?"])],None),
- ('W',4,138,[("A white wall. Red light. Plus green light. Yellow!",["A WHITE WALL.","RED LIGHT.","PLUS GREEN...","*YELLOW!"])],None),
+ ('W',4,147,[("A white wall. Red light. Plus green light. Yellow!",["A WHITE WALL.","RED LIGHT.","PLUS GREEN...","*YELLOW!"])],None),
  ('X',116,110,[("Add blue. And the wall turns white!",["ADD BLUE.", "*THE WALL TURNS WHITE!"])],None),
- ('C',148,110,[("Look: yellow, pink, blue-green shadows!",["LOOK AT THE SHADOWS:", "*YELLOW, PINK, BLUE-GREEN."])],None),
+ ('C',148,123,[("Look: yellow, pink, blue-green shadows!",["LOOK AT THE SHADOWS:", "*YELLOW, PINK, BLUE-GREEN."])],None),
  ('A',238,102,[("Together, the middle turns black!",["TOGETHER:", "*THE MIDDLE TURNS BLACK!"])],None)]
 EXPL=[("Here's why. Red, green, and blue light together look white.",["HERE'S WHY.","RED, GREEN AND BLUE","*TOGETHER LOOK WHITE."]),
  ("The ball blocks one lamp here. But the other two still get there.",["THE BALL BLOCKS ONE LAMP.","*THE OTHER TWO GET THERE."]),

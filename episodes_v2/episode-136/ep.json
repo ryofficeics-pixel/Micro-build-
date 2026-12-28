@@ -1,0 +1,403 @@
+{
+ "dur": 44.9,
+ "out": "MICRO_BUILD_EP136.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   180,
+   56,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   116,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   86,
+   93,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   200,
+   111,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   340,
+   63,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   831
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   200,
+   77,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "What is holding this table up?",
+   [
+    [
+     "WHAT IS HOLDING",
+     0
+    ],
+    [
+     "THIS TABLE UP?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.076,
+   "Only strings touch the top. And strings can't push!",
+   [
+    [
+     "ONLY STRINGS",
+     0
+    ],
+    [
+     "TOUCH THE TOP.",
+     0
+    ],
+    [
+     "STRINGS CAN'T PUSH!",
+     1
+    ]
+   ]
+  ],
+  [
+   5.939,
+   "Add a brass weight. It doesn't even wobble.",
+   [
+    [
+     "ADD A BRASS WEIGHT.",
+     0
+    ],
+    [
+     "NO WOBBLE.",
+     1
+    ]
+   ]
+  ],
+  [
+   9.044,
+   "The secret: the short red one, in the middle.",
+   [
+    [
+     "THE SECRET:",
+     0
+    ],
+    [
+     "THE SHORT RED ONE.",
+     1
+    ]
+   ]
+  ],
+  [
+   12.743,
+   "Cut it. And down it comes!",
+   [
+    [
+     "CUT IT.",
+     0
+    ],
+    [
+     "DOWN IT COMES!",
+     1
+    ]
+   ]
+  ],
+  [
+   14.783,
+   "Here's why. Two arms reach past each other. The top's arm ends below the bottom's arm.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "TWO ARMS REACH",
+     0
+    ],
+    [
+     "PAST EACH OTHER.",
+     1
+    ]
+   ]
+  ],
+  [
+   20.52,
+   "So the red string runs from the high arm down to the low one. The top hangs from it.",
+   [
+    [
+     "THE TOP HANGS",
+     0
+    ],
+    [
+     "FROM THE RED STRING.",
+     1
+    ]
+   ]
+  ],
+  [
+   26.019,
+   "One string alone, and it would tip over at once.",
+   [
+    [
+     "ONE STRING ALONE?",
+     0
+    ],
+    [
+     "IT TIPS OVER.",
+     1
+    ]
+   ]
+  ],
+  [
+   29.299,
+   "That's the job of the three blue ones. They pull down, and stop it from tipping.",
+   [
+    [
+     "THREE BLUE STRINGS",
+     0
+    ],
+    [
+     "STOP THE TIPPING.",
+     1
+    ]
+   ]
+  ],
+  [
+   34.11,
+   "Everything pulls on everything. That's called tensegrity.",
+   [
+    [
+     "EVERYTHING PULLS.",
+     0
+    ],
+    [
+     "TENSEGRITY.",
+     1
+    ]
+   ]
+  ],
+  [
+   37.773,
+   "Your body does it too. Bones push, muscles and tendons pull.",
+   [
+    [
+     "YOUR BODY TOO:",
+     0
+    ],
+    [
+     "BONES PUSH,",
+     0
+    ],
+    [
+     "TENDONS PULL.",
+     1
+    ]
+   ]
+  ],
+  [
+   42.671,
+   "Which string would you cut first?",
+   [
+    [
+     "WHICH STRING",
+     0
+    ],
+    [
+     "WOULD YOU CUT?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "hum",
+   0.2,
+   {
+    "f": 140,
+    "d": 2.2,
+    "g": 0.25
+   }
+  ],
+  [
+   "whoosh",
+   1.867,
+   {}
+  ],
+  [
+   "whoosh",
+   5.733,
+   {}
+  ],
+  [
+   "thud",
+   7.867,
+   {
+    "g": 0.25
+   }
+  ],
+  [
+   "whoosh",
+   8.833,
+   {}
+  ],
+  [
+   "whoosh",
+   12.533,
+   {}
+  ],
+  [
+   "pop",
+   13.067,
+   {
+    "g": 0.4
+   }
+  ],
+  [
+   "thud",
+   13.433,
+   {
+    "g": 0.5
+   }
+  ],
+  [
+   "whoosh",
+   14.633,
+   {}
+  ],
+  [
+   "whoosh",
+   20.37,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   25.869,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   29.149,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   33.96,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   37.623,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   42.333,
+   {}
+  ]
+ ],
+ "capy": {}
+}
