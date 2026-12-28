@@ -83,7 +83,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 75 | Compass needle | Can a sewing needle find north? | Magnetised steel lines up with Earth | done (49.2 s, 20.0 MB) |
 | 76 | Magnet train | Can you push something without touching it? | Like poles repel | done (46.0 s, 20.0 MB) |
 | 77 | Iron filings | Can you see an invisible force? | Magnetic field lines | done (47.1 s, 19.7 MB) |
-| 78 | Magnet in a pipe | Why does this magnet fall in slow motion? | Eddy currents | scripted; scenes not tested |
+| 78 | Magnet in a pipe | Why does this magnet fall in slow motion? | Eddy currents | done (46.2 s, 19.9 MB) |
 | 79 | Electromagnet nail | Can a battery make a magnet? | Current makes a magnetic field | done (45.6 s, 19.9 MB) |
 | 80 | Lemon battery | Can a lemon light a lamp? | Different metals push charge | scripted; scenes not tested |
 | 81 | Simplest motor | Can one piece of wire spin all by itself? | Force on a current in a field | scripted; scenes not tested |
