@@ -107,7 +107,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 99 | Bicycle wheel | Why doesn't this spinning wheel fall down? | Gyroscopic precession | done (43.6 s, 19.9 MB) |
 | 100 | Figure skater | Why does she spin faster? | Angular momentum is kept | done (42.2 s, 19.9 MB) |
 | 101 | Bouncing balls stack | Can a ball bounce higher than it fell from? | Energy handed to the lighter ball | done (44.5 s, 19.9 MB) |
-| 102 | Egg and sheet | Same fall. Why does only one egg break? | Longer stopping time, smaller force | scripted; scenes not tested |
+| 102 | Egg and sheet | Same fall. Why does only one egg break? | Longer stopping time, smaller force | done (42.3 s, 20.0 MB) |
 | 103 | Hammer and feather | Do heavy things fall faster? | Same fall without air | scripted; scenes not tested |
 | 104 | Dropped and thrown | One dropped, one shot sideways. Which lands first? | Sideways motion does not change the fall | scripted; scenes not tested |
 | 105 | Seat belt block | The car stops. Why doesn't the rider? | Inertia | scripted; scenes not tested |
