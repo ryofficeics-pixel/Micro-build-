@@ -91,7 +91,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 83 | Static comb stream | Can a comb bend water without touching it? | Charge pulls on polar water | done (46.1 s, 19.9 MB) |
 | 84 | Foil bee | Can you make something float with a stick? | Like charges repel | done (44.5 s, 20.0 MB) |
 | 85 | Lightning spark | Why does a doorknob bite you? | Air breaks down at high voltage | done (46.5 s, 20.0 MB) |
-| 86 | Screw | What is a screw, really? | A ramp wrapped round a rod | scripted; scenes not tested |
+| 86 | Screw | What is a screw, really? | A ramp wrapped round a rod | done (43.7 s, 19.9 MB) |
 | 87 | Wedge | How can thin steel split thick wood? | Force turned sideways and multiplied | scripted; scenes not tested |
 | 88 | Gears | Which of these gears spins faster? | Gear ratio | scripted; scenes not tested |
 | 89 | Belt and wheel | Can one wheel turn another without touching it? | Same rim speed, different turns | scripted; scenes not tested |
