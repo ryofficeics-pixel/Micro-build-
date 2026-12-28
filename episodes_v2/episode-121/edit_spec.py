@@ -1,5 +1,5 @@
 STORY=[('X',172,95,[("How does a yo-yo climb back up?",["HOW DOES A YO-YO","*CLIMB BACK UP?"])],None),
- ('W',1,165,[("The string winds round a thin axle. Go!",["THE STRING WINDS","ROUND A THIN AXLE.","*GO!"])],None),
+ ('W',14,165,[("The string winds round a thin axle. Go!",["THE STRING WINDS","ROUND A THIN AXLE.","*GO!"])],None),
  ('A',100,100,[("It falls slowly, but it spins fast.",["IT FALLS SLOWLY,","*BUT IT SPINS FAST."])],None),
  ('C',146,110,[("End of the string. But the spin goes on!",["END OF THE STRING.","*THE SPIN GOES ON!"])],None),
  ('A',168,120,[("Up it goes. But not quite as high.",["*UP IT GOES.","BUT NOT QUITE","AS HIGH."])],None)]
@@ -11,4 +11,4 @@ EXPL=[("Here's why. The string has to unroll, so a yo-yo can't fall without spin
  ("Every trip loses a little to rubbing. A small tug of your finger puts it back.",["RUBBING TAKES A BIT.","*YOUR TUG","PUTS IT BACK."])]
 PAY=('W',178,110,"Would it still climb with a fat axle?",["WOULD IT CLIMB","*WITH A FAT AXLE?"])
 CHORDS=[[45,52,57,60],[41,48,53,57],[43,50,55,59],[48,55,60,64]]
-FX=[('hum',0,.2,dict(f=140,d=2.2,g=.3)),('whoosh',1,96/30,dict(d=.6,g=.2,f=360)),('hum',2,.2,dict(f=150,d=2.6,g=.35)),('thud',3,.6,dict(g=.25))]
+FX=[('hum',0,.2,dict(f=140,d=2.2,g=.3)),('whoosh',1,88/30,dict(d=.6,g=.2,f=360)),('hum',2,.2,dict(f=150,d=2.6,g=.35)),('thud',3,.6,dict(g=.25))]

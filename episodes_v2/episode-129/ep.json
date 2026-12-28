@@ -1,0 +1,430 @@
+{
+ "dur": 45.933,
+ "out": "MICRO_BUILD_EP129.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "X",
+   262,
+   69,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   125,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   136,
+   76,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   224,
+   74,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   318,
+   104,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   848
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   340,
+   82,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Why can't anyone predict this swing?",
+   [
+    [
+     "WHY CAN'T ANYONE",
+     0
+    ],
+    [
+     "PREDICT THIS SWING?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.486,
+   "Two twin swings. The red one starts half a millimeter higher.",
+   [
+    [
+     "TWO TWIN SWINGS.",
+     0
+    ],
+    [
+     "RED STARTS",
+     0
+    ],
+    [
+     "HALF A MM HIGHER.",
+     1
+    ]
+   ]
+  ],
+  [
+   6.65,
+   "Let go. At first, they dance together.",
+   [
+    [
+     "LET GO.",
+     0
+    ],
+    [
+     "THEY DANCE TOGETHER.",
+     1
+    ]
+   ]
+  ],
+  [
+   9.187,
+   "And then? They go their own ways!",
+   [
+    [
+     "AND THEN?",
+     0
+    ],
+    [
+     "THEY GO",
+     1
+    ],
+    [
+     "THEIR OWN WAYS!",
+     0
+    ]
+   ]
+  ],
+  [
+   11.651,
+   "Same parts, same moment. Two different drawings.",
+   [
+    [
+     "SAME PARTS,",
+     0
+    ],
+    [
+     "SAME MOMENT.",
+     0
+    ],
+    [
+     "TWO DRAWINGS.",
+     1
+    ]
+   ]
+  ],
+  [
+   15.083,
+   "Here's why. One arm hangs from the other, and each keeps pulling the other around.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "EACH ARM PULLS",
+     0
+    ],
+    [
+     "THE OTHER.",
+     1
+    ]
+   ]
+  ],
+  [
+   20.562,
+   "So a tiny difference in one arm pushes the next. And comes back bigger.",
+   [
+    [
+     "A TINY DIFFERENCE",
+     0
+    ],
+    [
+     "COMES BACK BIGGER.",
+     1
+    ]
+   ]
+  ],
+  [
+   25.577,
+   "Half a millimeter at the start. One second later: seven centimeters.",
+   [
+    [
+     "START: HALF A MM.",
+     0
+    ],
+    [
+     "1 SECOND LATER:",
+     0
+    ],
+    [
+     "7 CENTIMETERS.",
+     1
+    ]
+   ]
+  ],
+  [
+   29.716,
+   "The rules are exact. But nobody can measure the start exactly enough.",
+   [
+    [
+     "THE RULES ARE EXACT.",
+     0
+    ],
+    [
+     "THE START NEVER IS.",
+     1
+    ]
+   ]
+  ],
+  [
+   34.094,
+   "That's called chaos. It's why a weather forecast gets worse with every day.",
+   [
+    [
+     "THAT'S CHAOS.",
+     0
+    ],
+    [
+     "LIKE THE WEATHER.",
+     1
+    ]
+   ]
+  ],
+  [
+   38.939,
+   "Try it. Join two rulers with a loose pin, and let them swing.",
+   [
+    [
+     "TRY IT:",
+     0
+    ],
+    [
+     "TWO RULERS,",
+     0
+    ],
+    [
+     "ONE LOOSE PIN.",
+     1
+    ]
+   ]
+  ],
+  [
+   43.513,
+   "Can you make it swing the same way twice?",
+   [
+    [
+     "CAN YOU REPEAT",
+     0
+    ],
+    [
+     "THE SAME SWING?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "hum",
+   0.2,
+   {
+    "f": 130,
+    "d": 2.4,
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   2.3,
+   {}
+  ],
+  [
+   "whoosh",
+   6.467,
+   {}
+  ],
+  [
+   "whoosh",
+   6.667,
+   {
+    "d": 0.7,
+    "g": 0.24,
+    "f": 360
+   }
+  ],
+  [
+   "whoosh",
+   8.0,
+   {
+    "d": 0.6,
+    "g": 0.18,
+    "f": 330
+   }
+  ],
+  [
+   "whoosh",
+   9.0,
+   {}
+  ],
+  [
+   "hum",
+   9.2,
+   {
+    "f": 130,
+    "d": 2.6,
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   11.467,
+   {}
+  ],
+  [
+   "hum",
+   11.667,
+   {
+    "f": 140,
+    "d": 2.8,
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   14.933,
+   {}
+  ],
+  [
+   "whoosh",
+   20.412,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   25.427,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   29.566,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   33.944,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   38.789,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   43.2,
+   {}
+  ]
+ ],
+ "capy": {}
+}

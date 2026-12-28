@@ -1,0 +1,427 @@
+{
+ "dur": 43.5,
+ "out": "MICRO_BUILD_EP132.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "C",
+   146,
+   82,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   137,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   142,
+   83,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   190,
+   101,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   290,
+   75,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   739
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   300,
+   88,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Can a tiny bead hold up a giant weight?",
+   [
+    [
+     "CAN A TINY BEAD HOLD",
+     0
+    ],
+    [
+     "A GIANT WEIGHT?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.913,
+   "Two weights, two ropes. On each other end, a wooden bead.",
+   [
+    [
+     "TWO WEIGHTS.",
+     0
+    ],
+    [
+     "TWO ROPES.",
+     0
+    ],
+    [
+     "ON EACH OTHER END,",
+     0
+    ],
+    [
+     "A WOODEN BEAD.",
+     1
+    ]
+   ]
+  ],
+  [
+   7.484,
+   "Whoosh! Half a turn can't hold it.",
+   [
+    [
+     "WHOOSH!",
+     1
+    ],
+    [
+     "HALF A TURN",
+     0
+    ],
+    [
+     "CAN'T HOLD IT.",
+     0
+    ]
+   ]
+  ],
+  [
+   10.249,
+   "Blue goes round three more times. And holds!",
+   [
+    [
+     "BLUE GOES ROUND",
+     0
+    ],
+    [
+     "THREE MORE TIMES.",
+     0
+    ],
+    [
+     "AND HOLDS!",
+     1
+    ]
+   ]
+  ],
+  [
+   13.618,
+   "It's two hundred times heavier than the bead.",
+   [
+    [
+     "200 TIMES",
+     1
+    ],
+    [
+     "HEAVIER THAN",
+     0
+    ],
+    [
+     "THE BEAD.",
+     0
+    ]
+   ]
+  ],
+  [
+   16.083,
+   "Here's why. The rope presses on the post, and the post grips the rope.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "THE POST GRIPS",
+     1
+    ],
+    [
+     "THE ROPE.",
+     0
+    ]
+   ]
+  ],
+  [
+   20.471,
+   "Every bit of the way round takes away a part of the pull.",
+   [
+    [
+     "EVERY BIT TAKES",
+     0
+    ],
+    [
+     "A PART OF THE PULL.",
+     1
+    ]
+   ]
+  ],
+  [
+   23.388,
+   "And the next bit takes a part of what is left. So the pull melts away.",
+   [
+    [
+     "THEN A PART OF",
+     0
+    ],
+    [
+     "WHAT IS LEFT.",
+     0
+    ],
+    [
+     "THE PULL MELTS AWAY.",
+     1
+    ]
+   ]
+  ],
+  [
+   27.154,
+   "On this post, one full turn makes the pull more than six times smaller.",
+   [
+    [
+     "ONE FULL TURN:",
+     0
+    ],
+    [
+     "6 TIMES SMALLER.",
+     1
+    ]
+   ]
+  ],
+  [
+   31.852,
+   "Three and a half turns: seven hundred times. So one sailor can hold a ship.",
+   [
+    [
+     "3 AND A HALF TURNS:",
+     0
+    ],
+    [
+     "700 TIMES!",
+     1
+    ]
+   ]
+  ],
+  [
+   36.54,
+   "Try it. Wind a string round a broomstick, and let a friend pull.",
+   [
+    [
+     "TRY IT:",
+     0
+    ],
+    [
+     "A STRING,",
+     0
+    ],
+    [
+     "A BROOMSTICK.",
+     1
+    ]
+   ]
+  ],
+  [
+   40.879,
+   "How many turns would you need to hold a car?",
+   [
+    [
+     "HOW MANY TURNS",
+     0
+    ],
+    [
+     "TO HOLD A CAR?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   2.733,
+   {}
+  ],
+  [
+   "whoosh",
+   7.3,
+   {}
+  ],
+  [
+   "whoosh",
+   7.567,
+   {
+    "d": 0.6,
+    "g": 0.3,
+    "f": 360
+   }
+  ],
+  [
+   "thud",
+   7.8,
+   {
+    "g": 0.4
+   }
+  ],
+  [
+   "whoosh",
+   10.067,
+   {}
+  ],
+  [
+   "hum",
+   10.267,
+   {
+    "f": 120,
+    "d": 2.8,
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   13.433,
+   {}
+  ],
+  [
+   "hum",
+   13.633,
+   {
+    "f": 130,
+    "d": 2.6,
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   15.933,
+   {}
+  ],
+  [
+   "whoosh",
+   20.321,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   23.238,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   27.004,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   31.702,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   36.39,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   40.567,
+   {}
+  ]
+ ],
+ "capy": {}
+}

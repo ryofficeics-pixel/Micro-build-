@@ -1,7 +1,7 @@
 STORY=[('A',116,95,[("Which slide is the fastest?",["WHICH SLIDE","*IS THE FASTEST?"])],None),
- ('W',1,190,[("Straight, steep, or curved? Pick one!",["STRAIGHT,","STEEP,","OR CURVED?","*PICK ONE!"])],None),
+ ('W',30,190,[("Straight, steep, or curved? Pick one!",["STRAIGHT,","STEEP,","OR CURVED?","*PICK ONE!"])],None),
  ('X',114,100,[("Straight is shortest. So blue must win.",["STRAIGHT IS SHORTEST.","*SO BLUE MUST WIN."])],None),
- ('C',150,100,[("No! Red. Then yellow. Blue is last!",["*RED WINS!","BLUE IS LAST!"])],None),
+ ('C',150,146,[("No! Red. Then yellow. Blue is last!",["*RED WINS!","BLUE IS LAST!"])],None),
  ('X',118,100,[("Once more. Watch the red one go.",["ONCE MORE.","*WATCH RED."])],None)]
 EXPL=[("Here's why. On the straight slide, the ball speeds up slowly, all the way.",["HERE'S WHY.","STRAIGHT:","*SLOW START."]),
  ("The curve starts steep. So the ball gets fast early, and stays fast.",["THE CURVE:","*FAST EARLY,","STAYS FAST."]),
@@ -11,4 +11,4 @@ EXPL=[("Here's why. On the straight slide, the ball speeds up slowly, all the wa
  ("It has a name, the cycloid. A dot on a rolling wheel draws it.",["THE CYCLOID.","*A ROLLING WHEEL","DRAWS IT."])]
 PAY=('W',116,105,"What if the red ball starts halfway down?",["WHAT IF RED STARTS","*HALFWAY DOWN?"])
 CHORDS=[[48,55,60,64],[43,50,55,59],[45,52,57,60],[48,55,60,64]]
-FX=[('whoosh',0,.35,dict(d=2.0,g=.25,f=420)),('whoosh',1,118/30,dict(d=1.6,g=.25,f=420)),('whoosh',2,.4,dict(d=2.0,g=.25,f=420)),('whoosh',4,.3,dict(d=2.0,g=.25,f=420))]
+FX=[('whoosh',0,.35,dict(d=2.0,g=.25,f=420)),('whoosh',1,91/30,dict(d=1.6,g=.25,f=420)),('whoosh',2,.4,dict(d=2.0,g=.25,f=420)),('whoosh',4,.3,dict(d=2.0,g=.25,f=420))]

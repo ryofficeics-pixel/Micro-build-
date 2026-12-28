@@ -9,6 +9,6 @@ EXPL=[("Here's why. The post closer to the middle carries more of the ruler.",["
  ("But as it gets closer, it carries more. Now that one grips, and the other slides.",["NOW IT GRIPS.","*THEY SWAP."]),
  ("Post twice as far away? It carries half as much. That's how the ruler shares its weight.",["TWICE AS FAR:","*HALF THE WEIGHT."]),
  ("Try it with a broom on two fingers. Move them slowly, and it won't fall.",["TRY A BROOM","*ON TWO FINGERS."])]
-PAY=('W',262,85,"Clay on one end. Where will they meet now?",["CLAY ON ONE END.","*WHERE WILL","THEY MEET?"])
+PAY=('W',243,107,"Clay on one end. Where will they meet now?",["CLAY ON ONE END.","*WHERE WILL","THEY MEET?"])
 CHORDS=[[43,50,55,59],[48,55,60,64],[45,52,57,60],[43,50,55,62]]
 FX=[('rustle',0,.3,dict(d=1.6,g=.2)),('rustle',1,112/30,dict(d=1.6,g=.22)),('rustle',2,.2,dict(d=2.6,g=.22)),('thud',3,66/30,dict(g=.25))]

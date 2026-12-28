@@ -1,0 +1,408 @@
+{
+ "dur": 47.467,
+ "out": "MICRO_BUILD_EP133.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "C",
+   292,
+   67,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   111,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   132,
+   136,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   292,
+   76,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   360,
+   106,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   846
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   390,
+   82,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Can a bridge stand with no glue?",
+   [
+    [
+     "CAN A BRIDGE STAND",
+     0
+    ],
+    [
+     "WITH NO GLUE?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.417,
+   "Loose stones. Only two wooden forms hold them up.",
+   [
+    [
+     "LOOSE STONES.",
+     0
+    ],
+    [
+     "TWO WOODEN FORMS",
+     1
+    ],
+    [
+     "HOLD THEM UP.",
+     0
+    ]
+   ]
+  ],
+  [
+   6.117,
+   "Lower the forms. The flat row sinks. The arch stays!",
+   [
+    [
+     "LOWER THE FORMS.",
+     0
+    ],
+    [
+     "THE FLAT ROW SINKS.",
+     0
+    ],
+    [
+     "THE ARCH STAYS!",
+     1
+    ]
+   ]
+  ],
+  [
+   10.648,
+   "Now drop a heavy brass weight on top.",
+   [
+    [
+     "NOW DROP",
+     0
+    ],
+    [
+     "A HEAVY WEIGHT.",
+     1
+    ]
+   ]
+  ],
+  [
+   13.185,
+   "Not one stone moves. The load even helps!",
+   [
+    [
+     "NOT ONE STONE MOVES.",
+     0
+    ],
+    [
+     "THE LOAD EVEN HELPS!",
+     1
+    ]
+   ]
+  ],
+  [
+   16.683,
+   "Here's why. Each stone is a wedge, wider at the top. It can't slip down between its neighbors.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "EACH STONE",
+     0
+    ],
+    [
+     "IS A WEDGE.",
+     1
+    ]
+   ]
+  ],
+  [
+   22.863,
+   "So it leans on them. And they lean on the next ones.",
+   [
+    [
+     "EACH ONE LEANS",
+     0
+    ],
+    [
+     "ON THE NEXT.",
+     1
+    ]
+   ]
+  ],
+  [
+   25.992,
+   "The weight travels around the curve, and down into the ground.",
+   [
+    [
+     "THE WEIGHT TRAVELS",
+     0
+    ],
+    [
+     "AROUND THE CURVE.",
+     1
+    ]
+   ]
+  ],
+  [
+   29.592,
+   "Stone breaks easily when you bend it. But it's very strong when you squeeze it.",
+   [
+    [
+     "BENDING: WEAK.",
+     0
+    ],
+    [
+     "SQUEEZING: STRONG.",
+     1
+    ]
+   ]
+  ],
+  [
+   33.864,
+   "One catch: the feet push outward. Without strong sides, the arch spreads and falls.",
+   [
+    [
+     "THE FEET PUSH OUT.",
+     0
+    ],
+    [
+     "IT NEEDS",
+     1
+    ],
+    [
+     "STRONG SIDES.",
+     0
+    ]
+   ]
+  ],
+  [
+   39.537,
+   "The Romans built like this. Some of their bridges still stand after two thousand years.",
+   [
+    [
+     "ROMAN BRIDGES:",
+     0
+    ],
+    [
+     "2,000 YEARS OLD.",
+     1
+    ]
+   ]
+  ],
+  [
+   45.049,
+   "Which stone would you pull out first?",
+   [
+    [
+     "WHICH STONE",
+     0
+    ],
+    [
+     "WOULD YOU PULL OUT?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "thud",
+   1.167,
+   {
+    "g": 0.45
+   }
+  ],
+  [
+   "whoosh",
+   2.233,
+   {}
+  ],
+  [
+   "whoosh",
+   5.933,
+   {}
+  ],
+  [
+   "hum",
+   6.133,
+   {
+    "f": 140,
+    "d": 2.4,
+    "g": 0.25
+   }
+  ],
+  [
+   "whoosh",
+   10.467,
+   {}
+  ],
+  [
+   "thud",
+   11.633,
+   {
+    "g": 0.45
+   }
+  ],
+  [
+   "whoosh",
+   13.0,
+   {}
+  ],
+  [
+   "chime",
+   14.2,
+   {
+    "f": 520,
+    "g": 0.1
+   }
+  ],
+  [
+   "whoosh",
+   16.533,
+   {}
+  ],
+  [
+   "whoosh",
+   22.713,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   25.842,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   29.442,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   33.714,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   39.387,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   44.733,
+   {}
+  ]
+ ],
+ "capy": {}
+}
