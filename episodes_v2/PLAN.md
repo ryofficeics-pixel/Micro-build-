@@ -170,7 +170,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 162 | Colored shadows | Why does one ball have three colored shadows? | Red, green and blue light add up | scripted |
 | 163 | Infinity mirror | How deep is this mirror? | Light bounces between two mirrors | planned |
 | 164 | Curved mirror | Can a mirror cook an egg? | A bowl shape sends light to one point | planned |
-| 165 | Vanishing glass | Where did the glass go? | Equal bending makes glass invisible | planned |
+| 165 | Vanishing glass | Where did the glass go? | Equal bending makes glass invisible | scripted |
 | 166 | Moire lines | Where do these moving waves come from? | Two patterns beat together | planned |
 | 167 | Backward wheel | Why does this wheel turn backwards? | Flashes sample the motion | planned |
 | 168 | Zoetrope | How do still pictures come alive? | The eye joins quick pictures | planned |

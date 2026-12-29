@@ -1,0 +1,22 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const GL='#dff0f4',WAT='#a9d4ef',OIL='#f3dc93',RAY='#e08a1a';
+// parallel light through a round glass rod (seen from above) with relative bending n: real refraction
+const rod=(cx,cy,R,n,x0,x1,ph,rows=[-150,-100,-50,50,100,150])=>{rows.forEach(h=>{let t1=Math.asin(h/R),t2=Math.asin(h/R/n),d=t1-t2,ax=cx-Math.sqrt(R*R-h*h),ay=cy-h,L=2*R*Math.cos(t2),bx=ax+L*Math.cos(d),by=ay+L*Math.sin(d),e=2*d,P=[[x0,ay],[ax,ay],[bx,by],[x1,by+(x1-bx)*Math.tan(e)]];let tot=0,S_=[];for(let i=0;i<3;i++){let l=Math.hypot(P[i+1][0]-P[i][0],P[i+1][1]-P[i][1]);S_.push(l);tot+=l}
+ line(P,RAY,9);for(let m=0;m<3;m++){let q=((ph*.25+m/3)%1)*tot,i=0;while(i<2&&q>S_[i]){q-=S_[i];i++}disc(P[i][0]+(P[i+1][0]-P[i][0])*q/S_[i],P[i][1]+(P[i+1][1]-P[i][1])*q/S_[i],12,'#fff3c8',RAY,5)}})};
+const box=(c)=>rect(90,460,900,700,c,24,INK,7);
+const clipb=(f)=>{X.save();X.beginPath();X.rect(94,464,892,692);X.clip();f();X.restore()};
+const bar=(y,l,v,c)=>{txt(l,230,y+38,52,INK);rect(400,y,560,60,'#fff',14,INK,6);rect(406,y+6,548*v,48,c,10)};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('GLASS BENDS LIGHT',S(0,.3,R));box('#fff');clipb(()=>{disc(470,810,200,GL,INK,8);rod(470,810,200,1.47,94,1000,r)});al(k(.4,.55),()=>txt('glass rod',470,1235,58,INK))},
+ (r,d,k)=>{head('SLOWER IN GLASS',S(0,.4,r));rect(90,520,420,620,'#fff',0,INK,7);rect(510,520,480,620,GL,0,INK,7);let n=1.47,a=.75,b=Math.asin(Math.sin(a)/n);for(let i=-2;i<3;i++){let y=700+i*0,P=[[510-420,830-420*Math.tan(a)*.0]]}
+  // wave fronts of a slanted beam meeting the edge: close together where the light is slow
+  clipR(()=>{let u=(r*.9)%1;for(let i=-6;i<16;i++){let s=(i+u)*62;let ox=510-420*0,cx=510+(s-360)*Math.cos(a),cy=830+(s-360)*Math.sin(a);half(94,416,()=>line([[cx-85*Math.sin(a),cy+85*Math.cos(a)],[cx+85*Math.sin(a),cy-85*Math.cos(a)]],RAY,12));let t=(i+u)*62/n-360/n;let ex=510+t*Math.cos(b),ey=830+t*Math.sin(b);half(514,472,()=>line([[ex-103*Math.sin(b),ey+103*Math.cos(b)],[ex+103*Math.sin(b),ey-103*Math.cos(b)]],RED,12))}});txt('fast',210,1090,58,INK);txt('slow',870,590,58,INK)},
+ (r,d,k)=>{head('IN WATER: A LITTLE',S(0,.4,r));box(WAT);clipb(()=>{disc(470,810,200,GL,INK,5);rod(470,810,200,1.47/1.333,94,1000,r)});al(k(.4,.55),()=>txt('still visible',540,1235,58,INK))},
+ (r,d,k)=>{head('HOW FAST IS LIGHT?',S(0,.4,r));let u=.96+.04*Math.sin(3*r),g=(a)=>S(a,a+.2,r/d)*u;bar(540,'air',1*g(.0),'#9aa3ad');bar(680,'water',.75*g(.08),BLUE);bar(820,'glass',.68*g(.2),'#7fb8c4');bar(960,'oil',.68*g(.35),YEL);al(k(.6,.75),()=>{line([[775,800],[775,1040]],RED,9);txt('the same!',790,1130,64,RED)})},
+ (r,d,k)=>{head('STRAIGHT THROUGH',S(0,.4,r));box(OIL);clipb(()=>{dashc(470,810,200);rod(470,810,200,1.0001,94,1000,r)});al(k(.3,.45),()=>txt('no bend',540,1235,62,INK))},
+ (r,d,k)=>{head('NOTHING TO SEE',S(0,.4,r));let u=S(.1,.5,r/d);rect(300,470,480,700,'#fff',30,INK,8);rect(308,620,464,542,OIL,24);line([[308,620],[772,620]],'#c99a2a',8);let z=1090-0*u,y=470+(1-u)*-150+8*Math.sin(2*r);X.save();X.beginPath();X.rect(300,330,480,290);X.clip();rect(495,y-60,90,640,GL,34,INK,7);X.restore();disc(540,Math.min(1080,y+560),34,RED,INK,6);al(k(.5,.65),()=>{txt('rod?',900,820,62,INK);arrow(890,880,620,880+6*Math.sin(4*r),INK,14)})}
+])}
+function half(x,w,f){X.save();X.beginPath();X.rect(x,524,w,612);X.clip();f();X.restore()}
+function clipR(f){X.save();X.beginPath();X.rect(94,524,892,612);X.clip();f();X.restore()}
+function dashc(x,y,R){for(let i=0;i<28;i++){let a=i/28*6.2832;line([[x+R*Math.cos(a),y+R*Math.sin(a)],[x+R*Math.cos(a+.11),y+R*Math.sin(a+.11)]],'#b99a4a',5)}}
+</script>
