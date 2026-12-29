@@ -1,0 +1,400 @@
+{
+ "dur": 39.967,
+ "out": "MICRO_BUILD_EP153.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "X",
+   198,
+   61,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   78,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   72,
+   124,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   188,
+   98,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   250,
+   86,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   683
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   306,
+   69,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Can soap drive a boat?",
+   [
+    [
+     "CAN SOAP",
+     0
+    ],
+    [
+     "DRIVE A BOAT?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.276,
+   "Two paper boats on still water.",
+   [
+    [
+     "TWO PAPER BOATS",
+     0
+    ],
+    [
+     "ON STILL WATER.",
+     1
+    ]
+   ]
+  ],
+  [
+   4.864,
+   "Blue gets a drop of water. Red gets soap. Go!",
+   [
+    [
+     "BLUE GETS WATER.",
+     0
+    ],
+    [
+     "RED GETS SOAP.",
+     0
+    ],
+    [
+     "GO!",
+     1
+    ]
+   ]
+  ],
+  [
+   9.002,
+   "Zoom! Red runs to the finish line.",
+   [
+    [
+     "ZOOM!",
+     0
+    ],
+    [
+     "RED RUNS TO THE FINISH.",
+     1
+    ]
+   ]
+  ],
+  [
+   12.27,
+   "And blue? It just sits there.",
+   [
+    [
+     "AND BLUE?",
+     0
+    ],
+    [
+     "IT JUST SITS THERE.",
+     1
+    ]
+   ]
+  ],
+  [
+   15.05,
+   "Here's why. The top of water pulls together, like a stretched skin.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "THE TOP OF WATER PULLS,",
+     0
+    ],
+    [
+     "LIKE A STRETCHED SKIN.",
+     1
+    ]
+   ]
+  ],
+  [
+   19.582,
+   "Around a boat it pulls the same on every side, so nothing moves.",
+   [
+    [
+     "THE SAME PULL ALL ROUND:",
+     0
+    ],
+    [
+     "NOTHING MOVES.",
+     1
+    ]
+   ]
+  ],
+  [
+   24.062,
+   "Soap makes that skin weak.",
+   [
+    [
+     "SOAP MAKES",
+     0
+    ],
+    [
+     "THE SKIN WEAK.",
+     1
+    ]
+   ]
+  ],
+  [
+   26.024,
+   "Now the pull behind is small, and the pull in front is still strong.",
+   [
+    [
+     "WEAK BEHIND,",
+     0
+    ],
+    [
+     "STRONG IN FRONT.",
+     1
+    ]
+   ]
+  ],
+  [
+   29.792,
+   "So the front wins, and the boat gets pulled ahead!",
+   [
+    [
+     "THE FRONT WINS.",
+     0
+    ],
+    [
+     "OFF IT GOES!",
+     1
+    ]
+   ]
+  ],
+  [
+   32.495,
+   "A tiny beetle does the same. It drops a kind of soap, and zooms away!",
+   [
+    [
+     "A TINY BEETLE DOES IT TOO:",
+     0
+    ],
+    [
+     "DROP SOAP, ZOOM AWAY!",
+     1
+    ]
+   ]
+  ],
+  [
+   38.031,
+   "Will you race a soap boat?",
+   [
+    [
+     "WILL YOU RACE",
+     0
+    ],
+    [
+     "A SOAP BOAT?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   0.4,
+   {
+    "g": 0.3,
+    "d": 1.6
+   }
+  ],
+  [
+   "whoosh",
+   2.033,
+   {}
+  ],
+  [
+   "whoosh",
+   4.633,
+   {}
+  ],
+  [
+   "whoosh",
+   8.767,
+   {}
+  ],
+  [
+   "splash",
+   8.967,
+   {
+    "g": 0.35
+   }
+  ],
+  [
+   "whoosh",
+   9.233,
+   {
+    "g": 0.4,
+    "d": 1.8
+   }
+  ],
+  [
+   "chime",
+   11.567,
+   {
+    "f": 523,
+    "g": 0.25
+   }
+  ],
+  [
+   "whoosh",
+   12.033,
+   {}
+  ],
+  [
+   "whoosh",
+   14.9,
+   {}
+  ],
+  [
+   "whoosh",
+   19.432,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   23.912,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   25.874,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   29.642,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   32.345,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   37.667,
+   {}
+  ]
+ ],
+ "capy": {}
+}

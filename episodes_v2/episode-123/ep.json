@@ -1,0 +1,397 @@
+{
+ "dur": 41.2,
+ "out": "MICRO_BUILD_EP123.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "X",
+   196,
+   66,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   89,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   110,
+   86,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   210,
+   94,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   318,
+   100,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   720
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   420,
+   81,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Why won't it spin the other way?",
+   [
+    [
+     "WHY WON'T IT SPIN",
+     0
+    ],
+    [
+     "THE OTHER WAY?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.47,
+   "Spin it this way, and it just spins.",
+   [
+    [
+     "SPIN IT THIS WAY,",
+     0
+    ],
+    [
+     "AND IT JUST SPINS.",
+     1
+    ]
+   ]
+  ],
+  [
+   5.423,
+   "Now the other way. Uh-oh, it shakes!",
+   [
+    [
+     "NOW THE OTHER WAY.",
+     0
+    ],
+    [
+     "UH-OH, IT SHAKES!",
+     1
+    ]
+   ]
+  ],
+  [
+   8.29,
+   "It stops. And then it turns back!",
+   [
+    [
+     "IT STOPS.",
+     0
+    ],
+    [
+     "AND THEN IT TURNS BACK!",
+     1
+    ]
+   ]
+  ],
+  [
+   11.428,
+   "Nobody touched it. It did that alone!",
+   [
+    [
+     "NOBODY TOUCHED IT.",
+     0
+    ],
+    [
+     "IT DID THAT ALONE!",
+     1
+    ]
+   ]
+  ],
+  [
+   14.65,
+   "Here's why. The bottom is curved like a boat.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "THE BOTTOM IS CURVED",
+     0
+    ],
+    [
+     "LIKE A BOAT.",
+     1
+    ]
+   ]
+  ],
+  [
+   18.401,
+   "But its weight is twisted a little, so it doesn't follow the curve.",
+   [
+    [
+     "ITS WEIGHT IS TWISTED.",
+     0
+    ],
+    [
+     "IT DOESN'T FOLLOW THE CURVE.",
+     1
+    ]
+   ]
+  ],
+  [
+   21.483,
+   "Spin it the wrong way, and that twist makes it rock more and more.",
+   [
+    [
+     "THE WRONG WAY:",
+     0
+    ],
+    [
+     "IT ROCKS MORE AND MORE.",
+     1
+    ]
+   ]
+  ],
+  [
+   25.963,
+   "The rocking takes the energy of the spin. So the spin stops.",
+   [
+    [
+     "ROCKING TAKES THE ENERGY.",
+     0
+    ],
+    [
+     "THE SPIN STOPS.",
+     1
+    ]
+   ]
+  ],
+  [
+   30.639,
+   "Then the crooked rocking pushes it around, the way it likes.",
+   [
+    [
+     "CROOKED ROCKING",
+     0
+    ],
+    [
+     "PUSHES IT BACK AROUND.",
+     1
+    ]
+   ]
+  ],
+  [
+   33.996,
+   "Spin it the good way, and the rocking dies out. So it just spins.",
+   [
+    [
+     "THE GOOD WAY:",
+     0
+    ],
+    [
+     "ROCKING DIES OUT.",
+     0
+    ],
+    [
+     "IT JUST SPINS.",
+     1
+    ]
+   ]
+  ],
+  [
+   38.888,
+   "Which way would you spin it first?",
+   [
+    [
+     "WHICH WAY WOULD YOU",
+     0
+    ],
+    [
+     "SPIN IT FIRST?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   2.2,
+   {}
+  ],
+  [
+   "step",
+   2.5,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   5.167,
+   {}
+  ],
+  [
+   "step",
+   5.6,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "rustle",
+   7.367,
+   {
+    "g": 0.25
+   }
+  ],
+  [
+   "whoosh",
+   8.033,
+   {}
+  ],
+  [
+   "rustle",
+   8.1,
+   {
+    "g": 0.25
+   }
+  ],
+  [
+   "whoosh",
+   11.167,
+   {}
+  ],
+  [
+   "whoosh",
+   14.5,
+   {}
+  ],
+  [
+   "whoosh",
+   18.251,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   21.333,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   25.813,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   30.489,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   33.846,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   38.5,
+   {}
+  ]
+ ],
+ "capy": {}
+}

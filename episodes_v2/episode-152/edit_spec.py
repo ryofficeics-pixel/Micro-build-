@@ -1,7 +1,7 @@
 STORY=[('X',150,112,[("Why do floating bits find each other?",["WHY DO FLOATING BITS","*FIND EACH OTHER?"])],None),
  ('W',1,114,[("Nine cereal rings land on still water.",["NINE CEREAL RINGS","*ON STILL WATER."])],None),
  ('A',116,128,[("Nobody blows. Nobody pushes. Yet they drift!",["NOBODY BLOWS.","NOBODY PUSHES.","*YET THEY DRIFT!"])],None),
- ('X',206,110,[("Closer, closer... click! They stick.",["CLOSER, CLOSER...","*CLICK! THEY STICK."])],None),
+ ('X',206,123,[("Closer, closer... click! They stick.",["CLOSER, CLOSER...","*CLICK! THEY STICK."])],None),
  ('C',310,104,[("Soon they float as one big raft.",["SOON THEY FLOAT","*AS ONE BIG RAFT."])],None)]
 EXPL=[("Here's why. The water bends up around each ring, like a tiny hill.",["HERE'S WHY.","WATER BENDS UP","*LIKE A TINY HILL."]),
  ("Cereal is light, so it always floats up, to the highest spot.",["LIGHT THINGS FLOAT UP","*TO THE HIGHEST SPOT."]),

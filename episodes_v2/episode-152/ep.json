@@ -1,0 +1,429 @@
+{
+ "dur": 41.167,
+ "out": "MICRO_BUILD_EP152.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "X",
+   150,
+   61,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   91,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   116,
+   111,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   206,
+   114,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   310,
+   74,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   714
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   372,
+   70,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Why do floating bits find each other?",
+   [
+    [
+     "WHY DO FLOATING BITS",
+     0
+    ],
+    [
+     "FIND EACH OTHER?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.216,
+   "Nine cereal rings land on still water.",
+   [
+    [
+     "NINE CEREAL RINGS",
+     0
+    ],
+    [
+     "ON STILL WATER.",
+     1
+    ]
+   ]
+  ],
+  [
+   5.248,
+   "Nobody blows. Nobody pushes. Yet they drift!",
+   [
+    [
+     "NOBODY BLOWS.",
+     0
+    ],
+    [
+     "NOBODY PUSHES.",
+     0
+    ],
+    [
+     "YET THEY DRIFT!",
+     1
+    ]
+   ]
+  ],
+  [
+   8.951,
+   "Closer, closer... click! They stick.",
+   [
+    [
+     "CLOSER, CLOSER...",
+     0
+    ],
+    [
+     "CLICK! THEY STICK.",
+     1
+    ]
+   ]
+  ],
+  [
+   12.748,
+   "Soon they float as one big raft.",
+   [
+    [
+     "SOON THEY FLOAT",
+     0
+    ],
+    [
+     "AS ONE BIG RAFT.",
+     1
+    ]
+   ]
+  ],
+  [
+   15.183,
+   "Here's why. The water bends up around each ring, like a tiny hill.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "WATER BENDS UP",
+     0
+    ],
+    [
+     "LIKE A TINY HILL.",
+     1
+    ]
+   ]
+  ],
+  [
+   19.461,
+   "Cereal is light, so it always floats up, to the highest spot.",
+   [
+    [
+     "LIGHT THINGS FLOAT UP",
+     0
+    ],
+    [
+     "TO THE HIGHEST SPOT.",
+     1
+    ]
+   ]
+  ],
+  [
+   23.215,
+   "So each ring climbs the other one's hill, and they meet.",
+   [
+    [
+     "EACH CLIMBS",
+     0
+    ],
+    [
+     "THE OTHER ONE'S HILL.",
+     0
+    ],
+    [
+     "THEY MEET.",
+     1
+    ]
+   ]
+  ],
+  [
+   26.32,
+   "Water climbs the bowl too. That's why some rings hug the wall.",
+   [
+    [
+     "WATER CLIMBS THE BOWL,",
+     0
+    ],
+    [
+     "SO SOME HUG THE WALL.",
+     1
+    ]
+   ]
+  ],
+  [
+   30.276,
+   "A heavy pin makes a dent instead. Two pins slide into the same dent.",
+   [
+    [
+     "A PIN MAKES A DENT.",
+     0
+    ],
+    [
+     "TWO PINS SHARE ONE DENT.",
+     1
+    ]
+   ]
+  ],
+  [
+   35.742,
+   "But a hill and a dent? They push each other away!",
+   [
+    [
+     "A HILL AND A DENT?",
+     0
+    ],
+    [
+     "THEY MOVE APART!",
+     1
+    ]
+   ]
+  ],
+  [
+   39.143,
+   "Will you watch your breakfast today?",
+   [
+    [
+     "WILL YOU WATCH",
+     0
+    ],
+    [
+     "YOUR BREAKFAST TODAY?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   2.033,
+   {}
+  ],
+  [
+   "splash",
+   2.5,
+   {
+    "g": 0.25
+   }
+  ],
+  [
+   "splash",
+   3.4,
+   {
+    "g": 0.25
+   }
+  ],
+  [
+   "splash",
+   4.3,
+   {
+    "g": 0.25
+   }
+  ],
+  [
+   "splash",
+   4.9,
+   {
+    "g": 0.25
+   }
+  ],
+  [
+   "whoosh",
+   5.067,
+   {}
+  ],
+  [
+   "whoosh",
+   8.767,
+   {}
+  ],
+  [
+   "step",
+   9.233,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "step",
+   9.933,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "step",
+   10.7,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "step",
+   11.867,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   12.567,
+   {}
+  ],
+  [
+   "whoosh",
+   15.033,
+   {}
+  ],
+  [
+   "whoosh",
+   19.311,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   23.065,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   26.17,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   30.126,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   35.592,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   38.833,
+   {}
+  ]
+ ],
+ "capy": {}
+}

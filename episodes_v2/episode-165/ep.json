@@ -1,0 +1,428 @@
+{
+ "dur": 39.967,
+ "out": "MICRO_BUILD_EP165.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "C",
+   134,
+   49,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   97,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   112,
+   69,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   204,
+   68,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   204,
+   91,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   350,
+   71,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   683
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   446,
+   71,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Where did the glass go?",
+   [
+    [
+     "WHERE DID",
+     0
+    ],
+    [
+     "THE GLASS GO?",
+     1
+    ]
+   ]
+  ],
+  [
+   1.852,
+   "Two glass rods. One water, one oil.",
+   [
+    [
+     "TWO GLASS RODS.",
+     0
+    ],
+    [
+     "ONE WATER, ONE OIL.",
+     1
+    ]
+   ]
+  ],
+  [
+   5.081,
+   "Down they go, together.",
+   [
+    [
+     "DOWN THEY GO,",
+     0
+    ],
+    [
+     "TOGETHER.",
+     1
+    ]
+   ]
+  ],
+  [
+   7.385,
+   "In water, you can still see it.",
+   [
+    [
+     "IN WATER,",
+     0
+    ],
+    [
+     "YOU CAN STILL SEE IT.",
+     1
+    ]
+   ]
+  ],
+  [
+   9.642,
+   "In oil? Only the red bead is left!",
+   [
+    [
+     "IN OIL?",
+     0
+    ],
+    [
+     "ONLY THE BEAD IS LEFT!",
+     1
+    ]
+   ]
+  ],
+  [
+   12.678,
+   "Lift it out, and it's back!",
+   [
+    [
+     "LIFT IT OUT,",
+     0
+    ],
+    [
+     "AND IT'S BACK!",
+     1
+    ]
+   ]
+  ],
+  [
+   14.983,
+   "Here's why. You see clear glass only because it bends light.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "YOU SEE CLEAR GLASS",
+     0
+    ],
+    [
+     "BECAUSE IT BENDS LIGHT.",
+     1
+    ]
+   ]
+  ],
+  [
+   19.145,
+   "Light slows down in glass, and that bends it at the edge.",
+   [
+    [
+     "LIGHT SLOWS IN GLASS.",
+     0
+    ],
+    [
+     "THAT BENDS IT.",
+     1
+    ]
+   ]
+  ],
+  [
+   22.541,
+   "Water slows light too, but less. So it still bends a little.",
+   [
+    [
+     "WATER SLOWS IT LESS.",
+     0
+    ],
+    [
+     "IT STILL BENDS A LITTLE.",
+     1
+    ]
+   ]
+  ],
+  [
+   26.679,
+   "This oil slows light just as much as glass does.",
+   [
+    [
+     "THIS OIL SLOWS LIGHT",
+     0
+    ],
+    [
+     "JUST AS MUCH AS GLASS.",
+     1
+    ]
+   ]
+  ],
+  [
+   30.272,
+   "Same speed, so no bend. Light goes straight through!",
+   [
+    [
+     "SAME SPEED, NO BEND.",
+     0
+    ],
+    [
+     "STRAIGHT THROUGH!",
+     1
+    ]
+   ]
+  ],
+  [
+   33.774,
+   "No bend, no shine. Your eye has nothing to see!",
+   [
+    [
+     "NO BEND, NO SHINE.",
+     0
+    ],
+    [
+     "NOTHING TO SEE!",
+     1
+    ]
+   ]
+  ],
+  [
+   37.937,
+   "What would you hide in oil?",
+   [
+    [
+     "WHAT WOULD YOU",
+     0
+    ],
+    [
+     "HIDE IN OIL?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   1.633,
+   {}
+  ],
+  [
+   "whoosh",
+   4.867,
+   {}
+  ],
+  [
+   "whoosh",
+   5.133,
+   {
+    "g": 0.22,
+    "d": 1.6
+   }
+  ],
+  [
+   "splash",
+   5.667,
+   {
+    "g": 0.22
+   }
+  ],
+  [
+   "whoosh",
+   7.167,
+   {}
+  ],
+  [
+   "whoosh",
+   9.433,
+   {}
+  ],
+  [
+   "chime",
+   11.433,
+   {
+    "f": 523,
+    "g": 0.22
+   }
+  ],
+  [
+   "whoosh",
+   12.467,
+   {}
+  ],
+  [
+   "whoosh",
+   12.733,
+   {
+    "g": 0.22,
+    "d": 1.6
+   }
+  ],
+  [
+   "whoosh",
+   14.833,
+   {}
+  ],
+  [
+   "whoosh",
+   18.995,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   22.391,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   26.529,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   30.122,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   33.624,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   37.6,
+   {}
+  ]
+ ],
+ "capy": {}
+}

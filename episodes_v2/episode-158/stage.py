@@ -2,7 +2,7 @@
 import sys,os,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,watch,curve
 BOOKS=[]; DESK_Z=0.; TOP=0.; N=560; REL=122; RC=.80; CZ=1.28; X1=-1.25; CW=-.42      # start of the roll, coil radius, height of the coils, first coil, second coil on the wagon
 B0,B1=330,368
-def wx(f): return 2.45*(1-sm(REL,REL+102,f))+.30*(.5-.5*math.cos(.075*max(0,f-436)))
+def wx(f): return 2.45*(1-sm(REL,REL+74,f))+.30*(.5-.5*math.cos(.075*max(0,f-436)))
 def by(f): return 2.45*(1-sm(B0,B1,f))
 def glow(f): d=wx(f)+CW-X1; return ((RC*RC+.83**2)/(RC*RC+d*d))**3
 who=dict(Bob=('ep005:K',(-2.65,-1.70,0,-35),0),Luna=('ep009:U',(-1.72,-2.15,0,-30),0)); bn=((-1.2,-6.4,5.2),(0,-.2,1.8),300)
