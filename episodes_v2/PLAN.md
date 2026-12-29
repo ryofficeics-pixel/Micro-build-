@@ -121,7 +121,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 113 | Teapot effect | Why does tea run down the spout? | Slow flow clings to a surface | done (45.2 s, 20.0 MB) |
 | 114 | Oobleck | You can run on this. Why can't you stand on it? | Shear thickening | done (44.4 s, 19.9 MB) |
 | 115 | Quicksand | Can quicksand swallow you whole? | Shaking loosens packed grains | scripted; scenes not tested |
-| 116 | Brazil nut jar | Which one goes to the top when you shake it? | Shaken grains fill the gaps below | scripted; scenes not tested |
+| 116 | Brazil nut jar | Which one goes to the top when you shake it? | Shaken grains fill the gaps below | done (41.6 s, 19.6 MB) |
 | 117 | Sand pile | Why do all sand piles have the same shape? | Angle of repose | scripted; scenes not tested |
 | 118 | Honey rope | Why does honey coil up like a rope? | Viscous buckling | scripted; scenes not tested |
 | 119 | Polariser pair | How can two clear sheets make darkness? | Polarised light | scripted; scenes not tested |
