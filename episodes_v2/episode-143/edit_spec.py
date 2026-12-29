@@ -1,5 +1,5 @@
 STORY=[('X',150,100,[("Can falling water do your work?",["CAN FALLING WATER","*DO YOUR WORK?"])],None),
- ('W',4,112,[("A steel nut waits at the end of a string.",["A STEEL NUT WAITS","*ON A STRING."])],None),
+ ('W',4,112,[("A steel nut waits on a string.",["A STEEL NUT WAITS","*ON A STRING."])],None),
  ('A',44,112,[("Open the tap. The first bucket fills.",["OPEN THE TAP.","*THE BUCKET FILLS."])],None),
  ('X',90,115,[("It gets heavy, and the wheel turns!",["IT GETS HEAVY...","*THE WHEEL TURNS!"])],None),
  ('C',205,125,[("Look! The water pulls the nut into the air!",["LOOK!","THE WATER PULLS","*THE NUT UP!"])],None)]
