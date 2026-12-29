@@ -32,7 +32,7 @@ def set_(G):
         if z<-.93*R: p.material_index=2
     def fn(f):
         n,c,t,p=pose(f); q=(M.Rotation(p,4,'Z')@M.Rotation(t,4,'Y')@M.Rotation(-.10*p*0,4,'Z')).to_euler(); return (tuple(c),tuple(q))
-    K.key(o,fn)
+    K.key(o,fn,near=True)
     # the starting string: wound on the stem, then pulled away to the right
     hd=K.cyl('handle',.07,.62,(0,0,0),wd,None,.02,32); X0=3.05
     hx=lambda f:X0+7.*sm(REL-4,REL+22,f)**1.6; zs=Z0+R+ST-.24

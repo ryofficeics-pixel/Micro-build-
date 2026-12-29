@@ -13,7 +13,7 @@ def set_(G):
     q0=Ve((0,0,1)).rotation_difference(Ve(tuple(AX))).to_matrix().to_4x4()
     for o,dz in((bowl,0),(back,0),(hub,-.17)):
         def fn(f,dz=dz): m=M.Translation(Ve(tuple(C)))@M.Rotation(-tilt(f),4,'Y')@q0@M.Translation(Ve((0,0,dz))); return (tuple(m.to_translation()),tuple(m.to_euler()))
-        K.key(o,fn)
+        K.key(o,fn,near=True)
     # fork stand holding the hub
     K.box('foot',(1.9,1.6,.14),(1.35,0,.07),wd,.03); px,pz=C[0]-AX[0]*.18,C[2]-AX[2]*.18
     K.cyl('axle',.05,.86,(C[0],0,C[2]-.0-.0) if False else (px,0,pz-.0),st,(math.pi/2,0,0),.008,24)

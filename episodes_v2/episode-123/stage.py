@@ -38,13 +38,13 @@ def set_(G):
         if z>.004 and (abs(x)>.95 or (abs(y)<.075 and False)): p.material_index=1
     def fn(f):
         a,tp,tr=pose(f); m=M.Rotation(a,4,'Z')@M.Rotation(tp,4,'Y')@M.Rotation(tr,4,'X'); d=m.to_3x3().transposed()@Ve((0,0,1)); h=math.sqrt((LA*d.x)**2+(LB*d.y)**2+(LC*d.z)**2); return ((0,0,Z0+h),tuple(m.to_euler()))
-    K.key(o,fn)
+    K.key(o,fn,near=True)
     # two brass bead weights show the hidden lopsidedness: set at opposite corners of the deck
     for i,s in enumerate((-1,1)):
         w=K.lathe(f'wt{i}',[(0,-.02),(.10,-.02),(.10,.045),(.085,.065),(0,.07)],br,(0,0,0),40)
         def fw(f,s=s):
             a,tp,tr=pose(f); m=M.Rotation(a,4,'Z')@M.Rotation(tp,4,'Y')@M.Rotation(tr,4,'X'); d=m.to_3x3().transposed()@Ve((0,0,1)); h=math.sqrt((LA*d.x)**2+(LB*d.y)**2+(LC*d.z)**2); v=m@Ve((s*.72,s*.20,.060)); return ((v.x,v.y,v.z+Z0+h),tuple(m.to_euler()))
-        K.key(w,fw)
+        K.key(w,fw,near=True)
     # two tappers: a wooden finger on a post, one for each way
     for i,(s,tt,m) in enumerate(((1,T1,bl),(-1,T2,re))):
         px,py=2.02,s*1.10; K.cyl(f'tp{i}',.075,.95,(px,py,.475),wz,None,.015,32); K.cyl(f'tf{i}',.30,.09,(px,py,.045),wz,None,.02,48); K.cyl(f'tk{i}',.10,.10,(px,py,.98),m,None,.02,32)

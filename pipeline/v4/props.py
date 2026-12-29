@@ -47,11 +47,20 @@ class Kit:
         if not still: s.anim(o,V)
         return o
     def anim(s,o,V): G=s.G; p=G['OUT']+f"{G['shot']}_{o.name}.pc2"; G['pc2'](p,[v for v in np.asarray(V,np.float32)],s.F0); G['cache'](o,p,s.F0)
-    def key(s,o,fn):
-        """fn(frame) -> (location, euler) keyed on every frame, lead-in included"""
+    def key(s,o,fn,near=False):
+        """fn(frame) -> (location, euler) keyed on every frame, lead-in included. near=True: each turn is written with the numbers closest to the frame before (needed when they come from a matrix or an
+        arc tangent: a jump of 180 or 360 degrees between two frames gives a ghost in the motion blur, Ep 122)"""
+        from mathutils import Euler
+        q=None; J=[]
         for f in range(s.F0,s.F0+s.T):
             l,r=fn(f); o.location=l; o.keyframe_insert('location',frame=f)
-            if r is not None: o.rotation_euler=r; o.keyframe_insert('rotation_euler',frame=f)
+            if r is None: continue
+            if q is not None:
+                c=Euler(tuple(r),'XYZ'); c.make_compatible(Euler(tuple(q),'XYZ')); d,e=(max(abs(x-y) for x,y in zip(w,q)) for w in(r,c))
+                if near: r=tuple(c)
+                elif d>2.6 and e<d-.5: J.append(f)
+            o.rotation_euler=r; o.keyframe_insert('rotation_euler',frame=f); q=tuple(r)
+        if J: print('JUMP',o.name,len(J),J[:12])
     def joint(s,who,j):
         """T x 3 path of a joint of someone in this shot; index 0 = frame F0"""
         PF=s.G['PF']; n=list(PF[who+'_names']); return np.asarray(PF[who+'_pose'],float)[:s.T,n.index(j),:3,3]

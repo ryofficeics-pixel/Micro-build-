@@ -24,7 +24,7 @@ def set_(G):
     M,Ve=K.M,K.V
     for o,off in((fr,(0,0,0)),(gm,(0,0,0)),(kn,(R+.05,0,0))):
         def fn(f,off=off): m=M.Translation(Ve((hxx,-.035,ZC)))@M.Rotation(-door(f),4,'Z')@M.Translation(Ve((-hxx,0,0)))@M.Rotation(math.pi/2,4,'X')@M.Translation(Ve(off)); return (tuple(m.to_translation()),tuple(m.to_euler()))
-        K.key(o,fn)
+        K.key(o,fn,near=True)
     for z in(-.35,.35): K.cyl(f'hg{z}',.045,.22,(hxx,-.035,ZC+z),br,None,.01,24)
 def faces(G,shot): watch(G,REL+55,True)
 if __name__=='__main__': print([(f,round(math.degrees(door(f)))) for f in range(110,200,10)])
