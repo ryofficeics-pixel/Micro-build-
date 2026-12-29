@@ -175,7 +175,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 167 | Backward wheel | Why does this wheel turn backwards? | Flashes sample the motion | planned |
 | 168 | Zoetrope | How do still pictures come alive? | The eye joins quick pictures | planned |
 | 169 | Glow stick | Which one glows brighter, hot or cold? | Heat speeds up reactions | planned |
-| 170 | Sky in a glass | Can you make a sunset in a glass? | Small bits scatter blue most | planned |
+| 170 | Sky in a glass | Can you make a sunset in a glass? | Small bits scatter blue most | scripted |
 | 171 | Glowing tonic | Why does this drink glow? | Fluorescence turns UV into blue | planned |
 | 172 | Passing siren | Why does a siren drop as it passes? | Doppler effect | planned |
 | 173 | Two notes | Why do two notes wobble together? | Beats | planned |

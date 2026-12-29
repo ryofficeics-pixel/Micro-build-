@@ -1,8 +1,8 @@
 STORY=[('X',198,86,[("What shape will soap choose?",["WHAT SHAPE","*WILL SOAP CHOOSE?"])],None),
- ('W',1,116,[("A wire cube goes for a bath in soapy water.",["A WIRE CUBE","*IN SOAPY WATER."])],None),
- ('A',116,96,[("Up it comes. Films stretch inside!",["UP IT COMES.","*FILMS STRETCH INSIDE!"])],None),
- ('X',216,122,[("Not six flat walls. They all lean to the middle!",["NOT SIX FLAT WALLS.","*THEY LEAN TO THE MIDDLE!"])],None),
- ('C',352,110,[("And there it hangs: one tiny soap square!",["THERE IT HANGS:","*ONE TINY SOAP SQUARE!"])],None)]
+ ('W',1,116,[("A wire cube takes a bath in soapy water.",["A WIRE CUBE","*IN SOAPY WATER."])],None),
+ ('A',116,96,[("Up it comes, with films inside!",["UP IT COMES.","*WITH FILMS INSIDE!"])],None),
+ ('X',216,122,[("Not six walls. They lean to the middle!",["NOT SIX WALLS.","*THEY LEAN TO THE MIDDLE!"])],None),
+ ('C',352,110,[("There it hangs: a tiny soap square!",["THERE IT HANGS:","*A TINY SOAP SQUARE!"])],None)]
 EXPL=[("Here's why. A soap film pulls on itself, like a stretched skin.",["HERE'S WHY.","A SOAP FILM PULLS","*LIKE A STRETCHED SKIN."]),
  ("So it always shrinks to the smallest size it can.",["IT ALWAYS SHRINKS","*AS SMALL AS IT CAN."]),
  ("Six walls would need a lot of film.",["SIX WALLS NEED","*A LOT OF FILM."]),
