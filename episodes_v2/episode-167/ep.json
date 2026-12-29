@@ -1,0 +1,401 @@
+{
+ "dur": 39.1,
+ "out": "MICRO_BUILD_EP167.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "X",
+   240,
+   79,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   80,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   120,
+   88,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   236,
+   92,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   345,
+   97,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   657
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   466,
+   80,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Why does this wheel turn backwards?",
+   [
+    [
+     "WHY DOES THIS WHEEL",
+     0
+    ],
+    [
+     "TURN BACKWARDS?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.913,
+   "Spin a wheel, and the spokes blur away.",
+   [
+    [
+     "SPIN A WHEEL,",
+     0
+    ],
+    [
+     "AND THE SPOKES BLUR AWAY.",
+     1
+    ]
+   ]
+  ],
+  [
+   5.583,
+   "Now switch on a lamp that blinks fast.",
+   [
+    [
+     "NOW SWITCH ON A LAMP",
+     0
+    ],
+    [
+     "THAT BLINKS FAST.",
+     1
+    ]
+   ]
+  ],
+  [
+   8.508,
+   "What? Now it's turning backwards!",
+   [
+    [
+     "WHAT?",
+     0
+    ],
+    [
+     "NOW IT'S TURNING BACKWARDS!",
+     1
+    ]
+   ]
+  ],
+  [
+   11.573,
+   "A little faster... and it stands still!",
+   [
+    [
+     "A LITTLE FASTER...",
+     0
+    ],
+    [
+     "AND IT STANDS STILL!",
+     1
+    ]
+   ]
+  ],
+  [
+   14.683,
+   "Here's why. The lamp isn't always on. It blinks.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "THE LAMP ISN'T ALWAYS ON.",
+     0
+    ],
+    [
+     "IT BLINKS.",
+     1
+    ]
+   ]
+  ],
+  [
+   18.723,
+   "Each blink shows the wheel for a moment, like a photo.",
+   [
+    [
+     "EACH BLINK SHOWS A MOMENT,",
+     0
+    ],
+    [
+     "LIKE A PHOTO.",
+     1
+    ]
+   ]
+  ],
+  [
+   22.237,
+   "Between blinks, each spoke almost reaches the next spot.",
+   [
+    [
+     "BETWEEN BLINKS, EACH SPOKE",
+     0
+    ],
+    [
+     "ALMOST REACHES THE NEXT SPOT.",
+     1
+    ]
+   ]
+  ],
+  [
+   25.843,
+   "All spokes look the same, so it seems to slip back.",
+   [
+    [
+     "ALL SPOKES LOOK THE SAME,",
+     0
+    ],
+    [
+     "SO IT SEEMS TO SLIP BACK.",
+     1
+    ]
+   ]
+  ],
+  [
+   29.191,
+   "If a spoke lands right on the next spot, it looks stopped.",
+   [
+    [
+     "RIGHT ON THE NEXT SPOT?",
+     0
+    ],
+    [
+     "THEN IT LOOKS STOPPED.",
+     1
+    ]
+   ]
+  ],
+  [
+   32.451,
+   "Cameras take pictures one by one, so car wheels do it too.",
+   [
+    [
+     "CAMERAS TAKE PICTURES",
+     0
+    ],
+    [
+     "ONE BY ONE.",
+     0
+    ],
+    [
+     "CAR WHEELS DO IT TOO.",
+     1
+    ]
+   ]
+  ],
+  [
+   36.835,
+   "Have you seen a car wheel do this?",
+   [
+    [
+     "HAVE YOU SEEN",
+     0
+    ],
+    [
+     "A CAR WHEEL DO THIS?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   2.633,
+   {}
+  ],
+  [
+   "whoosh",
+   3.3,
+   {
+    "d": 1.6,
+    "g": 0.6
+   }
+  ],
+  [
+   "whoosh",
+   5.3,
+   {}
+  ],
+  [
+   "step",
+   7.467,
+   {
+    "g": 0.35
+   }
+  ],
+  [
+   "hum",
+   7.5,
+   {
+    "f": 110,
+    "d": 1.2,
+    "g": 0.25
+   }
+  ],
+  [
+   "whoosh",
+   8.233,
+   {}
+  ],
+  [
+   "whoosh",
+   11.3,
+   {}
+  ],
+  [
+   "whoosh",
+   11.767,
+   {
+    "d": 1.0,
+    "g": 0.5
+   }
+  ],
+  [
+   "whoosh",
+   14.533,
+   {}
+  ],
+  [
+   "whoosh",
+   18.573,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   22.087,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   25.693,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   29.041,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   32.301,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   36.433,
+   {}
+  ]
+ ],
+ "capy": {}
+}

@@ -1,0 +1,392 @@
+{
+ "dur": 38.233,
+ "out": "MICRO_BUILD_EP183.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "X",
+   246,
+   59,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   106,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   122,
+   85,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   232,
+   101,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   348,
+   81,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   631
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   470,
+   84,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Can light push a wheel?",
+   [
+    [
+     "CAN LIGHT",
+     0
+    ],
+    [
+     "PUSH A WHEEL?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.254,
+   "A glass ball, with a tiny wheel inside.",
+   [
+    [
+     "A GLASS BALL,",
+     0
+    ],
+    [
+     "WITH A TINY WHEEL INSIDE.",
+     1
+    ]
+   ]
+  ],
+  [
+   5.776,
+   "Shine a light on it... it spins!",
+   [
+    [
+     "SHINE A LIGHT ON IT...",
+     0
+    ],
+    [
+     "IT SPINS!",
+     1
+    ]
+   ]
+  ],
+  [
+   8.612,
+   "No wind, no motor. Only light!",
+   [
+    [
+     "NO WIND, NO MOTOR.",
+     0
+    ],
+    [
+     "ONLY LIGHT!",
+     1
+    ]
+   ]
+  ],
+  [
+   11.977,
+   "Look: the black sides run from the light.",
+   [
+    [
+     "LOOK: THE BLACK SIDES",
+     0
+    ],
+    [
+     "RUN FROM THE LIGHT.",
+     1
+    ]
+   ]
+  ],
+  [
+   14.55,
+   "Here's why. Black soaks up light, and gets warm.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "BLACK SOAKS UP LIGHT,",
+     0
+    ],
+    [
+     "AND GETS WARM.",
+     1
+    ]
+   ]
+  ],
+  [
+   18.104,
+   "Silver throws the light back, so it stays cooler.",
+   [
+    [
+     "SILVER THROWS IT BACK,",
+     0
+    ],
+    [
+     "AND STAYS COOLER.",
+     1
+    ]
+   ]
+  ],
+  [
+   20.841,
+   "There's a little air in the ball. Tiny bits, flying around.",
+   [
+    [
+     "A LITTLE AIR IS LEFT INSIDE:",
+     0
+    ],
+    [
+     "TINY BITS, FLYING AROUND.",
+     1
+    ]
+   ]
+  ],
+  [
+   25.021,
+   "Bits that touch the warm side leave it faster. That's a kick!",
+   [
+    [
+     "OFF THE WARM SIDE",
+     0
+    ],
+    [
+     "THEY LEAVE FASTER.",
+     0
+    ],
+    [
+     "THAT'S A KICK!",
+     1
+    ]
+   ]
+  ],
+  [
+   29.176,
+   "Take all the air out, and the wheel stops.",
+   [
+    [
+     "TAKE ALL THE AIR OUT:",
+     0
+    ],
+    [
+     "THE WHEEL STOPS.",
+     1
+    ]
+   ]
+  ],
+  [
+   31.969,
+   "Let too much in, and it's too thick to turn.",
+   [
+    [
+     "LET TOO MUCH IN:",
+     0
+    ],
+    [
+     "TOO THICK TO TURN.",
+     1
+    ]
+   ]
+  ],
+  [
+   35.838,
+   "What will it do when it gets dark?",
+   [
+    [
+     "WHAT WILL IT DO",
+     0
+    ],
+    [
+     "WHEN IT GETS DARK?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   1.967,
+   {}
+  ],
+  [
+   "whoosh",
+   5.5,
+   {}
+  ],
+  [
+   "step",
+   6.5,
+   {
+    "g": 0.35
+   }
+  ],
+  [
+   "whoosh",
+   6.7,
+   {
+    "d": 1.4,
+    "g": 0.4
+   }
+  ],
+  [
+   "whoosh",
+   8.333,
+   {}
+  ],
+  [
+   "chime",
+   8.6,
+   {
+    "f": 523,
+    "g": 0.18
+   }
+  ],
+  [
+   "whoosh",
+   11.7,
+   {}
+  ],
+  [
+   "whoosh",
+   14.4,
+   {}
+  ],
+  [
+   "whoosh",
+   17.954,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   20.691,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   24.871,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   29.026,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   31.819,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   35.433,
+   {}
+  ]
+ ],
+ "capy": {}
+}

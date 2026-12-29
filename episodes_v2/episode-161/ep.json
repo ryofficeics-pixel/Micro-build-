@@ -1,0 +1,397 @@
+{
+ "dur": 38.3,
+ "out": "MICRO_BUILD_EP161.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "X",
+   236,
+   64,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   113,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   126,
+   87,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   234,
+   94,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   354,
+   85,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   633
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   474,
+   73,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "How can light spin a fan?",
+   [
+    [
+     "HOW CAN LIGHT",
+     0
+    ],
+    [
+     "SPIN A FAN?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.376,
+   "One shiny panel, two wires, and a small fan.",
+   [
+    [
+     "ONE SHINY PANEL,",
+     0
+    ],
+    [
+     "TWO WIRES,",
+     0
+    ],
+    [
+     "AND A SMALL FAN.",
+     1
+    ]
+   ]
+  ],
+  [
+   6.14,
+   "Switch on the lamp... the fan spins!",
+   [
+    [
+     "SWITCH ON THE LAMP...",
+     0
+    ],
+    [
+     "THE FAN SPINS!",
+     1
+    ]
+   ]
+  ],
+  [
+   9.042,
+   "No battery! The light does all the work.",
+   [
+    [
+     "NO BATTERY!",
+     0
+    ],
+    [
+     "THE LIGHT DOES ALL THE WORK.",
+     1
+    ]
+   ]
+  ],
+  [
+   12.177,
+   "Cover the panel... and the fan stops.",
+   [
+    [
+     "COVER THE PANEL...",
+     0
+    ],
+    [
+     "AND THE FAN STOPS.",
+     1
+    ]
+   ]
+  ],
+  [
+   14.917,
+   "Here's why. Light comes in tiny packets of energy.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "LIGHT COMES IN",
+     0
+    ],
+    [
+     "TINY PACKETS OF ENERGY.",
+     1
+    ]
+   ]
+  ],
+  [
+   18.696,
+   "In the panel, a packet knocks an electron loose.",
+   [
+    [
+     "IN THE PANEL, A PACKET",
+     0
+    ],
+    [
+     "KNOCKS AN ELECTRON LOOSE.",
+     1
+    ]
+   ]
+  ],
+  [
+   22.025,
+   "The panel has two layers. They push it one way only.",
+   [
+    [
+     "TWO LAYERS",
+     0
+    ],
+    [
+     "PUSH IT ONE WAY ONLY.",
+     1
+    ]
+   ]
+  ],
+  [
+   25.894,
+   "So electrons stream out of the panel, into the wire.",
+   [
+    [
+     "SO ELECTRONS STREAM OUT",
+     0
+    ],
+    [
+     "INTO THE WIRE.",
+     1
+    ]
+   ]
+  ],
+  [
+   29.796,
+   "They run through the motor, and back to the panel.",
+   [
+    [
+     "THROUGH THE MOTOR,",
+     0
+    ],
+    [
+     "AND BACK TO THE PANEL.",
+     1
+    ]
+   ]
+  ],
+  [
+   32.184,
+   "More light means more electrons, and a faster fan.",
+   [
+    [
+     "MORE LIGHT,",
+     0
+    ],
+    [
+     "MORE ELECTRONS,",
+     0
+    ],
+    [
+     "A FASTER FAN.",
+     1
+    ]
+   ]
+  ],
+  [
+   36.236,
+   "What would you run on sunlight?",
+   [
+    [
+     "WHAT WOULD YOU RUN",
+     0
+    ],
+    [
+     "ON SUNLIGHT?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   2.133,
+   {}
+  ],
+  [
+   "whoosh",
+   5.9,
+   {}
+  ],
+  [
+   "step",
+   7.1,
+   {
+    "g": 0.35
+   }
+  ],
+  [
+   "hum",
+   7.367,
+   {
+    "f": 130,
+    "d": 1.5,
+    "g": 0.25
+   }
+  ],
+  [
+   "whoosh",
+   8.8,
+   {}
+  ],
+  [
+   "whoosh",
+   11.933,
+   {}
+  ],
+  [
+   "rustle",
+   12.333,
+   {
+    "d": 0.6,
+    "g": 0.45
+   }
+  ],
+  [
+   "whoosh",
+   14.767,
+   {}
+  ],
+  [
+   "whoosh",
+   18.546,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   21.875,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   25.744,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   29.646,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   32.034,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   35.867,
+   {}
+  ]
+ ],
+ "capy": {}
+}
