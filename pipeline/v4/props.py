@@ -223,3 +223,9 @@ def layer(K,name,at,R,H,lo,hi,m,wall=.045,floor=.14,wave=None,seg=72,rings=9):
 def gantry(K,x0,x1,z,xp,y=0.,back=1.8):
     """wooden stand: a beam along x at height z from x0 to x1, on a post behind at x = xp"""
     wd=K.wood('post',(.45,.27,.13),(.70,.48,.27),axis=2,rough=.5); wx=K.wood('beam',(.45,.27,.13),(.70,.48,.27),axis=0,rough=.5); K.box('beam',(x1-x0,.28,.26),((x0+x1)/2,y,z),wx,.02); K.box('beamb',(.26,back+.2,.24),(xp,y+back/2,z),wd,.02); K.box('post',(.32,.32,z+.108),(xp,y+back,(z+.108)/2),wd,.02); K.box('foot',(1.8,1.8,.16),(xp,y+back,.08),wx,.03)
+def lampstand(K,at,aim,E,py,m,base,r=.24,cone=62,col=(1.,.90,.74),size=.05):
+    """a flashlight held over the scene by an arm from a post behind it (post at depth py); E(frame) = its power"""
+    P,A=np.array(at,float),np.array(aim,float); q=(A-P)/np.linalg.norm(A-P); c=P-q*1.0; torch(K,'torch',lambda f:tuple(P),E,tuple(A),r=r,size=size,cone=cone,col=col); s=math.atan2(q[1],-q[2])
+    K.box('lpost',(.20,.20,c[2]+.12),(P[0],py,(c[2]+.12)/2+.08),m,.02); K.cyl('lfoot',.62,.10,(P[0],py,.05),base,None,.02,56); K.box('larm',(.13,abs(py-c[1])+.10,.13),(P[0],(py+c[1])/2,c[2]+.02),m,.02); K.box('lclamp',(.34,.34,.24),tuple(c),m,.03,(s,0,0))
+    e=next(n for n in K.bpy.data.materials['torchL'].node_tree.nodes if n.type=='EMISSION').inputs[1]; mx=max(E(f) for f in range(K.F0,K.F0+K.T)) or 1.
+    for f in range(K.F0,K.F0+K.T): e.default_value=.1+16*E(f)/mx; e.keyframe_insert('default_value',frame=f)

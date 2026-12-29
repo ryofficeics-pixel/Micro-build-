@@ -166,14 +166,14 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 158 | Lamp with no wire | Can a lamp glow with no wire? | A changing field crosses the gap | scripted |
 | 159 | Metal cage | Why does the radio go silent in here? | Charges in metal cancel the field | planned |
 | 160 | Cup speaker | Can a paper cup play music? | Coil and magnet shake the air | planned |
-| 161 | Solar cell | How does sunlight turn a wheel? | Light sets charges moving | planned |
+| 161 | Solar cell | How can light spin a fan? | Light sets charges moving | scripted |
 | 162 | Colored shadows | Why does one ball have three colored shadows? | Red, green and blue light add up | scripted |
 | 163 | Infinity mirror | How deep is this mirror? | Light bounces between two mirrors | scripted |
 | 164 | Curved mirror | Can a mirror cook an egg? | A bowl shape sends light to one point | scripted |
 | 165 | Vanishing glass | Where did the glass go? | Equal bending makes glass invisible | scripted |
 | 166 | Moire lines | Where do these moving waves come from? | Two patterns beat together | scripted |
 | 167 | Backward wheel | Why does this wheel turn backwards? | Flashes sample the motion | scripted |
-| 168 | Zoetrope | How do still pictures come alive? | The eye joins quick pictures | planned |
+| 168 | Zoetrope | Can still balls bounce? | The eye joins quick pictures | scripted |
 | 169 | Glow stick | Which one glows brighter, hot or cold? | Heat speeds up reactions | planned |
 | 170 | Sky in a glass | Can you make a sunset in a glass? | Small bits scatter blue most | scripted |
 | 171 | Glowing tonic | Why does this drink glow? | Fluorescence turns UV into blue | scripted |
