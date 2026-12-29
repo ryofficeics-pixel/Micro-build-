@@ -157,7 +157,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 149 | Hot pan drop | Why does water skate on a hot pan? | Leidenfrost steam cushion | scripted |
 | 150 | Soap film cube | What shape does soap choose? | The smallest surface wins | planned |
 | 151 | Two balloons | Small and big joined: which one shrinks? | Small bubbles press harder | scripted |
-| 152 | Floating cereal | Why do floating bits find each other? | Curved water pulls them together | planned |
+| 152 | Floating cereal | Why do floating bits find each other? | Curved water pulls them together | scripted |
 | 153 | Soap boat | Can soap drive a boat? | Uneven surface tension pulls | scripted |
 | 154 | Ferrofluid | Can a liquid grow spikes? | Magnetism against surface tension | planned |
 | 155 | Floating graphite | Can something float forever with no power? | Diamagnetism pushes away | scripted |
