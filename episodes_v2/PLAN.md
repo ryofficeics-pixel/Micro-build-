@@ -123,7 +123,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 115 | Quicksand | Can quicksand swallow you whole? | Shaking loosens packed grains | done (46.0 s, 19.9 MB) |
 | 116 | Brazil nut jar | Which one goes to the top when you shake it? | Shaken grains fill the gaps below | done (41.6 s, 19.6 MB) |
 | 117 | Sand pile | Why do all sand piles have the same shape? | Angle of repose | done (46.3 s, 19.9 MB) |
-| 118 | Honey rope | Why does honey coil up like a rope? | Viscous buckling | scripted; scenes not tested |
+| 118 | Honey rope | Why does honey coil up like a rope? | Viscous buckling | done (42.6 s, 20.0 MB) |
 | 119 | Polariser pair | How can two clear sheets make darkness? | Polarised light | scripted; scenes not tested |
 | 120 | Everything together | Can one marble light up a lamp? | Energy changes form, it is never lost | scripted; scenes not tested |
 | 121 | Yo-yo | How does a yo-yo climb back up? | Falling energy hides in spin | scripted |
@@ -150,7 +150,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 142 | Archimedes screw | Can a screw lift water? | A turning ramp carries water up | scripted |
 | 143 | Water wheel | Can falling water do your work? | Height turns into turning force | scripted |
 | 144 | Narrow pipe | Where does water push the least? | Faster flow, lower pressure | scripted |
-| 145 | Smoke ring | Can you throw a piece of air? | Vortex rings hold together | planned |
+| 145 | Smoke ring | Can you throw a piece of air? | Vortex rings hold together | scripted |
 | 146 | Cup glider | Why does a spinning cup fly? | Spin bends the air: Magnus effect | planned |
 | 147 | Tap stream | Why does falling water get thinner? | Same flow, higher speed | scripted |
 | 148 | Splash crown | What makes a drop wear a crown? | Surface tension breaks up the rim | planned |
