@@ -1,0 +1,14 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+// striped sheet: from x0 to x1, line every p, shifted by o, share s of each gap is black
+const str=(x0,x1,y,h,p,o,col=INK,s=.52)=>{X.save();X.beginPath();X.rect(x0,y,x1-x0,h);X.clip();X.fillStyle=col;let c=(x0+x1)/2;for(let i=-70;i<=70;i++)X.fillRect(c+i*p+o-p*s/2,y,p*s,h);X.restore()};
+const card=(x0,x1,y,h)=>rect(x0-12,y-12,x1-x0+24,h+24,'#fff',8,INK,6);
+const both=(x0,x1,y,h,p,q,o,c2=INK)=>{card(x0,x1,y,h);str(x0,x1,y,h,p,0);str(x0,x1,y,h,q,o,c2)};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('TWO KINDS OF GAPS',S(0,.3,R));[[560,60,INK],[880,70,BLUE]].forEach(([y,p,c],j)=>al(k(j*.2,.12+j*.2),()=>{card(130,950,y,170);str(130,950,y,170,p,12*Math.sin(1.6*r+j*2),c);let x=540+12*Math.sin(1.6*r+j*2);line([[x,y-30],[x,y-58],[x+p,y-58],[x+p,y-30]],RED,9)}));al(k(.5,.65),()=>{txt('narrow',800,488,50,INK);txt('a bit wider',800,808,50,BLUE)})},
+ (r,d,k)=>{head('LINES ON LINES',S(0,.4,r));let o=110*(1-k(.05,.4));card(190,890,640,330);str(190,890,640,330,100,0);str(190,890,640+o*2.2,330-o*2.2,100,0,BLUE);let g=10*Math.sin(5*r);al(k(.45,.55),()=>{for(let i=-3;i<3;i++)arrow(590+i*100,1120+g,590+i*100,1010+g,YEL,13);txt('white gets through',540,1190,54,INK)})},
+ (r,d,k)=>{head('GAPS FILLED',S(0,.4,r));let o=50*k(.1,.5);card(190,890,640,330);str(190,890,640,330,100,0);str(190,890,640,330,100,o,BLUE);al(k(.5,.62),()=>{let g=6*Math.sin(5*r);for(let i=-3;i<3;i++){let x=590+i*100;line([[x-22,1068+g],[x+22,1112+g]],RED,11);line([[x+22,1068+g],[x-22,1112+g]],RED,11)}txt('nothing gets through',540,1200,54,INK)})},
+ (r,d,k)=>{head('THE MATCH JUMPS',S(0,.4,r));let u=.5-.5*Math.cos(2.2*r),p=60,q=70,o=-60*u+0;both(90,990,660,300,p,q,o,BLUE);let c=540,n=-o/(q-p),x=c+n*p;X.save();X.beginPath();X.rect(78,600,924,420);X.clip();rect(x-52,622,104,376,null,14,RED,13);X.restore();txt('match',x>900?900:x,580,50,RED);arrow(540+70*0,1090,540-Math.max(8,60*u),1090,BLUE,14);txt('sheet',700,1090,50,BLUE)},
+ (r,d,k)=>{head('TEN TIMES',S(0,.4,r));let u=.5-.5*Math.cos(1.9*r),p=20,q=22,o=22*u;both(90,990,600,330,p,q,o);line([[150,1040],[150+22*u+6,1040]],BLUE,26);txt('sheet',300,1040,52,BLUE,'left');line([[150,1140],[150+220*u+6,1140]],RED,26);txt('waves',480,1140,52,RED,'left')},
+ (r,d,k)=>{head('TINY MOVES',S(0,.4,r));let u=.5-.5*Math.cos(1.8*r),x=300+170*u;rect(110,820,860,90,'#dfe4e6',6,INK,8);str(130,950,836,58,12,0,'#555');rect(x-20,700,300,250,BLUE,12,INK,8);rect(x+20,740,220,100,'#e9f6e4',8,INK,6);txt((2+1.7*u).toFixed(3),x+130,792,58,INK);rect(x+20,860,220,60,'#fff',4,INK,5);str(x+22,x+238,863,54,13,0,'#444');al(k(.35,.5),()=>{txt('a sensor counts the waves',540,1100,54,INK)})}
+])}
+</script>

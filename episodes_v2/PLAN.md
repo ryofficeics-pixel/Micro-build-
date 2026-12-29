@@ -171,8 +171,8 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 163 | Infinity mirror | How deep is this mirror? | Light bounces between two mirrors | scripted |
 | 164 | Curved mirror | Can a mirror cook an egg? | A bowl shape sends light to one point | scripted |
 | 165 | Vanishing glass | Where did the glass go? | Equal bending makes glass invisible | scripted |
-| 166 | Moire lines | Where do these moving waves come from? | Two patterns beat together | planned |
-| 167 | Backward wheel | Why does this wheel turn backwards? | Flashes sample the motion | planned |
+| 166 | Moire lines | Where do these moving waves come from? | Two patterns beat together | scripted |
+| 167 | Backward wheel | Why does this wheel turn backwards? | Flashes sample the motion | scripted |
 | 168 | Zoetrope | How do still pictures come alive? | The eye joins quick pictures | planned |
 | 169 | Glow stick | Which one glows brighter, hot or cold? | Heat speeds up reactions | planned |
 | 170 | Sky in a glass | Can you make a sunset in a glass? | Small bits scatter blue most | scripted |
