@@ -9,7 +9,7 @@ who=dict(Bob=('ep005:K',(-2.65,-1.75,0,-30),0),Luna=('ep009:U',(2.65,-1.65,0,-15
 SHOTS=dict(T=dict(N=N,who=['Bob','Luna'],cast=who,bounce=bn))
 def set_(G):
     K=Kit(G); K.park(); wd=K.wood('base',(.30,.16,.07),(.50,.31,.15),axis=0,rough=.45); wz=K.wood('postw',(.30,.16,.07),(.50,.31,.15),axis=2,rough=.45); br=K.mat('brass',(.80,.56,.20),rough=.2,metal=1); bk=K.mat('dark',(.03,.03,.035),rough=.4,coat=.3); al=K.mat('alu',(.75,.76,.78),rough=.25,metal=1); cell=K.mat('cell',(.012,.03,.13),rough=.18,coat=1.,noise=(9,(.02,.06,.24),4)); sv=K.mat('silver',(.80,.82,.85),rough=.3,metal=1); wh=K.mat('blade',(.85,.50,.06),rough=.4,coat=.4); cardm=K.mat('cardm',(.84,.82,.76),rough=.8)
-    K.box('slab',(5.2,1.7,.10),(.05,.10,.05),wd,.03)
+    K.box('slab',(5.2,1.7,.112),(.05,.10,.056),wd,.03)
     # panel: frame, 4 x 3 cells with thin silver fingers
     R=np.array([[1,0,0],[0,math.cos(TILT),-math.sin(TILT)],[0,math.sin(TILT),math.cos(TILT)]]); C=np.array([PX,-.05,PZ]); rx=(TILT,0,0); pt=lambda x,y,z:tuple(C+R@np.array([x,y,z]))
     K.box('panel',(2.02,1.52,.08),pt(0,0,0),al,.02,rx); K.box('back',(1.92,1.42,.02),pt(0,0,.045),K.mat('sheetw',(.65,.68,.72),rough=.5),0,rx)
