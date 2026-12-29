@@ -1,6 +1,6 @@
 """Ep 115: a wooden hiker on wet sand. Water let in from below lifts the grains apart: the hiker sinks, but only to the waist, and floats there. Water off: the grains lock, and a hard pull does nothing. Water on again, cord off: the hiker leans back, tips over and floats up flat. Units: 1 = 4 cm; z 0 = desk."""
 import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,watch,tight,tank,gantry
-BOOKS=[]; DESK_Z=0.; TOP=0.; N=310; G=245.; ZS,HX,HY=1.55,1.95,.98; XM=.10; RHO=2.0; HM=1.62      # sand level, tank; hiker's place; sand is twice as heavy as the hiker; hiker's height
+BOOKS=[]; DESK_Z=0.; TOP=0.; N=340; G=245.; ZS,HX,HY=1.55,1.95,.98; XM=.10; RHO=2.0; HM=1.62      # sand level, tank; hiker's place; sand is twice as heavy as the hiker; hiker's height
 ON1,OFF,PULL,REL=22,98,(108,146),172; ZB=4.25; KS=16.; L0S=.42      # water on, off; the pull; cord off and water on; beam; spring (weights of the hiker per unit), its length
 quick=lambda f:max(sm(ON1,ON1+14,f)*(1-sm(OFF-4,OFF+8,f)),sm(REL-4,REL+10,f))
 # the hiker as weighed points in the own frame: (sideways, up from the soles, volume)
