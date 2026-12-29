@@ -61,7 +61,11 @@ def set_(G_):
     # belt round the peg behind: from the post, round its front, back to the post
     r=PW/2+.006; a=np.linspace(-math.pi/2,math.pi/2,28); lp=[(-.80+.03,-.215,0)]+[(-.52+r*math.cos(q),r*math.sin(q),0) for q in a]+[(-.80+.03,.215,0)]; V=[]
     for k_,(x,y,_) in enumerate(lp): nx,ny=(math.cos(a[min(max(k_-1,0),27)]),math.sin(a[min(max(k_-1,0),27)])); V+=[(x,y,DK+.34),(x,y,DK+.46),(x+.014*nx,y+.014*ny,DK+.46),(x+.014*nx,y+.014*ny,DK+.34)]
-    m=len(lp); be2=None; be=K.mesh('belt',V,[(4*i+j,4*i+4+j,4*i+4+(j+1)%4,4*i+(j+1)%4) for i in range(m-1) for j in range(4)]+[(3,2,1,0),tuple(4*(m-1)+j for j in range(4))],bt); cart.append(be); sh=1.04; extra=[K.mesh('belt2',[(x+sh,y,z) for x,y,z in V],[tuple(q.vertices) for q in be.data.polygons],bt)]; b2=K.box('bpost2',(.07,.62,.92),(0,0,0),wd,.015); [setattr(v,'co',v.co+K.V((-.80+sh,0,DK+.44))) for v in b2.data.vertices]; extra.append(b2)
+    m=len(lp); V0=list(V); be=K.mesh('belt',V,[(4*i+j,4*i+4+j,4*i+4+(j+1)%4,4*i+(j+1)%4) for i in range(m-1) for j in range(4)]+[(3,2,1,0),tuple(4*(m-1)+j for j in range(4))],bt); cart.append(be); sh=1.04; extra=[K.mesh('belt2',[(x+sh,y,z) for x,y,z in V],[tuple(q.vertices) for q in be.data.polygons],bt)]; b2=K.box('bpost2',(.07,.62,.92),(0,0,0),wd,.015); [setattr(v,'co',v.co+K.V((-.80+sh,0,DK+.44))) for v in b2.data.vertices]; extra.append(b2)
+    def lean_(f): return min(.14,max(-.10,at(f)[6]))
+    def snug(f,dx):      # the arc round the front leans with the rider; the two ends stay on the post, so the straps between them stretch
+        L=lean_(f); c,s_=math.cos(L),math.sin(L); return [(x+dx,y,z) if k//4 in(0,m-1) else (-.52+dx+(x+.52)*c+(z-DK)*s_,y,DK+(z-DK)*c-(x+.52)*s_) for k,(x,y,z) in enumerate(V0)]
+    K.anim(be,[snug(f,0.) for f in TT]); K.anim(extra[0],[snug(f,sh) for f in TT])
     n1,n2=40,26; land=next(f for f in range(HIT,N) if at(f)[4]<CUS[2]+.32); px,pz=at(N-1)[3],0; fr=[]; X=np.linspace(CUS[0],CUS[1],n1); Y=np.linspace(-.75,.75,n2)
     for f in TT:      # cushion: plump, with a dent under the one who landed
         q=sm(land-3,land+3,f)*(f<CUT); V=[]
