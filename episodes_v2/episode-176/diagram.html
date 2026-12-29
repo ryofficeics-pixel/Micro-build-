@@ -1,0 +1,15 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const IR='#4a4f57',w0=3.2;
+const pend=(x,y,L,a,r=62,c=IR)=>{let bx=x+L*Math.sin(a),by=y+L*Math.cos(a);line([[x,y],[bx,by]],INK,8);disc(bx,by,r,c,INK,9);disc(bx-r*.32,by-r*.35,r*.17,'rgba(255,255,255,.5)');return[bx,by]};
+const bar=(x,y,w=260)=>rect(x-w/2,y-26,w,26,'#8a5a36',5,INK,7);
+const puff=(x,y,u)=>{al(1-u,()=>{for(let i=0;i<4;i++)disc(x+150*u+i*16-20,y+(i%2?-1:1)*(12+26*u),20+30*u,'#fff',BLUE,5)})};
+const noz=(x,y,s=1,f=1)=>at(x,y,()=>{X.scale(f,1);X.beginPath();X.ellipse(-95,0,66,54*s,0,0,7);X.fillStyle=RED;X.fill();X.strokeStyle=INK;X.lineWidth=8;X.stroke();poly([[-34,-20],[20,-10],[20,10],[-34,20]],YEL,INK,6)});
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('ITS OWN BEAT',S(0,.3,R));bar(540,520);let a=.42*Math.sin(w0*r);pend(540,520,400,a,70);let n=(w0*r/Math.PI)%2,i=Math.floor(w0*r/Math.PI+.5);for(let j=0;j<8;j++)rect(200+j*88,1100,60,34,j==i%8?RED:'#fff',8,INK,6);txt('tick  tock',540,1195,54,INK)},
+ (r,d,k)=>{head('SAME BEAT',S(0,.4,r));[[300,.16,'small'],[780,.50,'bigger']].forEach(([x,A,s])=>{bar(x,540,220);pend(x,540,360,A*Math.sin(w0*r),54);txt(s,x,1080,54,INK)});let t=Math.sin(w0*r);al(k(.4,.55),()=>txt('together!',540,1180,56,RED))},
+ (r,d,k)=>{head('PUSH IT AWAY',S(0,.4,r));bar(600,520);let a=.34*Math.sin(w0*r),[x,y]=pend(600,520,400,a,70);let ph=((w0*r)/(2*Math.PI))%1,q=ph<.5?ph:ph-1,u=(q+.12)/.24;noz(230,920,u>0&&u<1?.62:1);if(u>0&&u<1)puff(270,920,u);if(Math.cos(w0*r)>.2)arrow(x-60,y+120,x+110,y+120,'#2f8a4a',22)},
+ (r,d,k)=>{head('IT ADDS UP',S(0,.4,r));line([[130,1080],[980,1080]],INK,9);line([[130,1080],[130,520]],INK,9);let n=8*k(.08,.85);for(let i=0;i<8;i++){let h=60*(i+1)*cl(n-i);if(h>1){rect(165+i*100,1080-h,74,h,i%2?'#5a9fd0':BLUE,4,INK,6)}}txt('swing',235,480,50,BLUE);txt('puffs',870,1140,50,INK);let j=Math.min(7,Math.floor(n));disc(202+j*100,1080-60*(j+1)-46+10*Math.sin(6*r),26,IR,INK,6)},
+ (r,d,k)=>{head('WRONG TIME',S(0,.4,r));bar(600,520);let A=.40*(1-.75*k(.1,.9)),a=A*Math.sin(w0*r),[x,y]=pend(600,520,400,a,70);let ph=((w0*r)/(2*Math.PI)+.5)%1,q=ph<.5?ph:ph-1,u=(q+.12)/.24;noz(230,920,u>0&&u<1?.62:1);if(u>0&&u<1)puff(270,920,u);if(Math.cos(w0*r)<-.2)arrow(x+60,y+120,x-110,y+120,RED,22);al(k(.5,.65),()=>txt('smaller and smaller',560,1185,54,RED))},
+ (r,d,k)=>{head('RESONANCE',S(0,.4,r));let A=.15+.40*k(0,.9),a=A*Math.sin(w0*.8*r),x=540,y=510,L=470;line([[250,1130],[330,510],[750,510],[830,1130]],'#8a5a36',22);let c=Math.cos(a),s=Math.sin(a),p=(u,v)=>[x+(L+v)*s+u*c,y+(L+v)*c-u*s];for(let o of[-14,14])line([[x+o,y],p(o,0)],INK,7);line([p(-80,0),p(80,0)],INK,17);let sw=.9*Math.cos(w0*.8*r);line([p(-20,-10),p(-34,-120)],RED,52);line([p(-10,-14),p(66,-20),p(78+44*sw,62)],BLUE,28);line([p(-32,-105),p(10,-160)],'#f2c9a5',18);let[hx,hy]=p(-30,-190);disc(hx,hy,42,'#f2c9a5',INK,7);let[tx,ty]=p(-34,-206);X.beginPath();X.arc(tx,ty,42,Math.PI-a,2*Math.PI-a);X.fillStyle='#5a3a22';X.fill();line([[120,1130],[960,1130]],INK,9)}
+])}
+</script>

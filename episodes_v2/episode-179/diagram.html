@@ -1,0 +1,16 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const RC='#f3ead0',WD='#a8703c',GR='#2f8a4a';
+const gr=(x,y,a,c=RC,s=1)=>{X.save();X.translate(x,y);X.rotate(a);X.scale(s,s);X.beginPath();X.ellipse(0,0,44,19,0,0,7);X.fillStyle=c;X.fill();X.strokeStyle=INK;X.lineWidth=5;X.stroke();X.restore()};
+const jar=(y=560,h=600)=>line([[250,y],[250,y+h-20],[270,y+h],[810,y+h],[830,y+h-20],[830,y]],INK,13);
+const stick=(y0,y1)=>rect(505,y0,70,y1-y0,WD,10,INK,8);
+// grains left and right of the stick: loose (rows wide apart, any angle) or tight
+const pile=(t,r,c=RC,up=0)=>{let n=0;for(let s of[-1,1])for(let j=0;j<8;j++)for(let i=0;i<3;i++){let a=(n*.618034)%1,b=(n*.754878)%1;n++;let xl=540+s*(88+i*76+14*(a-.5)),yl=1115-j*66+16*(b-.5),xt=540+s*(80+i*84),yt=1130-j*44-(i%2)*10;let A=(a-.5)*2.6,B=s*(-.34)+(a-.5)*.2;gr(xl+(xt-xl)*t+(1-t)*3*Math.sin(2*r+n),yl+(yt-yl)*t-up*(2-i)*1,A+(B-A)*t,c)}};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('LOOSE RICE',S(0,.3,R));jar();pile(0,r);al(k(.45,.6),()=>{let g=6*Math.sin(5*r);[[395,800],[672,930],[424,1010]].forEach(([x,y])=>{X.strokeStyle=RED;X.lineWidth=9;X.beginPath();X.arc(x,y,40+g,0,7);X.stroke()});txt('gaps',930,800,54,RED)})},
+ (r,d,k)=>{head('IT SLIDES OUT',S(0,.4,r));let u=k(.2,.9);pile(0,r*1.8);stick(430-260*u*.4,1080-420*u);jar();arrow(540+90,560,540+90,420,GR,24);},
+ (r,d,k)=>{head('PRESSED TIGHT',S(0,.4,r));let u=k(.1,.55);pile(u,r);stick(430,1100);jar();let y=1115-7*66-40+(1130-7*44-50-(1115-7*66-40))*u;for(let s of[-1,1])rect(540+s*165-115,y-46,230,40,WD,6,INK,7);for(let s of[-1,1])arrow(540+s*165,y-190+8*Math.sin(5*r),540+s*165,y-60+8*Math.sin(5*r),RED,20)},
+ (r,d,k)=>{head('WEDGED',S(0,.4,r));let g=.5-.5*Math.cos(4*r);pile(1,r,RC,3*g);stick(430-5*g,1100-5*g);jar();arrow(540,410,540,290,GR,26);al(k(.35,.5),()=>{for(let s of[-1,1])for(let j=0;j<3;j++){let y=880+j*95;arrow(540+s*(150),y,540+s*(150-62-8*g),y,RED,17);arrow(540+s*(190),y,540+s*(190+70+8*g),y,RED,17)}})},
+ (r,d,k)=>{head('FRICTION HOLDS',S(0,.4,r));let u=26*Math.sin(1.4*r);X.save();X.translate(0,-30-u);pile(1,r);stick(430,1100);jar();al(k(.2,.35),()=>{for(let j=0;j<4;j++){let y=850+j*80;arrow(490,y+34,490,y-26,GR,13);arrow(590,y+34,590,y-26,GR,13);arrow(275,y+34,275,y-26,GR,13);arrow(805,y+34,805,y-26,GR,13)}});X.restore();line([[170,1230],[910,1230]],INK,9)},
+ (r,d,k)=>{head('FLOW OR LOCK',S(0,.4,r));at(300,0,()=>{poly([[-170,580],[170,580],[34,800],[34,860],[-34,860],[-34,800]],'#fff',INK,10);for(let i=0;i<16;i++){let a=(i*.618034)%1,b=(i*.754878)%1;let y=600+150*b;gr((a-.5)*2*(125-(y-600)*.62),y+4*Math.sin(3*r+i),a*3,RC,.5)}for(let i=0;i<7;i++){let u=(r*.9+i/7)%1;gr(8*Math.sin(i*4),830+270*u*u+40*u,1.4+.3*Math.sin(i),RC,.5)}for(let i=0;i<9;i++)gr(-88+22*i,1130-22*Math.sin(i*.39),.2*i,RC,.5)});at(790,0,()=>{let n=0;for(let j=0;j<8;j++)for(let i=0;i<4;i++){n++;gr(-108+i*70+(j%2)*18,1130-j*38,.1*Math.sin(n*5),RC,.82)}rect(-150,1130-8*38-40,300,54,'#8b939a',8,INK,8);al(k(.3,.45),()=>arrow(0,650+8*Math.sin(5*r),0,770+8*Math.sin(5*r),RED,24))});txt('flow',300,1215,54,BLUE);txt('lock',790,1215,54,RED)}
+])}
+</script>

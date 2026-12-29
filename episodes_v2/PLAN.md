@@ -181,10 +181,10 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 173 | Two notes | Why do two notes wobble together? | Beats | planned |
 | 174 | Singing glass | Can one finger make a glass sing? | Stick and slip feed a resonance | planned |
 | 175 | Whisper dishes | Can you hear a whisper across a room? | Curved dishes focus sound | planned |
-| 176 | Little pushes | Can tiny pushes move a giant? | Resonance: push in time | planned |
+| 176 | Little pushes | Can tiny pushes move a giant? | Resonance: push in time | scripted |
 | 177 | Popcorn | What makes popcorn pop? | Trapped steam bursts the shell | planned |
 | 178 | Hand warmer | How can a liquid freeze and get hot? | Crystals give back their heat | planned |
-| 179 | Rice and stick | Can one stick lift a jar of rice? | Packed grains jam and grip | planned |
+| 179 | Rice and stick | Can one stick lift a jar of rice? | Packed grains jam and grip | scripted |
 | 180 | Coffee cup engine | Can a hot cup run a machine? | Stirling engine: heat flowing to cold does work | planned |
 | 181 | Hourglass | Why does sand never speed up? | Grains carry each other: flow does not depend on height | planned |
 | 182 | Drinking bird | Who keeps this bird drinking? | Evaporation drives a heat engine | planned |
