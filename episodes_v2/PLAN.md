@@ -174,7 +174,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 166 | Moire lines | Where do these moving waves come from? | Two patterns beat together | scripted |
 | 167 | Backward wheel | Why does this wheel turn backwards? | Flashes sample the motion | scripted |
 | 168 | Zoetrope | Can still balls bounce? | The eye joins quick pictures | scripted |
-| 169 | Glow stick | Which one glows brighter, hot or cold? | Heat speeds up reactions | planned |
+| 169 | Glow stick | Which one glows brighter, hot or cold? | Heat speeds up reactions | scripted |
 | 170 | Sky in a glass | Can you make a sunset in a glass? | Small bits scatter blue most | scripted |
 | 171 | Glowing tonic | Why does this drink glow? | Fluorescence turns UV into blue | scripted |
 | 172 | Passing siren | Why does a siren drop as it passes? | Doppler effect | planned |
@@ -188,7 +188,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 180 | Coffee cup engine | Can a hot cup run a machine? | Stirling engine: heat flowing to cold does work | planned |
 | 181 | Hourglass | Why does sand never speed up? | Grains carry each other: flow does not depend on height | planned |
 | 182 | Drinking bird | Who keeps this bird drinking? | Evaporation drives a heat engine | planned |
-| 183 | Light mill | Can light push a wheel? | Warm faces kick thin air harder | planned |
+| 183 | Light mill | Can light push a wheel? | Warm faces kick thin air harder | scripted |
 | 184 | Kelvin's dripper | Can dripping water make a spark? | Charge separates and feeds itself | planned |
 | 185 | Lightning jar | Can a jar store lightning? | Capacitor: charges held apart | planned |
 | 186 | Two hot wires | Can a flame push electricity? | Seebeck effect | planned |
