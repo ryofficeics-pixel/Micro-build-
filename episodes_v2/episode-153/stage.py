@@ -14,7 +14,7 @@ def run():
             if x>XE: x=XE; v=-.25*v
     return np.array(o)
 XR=run(); xr=lambda f:float(np.interp(f,range(len(XR)),XR)); ARR=int(np.argmax(XR>XE-.01))
-who=dict(Bob=('ep005:K',(-2.7,-2.75,0,-30),0),Luna=('ep009:U',(2.35,-2.75,0,-150),0)); bn=((-1.2,-6.4,5.2),(0,-.2,1.2),300)
+who=dict(Bob=('ep005:K',(-.75,-2.45,0,20),0),Luna=('ep009:U',(1.0,-2.45,0,-170),0)); bn=((-1.2,-6.4,5.2),(0,-.2,1.2),300)
 SHOTS=dict(T=dict(N=N,who=['Bob','Luna'],cast=who,bounce=bn))
 def set_(G):
     K=Kit(G); K.park(); TT=range(K.F0,K.F0+K.T); en=K.mat('enamel',(.86,.85,.80),rough=.2,coat=.6); wa=K.mat('water',(.06,.42,.95),rough=.02,trans=.5,ior=1.33,coat=.3); wd=K.wood('postw',(.36,.20,.09),(.58,.37,.19),axis=0,rough=.5); br=K.mat('brass',(.80,.56,.20),rough=.2,metal=1); st=K.mat('steel',(.66,.67,.69),rough=.2,metal=1); gl=K.mat('glass',(.97,.99,1.),rough=0,trans=1,ior=1.45); pa=K.mat('paper',(.90,.88,.82),rough=.7); red=K.mat('redp',(.80,.06,.04),rough=.55); blu=K.mat('bluep',(.05,.20,.72),rough=.55); so=K.mat('soap',(.10,.62,.16),rough=.05,trans=.4,ior=1.4,coat=.5); dw=K.mat('dropw',(.25,.60,.98),rough=.02,trans=.7,ior=1.33,coat=.4); bk=K.mat('dark',(.03,.03,.035),rough=.5)
