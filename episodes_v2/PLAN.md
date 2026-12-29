@@ -128,7 +128,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 120 | Everything together | Can one marble light up a lamp? | Energy changes form, it is never lost | done (45.4 s, 20.0 MB) |
 | 121 | Yo-yo | How does a yo-yo climb back up? | Falling energy hides in spin | done (44.1 s, 19.9 MB) |
 | 122 | Tippe top | Why does this top flip itself over? | Friction tips a spinning body | scripted |
-| 123 | Rattleback | Why won't it spin the other way? | Uneven shape turns spin into wobble | scripted |
+| 123 | Rattleback | Why won't it spin the other way? | Uneven shape turns spin into wobble | done (41.2 s, 19.9 MB) |
 | 124 | Two fingers, one ruler | Can you find the middle with your eyes closed? | Friction follows weight | done (45.7 s, 20.0 MB) |
 | 125 | Double cone | Can something roll uphill? | The centre of mass still goes down | done (44.8 s, 19.9 MB) |
 | 126 | Three slides | Which slide is fastest: straight, steep or curved? | Curve of fastest descent | scripted |
