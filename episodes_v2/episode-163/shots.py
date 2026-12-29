@@ -1,6 +1,6 @@
 import sys; sys.path.insert(0,'pipeline/v4')
 def eve(bpy):
-    from props import dusk; dusk(bpy,.34,.18,.45); o=bpy.data.objects['bounce']; o.visible_glossy=False; o.visible_transmission=False; c=bpy.context.scene.cycles; c.max_bounces=40; c.glossy_bounces=40; c.transparent_max_bounces=40      # light goes back and forth many times
+    from props import dusk; dusk(bpy,.52,.30,.95); o=bpy.data.objects['bounce']; o.visible_glossy=False; o.visible_transmission=False; c=bpy.context.scene.cycles; c.max_bounces=40; c.glossy_bounces=40; c.transparent_max_bounces=40      # light goes back and forth many times
 def no(who):       # someone only half in the picture: leave them out of this shot
     def g(bpy): eve(bpy); [setattr(o,'hide_render',True) for o in bpy.data.objects if o.name.startswith(who)]
     return g
