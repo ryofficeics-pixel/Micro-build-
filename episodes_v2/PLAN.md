@@ -124,7 +124,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 116 | Brazil nut jar | Which one goes to the top when you shake it? | Shaken grains fill the gaps below | done (41.6 s, 19.6 MB) |
 | 117 | Sand pile | Why do all sand piles have the same shape? | Angle of repose | done (46.3 s, 19.9 MB) |
 | 118 | Honey rope | Why does honey coil up like a rope? | Viscous buckling | done (42.6 s, 20.0 MB) |
-| 119 | Polariser pair | How can two clear sheets make darkness? | Polarised light | scripted; scenes not tested |
+| 119 | Polariser pair | How can two clear sheets make darkness? | Polarised light | done (42.9 s, 20.0 MB) |
 | 120 | Everything together | Can one marble light up a lamp? | Energy changes form, it is never lost | scripted; scenes not tested |
 | 121 | Yo-yo | How does a yo-yo climb back up? | Falling energy hides in spin | scripted |
 | 122 | Tippe top | Why does this top flip itself over? | Friction tips a spinning body | planned |
