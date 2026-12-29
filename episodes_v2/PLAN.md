@@ -151,7 +151,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 143 | Water wheel | Can falling water do your work? | Height turns into turning force | scripted |
 | 144 | Narrow pipe | Where does water push the least? | Faster flow, lower pressure | scripted |
 | 145 | Smoke ring | Can you throw a piece of air? | Vortex rings hold together | scripted |
-| 146 | Cup glider | Why does a spinning cup fly? | Spin bends the air: Magnus effect | planned |
+| 146 | Cup glider | Why does a spinning cup fly? | Spin bends the air: Magnus effect | scripted |
 | 147 | Tap stream | Why does falling water get thinner? | Same flow, higher speed | scripted |
 | 148 | Splash crown | What makes a drop wear a crown? | Surface tension breaks up the rim | planned |
 | 149 | Hot pan drop | Why does water skate on a hot pan? | Leidenfrost steam cushion | planned |

@@ -1,0 +1,17 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const AIR='#7cbce8';
+// cup seen from its end, turning so that its top runs left (backward) while it flies right
+const cup=(x,y,R,a,spin=1)=>{disc(x,y,R,'#f6f1e6',INK,8);for(let i=0;i<4;i++){let t=-a*spin+i*Math.PI/2;X.fillStyle='#d23a2c';X.beginPath();X.moveTo(x,y);X.arc(x,y,R-5,t,t+Math.PI/4);X.fill()}disc(x,y,R*.45,'#f6f1e6',INK,6)};
+const turn=(x,y,R,col=RED)=>{X.strokeStyle=col;X.lineWidth=17;X.beginPath();X.arc(x,y,R,-.55,-2.45,true);X.stroke();let e=-2.45;at(x+R*Math.cos(e),y+R*Math.sin(e),()=>poly([[34,0],[-16,-30],[-16,30]],col,null),1,e-Math.PI/2)};
+// streamline of wind blowing from the right to the left; h = height above the axis; bends down behind (left)
+const wind=(h,x)=>{let g=Math.exp(-(((x-540)/210)**2)),s=h>=0?1:-1,o=h+s*g*(150*Math.exp(-Math.abs(h)/190)),q=S(560,60,x)*(190-.2*Math.abs(h));return 800-o+q};
+const flow=(r,top=1,bot=1,ct=AIR,cb=AIR,bend=1)=>{[330,230,130,60,-60,-130,-230,-330].forEach((h,i)=>{let up=h>0,P=[];for(let x=1020;x>=60;x-=12){let y=wind(h,x);if(!bend)y-=S(560,60,x)*(190-.2*Math.abs(h));P.push([x,y])}let col=up?ct:cb;line(P,'#d3e2ea',7);let v=up?top:bot;for(let j=0;j<5;j++){let u=((r*.28*v+j/5+i*.07)%1),k=Math.floor(u*(P.length-1));disc(P[k][0],P[k][1],12,col)}})};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('IT DRAGS THE AIR AROUND',S(0,.3,R));for(let q=0;q<3;q++){let Q=215+q*62,n=12+q*3;for(let i=0;i<n;i++){let a=-r*(1.5-.42*q)+i/n*2*Math.PI;disc(540+Q*Math.cos(a),800+Q*Math.sin(a),13-q*2,AIR,INK,3)}}cup(540,800,165,2.6*r);al(k(.35,.45),()=>turn(540,800,395))},
+ (r,d,k)=>{head('ON TOP: FASTER',S(0,.4,r));flow(r,2.3,1,GRN,'#c3d7e2',0);cup(540,800,120,3*r);al(k(.25,.35),()=>txt('fast',540,372,72,GRN));al(k(.1,.2),()=>{arrow(760,1215,960,1215,INK,24);txt('it flies this way',470,1215,50,INK)})},
+ (r,d,k)=>{head('UNDERNEATH: SLOWER',S(0,.4,r));flow(r,2.3,.5,'#c3d7e2',RED,0);cup(540,800,120,3*r);al(k(.25,.35),()=>txt('slow',540,1238,72,RED))},
+ (r,d,k)=>{head('BENT DOWNWARD',S(0,.4,r));flow(r,1.7,1,AIR,AIR,1);cup(540,800,120,3*r);al(k(.3,.45),()=>arrow(150,760,120,1010+14*Math.sin(5*r),BLUE,36))},
+ (r,d,k)=>{head('AIR DOWN, CUP UP',S(0,.4,r));flow(r,1.7,1,'#c3d7e2','#c3d7e2',1);let b=12*Math.sin(3.2*r);cup(540,800+b,120,3*r);al(k(.05,.15),()=>arrow(150,760,120,1010,BLUE,36));al(k(.4,.5),()=>{arrow(540,660+b,540,420+b,RED,44);txt('lift!',690,500,80,RED)})},
+ (r,d,k)=>{head('A BALL CURVES',S(0,.4,r));let u=(r%2.6)/2.1,P=[];for(let i=0;i<=40;i++){let t=i/40;P.push([250+560*t+310*Math.sin(Math.PI*t),1150-720*t])}rect(360,770,290,54,'#b8623f',6,INK,7);txt('wall',505,797,42,'#fff');dash([[250,1150],[810,430]],'#9b9484',6);line(P.slice(0,Math.max(2,Math.ceil(Math.min(1,u)*40)+1)),BLUE,11);let p=P[Math.min(40,Math.floor(Math.min(1,u)*40))];cup(p[0],p[1],46,5*r,-1);line([[720,385],[930,385]],INK,14);line([[720,385],[720,330]],INK,14);line([[930,385],[930,330]],INK,14);txt('goal',825,335,50,INK);txt('seen from above',540,1235,48,INK)}
+])}
+</script>
