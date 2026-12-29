@@ -1,7 +1,7 @@
 """Ep 143: a water wheel with glass sides. Blue water falls from a spout into its buckets, one side gets heavy, the wheel turns and winds up a string that lifts a steel nut. Units: 1 = 4 cm; z 0 = desk."""
 import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,watch,tank,pool
 BOOKS=[]; DESK_Z=0.; TOP=0.; N=470; SLOW=2.; DT=1/(30*SLOW); G_=245.; CX,CZ=-.95,1.80; R,RI,WD=1.15,.70,.62; NB=12; ST=2*math.pi/NB; LEAN=.34; TH=.035      # everything runs 2 times slower; axle; outer and inner radius and width of the buckets; number of buckets; how far the tips lean back; blade thickness
-SX,SZ,V0=CX+.30,CZ+R+.42,3.2; RS=.15; OPEN=52; Q0=.36; YS=-.62; PX,PZ,PR=1.32,3.35,.20; NUT0=.02; NW=48/64.      # spout; speed of the water there; radius of the string's spool; frame the tap opens; water per second (area, times the width); plane of the string; pulley; nut's weight in units of water
+SX,SZ,V0=CX+.55,CZ+R+.42,3.2; RS=.12; OPEN=52; Q0=.45; YS=-.62; PX,PZ,PR=1.32,3.35,.20; NUT0=.02; NW=.40      # spout; speed of the water there; radius of the string's spool; frame the tap opens; water per second (area, times the width); plane of the string; pulley; nut's weight in units of water
 BL=[(RI-.01,0.),(RI+.20,-.03),(RI+.34,-LEAN*.55),(R,-LEAN)]      # blade: radius, angle from its root
 def cell(i,a):      # bucket i between blade i and blade i+1, wheel turned by a; (x,z) from the axle; angle from straight up, clockwise
     A=[(r,t+i*ST+a+TH/2/r) for r,t in BL]; B=[(r,t+(i+1)*ST+a-TH/2/r) for r,t in BL]; m=[(R,A[-1][1]+(B[-1][1]-A[-1][1])*u) for u in(.25,.5,.75)]; d=[(RI,B[0][1]+(A[0][1]-B[0][1])*u) for u in(.33,.67)]; P=A+m+B[::-1]+d; return np.array([(r*math.sin(t),r*math.cos(t)) for r,t in P])
@@ -34,10 +34,10 @@ def run():
             if W[i]>cap: lost[i]=min(W[i]-cap,max(.25*(W[i]-cap),.004)); W[i]-=lost[i]
             if W[i]<2e-4: lost[i]+=W[i]; W[i]=0.
             if W[i]>0: h=level(C[i],W[i]); H[i]=h; tq+=W[i]*WD*G_*area(cut(C[i],h))[1]
-        ld=NW*G_*RS; net=tq-ld-w*9.; hold=w<=0 and net<0; I=1.0+W.sum()*WD
+        ld=NW*G_*RS; net=tq-ld-w*4.; hold=w<=0 and net<0; I=1.0+W.sum()*WD
         w=0. if hold else max(0.,w+net/I*DT); a+=w*DT; out.append((W.copy(),H)); ang.append(a); spill.append(lost); hist.append((tq,w))
     return np.array(ang),out,np.array(spill),hist
-ANG,WAT,SP,HIST=run(); ix=lambda f:min(max(f+10,0),len(ANG)-1); an=lambda f:float(ANG[ix(f)]); rise=lambda f:RS*(an(f)-ANG[0]); TURN=next(f for f in range(1,N) if rise(f)>.03)
+ANG,WAT,SP,HIST=run(); ix=lambda f:min(max(int(round(f))+10,0),len(ANG)-1); an=lambda f:float(ANG[ix(f)]); rise=lambda f:RS*(an(f)-ANG[0]); TURN=next(f for f in range(1,N) if rise(f)>.03)
 TX,TY,TT_=1.55,.72,.55; LV=.36
 who=dict(Bob=('ep005:K',(-2.65,-1.7,0,-35),0),Luna=('ep009:U',(2.55,-1.6,0,-150),0)); bn=((-1.2,-6.4,4.2),(0,-.2,1.4),300)
 SHOTS=dict(T=dict(N=N,who=['Bob','Luna'],cast=who,bounce=bn))
@@ -73,7 +73,7 @@ def set_(G):
         fr.append(np.concatenate(V))
     F=[]
     for i in range(NB): o_=2*m*i; F+=[(o_+j,o_+m+j,o_+m+(j+1)%m,o_+(j+1)%m) for j in range(m)]+[tuple(o_+j for j in range(m)),tuple(o_+m+j for j in range(m))[::-1]]
-    fs=next((x for x in fr[::-1] if True)); o=K.mesh('water',fs,F,wa,False); o.visible_shadow=False; K.anim(o,fr)
+    o=K.mesh('water',fr[-1],F,wa,False); o.visible_shadow=False; K.anim(o,fr)
     # the falling stream: down to whatever is under it (water, blade or drum)
     def under(f):
         W,H=WAT[ix(f)]; a=an(f); x=SX-CX; zz=CZ+math.sqrt(RI*RI-x*x)
@@ -102,18 +102,18 @@ def set_(G):
         def fall(f,i=i):
             x,z=tip(i,f); h=max(.05,CZ+z-FLOOR); tf=math.sqrt(2*h/G_)/DT; A=np.zeros((22,5)); on=False
             for j,u in enumerate(np.linspace(0,1,22)):
-                e=f-tf*u; x,z=tip(i,e if e==int(e) else round(e)); t=tf*u*DT; s=float(np.interp(e+10,np.arange(len(SM)),SM[:,i]))*WD/DT; v=2.0+G_*t; th=min(.07,s/(v*WD*.8)); th=0. if th<.004 else max(th,.012); A[j]=(CX+x,0,CZ+z-.5*G_*t*t,th,WD*.42*min(1,th/.02)*(1-.25*u)); on|=th>0
+                e=f-tf*u; x,z=tip(i,e); t=tf*u*DT; s=float(np.interp(e+10,np.arange(len(SM)),SM[:,i]))*WD/DT; v=2.0+G_*t; th=min(.07,s/(v*WD*.8)); th=0. if th<.004 else max(th,.012); A[j]=(CX+x,0,CZ+z-.5*G_*t*t,th,WD*.42*min(1,th/.02)*(1-.25*u)); on|=th>0
             if not on: A[:]=(CX,0,CZ,0,0)
             return A
         tubes(f'spill{i}',22,fall)
     tank(K,'tub',TX,TY,TT_,(CX,0,0),.07,.10,cu).visible_shadow=True; pool(K,'pool',TX,TY,lambda f:LV+.10*sm(TURN,N,f),wa,(CX,0,0),.10,None,lambda f,x,y:(.012*math.sin(6*x-.55*f)*math.cos(5*y+.37*f)+.008*math.sin(9*x+.8*f))*sm(TURN+30,TURN+60,f))
     # spout: a brass pipe from a post behind
-    b=K.bpy; K.tube('pipe',[(SX,1.55-.02*i,SZ+.42) for i in range(66)]+[(SX,.25-.25*math.sin(t),SZ+.42-.25*(1-math.cos(t))) for t in np.linspace(.08,math.pi/2,14)]+[(SX,0,SZ+.17-.017*i) for i in range(1,11)],.17,br,28); K.lathe('mouth',[(.145,-.02),(.205,-.02),(.205,.10),(.17,.12)],br,(SX,0,SZ),48); K.box('pipepost',(.42,.36,SZ+.72),(SX,1.62,(SZ+.72)/2),wz,.025); K.box('pipefoot',(1.1,.8,.13),(SX+.05,1.75,.066),wd,.025)
+    K.tube('pipe',[(SX,1.55-.02*i,SZ+.42) for i in range(66)]+[(SX,.25-.25*math.sin(t),SZ+.42-.25*(1-math.cos(t))) for t in np.linspace(.08,math.pi/2,14)]+[(SX,0,SZ+.17-.017*i) for i in range(1,11)],.17,br,28); K.lathe('mouth',[(.145,-.02),(.205,-.02),(.205,.10),(.17,.12)],br,(SX,0,SZ),48); K.box('pipepost',(.42,.36,SZ+.72),(SX,1.62,(SZ+.72)/2),wz,.025); K.box('pipefoot',(1.1,.8,.13),(SX+.05,1.75,.066),wd,.025)
     # string, pulley and the nut
     nz=lambda f:NUT0+rise(f); X1=PX+PR; hgt=.62
     c=np.array([PX-CX,PZ-CZ]); D=np.linalg.norm(c); ph=math.atan2(c[1],c[0]); be=math.asin((PR+RS)/D); t0=ph+be; n1=np.array([math.sin(t0),-math.cos(t0)]); A_=np.array([CX,CZ])+n1*RS; B_=np.array([PX,PZ])-n1*PR; a0=math.atan2(B_[1]-PZ,B_[0]-PX); arc=[(PX+PR*math.cos(t),YS,PZ+PR*math.sin(t)) for t in np.linspace(a0,0,16)]
     top=[(A_[0]+(B_[0]-A_[0])*u,YS,A_[1]+(B_[1]-A_[1])*u) for u in np.linspace(0,1,10)][:-1]+arc; K.tube('cord',[top+[(X1,YS,PZ-(PZ-nz(f)-hgt)*u) for u in np.linspace(.04,1,12)] for f in TT],.016,cd,8); K.lathe('wound',[(RS-.02,-.05),(RS+.012,-.05),(RS+.018,0),(RS+.012,.05),(RS-.02,.05)],cd,(CX,YS,CZ),48,(math.pi/2,0,0))
-    pw=K.lathe('pulley',[(0,-.06),(PR+.05,-.06),(PR+.05,-.045),(PR-.02,0),(PR+.05,.045),(PR+.05,.06),(0,.06)],br,(0,0,0),64); K.key(pw,lambda f:((PX,YS,PZ),(math.pi/2,rise(f)/PR,0))); K.cyl('pulleypin',.035,1.9,(PX,YS+.85,PZ),st,(math.pi/2,0,0),.008,24); K.box('ppost',(.26,.26,PZ+.2),(PX,1.05,(PZ+.2)/2),wz,.025); K.box('pfoot',(1.1,1.0,.13),(PX,1.05,.066),wd,.025)
+    pw=K.lathe('pulley',[(0,-.06),(PR+.05,-.06),(PR+.05,-.045),(PR-.02,0),(PR+.05,.045),(PR+.05,.06),(0,.06)],br,(0,0,0),64); b=pw.modifiers.new('e','EDGE_SPLIT'); b.split_angle=.35; K.key(pw,lambda f:((PX,YS,PZ),(math.pi/2,rise(f)/PR,0))); K.cyl('pulleypin',.035,1.9,(PX,YS+.85,PZ),st,(math.pi/2,0,0),.008,24); K.box('ppost',(.26,.26,PZ+.2),(PX,1.05,(PZ+.2)/2),wz,.025); K.box('pfoot',(1.1,1.0,.13),(PX,1.05,.066),wd,.025)
     nh=.26; rn=.33; ri=.17; nq=48; V=[]; 
     for z,e in((-nh/2,-.025),(-nh/2+.025,0),(nh/2-.025,0),(nh/2,-.025)):
         for t in np.linspace(0,2*math.pi,nq,endpoint=False): r=(rn+e)*math.cos(math.pi/6)/math.cos((t%(math.pi/3))-math.pi/6); V.append((r*math.cos(t),z,r*math.sin(t)))
@@ -121,8 +121,6 @@ def set_(G):
         for t in np.linspace(0,2*math.pi,nq,endpoint=False): V.append((ri*math.cos(t),z,ri*math.sin(t)))
     F=[(i*nq+j,((i+1)%6)*nq+j,((i+1)%6)*nq+(j+1)%nq,i*nq+(j+1)%nq) for i in range(6) for j in range(nq)]; o=K.mesh('nut',V,F,st); b=o.modifiers.new('e','EDGE_SPLIT'); b.split_angle=.5; hx=rn*math.cos(math.pi/6)
     sw=lambda f:.05*math.sin((f-TURN)*.115)*sm(TURN,TURN+20,f)*math.exp(-max(0,f-TURN)/220); K.key(o,lambda f:((X1+sw(f)*.05,YS,nz(f)+hx),(0,0,.35+sw(f)*3)))
-    lp=[(X1+.02*0+ .155*math.sin(t)*.35,YS,0) for t in(0,)]; L=[]
-    for f in TT: z=nz(f)+hx; L.append([(X1,YS-.165*math.sin(t)*1.0,z+ri+.09+.105*0-(.11)*math.cos(t)*1.0+.0) for t in np.linspace(0,2*math.pi,17)])
     K.tube('loop',[[(X1+.16*math.sin(t)*math.sin(-.35),YS+.17*math.sin(t)*math.cos(.35),nz(f)+hx+.225-.075*math.cos(t)*(1.0 if math.cos(t)>0 else 1.5)) for t in np.linspace(0,2*math.pi,25)] for f in TT],.016,cd,8)
 def faces(G,shot): watch(G,TURN+40,True)
 if __name__=='__main__':
