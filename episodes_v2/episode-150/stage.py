@@ -42,7 +42,7 @@ def set_(G):
         s=rg.integers(4); q=rg.uniform(-.92,.92)*w; r=rg.uniform(.04,.11); d=w-r*rg.uniform(.9,1.9); x,y=((q,d),(q,-d),(d,q),(-d,q))[s]; o=K.lathe(f'fo{i}',[(r*math.sin(t),r*math.cos(t)) for t in np.linspace(0,math.pi/2+.3,9)],fo,(x,y,LV-.004),20); o.visible_shadow=False
     # stand, string, cube
     for s in(-1,1): K.box(f'pst{s}',(.16,.16,5.0),(s*2.0,.9,2.5),wz,.02); K.box(f'psf{s}',(.5,1.1,.12),(s*2.0,.9,.06),wx,.02)
-    K.box('beam',(4.3,.16,.18),(0,.9,5.03),wx,.02); K.box('arm',(.16,1.1,.12),(0,.42,5.18),wz,.02); K.lathe('hook',[(.0,-.10),(.05,-.08),(.06,.0),(.05,.05),(0,.05)],br,(0,0,5.08),24)
+    K.box('beam',(4.3,.20,.18),(0,.9,5.03),wx,.02); K.box('arm',(.16,1.1,.12),(0,.42,5.18),wz,.02); K.lathe('hook',[(.0,-.10),(.05,-.08),(.06,.0),(.05,.05),(0,.05)],br,(0,0,5.08),24)
     place=lambda f:((0,0,zc(f)),(0,0,YAW(f)))
     c=[np.array((x,y,z),float)*A for x in(-1,1) for y in(-1,1) for z in(-1,1)]
     for i in range(8):

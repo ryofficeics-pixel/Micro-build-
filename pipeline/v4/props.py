@@ -56,7 +56,7 @@ class Kit:
             l,r=fn(f); o.location=l; o.keyframe_insert('location',frame=f)
             if r is None: continue
             if q is not None:
-                c=Euler(tuple(r),'XYZ'); c.make_compatible(Euler(tuple(q),'XYZ')); d,e=(max(abs(x-y) for x,y in zip(w,q)) for w in(r,c))
+                c=Euler(tuple(r),'XYZ').to_matrix().to_euler('XYZ',Euler(tuple(q),'XYZ')); d,e=(max(abs(x-y) for x,y in zip(w,q)) for w in(r,c))
                 if near: r=tuple(c)
                 elif d>2.6 and e<d-.5: J.append(f)
             o.rotation_euler=r; o.keyframe_insert('rotation_euler',frame=f); q=tuple(r)

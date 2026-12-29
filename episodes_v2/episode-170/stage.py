@@ -54,11 +54,11 @@ def set_(G):
         def fn(f,b=b,x=x): t=f-b; z=ZT-.5*245/900*t*t; return ((x,0,z if t>=0 and z>LV-.05 else -3.),(0,0,0))
         K.key(o,fn)
         # its cloud sinks, spreads and thins out
-        m_,t_,p_=K.nt(f'cloud{i}'); p_.inputs['Base Color'].default_value=(.93,.93,.95,1); p_.inputs['Roughness'].default_value=1.; lw=t_.nodes.new('ShaderNodeLayerWeight'); lw.inputs[0].default_value=.5; iv=t_.nodes.new('ShaderNodeMath'); iv.operation='SUBTRACT'; iv.inputs[0].default_value=1.; t_.links.new(lw.outputs['Facing'],iv.inputs[1]); mu=t_.nodes.new('ShaderNodeMath'); mu.operation='MULTIPLY'; t_.links.new(iv.outputs[0],mu.inputs[0]); t_.links.new(mu.outputs[0],p_.inputs['Alpha']); h=hit(b)
+        m_,t_,p_=K.nt(f'cloud{i}'); p_.inputs['Base Color'].default_value=(.93,.93,.95,1); p_.inputs['Roughness'].default_value=1.; lw=t_.nodes.new('ShaderNodeLayerWeight'); lw.inputs[0].default_value=.5; iv=t_.nodes.new('ShaderNodeMath'); iv.operation='SUBTRACT'; iv.inputs[0].default_value=1.; t_.links.new(lw.outputs['Facing'],iv.inputs[1]); mu=t_.nodes.new('ShaderNodeMath'); mu.operation='MULTIPLY'; pw=t_.nodes.new('ShaderNodeMath'); pw.operation='POWER'; pw.inputs[1].default_value=2.4; t_.links.new(iv.outputs[0],pw.inputs[0]); t_.links.new(pw.outputs[0],mu.inputs[0]); t_.links.new(mu.outputs[0],p_.inputs['Alpha']); h=hit(b)
         th,ph=np.meshgrid(np.linspace(0,math.pi,22),np.linspace(0,2*math.pi,36,endpoint=False),indexing='ij'); D=np.stack([np.sin(th)*np.cos(ph),np.sin(th)*np.sin(ph),np.cos(th)],-1); FF=[(a*36+j,(a+1)*36+j,(a+1)*36+(j+1)%36,a*36+(j+1)%36) for a in range(21) for j in range(36)]; fr=[]
         for f in TT:
             d=max(0.,f-h); g=1-math.exp(-d/26); r=.05+.33*g; R=r*(1+.22*np.sin(3*ph+i+.05*d)*np.sin(2*th)+.13*np.sin(5*ph-.04*d)*np.sin(4*th)); P=D*R[...,None]*[1.15,1,.85+.5*(1-g)]; fr.append(P.reshape(-1,3)+([x+.10*i*g-.08*g,0,LV-.06-.62*g] if d>0 else [0,0,-4]))
-            mu.inputs[1].default_value=.75*math.exp(-d/34) if d>0 else 0; mu.inputs[1].keyframe_insert('default_value',frame=f)
+            mu.inputs[1].default_value=.62*math.exp(-d/30) if d>0 else 0; mu.inputs[1].keyframe_insert('default_value',frame=f)
         o=K.mesh(f'cloud{i}',fr[0],FF,m_); K.anim(o,fr); o.visible_shadow=False
 def faces(G,shot): watch(G,REL+90,True)
 if __name__=='__main__':

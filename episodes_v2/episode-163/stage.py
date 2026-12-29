@@ -1,8 +1,8 @@
 """Ep 163: a thin round box with a ring of small lamps and a mirror at the back. A door with a half-see-through mirror closes in front: light bounces between the two and a deep tunnel appears. All reflections are computed. Units: 1 = 4 cm; z 0 = desk."""
 import sys,os,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,watch
 BOOKS=[]; DESK_Z=0.; TOP=0.; N=540; REL=124; R=1.45; ZC=1.86; YB,YF=.40,.0; NL=20      # mirror radius, centre height, back mirror, front mirror, lamps
-OPEN=math.radians(118); door=lambda f: OPEN*(1-sm(REL,REL+58,f))*1.0+.0
-who=dict(Bob=('ep005:K',(-2.55,-1.75,0,-20),0),Luna=('ep009:U',(2.45,-1.75,0,-160),0)); bn=((-1.2,-6.4,5.2),(0,-.2,1.8),300)
+OPEN=math.radians(80); door=lambda f: OPEN*(1-sm(REL,REL+58,f))*1.0+.0
+who=dict(Bob=('ep005:K',(-3.05,-1.45,0,-30),0),Luna=('ep009:U',(2.45,-1.75,0,-160),0)); bn=((-1.2,-6.4,5.2),(0,-.2,1.8),300)
 SHOTS=dict(T=dict(N=N,who=['Bob','Luna'],cast=who,bounce=bn))
 def set_(G):
     K=Kit(G); K.park(); bpy=K.bpy; TT=range(K.F0,K.F0+K.T); wd=K.wood('base',(.30,.16,.07),(.50,.31,.15),axis=0,rough=.45); br=K.mat('brass',(.80,.56,.20),rough=.2,metal=1); bk=K.mat('dark',(.015,.015,.018),rough=.55); mi=K.mat('mirror',(.93,.96,.94),rough=0,metal=1); q90=(math.pi/2,0,0)
@@ -13,7 +13,7 @@ def set_(G):
     K.mesh('back',[(0,YB-.004,ZC)]+[((R-.01)*math.cos(a),YB-.004,ZC+(R-.01)*math.sin(a)) for a in np.linspace(0,2*math.pi,144,endpoint=False)],[(0,1+i,1+(i+1)%144) for i in range(144)],mi,sm=False)
     # stand
     K.box('foot',(2.2,1.3,.14),(0,.20,.07),wd,.03)
-    for s in(-1,1): K.box(f'cr{s}',(.18,.42,.56),(s*.86,.24,.38),wd,.03,(0,-s*.45,0))
+    for s in(-1,1): K.box(f'cr{s}',(.18,.37,.56),(s*.86,.24,.38),wd,.03,(0,-s*.45,0))
     # lamps
     for i in range(NL):
         a=2*math.pi*i/NL+.157; c=((1.,.50,.12),(.15,.55,1.))[i%2]; m=K.mat(f'lamp{i}',(1,.95,.9),rough=.4,emit=(c,6.)); x,z=(R-.17)*math.cos(a),ZC+(R-.17)*math.sin(a); o=K.lathe(f'glob{i}',[(.052*math.sin(math.pi*q/12),-.052*math.cos(math.pi*q/12)) for q in range(13)],m,(x,.19,z),24); o.visible_shadow=False; K.cyl(f'sock{i}',.034,.12,((R-.075)*math.cos(a),.19,ZC+(R-.075)*math.sin(a)),br,(0,math.pi/2-a,0),.008,20)
