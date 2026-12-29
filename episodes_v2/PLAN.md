@@ -186,13 +186,13 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 178 | Hand warmer | How can a liquid freeze and get hot? | Crystals give back their heat | planned |
 | 179 | Rice and stick | Can one stick lift a jar of rice? | Packed grains jam and grip | scripted |
 | 180 | Coffee cup engine | Can a hot cup run a machine? | Stirling engine: heat flowing to cold does work | planned |
-| 181 | Hourglass | Why does sand never speed up? | Grains carry each other: flow does not depend on height | planned |
+| 181 | Hourglass | Why does sand never slow down? | Grains carry each other: flow does not depend on height | scripted |
 | 182 | Drinking bird | Who keeps this bird drinking? | Evaporation drives a heat engine | planned |
 | 183 | Light mill | Can light push a wheel? | Warm faces kick thin air harder | scripted |
 | 184 | Kelvin's dripper | Can dripping water make a spark? | Charge separates and feeds itself | planned |
 | 185 | Lightning jar | Can a jar store lightning? | Capacitor: charges held apart | planned |
 | 186 | Two hot wires | Can a flame push electricity? | Seebeck effect | planned |
-| 187 | Hot magnet | Can heat switch a magnet off? | Curie point | planned |
+| 187 | Hot magnet | Can heat switch a magnet off? | Curie point | scripted |
 | 188 | Superconductor | What pins this magnet in mid-air? | Flux pinning | planned |
 | 189 | Jumping ring | Why does this ring jump? | Lenz's law | planned |
 | 190 | Squeezed crystal | Can a squeeze make a spark? | Piezoelectricity | planned |
