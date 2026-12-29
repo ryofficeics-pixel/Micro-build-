@@ -36,6 +36,7 @@ for n in sys.argv[1:]:
                 if d<=0: continue
                 X=405+k*(p@x); Y=720-k*(p@y); r=HR*k; L.append((f_,(X-r)/810,(X+r)/810,(Y-r)/1440,(Y+r)/1440))
             z0,z1,cx=sh[s].get('zoom',(1.,1.07,.5,.45))[:3] if sh[s].get('lock') else (1,1,.5); zz=max(z0,z1,1.012); o=cx*(1-1/zz)      # the push-in added by finish.py, at its closest
+            if os.environ.get('DUMP') and BODY and L and any(q[2]>0 and q[1]<1 for q in L): print('EXT',n,s,nm,round(min(q[1] for q in L),4),round(max(q[2] for q in L),4),min(L,key=lambda q:min(q[1],1-q[2]))[0],bool(sh[s].get('lock')))
             if L and any(q[2]>0 and q[1]<1 for q in L): e_=EXT.setdefault((n,s),[1.,0.]); e_[0]=min(e_[0],min(q[1] for q in L)); e_[1]=max(e_[1],max(q[2] for q in L))
             L=[(q[0],(q[1]-o)*zz,(q[2]-o)*zz,q[3],q[4]) for q in L]
             cut=[q for q in L if (q[1]<-.004 and q[2]>.0) or (q[2]>1.004 and q[1]<1) and q[3]<1]
