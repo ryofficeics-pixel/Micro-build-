@@ -114,7 +114,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 106 | Coin in a cup | Can you drop a coin without touching it? | Inertia and quick pulls | done (42.2 s, 20.0 MB) |
 | 107 | Nail bed balloon | One nail pops a balloon. What do a hundred do? | Pressure spreads over many points | done (43.7 s, 19.9 MB) |
 | 108 | Snowshoe | Why don't snowshoes sink? | Area lowers pressure | done (41.5 s, 20.0 MB) |
-| 109 | Suction cup | What really holds a suction cup on? | Outside air pushes | scripted; scenes not tested |
+| 109 | Suction cup | What really holds a suction cup on? | Outside air pushes | done (47.5 s, 20.0 MB) |
 | 110 | Vacuum marshmallow | What's making this marshmallow man grow? | Lower pressure lets gas expand | scripted; scenes not tested |
 | 111 | Water tower bottle | Three holes. Which one squirts the farthest? | Pressure grows with depth | scripted; scenes not tested |
 | 112 | Whirlpool bottle | Which bottle is empty first? | A vortex lets air in | scripted; scenes not tested |
