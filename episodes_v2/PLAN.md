@@ -132,7 +132,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 124 | Two fingers, one ruler | Can you find the middle with your eyes closed? | Friction follows weight | done (45.7 s, 20.0 MB) |
 | 125 | Double cone | Can something roll uphill? | The centre of mass still goes down | done (44.8 s, 19.9 MB) |
 | 126 | Three slides | Which slide is fastest: straight, steep or curved? | Curve of fastest descent | done (46.4 s, 20.0 MB) |
-| 127 | Pendulum wave | How do twelve balls turn into a snake? | Each length keeps its own time | scripted |
+| 127 | Pendulum wave | How do twelve balls turn into a snake? | Each length keeps its own time | done (44.0 s, 19.7 MB) |
 | 128 | Foucault pendulum | Can a swing prove that the Earth turns? | The swing keeps its direction | scripted |
 | 129 | Double pendulum | Why can't anyone predict this swing? | Chaos: tiny differences grow | scripted |
 | 130 | Heavy ball and nose | Would you dare to stand here? | A free swing never comes back higher | scripted |
