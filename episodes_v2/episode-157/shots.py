@@ -4,7 +4,7 @@ def eve(bpy):
 def no(who):       # someone only half in the picture: leave them out of this shot
     def g(bpy): eve(bpy); [setattr(o,'hide_render',True) for o in bpy.data.objects if o.name.startswith(who)]
     return g
-k=dict(tweak=eve,blend='v4/ep157/wT.blend',N=470,lock=(1,470),full=True)
+k=dict(tweak=eve,blend='v4/ep157/wT.blend',N=488,lock=(1,488),full=True)
 SHOTS=dict(
  A=dict(k,cam=lambda f,u:((.6,-13.0,4.2),(.05,-.2,1.85),33,(0,-.4,1.9),2.8)),
  W=dict(k,full=False,lock_objs=('tube',),tweak=no(('Bob','Luna')),cam=lambda f,u:((-.4,-11.4,3.6),(.45,0,1.75),32,(0,0,2.0),2.8)),

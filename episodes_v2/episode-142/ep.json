@@ -1,0 +1,405 @@
+{
+ "dur": 42.667,
+ "out": "MICRO_BUILD_EP142.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "X",
+   174,
+   66,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   4,
+   82,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   122,
+   82,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   228,
+   84,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   283,
+   130,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   764
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   398,
+   72,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Can a screw lift water?",
+   [
+    [
+     "CAN A SCREW",
+     0
+    ],
+    [
+     "LIFT WATER?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.448,
+   "Its foot sits in a tub of blue water.",
+   [
+    [
+     "ITS FOOT SITS",
+     0
+    ],
+    [
+     "IN BLUE WATER.",
+     1
+    ]
+   ]
+  ],
+  [
+   5.172,
+   "Turn the handle, and the water climbs.",
+   [
+    [
+     "TURN THE HANDLE...",
+     0
+    ],
+    [
+     "THE WATER CLIMBS!",
+     1
+    ]
+   ]
+  ],
+  [
+   7.91,
+   "One little pool rides in every turn.",
+   [
+    [
+     "ONE LITTLE POOL",
+     0
+    ],
+    [
+     "IN EVERY TURN.",
+     1
+    ]
+   ]
+  ],
+  [
+   10.707,
+   "Up, up, and over the edge. It fills the glass!",
+   [
+    [
+     "UP, UP...",
+     0
+    ],
+    [
+     "OVER THE EDGE.",
+     0
+    ],
+    [
+     "IT FILLS THE GLASS!",
+     1
+    ]
+   ]
+  ],
+  [
+   14.95,
+   "Here's why. A screw is only a ramp, wrapped around a stick.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "A SCREW IS A RAMP,",
+     0
+    ],
+    [
+     "WRAPPED AROUND A STICK.",
+     1
+    ]
+   ]
+  ],
+  [
+   19.31,
+   "Tilt it, and every turn gets a low spot, like a little bowl.",
+   [
+    [
+     "TILT IT:",
+     0
+    ],
+    [
+     "EVERY TURN HAS",
+     1
+    ],
+    [
+     "A LOW SPOT.",
+     1
+    ]
+   ]
+  ],
+  [
+   22.915,
+   "Water runs down into the low spot, and stays there.",
+   [
+    [
+     "WATER RUNS DOWN",
+     0
+    ],
+    [
+     "AND STAYS THERE.",
+     1
+    ]
+   ]
+  ],
+  [
+   26.423,
+   "Now turn the screw. The low spot slides up, and the water slides with it.",
+   [
+    [
+     "NOW TURN IT.",
+     0
+    ],
+    [
+     "THE LOW SPOT SLIDES UP.",
+     0
+    ],
+    [
+     "THE WATER GOES TOO.",
+     1
+    ]
+   ]
+  ],
+  [
+   31.063,
+   "It isn't free. Your arm does the lifting, a little on every turn.",
+   [
+    [
+     "IT ISN'T FREE.",
+     0
+    ],
+    [
+     "YOUR ARM LIFTS IT.",
+     1
+    ]
+   ]
+  ],
+  [
+   35.663,
+   "Farmers used it over two thousand years ago. It still lifts water today.",
+   [
+    [
+     "2,000 YEARS OLD.",
+     0
+    ],
+    [
+     "STILL LIFTING TODAY.",
+     1
+    ]
+   ]
+  ],
+  [
+   40.635,
+   "What would you lift with a screw?",
+   [
+    [
+     "WHAT WOULD YOU",
+     0
+    ],
+    [
+     "LIFT WITH A SCREW?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   2.2,
+   {}
+  ],
+  [
+   "whoosh",
+   4.933,
+   {}
+  ],
+  [
+   "whoosh",
+   7.667,
+   {}
+  ],
+  [
+   "whoosh",
+   10.467,
+   {}
+  ],
+  [
+   "splash",
+   11.467,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "splash",
+   12.467,
+   {
+    "g": 0.28
+   }
+  ],
+  [
+   "splash",
+   13.467,
+   {
+    "g": 0.28
+   }
+  ],
+  [
+   "splash",
+   14.467,
+   {
+    "g": 0.25
+   }
+  ],
+  [
+   "whoosh",
+   14.8,
+   {}
+  ],
+  [
+   "whoosh",
+   19.16,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   22.765,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   26.273,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   30.913,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   35.513,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   40.267,
+   {}
+  ]
+ ],
+ "capy": {}
+}

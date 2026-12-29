@@ -1,6 +1,6 @@
 """Ep 157: a clear tube with a magnet inside rocks on a stand; the magnet slides through a copper coil and a street lamp flashes at every pass. Units: 1 = 4 cm; z 0 = desk."""
 import sys,os,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,watch
-BOOKS=[]; DESK_Z=0.; TOP=0.; N=470; REL=108; SLOW=4.; XT,ZT=-.75,2.35; HL=1.75; HM=.38; RT=.36; RM=.26; LX,LY,LZ=2.55,.1,2.55; FAST=262      # rocking starts; slow motion; pivot; half length of the tube and magnet; radii; lamp; from here on it rocks faster
+BOOKS=[]; DESK_Z=0.; TOP=0.; N=488; REL=126; SLOW=4.; XT,ZT=-.75,2.35; HL=1.75; HM=.38; RT=.36; RM=.26; LX,LY,LZ=2.55,.1,2.55; FAST=280      # rocking starts; slow motion; pivot; half length of the tube and magnet; radii; lamp; from here on it rocks faster
 END=HL-.10-HM
 def rock():
     """tilt angle per frame: rest leaning left, then flips; quicker and steeper from FAST on"""

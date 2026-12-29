@@ -1,6 +1,6 @@
 """Ep 145: an air cannon. A clear drum full of smoke, a hole in front, a rubber skin behind: the skin snaps, a smoke ring flies out and puts a candle out. Units: 1 = 4 cm; z 0 = desk."""
 import sys,os,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,watch
-BOOKS=[]; DESK_Z=0.; TOP=0.; N=470; REL=112; ZA=2.05; RD,X0,X1=.95,-3.0,-1.45; RH=.40; XC=2.05; R0=.45; U0=.0515; GR=.022; FL=.62; HC=ZA-.42      # skin let go; axis height; drum radius and ends; hole; candle; ring radius at the hole, speed per frame, growth with distance; flame length; candle height
+BOOKS=[]; DESK_Z=0.; TOP=0.; N=486; REL=128; ZA=2.05; RD,X0,X1=.95,-3.0,-1.45; RH=.40; XC=2.05; R0=.45; U0=.0515; GR=.022; FL=.62; HC=ZA-.42      # skin let go; axis height; drum radius and ends; hole; candle; ring radius at the hole, speed per frame, growth with distance; flame length; candle height
 def fly():
     """a vortex ring slowly takes in still air: it grows with distance and slows with the cube of its size"""
     x=X1; o=[]
@@ -9,7 +9,7 @@ def fly():
         if f>=REL+4: x+=U0*(R0/(R0+GR*(x-X1)))**3*sm(REL+4,REL+7,f)
     return np.array(o)
 XR=fly(); HIT=int(np.argmax(XR>XC-.12)); rad=lambda f:R0+GR*(XR[f]-X1)
-pull=lambda f:.62*sm(58,100,f) if f<REL else -.30*math.exp(-(f-REL)/9)*math.cos((f-REL)*.75) if f>REL+1 else .1
+pull=lambda f:.62*sm(66,112,f) if f<REL else -.30*math.exp(-(f-REL)/9)*math.cos((f-REL)*.75) if f>REL+1 else .1
 who=dict(Bob=('ep005:K',(2.55,-1.75,0,-150),0),Luna=('ep009:U',(-.75,-1.85,0,-30),0)); bn=((-1.2,-6.4,5.2),(0,-.2,2.0),300)
 SHOTS=dict(T=dict(N=N,who=['Bob','Luna'],cast=who,bounce=bn))
 def smoke(bpy,name,ani=.35):

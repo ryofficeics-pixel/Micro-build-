@@ -1,0 +1,406 @@
+{
+ "dur": 45.1,
+ "out": "MICRO_BUILD_EP137.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "X",
+   108,
+   74,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   4,
+   97,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   104,
+   117,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   214,
+   74,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   294,
+   81,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   837
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   300,
+   73,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Why can't a hammer break this glass?",
+   [
+    [
+     "WHY CAN'T A HAMMER",
+     0
+    ],
+    [
+     "BREAK THIS GLASS?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.69,
+   "A drop of glass, with a long thin tail.",
+   [
+    [
+     "A DROP OF GLASS,",
+     0
+    ],
+    [
+     "A LONG THIN TAIL.",
+     1
+    ]
+   ]
+  ],
+  [
+   5.927,
+   "Bang! The hammer bounces. Not a scratch.",
+   [
+    [
+     "BANG!",
+     0
+    ],
+    [
+     "THE HAMMER BOUNCES.",
+     0
+    ],
+    [
+     "NOT A SCRATCH.",
+     1
+    ]
+   ]
+  ],
+  [
+   9.816,
+   "Now pinch only the tip of the tail.",
+   [
+    [
+     "NOW PINCH ONLY",
+     0
+    ],
+    [
+     "THE TIP OF THE TAIL.",
+     1
+    ]
+   ]
+  ],
+  [
+   12.282,
+   "Boom! The whole drop turns to powder.",
+   [
+    [
+     "BOOM!",
+     0
+    ],
+    [
+     "ALL POWDER.",
+     1
+    ]
+   ]
+  ],
+  [
+   14.917,
+   "Here's why. Drip hot glass into cold water, and the outside freezes first.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "HOT GLASS, COLD WATER.",
+     0
+    ],
+    [
+     "THE OUTSIDE FREEZES FIRST.",
+     1
+    ]
+   ]
+  ],
+  [
+   20.197,
+   "Then the inside cools and shrinks. It pulls hard on the hard shell.",
+   [
+    [
+     "THE INSIDE SHRINKS.",
+     0
+    ],
+    [
+     "IT PULLS ON THE SHELL.",
+     1
+    ]
+   ]
+  ],
+  [
+   24.621,
+   "So the skin is squeezed, all around. And a crack can't open in squeezed glass.",
+   [
+    [
+     "THE SKIN IS SQUEEZED.",
+     0
+    ],
+    [
+     "NO CRACK CAN OPEN.",
+     1
+    ]
+   ]
+  ],
+  [
+   29.481,
+   "But the tail is thin. Snap it, and the crack reaches the stretched middle.",
+   [
+    [
+     "THE TAIL IS THIN.",
+     0
+    ],
+    [
+     "SNAP IT:",
+     0
+    ],
+    [
+     "THE CRACK GETS IN.",
+     1
+    ]
+   ]
+  ],
+  [
+   33.925,
+   "Then it runs through the whole drop, faster than a bullet.",
+   [
+    [
+     "IT RUNS THROUGH,",
+     0
+    ],
+    [
+     "FASTER THAN A BULLET.",
+     1
+    ]
+   ]
+  ],
+  [
+   37.459,
+   "Phone screens use the same trick: a squeezed skin. Never try the drop yourself.",
+   [
+    [
+     "YOUR PHONE SCREEN:",
+     0
+    ],
+    [
+     "A SQUEEZED SKIN.",
+     1
+    ],
+    [
+     "NEVER TRY THE DROP.",
+     0
+    ]
+   ]
+  ],
+  [
+   43.013,
+   "Would you dare to pinch it?",
+   [
+    [
+     "WOULD YOU DARE",
+     0
+    ],
+    [
+     "TO PINCH IT?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "thud",
+   0.667,
+   {
+    "g": 0.6
+   }
+  ],
+  [
+   "whoosh",
+   2.467,
+   {}
+  ],
+  [
+   "whoosh",
+   5.7,
+   {}
+  ],
+  [
+   "thud",
+   6.5,
+   {
+    "g": 0.6
+   }
+  ],
+  [
+   "whoosh",
+   9.6,
+   {}
+  ],
+  [
+   "whoosh",
+   12.067,
+   {}
+  ],
+  [
+   "pop",
+   12.267,
+   {
+    "f": 260,
+    "g": 0.5
+   }
+  ],
+  [
+   "rustle",
+   12.533,
+   {
+    "g": 0.35
+   }
+  ],
+  [
+   "whoosh",
+   14.767,
+   {}
+  ],
+  [
+   "whoosh",
+   20.047,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   24.471,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   29.331,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   33.775,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   37.309,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   42.667,
+   {}
+  ]
+ ],
+ "capy": {}
+}

@@ -1,0 +1,417 @@
+{
+ "dur": 44.533,
+ "out": "MICRO_BUILD_EP141.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "X",
+   182,
+   58,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   4,
+   116,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   116,
+   94,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   200,
+   113,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   325,
+   60,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   817
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   405,
+   78,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Can a fountain run with no pump?",
+   [
+    [
+     "CAN A FOUNTAIN RUN",
+     0
+    ],
+    [
+     "WITH NO PUMP?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.117,
+   "No plug. No battery. Just water.",
+   [
+    [
+     "NO PLUG.",
+     0
+    ],
+    [
+     "NO BATTERY.",
+     0
+    ],
+    [
+     "JUST WATER.",
+     1
+    ]
+   ]
+  ],
+  [
+   5.988,
+   "Open the clip. Water falls... and shoots up!",
+   [
+    [
+     "OPEN THE CLIP.",
+     0
+    ],
+    [
+     "WATER FALLS...",
+     0
+    ],
+    [
+     "WATER SHOOTS UP!",
+     1
+    ]
+   ]
+  ],
+  [
+   9.115,
+   "The bottom jar fills. The middle jar empties.",
+   [
+    [
+     "THE BOTTOM JAR FILLS.",
+     0
+    ],
+    [
+     "THE MIDDLE ONE EMPTIES.",
+     1
+    ]
+   ]
+  ],
+  [
+   12.885,
+   "And the water keeps on dancing.",
+   [
+    [
+     "AND THE WATER",
+     0
+    ],
+    [
+     "KEEPS ON DANCING.",
+     1
+    ]
+   ]
+  ],
+  [
+   14.85,
+   "Here's why. Water from the top bowl falls down into the bottom jar.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "WATER FALLS INTO",
+     0
+    ],
+    [
+     "THE BOTTOM JAR.",
+     1
+    ]
+   ]
+  ],
+  [
+   19.409,
+   "That jar is full of air, and it's closed. The water squeezes the air.",
+   [
+    [
+     "THE JAR IS CLOSED.",
+     0
+    ],
+    [
+     "THE AIR GETS SQUEEZED.",
+     1
+    ]
+   ]
+  ],
+  [
+   24.763,
+   "The air has only one way out: up the tube, into the middle jar.",
+   [
+    [
+     "ONE WAY OUT:",
+     0
+    ],
+    [
+     "UP TO THE MIDDLE JAR.",
+     1
+    ]
+   ]
+  ],
+  [
+   29.553,
+   "There it pushes down on the water, and the water shoots up the spout.",
+   [
+    [
+     "IT PUSHES THE WATER...",
+     0
+    ],
+    [
+     "UP THE SPOUT!",
+     1
+    ]
+   ]
+  ],
+  [
+   33.597,
+   "So it isn't free. Falling water pays for the rising water.",
+   [
+    [
+     "IT ISN'T FREE.",
+     0
+    ],
+    [
+     "FALLING WATER PAYS",
+     1
+    ],
+    [
+     "FOR RISING WATER.",
+     0
+    ]
+   ]
+  ],
+  [
+   37.26,
+   "When the middle jar is empty, the show is over. Fill it up, and start again.",
+   [
+    [
+     "MIDDLE JAR EMPTY?",
+     0
+    ],
+    [
+     "THE SHOW IS OVER.",
+     1
+    ],
+    [
+     "FILL IT, START AGAIN.",
+     0
+    ]
+   ]
+  ],
+  [
+   42.245,
+   "You could build one from three bottles!",
+   [
+    [
+     "YOU COULD BUILD ONE",
+     0
+    ],
+    [
+     "FROM THREE BOTTLES!",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "splash",
+   0.2,
+   {
+    "g": 0.25
+   }
+  ],
+  [
+   "whoosh",
+   1.933,
+   {}
+  ],
+  [
+   "whoosh",
+   5.8,
+   {}
+  ],
+  [
+   "pop",
+   6.167,
+   {
+    "f": 260,
+    "g": 0.45
+   }
+  ],
+  [
+   "splash",
+   7.467,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   8.933,
+   {}
+  ],
+  [
+   "splash",
+   9.6,
+   {
+    "g": 0.2
+   }
+  ],
+  [
+   "whoosh",
+   12.7,
+   {}
+  ],
+  [
+   "splash",
+   12.967,
+   {
+    "g": 0.25
+   }
+  ],
+  [
+   "whoosh",
+   14.7,
+   {}
+  ],
+  [
+   "whoosh",
+   19.259,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   24.613,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   29.403,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   33.447,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   37.11,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   41.933,
+   {}
+  ]
+ ],
+ "capy": {}
+}

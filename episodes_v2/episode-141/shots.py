@@ -3,7 +3,7 @@ def soft(bpy):
 def no(who):       # someone only half in the picture: leave them out of this shot
     def g(bpy): soft(bpy); [setattr(o,'hide_render',True) for o in bpy.data.objects if o.name.startswith(who)]
     return g
-k=dict(tweak=soft,blend='v4/ep141/wT.blend',N=525,lock_objs=('water*','jet','drops','clip*'),lock=(1,525))
+k=dict(tweak=soft,blend='v4/ep141/wT.blend',N=541,lock_objs=('water*','jet','drops','clip*'),lock=(1,541))
 SHOTS=dict(
  A=dict(k,cam=lambda f,u:((-.6,-13.4,4.2),(0,-.2,2.45),37,(0,-.5,2.3),2.8)),
  W=dict(k,cam=lambda f,u:((2.4,-13.0,3.8),(0,-.2,2.45),37,(0,-.5,2.3),2.8)),

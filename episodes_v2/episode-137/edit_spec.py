@@ -1,6 +1,6 @@
 STORY=[('X',108,112,[("Why can't a hammer break this glass?",["WHY CAN'T A HAMMER","*BREAK THIS GLASS?"])],None),
  ('W',4,122,[("A drop of glass, with a long thin tail.",["A DROP OF GLASS,","*A LONG THIN TAIL."])],None),
- ('A',104,115,[("Bang! The hammer bounces. Not a scratch.",["BANG!","THE HAMMER BOUNCES.","*NOT A SCRATCH."])],None),
+ ('A',104,121,[("Bang! The hammer bounces. Not a scratch.",["BANG!","THE HAMMER BOUNCES.","*NOT A SCRATCH."])],None),
  ('C',214,110,[("Now pinch only the tip of the tail.",["NOW PINCH ONLY","*THE TIP OF THE TAIL."])],None),
  ('X',294,120,[("Boom! The whole drop turns to powder.",["BOOM!","*ALL POWDER."])],None)]
 EXPL=[("Here's why. Drip hot glass into cold water, and the outside freezes first.",["HERE'S WHY.","HOT GLASS, COLD WATER.","*THE OUTSIDE FREEZES FIRST."]),

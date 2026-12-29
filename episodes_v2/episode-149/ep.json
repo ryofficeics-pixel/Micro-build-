@@ -1,0 +1,416 @@
+{
+ "dur": 42.933,
+ "out": "MICRO_BUILD_EP149.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "X",
+   196,
+   68,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   99,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "B",
+   106,
+   96,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   150,
+   101,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   262,
+   79,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   772
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   330,
+   73,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Why does water skate on a hot pan?",
+   [
+    [
+     "WHY DOES WATER",
+     0
+    ],
+    [
+     "SKATE ON A HOT PAN?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.453,
+   "Two pans. One is warm, one is very hot.",
+   [
+    [
+     "TWO PANS.",
+     0
+    ],
+    [
+     "ONE IS WARM,",
+     0
+    ],
+    [
+     "ONE IS VERY HOT.",
+     1
+    ]
+   ]
+  ],
+  [
+   5.752,
+   "Warm pan: the drop boils, and it's gone.",
+   [
+    [
+     "WARM PAN:",
+     0
+    ],
+    [
+     "THE DROP BOILS...",
+     0
+    ],
+    [
+     "AND IT'S GONE.",
+     1
+    ]
+   ]
+  ],
+  [
+   8.947,
+   "Hot pan: the drop skates round and round!",
+   [
+    [
+     "HOT PAN:",
+     0
+    ],
+    [
+     "THE DROP SKATES!",
+     1
+    ]
+   ]
+  ],
+  [
+   12.314,
+   "Look closely. It isn't even touching!",
+   [
+    [
+     "LOOK CLOSELY.",
+     0
+    ],
+    [
+     "IT ISN'T TOUCHING!",
+     1
+    ]
+   ]
+  ],
+  [
+   14.917,
+   "Here's why. On the warm pan, water touches the metal, and boils away in seconds.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "WARM: WATER TOUCHES",
+     0
+    ],
+    [
+     "AND BOILS AWAY.",
+     1
+    ]
+   ]
+  ],
+  [
+   20.415,
+   "On the hot pan, the bottom of the drop turns to steam before it lands.",
+   [
+    [
+     "HOT: THE BOTTOM",
+     0
+    ],
+    [
+     "TURNS TO STEAM FIRST.",
+     1
+    ]
+   ]
+  ],
+  [
+   24.497,
+   "That steam is trapped underneath, and holds the whole drop up.",
+   [
+    [
+     "TRAPPED STEAM",
+     0
+    ],
+    [
+     "HOLDS IT UP.",
+     1
+    ]
+   ]
+  ],
+  [
+   28.411,
+   "Steam carries heat badly. So the drop can last for a whole minute!",
+   [
+    [
+     "STEAM IS A BLANKET.",
+     0
+    ],
+    [
+     "THE DROP LASTS LONGER!",
+     1
+    ]
+   ]
+  ],
+  [
+   32.471,
+   "And with nothing to rub on, it slides like a puck on air.",
+   [
+    [
+     "NOTHING TO RUB ON.",
+     0
+    ],
+    [
+     "IT SLIDES LIKE A PUCK.",
+     1
+    ]
+   ]
+  ],
+  [
+   36.351,
+   "Cooks use this trick. When drops dance, the pan is ready!",
+   [
+    [
+     "COOKS KNOW THIS:",
+     0
+    ],
+    [
+     "WHEN DROPS DANCE,",
+     0
+    ],
+    [
+     "THE PAN IS READY!",
+     1
+    ]
+   ]
+  ],
+  [
+   40.809,
+   "Have you ever seen water dance?",
+   [
+    [
+     "HAVE YOU EVER SEEN",
+     0
+    ],
+    [
+     "WATER DANCE?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   0.333,
+   {
+    "g": 0.25,
+    "d": 2.0
+   }
+  ],
+  [
+   "whoosh",
+   2.267,
+   {}
+  ],
+  [
+   "whoosh",
+   5.567,
+   {}
+  ],
+  [
+   "splash",
+   6.167,
+   {
+    "g": 0.35
+   }
+  ],
+  [
+   "rustle",
+   6.367,
+   {
+    "g": 0.5,
+    "d": 2.2
+   }
+  ],
+  [
+   "whoosh",
+   8.767,
+   {}
+  ],
+  [
+   "whoosh",
+   9.167,
+   {
+    "g": 0.25,
+    "d": 2.4
+   }
+  ],
+  [
+   "whoosh",
+   12.133,
+   {}
+  ],
+  [
+   "whoosh",
+   12.4,
+   {
+    "g": 0.2,
+    "d": 2.0
+   }
+  ],
+  [
+   "whoosh",
+   14.767,
+   {}
+  ],
+  [
+   "whoosh",
+   20.265,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   24.347,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   28.261,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   32.321,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   36.201,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   40.5,
+   {}
+  ]
+ ],
+ "capy": {}
+}

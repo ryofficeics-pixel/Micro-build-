@@ -11,4 +11,4 @@ EXPL=[("Here's why. A spinning cup drags the air next to it around.",["HERE'S WH
  ("Turn the spin on its side, and that's how a ball curves around a wall.",["SPIN IT SIDEWAYS:","*A BALL CURVES!"])]
 PAY=('A',352,112,"Two cups, some tape. Will you try it?",["TWO CUPS, SOME TAPE.","*WILL YOU TRY IT?"])
 CHORDS=[[48,55,60,64],[45,52,57,60],[41,48,53,57],[43,50,55,59]]
-FX=[('hum',1,48/30,dict(g=.25,d=2.0)),('whoosh',2,16/30,dict(g=.5,d=1.2)),('step',3,38/30,dict(g=.5)),('whoosh',4,6/30,dict(g=.3,d=2.4)),('step',4,72/30,dict(g=.4))]
+FX=[('hum',1,48/30,dict(f=110,g=.25,d=2.0)),('whoosh',2,16/30,dict(g=.5,d=1.2)),('step',3,38/30,dict(g=.5)),('whoosh',4,6/30,dict(g=.3,d=2.4)),('step',4,72/30,dict(g=.4))]

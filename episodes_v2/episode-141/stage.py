@@ -1,6 +1,6 @@
 """Ep 141: Heron's fountain. An open bowl on top, a closed jar full of water in the middle, a closed jar full of air at the bottom, joined by glass tubes. A clip opens, water falls into the bottom jar, the squeezed air pushes the water of the middle jar up through a spout. Units: 1 = 4 cm; z 0 = desk."""
 import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,watch,glassware,liquid,curve
-BOOKS=[]; DESK_Z=0.; TOP=0.; N=525; SLOW=3.; DT=1/(30*SLOW); G_=245.; OPEN=112; ZC,ZB,ZA=.12,1.72,3.36; RJ,HJ=.72,1.10; RA,HA=1.12,.56; WA=.27; ZW=ZA+.14+WA; ZN=ZW+.13; B0,C0=.80,.05; RN=.052; LOSS=.60; CLIPZ=2.35      # 3 times slower; feet of the three vessels; jars, bowl; depth and level of the bowl's water; spout; first depths in the two jars; spout radius; share of the push left after friction
+BOOKS=[]; DESK_Z=0.; TOP=0.; N=541; SLOW=3.; DT=1/(30*SLOW); G_=245.; OPEN=128; ZC,ZB,ZA=.12,1.72,3.36; RJ,HJ=.72,1.10; RA,HA=1.12,.56; WA=.27; ZW=ZA+.14+WA; ZN=ZW+.13; B0,C0=.80,.05; RN=.052; LOSS=.60; CLIPZ=2.35      # 3 times slower; feet of the three vessels; jars, bowl; depth and level of the bowl's water; spout; first depths in the two jars; spout radius; share of the push left after friction
 def run():
     b,c=B0,C0; O=[]; AJ=math.pi*(RJ-.05)**2
     for f in range(-60,N+61):

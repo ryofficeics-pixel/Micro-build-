@@ -1,0 +1,439 @@
+{
+ "dur": 41.467,
+ "out": "MICRO_BUILD_EP157.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   280,
+   58,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   121,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   118,
+   96,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   196,
+   71,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   280,
+   91,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   728
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   318,
+   79,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Can shaking make light?",
+   [
+    [
+     "CAN SHAKING",
+     0
+    ],
+    [
+     "MAKE LIGHT?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.147,
+   "A magnet, a coil, a lamp. No plug!",
+   [
+    [
+     "A MAGNET, A COIL,",
+     0
+    ],
+    [
+     "A LAMP.",
+     0
+    ],
+    [
+     "NO PLUG!",
+     1
+    ]
+   ]
+  ],
+  [
+   6.169,
+   "Rock it. The magnet slides through the coil.",
+   [
+    [
+     "ROCK IT.",
+     0
+    ],
+    [
+     "THE MAGNET SLIDES",
+     0
+    ],
+    [
+     "THROUGH THE COIL.",
+     1
+    ]
+   ]
+  ],
+  [
+   9.365,
+   "Every time it goes through: flash!",
+   [
+    [
+     "EVERY TIME",
+     0
+    ],
+    [
+     "IT GOES THROUGH:",
+     0
+    ],
+    [
+     "FLASH!",
+     1
+    ]
+   ]
+  ],
+  [
+   11.734,
+   "Now rock faster. Brighter flashes!",
+   [
+    [
+     "NOW ROCK FASTER.",
+     0
+    ],
+    [
+     "BRIGHTER FLASHES!",
+     1
+    ]
+   ]
+  ],
+  [
+   14.717,
+   "Here's why. Around every magnet there's an invisible field.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "A MAGNET HAS",
+     0
+    ],
+    [
+     "AN INVISIBLE FIELD.",
+     1
+    ]
+   ]
+  ],
+  [
+   18.488,
+   "Hold it still in the coil, and nothing happens.",
+   [
+    [
+     "HOLD IT STILL:",
+     0
+    ],
+    [
+     "NOTHING.",
+     1
+    ]
+   ]
+  ],
+  [
+   21.279,
+   "But move it, and the field changes. That pushes charges along the wire.",
+   [
+    [
+     "MOVE IT:",
+     0
+    ],
+    [
+     "THE FIELD CHANGES,",
+     0
+    ],
+    [
+     "AND PUSHES CHARGES.",
+     1
+    ]
+   ]
+  ],
+  [
+   25.704,
+   "Moving charges are a current, and a current lights the lamp.",
+   [
+    [
+     "MOVING CHARGES",
+     0
+    ],
+    [
+     "ARE A CURRENT.",
+     0
+    ],
+    [
+     "THE LAMP LIGHTS.",
+     1
+    ]
+   ]
+  ],
+  [
+   29.217,
+   "Move faster, and the field changes faster. The push gets stronger!",
+   [
+    [
+     "FASTER MOVE,",
+     0
+    ],
+    [
+     "STRONGER PUSH!",
+     1
+    ]
+   ]
+  ],
+  [
+   33.754,
+   "Every power plant with a turbine does the same: it moves magnets past coils.",
+   [
+    [
+     "POWER PLANTS DO IT TOO:",
+     0
+    ],
+    [
+     "MAGNETS PAST COILS.",
+     1
+    ]
+   ]
+  ],
+  [
+   39.162,
+   "What would you power by shaking?",
+   [
+    [
+     "WHAT WOULD YOU",
+     0
+    ],
+    [
+     "POWER BY SHAKING?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   0.133,
+   {
+    "g": 0.3,
+    "d": 1.0
+   }
+  ],
+  [
+   "whoosh",
+   1.933,
+   {}
+  ],
+  [
+   "whoosh",
+   5.967,
+   {}
+  ],
+  [
+   "whoosh",
+   6.3,
+   {
+    "g": 0.4,
+    "d": 1.2
+   }
+  ],
+  [
+   "step",
+   7.567,
+   {
+    "g": 0.5
+   }
+  ],
+  [
+   "whoosh",
+   9.167,
+   {}
+  ],
+  [
+   "hum",
+   10.433,
+   {
+    "f": 110,
+    "g": 0.25,
+    "d": 0.6
+   }
+  ],
+  [
+   "whoosh",
+   11.533,
+   {}
+  ],
+  [
+   "whoosh",
+   11.667,
+   {
+    "g": 0.4,
+    "d": 1.0
+   }
+  ],
+  [
+   "step",
+   12.667,
+   {
+    "g": 0.5
+   }
+  ],
+  [
+   "whoosh",
+   14.567,
+   {}
+  ],
+  [
+   "whoosh",
+   18.338,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   21.129,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   25.554,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   29.067,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   33.604,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   38.833,
+   {}
+  ],
+  [
+   "step",
+   40.167,
+   {
+    "g": 0.4
+   }
+  ]
+ ],
+ "capy": {}
+}
