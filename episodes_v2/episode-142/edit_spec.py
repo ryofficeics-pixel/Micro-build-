@@ -1,6 +1,6 @@
 STORY=[('X',96,112,[("Can a screw lift water?",["CAN A SCREW","*LIFT WATER?"])],None),
  ('W',4,112,[("Its foot sits in a tub of blue water.",["ITS FOOT SITS","*IN BLUE WATER."])],None),
- ('A',44,122,[("Turn the handle, and the water starts to climb.",["TURN THE HANDLE...","*THE WATER CLIMBS!"])],None),
+ ('A',44,122,[("Turn the handle, and the water climbs.",["TURN THE HANDLE...","*THE WATER CLIMBS!"])],None),
  ('X',150,105,[("One little pool rides in every turn.",["ONE LITTLE POOL","*IN EVERY TURN."])],None),
  ('C',205,140,[("Up, up, and over the edge. It fills the glass!",["UP, UP...","OVER THE EDGE.","*IT FILLS THE GLASS!"])],None)]
 EXPL=[("Here's why. A screw is only a ramp, wrapped around a stick.",["HERE'S WHY.","A SCREW IS A RAMP,","*WRAPPED AROUND A STICK."]),
