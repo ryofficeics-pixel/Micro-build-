@@ -1,6 +1,6 @@
 """Ep 142: an Archimedes screw. A red spiral in a sloping glass tube has its foot in a tub of blue water. The handle turns, a pool of water rides up in every turn of the spiral and spills into a glass at the top. Units: 1 = 4 cm; z 0 = desk."""
 import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,watch,ride,rot,tight,tank,pool,glassware,liquid,rrect
-BOOKS=[]; DESK_Z=0.; TOP=0.; N=470; AL=math.radians(28); R=.42; R0=.085; P_=.72; TH=.05; L=4.6; S0=np.array([-2.4,0.,.62]); GO=34; REV=30.; SLOW=3.      # slope; inside radius of the tube, radius of the shaft, rise per turn, blade thickness, tube length, foot of the axis; handle starts, frames per turn, slowing of the falling water
+BOOKS=[]; DESK_Z=0.; TOP=0.; N=525; AL=math.radians(28); R=.42; R0=.085; P_=.72; TH=.05; L=4.6; S0=np.array([-2.4,0.,.62]); GO=112; REV=30.; SLOW=3.      # slope; inside radius of the tube, radius of the shaft, rise per turn, blade thickness, tube length, foot of the axis; handle starts, frames per turn, slowing of the falling water
 E1=np.array([math.cos(AL),0,math.sin(AL)]); E2=np.array([0,1.,0]); E3=np.array([-math.sin(AL),0,math.cos(AL)])
 TUB=(-1.7,0.,0.); THX,THY,TH_,LV0=1.12,.85,1.02,.90; GX,GR,GH,GZ=2.02,.52,1.05,.92      # tub: centre, half sizes, height, first water level; glass at the top: x, radius, height, height of its stand
 def turns(f):      # turns made so far; a soft start

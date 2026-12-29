@@ -1,6 +1,6 @@
 """Ep 144: a glass pipe, wide, narrow and wide again, with three open tubes standing on it. With the tap shut all three stand level. The tap opens, the water runs, and the middle tube (over the narrow part) drops. Units: 1 = 4 cm; z 0 = desk."""
 import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,watch,tight,tank,pool
-BOOKS=[]; DESK_Z=0.; TOP=0.; N=470; SLOW=8.; DT=1/(30*SLOW); G_=245.; R1,R2,ZP=.23,.115,1.15; X0,XA,XB,XC,XD,X1=-2.35,-.80,-.42,.42,.80,1.72; TX=(-1.55,0.,1.22); RT=.115; HT=2.35; H0=1.95; OPEN=62; TAU=.075; V1=5.5      # shown 8 times slower; wide and narrow inside radius, height of the pipe; ends of its parts; places, inside radius and height of the tubes; level with the tap shut; tap opens; time the flow needs to start; speed in the wide part
+BOOKS=[]; DESK_Z=0.; TOP=0.; N=512; SLOW=8.; DT=1/(30*SLOW); G_=245.; R1,R2,ZP=.23,.115,1.15; X0,XA,XB,XC,XD,X1=-2.35,-.80,-.42,.42,.80,1.72; TX=(-1.55,0.,1.22); RT=.115; HT=2.35; H0=1.95; OPEN=118; TAU=.075; V1=5.5      # shown 8 times slower; wide and narrow inside radius, height of the pipe; ends of its parts; places, inside radius and height of the tubes; level with the tap shut; tap opens; time the flow needs to start; speed in the wide part
 rad=lambda x:R1-(R1-R2)*(sm(XA,XB,x)-sm(XC,XD,x))
 def flow(f): t=max(0.,(f-OPEN)*DT); return 1-math.exp(-(t/TAU)**1.6) if t>0 else 0.
 LOSS=(.10,.17,.34)      # what friction eats up to each tube
