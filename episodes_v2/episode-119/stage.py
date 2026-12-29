@@ -35,7 +35,7 @@ def set_(G_):
     for o,q in zip(O,P): o.location=(q[0],YA,ZC+q[2])
     for s in(-1,1): K.box(f'fpa{s}',(.10,.06,.62),(s*.95,YA,.16+.26),st,.01); [K.box(f'mk{s}{i}',(.022,.052,.052),(-HA+.29*i+.0,YA-.004,ZC+s*(HA+.035)),bk,.002) for i in range(9)]
     # third sheet: a slanted square on a slide
-    s3=sheet('film3',H3,film(K,'film3',(.86,.88,.84))); O3,P3=frame('fc',H3,.05,.035,rd); rail=K.box('rail',(2.0,.10,.05),(2.0,Y3,.14),st,.01); foot=K.box('foot3',(.42,.085,.07),(0,0,0),br,.01); post=K.box('post3',(.055,.035,ZC-.18-(H3+.05)*2**.5+.04),(0,0,0),st,.005); bz=.20+(ZC-.18-(H3+.05)*2**.5)/2
+    s3=sheet('film3',H3,film(K,'film3',(.86,.88,.84))); O3,P3=frame('fc',H3,.05,.035,rd); rail=K.box('rail',(2.0,.10,.05),(2.0,Y3,.14),st,.01); foot=K.box('foot3',(.42,.085,.07),(0,0,0),br,.01); post=K.box('post3',(.055,.028,ZC-.18-(H3+.05)*2**.5+.04),(0,0,0),st,.005); bz=.20+(ZC-.18-(H3+.05)*2**.5)/2
     R=M.Rotation(math.pi/4,4,'Y')
     for o,q in zip(O3,P3): o.data.transform(M.Translation(q))
     for f in TT:

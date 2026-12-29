@@ -38,7 +38,7 @@ def set_(G_):
     K.box('beam',(5.9,.24,.24),(XM,1.62,ZB),wx,.03)
     for i,(x,R,a_,b_) in enumerate(PILES):
         prof=[(SP,0),(HR,HC),(HR,HH)]; w=.03; g=K.lathe(f'hop{i}',tight([(SP,-.03),(SP+w,-.03),(SP+w+.004,.0),(HR+w,HC-.01),(HR+w,HH),(HR,HH),(HR,HC),(SP,0),(SP,-.03)]),K.mat('hglass',(.985,.99,.985),rough=0,trans=1,ior=1.46),(x,0,ZF),96); g.visible_shadow=False
-        K.lathe(f'ring{i}',tight([(HR+w+.004,.78),(HR+w+.07,.78),(HR+w+.07,.88),(HR+w+.004,.88),(HR+w+.004,.78)]),br,(x,0,ZF),96); y0=HR+w+.05; K.box(f'arm{i}',(.10,1.62-y0,.08),(x,(1.62+y0)/2,ZF+.83),br,.015); K.box(f'hang{i}',(.10,.08,ZB-ZF-.80),(x,1.47,(ZB+ZF+.80)/2),br,.015)
+        K.lathe(f'ring{i}',tight([(HR+w+.004,.78),(HR+w+.07,.78),(HR+w+.07,.88),(HR+w+.004,.88),(HR+w+.004,.78)]),br,(x,0,ZF),96); y0=HR+w+.05; K.box(f'arm{i}',(.10,1.62-y0,.08),(x,(1.62+y0)/2,ZF+.83),br,.015); K.box(f'hang{i}',(.084,.08,ZB-ZF-.80),(x,1.47,(ZB+ZF+.80)/2),br,.015)
         gate=K.box(f'gate{i}',(.30,.12,.018),(0,0,0),K.mat('redm',(.72,.03,.02),rough=.3,coat=.4),.004)
         for f in TT: gate.location=(x-.09-.17*sm(a_-4,a_,f)+.17*sm(b_-1,b_+3,f)*0,0,ZF-.042); gate.keyframe_insert('location',frame=f)
         # sand in the hopper: outside of a solid that fits the glass, top drawn down in the middle while it runs

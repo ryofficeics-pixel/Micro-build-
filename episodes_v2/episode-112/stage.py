@@ -24,7 +24,7 @@ def set_(G_):
         if nm=='R':      # it is swung round in small circles before the corks go
             for f in TT: k=.045*sm(-30,-15,f)*(1-sm(20,34,f)); g.location=(x+k*math.cos(f*.42),k*math.sin(f*.42),ZN); g.keyframe_insert('location',frame=f)
     for s in(-1,1): K.box(f'post{s}',(.24,.24,3.3),(s*2.35,1.42,1.65),wz,.03)
-    K.box('beam',(4.95,.24,.24),(0,1.42,ZN+1.16),wx,.03)
+    K.box('beam',(4.95,.20,.24),(0,1.42,ZN+1.16),wx,.03)
     na,n1,n2=96,46,46; an=np.linspace(0,2*np.pi,na,endpoint=False); ca,sa=np.cos(an),np.sin(an); Fq=[(i*na+j,i*na+(j+1)%na,(i+1)*na+(j+1)%na,(i+1)*na+j) for i in range(n1+n2-1) for j in range(na)]+[tuple(range(na))[::-1]]
     def body(nm,f):
         L=level(nm,f); 

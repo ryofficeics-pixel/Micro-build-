@@ -77,7 +77,7 @@ def set_(G_):
     K.cyl('axle',.03,.44,(PX,.13,PZ),st,(hp,0,0),.005); K.cyl('rest',.03,.40,(PX+.55,.15,PZ-.17),st,(hp,0,0),.005)
     # wheel, drum, weight
     W=[K.lathe('rim',tight([(WR-.06,-.045),(WR,-.045),(WR,.045),(WR-.06,.045),(WR-.06,-.045)]),br,n=128),K.lathe('beltrim',tight([(0,-.17),(.35,-.17),(.35,-.135),(.335,-.12),(.35,-.105),(.35,-.07),(0,-.07)]),wz,n=96),K.lathe('drum',tight([(0,.05),(DRUM+.05,.05),(DRUM+.05,.07),(DRUM,.075),(DRUM,.225),(DRUM+.05,.23),(DRUM+.05,.25),(0,.25)]),wx,n=64)]
-    for i in range(5): o=K.box(f'spoke{i}',(.045,WR*.95,.05),(0,0,0),br,.008); o.data.transform(M.Rotation(i*2*math.pi/5,4,'Z')@M.Translation((0,WR*.475,0))); W.append(o)
+    for i in range(5): o=K.box(f'spoke{i}',(.045,WR*.95,.05+.003*i),(0,0,0),br,.008); o.data.transform(M.Rotation(i*2*math.pi/5,4,'Z')@M.Translation((0,WR*.475,0))); W.append(o)
     gen=[K.lathe('gpul',tight([(0,-.17),(GR+.03,-.17),(GR,-.12),(GR+.03,-.07),(0,-.07)]),br,n=48),K.lathe('gfan',tight([(0,.30),(.11,.30),(.11,.33),(0,.33)]),wh,n=48),K.box('gmark',(.17,.035,.012),(0,0,0),rd,.003)]
     for o in W+gen:
         if o.name.startswith('gmark'): o.data.transform(M.Translation((0,0,.337))); o.location=(0,0,0)
