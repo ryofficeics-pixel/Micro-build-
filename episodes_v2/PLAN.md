@@ -154,7 +154,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 146 | Cup glider | Why does a spinning cup fly? | Spin bends the air: Magnus effect | scripted |
 | 147 | Tap stream | Why does falling water get thinner? | Same flow, higher speed | scripted |
 | 148 | Splash crown | What makes a drop wear a crown? | Surface tension breaks up the rim | planned |
-| 149 | Hot pan drop | Why does water skate on a hot pan? | Leidenfrost steam cushion | planned |
+| 149 | Hot pan drop | Why does water skate on a hot pan? | Leidenfrost steam cushion | scripted |
 | 150 | Soap film cube | What shape does soap choose? | The smallest surface wins | planned |
 | 151 | Two balloons | Small and big joined: which one shrinks? | Small bubbles press harder | scripted |
 | 152 | Floating cereal | Why do floating bits find each other? | Curved water pulls them together | planned |
