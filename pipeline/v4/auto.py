@@ -26,7 +26,7 @@ def foot(ft,a,cnt,t):
         for s in(0,1): on=D[w+'_con'][:,s]>.6; steps.extend([round(t+(f+1-a)/30,3),.42,.15*(1 if s else -1)] for f in np.where(on[1:]&~on[:-1])[0]+1 if a<=f+1<a+cnt)
 def shot(q):
     global t
-    p,a,mx,ls,ft,cnt=q; z=SH[p].get('zoom',(1.,1.07,.5,.45)) if SH[p].get('lock') else None; assert a+cnt-1<=SH[p]['N'],(p,a,cnt); lk=SH[p].get('lock'); assert not lk or(lk[0]<=a and a+cnt-1<=lk[1]),(p,a,cnt,lk); shots.append(['r','fn',p,a,cnt]+([list(z)] if z else [])); st.setdefault(p+str(sum(s[2]==p for s in shots)-1),t); BEAT.append((t,cnt/30))
+    p,a,mx,ls,ft,cnt=q; z=SH[p].get(f'zoom{sum(s[2]==p for s in shots)}',SH[p].get('zoom',(1.,1.07,.5,.45))) if SH[p].get('lock') else None; assert a+cnt-1<=SH[p]['N'],(p,a,cnt); lk=SH[p].get('lock'); assert not lk or(lk[0]<=a and a+cnt-1<=lk[1]),(p,a,cnt,lk); shots.append(['r','fn',p,a,cnt]+([list(z)] if z else [])); st.setdefault(p+str(sum(s[2]==p for s in shots)-1),t); BEAT.append((t,cnt/30))
     if t: fx.append(['whoosh',round(t,3),{}])
     slack=cnt/30-LEAD-TAIL-sum(ln(x) for x,_ in ls)-G1*max(0,len(ls)-1); u=t+LEAD+(min(.35,slack*.25) if t else 0); gp=G1+(min(.5,slack*.5/(len(ls)-1)) if len(ls)>1 else 0)
     for x,c in ls: vo.append([round(u,3),x,cap(c)]); u+=ln(x)+gp
