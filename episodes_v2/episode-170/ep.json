@@ -1,0 +1,394 @@
+{
+ "dur": 39.6,
+ "out": "MICRO_BUILD_EP170.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "X",
+   300,
+   72,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   96,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   118,
+   71,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   232,
+   95,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   350,
+   96,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   672
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   440,
+   86,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Can you make a sunset in a glass?",
+   [
+    [
+     "CAN YOU MAKE",
+     0
+    ],
+    [
+     "A SUNSET IN A GLASS?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.682,
+   "White light shines through clear water.",
+   [
+    [
+     "WHITE LIGHT",
+     0
+    ],
+    [
+     "THROUGH CLEAR WATER.",
+     1
+    ]
+   ]
+  ],
+  [
+   5.884,
+   "Now add a few drops of milk...",
+   [
+    [
+     "NOW ADD",
+     0
+    ],
+    [
+     "A FEW DROPS OF MILK...",
+     1
+    ]
+   ]
+  ],
+  [
+   8.25,
+   "The card turns yellow... then orange!",
+   [
+    [
+     "THE CARD TURNS YELLOW...",
+     0
+    ],
+    [
+     "THEN ORANGE!",
+     1
+    ]
+   ]
+  ],
+  [
+   11.418,
+   "And near the lamp, the water looks blue!",
+   [
+    [
+     "AND NEAR THE LAMP,",
+     0
+    ],
+    [
+     "THE WATER LOOKS BLUE!",
+     1
+    ]
+   ]
+  ],
+  [
+   14.483,
+   "Here's why. White light is all the colors mixed.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "WHITE LIGHT IS",
+     0
+    ],
+    [
+     "ALL THE COLORS MIXED.",
+     1
+    ]
+   ]
+  ],
+  [
+   17.807,
+   "Tiny bits of milk knock some of the light sideways.",
+   [
+    [
+     "TINY BITS OF MILK",
+     0
+    ],
+    [
+     "KNOCK LIGHT SIDEWAYS.",
+     1
+    ]
+   ]
+  ],
+  [
+   21.352,
+   "Blue gets knocked away most. So from the side, you see blue.",
+   [
+    [
+     "BLUE IS KNOCKED AWAY MOST.",
+     0
+    ],
+    [
+     "FROM THE SIDE: BLUE.",
+     1
+    ]
+   ]
+  ],
+  [
+   25.032,
+   "Red and orange go straight on, all the way to the card.",
+   [
+    [
+     "RED AND ORANGE",
+     0
+    ],
+    [
+     "GO STRAIGHT ON.",
+     1
+    ]
+   ]
+  ],
+  [
+   28.493,
+   "Air does this to sunlight. That's why the sky is blue.",
+   [
+    [
+     "AIR DOES THIS TOO:",
+     0
+    ],
+    [
+     "THE SKY IS BLUE.",
+     1
+    ]
+   ]
+  ],
+  [
+   32.145,
+   "At sunset, light crosses far more air. Mostly red gets through.",
+   [
+    [
+     "AT SUNSET: MORE AIR.",
+     0
+    ],
+    [
+     "MOSTLY RED GETS THROUGH.",
+     1
+    ]
+   ]
+  ],
+  [
+   37.135,
+   "What color is your sky right now?",
+   [
+    [
+     "WHAT COLOR IS YOUR SKY",
+     0
+    ],
+    [
+     "RIGHT NOW?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   2.4,
+   {}
+  ],
+  [
+   "whoosh",
+   5.6,
+   {}
+  ],
+  [
+   "splash",
+   6.167,
+   {
+    "g": 0.2
+   }
+  ],
+  [
+   "splash",
+   6.7,
+   {
+    "g": 0.2
+   }
+  ],
+  [
+   "splash",
+   7.233,
+   {
+    "g": 0.2
+   }
+  ],
+  [
+   "whoosh",
+   7.967,
+   {}
+  ],
+  [
+   "chime",
+   9.3,
+   {
+    "f": 392,
+    "g": 0.2
+   }
+  ],
+  [
+   "whoosh",
+   11.133,
+   {}
+  ],
+  [
+   "whoosh",
+   14.333,
+   {}
+  ],
+  [
+   "whoosh",
+   17.657,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   21.202,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   24.882,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   28.343,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   31.995,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   36.733,
+   {}
+  ]
+ ],
+ "capy": {}
+}

@@ -11,4 +11,4 @@ EXPL=[("Here's why. This lamp also sends light that you can't see.",["HERE'S WHY
  ("White shirts and many bank notes use the same trick.",["WHITE SHIRTS","AND BANK NOTES","*USE THE SAME TRICK."])]
 PAY=('A',440,98,"What else glows at your house?",["WHAT ELSE GLOWS","*AT YOUR HOUSE?"])
 CHORDS=[[45,52,57,60],[41,48,53,57],[43,50,55,59],[48,55,60,64]]
-FX=[('step',2,39/30,dict(g=.35)),('chime',2,50/30,dict(f=523,g=.22)),('step',4,39/30,dict(g=.35)),('step',5,2/30,dict(g=.3))]
+FX=[('step',2,39/30,dict(g=.35)),('chime',2,50/30,dict(f=523,g=.22)),('step',4,25/30,dict(g=.35)),('step',5,2/30,dict(g=.3))]

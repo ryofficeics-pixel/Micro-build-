@@ -1,5 +1,5 @@
 STORY=[('X',212,80,[("Can a mirror cook an egg?",["CAN A MIRROR","*COOK AN EGG?"])],None),
- ('W',1,108,[("One shiny bowl. One tiny pan of egg.",["ONE SHINY BOWL.","*ONE TINY PAN OF EGG."])],None),
+ ('W',1,123,[("One shiny bowl. One tiny pan of egg.",["ONE SHINY BOWL.","*ONE TINY PAN OF EGG."])],None),
  ('A',116,112,[("Turn the bowl to face the sun... there!",["TURN THE BOWL","TO FACE THE SUN...","*THERE!"])],None),
  ('X',232,114,[("The egg turns white! With no fire.",["THE EGG TURNS WHITE!","*WITH NO FIRE."])],None),
  ('C',348,110,[("All that sun lands on one little spot.",["ALL THAT SUN LANDS","*ON ONE LITTLE SPOT."])],None)]

@@ -1,6 +1,6 @@
 """Ep 171: two clear drinks under an ultraviolet lamp: the tonic water shines blue (quinine turns ultraviolet into blue light), plain water does not. Units: 1 = 4 cm; z 0 = desk."""
 import sys,os,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,watch,glassware,liquid
-BOOKS=[]; DESK_Z=0.; TOP=0.; N=540; REL=160; OFF=390; ON2=442; R,H,LV=.66,1.72,1.24; XW,XT=-.92,.92; ZC=.09; ZL=2.92      # lamp on, off, on again; glass; places of water and tonic; coaster; lamp height
+BOOKS=[]; DESK_Z=0.; TOP=0.; N=540; REL=160; OFF=376; ON2=442; R,H,LV=.66,1.72,1.24; XW,XT=-.92,.92; ZC=.09; ZL=2.92      # lamp on, off, on again; glass; places of water and tonic; coaster; lamp height
 def lamp(f):
     """how brightly the lamp shines: it flickers once when it starts, as a tube does"""
     a=sm(REL,REL+3,f)*(1-.75*sm(REL+4,REL+6,f)+.75*sm(REL+9,REL+13,f)); return a*(1-sm(OFF,OFF+4,f))+sm(ON2,ON2+4,f)

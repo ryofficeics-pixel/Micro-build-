@@ -1,0 +1,388 @@
+{
+ "dur": 38.6,
+ "out": "MICRO_BUILD_EP150.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "X",
+   198,
+   68,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   96,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   116,
+   86,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   216,
+   96,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   352,
+   93,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   642
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   436,
+   77,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "What shape will soap choose?",
+   [
+    [
+     "WHAT SHAPE",
+     0
+    ],
+    [
+     "WILL SOAP CHOOSE?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.49,
+   "A wire cube takes a bath in soapy water.",
+   [
+    [
+     "A WIRE CUBE",
+     0
+    ],
+    [
+     "IN SOAPY WATER.",
+     1
+    ]
+   ]
+  ],
+  [
+   5.692,
+   "Up it comes, with films inside!",
+   [
+    [
+     "UP IT COMES.",
+     0
+    ],
+    [
+     "WITH FILMS INSIDE!",
+     1
+    ]
+   ]
+  ],
+  [
+   8.562,
+   "Not six walls. They lean to the middle!",
+   [
+    [
+     "NOT SIX WALLS.",
+     0
+    ],
+    [
+     "THEY LEAN TO THE MIDDLE!",
+     1
+    ]
+   ]
+  ],
+  [
+   11.762,
+   "There it hangs: a tiny soap square!",
+   [
+    [
+     "THERE IT HANGS:",
+     0
+    ],
+    [
+     "A TINY SOAP SQUARE!",
+     1
+    ]
+   ]
+  ],
+  [
+   14.783,
+   "Here's why. A soap film pulls on itself, like a stretched skin.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "A SOAP FILM PULLS",
+     0
+    ],
+    [
+     "LIKE A STRETCHED SKIN.",
+     1
+    ]
+   ]
+  ],
+  [
+   19.498,
+   "So it always shrinks to the smallest size it can.",
+   [
+    [
+     "IT ALWAYS SHRINKS",
+     0
+    ],
+    [
+     "AS SMALL AS IT CAN.",
+     1
+    ]
+   ]
+  ],
+  [
+   22.836,
+   "Six walls would need a lot of film.",
+   [
+    [
+     "SIX WALLS NEED",
+     0
+    ],
+    [
+     "A LOT OF FILM.",
+     1
+    ]
+   ]
+  ],
+  [
+   25.24,
+   "Leaning to the middle needs almost a third less.",
+   [
+    [
+     "LEANING IN NEEDS",
+     0
+    ],
+    [
+     "ALMOST A THIRD LESS.",
+     1
+    ]
+   ]
+  ],
+  [
+   28.18,
+   "And films always meet in threes, at the very same angle.",
+   [
+    [
+     "FILMS MEET IN THREES,",
+     0
+    ],
+    [
+     "AT THE SAME ANGLE.",
+     1
+    ]
+   ]
+  ],
+  [
+   32.1,
+   "Builders copied this trick to design light, wide roofs.",
+   [
+    [
+     "BUILDERS COPIED THIS",
+     0
+    ],
+    [
+     "FOR LIGHT, WIDE ROOFS.",
+     1
+    ]
+   ]
+  ],
+  [
+   36.385,
+   "What shape would you dip next?",
+   [
+    [
+     "WHAT SHAPE",
+     0
+    ],
+    [
+     "WOULD YOU DIP NEXT?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   2.267,
+   {}
+  ],
+  [
+   "whoosh",
+   5.467,
+   {}
+  ],
+  [
+   "whoosh",
+   5.667,
+   {
+    "g": 0.2,
+    "d": 1.8
+   }
+  ],
+  [
+   "splash",
+   6.933,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   8.333,
+   {}
+  ],
+  [
+   "whoosh",
+   11.533,
+   {}
+  ],
+  [
+   "chime",
+   11.8,
+   {
+    "f": 523,
+    "g": 0.2
+   }
+  ],
+  [
+   "whoosh",
+   14.633,
+   {}
+  ],
+  [
+   "whoosh",
+   19.348,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   22.686,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   25.09,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   28.03,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   31.95,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   36.033,
+   {}
+  ]
+ ],
+ "capy": {}
+}
