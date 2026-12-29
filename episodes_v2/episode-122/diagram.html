@@ -1,0 +1,16 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const BL='#2f6fc0',GREEN='#2e8b57';
+// the top from the side: t = lean in radians, (x,y) = middle of the ball, s = size; mark = heavy spot
+const ttop=(x,y,t,s=1,m=1,ph=0)=>{at(x,y,()=>{X.save();X.rotate(t);poly([[-24,-80],[24,-80],[22,-270],[-22,-270]],RED,INK,7);disc(0,-262,40,RED,INK,7);let P=[];for(let i=0;i<=40;i++){let a=-.56+(6.2832-2.02)*i/40-.0;a=-Math.PI/2+1.01+(6.2832-2.02)*i/40;P.push([180*Math.cos(a),180*Math.sin(a)])}poly(P,BL,INK,8);let c=Math.cos(ph)*120;X.beginPath();X.rect(-176,-20,352,44);X.save();X.clip();for(let i=0;i<6;i++){let a=ph+i*1.047;if(Math.sin(a)>-.1)disc(180*Math.cos(a),2,18,YEL)}X.restore();if(m){disc(0,40,24,'#fff',INK,6);line([[-24,40],[24,40]],INK,5);line([[0,16],[0,64]],INK,5)}X.restore()},s)};
+const zc=(t,s=1)=>s*Math.max(180,40-262*Math.cos(t));      // height of the middle over the table
+const floor=(y)=>{line([[110,y],[970,y]],INK,10)};
+const spinA=(x,y,w=120,c=GREEN)=>{let P=[];for(let i=0;i<=24;i++){let a=2.9-(2.9+.3)*i/24*1;P.push([x+w*Math.cos(a),y+.28*w*Math.sin(a)])}line(P,c,14);let e=P[24];poly([[e[0]+4,e[1]-34],[e[0]+30,e[1]+10],[e[0]-26,e[1]+6]],c,null)};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('HEAVY PART LOW',S(0,.3,R));floor(1130);let t=.10*Math.sin(2.6*r);ttop(540,1130-zc(t),t,1,1,0);al(k(.3,.45),()=>{txt('middle',840,900,54,INK);line([[735,900],[565,945]],INK,7);txt('heavy spot',225,1060,54,RED);line([[370,1050],[505,995]],RED,7)})},
+ (r,d,k)=>{head('IT TOUCHES OFF-CENTER',S(0,.4,r));floor(1130);let t=.75*S(.05,.5,r/d)+.03*Math.sin(4*r),y=1130-zc(t);line([[540-330*Math.sin(-t)*-1,y+0],[540,y]],INK,1);ttop(540,y,t,1,0,3*r);let u=[Math.sin(t),-Math.cos(t)];dash([[540-u[0]*250,y-u[1]*250],[540+u[0]*380,y+u[1]*380]],INK,6);al(k(.5,.65),()=>{disc(540,1130,20,RED,INK,6);txt('touches here',540,1230,56,RED);arrow(880,1130,880-0,1130,INK,1)})},
+ (r,d,k)=>{head('THERE IT SKIDS',S(0,.4,r));floor(1130);let t=.78+.03*Math.sin(4*r),y=1130-zc(t);ttop(540,y,t,1,0,5*r);spinA(540,560,150);let q=(r*1.6)%1;for(let i=0;i<4;i++){let v=(q+i/4)%1;al(1-v,()=>line([[500-150*v,1120-40*v*(1-v)*2],[478-165*v,1112-40*v*(1-v)*2]],'#c99a2a',9))}al(k(.3,.45),()=>{arrow(590,1190,780+8*Math.sin(5*r),1190,RED,24);txt('rubbing pushes',520,1275,58,RED)})},
+ (r,d,k)=>{head('IT TIPS, BIT BY BIT',S(0,.4,r));floor(1130);[.35,.95,1.6].forEach((t,i)=>al(k(.08+i*.2,.2+i*.2),()=>{let T=t+.04*Math.sin(3*r+i),x=190+i*295;ttop(x,1130-zc(T,.62),T,.62,0,5*r);if(i<2)arrow(x+95,690,x+195,690,GREEN,20)}))},
+ (r,d,k)=>{head('UP ON THE STEM',S(0,.4,r));floor(1130);let u=(r%3)/3,t=2.10+1.0*S(.12,.7,u),y=1130-zc(t);ttop(540,y,t,1,1,5*r);al(1,()=>arrow(880,1050,880,1050-60-240*S(.12,.7,u),GREEN,24));al(k(.4,.55),()=>txt('heavy side up',300,560,56,RED))},
+ (r,d,k)=>{head('HIGHER, BUT SLOWER',S(0,.4,r));floor(1000);ttop(300,1000-zc(.02,.8),.02+.02*Math.sin(3*r),.8,0,7*r);ttop(780,1000-zc(3.12,.8),3.12+.02*Math.sin(3*r),.8,0,4.6*r);[[300,1],[780,.76]].forEach(([x,v],i)=>al(k(.2+i*.2,.35+i*.2),()=>{rect(x-140,1090,280,50,'#fff',12,INK,6);rect(x-134,1096,268*v*(.985+.015*Math.sin(5*r)),38,GREEN,8);txt('spin',x,1190,52,INK)}))}
+])}
+</script>
