@@ -1,0 +1,18 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const CU='#c9652a';
+const mag=(x,y,s=1)=>at(x,y,()=>{rect(-110,-42,110,84,RED,8,INK,7);rect(0,-42,110,84,BLUE,8,INK,7);txt('N',-55,2,56,'#fff');txt('S',55,2,56,'#fff')},s);
+const field=(x,y,r,a=1)=>{X.save();X.globalAlpha*=a;X.strokeStyle='#7f97a8';X.lineWidth=6;X.setLineDash([24,18]);X.lineDashOffset=-40*r;for(let i=0;i<4;i++)for(let s of[-1,1]){let w=130+i*62,h=66+i*58;X.beginPath();X.ellipse(x,y+s*(h*.72),w,h*.72,0,0,7);X.stroke()}X.restore()};
+const back_=(x,y)=>{X.strokeStyle='#8f4319';X.lineWidth=13;for(let i=0;i<6;i++){X.beginPath();X.ellipse(x-90+i*36,y,24,120,0,Math.PI*.5,Math.PI*1.5);X.stroke()}};
+const front_=(x,y)=>{X.strokeStyle=CU;X.lineWidth=15;for(let i=0;i<6;i++){X.beginPath();X.ellipse(x-90+i*36,y,24,120,0,-Math.PI*.5,Math.PI*.5);X.stroke()}};
+const lamp=(x,y,g)=>{if(g>.02){X.save();X.globalAlpha*=Math.min(1,g)*.45;disc(x,y,150*(.7+.4*Math.min(1.4,g)),'#ffd25a');X.restore()}disc(x,y,64,g>.02?`rgba(255,${205+20*g|0},70,${.25+.75*Math.min(1,g)})`:'#e9e4d8',INK,8);rect(x-32,y+58,64,40,'#8d969e',6,INK,6)};
+const loop=[[450,920],[450,1130],[600,1130],[860,1130],[860,1000],[860,1130],[630,1130],[630,920]];
+const circ=(r,v,g)=>{line([[450,838],[450,1180],[790,1180],[790,1020]],INK,10);line([[630,838],[630,1100],[740,1100],[740,1020]],INK,10);if(Math.abs(v)>.01){let A=[[450,838],[450,1180],[790,1180],[790,1020]],B=[[740,1020],[740,1100],[630,1100],[630,838]];for(let P of[A,B]){let L=P.slice(1).map((p,i)=>Math.hypot(p[0]-P[i][0],p[1]-P[i][1])),T_=L.reduce((a,b)=>a+b);for(let j=0;j<Math.round(T_/75);j++){let s=(((v+j*75)%T_)+T_)%T_,i=0;while(s>L[i]&&i<L.length-1){s-=L[i];i++}let u=s/L[i];disc(P[i][0]+(P[i+1][0]-P[i][0])*u,P[i][1]+(P[i+1][1]-P[i][1])*u,12,'#f0c020',INK,3)}}}lamp(765,935,g)};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('AN INVISIBLE FIELD',S(0,.3,R));field(540,800,r,k(.25,.45));mag(540,800,1.35)},
+ (r,d,k)=>{head('HOLD STILL: NOTHING',S(0,.4,r));field(540,720,r,.5);back_(540,720);mag(540,720);front_(540,720);circ(r,0,0);al(k(.4,.55),()=>txt('dark',905,935,58,INK))},
+ (r,d,k)=>{head('MOVE IT: CHARGES MOVE',S(0,.4,r));let w=1.9,x=540+250*Math.sin(w*r),v=Math.cos(w*r);field(x,720,r,.55);back_(540,720);mag(x,720);front_(540,720);circ(r,150*Math.sin(w*r)+.02,.0);arrow(x-70*Math.sign(v),560,x+70*Math.sign(v),560,RED,26)},
+ (r,d,k)=>{head('A CURRENT LIGHTS IT',S(0,.4,r));let w=2.4,x=540+250*Math.sin(w*r),v=Math.cos(w*r);field(x,720,r,.35);back_(540,720);mag(x,720);front_(540,720);circ(r,170*Math.sin(w*r)+.02,Math.abs(v))},
+ (r,d,k)=>{head('FASTER = STRONGER',S(0,.4,r));[[560,1.3,.35,'slow'],[980,3.6,1.25,'fast']].forEach(([y,w,g,n])=>{let x=370+170*Math.sin(w*r),v=Math.abs(Math.cos(w*r));at(0,0,()=>{});X.save();X.translate(370,y);X.scale(.8,.8);X.translate(-370,-y);back_(370,y);mag(370+(x-370)*1.2,y);front_(370,y);X.restore();lamp(860,y-10,g*v);txt(n,860,y+150,56,INK)})},
+ (r,d,k)=>{head('POWER PLANTS',S(0,.4,r));let a=1.5*r;X.strokeStyle='#8d969e';X.lineWidth=16;X.beginPath();X.arc(540,810,330,0,7);X.stroke();for(let i=0;i<6;i++){let t=i*Math.PI/3;at(540+330*Math.cos(t),810+330*Math.sin(t),()=>{rect(-42,-62,84,124,'#e8d8c4',8,INK,6);for(let j=0;j<5;j++)line([[-46,-44+j*22],[46,-44+j*22]],CU,11)},1,t)}at(540,810,()=>{rect(-215,-52,215,104,RED,10,INK,8);rect(0,-52,215,104,BLUE,10,INK,8);txt('N',-140,2,64,'#fff');txt('S',140,2,64,'#fff');disc(0,0,42,'#8d969e',INK,8)},1,a);al(k(.3,.42),()=>txt('turned by steam, water, or wind',540,1255,50,INK))}
+])}
+</script>
