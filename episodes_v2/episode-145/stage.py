@@ -25,7 +25,7 @@ def smoke(bpy,name,ani=.35):
     return m,t,vs,M,val
 def vkey(v,f,x): v.outputs[0].default_value=x; v.outputs[0].keyframe_insert('default_value',frame=f)
 def set_(G):
-    K=Kit(G); K.park(); bpy=K.bpy; OLD=set(bpy.data.objects); TT=range(K.F0,K.F0+K.T); hx=(0,math.pi/2,0); wd=K.wood('base',(.36,.20,.09),(.58,.37,.19),axis=0,rough=.5); br=K.mat('brass',(.80,.56,.20),rough=.2,metal=1); gl=K.mat('acryl',(.97,.99,1.),rough=0,trans=1,ior=1.05); ru=K.mat('rubber',(.80,.09,.07),rough=.42,sss=.12,sssr=(.2,.05,.03)); bk=K.mat('wickm',(.03,.025,.02),rough=.9); XM=(X0+X1)/2; LD=X1-X0
+    K=Kit(G); K.park(); bpy=K.bpy; OLD=set(bpy.data.objects); TT=range(K.F0,K.F0+K.T); hx=(0,math.pi/2,0); wd=K.wood('base',(.36,.20,.09),(.58,.37,.19),axis=0,rough=.5); br=K.mat('brass',(.80,.56,.20),rough=.2,metal=1); gl=K.mat('acryl',(.90,.95,1.),rough=.05,alpha=.13); ru=K.mat('rubber',(.80,.09,.07),rough=.42,sss=.12,sssr=(.2,.05,.03)); bk=K.mat('wickm',(.03,.025,.02),rough=.9); XM=(X0+X1)/2; LD=X1-X0
     # drum: clear wall, wooden front with the hole, brass back rim, cradle
     K.lathe('wall',[(RD,-LD/2),(RD,LD/2),(RD-.04,LD/2),(RD-.04,-LD/2),(RD,-LD/2)],gl,(XM,0,ZA),96,hx).visible_shadow=False; wf=K.wood('front',(.40,.22,.10),(.62,.40,.21),axis=1,rough=.45); K.lathe('face',[(RH,-.06),(RH+.02,-.08),(RD+.10,-.08),(RD+.12,-.06),(RD+.12,.06),(RD+.10,.08),(RH+.02,.08),(RH,.06),(RH,-.06)],wf,(X1,0,ZA),96,hx); K.lathe('band',[(RD+.005,-.10),(RD+.07,-.10),(RD+.07,.10),(RD+.005,.10),(RD+.005,-.10)],br,(X0+.08,0,ZA),96,hx)
     for x in(X0+.35,X1-.30): K.box('leg',(.16,1.5,ZA-RD+.12),(x,0,(ZA-RD+.12)/2+.05),wd,.03)
