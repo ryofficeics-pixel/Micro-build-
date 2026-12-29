@@ -155,7 +155,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 147 | Tap stream | Why does falling water get thinner? | Same flow, higher speed | scripted |
 | 148 | Splash crown | What makes a drop wear a crown? | Surface tension breaks up the rim | planned |
 | 149 | Hot pan drop | Why does water skate on a hot pan? | Leidenfrost steam cushion | scripted |
-| 150 | Soap film cube | What shape does soap choose? | The smallest surface wins | planned |
+| 150 | Soap film cube | What shape does soap choose? | The smallest surface wins | scripted |
 | 151 | Two balloons | Small and big joined: which one shrinks? | Small bubbles press harder | scripted |
 | 152 | Floating cereal | Why do floating bits find each other? | Curved water pulls them together | scripted |
 | 153 | Soap boat | Can soap drive a boat? | Uneven surface tension pulls | scripted |
@@ -169,7 +169,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 161 | Solar cell | How does sunlight turn a wheel? | Light sets charges moving | planned |
 | 162 | Colored shadows | Why does one ball have three colored shadows? | Red, green and blue light add up | scripted |
 | 163 | Infinity mirror | How deep is this mirror? | Light bounces between two mirrors | scripted |
-| 164 | Curved mirror | Can a mirror cook an egg? | A bowl shape sends light to one point | planned |
+| 164 | Curved mirror | Can a mirror cook an egg? | A bowl shape sends light to one point | scripted |
 | 165 | Vanishing glass | Where did the glass go? | Equal bending makes glass invisible | scripted |
 | 166 | Moire lines | Where do these moving waves come from? | Two patterns beat together | planned |
 | 167 | Backward wheel | Why does this wheel turn backwards? | Flashes sample the motion | planned |
