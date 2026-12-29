@@ -26,7 +26,7 @@ def th(f):
     if f<=HIT: return DN[f-GO]
     b=BO[min(f-HIT-1,len(BO)-1)]; return b+(TH0-b)*sm(206,252,f)
 front=lambda f:LD*(1-min(1.,max(0.,(f-CUT)/RUN)))      # how much of the drop is still whole, from the nose
-who=dict(Bob=('ep005:K',(-2.55,-1.45,0,-55),0),Luna=('ep009:U',(2.55,-1.45,0,-145),0)); bn=((-1.2,-6.4,4.2),(0,-.2,1.4),300)
+who=dict(Bob=('ep005:K',(-2.55,-1.45,0,-55),0),Luna=('ep009:U',(-1.65,-1.95,0,-30),0)); bn=((-1.2,-6.4,4.2),(0,-.2,1.4),300)
 SHOTS=dict(T=dict(N=N,who=['Bob','Luna'],cast=who,bounce=bn))
 def set_(G):
     K=Kit(G); K.park(); TT=range(K.F0,K.F0+K.T); st=K.mat('anvil',(.33,.34,.36),rough=.30,metal=1); s2=K.mat('steel',(.66,.67,.69),rough=.18,metal=1); wd=K.wood('base',(.36,.20,.09),(.58,.37,.19),axis=0,rough=.5); hw=K.wood('handle',(.52,.30,.13),(.78,.54,.30),axis=1,rough=.45); br=K.mat('brass',(.80,.56,.20),rough=.2,metal=1); gl=K.mat('drop',(.93,.985,.97),rough=0,trans=1,ior=1.51); po=K.mat('bits',(.93,.96,.97),rough=.18,trans=.55,ior=1.5); re=K.mat('grip',(.75,.06,.04),rough=.4,coat=.3)

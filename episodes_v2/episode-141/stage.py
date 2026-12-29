@@ -29,7 +29,7 @@ def set_(G):
     def top(f): return min(ZN,ZB+.14+st(f)[0]+(ZN-(ZB+.14+B0))*sm(OPEN+12,OPEN+27,f)) if f<OPEN+27 else ZN
     K.tube('waterM',[[(0,0,z) for z in np.linspace(ZB+.21,top(f),30)] for f in TT],rt+.003,wa,20)
     # the clip on the left tube
-    K.box('clipbar',(.40,.07,.07),(-.88,.17,CLIPZ),br,.012); K.box('cliparm',(.07,.82,.07),(-.84,.58,CLIPZ),br,.012)
+    K.box('clipbar',(.40,.07,.07),(-.88,.17,CLIPZ),br,.012); K.box('cliparm',(.055,.82,.055),(-.84,.58,CLIPZ),br,.012)
     for d in(-1,1):
         o=K.box(f'clip{d}',(.20,.42,.10),(0,0,0),re,.03)
         for v in o.data.vertices: v.co.x+=d*.10; v.co.y-=.08
