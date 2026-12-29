@@ -13,3 +13,4 @@ P
  for s in $SC; do mw; .venv/bin/python pipeline/v4/scene.py $e $s > $w/bq_$s.log 2>&1; grep -E "^[A-Za-z]*Error|, line" $w/bq_$s.log | grep -v Deprec | tail -3; done
  for j in $J; do mw; .venv/bin/python pipeline/v4/cam.py $e/shots.py ${j%%:*} "[${j##*:}]" 25 14 $w/q 2>&1 | grep -E "^[A-Za-z]*Error|, line"; done
  cd $w/q; f=$(ls *_????.png 2>/dev/null); a=""; k=0; for i in $f; do a="$a -i $i"; k=$((k+1)); done; [ $k -gt 1 ] && ffmpeg -v error -y $a -filter_complex hstack=$k s.png; cd /home/user/Micro-build-; echo "QUICK $n $J $(( $(date +%s)-t0 )) s"; rm -rf $w/qcache $w/q*.blend*; done
+ rm -rf $w/qcache
