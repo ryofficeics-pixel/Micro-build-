@@ -163,7 +163,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 155 | Floating graphite | Can something float forever with no power? | Diamagnetism pushes away | scripted |
 | 156 | Magnet cannon | Slow ball in: why does a fast one come out? | Magnetic energy turns into speed | scripted |
 | 157 | Shake torch | Can shaking make light? | A moving magnet drives a current | scripted |
-| 158 | Lamp with no wire | Can a lamp glow with no wire? | A changing field crosses the gap | planned |
+| 158 | Lamp with no wire | Can a lamp glow with no wire? | A changing field crosses the gap | scripted |
 | 159 | Metal cage | Why does the radio go silent in here? | Charges in metal cancel the field | planned |
 | 160 | Cup speaker | Can a paper cup play music? | Coil and magnet shake the air | planned |
 | 161 | Solar cell | How does sunlight turn a wheel? | Light sets charges moving | planned |
