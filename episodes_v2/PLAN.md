@@ -193,7 +193,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 185 | Lightning jar | Can a jar store lightning? | Capacitor: charges held apart | planned |
 | 186 | Two hot wires | Can a flame push electricity? | Seebeck effect | scripted |
 | 187 | Hot magnet | Can heat switch a magnet off? | Curie point | scripted |
-| 188 | Superconductor | What pins this magnet in mid-air? | Flux pinning | planned |
+| 188 | Superconductor | What pins this magnet in mid-air? | Flux pinning | scripted |
 | 189 | Jumping ring | What makes this ring jump? | Lenz's law | scripted |
 | 190 | Squeezed crystal | Can a squeeze make a spark? | Piezoelectricity | planned |
 | 191 | Shiny disc | Why is there a rainbow on a disc? | Diffraction | planned |
@@ -206,7 +206,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 198 | Two dishes, one heater | Can heat jump across a gap? | Infrared travels like light | scripted |
 | 199 | Greenhouse jar | Why is it hotter under glass? | Light gets in, heat stays | planned |
 | 200 | Two lenses | How do two bits of glass bring far things near? | Telescope | planned |
-| 201 | Dust in a tube | Can sound build hills? | Standing sound waves in a tube | planned |
+| 201 | Dust in a tube | Can sound build hills? | Standing sound waves in a tube | scripted |
 | 202 | Half a string | Why does half a string sound higher? | String length sets the note | planned |
 | 203 | Bell in a vacuum | Can you hear without air? | Sound needs something to travel in | planned |
 | 204 | Echo wall | How does a bat see in the dark? | Echo time tells distance | planned |

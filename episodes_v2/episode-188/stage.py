@@ -15,7 +15,7 @@ def set_(G):
     # tray: floor and four walls of foam, disc of black ceramic in it, two clips
     hx,hy,w=.86,.72,.14; S=[K.box('floor',(2*hx+2*w-.004,2*hy+2*w-.004,.20),(0,0,ZA-.03),foam,.03)]
     for s in(-1,1): S+=[K.box(f'wx{s}',(w,2*hy+2*w,.46),(s*(hx+w/2),0,ZA+.11),foam,.03),K.box(f'wy{s}',(2*hx+.02,w-.01,.45),(0,s*(hy+w/2),ZA+.11),foam,.03)]
-    puck=K.lathe('puck',[(0,0),(.50,0),(.53,.03),(.53,HP-.10),(.50,HP-.07),(0,HP-.07)],K.mat('ceram',(.022,.022,.026),rough=.62,bump=(18,.15)),(0,0,ZA+.07),72); S.append(puck)
+    puck=K.lathe('puck',[(0,0),(.50,0),(.53,.03),(.53,HP-.10),(.50,HP-.07),(0,HP-.07)],K.mat('ceram',(.030,.030,.036),rough=.62,bump=(18,.15)),(0,0,ZA+.07),72); S.append(puck)
     for s in(-1,1): S+=[K.box(f'clip{s}',(.16,.10,.035),(s*.56,0,ZA+HP+.012),br,.012),K.box(f'cleg{s}',(.035,.094,.34),(s*.60,0,ZA+HP-.155),br,.01)]
     for s in(-1,1): S+=[K.cyl(f'axle{s}',.07,1.02,(s*(hx+w+.48),0,ZA),br,(0,math.pi/2,0),.01,32),K.cyl(f'hub{s}',.19,.07,(s*(hx+w+.035),0,ZA),br,(0,math.pi/2,0),.02,40)]
     S+=[K.cyl('wheel',.34,.10,(1.98,0,ZA),wd,(0,math.pi/2,0),.03,56),K.cyl('crank',.045,.30,(2.14,0,ZA+.24),br,(0,math.pi/2,0),.015,24)]
@@ -41,7 +41,7 @@ def set_(G):
     ride(K,pd,Pm)
     for j,y in enumerate((-.56,-1.6)): K.tube(f'thr{j}',np.array([np.linspace((0,y,ZA+HP+GAP/2+.08)+wood_at(f),(0,y,ZA+9.)+wood_at(f),5) for f in TT]),.011,co)
     # cold mist rolling over the rim and down
-    pm=puffmat(K,e=.55); sph=[(max(1e-4,math.sin(a)),-math.cos(a)) for a in np.linspace(0,math.pi,20)]; rg=np.random.default_rng(4); n=90; LF=66.
+    pm=puffmat(K,e=.55); sph=[(max(1e-4,math.sin(a)),-math.cos(a)) for a in np.linspace(0,math.pi,20)]; rg=np.random.default_rng(4); n=72; LF=66.
     for j in range(n):
         o=K.lathe(f'mist{j}',sph,pm,(0,0,0),24); o.visible_shadow=False; off=j*LF/n
         for f in TT:
@@ -49,7 +49,7 @@ def set_(G):
             u=e/LF; dn=turn(f)>1.2
             if dn: x,y,z=ux*(.75+.5*u),uy*(.65+.5*u),ZA-.42-1.55*u**1.3
             else: out=.72+.55*sm(0,.35,u)+.50*u; x,y=ux*q*out,uy*q*out; z=ZA+.36-.02*u-(ZA+.22)*sm(.20,1.,u)**1.2
-            r=.10+.24*u; a=.13*am*math.sin(math.pi*min(1,u*1.0))**.8; o.location=(x,y,max(z,.12)); o.scale=(r*1.5,r*1.5,r*.7); o.color=(1,1,1,a)
+            r=.22+.34*u; a=.10*am*math.sin(math.pi*min(1,u*1.0))**.8; o.location=(x,y,max(z,.12)); o.scale=(r*1.5,r*1.5,r*.7); o.color=(1,1,1,a)
             for k in('location','scale','color'): o.keyframe_insert(k,frame=f)
 def faces(G,shot): watch(G,150,True)
 if __name__=='__main__': print([(f,round(math.degrees(turn(f))),round(lvl(f),2),wood_at(f).round(2).tolist()) for f in(1,150,200,256,270,285,300,372,400,440,500,540,590)])
