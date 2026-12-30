@@ -5,7 +5,7 @@ STORY=[('A',1,120,[("What is holding him up there?",["WHAT IS HOLDING HIM","*UP 
  ('Y',1,76,[("So why is there a cliff edge?",["SO WHY IS THERE","*A CLIFF EDGE?"])],None)]
 EXPL=[("Here's why. A magnet's field is crowded at its tips, and thins out fast.",["HERE'S WHY.","A MAGNET'S FIELD","IS CROWDED AT ITS TIPS,","*AND THINS OUT FAST."]),
  ("That field turns the steel clip into a magnet too. So the two pull together.",["THAT FIELD TURNS","THE STEEL CLIP","*INTO A MAGNET TOO.","SO THE TWO","PULL TOGETHER."]),
- ("Go from two millimetres to four, and only a fifth of the pull is left.",["GO FROM 2 MILLIMETRES","TO 4,","*AND ONLY A FIFTH","OF THE PULL IS LEFT."]),
+ ("Go from two millimetres to four, and only a fifth of the pull is left.",["GO FROM 2 MILLIMETERS","TO 4,","*AND ONLY A FIFTH","OF THE PULL IS LEFT."]),
  ("One step too far, and gravity wins.",["ONE STEP TOO FAR,","*AND GRAVITY WINS."]),
  ("It's why a fridge door snaps shut, right at the last moment.",["IT'S WHY","A FRIDGE DOOR","*SNAPS SHUT,","RIGHT AT THE LAST MOMENT."]),
  ("Try it. Tie a paper clip to a thread, and float it under a magnet.",["*TRY IT.","TIE A PAPER CLIP","TO A THREAD,","AND FLOAT IT","UNDER A MAGNET."])]
