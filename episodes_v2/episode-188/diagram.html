@@ -1,0 +1,18 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const DK='#2b3038',ICE='#8fd0ee';
+const mag=(x,y,w=230)=>{rect(x-w/2,y-34,w/2,68,RED,0);rect(x,y-34,w/2,68,BLUE,0);rect(x-w/2,y-34,w,68,null,8,INK,9);txt('N',x-w/4,y+2,44,'#fff');txt('S',x+w/4,y+2,44,'#fff')};
+const magv=(x,y,w=260)=>{rect(x-w/2,y-70,w,70,RED,0);rect(x-w/2,y,w,70,BLUE,0);rect(x-w/2,y-70,w,140,null,10,INK,9)};
+const puck=(x,y,w=460,h=110)=>rect(x-w/2,y-h/2,w,h,DK,18,INK,9);
+const flakes=(r,n,x0,y0,w,h)=>{for(let i=0;i<n;i++){let x=x0+w*((i*.618+.1*Math.sin(r+i))%1),y=y0+h*((i*.755+r*.12)%1);for(let a=0;a<3;a++)line([[x-13*Math.cos(a*1.047),y-13*Math.sin(a*1.047)],[x+13*Math.cos(a*1.047),y+13*Math.sin(a*1.047)]],ICE,4)}};
+const flow=(P,c,w,r,u=1)=>{let n=Math.max(2,Math.floor(P.length*u));X.save();X.setLineDash([24,16]);X.lineDashOffset=-90*r;X.beginPath();X.moveTo(...P[0]);for(let p of P.slice(1,n))X.lineTo(...p);X.strokeStyle=c;X.lineWidth=w;X.stroke();X.restore()};
+// field lines from the magnet, b = how much they are pushed out sideways; the pinned ones run straight through
+const fieldl=(x,ym,yp,b,pin,r)=>{for(let s of[-1,1])for(let i=0;i<4;i++){let P=[],q=26+34*i;for(let t=0;t<=1.001;t+=.02){let y=ym+70+(yp+170-ym-70)*t,g=Math.exp(-(((y-yp)/120)**2)),fan=1+1.0*t;P.push([x+s*(q*fan*(1-b*g)+b*g*(260+16*i)+0),y])}flow(P,GRN,7,r)}if(pin>0)for(let i of[-1.5,-.5,.5,1.5]){al(pin,()=>flow([[x+i*62,ym+70],[x+i*62,yp+200]],YEL,11,r))}};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('SUPERCONDUCTOR',S(0,.3,R));flakes(r,16,140,540,800,640);puck(500,860,480,150);txt('disc',500,862,60,'#fff');let u=k(.1,.5);rect(850,560,56,440,'#fff',28,INK,9);rect(860,700+280*u-10,36,1000-(700+280*u)+0,BLUE,16);disc(878,1010,48,BLUE,INK,9);txt(Math.round(20-216*u)+' °C',500,1150,80,BLUE)},
+ (r,d,k)=>{head('NOTHING SLOWS IT',S(0,.4,r));puck(540,830,760,240);X.save();X.beginPath();X.ellipse(540,830,300,70,0,0,7);X.setLineDash([]);X.strokeStyle='#4a5564';X.lineWidth=34;X.stroke();X.restore();for(let i=0;i<10;i++){let a=i*.6283+2.6*r;disc(540+300*Math.cos(a),830+70*Math.sin(a),19,YEL,INK,5)}al(k(.35,.5),()=>txt('on and on',540,1090,64,INK))},
+ (r,d,k)=>{head('FIELD PUSHED OUT',S(0,.4,r));puck(540,960,460,120);fieldl(540,690,960,k(.1,.55),0,r);magv(540,650);al(k(.55,.7),()=>txt('field',890,1130,54,GRN))},
+ (r,d,k)=>{head('STUCK THREADS',S(0,.4,r));puck(540,960,460,120);fieldl(540,690,960,1,k(.15,.5),r);magv(540,650)},
+ (r,d,k)=>{head('LIKE PINS',S(0,.4,r));puck(540,1000,520,150);let y=700+7*Math.sin(3*r);for(let i of[-1.5,-.5,.5,1.5]){let x=540+i*74;line([[x,y+66],[x,1040]],YEL,15);line([[x,y+66],[x,1040]],'#fff6',4);disc(x,1040,17,RED,INK,5)}magv(540,y-0)},
+ (r,d,k)=>{head('IT CAN ONLY SPIN',S(0,.4,r));at(540,850,()=>{X.rotate(Math.PI*k(.05,.35));puck(0,130,460,110);for(let i of[-1.5,-.5,.5,1.5])line([[i*62,-30],[i*62,150]],YEL,10);magv(0,-100,230)});al(k(.4,.55),()=>{let a=3*r,P=[];for(let i=0;i<=40;i++){let t=a+i*.125;P.push([540+200*Math.cos(t),955+46*Math.sin(t)])}line(P,GRN,12);disc(...P[40],17,GRN,INK,5)})}
+])}
+</script>
