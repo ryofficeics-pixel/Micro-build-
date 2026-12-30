@@ -195,7 +195,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 187 | Hot magnet | Can heat switch a magnet off? | Curie point | scripted |
 | 188 | Superconductor | What pins this magnet in mid-air? | Flux pinning | scripted |
 | 189 | Jumping ring | What makes this ring jump? | Lenz's law | scripted |
-| 190 | Squeezed crystal | Can a squeeze make a spark? | Piezoelectricity | planned |
+| 190 | Squeezed crystal | Can a squeeze make a spark? | Piezoelectricity | scripted |
 | 191 | Shiny disc | Why is there a rainbow on a disc? | Diffraction | planned |
 | 192 | Two slits | Can light plus light make dark? | Interference | planned |
 | 193 | Charged plate and lamp | Can light knock charge away? | Photoelectric effect | planned |
@@ -208,7 +208,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 200 | Two lenses | How do two bits of glass bring far things near? | Telescope | planned |
 | 201 | Dust in a tube | Can sound build hills? | Standing sound waves in a tube | scripted |
 | 202 | Half a string | Why does half a string sound higher? | String length sets the note | planned |
-| 203 | Bell in a vacuum | Can you hear without air? | Sound needs something to travel in | planned |
+| 203 | Bell in a vacuum | Can you hear without air? | Sound needs something to travel in | scripted |
 | 204 | Echo wall | How does a bat see in the dark? | Echo time tells distance | planned |
 | 205 | Bow wave | Why does a boat drag a V behind it? | Faster than its own waves | planned |
 | 206 | Foam room | Where does a shout go? | Porous walls turn sound into heat | planned |
