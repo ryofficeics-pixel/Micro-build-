@@ -1,0 +1,19 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const IRC='#d8402f',AL='#aab6bf';
+const ball=(x,y,q,r)=>{disc(x,y,q*1.35+3*Math.sin(5*r),'rgba(240,120,60,.25)');disc(x,y,q,'#ef6a3a',INK,9)};
+// dish with its hollow side to the right (s=1) or left (s=-1); vertex at x,y
+const dish=(x,y,s,R=230,F=150)=>{let P=[];for(let i=-20;i<=20;i++){let t=i/20*R;P.push([x+s*t*t/(4*F),y+t])}line(P,INK,26);line(P,AL,14)};
+const wav=(x0,y0,x1,y1,c,r,w=9,am=11)=>{let L=Math.hypot(x1-x0,y1-y0),a=Math.atan2(y1-y0,x1-x0),P=[];for(let s=0;s<=L;s+=5){let v=am*Math.sin(s/9-11*r)*Math.min(1,s/25,(L-s)/25+.01);P.push([x0+s*Math.cos(a)-v*Math.sin(a),y0+s*Math.sin(a)+v*Math.cos(a)])}if(P.length>1)line(P,c,w)};
+const match=(x,y,l,r)=>{rect(x-9,y,18,170,'#d9b27a',3,INK,5);disc(x,y,20,l>0?INK:RED,INK,5);if(l>0){let w=10*Math.sin(9*r);X.beginPath();X.moveTo(x-24*l,y);X.quadraticCurveTo(x-40*l,y-60*l,x+w*.4,y-(130+w)*l);X.quadraticCurveTo(x+40*l,y-60*l,x+24*l,y);X.closePath();X.fillStyle=YEL;X.fill();X.strokeStyle=RED;X.lineWidth=7;X.stroke()}};
+const dash2=(P,c,w,r)=>{X.save();X.setLineDash([26,18]);X.lineDashOffset=-120*r;X.beginPath();X.moveTo(...P[0]);for(let p of P.slice(1))X.lineTo(...p);X.strokeStyle=c;X.lineWidth=w;X.lineJoin='round';X.stroke();X.restore()};
+// rays from the hot spot at one focus to the other; u1 = how far the first half is drawn, u2 the second
+const setup=(r,u1,u2,m)=>{let y=820,F=150,xl=150,xr=930;if(u1>0)al(u1,()=>{for(let t of[-200,-120,120,200]){let x=xl+t*t/(4*F);dash2([[xl+F,y],[x,y+t],[xr-t*t/(4*F),y+t]],IRC,9,r)}});if(u2>0)al(u2,()=>{for(let t of[-200,-120,120,200])dash2([[xr-t*t/(4*F),y+t],[xr-F,y]],IRC,9,r)});dish(xl,y,1);dish(xr,y,-1);ball(xl+F,y,44,r);match(xr-F,y,m,r)};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('HOT THINGS SHINE',S(0,.3,R));for(let i=0;i<8;i++){let t=i*.7854+.2;wav(540+150*Math.cos(t),820+150*Math.sin(t),540+(170+190*k(.1,.5))*Math.cos(t),820+(170+190*k(.1,.5))*Math.sin(t),IRC,r+i)}ball(540,820,120,r)},
+ (r,d,k)=>{head('INFRARED',S(0,.4,r));let C=['#7a4fc0','#3f7fd0','#3aa655','#f0c020','#ef7d20','#d8402f'];C.forEach((c,i)=>rect(150+i*62,640,63,170,c));let g=X.createLinearGradient(522,0,930,0);g.addColorStop(0,'#8f2a20');g.addColorStop(1,'#3a1411');rect(522,640,408,170,g,0);rect(150,640,780,170,null,6,INK,10);txt('we see',336,590,54,INK);al(k(.3,.45),()=>txt('infrared',726,590,54,IRC));at(336,970,()=>{X.beginPath();X.ellipse(0,0,100,54,0,0,7);X.fillStyle='#fff';X.fill();X.strokeStyle=INK;X.lineWidth=9;X.stroke();disc(0+16*Math.sin(2*r),0,36,BLUE,INK,6);disc(16*Math.sin(2*r),0,15,INK)});at(726,970,()=>{X.beginPath();X.moveTo(-100,0);X.quadraticCurveTo(0,80,100,0);X.strokeStyle=INK;X.lineWidth=11;X.stroke();for(let i=-2;i<=2;i++)line([[i*38,34-Math.abs(i)*9],[i*46,66-Math.abs(i)*14]],INK,8)});for(let i=0;i<2;i++)wav(560,1110+i*70,890,1110+i*70,IRC,r+i)},
+ (r,d,k)=>{head('A STRAIGHT BEAM',S(0,.4,r));setup(r,k(.1,.4),0,0)},
+ (r,d,k)=>{head('INTO ONE SPOT',S(0,.4,r));setup(r,1,k(.1,.4),0);al(k(.45,.6),()=>{X.strokeStyle=YEL;X.lineWidth=10;X.beginPath();X.arc(780,820,58+8*Math.sin(6*r),0,7);X.stroke()})},
+ (r,d,k)=>{head('IT BURNS',S(0,.4,r));for(let t of[-1,-.5,.5,1])dash2([[900,800+t*330],[540,800]],IRC,11,r);X.save();X.translate(540,800);X.scale(2,2);match(0,0,k(.4,.6),r);X.restore()},
+ (r,d,k)=>{head('FROM THE SUN',S(0,.4,r));rect(110,520,860,680,'#141c33',30,INK,10);for(let i=0;i<24;i++)disc(140+800*((i*.618034)%1),550+620*((i*.754878)%1),3.5,'#fff');disc(270,780,120+3*Math.sin(4*r),'#f5b62a','#ffe08a',10);for(let i=0;i<3;i++)wav(420,740+i*50,420+330*k(.05+.05*i,.45+.05*i)+5,740+i*50,'#ff8a5a',r+i);disc(830,790,66,'#3f8fd0','#fff',5);poly([[800,755],[845,745],[860,785],[820,805]],'#4aa85a');al(k(.45,.6),()=>txt('8 minutes',560,1090,64,'#ffd980'))}
+])}
+</script>
