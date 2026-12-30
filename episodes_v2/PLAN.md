@@ -135,7 +135,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 127 | Pendulum wave | How do twelve balls turn into a snake? | Each length keeps its own time | done (44.0 s, 19.7 MB) |
 | 128 | Foucault pendulum | Can a swing prove that the Earth turns? | The swing keeps its direction | done (47.1 s, 19.8 MB) |
 | 129 | Double pendulum | Why can't anyone predict this swing? | Chaos: tiny differences grow | done (45.9 s, 20.0 MB) |
-| 130 | Heavy ball and nose | Would you dare to stand here? | A free swing never comes back higher | scripted |
+| 130 | Heavy ball and nose | Would you dare to stand here? | A free swing never comes back higher | done (46.4 s, 19.9 MB) |
 | 131 | Chain fountain | Why does this chain leap out of the glass? | The links kick off the pile | scripted |
 | 132 | Rope round a post | Can a tiny bead hold up a giant weight? | Rope friction multiplies with every turn | scripted |
 | 133 | Arch bridge | Can a bridge stand with no glue? | Weight squeezes the stones together | scripted |
