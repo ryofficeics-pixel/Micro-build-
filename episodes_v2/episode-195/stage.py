@@ -47,7 +47,7 @@ def set_(G):
             for i,j,x,y in XY:
                 z,ax,an=coin(i,j,f); k=np.array([math.cos(ax),math.sin(ax),0]); c,s=math.cos(an),math.sin(an); v=V0*c+np.cross(k,V0)*s+np.outer(V0@k,k)*(1-c); A.append(v+[x,y,ZB+h+.006+z+(abs(s)*0)])
             fr.append(np.concatenate(A))
-        o=K.mesh(nm,fr[0],[tuple(q+len(V0)*c for q in p) for c in range(n*n) for p in F0],mt); K.anim(o,fr)
+        o=K.mesh(nm,fr[0],[tuple(q+len(V0)*c for q in p) for c in range(n*n) for p in F0],mt,False); K.anim(o,fr)
     cloud('coinsg',vg,fg,go); cloud('coinsb',vb,fb,bk)
     c=[]; mm=20; a=np.linspace(0,2*np.pi,mm,endpoint=False); ring=np.stack([np.cos(a),np.sin(a)],1)*(RC-.005)
     for f in TT:

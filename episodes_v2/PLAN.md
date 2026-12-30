@@ -200,7 +200,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 192 | Two slits | Can light plus light make dark? | Interference | planned |
 | 193 | Charged plate and lamp | Can light knock charge away? | Photoelectric effect | planned |
 | 194 | Cloud chamber | What just flew through here? | Particle tracks | planned |
-| 195 | Hundred dice | Nobody knows which. How do we know how many? | Half-life | scripted |
+| 195 | Hundred coins | Can pure chance be a clock? | Half-life | scripted |
 | 196 | Glow star | Where does it keep the light? | Phosphorescence stores energy | planned |
 | 197 | Road mirage | Is that water, or hot air? | Warm air bends light | planned |
 | 198 | Two dishes, one heater | Can heat jump across a gap? | Infrared travels like light | scripted |
