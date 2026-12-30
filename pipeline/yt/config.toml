@@ -1,0 +1,12 @@
+# YouTube uploader settings (no secrets here; those are in GitHub > Settings > Secrets > Actions)
+channel_id = "UCluss00qbsQK3gIYAsV090w"             # @seennema7732; refuses to post anywhere else
+drive_folder = "1tQUeurdpba8EEzi7lcfVbll27mMIysvE"
+mode = "trial"                 # trial: Eps 1-3 go up private, then it waits. live: makes those public, then posts new ones publicly
+trial_episodes = 3
+made_for_kids = "unset"        # operator must choose: "yes" or "no". Nothing is posted while unset
+skip = []                      # episode numbers never to post
+category = "28"                # Science & Technology
+language = "en"
+
+[episode.1]                    # Ep 1 has no ep.json in the repository
+lines = ["Could one sheet of paper hold you?", "Here's why. Flat paper is thin, so it bends.", "Folded, it stands eighty times taller.", "And stiffness grows with height, squared."]

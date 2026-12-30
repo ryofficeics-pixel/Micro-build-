@@ -1,0 +1,24 @@
+# Posts one Micro Build episode per run, twice a day. Works only from the default branch; the code and episode list come from the work branch.
+name: YouTube
+on:
+  schedule:            # UTC
+    - cron: '7 11 * * *'
+    - cron: '7 23 * * *'
+  workflow_dispatch:
+    inputs:
+      action: {description: 'check = test only, post = post the next one now', type: choice, options: [check, post], default: check}
+permissions: {contents: read}
+concurrency: {group: youtube, cancel-in-progress: false}
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: ccr-1b6e8146-lxehy7, sparse-checkout: "pipeline/yt\nepisodes_v2", persist-credentials: false}
+      - run: python3 -m pipeline.yt.post ${{ github.event_name == 'workflow_dispatch' && inputs.action != 'post' && '--check' || '' }}
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          DRIVE_REFRESH_TOKEN: ${{ secrets.DRIVE_REFRESH_TOKEN }}
