@@ -191,10 +191,10 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 183 | Light mill | Can light push a wheel? | Warm faces kick thin air harder | scripted |
 | 184 | Kelvin's dripper | Can dripping water make a spark? | Charge separates and feeds itself | planned |
 | 185 | Lightning jar | Can a jar store lightning? | Capacitor: charges held apart | planned |
-| 186 | Two hot wires | Can a flame push electricity? | Seebeck effect | planned |
+| 186 | Two hot wires | Can a flame push electricity? | Seebeck effect | scripted |
 | 187 | Hot magnet | Can heat switch a magnet off? | Curie point | scripted |
 | 188 | Superconductor | What pins this magnet in mid-air? | Flux pinning | planned |
-| 189 | Jumping ring | Why does this ring jump? | Lenz's law | planned |
+| 189 | Jumping ring | What makes this ring jump? | Lenz's law | scripted |
 | 190 | Squeezed crystal | Can a squeeze make a spark? | Piezoelectricity | planned |
 | 191 | Shiny disc | Why is there a rainbow on a disc? | Diffraction | planned |
 | 192 | Two slits | Can light plus light make dark? | Interference | planned |
