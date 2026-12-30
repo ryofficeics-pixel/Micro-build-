@@ -1,0 +1,427 @@
+{
+ "dur": 37.933,
+ "out": "MICRO_BUILD_EP189.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "X",
+   250,
+   51,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   115,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   126,
+   83,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   234,
+   104,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   362,
+   92,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   622
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   484,
+   71,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "What makes this ring jump?",
+   [
+    [
+     "WHAT MAKES",
+     0
+    ],
+    [
+     "THIS RING JUMP?",
+     1
+    ]
+   ]
+  ],
+  [
+   1.892,
+   "A coil, an iron rod, and a metal ring.",
+   [
+    [
+     "A COIL, AN IRON ROD,",
+     0
+    ],
+    [
+     "AND A METAL RING.",
+     1
+    ]
+   ]
+  ],
+  [
+   5.716,
+   "Close the switch. The ring jumps!",
+   [
+    [
+     "CLOSE THE SWITCH...",
+     0
+    ],
+    [
+     "THE RING JUMPS!",
+     1
+    ]
+   ]
+  ],
+  [
+   8.482,
+   "Nothing touched it! Look again, slowly.",
+   [
+    [
+     "NOTHING TOUCHED IT!",
+     0
+    ],
+    [
+     "LOOK AGAIN, SLOWLY.",
+     1
+    ]
+   ]
+  ],
+  [
+   11.952,
+   "Now a ring with a gap... it stays put.",
+   [
+    [
+     "NOW A RING WITH A GAP...",
+     0
+    ],
+    [
+     "IT STAYS PUT.",
+     1
+    ]
+   ]
+  ],
+  [
+   14.983,
+   "Here's why. Switched on, the coil becomes a magnet.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "SWITCHED ON, THE COIL",
+     0
+    ],
+    [
+     "BECOMES A MAGNET.",
+     1
+    ]
+   ]
+  ],
+  [
+   18.651,
+   "That sudden change drives a current round the ring.",
+   [
+    [
+     "THAT SUDDEN CHANGE",
+     0
+    ],
+    [
+     "DRIVES A CURRENT.",
+     1
+    ]
+   ]
+  ],
+  [
+   21.542,
+   "Now the ring is a magnet too. And it always pushes back.",
+   [
+    [
+     "NOW THE RING IS A MAGNET.",
+     0
+    ],
+    [
+     "IT ALWAYS PUSHES BACK.",
+     1
+    ]
+   ]
+  ],
+  [
+   25.484,
+   "Two magnets, face to face. Up it goes!",
+   [
+    [
+     "TWO MAGNETS, FACE TO FACE:",
+     0
+    ],
+    [
+     "UP IT GOES!",
+     1
+    ]
+   ]
+  ],
+  [
+   28.751,
+   "With a gap, the current can't go round. So, no push.",
+   [
+    [
+     "WITH A GAP,",
+     0
+    ],
+    [
+     "THE CURRENT CAN'T GO ROUND.",
+     0
+    ],
+    [
+     "NO PUSH.",
+     1
+    ]
+   ]
+  ],
+  [
+   32.728,
+   "Some fast trains brake this way, without touching.",
+   [
+    [
+     "SOME FAST TRAINS BRAKE",
+     0
+    ],
+    [
+     "THIS WAY, WITHOUT TOUCHING.",
+     1
+    ]
+   ]
+  ],
+  [
+   35.882,
+   "How would you make it jump higher?",
+   [
+    [
+     "HOW WOULD YOU",
+     0
+    ],
+    [
+     "MAKE IT JUMP HIGHER?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   1.7,
+   {}
+  ],
+  [
+   "whoosh",
+   5.533,
+   {}
+  ],
+  [
+   "step",
+   7.133,
+   {
+    "g": 0.6
+   }
+  ],
+  [
+   "whoosh",
+   7.167,
+   {
+    "d": 0.3,
+    "g": 0.5
+   }
+  ],
+  [
+   "thud",
+   7.433,
+   {
+    "g": 0.35
+   }
+  ],
+  [
+   "whoosh",
+   8.3,
+   {}
+  ],
+  [
+   "step",
+   9.367,
+   {
+    "g": 0.5
+   }
+  ],
+  [
+   "whoosh",
+   9.433,
+   {
+    "d": 1.6,
+    "g": 0.4
+   }
+  ],
+  [
+   "whoosh",
+   11.767,
+   {}
+  ],
+  [
+   "step",
+   13.033,
+   {
+    "g": 0.6
+   }
+  ],
+  [
+   "whoosh",
+   14.833,
+   {}
+  ],
+  [
+   "whoosh",
+   18.501,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   21.392,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   25.334,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   28.601,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   32.578,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   35.567,
+   {}
+  ],
+  [
+   "step",
+   37.5,
+   {
+    "g": 0.5
+   }
+  ],
+  [
+   "thud",
+   37.8,
+   {
+    "g": 0.3
+   }
+  ]
+ ],
+ "capy": {}
+}

@@ -1,0 +1,405 @@
+{
+ "dur": 37.767,
+ "out": "MICRO_BUILD_EP176.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "X",
+   372,
+   73,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   105,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   122,
+   83,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   240,
+   91,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   374,
+   81,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   617
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   496,
+   83,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Can tiny puffs move a giant?",
+   [
+    [
+     "CAN TINY PUFFS",
+     0
+    ],
+    [
+     "MOVE A GIANT?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.657,
+   "A heavy iron ball. One little puff of air.",
+   [
+    [
+     "A HEAVY IRON BALL.",
+     0
+    ],
+    [
+     "ONE LITTLE PUFF OF AIR.",
+     1
+    ]
+   ]
+  ],
+  [
+   6.157,
+   "Puff! The ball hardly moves.",
+   [
+    [
+     "PUFF!",
+     0
+    ],
+    [
+     "THE BALL HARDLY MOVES.",
+     1
+    ]
+   ]
+  ],
+  [
+   8.924,
+   "But keep puffing, always at the right time...",
+   [
+    [
+     "BUT KEEP PUFFING,",
+     0
+    ],
+    [
+     "ALWAYS AT THE RIGHT TIME...",
+     1
+    ]
+   ]
+  ],
+  [
+   11.958,
+   "Twenty puffs later, look at it go!",
+   [
+    [
+     "TWENTY PUFFS LATER,",
+     0
+    ],
+    [
+     "LOOK AT IT GO!",
+     1
+    ]
+   ]
+  ],
+  [
+   14.583,
+   "Here's why. A hanging ball swings with its own beat.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "A HANGING BALL SWINGS",
+     0
+    ],
+    [
+     "WITH ITS OWN BEAT.",
+     1
+    ]
+   ]
+  ],
+  [
+   18.341,
+   "Small swing or bigger swing, the beat stays the same.",
+   [
+    [
+     "SMALL SWING OR BIGGER,",
+     0
+    ],
+    [
+     "THE BEAT STAYS THE SAME.",
+     1
+    ]
+   ]
+  ],
+  [
+   22.02,
+   "Puff as it moves away, and it gets a bit faster.",
+   [
+    [
+     "PUFF AS IT MOVES AWAY:",
+     0
+    ],
+    [
+     "IT GETS A BIT FASTER.",
+     1
+    ]
+   ]
+  ],
+  [
+   25.235,
+   "Do it on every swing, and all the little bits add up.",
+   [
+    [
+     "ON EVERY SWING,",
+     0
+    ],
+    [
+     "THE LITTLE BITS ADD UP.",
+     1
+    ]
+   ]
+  ],
+  [
+   28.684,
+   "Puff when it's coming at you, and you slow it down.",
+   [
+    [
+     "PUFF WHEN IT'S COMING?",
+     0
+    ],
+    [
+     "YOU SLOW IT DOWN.",
+     1
+    ]
+   ]
+  ],
+  [
+   32.145,
+   "This is resonance. It's how you push a swing.",
+   [
+    [
+     "THIS IS RESONANCE.",
+     0
+    ],
+    [
+     "IT'S HOW YOU PUSH A SWING.",
+     1
+    ]
+   ]
+  ],
+  [
+   35.344,
+   "What else moves with its own beat?",
+   [
+    [
+     "WHAT ELSE MOVES",
+     0
+    ],
+    [
+     "WITH ITS OWN BEAT?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   2.433,
+   {}
+  ],
+  [
+   "whoosh",
+   5.933,
+   {}
+  ],
+  [
+   "whoosh",
+   6.4,
+   {
+    "d": 0.4,
+    "g": 0.7
+   }
+  ],
+  [
+   "whoosh",
+   8.7,
+   {}
+  ],
+  [
+   "whoosh",
+   8.933,
+   {
+    "d": 0.35,
+    "g": 0.5
+   }
+  ],
+  [
+   "whoosh",
+   9.7,
+   {
+    "d": 0.35,
+    "g": 0.5
+   }
+  ],
+  [
+   "whoosh",
+   10.467,
+   {
+    "d": 0.35,
+    "g": 0.5
+   }
+  ],
+  [
+   "whoosh",
+   11.733,
+   {}
+  ],
+  [
+   "whoosh",
+   12.4,
+   {
+    "d": 0.6,
+    "g": 0.5
+   }
+  ],
+  [
+   "whoosh",
+   14.433,
+   {}
+  ],
+  [
+   "whoosh",
+   18.191,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   21.87,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   25.085,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   28.534,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   31.995,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   35.0,
+   {}
+  ]
+ ],
+ "capy": {}
+}

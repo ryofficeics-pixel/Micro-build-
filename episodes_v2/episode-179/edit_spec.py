@@ -2,7 +2,7 @@ STORY=[('X',452,104,[("Can one stick lift a jar of rice?",["CAN ONE STICK","*LIF
  ('W',1,116,[("A jar full of rice, and a plain stick.",["A JAR FULL OF RICE,","*AND A PLAIN STICK."])],None),
  ('A',122,106,[("Push the stick deep into the rice.",["PUSH THE STICK","*DEEP INTO THE RICE."])],None),
  ('X',234,117,[("Then press the rice down, nice and tight.",["THEN PRESS THE RICE DOWN,","*NICE AND TIGHT."])],None),
- ('C',352,100,[("Now pull. Whoa! The jar comes too!",["NOW PULL.","*WHOA! THE JAR COMES TOO!"])],None)]
+ ('C',352,128,[("Now pull. Whoa! The jar comes too!",["NOW PULL.","*WHOA! THE JAR COMES TOO!"])],None)]
 EXPL=[("Here's why. Loose grains have gaps between them.",["HERE'S WHY.","LOOSE GRAINS","*HAVE GAPS BETWEEN THEM."]),
  ("So they roll aside, and a stick slides right out.",["THEY ROLL ASIDE,","*AND THE STICK SLIDES OUT."]),
  ("Press them, and the gaps close. Now nobody can move.",["PRESS THEM: THE GAPS CLOSE.","*NOW NOBODY CAN MOVE."]),

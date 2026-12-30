@@ -1,7 +1,7 @@
 STORY=[('X',258,90,[("Can a flame push electricity?",["CAN A FLAME","*PUSH ELECTRICITY?"])],None),
  ('W',1,120,[("A copper and a nickel wire, twisted.",["COPPER AND NICKEL WIRE,","*TWISTED AT THE TIP."])],None),
  ('A',124,117,[("Light a flame under it. The needle moves!",["LIGHT A FLAME UNDER IT...","*THE NEEDLE MOVES!"])],None),
- ('X',238,112,[("No battery! Hotter tip, stronger push.",["NO BATTERY!","*HOTTER TIP, STRONGER PUSH."])],None),
+ ('X',238,114,[("No battery! Hotter tip, stronger push.",["NO BATTERY!","*HOTTER TIP, STRONGER PUSH."])],None),
  ('C',354,118,[("Blow it out... and the needle falls back.",["BLOW IT OUT...","*AND THE NEEDLE FALLS BACK."])],None)]
 EXPL=[("Here's why. In hot metal, electrons run faster.",["HERE'S WHY.","IN HOT METAL,","*ELECTRONS RUN FASTER."]),
  ("So they spread out, and crowd at the cold end.",["SO THEY SPREAD OUT,","*AND CROWD AT THE COLD END."]),

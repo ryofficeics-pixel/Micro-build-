@@ -1,7 +1,7 @@
 STORY=[('X',250,88,[("What makes this ring jump?",["WHAT MAKES","*THIS RING JUMP?"])],None),
- ('W',1,120,[("A coil, an iron rod, and a metal ring.",["A COIL, AN IRON ROD,","*AND A METAL RING."])],None),
+ ('W',1,124,[("A coil, an iron rod, and a metal ring.",["A COIL, AN IRON ROD,","*AND A METAL RING."])],None),
  ('A',126,100,[("Close the switch. The ring jumps!",["CLOSE THE SWITCH...","*THE RING JUMPS!"])],None),
- ('X',234,112,[("Nothing touched it! Look again, slowly.",["NOTHING TOUCHED IT!","*LOOK AGAIN, SLOWLY."])],None),
+ ('X',234,114,[("Nothing touched it! Look again, slowly.",["NOTHING TOUCHED IT!","*LOOK AGAIN, SLOWLY."])],None),
  ('C',362,112,[("Now a ring with a gap... it stays put.",["NOW A RING WITH A GAP...","*IT STAYS PUT."])],None)]
 EXPL=[("Here's why. Switched on, the coil becomes a magnet.",["HERE'S WHY.","SWITCHED ON, THE COIL","*BECOMES A MAGNET."]),
  ("That sudden change drives a current round the ring.",["THAT SUDDEN CHANGE","*DRIVES A CURRENT."]),
