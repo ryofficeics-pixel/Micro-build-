@@ -1,9 +1,9 @@
 # Posts one Micro Build episode per run, twice a day. Works only from the default branch; the code and episode list come from the work branch.
 name: YouTube
 on:
-  schedule:            # UTC
-    - cron: '7 11 * * *'
-    - cron: '7 23 * * *'
+  schedule:            # UTC. Winter / summer: 11:41 / 12:41 and 18:41 / 19:41 in New York; 16:41 / 17:41 and 23:41 / 00:41 in London
+    - cron: '41 16 * * *'
+    - cron: '41 23 * * *'
   workflow_dispatch:
     inputs:
       action: {description: 'check = test only, post = post the next one now', type: choice, options: [check, post], default: check}
@@ -16,8 +16,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: {ref: ccr-1b6e8146-lxehy7, sparse-checkout: "pipeline/yt\nepisodes_v2", persist-credentials: false}
-      - run: python3 -m pipeline.yt.post ${{ github.event_name == 'workflow_dispatch' && inputs.action != 'post' && '--check' || '' }}
+      - run: |
+          if [ "$EVENT" = schedule ] && [ -z "$YT_REFRESH_TOKEN" ]; then echo "Not connected yet (see pipeline/yt/SETUP.md); nothing to do"; exit 0; fi
+          python3 -m pipeline.yt.post $ARGS
         env:
+          EVENT: ${{ github.event_name }}
+          ARGS: ${{ github.event_name == 'workflow_dispatch' && inputs.action != 'post' && '--check' || '' }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
