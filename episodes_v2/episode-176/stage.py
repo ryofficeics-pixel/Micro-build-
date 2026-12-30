@@ -34,7 +34,7 @@ def set_(G):
     ball=K.lathe('ball',[(max(1e-4,RB*math.sin(a)),-RB*math.cos(a)) for a in np.linspace(0,math.pi,60)],iron,(0,0,0),96); K.key(ball,lambda f:pos(f,L))
     band=K.lathe('band',[(RB+.002,-.05),(RB+.016,-.04),(RB+.016,.04),(RB+.002,.05)],br,(0,0,0),96); K.key(band,lambda f:pos(f,L)); ey=K.lathe('eye',[(0,RB-.02),(.15,RB-.03),(.15,RB+.05),(.06,RB+.08),(.05,RB+.20),(0,RB+.21)],br,(0,0,0),32); K.key(ey,lambda f:pos(f,L))
     K.tube('cord',np.array([np.linspace((0,0,ZT),pos(f,L-RB-.18)[0],6) for f in TT]),.028,co)
-    for s in(-1,1): K.box(f'post{s}',(.20,.20,ZT+.05),(s*2.45,.95,(ZT+.05)/2+.10),wz,.02); K.box(f'pf{s}',(.70,.90,.12),(s*2.45,1.0,.06),wd,.02); K.box(f'arm{s}',(.16,1.14,.16),(s*2.45,.47,ZT+.08),wz,.02)
+    for s in(-1,1): K.box(f'post{s}',(.20,.20,ZT+.05),(s*2.45,.95,(ZT+.05)/2+.10),wz,.02); K.box(f'pf{s}',(.70,.90,.12),(s*2.45,1.0,.06),wd,.02); K.box(f'arm{s}',(.16,1.09,.16),(s*2.45,.485,ZT+.08),wz,.02)
     K.box('beam',(5.2,.20,.18),(0,0,ZT+.10),wd,.02); K.cyl('hook',.09,.10,(0,0,ZT-.02),br,None,.02,32)
     # rubber bulb with a brass nozzle on a stand, blowing to the right
     zc=ZB; P=[(0,-.62),(.12,-.61),(.24,-.54),(.31,-.42),(.33,-.28),(.30,-.13),(.21,-.02),(.11,.04),(.09,.10),(0,.10)]; q0=K.lathe('bulb',P,rub,(0,0,0),64); Vb=np.array([v.co[:] for v in q0.data.vertices]); fr=[]

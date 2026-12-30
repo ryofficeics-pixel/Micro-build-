@@ -37,7 +37,7 @@ def set_(G):
     # presser: a wooden ring round the stick, on two rods
     pr=K.lathe('ring',[(.20,0),(.80,0),(.82,.02),(.82,.12),(.80,.14),(.20,.14),(.18,.12),(.18,.02),(.20,0)],wd,(0,0,0),72); K.key(pr,lambda f:((0,0,.02+press(f)),(0,0,0)))
     for q in(-1,1): o=K.cyl(f'rod{q}',.035,4.2,(0,0,0),br,None,.008,20); K.key(o,lambda f,q=q:((q*.55,0,.02+press(f)+.13+2.1),(0,0,0)))
-    for q in(-1,1): K.box(f'post{q}',(.20,.20,ZBM),(q*1.95,1.05,ZBM/2+.10),wz,.02); K.box(f'pf{q}',(.70,1.4,.12),(q*1.95,.80,.06),wd,.02); K.box(f'arm{q}',(.16,1.26,.16),(q*1.95,.52,ZBM+.05),wz,.02)
+    for q in(-1,1): K.box(f'post{q}',(.20,.20,ZBM),(q*1.95,1.05,ZBM/2+.10),wz,.02); K.box(f'pf{q}',(.70,1.4,.12),(q*1.95,.80,.06),wd,.02); K.box(f'arm{q}',(.16,1.21,.16),(q*1.95,.515,ZBM+.05),wz,.02)
     K.box('beam',(4.2,.20,.18),(0,0,ZBM+.09),wd,.02)
 def faces(G,shot): watch(G,UP+12,True)
 if __name__=='__main__': print([(f,round(level(f),2),round(tip(f),2),round(press(f),2),round(lift(f),2)) for f in(1,150,185,234,262,280,292,320,360,390,420,470)])

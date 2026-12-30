@@ -24,7 +24,7 @@ def set_(G):
     b=K.lathe('ball',[(max(1e-4,RB*math.sin(a)),-RB*math.cos(a)) for a in np.linspace(0,math.pi,40)],im,(0,0,0),64); K.key(b,ball); y=K.lathe('eye',[(0,RB-.01),(.035,RB-.01),(.035,RB+.05),(0,RB+.06)],st,(0,0,0),24); K.key(y,ball)
     K.tube('wire',np.array([np.linspace((0,0,ZP),(lambda a:((L-RB-.05)*math.sin(a),0,ZP-(L-RB-.05)*math.cos(a)))(ang(f)),6) for f in TT]),.019,st)
     # stand of the pendulum
-    K.box('post',(.20,.20,ZP+.02),(-1.55,1.15,(ZP+.02)/2+.08),wz,.02); K.box('pf',(1.2,1.0,.12),(-1.55,1.15,.06),wd,.02); K.box('beam',(1.80,.18,.18),(-.75,1.15,ZP+.10),wd,.02); K.box('arm',(.17,1.30,.17),(.02,.55,ZP+.096),wz,.02); K.cyl('hook',.07,.12,(0,0,ZP+.02),br,None,.02,32)
+    K.box('post',(.20,.20,ZP+.02),(-1.55,1.15,(ZP+.02)/2+.08),wz,.02); K.box('pf',(1.2,1.0,.12),(-1.55,1.15,.06),wd,.02); K.box('beam',(1.75,.18,.18),(-.75,1.15,ZP+.10),wd,.02); K.box('arm',(.17,1.30,.17),(.02,.55,ZP+.096),wz,.02); K.cyl('hook',.07,.12,(0,0,ZP+.02),br,None,.02,32)
     # bar magnet: red half to the ball, blue half behind, in a wooden clamp
     ln=.80; red=K.mat('redm',(.66,.025,.02),rough=.35,coat=.4); blu=K.mat('bluem',(.02,.10,.48),rough=.35,coat=.4); K.box('magr',(ln,.40,.40),(XM+ln/2,0,ZB),red,.03); K.box('magb',(ln,.40,.40),(XM+1.5*ln+.002,0,ZB),blu,.03); xc=XM+1.45*ln
     K.box('clamp',(.30,.62,.60),(xc,0,ZB),wd,.03); K.box('mpost',(.24,.24,ZB-.30),(xc,0,(ZB-.30)/2+.06),wz,.02); K.box('mfoot',(1.0,1.1,.12),(xc,0,.06),wd,.02)
