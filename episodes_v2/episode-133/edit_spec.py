@@ -11,4 +11,4 @@ EXPL=[("Here's why. Each stone is a wedge, wider at the top. It can't slip down 
  ("The Romans built like this. Some of their bridges still stand after two thousand years.",["ROMAN BRIDGES:","*2,000 YEARS OLD."])]
 PAY=('A',390,115,"Which stone would you pull out first?",["WHICH STONE","*WOULD YOU PULL OUT?"])
 CHORDS=[[45,52,57,60],[41,48,53,57],[48,55,60,64],[43,50,55,59]]
-FX=[('thud',0,35/30,dict(g=.45)),('hum',2,.2,dict(f=140,d=2.4,g=.25)),('thud',3,35/30,dict(g=.45)),('chime',4,1.2,dict(f=520,g=.10))]
+FX=[('thud',0,31/30,dict(g=.45)),('hum',2,.2,dict(f=140,d=2.4,g=.25)),('thud',3,31/30,dict(g=.45)),('chime',4,1.2,dict(f=520,g=.10))]
