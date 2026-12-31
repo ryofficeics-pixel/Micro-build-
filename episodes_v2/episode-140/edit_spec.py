@@ -11,4 +11,4 @@ EXPL=[("Here's why. The weight falls a little way, but with a lot of force.",["H
  ("The big ones threw stones of a hundred kilos over two hundred meters.",["THE BIG ONES:","*100 KG, 200 METERS!"])]
 PAY=('C',262,105,"Which block would you aim at?",["WHICH BLOCK","*WOULD YOU AIM AT?"])
 CHORDS=[[45,52,57,60],[41,48,53,57],[48,55,60,64],[43,50,55,59]]
-FX=[('whoosh',0,10/30,dict(d=.6,g=.24,f=360)),('thud',0,48/30,dict(g=.35)),('whoosh',2,38/30,dict(d=.7,g=.3,f=360)),('thud',3,20/30,dict(g=.45)),('thud',3,48/30,dict(g=.35)),('whoosh',4,30/30,dict(d=.7,g=.26,f=360)),('thud',4,70/30,dict(g=.35))]
+FX=[('whoosh',0,10/30,dict(d=.6,g=.24,f=360)),('thud',0,48/30,dict(g=.35)),('whoosh',2,38/30,dict(d=.7,g=.3,f=360)),('thud',3,20/30,dict(g=.45)),('thud',3,51/30,dict(g=.35)),('whoosh',4,30/30,dict(d=.7,g=.26,f=360)),('thud',4,70/30,dict(g=.35))]
