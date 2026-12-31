@@ -143,7 +143,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 135 | Suspension bridge | How can string hold up a road? | Cables carry pull to the towers | done (44.8 s, 19.9 MB) |
 | 136 | Tensegrity table | What is holding this table up? | Strings in tension | done (44.9 s, 20.0 MB) |
 | 137 | Glass teardrop | Why can't a hammer break this glass? | Squeezed skin, stretched core | done (45.1 s, 19.9 MB) |
-| 138 | Spaghetti snap | Why does spaghetti never break in two? | A second wave breaks it again | scripted |
+| 138 | Spaghetti snap | Why does spaghetti never break in two? | A second wave breaks it again | done (48.6 s, 19.9 MB) |
 | 139 | Whip | What makes a whip crack? | Energy runs into an ever lighter tip | scripted |
 | 140 | Trebuchet | How did castles get hit from so far away? | A falling weight and a long arm | scripted |
 | 141 | Heron's fountain | Can a fountain run with no pump? | Falling water squeezes air | scripted |
