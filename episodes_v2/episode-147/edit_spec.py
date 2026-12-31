@@ -13,4 +13,4 @@ EXPL=[("So what changed? Near the tap, the water is slow. And slow water is wide
  ("Try it at your tap. Hold a narrow bottle close, then slowly lower it.",["TRY IT:","START CLOSE,","*THEN LOWER IT."])]
 PAY=('P',20,125,"Would you have guessed that?",["WOULD YOU","*HAVE GUESSED?"])
 CHORDS=[[45,52,57,60],[41,48,53,57],[48,55,60,64],[43,50,55,59]]
-FX=[('rustle',0,0,dict(d=3.6,g=.16)),('splash',0,.55,dict(g=.3)),('rustle',1,0,dict(d=3.8,g=.18)),('rustle',2,0,dict(d=3.2,g=.10)),('rustle',3,0,dict(d=3.8,g=.10)),('step',4,.3,dict(g=.3)),('step',4,1.1,dict(g=.3)),('step',4,1.9,dict(g=.3)),('rustle',4,0,dict(d=3.6,g=.12)),('rustle',5,0,dict(d=2.0,g=.14)),('rustle',6,0,dict(d=4.0,g=.08)),('chime',6,2.4,dict(g=.3))]
+FX=[('rustle',0,0,dict(d=3.6,g=.16)),('splash',0,.55,dict(g=.3)),('rustle',1,0,dict(d=3.8,g=.18)),('rustle',2,0,dict(d=3.2,g=.10)),('rustle',3,0,dict(d=3.8,g=.10)),('step',4,.3,dict(g=.3)),('step',4,1.1,dict(g=.3)),('step',4,1.9,dict(g=.3)),('rustle',4,0,dict(d=3.6,g=.12)),('rustle',5,0,dict(d=2.0,g=.14)),('rustle',6,0,dict(d=4.0,g=.08)),('chime',6,2.4,dict(f=520,g=.2))]

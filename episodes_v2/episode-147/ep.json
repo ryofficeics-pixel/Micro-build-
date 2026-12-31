@@ -1,13 +1,13 @@
 {
- "dur": 46.2,
+ "dur": 50.433,
  "out": "MICRO_BUILD_EP147.mp4",
  "shots": [
   [
    "r",
    "fn",
    "X",
-   300,
-   62,
+   28,
+   67,
    [
     1.0,
     1.07,
@@ -18,9 +18,9 @@
   [
    "r",
    "fn",
-   "W",
-   46,
-   127,
+   "N",
+   20,
+   100,
    [
     1.0,
     1.07,
@@ -31,9 +31,9 @@
   [
    "r",
    "fn",
-   "C",
-   150,
-   91,
+   "F",
+   26,
+   67,
    [
     1.0,
     1.07,
@@ -44,9 +44,9 @@
   [
    "r",
    "fn",
-   "X",
-   270,
-   88,
+   "L",
+   6,
+   93,
    [
     1.0,
     1.07,
@@ -58,8 +58,34 @@
    "r",
    "fn",
    "A",
-   330,
-   89,
+   34,
+   83,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "D",
+   84,
+   101,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   8,
+   141,
    [
     1.0,
     1.07,
@@ -72,14 +98,14 @@
    "diag",
    "D",
    1,
-   859
+   801
   ],
   [
    "r",
    "fn",
-   "A",
-   345,
-   70,
+   "P",
+   20,
+   60,
    [
     1.0,
     1.07,
@@ -117,188 +143,206 @@
  "vo": [
   [
    0.18,
-   "Why does falling water get thinner?",
+   "Why can't Bob fill this bottle?",
    [
     [
-     "WHY DOES WATER",
+     "WHY CAN'T BOB",
      0
     ],
     [
-     "GET THINNER?",
+     "FILL THIS BOTTLE?",
      1
     ]
    ]
   ],
   [
-   2.252,
-   "Open the tap. At the top, it's as wide as a thumb.",
+   2.417,
+   "The water hits the rim, and sprays everywhere.",
    [
     [
-     "OPEN THE TAP.",
+     "IT HITS THE RIM",
      0
     ],
     [
-     "AT THE TOP:",
-     0
-    ],
-    [
-     "WIDE AS A THUMB.",
+     "AND SPRAYS!",
      1
     ]
    ]
   ],
   [
-   6.482,
-   "This ring just fits around it. Now slide it down.",
+   5.752,
+   "Poor Bob. He's soaked!",
    [
     [
-     "THE RING JUST FITS.",
+     "POOR BOB.",
      0
     ],
     [
-     "SLIDE IT DOWN.",
+     "HE'S SOAKED!",
      1
     ]
    ]
   ],
   [
-   9.522,
-   "Look at that gap! Where did the water go?",
+   7.986,
+   "Luna has an idea. Lower the bottle!",
    [
     [
-     "LOOK AT THAT GAP!",
+     "LUNA'S IDEA:",
      0
     ],
     [
-     "WHERE DID IT GO?",
+     "LOWER THE BOTTLE!",
      1
     ]
    ]
   ],
   [
-   12.447,
-   "Watch the red beads. They spread apart.",
+   11.081,
+   "So Bob lets out the rope, step by step.",
    [
     [
-     "WATCH THE RED BEADS.",
+     "BOB LETS OUT",
      0
     ],
     [
-     "THEY SPREAD APART.",
+     "THE ROPE,",
+     0
+    ],
+    [
+     "STEP BY STEP.",
      1
     ]
    ]
   ],
   [
-   15.383,
-   "Here's why. Falling things speed up. And that's true for water, too.",
+   13.853,
+   "Look! The spray gets smaller, and then it stops.",
    [
     [
-     "HERE'S WHY.",
+     "THE SPRAY SHRINKS",
      0
     ],
     [
-     "FALLING WATER",
-     0
-    ],
-    [
-     "SPEEDS UP.",
+     "AND STOPS!",
      1
     ]
    ]
   ],
   [
-   20.443,
-   "Every second, the same amount of water leaves the tap and lands in the bowl.",
+   17.218,
+   "Same tap. Same bottle. And now, every drop goes in!",
    [
+    [
+     "SAME TAP.",
+     0
+    ],
+    [
+     "SAME BOTTLE.",
+     0
+    ],
+    [
+     "EVERY DROP GOES IN!",
+     1
+    ]
+   ]
+  ],
+  [
+   21.883,
+   "So what changed? Near the tap, the water is slow. And slow water is wide.",
+   [
+    [
+     "WHAT CHANGED?",
+     0
+    ],
+    [
+     "NEAR THE TAP:",
+     0
+    ],
+    [
+     "SLOW AND WIDE.",
+     1
+    ]
+   ]
+  ],
+  [
+   28.216,
+   "But falling things speed up. Water does, too.",
+   [
+    [
+     "FALLING THINGS",
+     0
+    ],
+    [
+     "SPEED UP.",
+     1
+    ]
+   ]
+  ],
+  [
+   31.61,
+   "The same amount goes past every second. So the faster it falls, the thinner it gets.",
+   [
+    [
+     "SAME AMOUNT",
+     0
+    ],
     [
      "EVERY SECOND:",
      0
     ],
     [
-     "THE SAME AMOUNT",
-     1
-    ],
-    [
-     "TOP AND BOTTOM.",
-     0
-    ]
-   ]
-  ],
-  [
-   24.946,
-   "Slow water needs a wide stream to do that. Fast water only needs a narrow one.",
-   [
-    [
-     "SLOW: WIDE.",
-     0
-    ],
-    [
-     "FAST: NARROW.",
+     "FASTER = THINNER.",
      1
     ]
    ]
   ],
   [
-   30.146,
-   "So no water is missing. It's just stretched out, longer and thinner.",
+   37.48,
+   "Eight centimetres down, it's almost four times faster, and only half as wide.",
    [
     [
-     "NOTHING IS MISSING.",
+     "8 CM DOWN:",
      0
     ],
     [
-     "IT'S STRETCHED.",
+     "4 TIMES FASTER,",
+     0
+    ],
+    [
+     "HALF AS WIDE.",
      1
     ]
    ]
   ],
   [
-   34.986,
-   "Fall far enough, and it gets so thin that it breaks into drops.",
+   43.11,
+   "Try it at your tap. Hold a narrow bottle close, then slowly lower it.",
    [
     [
-     "TOO THIN?",
+     "TRY IT:",
      0
     ],
     [
-     "IT BREAKS",
+     "START CLOSE,",
+     0
+    ],
+    [
+     "THEN LOWER IT.",
      1
-    ],
-    [
-     "INTO DROPS.",
-     0
     ]
    ]
   ],
   [
-   38.977,
-   "Same trick with your thumb on a hose. A narrow gap makes fast water.",
+   48.768,
+   "Would you have guessed that?",
    [
     [
-     "THUMB ON A HOSE:",
+     "WOULD YOU",
      0
     ],
     [
-     "NARROW GAP,",
-     1
-    ],
-    [
-     "FAST WATER.",
-     0
-    ]
-   ]
-  ],
-  [
-   44.18,
-   "What would it look like in space?",
-   [
-    [
-     "WHAT WOULD IT",
-     0
-    ],
-    [
-     "LOOK LIKE IN SPACE?",
+     "HAVE GUESSED?",
      1
     ]
    ]
@@ -310,77 +354,132 @@
    "rustle",
    0.0,
    {
-    "d": 3.0,
-    "g": 0.12
-   }
-  ],
-  [
-   "whoosh",
-   2.067,
-   {}
-  ],
-  [
-   "rustle",
-   2.967,
-   {
-    "d": 3.8,
-    "g": 0.12
+    "d": 3.6,
+    "g": 0.16
    }
   ],
   [
    "splash",
-   3.467,
+   0.55,
    {
-    "g": 0.25
+    "g": 0.3
    }
   ],
   [
    "whoosh",
-   6.3,
+   2.233,
    {}
   ],
   [
    "rustle",
-   6.3,
-   {
-    "d": 4.4,
-    "g": 0.12
-   }
-  ],
-  [
-   "whoosh",
-   9.333,
-   {}
-  ],
-  [
-   "rustle",
-   9.333,
+   2.233,
    {
     "d": 3.8,
-    "g": 0.12
+    "g": 0.18
    }
   ],
   [
    "whoosh",
-   12.267,
+   5.567,
    {}
   ],
   [
    "rustle",
-   12.267,
+   5.567,
+   {
+    "d": 3.2,
+    "g": 0.1
+   }
+  ],
+  [
+   "whoosh",
+   7.8,
+   {}
+  ],
+  [
+   "rustle",
+   7.8,
    {
     "d": 3.8,
+    "g": 0.1
+   }
+  ],
+  [
+   "whoosh",
+   10.9,
+   {}
+  ],
+  [
+   "rustle",
+   10.9,
+   {
+    "d": 3.6,
     "g": 0.12
    }
   ],
   [
+   "step",
+   11.2,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "step",
+   12.0,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "step",
+   12.8,
+   {
+    "g": 0.3
+   }
+  ],
+  [
    "whoosh",
-   15.233,
+   13.667,
+   {}
+  ],
+  [
+   "rustle",
+   13.667,
+   {
+    "d": 2.0,
+    "g": 0.14
+   }
+  ],
+  [
+   "whoosh",
+   17.033,
+   {}
+  ],
+  [
+   "rustle",
+   17.033,
+   {
+    "d": 4.0,
+    "g": 0.08
+   }
+  ],
+  [
+   "chime",
+   19.433,
+   {
+    "f": 520,
+    "g": 0.2
+   }
+  ],
+  [
+   "whoosh",
+   21.733,
    {}
   ],
   [
    "whoosh",
-   20.293,
+   28.066,
    {
     "d": 0.6,
     "g": 0.8
@@ -388,7 +487,7 @@
   ],
   [
    "whoosh",
-   24.796,
+   31.46,
    {
     "d": 0.6,
     "g": 0.8
@@ -396,7 +495,7 @@
   ],
   [
    "whoosh",
-   29.996,
+   37.33,
    {
     "d": 0.6,
     "g": 0.8
@@ -404,7 +503,7 @@
   ],
   [
    "whoosh",
-   34.836,
+   42.96,
    {
     "d": 0.6,
     "g": 0.8
@@ -412,15 +511,7 @@
   ],
   [
    "whoosh",
-   38.827,
-   {
-    "d": 0.6,
-    "g": 0.8
-   }
-  ],
-  [
-   "whoosh",
-   43.867,
+   48.433,
    {}
   ]
  ],
