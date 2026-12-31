@@ -147,7 +147,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 139 | Whip | What makes a whip crack? | Energy runs into an ever lighter tip | done (43.7 s, 20.0 MB) |
 | 140 | Trebuchet | How did castles get hit from so far away? | A falling weight and a long arm | done (46.2 s, 19.9 MB) |
 | 141 | Heron's fountain | Can a fountain run with no pump? | Falling water squeezes air | done (44.5 s, 9.4 MB) |
-| 142 | Archimedes screw | Can a screw lift water? | A turning ramp carries water up | scripted |
+| 142 | Archimedes screw | Can a screw lift water? | A turning ramp carries water up | done (42.7 s, 9.4 MB) |
 | 143 | Water wheel | Can falling water do your work? | Height turns into turning force | scripted |
 | 144 | Narrow pipe | Where does water push the least? | Faster flow, lower pressure | scripted |
 | 145 | Smoke ring | Can you throw a piece of air? | Vortex rings hold together | scripted |
