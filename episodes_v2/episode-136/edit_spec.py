@@ -11,4 +11,4 @@ EXPL=[("Here's why. Two arms reach past each other. The top's arm ends below the
  ("Your body does it too. Bones push, muscles and tendons pull.",["YOUR BODY TOO:","BONES PUSH,","*TENDONS PULL."])]
 PAY=('A',200,110,"Which string would you cut first?",["WHICH STRING","*WOULD YOU CUT?"])
 CHORDS=[[45,52,57,60],[41,48,53,57],[48,55,60,64],[43,50,55,59]]
-FX=[('hum',0,.2,dict(f=140,d=2.2,g=.25)),('thud',2,64/30,dict(g=.25)),('pop',4,16/30,dict(g=.4)),('thud',4,27/30,dict(g=.5))]
+FX=[('hum',0,.2,dict(f=140,d=2.2,g=.25)),('thud',2,64/30,dict(g=.25)),('pop',4,16/30,dict(g=.4)),('thud',4,24/30,dict(g=.5))]
