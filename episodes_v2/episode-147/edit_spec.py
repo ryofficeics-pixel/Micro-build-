@@ -1,4 +1,5 @@
 GAP=.85      # calmer explainer: a real pause between two ideas
+CAPY=dict(X=210,A=210)      # captions at the top where Bob stands low in the picture
 STORY=[('X',28,120,[("Why can't Bob fill this bottle?",["WHY CAN'T BOB","*FILL THIS BOTTLE?"])],None),
  ('N',20,120,[("The water hits the rim, and sprays everywhere.",["IT HITS THE RIM","*AND SPRAYS!"])],None),
  ('F',26,100,[("Poor Bob. He's soaked!",["POOR BOB.","*HE'S SOAKED!"])],None),
