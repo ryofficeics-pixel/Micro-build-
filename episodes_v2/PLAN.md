@@ -145,7 +145,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 137 | Glass teardrop | Why can't a hammer break this glass? | Squeezed skin, stretched core | done (45.1 s, 19.9 MB) |
 | 138 | Spaghetti snap | Why does spaghetti never break in two? | A second wave breaks it again | done (48.6 s, 19.9 MB) |
 | 139 | Whip | What makes a whip crack? | Energy runs into an ever lighter tip | done (43.7 s, 20.0 MB) |
-| 140 | Trebuchet | How did castles get hit from so far away? | A falling weight and a long arm | scripted |
+| 140 | Trebuchet | How did castles get hit from so far away? | A falling weight and a long arm | done (46.2 s, 19.9 MB) |
 | 141 | Heron's fountain | Can a fountain run with no pump? | Falling water squeezes air | scripted |
 | 142 | Archimedes screw | Can a screw lift water? | A turning ramp carries water up | scripted |
 | 143 | Water wheel | Can falling water do your work? | Height turns into turning force | scripted |
