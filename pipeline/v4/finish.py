@@ -1,4 +1,4 @@
-"""python finish.py episode_dir : ep.json -> mix, grade, captions, ~20 MB MP4, automatic checks. Hard rules: animation >=17 s + explainer >=20 s (>=37 s in all), ~20 MB, question in first 4 s, clean sound.
+"""python finish.py episode_dir : ep.json -> mix, grade, captions, <=10 MB MP4, automatic checks. Hard rules: animation >=17 s + explainer >=20 s (>=37 s in all), <=10 MB, question in first 4 s, clean sound.
 ep.json: dur, shots[[kind,dir,prefix,first,count]], vo[[t,text,[[caption,hot]..]]], steps[[t,gain,pan]], fx[[name,t,kwargs]], chords, out"""
 import sys,json,subprocess,os,re,glob,numpy as np; from pathlib import Path; from PIL import Image,ImageDraw,ImageFont,ImageFilter
 sys.path.insert(0,str(Path(__file__).parent)); from sound import *; from functools import lru_cache; from temporal import smooth
@@ -62,9 +62,9 @@ if __name__=='__main__':
         for s in range(0,NF,16):
             for b in ex.map(frame,range(s,min(NF,s+16))): ff.stdin.write(b)
     ff.stdin.close(); assert ff.wait()==0
-    br=int(20e6*8/D-200e3); br=f'{br}'; v=['-c:v','libx264','-preset','slow','-b:v',br,'-pix_fmt','yuv420p','-profile:v','high',*col,'-passlogfile',E/'x264']
+    br=int(9.6e6*8/D-200e3); br=f'{br}'; v=['-c:v','libx264','-preset','slow','-b:v',br,'-pix_fmt','yuv420p','-profile:v','high',*col,'-passlogfile',E/'x264']
     run('-i',tmp,*v,'-pass',1,'-an','-f','null','-'); run('-i',tmp,'-i',E/'mix.wav',*v,'-pass',2,'-af','loudnorm=I=-15:TP=-2:LRA=9,aresample=192000,alimiter=limit=0.72:attack=2:release=60:level=false,aresample=48000','-c:a','aac','-aac_coder','fast','-b:a','192k','-movflags','+faststart','-shortest',out); tmp.unlink()
     r=subprocess.run(['ffmpeg','-hide_banner','-nostats','-i',str(out),'-vf','blackdetect=d=0.05,freezedetect=n=-60dB:d=0.4','-af','ebur128=peak=true:framelog=quiet','-f','null','-'],capture_output=True,text=True).stderr
     I=float(re.findall(r'I:\s+(-[\d.]+) LUFS',r)[-1]); pk=float(re.findall(r'Peak:\s+(-?[\d.]+)',r)[-1]); mb=out.stat().st_size/1e6; bad=re.findall(r'(?:black_start|freeze_start)[^\n]*',r); pr=json.loads(subprocess.run(['ffprobe','-v','error','-show_entries','stream=width,height,nb_frames,duration','-of','json',str(out)],capture_output=True,text=True).stdout)['streams'][0]
     import clicks; cw,ct=clicks.worst(clicks.rd('-i',E/'mix.wav','-af',clicks.LEVEL),clicks.rd('-i',out)); bad=list(bad)+([f'click {cw:.2f} at {ct:.2f} s'] if cw>clicks.LIMIT else [])
-    ok=float(pr['duration'])>=37 and int(pr['nb_frames'])==NF and 17<=mb<=22 and pk<=-1 and -17<I<-13.5 and not bad; print('PASS' if ok else 'FAIL',pr,f'{mb:.1f} MB, {I} LUFS, peak {pk} dB',bad); sys.exit(not ok)
+    ok=float(pr['duration'])>=37 and int(pr['nb_frames'])==NF and 7<=mb<=10 and pk<=-1 and -17<I<-13.5 and not bad; print('PASS' if ok else 'FAIL',pr,f'{mb:.1f} MB, {I} LUFS, peak {pk} dB',bad); sys.exit(not ok)

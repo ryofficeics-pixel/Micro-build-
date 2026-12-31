@@ -4,7 +4,7 @@
 1. Animation at least 17 s, explainer at least 20 s, total at least 37 s.
 2. No jittering sound, no sudden high pitch. Everything except the voice stays below about 2 kHz.
 3. The first 3-4 seconds ask an engaging question or name the topic.
-4. File size around 20 MB (17-22).
+4. File size at most 10 MB (operator, 2026-12-31; episodes up to 140 were about 20 MB).
 
 **Premise:** Luna and Bob are thumb-sized in a human-sized world. An everyday object is a giant obstacle. A real physical law gets them past it.
 
