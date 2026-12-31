@@ -1,11 +1,11 @@
 GAP=.85      # calmer explainer: a real pause between two ideas
 STORY=[('X',28,120,[("Why can't Bob fill this bottle?",["WHY CAN'T BOB","*FILL THIS BOTTLE?"])],None),
  ('N',20,120,[("The water hits the rim, and sprays everywhere.",["IT HITS THE RIM","*AND SPRAYS!"])],None),
- ('F',12,100,[("Poor Bob. He's soaked!",["POOR BOB.","*HE'S SOAKED!"])],None),
+ ('F',26,100,[("Poor Bob. He's soaked!",["POOR BOB.","*HE'S SOAKED!"])],None),
  ('L',6,124,[("Luna has an idea. Lower the bottle!",["LUNA'S IDEA:","*LOWER THE BOTTLE!"])],None),
  ('A',34,110,[("So Bob lets out the rope, step by step.",["BOB LETS OUT","THE ROPE,","*STEP BY STEP."])],None),
- ('D',84,100,[("Look! The spray gets smaller, and then it stops.",["THE SPRAY SHRINKS","*AND STOPS!"])],None),
- ('C',10,130,[("Same tap. Same bottle. And now, every drop goes in!",["SAME TAP.","SAME BOTTLE.","*EVERY DROP GOES IN!"])],None)]
+ ('D',84,101,[("Look! The spray gets smaller, and then it stops.",["THE SPRAY SHRINKS","*AND STOPS!"])],None),
+ ('C',8,142,[("Same tap. Same bottle. And now, every drop goes in!",["SAME TAP.","SAME BOTTLE.","*EVERY DROP GOES IN!"])],None)]
 EXPL=[("So what changed? Near the tap, the water is slow. And slow water is wide.",["WHAT CHANGED?","NEAR THE TAP:","*SLOW AND WIDE."]),
  ("But falling things speed up. Water does, too.",["FALLING THINGS","*SPEED UP."]),
  ("The same amount goes past every second. So the faster it falls, the thinner it gets.",["SAME AMOUNT","EVERY SECOND:","*FASTER = THINNER."]),

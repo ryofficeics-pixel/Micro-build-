@@ -12,7 +12,7 @@ pi=math.pi; fl=lambda f,x,y:(0.,np.array([0,0,1.]))
 TAKES=dict(
  R=dict(N=NS['R'],cast=dict(Bob=dict(clip='duck1',start=lambda i:88+max(0,i)*.62,x=.30,y=-1.05,stand0=(.30,-1.05),aim=-105,floor=fl,neck=.5,hips=1,lift=lambda f:27*(1-sm(30,58,f)),keys=lambda f:(-6,8*(1-sm(30,58,f)),0)),
                             Luna=dict(clip='point1',start=lambda i:40+max(0,i)*.5,x=-2.05,y=-.75,stand=(-2.05,-.75),aim=-35,wide=6,floor=fl,neck=.3,keys=lambda f:(6,14,0)))),
- C=dict(N=NS['C'],cast=dict(Bob=dict(clip='cold1',start=lambda i:60+max(0,i)*1.,lift=8,hips=1,chest=18,x=1.05,y=-1.75,stand=(1.05,-1.75),aim=-105,floor=fl,neck=.3,keys=lambda f:(-10*sm(60,85,f),14,0)),
+ C=dict(N=NS['C'],cast=dict(Bob=dict(clip='upset1',start=lambda i:62+max(0,i)*1.,x=1.05,y=-1.75,stand=(1.05,-1.75),aim=-100,floor=fl,neck=.3,keys=lambda f:(0,4,0)),
                             Luna=dict(clip='point1',start=lambda i:255+max(0,i)*.9,x=-1.75,y=-1.2,stand=(-1.75,-1.2),aim=-40,floor=fl))),
  H=dict(N=NS['H'],cast=dict(Bob=dict(clip='pull1',start=lambda i:258-min(max(0,i-16),150)*.98,x=4.6,y=RY,heading=pi,face=(-1,0,0),floor=fl,curl=(62,74,52),lift=68,hips=1,keys=lambda f:(0,-34,0),haul=dict(y=RY,z=RZ,ahead=.50,gap=.24)),
                             Luna=dict(clip='point1',start=lambda i:560+max(0,i)*.9,x=-1.9,y=-.9,stand=(-1.9,-.9),aim=-20,floor=fl))),
