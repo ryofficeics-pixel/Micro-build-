@@ -16,7 +16,7 @@ while short>0:      # stretch the shots that have frames left
     if not r: sys.exit(f'animation {short} frames too short')
     for q in r:
         if short>0: q[5]+=1; short-=1
-EX=P['EXPL']; tot=sum(ln(x) for x,_ in EX); g=max(.38,(20.4-tot)/len(EX)); T=[];t=.15
+EX=P['EXPL']; tot=sum(ln(x) for x,_ in EX); g=max(P.get('GAP',.38),(20.4-tot)/len(EX)); T=[];t=.15
 for x,_ in EX: T.append(round(t-.15,3)); t+=ln(x)+g
 DN=math.ceil(t*30); DUR=DN/30; js=f'const T={json.dumps(T)},DUR={DUR:.4f};\n'; open(epd+'/secs.js','w').write(js)
 shots=[];vo=[];fx=[];steps=[];st={};BEAT=[];t=0.

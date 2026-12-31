@@ -22,6 +22,13 @@ def soles(arm,boots):
     for s in 'lr':
         a=np.array(arm.matrix_world@arm.data.bones['foot_'+s].head_local); q=w[(w[:,0]*a[0]>0)]; q=q[q[:,2]<q[:,2].min()+.02]; o[s]=q-a
     return o
+_UP={}
+def upright():
+    """forward turn (rad) of pelvis, spine and head against the captures' reference pose while someone just stands there; our models at rest are that standing person"""
+    if not _UP and not os.environ.get('OLDSPINE'):
+        c=Clip('Neutral_ID'); ac=c.T[:,c.i['upperarm_l']]-c.T[:,c.i['upperarm_r']]; f=np.cross(ac,UP); f/=np.linalg.norm(f,axis=1)[:,None]
+        for n in('pelvis','spine_01','spine_02','spine_03','head'): u=np.einsum('tij,kj->tik',c.R[:,c.i[n]],c.R0[c.i[n]])@UP; _UP[n]=float(np.median(np.arctan2((u*f).sum(1),u[:,2])))
+    return _UP
 def move(arm,boots,clip,start,N,x0=0,y0=0,heading=0.,speed=1.,floor=None,curl=(22,32,16),add=None,ridge=None,bob=1.,hands=None,sway=None,air=False):
     """-> poses [ {bone:4x4 world} ], info.  floor(f,x,y)->z,normal ; add(f,name)->extra world rotation
     bob: share of the captured up-down body motion that is kept; sway: N x 3 extra body shift (feet unaffected by both); air: nobody touches the ground, feet stay as captured; start may be a function of the frame index; hands(f)->{'l':(palm point, finger dir, palm normal)} plants the palms"""
@@ -45,6 +52,7 @@ def move(arm,boots,clip,start,N,x0=0,y0=0,heading=0.,speed=1.,floor=None,curl=(2
         elif b[:-3] in('index','middle','ring','pinky','thumb'): A[n]=None
     sp_=r2(T0['neck_01']-(T0['thigh_l']+T0['thigh_r'])/2,c.T0[c.i['neck_01']]-(c.T0[c.i['thigh_l']]+c.T0[c.i['thigh_r']])/2)
     for n in('spine_01','spine_02','spine_03'): A[n]=sp_
+    for n,t_ in upright().items(): A[n]=rv(np.cross(UP,f0),-t_)      # the captures' reference pose has an arched chest, tipped pelvis and dropped head: count every turn from a relaxed standing person instead
     G={n:np.einsum('ij,tjk,kl->til',Q,rot(n),c.R0[c.i[n]].T) for n in nm}       # world rotation relative to source rest
     pel=W(T[:,c.i['pelvis']]); dz=(bob-1)*(gf(pel[:,2],1.)-gf(pel[:,2],1.).mean()); sh_=np.zeros((N,3)) if sway is None else np.array(sway,float); sh_[:,2]+=dz; pel=pel+sh_
     # contacts from the capture itself

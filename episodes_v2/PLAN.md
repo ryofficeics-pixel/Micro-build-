@@ -152,7 +152,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 144 | Narrow pipe | Where does water push the least? | Faster flow, lower pressure | done (44.7 s, 9.6 MB) |
 | 145 | Smoke ring | Can you throw a piece of air? | Vortex rings hold together | done (39.8 s, 9.5 MB) |
 | 146 | Cup glider | Why does a spinning cup fly? | Spin bends the air: Magnus effect | done (39.9 s, 9.6 MB) |
-| 147 | Tap stream | Why does falling water get thinner? | Same flow, higher speed | scripted |
+| 147 | Tap stream | Why can't Bob fill this bottle? | Same flow, higher speed | remake in character-led style |
 | 148 | Splash crown | What makes a drop wear a crown? | Surface tension breaks up the rim | planned |
 | 149 | Hot pan drop | Why does water skate on a hot pan? | Leidenfrost steam cushion | scripted |
 | 150 | Soap film cube | What shape does soap choose? | The smallest surface wins | scripted |
