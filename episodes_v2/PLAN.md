@@ -139,7 +139,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 131 | Chain fountain | Why does this chain leap out of the glass? | The links kick off the pile | done (43.5 s, 19.9 MB) |
 | 132 | Rope round a post | Can a tiny bead hold up a giant weight? | Rope friction multiplies with every turn | done (43.5 s, 19.9 MB) |
 | 133 | Arch bridge | Can a bridge stand with no glue? | Weight squeezes the stones together | done (47.5 s, 20.0 MB) |
-| 134 | Leonardo bridge | Can loose sticks carry this weight? | Woven beams lock under load | scripted |
+| 134 | Leonardo bridge | Can loose sticks carry this weight? | Woven beams lock under load | done (46.2 s, 19.9 MB) |
 | 135 | Suspension bridge | How can string hold up a road? | Cables carry pull to the towers | scripted |
 | 136 | Tensegrity table | What is holding this table up? | Strings in tension | scripted |
 | 137 | Glass teardrop | Why can't a hammer break this glass? | Squeezed skin, stretched core | scripted |
