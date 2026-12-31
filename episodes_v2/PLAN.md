@@ -149,7 +149,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 141 | Heron's fountain | Can a fountain run with no pump? | Falling water squeezes air | done (44.5 s, 9.4 MB) |
 | 142 | Archimedes screw | Can a screw lift water? | A turning ramp carries water up | done (42.7 s, 9.4 MB) |
 | 143 | Water wheel | Can falling water do your work? | Height turns into turning force | done (42.8 s, 9.5 MB) |
-| 144 | Narrow pipe | Where does water push the least? | Faster flow, lower pressure | scripted |
+| 144 | Narrow pipe | Where does water push the least? | Faster flow, lower pressure | done (44.7 s, 9.6 MB) |
 | 145 | Smoke ring | Can you throw a piece of air? | Vortex rings hold together | scripted |
 | 146 | Cup glider | Why does a spinning cup fly? | Spin bends the air: Magnus effect | scripted |
 | 147 | Tap stream | Why does falling water get thinner? | Same flow, higher speed | scripted |
