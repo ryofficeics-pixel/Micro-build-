@@ -1,11 +1,9 @@
 def soft(bpy):
     o=bpy.data.objects['bounce']; o.visible_glossy=False; o.visible_transmission=False; c=bpy.context.scene.cycles; c.transmission_bounces=max(c.transmission_bounces,16); c.max_bounces=max(c.max_bounces,18)
-def no(who):       # someone only half in the picture: leave them out of this shot
-    def g(bpy): soft(bpy); [setattr(o,'hide_render',True) for o in bpy.data.objects if o.name.startswith(who)]
-    return g
-k=dict(tweak=soft,blend='v4/ep112/wT.blend',N=362,lock=(1,362))
+k=lambda n,cam,**q:dict(dict(tweak=soft,blend='v4/ep112/wS.blend',N=n,lock_objs=('bottle*','wat*','run*','glug*','tray*'),lock=(1,n),grow=24,cam=cam if callable(cam) else (lambda f,u:cam)),**q)
 SHOTS=dict(
- A=dict(k,cam=lambda f,u:((-0.22,-9.81,3.54),(0.00,-0.10,2.45),30,(0,-.8,2.3),2.8)),
- W=dict(k,zoom=(1.,1.07,0.312,.45),cam=lambda f,u:((1.03,-9.49,3.28),(0.05,-0.10,2.40),32,(0,-.7,2.3),2.6)),
- X=dict(k,tweak=no(('Luna',)),cam=lambda f,u:((1.41,-6.19,3.20),(1.15,0.00,2.65),35,(1.15,-.4,2.6),2.4)),
- C=dict(k,tweak=no(('Bob',)),cam=lambda f,u:((-1.48,-6.19,3.10),(-1.15,0.00,2.55),35,(-1.15,-.4,2.5),2.4)))
+ X=k(285,((-.10,-3.7,1.70),(0,0,1.18),46,(0,0,1.2),2.5)),                    # hook: the race
+ A=k(285,((.25,-4.1,1.65),(0,0,1.14),46,(0,0,1.2),2.8)),                     # two full bottles
+ B=k(285,((-.15,-2.3,1.36),(-.24,0,1.10),45,(-.2,0,1.1),1.6)),               # his: glug
+ W=k(285,((.60,-2.1,1.34),(.32,0,1.06),45,(.3,0,1.1),1.4)),                  # hers: whirlpool
+ D=k(285,((.12,-3.2,1.62),(0,.05,1.24),46,(0,.1,1.3),2.2)))                  # she wins

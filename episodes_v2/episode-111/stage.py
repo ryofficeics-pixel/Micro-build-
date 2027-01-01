@@ -19,12 +19,12 @@ def jug_(i,f): return .5*(reach(i,f,RIM)+reach(i,f,TZ+FL+st_(f)[1+i]))
 JB=[0]*(N+50); last=[.0,.0]; JX=[[],[]]
 for f_ in range(-39,N+6):      # where the jugs stand: pushed along under the squirts
     for i_ in(0,1):
-        x_=jug_(i_,f_) if speed(i_,max(f_,REL))>0 else last[i_]; x_=max(x_,.215); last[i_]=x_; JX[i_].append(x_)
+        x_=jug_(i_,f_) if speed(i_,max(f_,REL))>0 else last[i_]; x_=max(x_,.265); last[i_]=x_; JX[i_].append(x_)
 def jx(i,f): k=int(min(max(0,f+39),len(JX[i])-1)); a,b=max(0,k-6),min(len(JX[i]),k+7); return float(np.mean(JX[i][a:b]))+(.10 if i==0 else .03)*(1-sm(20,58,f))
 def strip(f):      # the bar with the two plugs, in Bob's right hand
     u=sm(REL-1,REL+3,f); w=sm(REL+2,REL+20,f); return np.array([XN+.016+.045*u+.06*w,.19*w,Z0+FL+.5*(HO[0]+HO[1])+.05-.20*w-.01*u])
 def bob_h(f,Sm):
-    u=sm(40,66,f); p=strip(f); return {'r':(p+[.026+.10*(1-u),.012+.10*(1-u),-.10*(1-u)],(-.42,-.90,.05),(-.90,.42,0),u),'l':((jx(1,f)+RJ+.008,.030,TZ+.128),(-.30,-.95,-.05),(-.97,.24,0),sm(1,14,f))}
+    u=sm(40,66,f); p=strip(f); return {'r':(p+[.026+.10*(1-u),.012+.10*(1-u),-.10*(1-u)],(-.42,-.90,.05),(-.90,.42,0),u),'l':((jx(1,f)+(RJ+.008)*.76,(RJ+.008)*.65,TZ+.128),(-.62,-.78,-.05),(-.76,-.65,0),sm(1,14,f)*(1-sm(226,246,f)))}
 def luna_h(f,Sm): return {s:(np.array([jx(0,f)+k*(RJ+.006),.032,TZ+.128]),(-k*.30,-.95,-.05),(-k*.97,.24,0),sm(1,14,f)) for s,k in(('l',1),('r',-1))}
 f0=lambda f,x,y:(0.,UP)
 yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
