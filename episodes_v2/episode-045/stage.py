@@ -17,10 +17,13 @@ def fed(f,Sm):      # Bob hugs the bottle, then throws his arms up
     return o
 fl=lambda f,x,y:(0.,np.array([0,0,1.])); flb=lambda f,x,y:(BLK,np.array([0,0,1.])); BX,LX=XB[1]+GAPX[1],XB[0]-GAPX[0]
 LB_,LL_=-30.,-32.      # how far they bend to bring the lips to the rim
+yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look aside: turn the head back
 TAKES=dict(
  A=dict(N=NS['A'],cast=dict(Bob=dict(clip='shrug2',start=lambda i:12+max(0,i)*.15,x=BX,y=-.06,stand=(BX,-.06),aim=180,floor=fl,neck=.4,lift=lambda f:LB_-5-3*math.sin(f*.09)*sm(6,14,f)*(1-sm(84,96,f))+38*sm(92,112,f),keys=lambda f:(50*sm(106,122,f),16*(1-sm(92,108,f)),0),hold=fed))),
  T=dict(N=NS['T'],cast=dict(Luna=dict(clip='scare2',start=lambda i:150+max(0,i)*.10,x=LX,y=.05,stand=(LX,.05),aim=0,floor=flb,neck=.4,lift=LL_,keys=lambda f:(0,-4,0),hold=hug(0)),
                             Bob=dict(clip='shrug2',start=lambda i:12+max(0,i)*.04,x=BX,y=-.06,stand=(BX,-.06),aim=180,floor=fl,neck=.4,lift=lambda f:-2+(LB_-4)*sm(84,108,f),keys=lambda f:(14*(1-sm(84,100,f)),-4+20*sm(84,108,f),0),hold=hug(1,lambda f:sm(84,106,f))))))
+for T_ in TAKES.values():
+    for n_,c in T_['cast'].items(): c['keys']=yw(c['keys'],20 if n_=='Luna' else 26)
 bn=((-1.2,-6.4,4.2),(0,-.2,1.2),300)
 SHOTS={s:dict(N=NS[s],who=list(TAKES[s]['cast']),bounce=bn) for s in TAKES}
 def lips(shot,n,f=-1):

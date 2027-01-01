@@ -1,31 +1,31 @@
-"""Ep 46: a struck spoon hangs on a string from a clear cup; the ringing climbs the string and throws the foam beads in that cup. Beads in the cup beside it, reached only through the air, stay put. Units: 1 = 4 cm; z 0 = desk."""
-import sys,math,os,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,watch,tight
-BOOKS=[]; DESK_Z=0.; TOP=0.; SLOW=4.; ZP=5.15; XC=[-.62,.95]; RC0,RC1,HC=.46,.62,1.25; LS=.75; LSP=3.05; HIT=[36,126]; G_=9.81/.04/(30*SLOW)**2; TAU=26.; V0=.55/.04/30/SLOW      # plate height, cups, string, spoon; strikes; fall per frame^2; ringing dies away; first throw
-who=dict(Bob=('ep005:K',(-2.15,-1.15,0,-50),0),Luna=('ep009:U',(2.35,-1.10,0,-140),0)); bn=((-1.2,-6.4,4.2),(0,-.2,2.6),300)
-SHOTS=dict(T=dict(N=220,who=['Bob','Luna'],cast=who,bounce=bn))
-ring=lambda f:sum(math.exp(-(f-h)/TAU) for h in HIT if f>=h+2)      # strength of the ringing at the cup
-def beads(n=30,seed=5):
-    """foam beads on the cup floor: thrown by the floor with the speed it has at that moment, then gravity, soft landings, walls"""
-    rn=np.random.default_rng(seed); r=.045; P=[]
-    while len(P)<n:
-        q=rn.uniform(-.36,.36,2)
-        if np.hypot(*q)<.36 and all(np.hypot(*(q-p[:2]))>2*r*.96 for p in P): P.append(np.array([*q,r]))
-        elif rn.uniform()<.0002: break
-    P=np.array(P); V=np.zeros_like(P); O=[]; m=6
-    for f in range(-39,240):
-        O.append(P.copy())
-        for _ in range(m):
-            V[:,2]-=G_/m; P+=V/m; A=V0*ring(f)*1.; low=P[:,2]<r
-            for i in np.where(low)[0]:
-                P[i,2]=r; up=max(0,-V[i,2])*.35+A*rn.uniform(.15,1.)*(rn.uniform()<.35); V[i]=[V[i,0]*.6+rn.normal(0,.12)*up,V[i,1]*.6+rn.normal(0,.12)*up,up if up>.004 else 0]
-            R=RC0-.05-r+(RC1-RC0)*P[:,2]/HC; d=np.hypot(P[:,0],P[:,1]); o=d>R
-            if o.any(): n_=P[o,:2]/d[o,None]; P[o,:2]=n_*R[o,None]; vn=(V[o,:2]*n_).sum(1); V[o,:2]-=1.5*n_*np.maximum(vn,0)[:,None]
-            for i in range(len(P)):
-                e=P-P[i]; d2=np.sqrt((e**2).sum(1)); c=(d2<2*r*.97)&(d2>1e-6)
-                for j in np.where(c)[0]:
-                    if j>i: k=e[j]/d2[j]*(2*r*.97-d2[j])*.5; P[j]+=k; P[i]-=k
-    return np.array(O),r
-BD,RBD=beads(); STILL,_=beads(seed=5)
+"""Ep 46: Luna hangs a spoon from a string and presses the ends of the string to her ears; Bob pokes the spoon with a matchstick. He hears a tiny clink, she hears church bells. Then they swap places. The shaking climbs the string; hardly any of it gets into the air.
+Scenes: H (Luna listens, Bob pokes), G (swapped). Units: 1 = 4 cm; z 0 = desk."""
+import sys,math,os,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm
+BOOKS=[]; DESK_Z=0.; TOP=0.; UP=np.array([0,0,1.]); LSP=3.05; SC=.72; ZB=1.90; YF=-.22; D_=.62; XT=1.30; NS=dict(H=170,G=200); HIT=dict(H=[36,112],G=[46,122]); HI=dict(H='Luna',G='Bob'); LO=dict(H='Bob',G='Luna'); YS=-.45      # spoon length and scale; stand; its front edge; ears to knot; place of the one with the stick; pokes
+w_=math.sqrt(9.81/((D_+LSP*SC*.62)*.04))/30/2.2      # pendulum, 2.2 times slower
+th=lambda shot,f:sum(.085*math.sin(w_*(f-h))*math.exp(-(f-h)/200) for h in HIT[shot] if f>=h)
+def gap(shot,f):      # match head to spoon: rests, is drawn back, pokes, rests again
+    g=.13
+    for h in HIT[shot]: g+=.11*(sm(h-22,h-9,f)-sm(h-9,h-1,f))-.13*sm(h-9,h-1,f)+.17*sm(h+1,h+13,f)-.04*sm(h+13,h+26,f)
+    return g
+RB_=LSP*SC; BX=lambda shot,f:.245+gap(shot,f); DR=np.array([-1.,0,-.20]); DR/=np.linalg.norm(DR); LM=.98
+tipm=lambda shot,f:np.array([BX(shot,f)+.045,YS,.80+.0])
+def poke(shot):
+    def g(f,Sm): t=tipm(shot,f); return {s:(t-DR*(.56+.17*(k<0))+np.array([0,-k*.034,0]),tuple(-np.array([1.,0,0])+[0,0,.35]),(0,k,0),1.) for s,k in(('l',1),('r',-1))}
+    return g
+def ears(f,Sm): return {s:(Sm+np.array([k*.135,-.075,.165]),(-k*.10,.35,1.),(-k,.05,0),1.) for s,k in(('l',1),('r',-1))}
+fl=lambda f,x,y:(0.,UP); fu=lambda f,x,y:(ZB,UP)
+def up(nm,st,**k): return dict(dict(clip='scare2' if nm=='Luna' else 'shrug2',start=st,x=0,y=-.03,stand=(0,-.03),aim=-90,floor=fu,neck=.4,hold=ears),**k)
+def low(nm,shot,st,**k): return dict(dict(clip='scare2' if nm=='Luna' else 'shrug2',start=st,x=XT,y=YS,stand=(XT,YS),aim=180,floor=fl,neck=.4,curl=(62,74,50),hold=poke(shot)),**k)
+lean=lambda shot,a:lambda f:a-40*(.13-gap(shot,f))
+yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
+TAKES=dict(
+ H=dict(N=NS['H'],cast=dict(Luna=up('Luna',lambda i:150+max(0,i)*.15,lift=lambda f:-20-4*math.sin(f*.13)*sm(40,56,f),keys=lambda f:(0,2-9*(sm(38,50,f)-sm(92,108,f)),5*math.sin(f*.09)*sm(40,60,f))),
+                            Bob=low('Bob','H',lambda i:12+max(0,i)*.4,lift=lean('H',-9),keys=lambda f:(88*(sm(58,72,f)-sm(90,102,f))+60*sm(132,146,f),4-10*(sm(50,64,f)-sm(90,104,f))-8*sm(130,146,f),0)))),
+ G=dict(N=NS['G'],cast=dict(Bob=up('Bob',lambda i:12+max(0,i)*.15,lift=lambda f:-23-4*math.sin(f*.16)*sm(50,66,f),keys=lambda f:(16*math.sin((f-50)*.17)*sm(56,72,f),4-12*sm(48,60,f),6*math.sin(f*.16)*sm(56,76,f))),
+                            Luna=low('Luna','G',lambda i:150+max(0,i)*.3,lift=lean('G',-9),keys=lambda f:(8*sm(70,84,f)*(1-sm(100,112,f))+26*sm(140,156,f),4-13*(sm(66,80,f)-sm(98,112,f))-11*sm(140,156,f),0)))))
+bn=((-1.2,-6.4,4.2),(0,-.2,2.0),300)
+SHOTS={s:dict(N=NS[s],who=['Bob','Luna'],bounce=bn) for s in TAKES}
 def spoon(K,m,n=70,k=17):
     """a teaspoon hanging by its handle: end of the handle at (0,0,0), bowl down"""
     V=[]; L=LSP
@@ -35,27 +35,28 @@ def spoon(K,m,n=70,k=17):
         w*=1 if s>.02 else .75+12*s; dp=0 if s<hb else .17*math.sin(math.pi*((s-hb)/(1-hb))**.9); y0=.12*math.sin(math.pi*s*1.0)*.6-(.10*sm(.45,.62,s))
         for j in range(k): t=j/(k-1)*2-1; V.append((w*t,y0+dp*(1-t*t)+(.02*(t*t) if s<hb else 0),z))
     o=K.mesh('spoon',V,[(i*k+j,i*k+j+1,(i+1)*k+j+1,(i+1)*k+j) for i in range(n-1) for j in range(k-1)],m); md=o.modifiers.new('t','SOLIDIFY'); md.thickness=.032; md.offset=0; b=o.modifiers.new('b','BEVEL'); b.width=.008; b.segments=2; b.limit_method='ANGLE'; return o
+for T_ in TAKES.values():
+    for c in T_['cast'].values(): c['keys']=yw(c['keys'],33)
 def set_(G):
-    K=Kit(G); K.park(); TT=range(K.F0,K.F0+K.T); wd=K.wood('stand',(.45,.27,.13),(.70,.48,.27),axis=0,rough=.5); cp=K.mat('cup',(.97,.98,.98),rough=.02,trans=1,ior=1.12); wm=K.mat('foam',(.93,.35,.10),rough=.7); st=K.mat('steel',(.72,.72,.73),rough=.16,metal=1); th=K.mat('string',(.80,.74,.62),rough=.9)
-    # plate with a hole, two posts, a foot
-    a=np.linspace(0,2*np.pi,48,endpoint=False); x0=XC[0]; K.box('plateA',(1.02,1.3,.12),(-1.79+.51-.30,0,ZP-.06),wd,.012); K.box('plateB',(2.35,1.3,.12),(1.30,0,ZP-.06),wd,.012); K.box('plateC',(1.12,.40,.12),(-.42-.12,.45,ZP-.06),wd,.012); K.box('plateD',(1.12,.40,.12),(-.42-.12,-.45,ZP-.06),wd,.012)
-    for s,x in((-1,-1.95),(1,2.35)): K.box(f'post{s}',(.22,.30,ZP-.12+.10),(x,.35,(ZP-.12)/2+.05),wd,.02)
-    K.box('footb',(4.8,1.1,.12),(.20,.40,.06),wd,.02)
-    P=tight([(0,0),(RC0-.03,0),(RC0,.03),(RC1,HC),(RC1+.035,HC+.01),(RC1+.035,HC+.04),(RC1,HC+.05),(RC1-.03,HC+.03),(RC0-.03,.05),(RC0-.06,.03),(0,.03)])
-    for i,x in enumerate(XC): c=K.lathe(f'cup{i}',P,cp,(x,0,ZP+.002)); c.visible_shadow=False
-    q=K.lathe('b',[(0,-1),(.5,-.866),(.866,-.5),(1,0),(.866,.5),(.5,.866),(0,1)],wm,(0,0,-9),12); U0=np.array([v.co[:] for v in q.data.vertices]); F0=[tuple(p.vertices) for p in q.data.polygons]; K.bpy.data.objects.remove(q); nv=len(U0)
-    for i,(D,x) in enumerate(((BD,XC[0]),(STILL[:1].repeat(len(BD),0),XC[1]))):
-        fr=[np.concatenate([U0*RBD+p+[x,0,ZP+.035] for p in D[f+39]]) for f in TT]; o=K.mesh(f'bead{i}',fr[0],[tuple(v+nv*j for v in F) for j in range(D.shape[1]) for F in F0],wm); K.anim(o,fr)
-    # string and spoon: struck at the bowl, it swings a little and turns
-    sp=spoon(K,st); sg=K.tube('string',[(0,0,0),(0,0,-.5),(0,0,-1)],.016,th,10); kn=K.lathe('knot',[(0,-.05),(.04,-.03),(.05,0),(.04,.03),(0,.05)],th,(x0,0,ZP+.05),16); w=math.sqrt(9.81/((LS+LSP*.7)*.04))/30/SLOW
+    K=Kit(G); shot=G['shot']; K.park(); TT=range(K.F0,K.F0+K.T); wd=K.wood('stand',(.45,.27,.13),(.70,.48,.27),axis=0,rough=.5); st=K.mat('steel',(.72,.72,.73),rough=.16,metal=1); tm=K.mat('string',(.80,.74,.62),rough=.9)
+    K.box('stand',(1.20,.86,ZB),(0,YF+.43,ZB/2),wd,.03)
+    q=np.load(os.environ['MB_V2_WORK']+f'/v4/ep046/perf_{shot}.npz',allow_pickle=True); n=HI[shot]; PL,PR=q[n+'_palm_l'],q[n+'_palm_r']; at=lambda A,f:np.asarray(A[min(max(f-1,0),len(A)-1)],float)
+    sp=spoon(K,st); sp.scale=(SC,)*3; sp.rotation_mode='XYZ'; S_=[K.tube(f'string{i}',[(0,0,0),(0,0,.5),(0,0,1)],.011,tm,10) for i in(0,1)]; kn=K.lathe('knot',[(0,-.035),(.026,-.02),(.032,0),(.026,.02),(0,.035)],tm,(0,0,0),16)
+    for o in S_: o.rotation_mode='QUATERNION'
     for f in TT:
-        th_=sum(.085*math.sin(w*(f-h))*math.exp(-(f-h)/240) for h in HIT if f>=h); tz=.35+sum(.5*math.sin(.018*(f-h)) for h in HIT if f>=h); c=np.array([-math.sin(th_),0,-math.cos(th_)]); top=np.array([x0,0,ZP+.02]); e=top+c*(LS+.12)
-        sg.location=top; sg.rotation_euler=(0,th_,0); sg.scale=(1,1,LS+.12); sp.location=e+[0,0,.06]; sp.rotation_mode='XYZ'; sp.rotation_euler=(0,th_,tz)
-        for o,c_ in((sg,('location','rotation_euler','scale')),(sp,('location','rotation_euler'))): [o.keyframe_insert(z,frame=f) for z in c_]
-    # pencil: comes from the right, taps, goes back
-    zb=ZP-LS-LSP*.80; ps=[K.lathe('pencilE',[(0,0),(.07,0),(.105,.03),(.11,.07),(.11,.22)],K.mat('rubber',(.62,.17,.16),rough=.8),(0,0,0),40),K.lathe('pencilF',[(.115,.20),(.12,.21),(.12,.27),(.112,.29),(.12,.31),(.12,.40),(.115,.41)],K.mat('ferrule',(.70,.66,.50),rough=.25,metal=1),(0,0,0),40),K.lathe('pencilB',[(.118,.40),(.118,14.)],K.mat('pencilbody',(.90,.50,.02),rough=.35,coat=.5),(0,0,0),6)]
+        a,b=at(PL,f),at(PR,f); m=(a+b)/2; t=th(shot,f); z0=2.72; k=np.array([m[0]*.3-math.sin(t)*D_,YS,z0+D_*(1-math.cos(t))]); kn.location=k; kn.keyframe_insert('location',frame=f); sp.location=k+[0,0,.02]; tz=.25+sum(.22*math.sin(.05*(f-h))*math.exp(-(f-h)/160) for h in HIT[shot] if f>=h); sp.rotation_euler=(0,t,tz)
+        for z in('location','rotation_euler'): sp.keyframe_insert(z,frame=f)
+        for o,e in zip(S_,(a,b)):
+            e=e+np.array([0,-.03,-.03]); d=e-k; o.location=k; o.rotation_quaternion=K.V(d).to_track_quat('Z','Y'); o.scale=(1,1,float(np.linalg.norm(d)))
+            for z in('location','rotation_quaternion','scale'): o.keyframe_insert(z,frame=f)
+    mw=K.wood('match',(.72,.52,.30),(.90,.74,.50),rough=.6); R=.030; V=[(x,y,z) for z in(0,LM) for x,y in((-R,-R),(R,-R),(R,R),(-R,R))]; mb=K.mesh('matchb',V,[(0,3,2,1),(4,5,6,7),(0,1,5,4),(1,2,6,5),(2,3,7,6),(3,0,4,7)],mw,False); mh=K.lathe('matchh',[(0,-.055),(.030,-.045),(.046,-.01),(.048,.03),(.040,.09),(.030,.13),(0,.13)],K.mat('mhead',(.52,.05,.035),rough=.75),(0,0,0),20)
+    for o in(mb,mh): o.rotation_mode='QUATERNION'; o.rotation_quaternion=K.V(-DR).to_track_quat('Z','Y')
     for f in TT:
-        d=min(((f-h)/26. if f>h else (h-f)/16.) for h in HIT); g=1.5*sm(0,1,d) if d<1 else 1.5; far=4.*(1-sm(-6,HIT[0]-14,f)) if f<HIT[0] else 0
-        for o in ps: o.rotation_euler=(.42,1.25,0); o.location=(x0+.30+g+far,-.10-.25*g,zb+.25*g); o.keyframe_insert('location',frame=f); o.keyframe_insert('rotation_euler',frame=f)
-def faces(G,shot): watch(G,HIT[0]+3,True)
-if __name__=='__main__': print('beads',BD.shape,'highest cm',round(float(BD[:,:,2].max()*4),2),[(f,round(float(BD[f+39,:,2].max()),2)) for f in(30,45,60,90,120,140,200)])
+        p=tipm(shot,f)
+        for o in(mb,mh): o.location=p; o.keyframe_insert('location',frame=f)
+def faces(G,shot):
+    face,b=G['face'],G['blink']; w=lambda *a:list(a); N=NS[shot]; u,l=HI[shot],LO[shot]; h,h2=HIT[shot]
+    face(u,dict(eyeWide=w((h,.0),(h+5,1.),(h+40,.5),(h2,.3),(h2+5,1.),(N,.5)),browInnerUp=w((h,.2),(h+6,1.),(h+50,.5),(h2+6,1.),(N,.6)),jawOpen=w((h,.0),(h+6,.6),(h+34,.15),(h2,.1),(h2+6,.65),(N,.3)),mouthSmile=w((1,.2),(h+4,.1),(h+30,.9),(N,1.)),eyeBlink=b([18,h+46,h2-14,N-14])))
+    if shot=='H': face(l,dict(mouthPress=w((1,.4),(h,.5),(h+10,.0)),browDownLeft=w((1,.2),(h+16,.1),(h+34,.8),(h2,.4),(N,.7)),browDownRight=w((1,.2),(h+16,.1),(h+34,.1),(h2,.4),(N,.1)),mouthFrown=w((h+10,.0),(h+30,.6),(N,.6)),eyeBlink=b([20,70,104,150])))
+    else: face(l,dict(mouthSmile=w((1,.6),(h,.5),(h+20,1.),(N,1.)),jawOpen=w((h+10,.0),(h+26,.3),(h+50,.1),(h2+16,.35)),eyeSquint=w((1,.1),(h+26,.4)),eyeBlink=b([26,86,140,182])))
+if __name__=='__main__': print('swing',round(2*math.pi/w_),'frames; gap',[round(gap('H',f),2) for f in(1,20,27,35,36,50,70)])

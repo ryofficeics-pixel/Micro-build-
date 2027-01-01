@@ -26,6 +26,7 @@ def sticks(shot,a,b):      # glass under his left hand (a, larger x, he faces -y
     return g
 def who_(shot,nm,clip,st,**k): x=PX[0 if nm=='Luna' else 1]; a=1 if nm=='Luna' else 3; return dict(dict(clip=clip,start=st,x=x,y=PY,stand=(x,PY),aim=-90,floor=fl,neck=.4,curl=(62,74,50),hold=sticks(shot,a,a-1)),**k)
 nod=lambda f:-2+4*math.cos((f-20)*2*math.pi/Q)*sm(6,20,f)
+yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
 TAKES=dict(
  E=dict(N=NS['E'],cast=dict(Bob=who_('E','Bob','shrug2',lambda i:12+max(0,i)*.5,lift=lambda f:-7+10*sm(86,104,f),keys=lambda f:(14*math.sin(max(0,f-100)*.24)*sm(98,110,f),2-10*sm(86,104,f),0)),
                             Luna=who_('E','Luna','scare2',lambda i:150+max(0,i)*.4,lift=-4,keys=lambda f:(30*(sm(20,34,f)),0,0)))),
@@ -33,6 +34,8 @@ TAKES=dict(
                             Luna=who_('W','Luna','scare2',lambda i:150+max(0,i)*.4,lift=-4,keys=lambda f:(-6,-10*(1-sm(50,66,f))+2,0)))),
  M=dict(N=NS['M'],cast=dict(Bob=who_('M','Bob','shrug2',lambda i:12+max(0,i)*.5,lift=-7,keys=lambda f:(-26*(sm(120,132,f)-sm(168,180,f)),nod(f),3*math.sin((f-20)*math.pi/Q))),
                             Luna=who_('M','Luna','scare2',lambda i:150+max(0,i)*.4,lift=-6,keys=lambda f:(26*(sm(60,74,f)-sm(104,118,f)),nod(f),-3*math.sin((f-20)*math.pi/Q))))))
+for T_ in TAKES.values():
+    for c in T_['cast'].values(): c['keys']=yw(c['keys'],33)
 bn=((-1.2,-6.4,4.2),(0,-.2,1.0),300)
 SHOTS={s:dict(N=NS[s],who=['Bob','Luna'],bounce=bn) for s in TAKES}
 PW=[Pour(6.0+.3*i,2.2,24,24+[86,66,52][i],LEV[i],rs=.042) for i in range(3)]

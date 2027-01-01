@@ -1,4 +1,7 @@
-# Ep 32 (v2) "Heavy or light": the pendulum
+# Ep 32: Who swings faster, Bob or Luna? (remake, character-led)
 
-Solved: 1.6 cm balls of steel and cork on 8 cm threads, let go at 26 degrees, with air drag on the ball. angle'' = -(g/L) sin(angle) - drag. Both take 0.575 s per swing. On a 2 cm thread: 0.292 s. Shown 4 times slower. The cork ball loses height a little sooner because of the air.
-Period = 2 pi sqrt(L/g): a quarter of the length takes half the time.
+- Story: Bob is heavier and sure he will swing faster. They hang from two equal swings and let go together: a tie, every time. He cannot believe it. Then Luna takes a shorter rope, and she wins.
+- Physics: pendulum; the swing is solved for each rope length. Gravity pulls Bob harder, but there is more of him to move; only the rope length counts.
+- Number: a quarter of the length, twice as fast.
+- Home test: two different things on equal strings.
+- Sets B (Bob is sure), Q/R (equal ropes), T (Luna's short rope). Cut-outs: 0 hanging, 1 standing.
