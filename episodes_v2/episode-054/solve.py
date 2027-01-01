@@ -1,15 +1,15 @@
 """Paper helicopter and the same paper with its wings folded shut, let go together (SI). Each blade is cut into 12 pieces; the air pushes every piece square to its surface."""
 import numpy as np,math
-SLOW=8.; M=.0005; RB=.080; CH=.030; PITCH=math.radians(16); H=.78; RHO=1.2
+SLOW=8.; M=.00025; RB=.052; CH=.020; PITCH=math.radians(16); H=.78; RHO=1.2
 def drop(T,open_,dt=2e-5):
-    r=(np.arange(12)+.5)/12*RB; dr=RB/12; I=.00030*RB**2/3+1e-8; z=v=w=ph=0.; O=[]; n=int(round(1/30/SLOW/dt))
+    r=(np.arange(12)+.5)/12*RB; dr=RB/12; I=.00013*RB**2/3+1e-8; z=v=w=ph=0.; O=[]; n=int(round(1/30/SLOW/dt))
     for f in range(T):
         O.append((z,ph,v,w))
         for _ in range(n):
             if z<=-H: v=0; w*=1-dt/.03; ph+=w*dt; continue
             if open_:
                 ut=w*r; V=np.hypot(ut,v)+1e-9; un=v*math.cos(PITCH)-ut*math.sin(PITCH); q=.5*RHO*CH*dr*2.*np.tanh(2.4*un/V)*V*V; F=2*q.sum()*math.cos(PITCH); Tq=2*(q*r).sum()*math.sin(PITCH)-2*(.5*RHO*CH*dr*.045*ut*np.abs(ut)*r).sum()
-            else: F=.5*RHO*.0008*1.1*v*v; Tq=0.
+            else: F=.5*RHO*.0004*1.1*v*v; Tq=0.
             v+=(9.81-F/M)*dt; w+=Tq/I*dt; z-=v*dt; ph+=w*dt
     return np.array(O)
 if __name__=='__main__':
