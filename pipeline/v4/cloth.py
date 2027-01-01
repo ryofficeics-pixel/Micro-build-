@@ -70,6 +70,11 @@ def sim(o,pin,ease,hold=1.,quality=8,mass=.22,bend=.6,tens=20,coll=.004,grow=0):
     if loose is not None: A=loose(A)
     A=gf(A,.55,axis=0,mode='nearest').astype(np.float32)
     step=np.linalg.norm(np.diff(A[26:],axis=0),axis=2); print(f'SIM {o.name} verts {A.shape[1]} {time.time()-t0:.0f}s  max step {step.max()*100:.1f} cm  finite {np.isfinite(A).all()}',flush=True)
+    if 'trousers' in o.name:      # a leg that the collision pulled in or tore goes back to the skin-following shape, band by band
+        from legcheck import mend
+        c.show_viewport=False; K_=[]
+        for f in range(1,T+1): s.frame_set(f); K_.append(evalv(o))
+        A=mend(A,np.array(K_))
     o.modifiers.remove(c); dv=[]; ok_=big if loose is not None else slice(None)
     for f in np.linspace(30,T,9).astype(int): s.frame_set(int(f)); e_=evalv(o); dv.append(np.linalg.norm(A[f-1][ok_]-e_,axis=1))
     dv=np.array(dv); print(f'FIT {o.name} from skin-following pose, cm: 95% {np.percentile(dv,95)*100:.1f}  max {dv.max()*100:.1f}  by frame {(np.percentile(dv,99,axis=1)*100).round(1).tolist()}',flush=True)
@@ -84,6 +89,7 @@ HD=float(os.environ.get('HOLD','9')); QL=int(os.environ.get('QL','8'))      # ha
 if 't' in which: sim(tr,lambda z:np.where(z[:,2]>zw-.035,1,np.maximum(.16,ramp(zw-.10,zw-.035,z[:,2])*.35)),.03,quality=QL,hold=HD,mass=.32,bend=1.2,coll=.004,grow=lambda z:.004*ramp(zw-.1,zw-.4,z[:,2]))
 if 's' in which: sim(shirt,lambda z:np.where((z[:,2]>sh[2]-.01)&(np.abs(z[:,0])<sh[0]),1,np.where(np.abs(z[:,0])>=sh[0],.8,.25+.45*ramp(sh[2]-.38,sh[2]-.12,z[:,2]))),.02,hold=45.,mass=.18,bend=.35,coll=.003,grow=lambda z:.004+.007*ramp(sh[2]-.05,sh[2]-.35,z[:,2]))
 if 'v' in which: sim(vest,lambda z:np.where(z[:,2]>sh[2]+.005,1,.12),.0,hold=8.,mass=.25,bend=1.0,coll=.004)
+if which!='tsv' and os.path.exists(ED+f'cl_{shot}_{nm}.npz'): old=np.load(ED+f'cl_{shot}_{nm}.npz'); res={**{k:old[k] for k in old.files if k!='DRIFT'},**res}      # ONLY=t: new trousers, the rest stays
 np.savez(ED+f'cl_{shot}_{nm}.npz',DRIFT=DRIFT,**res); print('SAVED cloth',shot,nm,flush=True)
 if os.environ.get('DBG'): sys.exit()
 # quick look
