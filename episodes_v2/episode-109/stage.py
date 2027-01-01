@@ -1,62 +1,56 @@
-"""Ep 109: two suction cups hang under a thick sheet of glass, a brass weight on each. A thread lifts the edge of the left one: air gets in, the cup pops open and drops. Then a new one is pushed up against the glass, let go, and holds. Units: 1 = 4 cm; z 0 = desk."""
-import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,watch,tight
-BOOKS=[]; DESK_Z=0.; TOP=0.; N=357; G=245.; SLOW=5.; ZG=3.55; XL,XR_=-1.12,1.12; REL=97; CUT=207; ZW=1.72; HW=.78; PAD=.14      # underside of the glass; places; edge lifted; second part; middle of a hanging weight, its height; felt pad on the desk
-PR=(223,247,263,289)      # the new cup: comes up, is flat, relaxes and is let go, holder is down
+"""Ep 109: Bob pulls on a suction cup with all his strength: it does not let go, the whole table comes up. Luna lifts its edge with one finger: pop.
+Scenes: P (Bob pulls), F (the finger). Units: 1 = 4 cm; z 0 = desk."""
+import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,tight
+BOOKS=[]; DESK_Z=0.; TOP=0.; UP=np.array([0,0,1.]); NS=dict(P=150,F=190); Q=.20; TZ=.78; REL=70; BH=.165      # size factor of the cup; table; edge lifted; bar over the middle of the cup
 def cup(q,n=26):
     """section of a cup stuck to a ceiling at z = 0, mouth up: q 0 = pressed flat, 1 = open bell. Inner then outer side, (radius, height)"""
     R=.70-.10*q; H=.045+.36*q; u=np.linspace(0,1,n); zi=-H*(1-u**2.4); ri=R*u; th=.085*(1-u)**.8+.014; ro=ri+th*.55*u; zo=zi-th*(1-.35*u); zo[-1]=-.006; ro[-1]=R+.012; return ri,zi,ro,zo
-HANG=.24      # how far the weight pulls a stuck cup open
-def fall():
-    z=v=0.; O=[]; sub=60; dt=1/30/SLOW/sub
-    lo=-(ZW-HW/2-PAD)
-    for f in range(-39,N+6):
-        O.append(z)
-        if f<REL+2 or f>=CUT: continue
-        for _ in range(sub):
-            v-=G*dt; z+=v*dt
-            if z<lo: z=lo; v=-.18*v if v<-4 else 0.
-    return O,lo
-FA,LO=fall()
-def state(nm,f):
-    """(open, cup lowered by, weight lowered by, lean) of a cup"""
-    if nm=='R': return HANG,0.,0.,0.
-    if f<CUT:
-        k=max(0,f-REL); q=HANG if k==0 else HANG+(1-HANG)*(1-math.exp(-k/1.3)*math.cos(k*.9)); z=FA[f+39]; d=max(0,k-16); lean=1.42*sm(0,26,d) if d>0 else .06*math.sin(k*.5)*(k>0)
-        return q,-z,-z,lean
-    a,b,c,d=PR; up=1.75*(1-sm(a-60,a+2,f)); q=1-sm(a,b,f)*1. if f<b+4 else HANG*(1-math.exp(-(f-b-4)/3.)*math.cos((f-b-4)*.8)); return q,up,up,0.
-who=dict(Bob=('ep005:K',(-2.95,-1.5,0,-40),0),Luna=('ep009:U',(2.95,-1.5,0,-150),0)); bn=((-1.2,-6.4,4.2),(0,-.2,2.2),300)
-SHOTS=dict(T=dict(N=N,who=['Bob','Luna'],cast=who,bounce=bn))
+def pull(shot,f): return sm(22,50,f)*(1-sm(116,124,f))+.10*math.sin(f*.9)*sm(40,54,f)*(1-sm(108,116,f)) if shot=='P' else 1.+.06*math.sin(f*.9)*(f<REL)
+def lift_(shot,f): return .115*sm(62,86,f)*(1-sm(112,119,f))+.006*math.sin(f*.8)*sm(66,86,f)*(1-sm(106,113,f)) if shot=='P' else 0.      # the table
+def tilt(shot,f): return math.radians(1.6)*math.sin((f-62)*.16)*sm(62,80,f)*(1-sm(104,112,f)) if shot=='P' else 0.
+def open_(shot,f):
+    if shot=='P' or f<REL: return .12+.26*pull(shot,f)
+    return .38+.62*(1-math.exp(-(f-REL)/1.3)*math.cos((f-REL)*.9))
+def free(shot,f): u=max(0,f-REL) if shot=='F' else 0; return .25*(1-math.exp(-u/3.6)*(1+.15*math.sin(u*.4)))-.10*sm(22,60,u)      # the cup flies up with his hands
+def edge(shot,f): return .11*sm(58,REL,f)*(1-sm(REL,REL+3,f)) if shot=='F' else 0.
+mid_=lambda q:-cup(q)[3][0]*Q      # height of the middle of the cup
+def bar(shot,f): return np.array([0.,.45*free(shot,f),TZ+mid_(open_(shot,f))+BH+lift_(shot,f)+free(shot,f)])
+def grip(f,Sm,shot): b=bar(shot,f); return {s:(b+[k*.075,.030,.020],(-k*.12,-.95,-.25),(0,-.25,-.97),1.) for s,k in(('l',1),('r',-1))}
+EP=np.array([.136,-.010,TZ+.008])      # the edge she lifts
+def finger(f,Sm):      # down to the edge, a small lift, then away
+    u=sm(18,54,f)*(1-sm(REL+5,REL+30,f)); p=EP+[.085,.055,.085+edge('F',f)*.6+.10*sm(REL+1,REL+12,f)+.16*(1-sm(18,52,f))]; d=EP-(EP+[.085,.055,.070]); return {'r':(p,tuple(d/np.linalg.norm(d)),(-.35,-.25,-.90),u)}
+f0=lambda f,x,y:(0.,UP)
+yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
+bob=lambda **q:dict(dict(clip='shrug2',start=lambda i:12+max(0,i)*.26,floor=f0,neck=.4,x=0,y=.36,stand=(0,.36),aim=-90,curl=(58,70,40)),**q)
+luna=lambda **q:dict(dict(clip='scare2',start=lambda i:150+max(0,i)*.23,floor=f0,neck=.4,curl=(12,16,10)),**q)
+TAKES=dict(
+ P=dict(N=NS['P'],cast=dict(Bob=bob(hold=lambda f,Sm:grip(f,Sm,'P'),lift=lambda f:-9*(1-sm(56,86,f))+2*sm(62,90,f)-6*sm(112,120,f),keys=lambda f:(2+1.5*math.sin(f*.8)*sm(50,64,f)*(1-sm(108,116,f)),-10+4*sm(60,100,f)+10*sm(60,84,f)-8*sm(112,122,f),0)),Luna=luna(x=.64,y=.26,stand=(.64,.26),aim=-130,lift=0,keys=lambda f:(60*sm(85,145,f),-6-4*sm(70,90,f)+6*sm(120,140,f),0)))),
+ F=dict(N=NS['F'],cast=dict(Bob=bob(hold=lambda f,Sm:grip(f,Sm,'F'),start=lambda i:12+max(0,i)*.25,lift=lambda f:-7+17*(sm(REL,REL+6,f)-.55*sm(REL+12,REL+40,f)),keys=lambda f:(2+1.5*math.sin(f*.8)*(f<REL)+30*sm(REL+34,REL+52,f),-10+4*sm(60,100,f)+18*sm(REL,REL+6,f)-10*sm(REL+20,REL+44,f),0)),Luna=luna(x=.45,y=.27,stand=(.45,.27),aim=-128,hold=finger,lift=lambda f:-9*sm(18,50,f)*(1-sm(REL+6,REL+32,f)),keys=lambda f:(60*sm(85,145,f)-6*sm(REL+20,REL+40,f),-8-4*sm(20,50,f)+14*sm(REL+4,REL+28,f),0)))))
+for T_ in TAKES.values():
+    for c in T_['cast'].values(): c['keys']=yw(c['keys'],33)
+bn=((-1.2,-6.4,4.2),(0,-.2,1.5),300)
+SHOTS={s:dict(N=NS[s],who=['Bob','Luna'],bounce=bn) for s in TAKES}
 def set_(G_):
-    K=Kit(G_); K.park(); from mathutils import Matrix as M; TT=range(K.F0,K.F0+K.T); wd=K.wood('postw',(.18,.09,.04),(.38,.21,.10),axis=2,rough=.45); wx=K.wood('dstand',(.18,.09,.04),(.38,.21,.10),axis=0,rough=.45); st=K.mat('steel',(.75,.75,.77),rough=.14,metal=1); br=K.mat('brass',(.80,.56,.20),rough=.2,metal=1); gl=K.mat('sheet',(.97,.99,.985),rough=0,trans=1,ior=1.47); ru=K.mat('cuprub',(.86,.22,.06),rough=.22,trans=.45,ior=1.2,sss=.3,sssr=(.3,.1,.05),coat=.3); fe=K.mat('felt',(.045,.10,.075),rough=.95); co=K.mat('cord',(.80,.76,.66),rough=.9)
-    g=K.box('sheet',(4.95,1.9,.24),(0,0,ZG+.12),gl,.02); g.visible_shadow=False
-    for s in(-1,1): K.box(f'post{s}',(.32,1.7,ZG-.10),(s*2.30,0,(ZG-.10)/2),wd,.03); K.box(f'cap{s}',(.42,1.8,.10),(s*2.30,0,ZG-.055),wx,.02); K.cyl(f'mat{s}',.72,PAD,(s*1.12,0,PAD/2),fe,bev=.03,n=96)
-    na=96; an=np.linspace(0,2*np.pi,na,endpoint=False); ca,sa=np.cos(an),np.sin(an); PV=ZW+HW/2+.30      # pivot: where the hook sits in the weight's ring
-    for nm,x in(('L',XL),('R',XR_)):
-        fr=[]; side=np.maximum(0,-ca)**12
-        for f in TT:
-            q,dc,dw,le=state(nm,f); ri,zi,ro,zo=cup(q); R=np.r_[ri,ro[::-1]]; Z=np.r_[zi,zo[::-1]]; pe=.17*sm(REL-7,REL,f)*(1-sm(REL,REL+4,f)) if nm=='L' and f<CUT else 0.; V=[]
-            for r_,z in zip(R,Z): V.append(np.c_[r_*ca,r_*sa,ZG+z-pe*side*max(0,(r_-.38)/.3)-.002])
-            V=np.concatenate(V); c,s=math.cos(-le),math.sin(-le); V=np.c_[V[:,0]*c+(V[:,2]-PV)*s,V[:,1],-V[:,0]*s+(V[:,2]-PV)*c+PV]; fr.append(V+[x,0,-dc])
-        k=len(R); o=K.mesh('cup'+nm,fr[0],[(i*na+j,i*na+(j+1)%na,(i+1)*na+(j+1)%na,(i+1)*na+j) for i in range(k-1) for j in range(na)],ru); K.anim(o,fr)
-        # stem and hook lean with the cup; they follow its middle
-        stem=K.lathe('stem'+nm,tight([(0,.06),(.15,.06),(.15,-.02),(.11,-.06),(.11,-.12),(.15,-.15),(.15,-.22),(.10,-.26),(0,-.26)]),ru,(0,0,0),48); z0=ZG-PV-cup(HANG)[3][0]*0; hk=K.tube('hook'+nm,[(0,0,.05),(0,0,-.25)]+[(.085*math.sin(q_),0,-.335+.085*math.cos(q_)) for q_ in np.linspace(0,4.4,24)],.026,st,12); w=K.cyl('w'+nm,.60,HW,(0,0,0),br,bev=.04,n=96); ri_=K.lathe('rg'+nm,[(.115+.026*math.cos(q_),.026*math.sin(q_)) for q_ in np.linspace(0,2*math.pi,17)],br,(0,0,0),48); nk=K.cyl('nk'+nm,.05,.10,(0,0,0),br,bev=.01); ri_.data.transform(M.Rotation(math.pi/2,4,'X')@M.Rotation(math.pi/2,4,'Y')) if False else ri_.data.transform(M.Rotation(math.pi/2,4,'Y'))
-        for f in TT:
-            q,dc,dw,le=state(nm,f); hc=ZG+cup(q)[3][0]-PV; c,s=math.cos(-le),math.sin(-le)
-            for o,d in((stem,hc),(hk,.415)): o.location=(x+d*s,0,PV-dc+d*c); o.rotation_euler=(0,-le,0); o.keyframe_insert('location',frame=f); o.keyframe_insert('rotation_euler',frame=f)
-            for o,d in((w,ZW),(ri_,ZW+HW/2+.19),(nk,ZW+HW/2+.04)): o.location=(x,0,d-dw); o.keyframe_insert('location',frame=f)
-        rod=K.cyl('shank'+nm,.045,1.,(0,0,0),st,bev=.008)
-        for f in TT:      # shank between the stem and the hook, as long as needed
-            q,dc,dw,le=state(nm,f); hi=ZG+cup(q)[3][0]-PV-.24; lo=.40; m_=(hi+lo)/2; c,s=math.cos(-le),math.sin(-le); rod.location=(x+m_*s,0,PV-dc+m_*c); rod.rotation_euler=(0,-le,0); rod.scale=(1,1,max(.05,hi-lo)); [rod.keyframe_insert(p_,frame=f) for p_ in('location','rotation_euler','scale')]
-    # thread at the left cup's edge
-    P=[]
+    K=Kit(G_); shot=G_['shot']; K.park(); TT=range(K.F0,K.F0+K.T); E_=lambda n:(lambda e:(K.col.objects.link(e),e)[1])(K.bpy.data.objects.new(n,None)); tr=E_('troot'); cr=E_('croot'); cr.parent=tr
+    ru=K.mat('rubber',(.62,.045,.02),rough=.32,coat=.25); st=K.mat('steel',(.75,.75,.77),rough=.2,metal=1); wg=K.wood('gripw',(.30,.16,.07),(.56,.35,.17),axis=0,rough=.4); wd=K.wood('tablew',(.45,.27,.13),(.70,.48,.27),axis=0,rough=.5); tl=K.wood('tablel',(.45,.27,.13),(.70,.48,.27),axis=2,rough=.5); la=K.mat('lacquer',(.80,.82,.80),rough=.08,coat=.6)
+    tb=[K.box('tab',(1.02,.50,.030),(0,0,-.015),la,.008),K.box('tab2',(1.02,.50,.022),(0,0,-.0415),wd,.004),K.box('apron',(.92,.025,.07),(0,-.20,-.088),wd,.004),K.box('apronb',(.92,.025,.07),(0,.20,-.088),wd,.004)]+[K.box(f'leg{sx}{sy}',(.05,.05,TZ-.053),(sx*.45,sy*.20,-.053-(TZ-.053)/2),tl,.006) for sx in(-1,1) for sy in(-1,1)]
+    for o in tb: o.parent=tr
+    na=120; an=np.linspace(0,2*np.pi,na,endpoint=False); ca,sa=np.cos(an),np.sin(an); side=np.maximum(0,np.cos(an-math.atan2(EP[1],EP[0])))**10; fr=[]
     for f in TT:
-        a_=np.array([XL-.655,0,ZG-.012-.14*sm(REL-7,REL,f)]) if f<REL+1 else np.array([XL-.655-1.0*(f-REL),0,ZG-.15-.25*(f-REL)]); a_=a_ if f<CUT else np.array([-30.,0,-5.]); P.append([a_,a_+[-.9,-.25,-.45],a_+[-6.,-1.7,-3.0]])
-    K.tube('thread',np.array(P),.010,co,8)
-    # the arm with a ring that pushes the new cup up; before that it is swung away behind its post
-    yp=1.32; pst=K.cyl('gpost',.06,ZG-.25,(XL,yp,(ZG-.25)/2),st,bev=.01); K.cyl('gfoot',.42,.09,(XL,yp,.045),br,bev=.02,n=64); ar=[K.lathe('gring',[(.30+.03*math.cos(q_),.03*math.sin(q_)) for q_ in np.linspace(0,2*math.pi,17)],st,(0,0,0),64),K.cyl('garm',.03,yp-.30-.02,(0,0,0),st,bev=.006),K.cyl('gclamp',.12,.20,(0,0,0),br,bev=.02)]
-    ar[0].data.transform(M.Translation((0,-yp,0))); ar[1].data.transform(M.Translation((0,-(yp-.30)/2,0))@M.Rotation(math.pi/2,4,'X'))
+        ri,zi,ro,zo=cup(open_(shot,f)); R=np.r_[ri,ro[::-1]]; Z=-np.r_[zi,zo[::-1]]; pe=edge(shot,f); V=[]
+        for r_,z in zip(R,Z): V.append(np.c_[Q*r_*ca,Q*r_*sa,Q*z+.0006+pe*side*max(0,(r_-.38)/.3)])
+        fr.append(np.concatenate(V))
+    k=len(R); o=K.mesh('cup',fr[0],[(i*na+j,i*na+(j+1)%na,(i+1)*na+(j+1)%na,(i+1)*na+j)[::-1] for i in range(k-1) for j in range(na)],ru); K.anim(o,fr); o.parent=cr
+    h=E_('hroot'); h.parent=cr; H=[K.lathe('stem',tight([(0,-.004),(.030,-.004),(.030,.014),(.020,.024),(.020,.045),(.026,.050),(.026,.062),(0,.062)]),ru,(0,0,0),48),K.cyl('rod',.011,BH-.055,(0,0,.055+(BH-.055)/2),st,bev=.002),K.cyl('bar',.017,.27,(0,0,BH),wg,(0,math.pi/2,0),bev=.004)]+[K.cyl(f'end{s}',.021,.014,(s*.138,0,BH),st,(0,math.pi/2,0),bev=.003) for s in(-1,1)]
+    for o in H: o.parent=h
     for f in TT:
-        q,dc,_,_=state('L',f); a0,b0,c0,d0=PR; zr=ZG-dc+float(np.interp(.30,cup(q if f<b0+4 else 0.)[2],cup(q if f<b0+4 else 0.)[3]))-.028; zr-=.62*sm(b0+4,d0,f)
-        for o in ar: o.location=(XL,yp,zr if f>=CUT else 1.2); o.rotation_euler=(0,0,math.pi*.9 if f<CUT else 0); o.keyframe_insert('location',frame=f); o.keyframe_insert('rotation_euler',frame=f)
-def faces(G_,shot): watch(G_,REL+4,True)
-if __name__=='__main__': print('drop',round(-LO,2)); print([(f,)+tuple(round(x,2) for x in state('L',f)) for f in(38,40,41,43,46,50,54,56,60,66,80,100,152,166,178,190,196,206,240)]); A=math.pi*(.65*4)**2; print('cup area cm2',round(A,1),'most it can hold, N',round(A*1e-4*101000))
+        z=free(shot,f); cr.location=(0,.45*z,z); h.location=(0,0,mid_(open_(shot,f))); tr.location=(0,0,TZ+lift_(shot,f)); tr.rotation_euler=(0,tilt(shot,f),0)
+        for o in(cr,h,tr): o.keyframe_insert('location',frame=f)
+        tr.keyframe_insert('rotation_euler',frame=f)
+def faces(G_,shot):
+    face,b=G_['face'],G_['blink']; w=lambda *a:list(a); N=NS[shot]
+    if shot=='P':
+        face('Bob',dict(mouthSmile=w((1,.5),(24,.4),(40,.0)),mouthPress=w((26,.0),(44,.9),(110,1.),(118,.0)),eyeSquint=w((26,.0),(46,.7),(110,.8),(118,.0)),browDown=w((26,.0),(46,.8),(110,.9),(118,.0)),cheekPuff=w((44,.0),(60,.6),(110,.6),(116,.0)),jawOpen=w((114,.0),(122,.55),(N,.45)),browInnerUp=w((114,.0),(122,1.),(N,1.)),eyeBlink=b([14,38,117,138]))); face('Luna',dict(mouthSmile=w((1,.2),(60,.2),(90,.6),(N,.8)),eyeWide=w((60,.0),(78,.9),(110,.5),(N,.2)),jawOpen=w((62,.0),(80,.4),(112,.2)),browInnerUp=w((50,.1),(78,.9),(N,.4)),eyeBlink=b([20,54,96,130])))
+    else:
+        face('Bob',dict(mouthPress=w((1,.9),(REL-2,1.),(REL+1,.0)),eyeSquint=w((1,.7),(REL-1,.8),(REL+2,.0)),browDown=w((1,.8),(REL-1,.9),(REL+2,.0)),eyeWide=w((REL,.0),(REL+4,1.),(REL+40,.3)),jawOpen=w((REL,.0),(REL+5,.8),(REL+36,.3),(N,.15)),browInnerUp=w((REL,.0),(REL+4,1.),(N,.6)),mouthSmile=w((REL+30,.0),(REL+60,.8),(N,1.)),eyeBlink=b([22,50,REL+2,REL+34,REL+70,REL+102]))); face('Luna',dict(mouthSmile=w((1,.5),(40,.4),(REL,.4),(REL+20,1.),(N,1.)),browInnerUp=w((20,.3),(60,.6),(REL+20,.5)),eyeWide=w((REL,.0),(REL+4,.6),(REL+24,.1)),jawOpen=w((REL+2,.0),(REL+14,.35),(REL+50,.15)),eyeBlink=b([16,44,REL+1,REL+40,REL+84])))
+if __name__=='__main__': print([(f,np.round(bar('P',f),2).tolist(),np.round(bar('F',f),2).tolist()) for f in(1,50,70,74,80,90,115,125,150)]); a=math.pi*(.68*Q*39.37)**2; print('cup',round(a),'square inches,',round(a*14.7),'pounds of air')
