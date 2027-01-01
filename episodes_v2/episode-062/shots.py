@@ -1,8 +1,8 @@
 def soft(bpy):
     o=bpy.data.objects['bounce']; o.visible_glossy=False; o.visible_transmission=False; c=bpy.context.scene.cycles; c.transmission_bounces=max(c.transmission_bounces,14); c.max_bounces=max(c.max_bounces,16)
-k=dict(tweak=soft,blend='v4/ep062/wT.blend',N=240,lock_objs=('can','water','pad?','arm?','fork','rod'),lock=(1,240),grow=30)
+k=lambda s,n,cam,**q:dict(dict(tweak=soft,blend=f'v4/ep062/w{s}.blend',N=n,lock_objs=() if s=='P' else ('can','water','pad?','arm?','fork','eye','drum','axle','carm*','grip*','rope?'),lock=(1,n),grow=20,cam=lambda f,u:cam),**q)
 SHOTS=dict(
- A=dict(k,cam=lambda f,u:((-.4,-12.6,3.8),(.1,0,2.5),30,(0,-1.2,2.),2.8)),
- W=dict(k,cam=lambda f,u:((1.0,-11.8,3.4),(.05,0,2.05),31,(0,-1.2,1.9),2.8)),
- X=dict(k,cam=lambda f,u:((-.5,-6.6,2.6),(0,0,1.75),35,(0,-.7,1.8),2.4)),
- C=dict(k,cam=lambda f,u:((-2.0,-6.2,4.2),(.0,0,1.6),34,(0,-.6,1.9),2.4)))
+ X=k('C',250,((-.5,-7.4,2.5),(.02,0,1.55),48,(-.5,0,1.5),2.8)),                 # hook: the crunch
+ P=k('P',150,((.55,-5.0,1.85),(-.50,0,1.30),48,(-1.1,0,1.4),2.8)),              # Bob squeezes
+ L=k('C',250,((.55,-6.6,2.35),(.85,0,1.60),50,(1.9,0,1.3),2.8)),                # Luna cranks it down
+ B=k('C',250,((-.35,-3.9,1.75),(-1.42,-.05,1.32),42,(-1.8,0,1.5),2.0)))         # Bob covers his head, looks at his hands
