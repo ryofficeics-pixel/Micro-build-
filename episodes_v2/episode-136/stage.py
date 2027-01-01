@@ -16,21 +16,21 @@ HL_TOP=1.62      # height of the lower frame's own top: the falling plate comes 
 
 zs=lambda u:TZ+.0004+Q*u      # from table units to the room
 ztop=lambda f:zs(H+T_)-Q*drop(f)
-XW=np.array([-.47,-.02,TZ]); WT=np.array([-.045,YT+.02,0.])
+XW=np.array([-.46,.08,TZ+.20]); WT=np.array([-.045,YT+.02,0.])
 def weight(f):
-    u=sm(W1+6,W2-6,f); p=XW+(WT-XW)*u; z1=ztop(f) if f>=W2 else zs(H+T_); p[2]=TZ+(z1+.05-TZ)*sm(W1,W1+24,f)-.05*sm(W2-10,W2,f) if f<W2 else z1; return p
+    u=sm(W1+6,W2-6,f); p=XW+(WT-XW)*u; z1=ztop(f) if f>=W2 else zs(H+T_); p[2]=XW[2]+(z1+.05-XW[2])*sm(W1,W1+24,f)-.05*sm(W2-10,W2,f) if f<W2 else z1; return p
 SS=.090; ZC_=(HL_TOP-.17+HL+.07)/2+.06; AIM=math.radians(-128)      # scissors: size per unit, height of the cut, direction they point
 def snip(f):      # pivot of the scissors
     b=1-sm(CUT-44,CUT-12,f)+sm(CUT+14,CUT+44,f); d=np.array([math.cos(AIM),math.sin(AIM),0]); return np.array([0,YT,zs(ZC_)])-d*(1.02*SS+.26*b)+[.05*b,0,.10*b]
 def bob_h(f,Sm):
     p=weight(f); g=sm(W0-18,W0+6,f); e=sm(W2+4,W2+18,f); w=sm(P0-16,P0,f)*(1-sm(P1,P1+18,f)); pr=.003*math.sin(f*.45)*w; a=p+[-.008,.045,WH+.036+.06*(1-g)]; b=np.array([-.135,YT+.06,ztop(1)+.022+.07*(1-w)+pr]); c=np.array([.085,YT+.06,ztop(1)+.022+.07*(1-w)+pr]); m=max(w,0)
-    return {'l':(a*(1-e)+c*e,tuple(np.array([.45,-.80,-.38])*(1-e)+np.array([-.05,-.98,-.15])*e),tuple(np.array([.05,-.35,-.94])*(1-e)+np.array([0,.05,-1.])*e),g*(1-sm(P1+4,P1+26,f))),'r':(b,(.05,-.98,-.15),(0,.05,-1.),sm(W2,P0-4,f)*(1-sm(P1+4,P1+26,f)))}
+    return {'r':(a*(1-e)+b*e,tuple(np.array([.12,-.86,-.42])*(1-e)+np.array([.05,-.98,-.15])*e),tuple(np.array([.0,-.35,-.94])*(1-e)+np.array([0,.05,-1.])*e),g*(1-sm(P1+4,P1+26,f))),'l':(c,(-.05,-.98,-.15),(0,.05,-1.),sm(W2,P0-4,f)*(1-sm(P1+4,P1+26,f)))}
 def luna_h(f,Sm):
     d=np.array([math.cos(AIM),math.sin(AIM),0]); s_=snip(f); u=sm(CUT-74,CUT-44,f)*(1-sm(CUT+46,CUT+70,f)); return {'r':(s_-d*(.070)+[.0,.0,.014],tuple(d*.95-[0,0,.28]),(-.55*d[1]*-1,.55*d[0]*-1,-.80),u)}
 f0=lambda f,x,y:(0.,UP)
 yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
 TAKES=dict(S=dict(N=N,cast=dict(
- Bob=dict(clip='shrug2',start=lambda i:12+max(0,i)*.20,floor=f0,neck=.4,curl=dict(l=(20,28,20),r=(8,12,8)),x=-.24,y=.38,stand=(-.24,.38),aim=-82,hold=bob_h,lift=lambda f:-4*sm(W0-18,W0+6,f)*(1-sm(W2,P0,f))-4*sm(P0-10,P0+4,f)*(1-sm(P1,P1+18,f)),keys=lambda f:(4-18*sm(W0-18,W0,f)*(1-sm(W1+6,W2-10,f))+10*sm(CUT-50,CUT-30,f),-9+6*sm(60,100,f)+4*sm(CUT+30,CUT+50,f),0)),
+ Bob=dict(clip='shrug2',start=lambda i:12+max(0,i)*.20,floor=f0,neck=.4,curl=dict(r=(18,24,18),l=(8,12,8)),x=-.24,y=.38,stand=(-.24,.38),aim=-82,hold=bob_h,lift=lambda f:-4*sm(W0-18,W0+6,f)*(1-sm(W2,P0,f))-4*sm(P0-10,P0+4,f)*(1-sm(P1,P1+18,f)),keys=lambda f:(4-18*sm(W0-18,W0,f)*(1-sm(W1+6,W2-10,f))+10*sm(CUT-50,CUT-30,f),-9+6*sm(60,100,f)+4*sm(CUT+30,CUT+50,f),0)),
  Luna=dict(clip='scare2',start=idle(.21),floor=f0,neck=.4,curl=(44,54,30),x=.34,y=.38,stand=(.34,.38),aim=-112,hold=luna_h,lift=lambda f:-4*sm(CUT-50,CUT-16,f)*(1-sm(CUT+14,CUT+40,f)),keys=lambda f:(60*sm(85,145,f)+2-14*sm(CUT+34,CUT+50,f),-8-4*sm(CUT-50,CUT-24,f)*(1-sm(CUT+10,CUT+34,f))+4*sm(CUT+30,CUT+50,f),0)))))
 for T__ in TAKES.values():
     for c in T__['cast'].values(): c['keys']=yw(c['keys'],33)
@@ -75,7 +75,7 @@ def set_(G):
             f.material_index=int(f.index>=8); f.use_smooth=f.index>=8
         o.parent=sr; op=lambda f:.26*(1-sm(CUT-9,CUT,f))*1.; K.key(o,lambda f,d=d:((0,0,0),(0,d*(.02+op(f)),0)))
     tp=K.wood('tablew',(.40,.22,.10),(.62,.40,.21),axis=0,rough=.5); tl=K.wood('tablel',(.40,.22,.10),(.62,.40,.21),axis=2,rough=.5)
-    K.box('tab',(1.24,.50,.04),(0,-.03,TZ-.02),tp,.006); K.box('apron',(1.14,.02,.07),(0,-.25,TZ-.075),tp,.003); [K.box(f'tleg{sx}{sy}',(.05,.05,TZ-.04),(sx*.57,-.03+sy*.20,(TZ-.04)/2),tl,.006) for sx in(-1,1) for sy in(-1,1)]
+    K.box('wblock',(.15,.15,.20),(XW[0],XW[1],TZ+.10),wl,.008); K.box('tab',(1.24,.50,.04),(0,-.03,TZ-.02),tp,.006); K.box('apron',(1.14,.02,.07),(0,-.25,TZ-.075),tp,.003); [K.box(f'tleg{sx}{sy}',(.05,.05,TZ-.04),(sx*.57,-.03+sy*.20,(TZ-.04)/2),tl,.006) for sx in(-1,1) for sy in(-1,1)]
 def faces(G,shot):
     face,b=G['face'],G['blink']; w=lambda *a:list(a)
     face('Bob',dict(browInnerUp=w((1,.8),(W0,.3),(W2+10,.8),(P0,.3),(P1+14,1.),(CUT-30,.5),(CUT+8,1.),(N,1.)),eyeWide=w((1,.4),(W0,.0),(W2+8,.5),(P0,.1),(CUT-20,.3),(CUT+6,1.),(N,.5)),mouthPress=w((P0-8,.0),(P0+10,1.),(P1-4,1.),(P1+6,.0)),jawOpen=w((1,.15),(W0,.0),(P1+4,.0),(P1+16,.35),(CUT-20,.1),(CUT+8,.6),(N,.2)),mouthSmile=w((P1+20,.0),(CUT-40,.5),(CUT+2,.2),(CUT+8,.0)),mouthFrown=w((CUT+20,.0),(CUT+44,.6),(N,.6)),eyeBlink=b([20,58,92,P1+10,CUT-40,CUT+18,CUT+56]))); face('Luna',dict(mouthSmile=w((1,.5),(P1,.7),(CUT-30,1.),(CUT+20,1.),(N,1.)),browInnerUp=w((1,.3),(P0,.6),(CUT-30,.3),(CUT+10,.7),(N,.5)),eyeWide=w((CUT,.0),(CUT+8,.5),(N,.1)),jawOpen=w((CUT+2,.0),(CUT+12,.3),(CUT+40,.1)),eyeBlink=b([26,74,128,CUT-52,CUT+24,CUT+62])))
