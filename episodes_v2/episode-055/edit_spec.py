@@ -1,14 +1,15 @@
-STORY=[('A',22,140,[("Can a balloon become a rocket?",["CAN A BALLOON","*BECOME A ROCKET?"])],None),
- ('W',1,170,[("Two balloons on two strings. The blue one is tied shut.",["TWO BALLOONS,","TWO STRINGS.","*BLUE IS TIED SHUT."])],None),
- ('C',22,170,[("The red one is open. Watch the beads.",["RED IS OPEN.","*WATCH THE BEADS."])],None),
- ('X',34,140,[("Air goes one way. The balloon goes the other.",["AIR GOES ONE WAY.","*THE BALLOON GOES","THE OTHER."])],None),
- ('A',84,186,[("And the blue one? Still waiting.",["AND THE BLUE ONE?","*STILL WAITING."])],None)]
-EXPL=[("Here's why. The stretched rubber squeezes the air inside.",["HERE'S WHY.","STRETCHED RUBBER","*SQUEEZES THE AIR."]),
- ("When it's shut, the air pushes on every wall. All the pushes cancel.",["SHUT: PUSHES","ON EVERY WALL.","*THEY CANCEL."]),
- ("Open the neck, and one push is missing. The front still gets pushed.",["OPEN THE NECK.","*ONE PUSH","IS MISSING."]),
- ("So the balloon throws air back, and the air throws the balloon forward.",["AIR GOES BACK.","*BALLOON GOES","FORWARD."]),
- ("It doesn't push on the air outside. That's why rockets work in empty space.",["IT DOESN'T NEED","AIR OUTSIDE.","*ROCKETS WORK","IN EMPTY SPACE."]),
- ("Try it. String, straw, tape, balloon. Then let go.",["*TRY IT.","STRING, STRAW,","TAPE, BALLOON.","*THEN LET GO."])]
-PAY=('W',26,130,"How long a string could you cross?",["HOW LONG A STRING","*COULD YOU CROSS?"])
+GAP=.85
+CAPY=dict()
+STORY=[('X',26,95,[("Bob only lets go. So what pushes this balloon?",["BOB ONLY LETS GO.","*WHAT PUSHES","THIS BALLOON?"])],None),
+ ('P',18,160,[("With the end tied shut, Bob has to push. It creeps a bit, and stops.",["END TIED SHUT:","BOB HAS TO PUSH.","*IT CREEPS. IT STOPS."])],None),
+ ('G',34,140,[("End open? It shoots right across the desk!",["END OPEN?","*IT SHOOTS ACROSS","THE DESK!"])],None),
+ ('W',40,120,[("And Bob gets all the wind in his face.",["*BOB GETS","ALL THE WIND."])],None),
+ ('L',84,100,[("Got it! Nice catch, Luna.",["GOT IT!","*NICE CATCH, LUNA."])],None)]
+EXPL=[("So what happened? The stretched rubber squeezes the air. The air pushes on every wall. And all those pushes cancel.",["RUBBER SQUEEZES","THE AIR.","*PUSHES ON EVERY WALL","CANCEL."]),
+ ("Open the end, and one push is missing. Nothing cancels the push on the front.",["OPEN THE END:","*ONE PUSH","IS MISSING."]),
+ ("So the air goes one way, and the balloon goes the other. The air leaves at two hundred kilometers an hour!",["AIR GOES BACK.","BALLOON GOES FORWARD.","*200 KM/H AIR!"]),
+ ("It never needs air outside to push on. That's why rockets work in empty space.",["NO AIR OUTSIDE","NEEDED.","*ROCKETS WORK","IN EMPTY SPACE."]),
+ ("Try it. String, straw, tape, balloon. Then let go.",["TRY IT:","STRING, STRAW,","TAPE, BALLOON.","*LET GO!"])]
+PAY=('G',60,126,"How long a string could yours cross?",["HOW LONG A STRING","*COULD YOURS CROSS?"])
 CHORDS=[[43,50,55,59],[45,52,57,60],[41,48,53,57],[43,50,55,62]]
-FX=[('whoosh',0,1.6,dict(d=2.4,g=.7,f=700)),('whoosh',1,2.2,dict(d=2.0,g=.7,f=700)),('whoosh',2,1.5,dict(d=2.2,g=.8,f=700)),('whoosh',3,1.2,dict(d=2.2,g=.7,f=700))]
+FX=[('whoosh',0,(46-26)/30,dict(d=2.2,g=.75,f=700)),('rustle',1,(34-18)/30,dict(d=.7,g=.35)),('rustle',1,(58-18)/30,dict(d=1.6,g=.18)),('whoosh',2,(46-34)/30,dict(d=2.6,g=.75,f=700)),('pop',2,(117-34)/30,dict(f=170,g=.6)),('whoosh',3,(46-40)/30,dict(d=2.6,g=.7,f=620)),('whoosh',4,.05,dict(d=1.2,g=.5,f=700)),('pop',4,(117-84)/30,dict(f=170,g=.7)),('whoosh',5,.05,dict(d=1.8,g=.5,f=700))]

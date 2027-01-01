@@ -1,7 +1,10 @@
-def soft(bpy): o=bpy.data.objects['bounce']; o.visible_glossy=False
-k=dict(tweak=soft,blend='v4/ep055/wT.blend',N=190,lock_objs=('balloonA*','beads','c?jaw*'),lock=(1,190))
+def soft(bpy): bpy.data.objects['bounce'].visible_glossy=False
+sm=lambda a,b,f:(lambda t:t*t*(3-2*t))(min(1,max(0,(f-a)/(b-a))))
+k=lambda s,n,cam,**q:dict(dict(tweak=soft,blend=f'v4/ep055/w{s}.blend',N=n,lock_objs=('balloon*',),lock=(1,n),grow=20,cam=cam if callable(cam) else (lambda f,u:cam)),**q)
+def go(f,u): x=-3.1+4.9*sm(44,124,f); return ((x+.6,-6.9,1.75),(x,0,1.30),48,(x,0,1.3),2.8)      # rides along with the balloon
 SHOTS=dict(
- A=dict(k,cam=lambda f,u:((.4,-19.5,4.6),(-.25,0,3.75),29,(0,-.3,3.6),2.8)),
- W=dict(k,cam=lambda f,u:((-6.0,-11.4,4.6),(-1.0,0,3.75),30,(-1.8,.2,3.6),2.8)),
- X=dict(k,cam=lambda f,u:((3.4,-10.4,1.8),(.9,0,2.75),31,(1.,-.4,2.6),2.6)),
- C=dict(k,cam=lambda f,u:((-4.4,-7.4,4.7),(-2.65,.3,3.3),33,(-3.1,.4,3.3),2.6)))
+ X=k('R',190,((1.0,-6.4,1.75),(-2.55,0,1.30),48,(-3.0,0,1.4),2.8)),              # hook: Bob lets go
+ P=k('P',190,((-2.0,-7.0,1.70),(-2.1,0,1.28),51,(-2.4,0,1.3),2.8)),              # the shove
+ G=k('R',190,go),                                                               # along with it
+ W=k('R',190,((-1.7,-3.5,1.65),(-4.15,0,1.32),40,(-4.2,0,1.5),2.3)),             # Bob's face in the wind
+ L=k('R',190,((.6,-4.4,1.75),(2.95,0,1.40),47,(3.3,0,1.5),2.3)))                 # Luna catches it
