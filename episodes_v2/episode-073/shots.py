@@ -1,11 +1,8 @@
-def soft(bpy):
-    o=bpy.data.objects['bounce']; o.visible_glossy=False; o.visible_transmission=False; c_=bpy.context.scene.cycles; c_.transmission_bounces=max(c_.transmission_bounces,12); c_.max_bounces=max(c_.max_bounces,14)
-def no(who):       # someone only half in the picture: leave them out of this shot
-    def g(bpy): soft(bpy); [setattr(o,'hide_render',True) for o in bpy.data.objects if o.name.startswith(who)]
-    return g
-k=dict(tweak=soft,blend='v4/ep073/wT.blend',N=326,lock=(1,326),full=True)
+def soft(bpy): o=bpy.data.objects['bounce']; o.visible_glossy=False; o.visible_transmission=False
+k=lambda s,n,cam,**q:dict(dict(tweak=soft,blend=f'v4/ep073/w{s}.blend',N=n,lock_objs=dict(H=('brassstrip','invarstrip'),C=('brassstrip','invarstrip','flame','flamem','matchstick','matchhead'))[s],lock=(1,n),grow=24,cam=cam if callable(cam) else (lambda f,u:cam)),**q)
 SHOTS=dict(
- A=dict(k,cam=lambda f,u:((-0.28,-9.98,3.27),(0.10,0.00,1.95),30,(0,-.8,1.9),2.8)),
- W=dict(k,zoom=(1,1,0,0.45),cam=lambda f,u:((1.09,-9.35,3.16),(0.10,0.00,1.90),29.4,(0,-.8,1.9),2.6)),
- X=dict(k,tweak=no('Bob'),cam=lambda f,u:((-1.2,-5.6,2.9),(-.45,0,2.15),36,(-.5,0,2.2),2.4)),
- C=dict(k,cam=lambda f,u:((1.9,-6.2,3.1),(1.25,0,2.2),35,(1.2,0,2.4),2.4)))
+ X=k('C',285,((.45,-4.9,1.85),(.28,0,1.22),48,(.3,0,1.15),2.8)),               # hook: it curls up and the lamp lights
+ H=k('H',150,((-.25,-4.6,1.95),(.55,0,1.30),47,(.8,0,1.3),2.8)),               # Bob bends it with his hands
+ L=k('C',285,((.55,-4.8,1.95),(-.30,0,1.25),48,(-.4,-.2,1.2),2.8)),            # Luna and the match
+ C=k('C',285,((.55,-2.7,1.40),(.40,.2,1.26),42,(.5,0,1.15),2.2)),              # close: the gap closes, click
+ B=k('C',285,((.55,-3.6,1.80),(1.02,0,1.46),42,(1.3,-.1,1.6),2.0)))            # Bob: it wasn't me
