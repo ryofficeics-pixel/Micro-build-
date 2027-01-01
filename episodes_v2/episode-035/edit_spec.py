@@ -1,13 +1,15 @@
-STORY=[('A',1,120,[("Can water climb out of a glass by itself?",["CAN WATER CLIMB","OUT OF A GLASS","*BY ITSELF?"])],None),
- ('W',1,140,[("The tube is full of water. Open the clip.",["THE TUBE","IS FULL OF WATER.","*OPEN THE CLIP."])],None),
- ('X',20,130,[("And it keeps on coming.",["AND IT KEEPS","*ON COMING."])],None),
- ('C',30,120,[("Up, over the rim, with no pump at all.",["UP, OVER THE RIM,","*WITH NO PUMP."])],None)]
-EXPL=[("Here's why. The water in the long side is heavier than the water in the short side.",["HERE'S WHY.","THE LONG SIDE","*IS HEAVIER."]),
- ("As it falls, it would leave a gap at the top.",["AS IT FALLS,","IT WOULD LEAVE","*A GAP AT THE TOP."]),
- ("But air is pressing down on the glass, and pushes more water up to fill it.",["BUT AIR PRESSES","ON THE WATER","*AND PUSHES MORE UP."]),
- ("It only stops when both levels match, or air gets in.",["IT STOPS WHEN","THE LEVELS MATCH,","*OR AIR GETS IN."]),
- ("The bigger the drop, the faster it runs. People empty fish tanks this way.",["BIGGER DROP,","*FASTER FLOW.","THAT'S HOW YOU","EMPTY A FISH TANK."]),
- ("Try it. Fill a tube under water, cover one end, and lower it.",["*TRY IT.","FILL A TUBE","UNDER WATER.","COVER ONE END.","*LOWER IT."])]
-PAY=('Y',1,108,"What would you empty first?",["WHAT WOULD YOU","*EMPTY FIRST?"])
+GAP=.85
+CAPY=dict()
+STORY=[('X',8,140,[("Too heavy! How can Bob empty this glass?",["TOO HEAVY!","HOW CAN BOB","*EMPTY THIS GLASS?"])],None),
+ ('T',4,120,[("Luna has a tube full of water. She lets go of the end.",["A TUBE","FULL OF WATER.","*LET GO OF THE END."])],None),
+ ('R',66,120,[("The water climbs up, and over the rim!",["IT CLIMBS UP,","*AND OVER THE RIM!"])],None),
+ ('B',60,120,[("Bob can't believe it. Nobody is pumping!",["BOB CAN'T BELIEVE IT.","*NOBODY IS PUMPING!"])],None),
+ ('Y',96,100,[("And it keeps on coming.",["AND IT KEEPS","*ON COMING."])],None)]
+EXPL=[("So why does it climb? The long side holds more water, so it is heavier, and it falls.",["WHY DOES IT CLIMB?","THE LONG SIDE","IS HEAVIER.","*IT FALLS."]),
+ ("That would leave a gap at the top. So the air pushes more water up, to fill it.",["A GAP AT THE TOP?","THE AIR PUSHES","*MORE WATER UP."]),
+ ("It only stops when both levels match.",["IT STOPS WHEN","*THE LEVELS MATCH."]),
+ ("Make the drop four times bigger, and it runs twice as fast.",["4 TIMES THE DROP:","*TWICE AS FAST."]),
+ ("Try it in the sink. Fill a tube, cover one end, hang it low, and let go.",["TRY IT IN THE SINK:","FILL. COVER.","HANG IT LOW.","*LET GO."])]
+PAY=('T',134,62,"Bob's glass empties itself!",["BOB'S GLASS","*EMPTIES ITSELF!"])
 CHORDS=[[45,52,57,61],[43,50,55,59],[41,48,53,57],[48,55,60,64]]
-FX=[('pop',3,3.0,{})]
+FX=[('thud',0,1.9,dict(g=.16)),('pop',1,1.75,dict(g=.25))]
