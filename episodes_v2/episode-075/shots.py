@@ -1,8 +1,9 @@
 def soft(bpy):
-    o=bpy.data.objects['bounce']; o.visible_glossy=False; o.visible_transmission=False; c_=bpy.context.scene.cycles; c_.transmission_bounces=max(c_.transmission_bounces,12); c_.max_bounces=max(c_.max_bounces,14)
-k=dict(tweak=soft,blend='v4/ep075/wT.blend',N=394,lock_objs=('plainneedle','magnetneedle','magnettip','plaintip','plaincork','magnetcork','plainwater','magnetwater','cn*','*twjaw*','*twrod','*twyoke'),lock=(1,394),grow=30)
+    o=bpy.data.objects['bounce']; o.visible_glossy=False; o.visible_transmission=False; c=bpy.context.scene.cycles; c.transmission_bounces=max(c.transmission_bounces,16); c.max_bounces=max(c.max_bounces,18)
+k=lambda s,n,cam,**q:dict(dict(tweak=soft,blend=f'v4/ep075/w{s}.blend',N=n,lock_objs=dict(P=('needle*','eye','corkdisc','water_'),M=('magA','magB','needle*'),C=('needle*','eye','corkdisc','water_'))[s],lock=(1,n),grow=24,cam=cam if callable(cam) else (lambda f,u:cam)),**q)
 SHOTS=dict(
- A=dict(k,cam=lambda f,u:((-0.22,-9.58,5.59),(0.00,-0.10,0.85),29,(0,-.8,.6),2.8)),
- W=dict(k,cam=lambda f,u:((0.83,-9.80,4.89),(-0.05,-0.10,1.15),29.5,(0,-.8,.8),2.6)),
- X=dict(k,cam=lambda f,u:((2.04,-4.88,4.87),(1.35,-0.15,0.35),36,(1.6,0,.5),2.4)),
- C=dict(k,cam=lambda f,u:((-1.9,-4.6,4.6),(-1.35,-.15,.35),36,(-1.6,0,.5),2.4)))
+ X=k('C',255,((.25,-4.6,2.55),(0,-.05,1.10),48,(0,-.1,1.0),2.8)),              # hook: it turns by itself
+ P=k('P',170,((.45,-4.3,2.45),(-.22,-.05,1.12),47,(-.1,0,1.1),2.8)),           # Bob spins it
+ M=k('M',150,((-.5,-4.2,1.85),(-.10,.1,1.22),46,(0,.1,1.2),2.8)),              # Luna and the magnet
+ C=k('C',255,((.10,-2.7,2.55),(0,-.22,.84),42,(0,-.2,.85),2.2)),               # from above: needle and compass
+ B=k('C',255,((.45,-3.7,1.95),(-.42,0,1.40),44,(-.7,0,1.6),2.0)))              # Bob points north

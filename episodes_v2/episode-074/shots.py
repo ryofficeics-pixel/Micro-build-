@@ -1,11 +1,9 @@
 def soft(bpy):
-    o=bpy.data.objects['bounce']; o.visible_glossy=False; o.visible_transmission=False; c=bpy.context.scene.cycles; c.transmission_bounces=max(c.transmission_bounces,14); c.max_bounces=max(c.max_bounces,16)
-def no(who):       # someone only half in the picture: leave them out of this shot
-    def g(bpy): soft(bpy); [setattr(o,'hide_render',True) for o in bpy.data.objects if o.name.startswith(who)]
-    return g
-k=dict(tweak=soft,blend='v4/ep074/wT.blend',N=370,lock_objs=('lid','lidmark','wrap','line','weight','weighthook','wdot*','dryerlamp'),lock=(1,370))
+    o=bpy.data.objects['bounce']; o.visible_glossy=False; o.visible_transmission=False; c=bpy.context.scene.cycles; c.transmission_bounces=max(c.transmission_bounces,16); c.max_bounces=max(c.max_bounces,18)
+k=lambda s,n,cam,**q:dict(dict(tweak=soft,blend=f'v4/ep074/w{s}.blend',N=n,lock_objs=dict(T=('lid',),W=('pail','stream','film','run*','pool'),O=('lid','lidin'))[s],lock=(1,n),grow=24,cam=cam if callable(cam) else (lambda f,u:cam)),**q)
 SHOTS=dict(
- A=dict(k,cam=lambda f,u:((-0.22,-11.12,3.65),(0.15,0.00,1.95),30,(0,-.8,2.0),2.8)),
- W=dict(k,tweak=no('Bob'),cam=lambda f,u:((2.02,-8.90,3.50),(0.55,0.00,1.85),32,(.3,-.9,2.0),2.6)),
- X=dict(k,tweak=no('Luna'),cam=lambda f,u:((-.6,-5.6,4.4),(.05,0,2.35),35,(0,-.8,2.4),2.4)),
- C=dict(k,cam=lambda f,u:((2.0,-6.6,3.0),(1.35,-.4,1.65),35,(1.8,-.9,1.7),2.4)))
+ X=k('W',150,((-.45,-5.0,2.0),(.05,0,1.28),48,(.1,0,1.2),2.8)),                # hook: hot water over the jar
+ T=k('T',150,((.45,-4.5,1.9),(-.12,0,1.20),47,(-.3,0,1.3),2.8)),               # Bob strains
+ W=k('W',150,((.35,-2.9,1.55),(.06,0,1.04),42,(0,-.2,1.0),2.3)),               # close: water over the lid
+ O=k('O',225,((.5,-4.2,1.9),(-.15,0,1.24),47,(-.2,0,1.25),2.8)),               # it turns, it comes off
+ B=k('O',225,((.5,-3.3,1.8),(-.28,0,1.44),42,(-.4,0,1.6),2.0)))                # Bob and his lid
