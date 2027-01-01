@@ -1,7 +1,7 @@
 """Ep 45: Bob blows into a bottle: nothing. Luna blows across hers and it sings; then Bob does it too, lower, because his bottle holds more air. The plug of air in each neck bounces on the air below it (Helmholtz); foam beads and mist make it visible, SLOW times slower.
 Scenes: A (Bob fails), T (Luna sings, Bob joins). Units: 1 = 4 cm; z 0 = desk."""
 import sys,math,os,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,tight
-BOOKS=[]; DESK_Z=0.; TOP=0.; SLOW=150.; RB,HB,RN,LN=.38,.92,.08,.32; HS=.22; TOPZ=HB+HS+LN; XB=[-.86,.86]; HW=[.36,0.]; U_=6./.04/30/SLOW; XA=.050      # body radius, height, neck radius, length, shoulder; water depth; mist speed; swing of the plug
+BOOKS=[]; DESK_Z=0.; TOP=0.; SLOW=150.; RB,HB,RN,LN=.38,.92,.075,.275; HS=.22; TOPZ=HB+HS+LN; XB=[-.86,.86]; HW=[.36,0.]; U_=6./.04/30/SLOW; XA=.050      # body radius, height, neck radius, length, shoulder; water depth; mist speed; swing of the plug
 GAPX=[.60,.55]; BLK=.19; NS=dict(A=150,T=225); ON=[(20,400),(112,400)]      # body to bottle axis; block under Luna; who blows when
 on=lambda shot,i,f:0. if shot=='A' else sm(ON[i][0],ON[i][0]+16,f)*(1-sm(ON[i][1]-10,ON[i][1],f))
 VOL=lambda i:(math.pi*(RB-.04)**2*(HB-HW[i])+math.pi*HS*((RB-.04)**2+(RB-.04)*RN+RN**2)/3)*.04**3
@@ -44,7 +44,7 @@ def set_(G):
         # foam beads carried by the air
         rn=np.random.default_rng(3+i); B=[]
         while len(B)<34:
-            z=rn.uniform(TOPZ-LN-.04,TOPZ+.01) if len(B)<20 else rn.uniform(HW[i]+.25,HB); r=(RN-.018 if z>TOPZ-LN else RB-.14)*math.sqrt(rn.uniform(0,1)); q=rn.uniform(0,2*np.pi); B.append((r*math.cos(q),r*math.sin(q),z,rn.uniform(.0085,.013)))
+            z=rn.uniform(TOPZ-LN-.04,TOPZ+.01) if len(B)<20 else rn.uniform(HW[i]+.25,HB); r=(RN-.018 if z>HB else RB-.14)*math.sqrt(rn.uniform(0,1)); q=rn.uniform(0,2*np.pi); B.append((r*math.cos(q),r*math.sin(q),z,rn.uniform(.0085,.013)))
         fr=[np.concatenate([U0*R+[x+a+.004*math.sin(f*.03+j),b,z+disp(shot,i,f)*prof(z)] for j,(a,b,z,R) in enumerate(B)]) for f in TT]; o=K.mesh(f'bead{i}',fr[0],[tuple(v+6*j for v in F) for j in range(len(B)) for F in F0],wm); K.anim(o,fr)
         if shot=='A': continue
         # mist: blown across, pushed in and out by the plug
