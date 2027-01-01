@@ -2,7 +2,7 @@ GAP=.85
 CAPY=dict()
 STORY=[('X',52,118,[("This egg is too fat for the bottle. What pushes it in?",["TOO FAT","FOR THE BOTTLE.","*WHAT PUSHES IT IN?"])],None),
  ('P',14,136,[("Bob pressed with both hands. It won't move.",["BOB PRESSED","WITH BOTH HANDS.","*IT WON'T MOVE."])],None),
- ('I',12,110,[("The air inside is hot. So Luna sweeps ice into the bowl.",["HOT AIR INSIDE.","*SO LUNA","SWEEPS IN ICE."])],None),
+ ('I',12,139,[("The air inside is hot. So Luna sweeps ice into the bowl.",["HOT AIR INSIDE.","*SO LUNA","SWEEPS IN ICE."])],None),
  ('D',78,72,[("Brrr. Now wait.",["*BRRR. NOW WAIT."])],None),
  ('B',74,130,[("Whoa! It went in, without Bob!",["*WHOA!","IT WENT IN","WITHOUT BOB!"])],None)]
 EXPL=[("So what changed? First, hot air inside pushed up as hard as the air outside pushed down.",["HOT AIR INSIDE","PUSHED UP.","*IT WAS A TIE."]),

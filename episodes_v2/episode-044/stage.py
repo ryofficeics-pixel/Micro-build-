@@ -4,7 +4,7 @@ import sys,math,os,numpy as np; sys.path.insert(0,'pipeline/v4'); from props imp
 BOOKS=[]; DESK_Z=0.; TOP=0.; UP=np.array([0,0,1.]); RJ,HJ=.26,.90; XG=[-1.17,-.58,.58,1.17]; NOTE=[392.,440.,494.,587.]; F0=NOTE[3]; B_=1.25/5*(1000*RJ*.04)/(2500*.0007)      # glasses; notes left to right; water's share of the moving mass (glass wall .7 mm)
 LEV=[(((F0/n)**2-1)/B_)**.25*(HJ-.10) for n in NOTE]; COL=[(.42,.68,.95),(.50,.86,.52),(.99,.80,.35),None]
 Q=14; MARY=[(2,0),(1,1),(0,2),(1,3),(2,4),(2,5),(2,6),(1,8),(1,9),(1,10),(2,12),(3,13),(3,14)]      # glass, beat
-TAPS=dict(E=[(2,22),(3,38),(2,54),(3,64),(2,72),(3,80)],W=[],M=[(g,20+Q*b) for g,b in MARY]); NS=dict(E=150,W=165,M=250); fl=lambda f,x,y:(0.,np.array([0,0,1.]))
+TAPS=dict(E=[(2,22),(3,38),(2,54),(3,64),(2,72),(3,80)],W=[],M=[(g,20+Q*b) for g,b in MARY]); NS=dict(E=150,W=172,M=250); fl=lambda f,x,y:(0.,np.array([0,0,1.]))
 DS=np.array([0,-1.,-.22]); DS/=np.linalg.norm(DS); LS=.44; PX=[-.875,.875]; PY=1.04
 def tip(shot,g,f):
     """centre of the stick's ball: rests above the rim of glass g and drops on it at each tap"""

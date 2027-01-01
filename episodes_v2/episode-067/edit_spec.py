@@ -1,6 +1,6 @@
 GAP=.85
 CAPY=dict()
-STORY=[('X',118,112,[("The wire went right through! So why is the ice still one piece?",["THE WIRE WENT","RIGHT THROUGH!","*WHY IS THE ICE","STILL ONE PIECE?"])],None),
+STORY=[('X',118,113,[("The wire went right through! So why is the ice still one piece?",["THE WIRE WENT","RIGHT THROUGH!","*WHY IS THE ICE","STILL ONE PIECE?"])],None),
  ('A',14,136,[("Bob and Luna pulled with all they had. Not a scratch.",["THEY PULLED WITH","ALL THEY HAD.","*NOT A SCRATCH."])],None),
  ('T',6,168,[("Two heavy nuts do it. But they need a whole hour.",["TWO HEAVY NUTS","CAN DO IT.","*IN ONE HOUR."])],None),
  ('C',20,92,[("So where is the cut?",["*WHERE IS","THE CUT?"])],None),

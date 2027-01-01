@@ -1,7 +1,7 @@
 GAP=.85
 CAPY=dict()
 STORY=[('X',8,142,[("Bob blows and blows. Why won't his bottle sing?",["BOB BLOWS AND BLOWS.","*WHY WON'T","HIS BOTTLE SING?"])],None),
- ('L',8,104,[("Luna doesn't blow into it. She blows across the top.",["NOT INTO IT.","*ACROSS THE TOP."])],None),
+ ('L',8,110,[("Luna doesn't blow into it. She blows across the top.",["NOT INTO IT.","*ACROSS THE TOP."])],None),
  ('M',20,150,[("Look inside, very slowly. The air in the neck jumps up and down.",["INSIDE, VERY SLOWLY:","*THE AIR JUMPS","UP AND DOWN."])],None),
  ('W',76,150,[("Now Bob tries it too. Yes! And his note is lower.",["BOB TRIES IT TOO.","*YES! A LOWER NOTE."])],None)]
 EXPL=[("So what happened? The air in the neck is a little plug, and it has weight.",["AIR IN THE NECK","IS A PLUG.","*IT HAS WEIGHT."]),

@@ -1,6 +1,6 @@
 GAP=.85
 CAPY=dict()
-STORY=[('X',26,95,[("Bob only lets go. So what pushes this balloon?",["BOB ONLY LETS GO.","*WHAT PUSHES","THIS BALLOON?"])],None),
+STORY=[('X',26,109,[("Bob only lets go. So what pushes this balloon?",["BOB ONLY LETS GO.","*WHAT PUSHES","THIS BALLOON?"])],None),
  ('P',18,160,[("With the end tied shut, Bob has to push. It creeps a bit, and stops.",["END TIED SHUT:","BOB HAS TO PUSH.","*IT CREEPS. IT STOPS."])],None),
  ('G',34,140,[("End open? It shoots right across the desk!",["END OPEN?","*IT SHOOTS ACROSS","THE DESK!"])],None),
  ('W',40,120,[("And Bob gets all the wind in his face.",["*BOB GETS","ALL THE WIND."])],None),

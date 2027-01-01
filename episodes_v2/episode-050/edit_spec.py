@@ -1,8 +1,8 @@
 GAP=.85
 CAPY=dict()
 STORY=[('X',16,150,[("Bob pushes as hard as he can. Why does it stop at once?",["BOB PUSHES HARD.","*WHY DOES IT","STOP AT ONCE?"])],None),
- ('G',4,124,[("Luna puts a balloon on top. One little push, and it glides!",["ADD A BALLOON.","ONE LITTLE PUSH:","*IT GLIDES!"])],None),
- ('B',62,112,[("Whoa! Bob stops it, and sends it right back.",["WHOA!","*BOB SENDS IT","RIGHT BACK."])],None),
+ ('G',4,134,[("Luna puts a balloon on top. One little push, and it glides!",["ADD A BALLOON.","ONE LITTLE PUSH:","*IT GLIDES!"])],None),
+ ('B',62,120,[("Whoa! Bob stops it, and sends it right back.",["WHOA!","*BOB SENDS IT","RIGHT BACK."])],None),
  ('C',112,139,[("No wheels. No ice. It's floating on air.",["NO WHEELS. NO ICE.","*IT FLOATS ON AIR."])],None)]
 EXPL=[("So why did it stop? Up close, the table and the lid are both rough. The bumps lock together.",["UP CLOSE:","BOTH ARE ROUGH.","*THE BUMPS LOCK."]),
  ("That's friction. It eats up the push.",["THAT'S FRICTION.","*IT EATS THE PUSH."]),

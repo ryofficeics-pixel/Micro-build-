@@ -2,7 +2,7 @@ GAP=.85
 CAPY=dict()
 STORY=[('S',8,160,[("Yikes! How can Luna make this paper fall slowly?",["YIKES!","*HOW CAN SHE MAKE","THIS PAPER FALL SLOWLY?"])],None),
  ('U',14,120,[("It's just a strip of paper, with a paper clip.",["JUST A STRIP OF PAPER,","*AND A PAPER CLIP."])],None),
- ('O',28,135,[("Now she folds out two wings. And it spins, all by itself!",["NOW WITH TWO WINGS.","*IT SPINS!","ALL BY ITSELF."])],None),
+ ('O',28,145,[("Now she folds out two wings. And it spins, all by itself!",["NOW WITH TWO WINGS.","*IT SPINS!","ALL BY ITSELF."])],None),
  ('C',62,90,[("Bob can't stop staring.",["*BOB CAN'T STOP","STARING."])],None),
  ('T',92,110,[("Three times slower. What a soft landing!",["*3 TIMES SLOWER.","A SOFT LANDING!"])],None)]
 EXPL=[("So why does it spin? As it falls, air pushes up on both wings. And they lean opposite ways.",["WHY DOES IT SPIN?","*THE WINGS LEAN","OPPOSITE WAYS."]),

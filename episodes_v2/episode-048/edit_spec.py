@@ -3,7 +3,7 @@ GAP=.85
 CAPY=dict()
 _T=_r.run_path(_o.path.join(_o.path.dirname(_o.path.abspath(__file__)),'stage.py'))['ticks']
 STORY=[('X',8,152,[("Bob is the conductor. Why does nobody follow him?",["BOB CONDUCTS.","*WHY DOES NOBODY","FOLLOW HIM?"])],None),
- ('L',8,130,[("Luna puts the board on two cans. Now it can roll, just a little.",["THE BOARD ON TWO CANS:","*NOW IT CAN","ROLL A LITTLE."])],None),
+ ('L',8,143,[("Luna puts the board on two cans. Now it can roll, just a little.",["THE BOARD ON TWO CANS:","*NOW IT CAN","ROLL A LITTLE."])],None),
  ('C',120,130,[("Watch the swings. Closer. And closer.",["WATCH THE SWINGS.","*CLOSER.","AND CLOSER."])],None),
  ('B',205,124,[("One tick! The best band ever!",["ONE TICK!","*THE BEST BAND EVER!"])],None)]
 EXPL=[("So what happened? When a pendulum swings right, it pushes the board left.",["IT SWINGS RIGHT:","*THE BOARD GOES LEFT."]),

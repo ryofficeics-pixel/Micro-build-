@@ -10,6 +10,6 @@ EXPL=[("So why does it climb? The long side holds more water, so it is heavier, 
  ("It only stops when both levels match.",["IT STOPS WHEN","*THE LEVELS MATCH."]),
  ("Make the drop four times bigger, and it runs twice as fast.",["4 TIMES THE DROP:","*TWICE AS FAST."]),
  ("Try it in the sink. Fill a tube, cover one end, hang it low, and let go.",["TRY IT IN THE SINK:","FILL. COVER.","HANG IT LOW.","*LET GO."])]
-PAY=('T',134,62,"Bob's glass empties itself!",["BOB'S GLASS","*EMPTIES ITSELF!"])
+PAY=('T',118,78,"Bob's glass empties itself!",["BOB'S GLASS","*EMPTIES ITSELF!"])
 CHORDS=[[45,52,57,61],[43,50,55,59],[41,48,53,57],[48,55,60,64]]
 FX=[('thud',0,1.9,dict(g=.16)),('pop',1,1.75,dict(g=.25))]
