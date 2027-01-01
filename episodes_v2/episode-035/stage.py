@@ -15,7 +15,7 @@ FL=flow(); at_=lambda shot,f:FL[min(max(int(f),1),NS['T'])-1] if shot=='T' else 
 def cover(f,Sm):      # Luna's palm closes the lower end from below, then drops away
     a=START-6; d=.30*sm(a,a+9,f); w=1-sm(a+8,a+34,f); return {'l':((OUT[0]+.02+.25*d,.0,OUT[1]-.005-d),(-1.,0,-.05),(0,0,1.),w)}
 TAKES=dict(
- H=dict(N=NS['H'],cast=dict(Bob=dict(clip='push1',start=lambda i:60+max(0,i)*.8,x=-2.1,y=0,heading=0,floor=fl,lift=6,push=dict(x=XL-RL-.012,z=.98,gap=.17,y=0,stuck=1,hold=.8)),
+ H=dict(N=NS['H'],cast=dict(Bob=dict(clip='push1',start=lambda i:125+5*math.sin(max(0,i)*2*math.pi/48),x=-2.1,y=0,heading=0,floor=fl,lift=6,push=dict(x=XL-RL-.012,z=.98,gap=.17,y=0,stuck=1,hold=.8)),
                             Luna=dict(clip='dir2',start=lambda i:70+max(0,i)*.5,x=1.62,y=-.25,stand=(1.62,-.25),aim=-155,floor=fl,neck=.4,keys=lambda f:(0,-4,4*sm(60,80,f))))),
  T=dict(N=NS['T'],cast=dict(Luna=dict(clip='shrug2',start=lambda i:12+max(0,i)*.5,x=1.66,y=.02,stand=(1.66,.02),aim=180,floor=fl,neck=.4,lift=lambda f:-28+28*sm(START+4,START+36,f),keys=lambda f:(0,-16+14*sm(START+30,START+60,f),0),hold=cover),
                             Bob=dict(clip='scare2',start=lambda i:150+max(0,i)*.72,x=-2.15,y=-.35,stand=(-2.15,-.35),aim=-22,floor=fl,neck=.4,keys=lambda f:(0,8,0)))))

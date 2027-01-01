@@ -1,5 +1,5 @@
 import sys; sys.path.insert(0,'pipeline/v4'); from props import dusk
-def night(bpy): dusk(bpy,.09,0.,.22)
+def night(bpy): dusk(bpy,.13,0.,.32)
 def no(*who):
     def g(bpy): night(bpy); [setattr(o,'hide_render',True) for o in bpy.data.objects if o.name.startswith(who)]
     return g
