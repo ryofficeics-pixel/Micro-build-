@@ -1,13 +1,13 @@
 {
- "dur": 44.767,
+ "dur": 43.533,
  "out": "MICRO_BUILD_EP036.mp4",
  "shots": [
   [
    "r",
    "fn",
-   "A",
-   1,
-   108,
+   "X",
+   8,
+   89,
    [
     1.0,
     1.07,
@@ -19,8 +19,8 @@
    "r",
    "fn",
    "W",
-   1,
-   120,
+   30,
+   119,
    [
     1.0,
     1.07,
@@ -31,9 +31,9 @@
   [
    "r",
    "fn",
-   "X",
-   30,
-   87,
+   "T",
+   14,
+   100,
    [
     1.0,
     1.07,
@@ -45,8 +45,8 @@
    "r",
    "fn",
    "C",
-   70,
-   91,
+   46,
+   107,
    [
     1.0,
     1.07,
@@ -59,14 +59,14 @@
    "diag",
    "D",
    1,
-   827
+   788
   ],
   [
    "r",
    "fn",
-   "X",
-   20,
-   110,
+   "T",
+   113,
+   103,
    [
     1.0,
     1.07,
@@ -104,66 +104,70 @@
  "vo": [
   [
    0.18,
-   "Can a squeeze sink a diver?",
+   "Can you sink this diver, without touching it?",
    [
     [
-     "CAN A SQUEEZE",
+     "CAN YOU SINK IT",
      0
     ],
     [
-     "SINK A DIVER?",
+     "WITHOUT TOUCHING IT?",
      1
     ]
    ]
   ],
   [
-   4.031,
-   "Nobody touches it. Just press the lid.",
+   3.152,
+   "Bob tries magic. Nothing. Luna thinks it's funny.",
    [
     [
-     "NOBODY TOUCHES IT.",
+     "BOB TRIES MAGIC.",
      0
     ],
     [
-     "JUST PRESS",
-     1
-    ],
-    [
-     "THE LID.",
-     0
-    ]
-   ]
-  ],
-  [
-   8.13,
-   "Down it goes.",
-   [
-    [
-     "DOWN IT GOES.",
+     "NOTHING.",
      1
     ]
    ]
   ],
   [
-   10.931,
-   "Let go, and up it comes.",
+   7.12,
+   "Fed up, he leans on the lid. Wait, what?",
    [
     [
-     "LET GO,",
+     "HE LEANS ON THE LID...",
      0
     ],
     [
-     "AND UP IT COMES.",
+     "WAIT, WHAT?",
      1
     ]
    ]
   ],
   [
-   13.683,
-   "Here's why. The diver has a little air inside. That keeps it afloat.",
+   10.453,
+   "Down it goes! And when he lets go, up it comes.",
    [
     [
-     "HERE'S WHY.",
+     "DOWN IT GOES!",
+     0
+    ],
+    [
+     "LET GO...",
+     0
+    ],
+    [
+     "UP IT COMES!",
+     1
+    ]
+   ]
+  ],
+  [
+   13.983,
+   "So what happened? The diver has a little air inside. That air keeps it afloat.",
+   [
+    [
+     "WHAT HAPPENED?",
      0
     ],
     [
@@ -177,8 +181,8 @@
    ]
   ],
   [
-   18.547,
-   "Water can't be squeezed. So your push goes straight through it.",
+   19.499,
+   "Water can't be squeezed. So Bob's push goes straight through it, to the diver.",
    [
     [
      "WATER CAN'T",
@@ -189,7 +193,7 @@
      0
     ],
     [
-     "YOUR PUSH GOES",
+     "THE PUSH GOES",
      1
     ],
     [
@@ -199,99 +203,73 @@
    ]
   ],
   [
-   22.43,
-   "But air can. The bubble shrinks, and water moves in.",
+   24.887,
+   "But air can. The bubble shrinks, water moves in, and the diver gets too heavy to float.",
    [
     [
      "BUT AIR CAN.",
      0
     ],
     [
-     "THE BUBBLE SHRINKS.",
+     "IT SHRINKS.",
      0
     ],
     [
      "WATER MOVES IN.",
+     0
+    ],
+    [
+     "TOO HEAVY TO FLOAT.",
      1
     ]
    ]
   ],
   [
-   26.595,
-   "Now the diver is heavier than the water it pushes aside. So it sinks.",
-   [
-    [
-     "NOW IT'S HEAVIER",
-     0
-    ],
-    [
-     "THAN THE WATER",
-     0
-    ],
-    [
-     "IT PUSHES ASIDE.",
-     0
-    ],
-    [
-     "SO IT SINKS.",
-     1
-    ]
-   ]
-  ],
-  [
-   31.367,
-   "Only seven percent less air was enough. Fish do the same, with a tiny air sac.",
+   31.094,
+   "Only seven percent less air was enough.",
    [
     [
      "ONLY 7% LESS AIR",
-     0
+     1
     ],
     [
      "WAS ENOUGH.",
      0
-    ],
-    [
-     "FISH DO IT TOO,",
-     1
-    ],
-    [
-     "WITH A TINY AIR SAC.",
-     0
     ]
    ]
   ],
   [
-   36.985,
-   "Try it. A full bottle, and a pen cap with a bit of clay.",
+   34.606,
+   "Try it. Fill a bottle to the top, drop in a pen cap with a bit of clay, and squeeze.",
    [
     [
-     "TRY IT.",
-     1
+     "TRY IT:",
+     0
     ],
     [
      "A FULL BOTTLE,",
      0
     ],
     [
-     "AND A PEN CAP",
+     "A PEN CAP + CLAY.",
      0
     ],
     [
-     "WITH A BIT OF CLAY.",
+     "SQUEEZE!",
      1
     ]
    ]
   ],
   [
-   41.63,
-   "How deep could yours go?",
+   40.414,
+   "Now Bob is the boss of the diver!",
    [
     [
-     "HOW DEEP",
+     "NOW BOB",
      0
     ],
     [
-     "COULD YOURS GO?",
+     "IS THE BOSS!",
      1
     ]
    ]
@@ -301,56 +279,32 @@
  "fx": [
   [
    "whoosh",
-   3.6,
+   2.967,
    {}
   ],
   [
    "whoosh",
-   7.6,
+   6.933,
    {}
-  ],
-  [
-   "whoosh",
-   10.5,
-   {}
-  ],
-  [
-   "whoosh",
-   13.533,
-   {}
-  ],
-  [
-   "whoosh",
-   18.397,
-   {
-    "d": 0.6,
-    "g": 0.8
-   }
-  ],
-  [
-   "whoosh",
-   22.28,
-   {
-    "d": 0.6,
-    "g": 0.8
-   }
-  ],
-  [
-   "whoosh",
-   26.445,
-   {
-    "d": 0.6,
-    "g": 0.8
-   }
   ],
   [
    "pop",
-   27.845,
+   7.683,
    {}
   ],
   [
    "whoosh",
-   31.217,
+   10.267,
+   {}
+  ],
+  [
+   "whoosh",
+   13.833,
+   {}
+  ],
+  [
+   "whoosh",
+   19.349,
    {
     "d": 0.6,
     "g": 0.8
@@ -358,7 +312,7 @@
   ],
   [
    "whoosh",
-   36.835,
+   24.737,
    {
     "d": 0.6,
     "g": 0.8
@@ -366,8 +320,25 @@
   ],
   [
    "whoosh",
-   41.1,
+   30.944,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   34.456,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   40.1,
    {}
   ]
- ]
+ ],
+ "capy": {}
 }
