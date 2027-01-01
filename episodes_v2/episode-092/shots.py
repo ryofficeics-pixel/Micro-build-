@@ -1,8 +1,9 @@
 def soft(bpy):
     o=bpy.data.objects['bounce']; o.visible_glossy=False; o.visible_transmission=False
-k=dict(tweak=soft,blend='v4/ep092/wT.blend',N=398,lock=(1,398))
+k=lambda s,n,cam,**q:dict(dict(tweak=soft,blend=f'v4/ep092/w{s}.blend',N=n,lock_objs=('pg*','cb*','ct*','cs*','lab*'),lock=(1,n),grow=26,cam=cam if callable(cam) else (lambda f,u:cam)),**q)
 SHOTS=dict(
- A=dict(k,cam=lambda f,u:((-0.26,-12.76,4.06),(0.00,0.00,2.45),31,(0,-.7,2.6),2.8)),
- W=dict(k,cam=lambda f,u:((1.52,-12.15,4.02),(0.05,0.00,2.55),32,(0,-.7,2.7),2.6)),
- X=dict(k,cam=lambda f,u:((-0.25,-10.35,3.80),(0.00,0.00,3.25),35,(0,-.7,3.4),2.4)),
- C=dict(k,zoom=(1.,1.039,0.781,.45),cam=lambda f,u:((1.84,-10.19,2.97),(0.45,-0.20,2.25),32,(.4,-.7,2.6),2.4)))
+ X=k('S',340,((.15,-4.4,1.65),(.22,0,1.10),48,(.1,.2,1.1),2.8)),             # hook: the stack hangs over
+ P=k('P',150,((.50,-4.2,1.75),(.24,0,1.06),47,(.2,.2,1.0),2.8)),              # one book falls
+ S=k('S',340,((-.45,-4.0,1.75),(.16,0,1.10),46,(.1,.2,1.1),2.6)),             # half, quarter
+ C=k('S',340,((.25,-2.7,1.35),(.06,0,1.10),45,(.0,.1,1.05),1.9)),             # close: sixth, eighth, tenth
+ D=k('S',340,((.40,-4.3,1.75),(.26,0,1.06),47,(.2,.2,1.0),2.8)))              # one nudge
