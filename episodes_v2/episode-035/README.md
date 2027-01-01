@@ -1,4 +1,6 @@
-# Ep 35 (v2) "Water that climbs out": the siphon
+# Ep 35: Too heavy! How can Bob empty this glass? (remake, character-led)
 
-Solved in real time: tube bore 6 mm, start drop 5.3 cm from the high water level to the outlet. v = 0.62 sqrt(2 g h) gives 0.6 m/s at first and 0.44 m/s after 4.5 s, as the levels come together. Both levels follow from the volume that has run through. The falling stream gets thinner because it speeds up.
-Chosen: the loss factor 0.62, the bubbles, and how the clip leaves the picture.
+- Story: A glass full of water too heavy for Bob. Luna hangs a tube full of water over its rim, takes her hand off the lower end, and the water climbs out by itself (a siphon).
+- Physics, as told: So why does it climb? The long side holds more water, so it is heavier, and it falls. That would leave a gap at the top. So the air pushes more water up, to fill it. It only stops when both levels match. Make the drop four times bigger, and it runs twice as fast.
+- Home test: Try it in the sink. Fill a tube, cover one end, hang it low, and let go.
+- Scenes: H (Bob pushes in vain), T (Luna lets go, the low glass fills). Flow solved from the levels, shown SLOW times slower. Units: 1 = 4 cm; z 0 = desk.

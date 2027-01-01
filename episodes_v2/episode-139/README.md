@@ -1,4 +1,6 @@
-# Ep 139 (v2) "What makes a whip crack?": energy in a tapering whip
+# Ep 139: What makes a whip crack? (remake, character-led)
 
-A 12 cm whip, thick at the handle, with a tip 30 times lighter per length. It is solved as 48 stiff links on a driven arm (gravity is far too slow to matter). The tip reaches about 17 times the speed of the arm. The film runs more than a thousand times slower than the real thing would; it is slowest around the crack.
-Chosen: the arm is taken to be fast enough for the tip to pass the speed of sound (about 20 m/s for the arm), the air drag after the crack, and the white ring, which stands for the pressure wave: real ones are invisible without special cameras.
+- Story: What makes a whip crack. Bob swings the whip slowly: it flops. Luna throws her hand forward and stops it: a loop runs down the whip, the thin tip passes the speed of sound (ring of squeezed air), and Bob covers his ears.
+- Physics, as told: So why is it so loud? Her hand gives the whip one big push. The push runs down it in a loop. But the whip gets thinner and thinner. Less and less leather has to carry the same push. So it must go faster, and faster, and faster. At the tip, it beats sound: 340 meters every second! The air can't get out of the way in time. It piles up, and bang! A tiny sonic boom.
+- Home test: Try it with a long rope on the floor. Flick it, and watch the loop run!
+- Scenes: B (Bob), L (Luna). The whip is worked out in solve.py; the throw goes towards the camera's left, so that the arm never hides the face. Units: m; people 1.7 tall; z 0 = floor.

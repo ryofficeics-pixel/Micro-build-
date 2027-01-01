@@ -1,4 +1,6 @@
-# Ep 92 (v2) "How far can books hang over an edge?": the harmonic stack
+# Ep 92: How far can books hang over an edge? (remake, character-led)
 
-Exact: five equal books slide out by 96 percent of the greatest possible overhangs (1/2, 1/4, 1/6, 1/8, 1/10 of a length), top one first; at every step the middle of mass of the upper books is still inside the edge below. Total 1.096 lengths, so the top book is wholly past the edge. After a nudge of 0.085 lengths the middle of mass of all five is past the edge and they fall: a 2-D contact simulation (corners against faces, friction 0.35), shown 2.1 times slowed.
-"How many for twice as far": 31 books reach two lengths at best (1/2 + 1/4 + 1/6 + ... ). The slides themselves are chosen, not caused by anything seen.
+- Story: Bob pulls a book over the edge of a table: past the middle it tips and falls. Luna pushes five books out one after the other, the top one by half its length, then the top two by a quarter, then a sixth, an eighth, a tenth: now the top book is completely past the edge. Bob gives it one nudge, and down they come (contact simulation).
+- Physics, as told: So why does one book fall? It has a balance point, right in its middle. Over something solid, it stays. Past the edge, it tips. Two books share a balance point. It must stay over the edge, too. That gives a half, a quarter, a sixth, an eighth. Four books already reach a whole length. And it never ends. With enough books, you could reach as far as you like.
+- Home test: Try it. Ten playing cards on the edge of a table. Start with the top one.
+- Scenes: P (one book), S (five books). Units: 1 = 4 cm; z 0 = desk.

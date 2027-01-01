@@ -1,4 +1,6 @@
-# Ep 46 (v2) "Church bells in a spoon?": sound through solids
+# Ep 46: Luna hears church bells. But where are they? (remake, character-led)
 
-Solved: the foam beads. The floor of the tied cup throws them at 0.55 metres a second at first, less and less as the ringing dies away; they fly, fall and settle with gravity, walls and each other, shown 4 times slower. The spoon swings as a pendulum of its length.
-Chosen: how strongly the ringing reaches the cup, how fast it dies away, and that the beads in the untied cup do not move at all (through air they would move far too little to see). The clink you hear is a soft 523 Hz note.
+- Story: Luna hangs a spoon from a string and presses the ends of the string to her ears; Bob pokes the spoon with a matchstick. He hears a tiny clink, she hears church bells. Then they swap places. The shaking climbs the string; hardly any of it gets into the air.
+- Physics, as told: So where are the bells? It's the spoon! One poke, and it shakes for a long time. But it's thin. It slips through the air, and hardly pushes it. So you hear just a clink. The string is different. It carries the shaking straight to your ears. Deep notes too. And it's fast. From the spoon to your ears in less than one thousandth of a second.
+- Home test: Try it. Tie a spoon to a string, hold the ends on your ears, and tap it.
+- Scenes: H (Luna listens, Bob pokes), G (swapped). Units: 1 = 4 cm; z 0 = desk.

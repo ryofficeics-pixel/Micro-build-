@@ -1,3 +1,6 @@
-# Ep 107 (v2) "One nail pops a balloon. What do a hundred do?": pressure
+# Ep 107: One nail pops it. What do a hundred do? (remake, character-led)
 
-Two balloons (7.8 cm) under 500 g each, lowered in real time; the pop is slowed 90 times. The squeezed shape keeps its volume, with flat patches top and bottom sized by weight = pressure x area at about 4 kPa: 3.8 cm across for one weight, 5.4 cm for two (1 kg = 2.2 pounds). About 16 and 32 nail tips lie under the patch, so each carries 0.3 N; a small dimple shows at every tip. The tearing (hole opening from the nail, rim gathering up) is drawn to look like high-speed film, not solved.
+- Story: Bob presses a balloon onto one nail: it bursts (time slowed for the burst). Luna presses one onto a hundred nails: it only gets flat, even when she leans on it.
+- Physics, as told: So why does one nail pop it? It has to hold up everything, on one tiny point. All that push on such a small spot is too much. The rubber tears. On the bed of nails, many points share the push. Each nail pushes only a little. Not enough to break through. Push divided by area: that's called pressure. Twice the area, half the pressure. That's why a wide backpack strap feels fine, and a thin string cuts into your shoulder.
+- Home test: Try it, with a grown-up. A balloon on one thumbtack. Then on a whole box of them, points up.
+- Scenes: B (one nail), L (a hundred). Balloon and nails are worked out at five times their size, then made smaller by Q. Units: 1 = 4 cm; z 0 = desk.

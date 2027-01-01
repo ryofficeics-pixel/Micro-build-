@@ -1,4 +1,6 @@
-# Ep 112 (v2) "Which bottle is empty first?": a vortex lets air in
+# Ep 112: Which bottle is empty first? (remake, character-led)
 
-Real time, 140 ml each. The levels follow a fixed emptying time (4.7 s with, 9.6 s without the whirlpool; about the factor of two people measure with bottles). The funnel has the shape of a free vortex, z = -a / r2, open to the mouth. Glugs: one bubble every 0.37 s. The streams, ripples and bubbles are drawn to look right, not solved.
-Payoff: a straw that reaches above the water lets air in as well.
+- Story: Two full bottles stand upside down on corks. Luna gives hers a swirl, then both are lifted off. Bob's goes glug, glug: water and air take turns. In Luna's a whirlpool opens a tunnel for the air, and it is empty in half the time.
+- Physics, as told: So why is Bob's so slow? Water can only get out if air gets in. And both have to squeeze through the same small hole. So they take turns. Swirl the water, and it swings outward, against the wall. That opens a tunnel, right down the middle. Now air goes up the middle, while water runs down around it. Twice as fast, and no more waiting! Look for the same little whirlpool when you let the water out of your bathtub.
+- Home test: Try it over the sink. Two full bottles, upside down. Swirl one of them, and race a friend.
+- Scene S. Bottles and water are worked out at 1 = 4 cm times 1.9 and shrunk by Q. Units: people 1.7 tall; z 0 = floor.

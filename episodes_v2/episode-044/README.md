@@ -1,4 +1,6 @@
-# Ep 44 (v2) "Why does more water sound lower?": resonance and mass
+# Ep 44: Why can't Bob play a song on these glasses? (remake, character-led)
 
-Solved: the five water levels. For a tapped glass the note drops as (f0/f)^2 = 1 + B (depth/height)^4, where B (here 2.31) follows from the glass's radius, wall and the density of water and glass. To get the notes E, D, C, A and G the glasses must be filled 0, 58, 71, 86 and 94 % full, and they are. The sounds are those same five notes.
-Chosen: the size and wall of the glass, the note of the empty glass (659 Hz; a small glass rings higher, kept low here to be gentle on the ear), the dyes, the size of the ripples. Glasses are shown thicker than the 0.9 mm used in the sum.
+- Story: Bob wants to play a song on four equal glasses, but they all sound the same. Water goes in, a different depth in each, and now he and Luna are a band ("Mary had a little lamb"). Levels are solved so that each glass really has its note: (f0/f)^2 = 1 + B (depth/height)^4.
+- Physics, as told: So what changed? Tap a glass, and its wall shakes. Fast shaking is a high note. Slow shaking is a low one. Water sticks to the wall. So the wall has to push the water too. More to push means slower shaking, and a lower note. The empty glass shakes almost six hundred times a second. The fullest one, just four hundred.
+- Home test: Try it. Four glasses, some water, and a pencil. Tap gently.
+- Scenes: E (all empty, Bob gives up), W (water goes in), M (the tune). Units: 1 = 4 cm; z 0 = desk.

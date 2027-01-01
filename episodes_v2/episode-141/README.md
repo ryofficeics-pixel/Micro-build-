@@ -1,4 +1,6 @@
-# Ep 141 (v2) "Can a fountain run with no pump?": Heron's fountain
+# Ep 141: Can a fountain run with no pump? (remake, character-led)
 
-Top bowl open, middle jar (water) and bottom jar (air) closed, three tubes. The push on the jet is the height from the bowl's water down to the water in the bottom jar, minus the height from the middle jar's water up to the spout. The middle jar loses exactly what the bottom jar gains, the bowl stays level, and the jet gets lower while it runs, as in a real one. Shown 3 times slower.
-Chosen: 60 % of the push is left after friction in the tubes, size and spread of the drops, ripples. Water stays blue so that it can be seen.
+- Story: Heron's fountain. Bob looks for the pump: no plug, no battery, nothing. He leans over the spout; Luna opens the clip, water falls into the closed bottom jar, the squeezed air pushes the water of the middle jar up, and Bob gets it in the face.
+- Physics, as told: So where is the pump? There isn't one! Water from the top bowl falls down into the bottom jar. That jar is closed, and full of air. The water squeezes the air, and it has only one way out: up. In the middle jar, the air pushes on the water, and the water shoots up the spout. But it isn't free. Falling water pays for rising water. When the middle jar is empty, the show is over.
+- Home test: Try it! Seal a straw into a bottle with clay. Blow in hard, and let go. But look out!
+- Scene T. The fountain is worked out in its own units and made larger by Q; it stands on a low table. Units: people 1.7 tall; z 0 = floor.

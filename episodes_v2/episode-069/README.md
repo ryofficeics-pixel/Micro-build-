@@ -1,5 +1,6 @@
-# Ep 69 (v2) "Can wind make a thermometer colder?": evaporation takes heat
+# Ep 69: Can Bob fan this thermometer colder? (remake, character-led)
 
-Replaces the planned "wet finger": there is no human hand in this world, and two thermometers show the same law more clearly. The finger is the "try it".
-Solved: room 22 C, 45 % humidity. A wet cloth in wind falls toward the wet-bulb temperature, 14.7 C (Stull 2011), with a time constant of 38 s; in still air the fall is slow and small. The dry one stays at 22 C. The blower runs without heating.
-Chosen: time constants (typical for a small cloth-wrapped bulb), 15 times time lapse for the readings (about two minutes in the scene), the cloth's flutter, which runs at ordinary speed.
+- Story: Bob wants to fan a thermometer colder. He waves like mad: not one degree. Luna pours a little water on the cloth round the bulb. Bob fans again, and the red column falls seven degrees.
+- Physics, as told: So why does water matter? Water molecules hold on to each other. Only the fastest ones break free. They take their energy with them. What stays behind is slower. And slower means colder. In still air, some come back. Wind sweeps them away. So wind alone does nothing. Wet plus wind is cold. That's why you shiver after a swim.
+- Home test: Try it. Wet one finger, leave one dry, and hold them both up in the wind.
+- Scenes: F (fanning it dry), P (Luna pours), G (fanning it wet; the column in time lapse, two minutes). Units: 1 = 4 cm; z 0 = desk.

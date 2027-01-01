@@ -1,5 +1,6 @@
-# Ep 97 (v2) "Upside down: why doesn't the water fall out?": circular motion
+# Ep 97: Upside down. Why doesn't the water fall out? (remake, character-led)
 
-Solved, shown 5 times slowed: the cup swings as a pendulum (7 cm from axle to the water's middle); near the bottom it gets three pushes, the third one takes it over the top (at the top v2 = 1.9 g R; 1 would just do). The water's surface follows the force it feels in the cup with its own slosh rate and damping; it climbs at most 13 mm of the free 22 mm, so nothing spills. In the turns the water always presses into the cup (at least 0.9 g).
-Simple: the surface stays a tilted plane (no splashes).
-Arm about 0.9 m from shoulder to water: at the top v2 > g R, so one turn at that speed takes 2 pi sqrt(R/g) = 1.9 s; "less than two seconds".
+- Story: Bob turns a bucket of little foam balls over, slowly: they all fall out (contact simulation). Luna swings a cup of water on a long handle, a bit more each time, until it goes right over the top, again and again: not one drop falls out.
+- Physics, as told: So why does it stay in? Moving water wants to go straight on. But the cup turns, and its floor keeps pushing the water inward. At the top, gravity does pull the water down. And it really is falling! But the cup curves down even faster than the water can fall. So it never gets out. Too slow, and the water falls faster than the cup. Then you get wet.
+- Home test: Try it outside. A bucket, a little water, a big fast circle. One turn in under two seconds.
+- Scenes: B (slowly), S (fast). Units: 1 = 4 cm; z 0 = desk. The swing is worked out at four times its size and then made smaller.

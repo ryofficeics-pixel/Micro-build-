@@ -1,4 +1,6 @@
-# Ep 146 (v2) "Why does a spinning cup fly?": the Magnus effect
+# Ep 146: Can two paper cups fly? (remake, character-led)
 
-Two gliders, each two paper cups joined at their bottoms, are pushed up the same short ramp. Blue leaves without spin. A belt running backward over the red lane gives red a backspin. Flight solved from gravity, drag and spin lift, shown about 20 times slower: blue drops, red climbs to nearly 5 units (19 cm), hangs, and floats down.
-Chosen: weight 0.3 g (very thin cups), launch about 1.9 m/s, drag factor 0.55, a lift factor of 0.9 times surface speed over air speed (no more than 2.5 times), spin barely slowing during the flight, and the short roll after landing.
+- Story: A glider made of two paper cups. Bob throws it without a spin: it drops in front of Luna's feet. Luna winds a rubber band around the middle, pulls and lets go: the cups leave spinning backwards, climb, hang, and float down into Bob's hands (Magnus lift).
+- Physics, as told: So why do they fly? Spinning cups drag the air next to them around and around. On top, the spin and the wind go the same way, so the air hurries past. Underneath, they fight, and it slows down. So the air leaves the cups bent downward. Push air down, and the cups get pushed up! Our cups turn twenty-two times every second. A spinning football bends around a wall the same way.
+- Home test: Try it! Tape two cups together, bottom to bottom. Wind rubber bands around the middle, pull back, and let go.
+- Scenes: A (Bob throws), B (Luna shoots). The flight is solved with drag and spin lift in real units, 4 times slower. Units: m; people 1.7 tall; z 0 = floor.

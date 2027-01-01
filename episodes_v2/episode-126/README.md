@@ -1,4 +1,6 @@
-# Ep 126 (v2) "Which slide is the fastest?": the curve of fastest descent
+# Ep 126: Which slide is the fastest? (remake, character-led)
 
-Solved: rolling balls without rubbing loss (5/7 of the gravity) on three slides with the same start and finish, 17.2 cm wide and 8.8 cm high. Times: straight 0.348 s, steep with a round corner 0.294 s, cycloid 0.279 s, so 20 % less than straight. Shown 7 times slower. The two later passes of the race are the same run from other cameras.
-Chosen: the steep slide's shape, the flat run-out, ball size (its own size is left out of the race).
+- Story: A race down two slides with the same start and the same finish. Bob takes the straight one (the shortest way) and loses; he takes a very steep one and loses again; Luna's curve (a cycloid) wins both times.
+- Physics, as told: So why is the short way slow? On the straight slide, the ball speeds up slowly, all the way down. The curve starts steep. So the ball gets fast early, and it stays fast. Too steep isn't the best either. Then the flat part gets too long. This curve is the perfect mix. It takes twenty percent less time than the straight line!
+- Home test: And you can draw it! Put a pen on the rim of a rolling wheel.
+- Scenes: R (straight against curve), Q (steep against curve). The slides are worked out at 1 = 4 cm and made larger by QS. Units: people 1.7 tall; z 0 = floor.

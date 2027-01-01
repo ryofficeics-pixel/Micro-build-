@@ -1,4 +1,6 @@
-# Ep 75 (v2) "Can a sewing needle find north?": magnetized steel lines up with Earth's field
+# Ep 75: Nobody touches this needle. So why does it turn? (remake, character-led)
 
-Solved, at real speed: needle 4.8 cm, 0.5 g, magnetic moment 0.018 A m2 (well stroked steel), Earth's level field 25 microtesla. Needle, cork and the water they drag along turn against water friction: one swing takes 4.7 s, it overshoots by 37 degrees, then 13, then rests along north. The plain needle feels no turn and stays.
-Chosen: which way is north in the room; how strongly water brakes. Held back: real plain needles are often slightly magnetic and drift a little.
+- Story: Bob spins a sewing needle on a floating slice of cork: it stops anywhere. Luna strokes the needle with a magnet, always the same way, puts it back and lets go. It swings round by itself and stops where the compass points: north.
+- Physics, as told: So why does it turn? Steel is full of tiny magnets, pointing every which way. Stroke it one way, and they line up. Now the whole needle is one magnet, with a north end and a south end. And the Earth is a magnet too. A huge one. It tugs on both ends, until the needle lines up. The tug is tiny. That's why it has to float. On a table, friction would win.
+- Home test: Try it with a grown-up. Stroke a needle fifty times, same way. Lay it on a floating leaf.
+- Scenes: P (Bob spins it), M (the magnet), C (it finds north). Units: 1 = 4 cm; z 0 = desk.

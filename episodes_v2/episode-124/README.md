@@ -1,6 +1,6 @@
-# Ep 124 (v2) "Can you find the middle with your eyes closed?": friction follows weight
+# Ep 124: Can you balance a broom with your eyes closed? (remake, character-led)
 
-Replaces the planned two fingers by two posts: there is no human hand in this world. The fingers are the "try it".
-Solved: both posts are pushed in evenly. Weight on each post from the lever rule; a post slides when its sliding friction (0.26 x load) is less than the sticking friction of the other (0.36 x load), and they swap when that turns round: eight swaps. The ruler ends 0.1 mm from the balance point.
-Number: a post twice as far from the middle carries half as much.
-Chosen: both friction numbers (typical for wood on wood), the pushing speed.
+- Story: Where does a broom balance? Bob guesses the middle of its length: the heavy brush drops to the floor. Luna shuts her eyes, lays the broom on two hands far apart and slides them together: the hand that carries less rubs less, so it slides first; they take turns and always meet under the balance point.
+- Physics, as told: So why does it work? The hand closer to the balance point carries more. And more weight means more rubbing. That hand sticks. The other hand carries less, so it slides in. But now it is closer, and it carries more. They swap! A hand twice as far away carries only half as much. So they can only meet at the balance point.
+- Home test: Try it with a broom on two fingers. Go slowly, and it can't fall!
+- Scenes: P (Bob), L (Luna). Units: people 1.7 tall; z 0 = floor; broom along x, the brush on camera-right.

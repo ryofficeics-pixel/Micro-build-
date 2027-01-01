@@ -1,3 +1,6 @@
-# Ep 108 (v2) "Why don't snowshoes sink?": pressure and area
+# Ep 108: Why don't snowshoes sink? (remake, character-led)
 
-Shown 4 times slowed: both hikers weigh the same and are let go 4 mm above the snow. The snow pushes back in proportion to area and depth and does not spring back (a simple rule for soft snow); the legs' ends are 15 times smaller than the snowshoes. Bare feet sink 3.5 cm, until the belly is held too; the snowshoes 0.7 cm. The hollows are cut to exactly these depths; the raised edges are drawn.
+- Story: Bob stands on deep, soft snow in his boots. The crust breaks: down to his shins, down to his knees, up to his hips. Luna, on snowshoes, hardly leaves a mark, and gives him a hand.
+- Physics, as told: So why does Bob sink? Snow is mostly air. Press on it, and it squashes together. Boots press his whole weight on two small spots. So the snow below gives way, until enough of it is packed hard. Snowshoes spread the weight over four times the area. So each bit of snow gets only a small push. It can take that. Camels have wide feet for sand. And tractors have wide tires for mud.
+- Home test: Try it. Push a pencil into flour. Then lay a jar lid on top, and push on that, just as hard.
+- Scene S. Units: 1 = 4 cm; z 0 = desk.

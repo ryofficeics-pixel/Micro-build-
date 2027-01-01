@@ -1,4 +1,6 @@
-# Ep 42 (v2) "Can a tiny hole take a picture?": the pinhole camera
+# Ep 42: Why is Bob upside down in here? (remake, character-led)
 
-Solved: the picture on the paper is a real photograph of the scene, taken from the position of the hole for every frame, and laid on the paper along straight lines through the hole. That is why it is upside down, moves the opposite way, grows as the paper slides back (from 0.6 to 1.4 units tall) and gets dimmer with the square of the distance.
-Chosen: sizes and distances. The picture is shown much brighter and sharper than it would be; in real life the box must be closed and the eyes need a minute in the dark. The two coloured threads only mark the light from hat and boots.
+- Story: Luna's box camera has no lens, just a pinhole. Bob waves and dances in front of it; inside he hangs upside down. Luna pulls the paper back with both hands and he grows. Bob is really photographed from the pinhole, frame by frame (post.py); every point of the screen shows what a straight line through the hole meets.
+- Physics, as told: So why is he upside down? Light leaves every spot of Bob, in every direction. On bare paper it all mixes, and you see nothing. The tiny hole lets just one thin ray through from each spot. Those rays are straight, and they cross in the hole. His hat lands low, his boots land high. Move the paper twice as far away, and the picture is twice as big.
+- Home test: Try it. A box, a pinhole, and baking paper. Point it at a bright window.
+- Scenes: H (he waves, she peeks in), T (she pulls, he dances). Units: 1 = 4 cm; z 0 = desk.

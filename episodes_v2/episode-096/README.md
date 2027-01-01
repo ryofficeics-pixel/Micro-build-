@@ -1,5 +1,6 @@
-# Ep 96 (v2) "How high must a ball start to loop the loop?": energy and circular motion
+# Ep 96: How high must a ball start to loop the loop? (remake, character-led)
 
-Solved, shown 5 times slowed: solid balls (1.2 cm) roll without slipping on a real path (straight slope, arc, loop of 4.2 cm radius for the ball's middle, way out), with 3.5 percent rolling loss. On the loop the push of the track is watched; when it would become a pull the ball leaves and flies freely. From 2.0 radii it leaves at 119 degrees from the bottom, lands on the way out and rolls into the cup. From 3.05 radii it goes round.
-Theory: speed at the top v2 = g R, a solid rolling ball has 7/10 m v2, so the start must be 2R + 0.7R = 2.7R above the bottom without losses.
-"Radiuses" is meant for ears; captions say R.
+- Story: Bob lets a steel ball go as high as the loop: it falls off near the top. Luna points higher up. From half as high again the ball makes it all the way round, upside down, into the cup.
+- Physics, as told: So why doesn't it fall? At the top, gravity pulls the ball down, off the track. But a fast ball wants to go straight on. If gravity bends its path just enough, it follows the loop. Too slow, and gravity wins. So it falls off. Speed at the top comes from extra height. Measure in radiuses. The loop is two high. A rolling ball must start at two point seven. Plus a little more, for friction.
+- Home test: Try it. Bend a cable channel into a loop, or swing a marble around in a bowl. How slow can it go?
+- Scenes: H (too low), L (higher). Units: 1 = 4 cm; z 0 = desk. The track is worked out at four times its size and then made smaller.

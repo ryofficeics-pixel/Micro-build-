@@ -1,5 +1,6 @@
-# Ep 74 (v2) "Why does heat open a stuck jar?": thermal expansion
+# Ep 74: How can hot water open a stuck jar? (remake, character-led)
 
-Warm air from a blower stands in for warm water (the "try it" uses water); the law is the same.
-Solved: steel lid 6.9 cm across, 12 per million per degree; glass 9. Air at 88 C heats the thin lid at once and the thick glass hardly at all. The lid starts 0.052 mm too tight. When about a third of that is gone, the friction no longer holds the pull of a 0.4 kg weight, and the lid turns, faster the weaker the grip. The weight goes down by exactly as much string as the lid unwinds, 93 degrees in all, and the lid climbs its thread.
-Chosen: how tight the lid is at first, how thick the rubber ring drags, 4 times faster time. The sweets are packed by a simple shake-down solve.
+- Story: Bob twists the lid of a little jar with all he has: stuck. Luna tips a pail of hot water over the lid, only the lid. Bob takes the same grip, and now it turns. He lifts it off: sweets!
+- Physics, as told: So why does that help? Warm things grow a little. The thin steel lid warms up fast. The thick glass stays cool. So the lid gets wider. Only by about a hundredth of a millimeter. That sounds like nothing. But now it squeezes the glass a lot less. Less grip means less friction. So the same pull can turn it.
+- Home test: Try it. Hold a stuck lid under warm water for half a minute. Then dry it, and twist.
+- Scenes: T (Bob strains), W (hot water), O (it opens). Units: 1 = 4 cm; z 0 = desk.

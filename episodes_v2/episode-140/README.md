@@ -1,4 +1,6 @@
-# Ep 140 (v2) "How did castles get hit from so far away?": the trebuchet
+# Ep 140: Can a falling weight throw a ball? (remake, character-led)
 
-Solved: hinged brass weight (33 g), beam with arms of 1.8 and 6.9 cm (1 to 3.7), 4.9 cm sling, 9 mm steel ball (2.8 g) that first slides along its trough. The sling lets go when the ball flies 38 degrees above level, at about 1.15 m/s. The weight falls 3.2 cm; the ball flies 20 cm and hits the top cube. Shown 5 times slower.
-Chosen: the size of the weight (so that the throw reaches the tower), how the cube tumbles and the ball bounces. The biggest trebuchets of the Middle Ages: stones around 100 kg, 200 m and more.
+- Story: A trebuchet (castle thrower) on a table. Luna pulls the pin with two weight blocks on the beam: the ball just plops down. Then with one block more: the ball sails over to Bob, right into his bucket. The throw is solved (hinged weight, beam, sling, ball sliding on its trough).
+- Physics, as told: So how does it throw so far? The weight falls only a little way, but with a lot of force. The long arm turns that into speed. Its far end moves almost four times as fast. And the sling is one more arm. It whips around, and lets go at just the right moment. The big ones threw stones of a hundred kilos, over two hundred meters!
+- Home test: Try it! Put a ruler over a pencil, a paper ball on the long end, and tap the short end.
+- Scenes: A (two blocks), B (three). The machine is worked out in its own units and made larger by Q. Units: people 1.7 tall; z 0 = floor.

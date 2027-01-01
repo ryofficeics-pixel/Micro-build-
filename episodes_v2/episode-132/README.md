@@ -1,4 +1,6 @@
-# Ep 132 (v2) "Can a tiny bead hold up a giant weight?": rope friction multiplies
+# Ep 132: Can two fingers beat Bob? (remake, character-led)
 
-Calculated (capstan rule, friction 0.30 for cord on wood): half a turn holds 2.6 times the bead's weight, one full turn 6.6 times (said as more than six), 3.5 turns 733 times (said as seven hundred). The brass weight as drawn is 146 g and the wooden bead (12 mm) 0.63 g, about 230 times (said as two hundred), so half a turn fails and 3 turns or more hold. The left weight falls 4.8 cm with 0.95 g until the bead jams under the post. Shown 2.2 times slower.
-Chosen: friction number, a little stretch when the bead jams. Answer to the last question: a 1,500 kg car against 5 kg in your hand needs just over 3 turns.
+- Story: Tug of war. On a plain rope Bob pulls Luna off her spot with one heave. Then the rope goes three times round a post: Bob pulls with all his strength, and Luna holds the end with two fingers. Every bit of the way round takes a part of the pull (capstan, exp(mu*angle)).
+- Physics, as told: So where did it go? Into the post! The rope presses on it, and the post grips the rope. Every bit of the way round takes a part of the pull. And the next bit takes a part of what is left. One full turn makes the pull six times smaller. Three turns? Almost three hundred times! That's how one sailor can hold a whole ship.
+- Home test: Try it! Wind a string round a broomstick, and let a friend pull.
+- Scenes: P (plain rope), W (post). Units: people 1.7 tall; z 0 = floor; the rope runs along x.

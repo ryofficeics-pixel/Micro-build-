@@ -1,5 +1,6 @@
-# Ep 87 (v2) "How can thin steel split thick wood?": the wedge
+# Ep 87: How can thin steel split thick wood? (remake, character-led)
 
-Solved: the wood is two bending halves held together ahead of the crack (double cantilever beam: stiffness 8 GPa, toughness 1200 J/m2, as for fresh wood splitting along the grain). For an opening d the crack is (3 E d2 h3 / 16 G)^(1/4) long: 5, 7 and 8 cm after the three blows, although the wedge has gone in only 5, 10 and 13 mm. At the third the crack reaches the bottom; each half then tips over its outer edge under gravity. Shown 3 times slowed.
-Wedge: 8 mm thick, 58 mm high, so 7.25 mm down for each millimeter apart; the force grows as much at best, friction takes a good part of it (the narration says so: "without friction").
-Chosen: how the three blows share the depth, how fast the halves leave.
+- Story: Bob swings his hammer at a piece of firewood: it does not care. Then a thin steel wedge stands on it. He hits that three times: the wedge pushes the wood apart sideways, a crack runs ahead of it, and the log falls in two.
+- Physics, as told: So why does a wedge work? It's two ramps, back to back. You hit it down. But its sides push outward. It sinks seven millimeters to open the wood by one. Less distance means more force. Up to seven times more. And the crack runs ahead of the steel. The two halves act like levers. Along its fibers, wood comes apart easily. Across them, you'd need a saw.
+- Home test: Try it. Bite an apple, and feel it crack before your teeth get through. Your front teeth are wedges.
+- Scenes: H (hammer on wood), W (hammer on wedge). Units: 1 = 4 cm; z 0 = desk.

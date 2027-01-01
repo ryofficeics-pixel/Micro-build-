@@ -1,4 +1,6 @@
-# Ep 80 (v2) "Can a lemon light a lamp?": galvanic cells in series
+# Ep 80: Can lemons light a lamp? (remake, character-led)
 
-Solved: each lemon gives 0.92 volts and has 900 ohms inside; a red LED starts to glow at about 1.7 volts and its current follows the diode law. The lamp's brightness in the picture is the solved current: one lemon 0, two a faint glow, three and four clearly more (four: about half a milliampere).
-Chosen: volts and ohms per lemon (usual measured values), evening light so that the glow shows, the probe's path. Zinc strips must be thrown away with care and the lemons not eaten afterwards.
+- Story: Bob tries to light a little lamp with lemons. A strip of copper and a strip of zinc in each, wired one to the next. Luna holds the lamp, Bob touches the wire to one lemon: nothing. Two: a tiny glow. Three, four: now it shines.
+- Physics, as told: So why does it work? Zinc dissolves in sour lemon juice. And it leaves electrons behind. Copper hardly does. So give them a wire, and the electrons run across to the copper. That's electricity. One lemon pushes with just under one volt. This lamp needs almost two. In a row, the pushes add up. That's why more lemons work.
+- Home test: Try it with a grown-up. Copper coins, zinc nails, and four lemons. Don't eat them afterwards.
+- Scenes: O (one, two), R (three, four). Units: 1 = 4 cm; z 0 = desk.

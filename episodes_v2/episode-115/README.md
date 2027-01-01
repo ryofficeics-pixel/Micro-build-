@@ -1,5 +1,6 @@
-# Ep 115 (v2) "Can quicksand swallow you whole?": floating in loosened sand
+# Ep 115: Can quicksand swallow you whole? (remake, character-led)
 
-The hiker is solved as a body in a very thick liquid twice as heavy as the hiker (quicksand is close to twice as heavy as a person): weight, lift and drag on 46 weighed points. The sand turns runny while water comes in from below and 3000 times stiffer when it stops. It settles with half the volume under, and floats up flat once it leans back. Real quicksand lets go much more slowly than shown.
-The boiling surface and the hump during the pull are drawn, not solved.
-Careful: the real danger is the tide or the cold, not the sand; the text never invites anyone to try it.
+- Story: Bob stands on wet sand. Luna lets water in from below: the sand turns runny and he sinks, but only to the waist. Water off: the sand locks, and a hard pull does nothing. Water on again: he leans back, and floats up flat.
+- Physics, as told: So why does sand turn into soup? In firm sand, the grains press on each other, and carry you. Let water push up from below, and the grains drift apart. But wet sand is twice as heavy as you. So you float in it, halfway up. Pull hard, and the grains lock tight around your legs. Lie back instead, and your legs drift up. Then wiggle slowly to the edge. Slow is the trick.
+- Home test: Try it at the beach. Stand where the waves run out, and wiggle your toes. Down you go, a little!
+- Scene S. Units: people 1.7 tall; z 0 = floor; sand and deck at ZS.

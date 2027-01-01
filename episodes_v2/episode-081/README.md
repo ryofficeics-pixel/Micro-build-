@@ -1,4 +1,6 @@
-# Ep 81 (v2) "Can one wire spin itself?": force on a current in a magnetic field (homopolar motor)
+# Ep 81: Nobody pushes this wire. So why does it spin? (remake, character-led)
 
-Solved, shown 2 times slowed: a D cell gives 1.45 volts through 0.42 ohms, 3.5 amperes. Turning force = current x the magnet's flux / 2 pi; it works against the wire's inertia (copper, 1.6 mm thick), rubbing at the magnet, air drag and the small voltage the turning wire makes itself. It speeds up by itself after the clip lets go. With the north side up and the battery's plus on top the wire turns clockwise, seen from above. The magnet of the second motor is turned over, so it turns the other way.
-Chosen: flux 0.33 tesla over the magnet's face, the rubbing. Safety: the wire and battery get hot within seconds; children need a grown-up, short runs only.
+- Story: Bob balances a bent copper wire on a battery: it just sits there, and a poke does not help. Luna puts a magnet under the battery. He lets go again, and the wire spins all by itself: a motor.
+- Physics, as told: So why does it spin? The battery pushes electricity down the wire. And the wire hangs in the magnet's invisible field. A wire with electricity in a magnetic field gets pushed. Not forward. Sideways! Both arms get pushed around the same way. So the whole wire turns. Turn the magnet over, and it spins the other way.
+- Home test: Fans, electric cars, washing machines. That's the same push, many times over.
+- Scenes: P (no magnet), M (with the magnet). Units: 1 = 4 cm; z 0 = desk.

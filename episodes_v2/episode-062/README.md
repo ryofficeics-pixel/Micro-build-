@@ -1,5 +1,6 @@
-# Ep 62 (v2) "What can crush a can without touching it?": air pressure
+# Ep 62: Nobody touches this can. So what crushes it? (remake, character-led)
 
-Solved: the can is a thin metal shell (3,300 points). Its walls hardly stretch, folds resist and then stay, both ends stay round but may sink and tilt. The space inside has to follow the steam that is left; the pressure from outside does the rest, on the walls and on the end. Every dent and the leaning top come out of that solve. Shown about 8 times slower than life.
-Chosen: three faint dents at the start (no real can is perfect; they decide where it folds), the final space (42 %), the ripples, and the holder.
-Air pressure: 101 kPa on a 27 cm plate is about 590 kg, a concert grand.
+- Story: Bob hugs a can and squeezes with all he has: not a dent. Luna hangs a hot can full of steam over a bowl of cold water, upside down, and cranks it down. The steam turns back to water, almost nothing is left inside to push back, and the air outside crushes the can. Bob covers his head, then looks at his own hands.
+- Physics, as told: So what happened? The air did it. It presses on everything, as hard as a grand piano on a dinner plate. Hot steam inside pushes back just as hard. So the can stays round. Cold water turns the steam into a few drops. Now the can is nearly empty. Nothing pushes back anymore. So the air outside wins.
+- Home test: Try it. Rinse a plastic bottle with hot tap water. Close it tight. Put it in the fridge.
+- Scenes: P (Bob squeezes), C (the winch and the crunch). Units: 1 = 4 cm; z 0 = desk.

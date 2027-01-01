@@ -1,5 +1,6 @@
-# Ep 72 (v2) "Why doesn't this balloon pop?": water carries the heat away
+# Ep 72: This balloon is in the fire. Why doesn't it pop? (remake, character-led)
 
-Solved: a candle flame gives about 50 kW per square meter. Balloon rubber, stretched about 2.5 times each way, is 0.04 mm thin. With air behind it, it reaches 150 C and tears after 0.18 s. With water behind it, the heat passes through, the water moves it away (800 W/m2K), and the hottest rubber settles near 98 C. Scraps: spring back, are slowed by the air, fall and lie flat.
-Chosen: number and shape of the scraps, the soot spot, the wobble, the flame's flicker and how it spreads under the balloon.
-Safety: the "try it" says only with a grown-up, over a sink.
+- Story: Bob lowers a balloon full of air onto a candle from a stick: bang, and he jumps. Luna lowers one with water in it onto the same flame. Bob covers his ears and looks away .. and nothing happens. It just sits in the fire.
+- Physics, as told: So why did Bob's pop? A stretched balloon is very thin. When rubber gets hot, it gets weak. Air is bad at taking heat away. So the rubber heats up in a fifth of a second. Pop. Water is very good at it. The heat goes straight through the rubber, into the water. The warm water rises. Cool water takes its place. So the rubber stays below a hundred degrees.
+- Home test: Only try this with a grown-up. A bit of water in a balloon, over a sink, and one candle.
+- Scenes: A (Bob's balloon pops), W (Luna's balloon in the flame). Units: 1 = 4 cm; z 0 = desk.

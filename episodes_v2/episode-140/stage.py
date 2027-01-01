@@ -31,7 +31,7 @@ W=lambda p,y=0.:np.array([X0+Q*p[0],YT+Q*y,TZ+.0004+Q*p[1]])      # from machine
 HITA=next(f for f in np.arange(FL['A'],NS['A'],.05) if free('A',f)[1]<=RB)
 RIMZ=(1.02-TZ)/Q; HITB=next(f for f in np.arange(FL['B']+6,NS['B'],.05) if free('B',f)[1]<=RIMZ and vf['B'][1]-g_*(f-FL['B'])<0); BK=W(free('B',HITB)); RK,HK=.105,.19      # bucket: where its mouth waits; radius, height
 def dip(f): t=f-HITB; return 0. if t<4 else -.030*sm(4,9,f-HITB)*math.exp(-(t-4)/16)*math.cos((t-4)*.22)      # the bucket gives a little as the ball lands
-def bucket(f): return BK+[0,0,dip(f)+.004*math.sin(f*.11)-.10*sm(HITB+30,HITB+52,f)]+np.array([.05,0,0])*sm(HITB+30,HITB+52,f)      # middle of the mouth
+def bucket(f): return BK+[0,0,dip(f)+.004*math.sin(f*.11)-.03*sm(HITB+30,HITB+52,f)]+np.array([.05,0,0])*sm(HITB+30,HITB+52,f)      # middle of the mouth
 BIN=[]
 def inside(f):      # the ball in the bucket: falls to the bottom, two small hops
     t=f-HITB; g=g_*Q; v0=-(vf['B'][1]-g_*(HITB-FL['B']))*Q; bot=HK-.012-RB*Q; tl=(-v0+math.sqrt(v0*v0+2*g*bot))/g
@@ -57,9 +57,9 @@ def ball(shot,f):      # in the room
 CT=W([XP-B*math.cos(TH0)+.18*math.cos(TH0),ZP-B*math.sin(TH0)+.18*math.sin(TH0)+.10],.02)      # the catch over the long arm
 pull=lambda f:.10*sm(REL-7,REL,f)
 def luna_h(f,Sm): return {'r':(CT+[0,.115+pull(f),.026],(.10,-.97,-.20),(0,-.12,-1.),sm(6,34,f)*(1-sm(REL+24,REL+48,f)))}
-BP=(float(BK[0])+.36,.02)
+BP=(float(BK[0])+.33,.02)
 def bob_h(shot):
-    def h(f,Sm): c=bucket(f) if shot=='B' else BK+[0,0,.004*math.sin(f*.11)-.12*sm(HITA+10,HITA+34,f)]; return {k:(c+[.0,d*(RK+.012),-.075],(-.86,-d*.18,.10),(0,-d,0),1.) for k,d in(('l',-1),('r',1))}
+    def h(f,Sm): c=bucket(f) if shot=='B' else BK+[0,0,.004*math.sin(f*.11)-.03*sm(HITA+10,HITA+34,f)]; return {k:(c+[.0,d*(RK+.012),-.075],(-.86,-d*.18,.10),(0,-d,0),1.) for k,d in(('l',-1),('r',1))}
     return h
 f0=lambda f,x,y:(0.,UP)
 yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back

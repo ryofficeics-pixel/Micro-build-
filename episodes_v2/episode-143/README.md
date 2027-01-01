@@ -1,5 +1,6 @@
-# Ep 143 (v2) "Can falling water do your work?": overshot water wheel
+# Ep 143: Can falling water do your work? (remake, character-led)
 
-A 9 cm wheel with 12 buckets and glass sides. The water in every bucket is tracked: it fills under the spout (about 17 ml a second), its surface stays level, and it spills when the bucket tips past its lip. The turning force is the weight of that water times how far it sits from the axle; it works against a 26 g nut on a spool of 0.5 cm radius. Everything is shown 2 times slower.
-The wheel waits until the first bucket is heavy enough, then speeds up to about half a turn per second.
-Chosen: friction (it sets the top speed), ripples, the shape of the falling sheets, a level tub that rises a little. Splashes are not shown.
+- Story: A water wheel. Bob lifts a brass weight of 11 kg a hand high, shakes, and has to put it down. Then Luna opens the tap: the buckets on one side fill and get heavy, the wheel turns, winds up the cord and lifts the same weight.
+- Physics, as told: So how does it work? Full buckets are heavy, empty ones are light. The full side sinks, and the wheel has to turn. At the bottom, the water pours out. So those buckets ride back up empty. The work comes from height. Let the water fall twice as far, and it can do twice the work! Big dams use the same idea. Their falling water lights up whole cities.
+- Home test: Try it! Tape small cups around a paper plate, push a pencil through, and hold it under the tap.
+- Scenes: A (Bob lifts), B (the water lifts). The wheel is worked out in its own units and made larger by Q. Units: people 1.7 tall; z 0 = floor.

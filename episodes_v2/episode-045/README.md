@@ -1,4 +1,6 @@
-# Ep 45 (v2) "How does a bottle sing?": Helmholtz resonance
+# Ep 45: Bob blows and blows. Why won't his bottle sing? (remake, character-led)
 
-Solved: the notes. Air in the neck (area, length plus the bit of air that moves with it at the ends) on the spring of the air below: 217 Hz with 422 ml of air, 340 Hz with 171 ml. Beads and mist move at those rates, shown 150 times slower, and the sounds are those two notes. The mist crosses at 15 metres a second and is pushed in and out by the plug.
-Chosen: sizes, the 4 mm swing (about 5 to 9 metres a second in the neck: a loud note), the beads and mist, which only make the air visible.
+- Story: Bob blows into a bottle: nothing. Luna blows across hers and it sings; then Bob does it too, lower, because his bottle holds more air. The plug of air in each neck bounces on the air below it (Helmholtz); foam beads and mist make it visible, SLOW times slower.
+- Physics, as told: So what happened? The air in the neck is a little plug, and it has weight. The air below it is a spring. Push it in, and it pushes back. So the plug bounces. In Bob's bottle, almost five hundred times a second. That's the note you hear. Luna's bottle has water in it, so less air. A short spring is stiffer. Higher note.
+- Home test: Try it. Blow softly across the top of a bottle. Then add some water.
+- Scenes: A (Bob fails), T (Luna sings, Bob joins). Units: 1 = 4 cm; z 0 = desk.

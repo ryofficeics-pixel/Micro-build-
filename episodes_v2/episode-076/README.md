@@ -1,4 +1,6 @@
-# Ep 76 (v2) "Can you push something without touching it?": like poles repel
+# Ep 76: Why does this car run away from Bob's magnet? (remake, character-led)
 
-Solved, shown 6 times slowed: two 22 g cars with small neodymium magnets (0.20 A m2), like poles facing. The push falls with the fourth power of the distance between the magnets' middles. The red car starts from rest 2 cm up a ramp; gravity, rolling drag and both magnet gaps do the rest. Closest approach is about 1 cm: nothing ever touches.
-Chosen: how strong the magnets are, rolling drag of 1 %, the ramp. "About sixteen times" is the far-field rule; close up, real magnets gain a bit less.
+- Story: Bob wants to catch a toy car with his magnet, but the car runs away from it. Luna has a magnet too: they bat the car to and fro without touching it. Then Bob turns his magnet over, and the car jumps on.
+- Physics, as told: So why did it run? Every magnet has two ends. A north, and a south. Different ends pull together. Same ends push apart. Around each magnet is an invisible field. That's what does the pushing. The closer they get, the harder it pushes. At half the distance, about sixteen times harder. Some real trains float on magnets like this. Nothing touches the track.
+- Home test: Try it. Push two fridge magnets together. Then turn one over.
+- Scenes: R (it runs away), G (ping-pong), F (turned over). Units: 1 = 4 cm; z 0 = desk.

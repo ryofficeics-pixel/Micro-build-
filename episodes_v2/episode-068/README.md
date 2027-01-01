@@ -1,5 +1,6 @@
-# Ep 68 (v2) "Which glass mixes itself?": heat drives convection
+# Ep 68: Nobody stirs. So why does her glass turn blue? (remake, character-led)
 
-Solved (`flow.py`): both glasses, same size, 10.4 cm across, water 8.8 cm deep. Hot is 70 C, cold is 5 C, the room 21 C. Water loses or gains heat at the top and the wall, warm water is lighter, and 36,000 ink particles, slightly heavier than water, drift with the flow and with ordinary diffusion. The hot glass already turns at about 2 cm/s before the ink arrives; the cold one stands still.
-What the solve shows: over this short time the stirring does nearly all the mixing, molecules bumping does very little. The explainer therefore calls the stirring "a bigger mover".
-Chosen: time runs 3 times faster in the water. The heat loss at the top of the hot glass is a round number for steaming water. Ink amount 0.15 cubic cm, colour strength, drop push. The flow grid is coarse (2.4 mm), so the finest threads are missing.
+- Story: A race. Bob drips blue ink into cold water, Luna into hot water. Nobody stirs. Bob's ink sinks and lies on the floor; Luna's glass turns blue by itself. Bob walks over, puts both hands on her glass: ouch, it is hot.
+- Physics, as told: So why does heat matter? Water looks still, but its molecules never stop. Hot ones move faster, and bump the ink around. And there's a bigger mover. At the top, hot water cools, gets heavier, and sinks. Warm water rises to take its place. Round and round. The glass stirs itself. Cold water has no such engine. So the ink goes down, and stays.
+- Home test: Try it with a grown-up. One glass cold, one glass hot, and a drop of food coloring in each.
+- Scenes: D (both drip), H (Bob at the hot glass). The flow in both glasses is solved (flow.py). Units: 1 = 4 cm; z 0 = desk.

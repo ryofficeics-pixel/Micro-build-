@@ -1,5 +1,6 @@
-# Ep 50 (v2) "What makes it glide with no wheels?": a film of air
+# Ep 50: Bob pushes as hard as he can. Why does it stop at once? (remake, character-led)
 
-Changed from the planned dry ice puck to a home-made hover disc: same law, and safe to try at home.
-Solved: both discs get the same push from one ruler. The plain one slides with friction 0.30 and stops after about 0.2 units (1 cm). For the other, the air film is worked out from its weight (20 g) and the balloon's leak (30 cubic cm a second): 0.24 mm thick; the drag of that film alone would need almost a minute to slow it, so it coasts from bumper to bumper. Shown 2 times slower.
-Chosen: the friction number, the leak, and how lively the bumpers are (82 % of the speed is kept).
+- Story: Bob shoves a jar lid with a bottle neck on it: it stops dead, every time. Luna puts a balloon on the neck; the air leaks out under the lid, it rides on a film of air, and the two of them pass it to and fro like an air hockey puck.
+- Physics, as told: So why did it stop? Up close, the table and the lid are both rough. The bumps lock together. That's friction. It eats up the push. The balloon blows air down through the hole, and out under the lid. It lifts the lid. Only by a sixth of a millimeter. Like two sheets of paper. But now the bumps never touch.
+- Home test: Try it. Glue a sports bottle cap on an old CD, and add a balloon.
+- Scenes: S (shove, stop), G (glide and catch). Units: 1 = 4 cm; z 0 = desk.

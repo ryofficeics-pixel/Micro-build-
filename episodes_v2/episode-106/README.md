@@ -1,3 +1,6 @@
-# Ep 106 (v2) "Can you drop a coin without touching it?": inertia, quick pulls
+# Ep 106: Can you drop a coin without touching it? (remake, character-led)
 
-Solved: a slow pull (real time, 10 cm in 2.7 s) needs 20 times less push than the rubbing can give (0.18 of the coin's weight), so the coin rides along. A jerk to 2.4 m/s (shown 7 times slowed) pulls the card out in 17 thousandths of a second: the coin gains 3 cm/s and moves a quarter of a millimeter, then drops 9 cm into the glass. Its last wobble is drawn, not solved.
+- Story: A card lies on a glass, a coin on the card. Bob pulls the card away slowly: the coin comes along. Luna jerks it away: the coin stays where it is and drops into the glass.
+- Physics, as told: So why does the coin stay? It's lazy. It stays where it is, unless something pushes it. And the only push is the card, rubbing underneath. Pull slowly, and rubbing has plenty of time to bring the coin along. Jerk it, and the card is gone before the coin gets going. Then nothing holds the coin up. So it falls straight down.
+- Home test: Try it. A glass, a playing card and a coin. Flick the card away with one finger!
+- Scenes: P (slow pull, real time), J (jerk, shown 4 times slower). Units: 1 = 4 cm; z 0 = desk.

@@ -1,4 +1,6 @@
-# Ep 90 (v2) "Can this little weight lift that big one?": hydraulics
+# Ep 90: How can Luna lift Bob with just water? (remake, character-led)
 
-Solved with real sizes: pistons 2.4 and 7.2 cm wide (areas 4.5 and 40.7 cm2, ratio 9), 100 g of brass (22 g/cm2) against 800 g of iron (20 g/cm2); both weights have about the right volume for their mass. The pressures, the changing water levels, the friction of the seals and the resistance of the hose give the motion: the small piston sinks 7 cm, the big one rises 7.8 mm.
-Left out: the weight of rods and plates. Chosen: friction of the seals and of the hose. The scale's lines are 5 mm apart.
+- Story: Luna tries to lift Bob: no way. But he stands on a wide piston, and a hose full of water leads to a narrow one. She leans on that with her hands, and up he goes. She lets go, and he sinks back.
+- Physics, as told: So why does that work? Push on trapped water, and it pushes back in every direction. Just as hard on every spot. Bob's piston has four times the area. So it gets four times the push. Is that free? No. Luna pushes down four centimeters. Bob goes up only one. Car brakes, diggers, dump trucks. They all do this, with oil.
+- Home test: Try it. Two syringes, a narrow one and a wide one, and a tube full of water. Then have a thumb fight.
+- Scenes: A (she heaves), P (she pushes the piston). Units: 1 = 4 cm; z 0 = desk.

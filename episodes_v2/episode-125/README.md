@@ -1,4 +1,6 @@
-# Ep 125 (v2) "Can something roll uphill, all by itself?": the center of mass goes down
+# Ep 125: Can something roll uphill, all by itself? (remake, character-led)
 
-Solved: rails rise 7.5 cm per meter and spread 21.5 cm per meter on each side. Contact radius from the gap; the cone's axis sinks 3.6 mm (said as 4) while the rails under it rise 11.6 mm (said as 12). Rolling speed from energy, with the contact radius getting smaller, so it spins faster and faster. The marble in the gutter with the same rise rolls down. Shown 2 times slower.
-Simplified: the rail touches straight below the axis. Chosen: rolling drag, bounce at the end stop.
+- Story: Bob pushes a plain roller up two rising rails, and it rolls back into his hand. Then a double cone (two funnels put together): he only lets it go, and it rolls up all by itself to Luna, because the rails also spread apart and its middle sinks between them.
+- Physics, as told: So why does it go up? The rails rise, but they also spread apart. Close together, they hold the cone near its fat middle, so it sits high. Far apart, they hold its thin ends, and it sinks down between them. The rails climb thirty-six millimeters. But the middle of the cone goes down, by eleven. So it isn't rolling uphill at all. Things roll where their middle can get lower.
+- Home test: Try it! Two funnels taped together, on two broomsticks.
+- Scenes: B (roller), L (double cone). Units: people 1.7 tall; z 0 = floor. s runs along the rails, uphill, in metres.

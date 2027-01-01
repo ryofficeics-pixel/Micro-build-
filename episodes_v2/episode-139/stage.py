@@ -1,7 +1,7 @@
 """Ep 139: what makes a whip crack. Bob swings the whip slowly: it flops. Luna throws her hand forward and stops it: a loop runs down the whip, the thin tip passes the speed of sound (ring of squeezed air), and Bob covers his ears.
-Scenes: B (Bob), L (Luna). The whip is worked out in solve.py; the throw goes towards the camera's right. Units: m; people 1.7 tall; z 0 = floor."""
+Scenes: B (Bob), L (Luna). The whip is worked out in solve.py; the throw goes towards the camera's left, so that the arm never hides the face. Units: m; people 1.7 tall; z 0 = floor."""
 import sys,os,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,idle,smooth as sm
-BOOKS=[]; DESK_Z=0.; TOP=0.; UP=np.array([0,0,1.]); NS=dict(B=185,L=270); MB=.5; PSI=math.radians(-30); E1=np.array([math.cos(PSI),math.sin(PSI),0]); LEFT=np.array([-E1[1],E1[0],0]); BODY=np.array([-.34,.0,0]); SH=dict(B=BODY-LEFT*.25+[0,0,1.40],L=BODY-LEFT*.22+[0,0,1.27]); ARM=dict(B=1.,L=.95); HN=.17; VS=340.      # way of the throw; shoulders; handle; speed of sound
+BOOKS=[]; DESK_Z=0.; TOP=0.; UP=np.array([0,0,1.]); NS=dict(B=185,L=270); MB=.5; PSI=math.radians(210); E1=np.array([math.cos(PSI),math.sin(PSI),0]); LEFT=np.array([-E1[1],E1[0],0]); BODY=np.array([.34,.0,0]); SH=dict(B=BODY-LEFT*.25+[0,0,1.40],L=BODY-LEFT*.22+[0,0,1.27]); ARM=dict(B=1.,L=.95); HN=.17; VS=340.      # way of the throw; shoulders; handle; speed of sound
 W_=os.environ.get('MB_V2_WORK','/tmp')+'/v4/ep139/'; O_={s:np.load(W_+f'whip_{n}.npz')['o'] for s,n in(('B','S'),('L','F'))}; P_={s:o[:,2:].reshape(len(o),-1,2) for s,o in O_.items()}
 KC=int(np.argmax(O_['L'][:,1])); TC=O_['L'][KC,0]; TF,TS=.085,1.1; REL=dict(B=38,L=40)
 CR=next((f for f in range(41,200) if f>=128),128)      # film frame of the crack
@@ -21,7 +21,7 @@ def hold(shot):
     def h(f,Sm):
         g,b=grip(shot,f); a=b-math.radians(62); return {'r':(to(shot,g)-LEFT*.022,tuple(math.cos(a)*E1+math.sin(a)*UP),tuple(LEFT),1.)}
     return h
-BX=np.array([.66,.78]); BA=math.radians(-118); BD=np.array([math.cos(BA),math.sin(BA),0]); BL=np.array([-BD[1],BD[0],0])
+BX=np.array([-.66,.78]); BA=math.radians(-62); BD=np.array([math.cos(BA),math.sin(BA),0]); BL=np.array([-BD[1],BD[0],0])
 def ears(f,Sm): u=sm(CR+1,CR+12,f)*(1-sm(246,268,f)); c=np.array([*BX,1.545])+BD*.02; return {k:(c+BL*d*.118,tuple(BL*d*-.10+np.array([0,0,.98])-BD*.12),tuple(-BL*d),u) for k,d in(('l',1),('r',-1))}
 f0=lambda f,x,y:(0.,UP)
 yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
@@ -29,8 +29,8 @@ bob=lambda **q:dict(dict(clip='shrug2',start=lambda i:12+max(0,i)*.24,floor=f0,n
 luna=lambda **q:dict(dict(clip='scare2',start=idle(.22),floor=f0,neck=.4),**q)
 st=tuple(BODY[:2]); G_=dict(r=(62,76,48),l=(18,24,16)); R=REL
 TAKES=dict(
- B=dict(N=NS['B'],cast=dict(Bob=bob(x=st[0],y=st[1],stand=st,aim=-34,hold=hold('B'),curl=G_,lift=lambda f:3-6*sm(R['B'],R['B']+50,f),keys=lambda f:(-6-30*sm(128,146,f),-4+5*sm(60,100,f)-6*sm(70,100,f)*(1-sm(128,146,f)),0)),Luna=luna(x=.66,y=.78,stand=(.66,.78),aim=-122,keys=lambda f:(60*sm(85,145,f)-2,-5,0)))),
- L=dict(N=NS['L'],cast=dict(Luna=luna(x=st[0],y=st[1],stand=st,aim=-34,hold=hold('L'),curl=G_,lift=lambda f:3-5*sm(R['L'],CR-20,f),keys=lambda f:(60*sm(85,145,f)-6+18*sm(222,240,f),-3+4*sm(222,240,f),0)),Bob=bob(x=BX[0],y=BX[1],stand=tuple(BX),aim=-118,hold=ears,curl=(10,14,10),lift=lambda f:-3*sm(CR,CR+8,f)*(1-sm(246,266,f)),keys=lambda f:(-6,-4+6*sm(60,100,f)-5*sm(CR,CR+8,f)*(1-sm(240,262,f)),0)))))
+ B=dict(N=NS['B'],cast=dict(Bob=bob(x=st[0],y=st[1],stand=st,aim=214,hold=hold('B'),curl=G_,lift=lambda f:3-6*sm(R['B'],R['B']+50,f),keys=lambda f:(6+24*sm(128,146,f),-4+5*sm(60,100,f)-6*sm(70,100,f)*(1-sm(128,146,f)),0)),Luna=luna(x=-.66,y=.78,stand=(-.66,.78),aim=-58,keys=lambda f:(60*sm(85,145,f)+2,-5,0)))),
+ L=dict(N=NS['L'],cast=dict(Luna=luna(x=st[0],y=st[1],stand=st,aim=214,hold=hold('L'),curl=G_,lift=lambda f:3-5*sm(R['L'],CR-20,f),keys=lambda f:(60*sm(85,145,f)+6-18*sm(222,240,f),-3+4*sm(222,240,f),0)),Bob=bob(x=BX[0],y=BX[1],stand=tuple(BX),aim=-62,hold=ears,curl=(10,14,10),lift=lambda f:-3*sm(CR,CR+8,f)*(1-sm(246,266,f)),keys=lambda f:(6,-4+6*sm(60,100,f)-5*sm(CR,CR+8,f)*(1-sm(240,262,f)),0)))))
 for T_ in TAKES.values():
     for c in T_['cast'].values(): c['keys']=yw(c['keys'],33)
 bn=((-1.2,-6.4,4.2),(0,-.2,1.5),300)

@@ -1,4 +1,6 @@
-# Ep 34 (v2) "Raw or boiled": liquid lags behind
+# Ep 34: One egg is raw. But which one? (remake, character-led)
 
-Solved: both shells are brought to 4 turns a second. The boiled egg is one body. The raw egg is a shell (38 % of the turning mass) and a liquid (62 %) that drag on each other and even out in about 0.25 s, so its shell slows at once. Both are stopped for a moment; the liquid is still turning and starts the raw shell again. Shown 4 times slower. Red band = raw, blue band = boiled.
-Chosen: the 62/38 split, the 0.25 s drag time and the friction on the desk (typical values, not measured).
+- Story: One egg is boiled, one is raw. Bob cannot tell; Luna and he give both the same push, then stop both with their hands: the raw one starts again under Bob's nose.
+- Physics, as told: So what's inside? A boiled egg is solid. Push the shell, and all of it turns. A raw egg is full of liquid. The shell turns, but the liquid lags behind, and holds it back. Half a second later, the raw egg is only half as fast. And when you stop the shell, the liquid inside keeps turning. So it drags the shell along again.
+- Home test: Try it. Spin an egg, touch it for a second, and let go.
+- Scenes: A (Bob puzzled), S (the push), T (stop, hold, let go). Shell and liquid are two bodies that drag on each other, shown SLOW times slower. Units: 1 = 4 cm; z 0 = desk.
