@@ -88,12 +88,12 @@ def set_(G):
         o=K.mesh('salt',fr[0],[tuple(v+8*i for v in p) for i in range(NG) for p in FB],K.mat('saltm',(.96,.96,.96),rough=.4,trans=.3),False); K.anim(o,fr)
     # drips from the hanging cube
     q_=K.lathe('b',[(0,-1)]+[(math.cos(t),math.sin(t)) for t in np.linspace(-1.35,1.35,9)]+[(0,1)],None,(0,0,-9),18); U_=np.array([v.co[:] for v in q_.data.vertices]); F0=[tuple(p.vertices) for p in q_.data.polygons]; K.bpy.data.objects.remove(q_); dr=[] if shot!='E' else [(OUT+3,.10,.06),(OUT+9,-.14,.055),(OUT+17,.05,.05),(OUT+30,-.05,.05),(OUT+48,.12,.048),(OUT+70,-.02,.045)]; fr=[]
-    for f in TT:
+    for f in TT if dr else []:
         L=[]
         for t0,x,r in dr:
             q=s(int(max(t0,min(f,t0))))[1]; b=s(f)[1][2]-C/2; gk=min(1,max(0,(f-t0+14)/14)); t=max(0,f-t0)/30; z=(b-r*.7 if f<=t0 else q[2]-C/2-r*.7-.5*G1*t*t); ok=f>t0-14 and z>FLR+lv(f); L.append(U_*r*(gk if ok else .01)*[1,1,1.15]+[x,.05,z if ok else FLR+.3])
         fr.append(np.concatenate(L))
-    o=K.mesh('drips',fr[0],[tuple(v+len(U_)*j for v in p) for j in range(len(dr)) for p in F0],wt); K.anim(o,fr)
+    if dr: o=K.mesh('drips',fr[0],[tuple(v+len(U_)*j for v in p) for j in range(len(dr)) for p in F0],wt); K.anim(o,fr)
 def faces(G,shot):
     face,b=G['face'],G['blink']; w=lambda *a:list(a); N=NS[shot]
     if shot=='A':
