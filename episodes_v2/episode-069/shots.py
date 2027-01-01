@@ -1,7 +1,9 @@
-def soft(bpy): o=bpy.data.objects['bounce']; o.visible_glossy=False; c_=bpy.context.scene.cycles; c_.transmission_bounces=max(c_.transmission_bounces,12); c_.max_bounces=max(c_.max_bounces,14)
-k=dict(tweak=soft,blend='v4/ep069/wT.blend',N=290,lock_objs=('drytail','wettail','drycolumn','wetcolumn','dryerlamp'),lock=(1,290))
+def soft(bpy):
+    o=bpy.data.objects['bounce']; o.visible_glossy=False; o.visible_transmission=False; c=bpy.context.scene.cycles; c.transmission_bounces=max(c.transmission_bounces,16); c.max_bounces=max(c.max_bounces,18)
+k=lambda s,n,cam,**q:dict(dict(tweak=soft,blend=f'v4/ep069/w{s}.blend',N=n,lock_objs=dict(F=('blade','fanstick','rib*','tail'),P=('cup_','stream','drip*'),G=('blade','fanstick','rib*','tail','column'))[s],lock=(1,n),grow=24,cam=cam if callable(cam) else (lambda f,u:cam)),**q)
 SHOTS=dict(
- A=dict(k,cam=lambda f,u:((-0.30,-10.92,3.97),(0.00,0.00,3.00),30,(0,-.8,2.8),2.8)),
- W=dict(k,cam=lambda f,u:((1.54,-9.60,3.49),(-0.25,0.00,2.75),31,(0,-.8,2.8),2.6)),
- X=dict(k,cam=lambda f,u:((1.4,-6.4,3.7),(.80,0,3.15),36,(.8,0,3.1),2.6)),
- C=dict(k,zoom=(1.06,1.13,0.05,0.45),cam=lambda f,u:((-.5,-8.0,3.4),(.0,0,3.1),35,(0,0,3.1),2.6)))
+ X=k('F',150,((.5,-6.3,2.15),(-.20,0,1.42),49,(-.5,0,1.5),2.8)),                # hook: Bob fans like mad
+ F=k('F',150,((-.5,-4.4,2.05),(-.72,0,1.50),48,(-.8,0,1.6),2.8)),               # closer: nothing happens, he gives up
+ P=k('P',135,((-.25,-4.1,2.0),(.45,0,1.38),47,(.4,0,1.3),2.5)),                 # Luna pours
+ G=k('G',235,((.75,-4.6,2.05),(-.42,0,1.56),48,(-.3,0,1.6),2.8)),               # fanned again: the column falls
+ B=k('G',235,((.35,-3.6,2.0),(-.78,0,1.68),42,(-1.2,0,1.8),2.0)))               # Bob's face beside the scale
