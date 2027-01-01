@@ -1,8 +1,9 @@
 def soft(bpy):
     o=bpy.data.objects['bounce']; o.visible_glossy=False; o.visible_transmission=False
-k=dict(tweak=soft,blend='v4/ep101/wT.blend',N=408,lock=(1,408))
+k=lambda s,n,cam,**q:dict(dict(tweak=soft,blend=f'v4/ep101/w{s}.blend',N=n,lock_objs=('small*','big*'),lock=(1,n),grow=24,cam=cam if callable(cam) else (lambda f,u:cam)),**q)
 SHOTS=dict(
- A=dict(k,cam=lambda f,u:((-0.37,-13.72,4.37),(0.00,0.00,3.15),31,(0,-.5,3.0),2.8)),
- W=dict(k,cam=lambda f,u:((-2.0,-11.4,3.4),(-.05,0,1.75),32,(0,-.6,1.6),2.6)),
- X=dict(k,zoom=(1.,1.07,0.848,.45),cam=lambda f,u:((1.6,-6.6,2.2),(.95,0,1.55),34,(.95,-.2,1.4),2.4)),
- C=dict(k,cam=lambda f,u:((1.57,-13.92,2.69),(0.10,-0.10,3.10),32,(.1,-.6,3.0),2.4)))
+ X=k('S',215,((.30,-5.2,1.50),(.14,0,1.42),47,(.1,0,1.3),3.2)),              # hook: up it goes
+ A=k('A',150,((-.35,-4.4,1.65),(.06,0,.98),47,(0,0,1.0),2.8)),               # alone: half way
+ S=k('S',215,((-.20,-3.9,1.55),(.13,0,1.12),46,(.1,0,1.1),2.6)),             # one on top of the other
+ C=k('S',215,((.45,-5.0,1.45),(.16,0,1.44),48,(.1,0,1.3),3.0)),              # let go
+ D=k('S',215,((-.10,-3.1,1.70),(.26,0,1.55),47,(.3,0,1.5),2.2)))             # onto the hat

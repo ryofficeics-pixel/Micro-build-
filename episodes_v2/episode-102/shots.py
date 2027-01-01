@@ -1,8 +1,9 @@
 def soft(bpy):
-    o=bpy.data.objects['bounce']; o.visible_glossy=False; o.visible_transmission=False
-k=dict(tweak=soft,blend='v4/ep102/wT.blend',N=338,lock=(1,338))
+    o=bpy.data.objects['bounce']; o.visible_glossy=False; o.visible_transmission=False; c=bpy.context.scene.cycles; c.transmission_bounces=max(c.transmission_bounces,16); c.max_bounces=max(c.max_bounces,18)
+k=lambda s,n,cam,**q:dict(dict(tweak=soft,blend=f'v4/ep102/w{s}.blend',N=n,lock_objs=('egg*','sheet','knot*','stone','white','yolk','drops','suck','wire'),lock=(1,n),grow=24,cam=cam if callable(cam) else (lambda f,u:cam)),**q)
 SHOTS=dict(
- A=dict(k,cam=lambda f,u:((-0.28,-13.00,5.12),(0.00,-0.20,2.65),30,(0,-.8,2.4),2.8)),
- W=dict(k,cam=lambda f,u:((1.61,-12.49,4.88),(0.00,-0.20,2.90),31,(0,-.8,2.6),2.6)),
- X=dict(k,cam=lambda f,u:((2.6,-8.0,4.8),(1.55,0,2.20),34,(1.55,-.3,2.2),2.4)),
- C=dict(k,cam=lambda f,u:((-2.4,-8.6,4.6),(-1.55,-.2,2.35),34,(-1.55,-.6,2.2),2.4)))
+ X=k('T',235,((.25,-4.4,1.80),(.0,0,1.10),47,(0,0,1.0),2.8)),                # hook: into the sheet
+ B=k('B',170,((-.30,-4.2,1.75),(.20,0,1.02),47,(0,0,1.0),2.8)),              # onto the stone
+ F=k('B',170,((.05,-2.5,1.35),(.14,.1,1.22),45,(0,.1,1.2),1.7)),             # two sad faces
+ T=k('T',235,((-.35,-4.3,1.85),(.0,0,1.10),47,(0,0,1.0),2.8)),               # the sheet
+ C=k('T',235,((.10,-2.9,1.75),(.0,0,1.12),44,(0,0,1.0),1.9)))                # not even a crack

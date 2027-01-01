@@ -1,6 +1,7 @@
-"""Ep 102: two eggs fall from the same height: one onto a stone block, one into a loose sheet held at its corners by four springy rods. The stone breaks its egg; the sheet gives way, stops the other egg gently and rocks it. Units: 1 = 4 cm; z 0 = desk."""
+"""Ep 102: Bob lets an egg fall onto a stone block: smash. Then he and Luna hold a loose bed sheet between them, and a second egg falls just as far into it: the sheet gives way, stops it gently, and it stays whole.
+Scenes: B (stone), T (sheet). The sheet and the egg are worked out at their own size (sums as before), then made smaller by Q. Units: 1 = 4 cm; z 0 = desk."""
 import sys,os,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,watch,tight
-BOOKS=[]; DESK_Z=0.; TOP=0.; N=338; SLOW=5.; G=245.; REL=72; EA,EB=.70,.545; XE,XC=-1.55,1.55; D0=1.04; HP=2.95      # egg half length, half width; places; half distance of the rods; their height
+BOOKS=[]; DESK_Z=0.; TOP=0.; N=338; NS=dict(B=170,T=235); UP=np.array([0,0,1.]); Q=.24; OB=np.array([0,0,-.205]); OT=np.array([0,0,.29]); SLOW=5.; G=245.; REL=72; EA,EB=.70,.545; XE,XC=-1.55,1.55; D0=1.04; HP=2.95      # egg half length, half width; places; half distance of the rods; their height
 NG=33; SIDE=2.75; MC=6.; ME=57.; KP=16000.; WP=300.      # sheet: points a side, length, grams (a little heavy, for the sums); egg grams; rod stiffness (g/s2) and way it is damped
 CACHE=os.path.join(os.environ.get('MB_V2_WORK','/tmp'),'v4/ep102/sheet_v3.npz')
 def rq(q): w,x,y,z=q; return np.array([[1-2*(y*y+z*z),2*(x*y-z*w),2*(x*z+y*w)],[2*(x*y+z*w),1-2*(x*x+z*z),2*(y*z-x*w)],[2*(x*z-y*w),2*(y*z+x*w),1-2*(x*x+y*y)]])
@@ -38,8 +39,23 @@ def solve(zs=None):
 def get():
     if os.path.exists(CACHE): d=np.load(CACHE); return [d[k] for k in('P','c','q','t')]+[float(d['zc']),float(d['pk']),float(d['zs'])]
     zc=1.95; zs=zc+EA+2.45; o,zc,pk=solve(zs); a=[np.array([x[i] for x in o]) for i in range(4)]; os.makedirs(os.path.dirname(CACHE),exist_ok=True); np.savez(CACHE,P=a[0],c=a[1],q=a[2],t=a[3],zc=zc,pk=pk,zs=zs); return a+[zc,pk,zs]
-who=dict(Bob=('ep005:K',(-2.25,-2.7,0,-20),0),Luna=('ep009:U',(2.30,-2.75,0,-165),0)); bn=((-1.2,-6.4,4.2),(0,-.2,2.4),300)
-SHOTS=dict(T=dict(N=N,who=['Bob','Luna'],cast=who,bounce=bn))
+PC,cE,qE,tE,zc,pk,zs=get(); HIT=REL+math.sqrt(2*(zs-EA-zc)/G)*30*SLOW; W=EB*Q      # the hit; half width of an egg
+EGG=OB+[0,0,zs*Q]
+def let(f): return 1. if f<=REL else 1-sm(REL+4,REL+26,f)
+def drop(f,Sm): o=.10*sm(REL-1,REL+4,f); return {s:(EGG+np.array([k*(W+.010+o),.015,-.01]),(-k*.15,-.98,.0),(-k,0,.1),let(f)) for s,k in(('l',1),('r',-1))}
+def corner(f,sx,sy): i=int(min(max(0,f+39),len(PC)-1)); j=(NG-1)*NG*(sx>0)+(NG-1)*(sy>0); return PC[i,j]*Q+OT
+def sheet(sx): return lambda f,Sm: {h:(corner(f,sx,sy)+np.array([sx*.030,0,-.004]),(-sx*.96,0,.10),(0,-sy*.9,-.35),1.) for h,sy in((('l',1),('r',-1)) if sx<0 else (('l',-1),('r',1)))}
+f0=lambda f,x,y:(0.,UP)
+yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
+bob=lambda **q:dict(dict(clip='shrug2',start=lambda i:12+max(0,i)*.27,floor=f0,neck=.4,curl=(14,22,16)),**q)
+luna=lambda **q:dict(dict(clip='scare2',start=lambda i:150+max(0,i)*.23,floor=f0,neck=.4),**q)
+TAKES=dict(
+ B=dict(N=NS['B'],cast=dict(Bob=bob(x=0,y=.37,stand=(0,.37),aim=-90,hold=drop,lift=-7,keys=lambda f:(2+36*sm(128,146,f),-10-12*sm(74,92,f)+4*sm(60,100,f)+14*sm(126,142,f),0)),Luna=luna(x=.70,y=.16,stand=(.70,.16),aim=-150,keys=lambda f:(56*sm(85,145,f)+2,-6-12*sm(74,90,f)+10*sm(126,142,f),0)))),
+ T=dict(N=NS['T'],cast=dict(Luna=luna(x=-.66,y=.03,stand=(-.66,.03),aim=-4,hold=sheet(-1),curl=(58,72,56),lift=-3,keys=lambda f:(60*sm(85,145,f)-6,-2+10*sm(6,30,f)-22*sm(REL,HIT,f)+14*sm(150,172,f),0)),Bob=bob(x=.68,y=.03,stand=(.68,.03),aim=184,hold=sheet(1),curl=(58,72,56),lift=-3,start=lambda i:12+max(0,i)*.25,keys=lambda f:(6,-2+8*sm(6,30,f)-24*sm(REL,HIT,f)+4*sm(60,100,f)+16*sm(150,172,f),0)))))
+for T_ in TAKES.values():
+    for c in T_['cast'].values(): c['keys']=yw(c['keys'],33)
+bn=((-1.2,-6.4,4.2),(0,-.2,1.5),300)
+SHOTS={s:dict(N=NS[s],who=['Bob','Luna'],bounce=bn) for s in TAKES}
 def outline(k=61):      # egg, thin end down
     s=np.linspace(-1,1,k); return s*EA,EB*np.sqrt(np.clip(1-s**2,0,1))*(1+.10*s)
 def shards(top):      # broken shell: every bit moves on its own; f -> points
@@ -69,46 +85,53 @@ def shards(top):      # broken shell: every bit moves on its own; f -> points
         out[:,2]+=top; return out
     return F,place
 def set_(G_):
-    K=Kit(G_); K.park(); bpy=K.bpy; TT=range(K.F0,K.F0+K.T); P,c,q,t,zc,pk,zs=get(); HIT=REL+math.sqrt(2*(zs-EA-zc)/G)*30*SLOW; st=K.mat('steel',(.72,.72,.74),rough=.16,metal=1); rd=K.mat('redm',(.72,.03,.02),rough=.3,coat=.4); ru=K.mat('rubber',(.02,.02,.022),rough=.5); wd=K.wood('postw',(.18,.09,.04),(.38,.21,.10),axis=0,rough=.45); sh=K.mat('shell',(.80,.53,.36),rough=.42,sss=.25,sssr=(.2,.12,.08),bump=(60.,.12)); cl=K.mat('cloth',(.74,.80,.88),rough=.9,sss=.2,sssr=(.05,.05,.05),bump=(130.,.25)); gr=K.mat('granite',(.30,.30,.31),rough=.40,noise=(38.,(.62,.60,.58),6.),coat=.2)
-    K.box('stone',(2.50,2.70,zc),(XE,-.12,zc/2),gr,.05); K.box('plate',(2.75,2.75,.14),(XC,0,.07),wd,.03)
-    cl_=P+[XC,0,0]; n=NG; o=K.mesh('sheet',cl_[0],[(i*n+j,(i+1)*n+j,(i+1)*n+j+1,i*n+j+1) for i in range(n-1) for j in range(n-1)],cl); K.anim(o,[cl_[min(f+39,len(P)-1)] for f in TT]); md=o.modifiers.new('s','SUBSURF'); md.levels=md.render_levels=2; md=o.modifiers.new('t','SOLIDIFY'); md.thickness=.014
-    cor=[0,n-1,n*(n-1),n*n-1]
-    for k,i in enumerate(cor):
-        s_=np.linspace(0,1,24); sx,sy=[(-1,-1),(-1,1),(1,-1),(1,1)][k]; B=np.array([XC+sx*D0,sy*D0,.12]); tp=np.array([cl_[min(f+39,len(P)-1),i] for f in TT]); bend=(3*s_**2-s_**3)/2; C=np.stack([np.stack([B[0]+(e[0]-B[0])*bend,B[1]+(e[1]-B[1])*bend,B[2]+(e[2]-B[2])*s_],1) for e in tp]); K.tube(f'rod{k}',C,.030,st,12); b=K.lathe(f'peg{k}',[(0,-.085)]+[(.085*math.cos(a),.085*math.sin(a)) for a in np.linspace(-1.4,1.4,20)]+[(0,.085)],rd,(0,0,0),32)
-        for f,e in zip(TT,tp): b.location=e; b.keyframe_insert('location',frame=f)
-    z,r=outline(); egg=K.lathe('eggb',list(zip(r,z)),sh,(0,0,0),96); egg.rotation_mode='QUATERNION'
-    for f in TT: i=min(f+39,len(P)-1); egg.location=c[i]+[XC,0,0]; egg.rotation_quaternion=q[i]; egg.keyframe_insert('location',frame=f); egg.keyframe_insert('rotation_quaternion',frame=f)
-    F,place=shards(0.); fr=[]
-    for f in TT:
-        V=place(f-HIT); V[:,2]+=zc; fr.append(V+[XE,0,0])
-    o=K.mesh('egga',fr[0],F,sh,True); K.anim(o,fr); md=o.modifiers.new('t','SOLIDIFY'); md.thickness=.018
-    # until the hit a whole, smooth egg stands in for the bits (their joints would show as cracks); the one not in use waits inside the stone
-    wh=K.lathe('eggw',list(zip(r,z)),sh,(0,0,0),96)
-    for f in TT: wh.location=(XE,0,zs-(.5*G*((max(0,min(f,HIT)-REL))/30/SLOW)**2)); wh.keyframe_insert('location',frame=f)
-    for ob,early in((wh,0.),(o,-2*EA-.1)):
-        for f,v in((K.F0-50,early),(math.floor(HIT)+.5,-2*EA-.1-early)): ob.delta_location=(0,0,v); ob.keyframe_insert('delta_location',frame=f)
-        for fc in ob.animation_data.action.layers[0].strips[0].channelbags[0].fcurves:
-            if fc.data_path=='delta_location':
-                for q_ in fc.keyframe_points: q_.interpolation='CONSTANT'
-    # white and yolk
-    ww=K.mat('eggwhite',(.96,.93,.78),rough=.04,trans=.88,ior=1.36); yo=K.mat('yolk',(.93,.36,.012),rough=.12,sss=.35,sssr=(.4,.2,.03),coat=.6); na,nr=96,16; an=np.linspace(0,2*np.pi,na,endpoint=False); R0=1.06*(1+.09*np.sin(2*an+.6)+.06*np.sin(3*an+2)+.035*np.sin(7*an)); rr=np.linspace(0,1,nr)[1:]; fr=[]; yk=[]
-    dome=[(0.,-.02)]+[(.36*math.cos(a)**.8,.27*math.sin(a)) for a in np.linspace(0,math.pi/2-.05,18)]+[(0,.27)]; y_=K.lathe('yolk',dome,yo,(0,0,0),64)
-    for f in TT:
-        ta=f-HIT; k=max(0.,1-math.exp(-max(0,ta)/10)); on=ta>0; yx,yy=XE+.10*sm(3,24,ta),-.74*sm(3,24,ta)-.05; V=[(XE,-.14*k,zc+(.085 if on else -.2))]
-        for e in rr: X=XE+R0*k*e*np.cos(an); Y=-.14*k+R0*k*e*np.sin(an); h=.085*np.sqrt(np.maximum(0,1-e**2.6)) if on else 0.; V+=np.c_[X,Y,np.full(na,zc+.002+h)].tolist() if on else np.c_[XE+.01*e*np.cos(an),.01*e*np.sin(an),np.full(na,zc-.2)].tolist()
-        fr.append(np.array(V)); w=1+.05*math.sin(ta*.55)*math.exp(-max(0,ta-10)/14) if on else 1; y_.scale=(1/w**.5,1/w**.5,w); y_.location=(yx,yy,zc+.006 if on else zc-.6); y_.keyframe_insert('location',frame=f); y_.keyframe_insert('scale',frame=f)
-    o=K.mesh('white',fr[0],[(0,1+j,1+(j+1)%na) for j in range(na)]+[(1+i*na+j,1+(i+1)*na+j,1+(i+1)*na+(j+1)%na,1+i*na+(j+1)%na) for i in range(nr-2) for j in range(na)],ww); K.anim(o,fr); o.visible_shadow=False
-    g=np.random.default_rng(3); a=np.linspace(0,np.pi,7); b=np.linspace(0,2*np.pi,10,endpoint=False); U=np.array([(math.sin(i)*math.cos(j),math.sin(i)*math.sin(j),math.cos(i)) for i in a for j in b]); D=26; an2=g.uniform(0,2*np.pi,D); sp=g.uniform(5,15,D); vz=g.uniform(5,17,D); rs=g.uniform(.018,.045,D); fr=[]
-    for f in TT:
-        ta=(f-HIT)/30/SLOW; V=[]
-        for k in range(D):
-            te=2*vz[k]/G+.005; u=min(max(ta,0),te); d=.30+sp[k]*u; x,y=XE+d*math.cos(an2[k]),d*math.sin(an2[k]); h=.04+vz[k]*u-.5*G*u*u; down=ta>=te; V.append(U*rs[k]*([1.5,1.5,.35] if down else [1,1,1])+[x,y,zc+(rs[k]*.2 if down else max(h,rs[k]))] if ta>0 else U*.001+[XE,0,zc-.3])
-        fr.append(np.concatenate(V))
-    o=K.mesh('drops',fr[0],[(k*70+i*10+j,k*70+(i+1)*10+j,k*70+(i+1)*10+(j+1)%10,k*70+i*10+(j+1)%10) for k in range(D) for i in range(6) for j in range(10)],ww); K.anim(o,fr); o.visible_shadow=False
-    for x in(XE,XC):      # suction holders let go together
-        a_=K.lathe(f'suck{x}',tight([(0,0),(.05,.01),(.16,-.035),(.17,-.02),(.08,.09),(.07,.18),(0,.18)]),ru,(0,0,0),48); w_=K.cyl(f'wire{x}',.022,5.,(0,0,0),st,bev=.004); zt=zs+EA
-        for f in TT: h=.02+5.*sm(REL,REL+26,f)**1.5; a_.location=(x,0,zt+h); w_.location=(x,0,zt+h+2.65); a_.keyframe_insert('location',frame=f); w_.keyframe_insert('location',frame=f)
-def faces(G_,shot): watch(G_,58,True)
-if __name__=='__main__':
-    P,c,q,t,zc,pk,zs=get(); print('sheet middle at rest',round(zc,2),'egg start',zs,'fall',round(zs-EA-zc,2),'strongest push / g',round(pk,1)); print([(f,round(float(c[f+39,2]),2),round(math.degrees(math.acos(max(-1,min(1,rq(q[f+39])[2,2]))))),round(float(np.abs(t[f+39]).max()),2)) for f in list(range(34,80,4))+list(range(80,300,20))])
-    d=np.linalg.norm(np.diff(P.reshape(len(P),NG,NG,3),axis=1),axis=-1)/(SIDE/(NG-1)); print('sheet stretch, most',round(float(d.max()),2),'drift',c[-1].round(2))
+    K=Kit(G_); shot=G_['shot']; K.park(); bpy=K.bpy; TT=range(K.F0,K.F0+K.T); P,c,q,t=PC,cE,qE,tE; st=K.mat('steel',(.72,.72,.74),rough=.16,metal=1); rd=K.mat('redm',(.72,.03,.02),rough=.3,coat=.4); ru=K.mat('rubber',(.02,.02,.022),rough=.5); wd=K.wood('postw',(.18,.09,.04),(.38,.21,.10),axis=0,rough=.45); sh=K.mat('shell',(.80,.53,.36),rough=.42,sss=.25,sssr=(.2,.12,.08),bump=(60.,.12)); cl=K.mat('cloth',(.74,.80,.88),rough=.9,sss=.2,sssr=(.05,.05,.05),bump=(130.,.25)); gr=K.mat('granite',(.30,.30,.31),rough=.40,noise=(38.,(.62,.60,.58),6.),coat=.2)
+    off=OB if shot=='B' else OT; root=bpy.data.objects.new('mroot',None); K.col.objects.link(root); root.location=tuple(off); root.scale=(Q,Q,Q); had=set(bpy.data.objects)
+    if shot=='B':
+        lo=-off[2]/Q; K.box('stone',(2.50,2.45,zc-lo),(0,-.27,(zc+lo)/2),gr,.05)
+        z,r=outline()
+        F,place=shards(0.); fr=[]
+        for f in TT:
+            V=place(f-HIT); V[:,2]+=zc; fr.append(V+0)
+        o=K.mesh('egga',fr[0],F,sh,True); K.anim(o,fr); md=o.modifiers.new('t','SOLIDIFY'); md.thickness=.018
+        # until the hit a whole, smooth egg stands in for the bits (their joints would show as cracks); the one not in use waits inside the stone
+        wh=K.lathe('eggw',list(zip(r,z)),sh,(0,0,0),96)
+        for f in TT: wh.location=(0.,0,zs-(.5*G*((max(0,min(f,HIT)-REL))/30/SLOW)**2)); wh.keyframe_insert('location',frame=f)
+        for ob,early in((wh,0.),(o,-2*EA-.1)):
+            for f,v in((K.F0-50,early),(math.floor(HIT)+.5,-2*EA-.1-early)): ob.delta_location=(0,0,v); ob.keyframe_insert('delta_location',frame=f)
+            for fc in ob.animation_data.action.layers[0].strips[0].channelbags[0].fcurves:
+                if fc.data_path=='delta_location':
+                    for q_ in fc.keyframe_points: q_.interpolation='CONSTANT'
+        # white and yolk
+        ww=K.mat('eggwhite',(.96,.93,.78),rough=.04,trans=.88,ior=1.36); yo=K.mat('yolk',(.93,.36,.012),rough=.12,sss=.35,sssr=(.4,.2,.03),coat=.6); na,nr=96,16; an=np.linspace(0,2*np.pi,na,endpoint=False); R0=1.06*(1+.09*np.sin(2*an+.6)+.06*np.sin(3*an+2)+.035*np.sin(7*an)); rr=np.linspace(0,1,nr)[1:]; fr=[]; yk=[]
+        dome=[(0.,-.02)]+[(.36*math.cos(a)**.8,.27*math.sin(a)) for a in np.linspace(0,math.pi/2-.05,18)]+[(0,.27)]; y_=K.lathe('yolk',dome,yo,(0,0,0),64)
+        for f in TT:
+            ta=f-HIT; k=max(0.,1-math.exp(-max(0,ta)/10)); on=ta>0; yx,yy=0.+.10*sm(3,24,ta),-.74*sm(3,24,ta)-.05; V=[(0.,-.14*k,zc+(.085 if on else -.2))]
+            for e in rr: X=0.+R0*k*e*np.cos(an); Y=-.14*k+R0*k*e*np.sin(an); h=.085*np.sqrt(np.maximum(0,1-e**2.6)) if on else 0.; V+=np.c_[X,Y,np.full(na,zc+.002+h)].tolist() if on else np.c_[0.+.01*e*np.cos(an),.01*e*np.sin(an),np.full(na,zc-.2)].tolist()
+            fr.append(np.array(V)); w=1+.05*math.sin(ta*.55)*math.exp(-max(0,ta-10)/14) if on else 1; y_.scale=(1/w**.5,1/w**.5,w); y_.location=(yx,yy,zc+.006 if on else zc-.6); y_.keyframe_insert('location',frame=f); y_.keyframe_insert('scale',frame=f)
+        o=K.mesh('white',fr[0],[(0,1+j,1+(j+1)%na) for j in range(na)]+[(1+i*na+j,1+(i+1)*na+j,1+(i+1)*na+(j+1)%na,1+i*na+(j+1)%na) for i in range(nr-2) for j in range(na)],ww); K.anim(o,fr); o.visible_shadow=False
+        g=np.random.default_rng(3); a=np.linspace(0,np.pi,7); b=np.linspace(0,2*np.pi,10,endpoint=False); U=np.array([(math.sin(i)*math.cos(j),math.sin(i)*math.sin(j),math.cos(i)) for i in a for j in b]); D=26; an2=g.uniform(0,2*np.pi,D); sp=g.uniform(5,15,D); vz=g.uniform(5,17,D); rs=g.uniform(.018,.045,D); fr=[]
+        for f in TT:
+            ta=(f-HIT)/30/SLOW; V=[]
+            for k in range(D):
+                te=2*vz[k]/G+.005; u=min(max(ta,0),te); d=.30+sp[k]*u; x,y=0.+d*math.cos(an2[k]),d*math.sin(an2[k]); h=.04+vz[k]*u-.5*G*u*u; down=ta>=te; V.append(U*rs[k]*([1.5,1.5,.35] if down else [1,1,1])+[x,y,zc+(rs[k]*.2 if down else max(h,rs[k]))] if ta>0 else U*.001+[0,0,zc-.3])
+            fr.append(np.concatenate(V))
+        o=K.mesh('drops',fr[0],[(k*70+i*10+j,k*70+(i+1)*10+j,k*70+(i+1)*10+(j+1)%10,k*70+i*10+(j+1)%10) for k in range(D) for i in range(6) for j in range(10)],ww); K.anim(o,fr); o.visible_shadow=False
+    else:
+        cl_=P+0; n=NG; o=K.mesh('sheet',cl_[0],[(i*n+j,(i+1)*n+j,(i+1)*n+j+1,i*n+j+1) for i in range(n-1) for j in range(n-1)],cl); K.anim(o,[cl_[min(f+39,len(P)-1)] for f in TT]); md=o.modifiers.new('s','SUBSURF'); md.levels=md.render_levels=2; md=o.modifiers.new('t','SOLIDIFY'); md.thickness=.014
+        z,r=outline(); egg=K.lathe('eggb',list(zip(r,z)),sh,(0,0,0),96); egg.rotation_mode='QUATERNION'
+        for f in TT: i=min(f+39,len(P)-1); egg.location=c[i]; egg.rotation_quaternion=q[i]; egg.keyframe_insert('location',frame=f); egg.keyframe_insert('rotation_quaternion',frame=f)
+        for k,(sx,sy) in enumerate(((-1,-1),(-1,1),(1,-1),(1,1))):      # a knot at every corner, in their hands
+            b=K.lathe(f'knot{k}',[(0,-.10)]+[(.085*math.cos(a)*(1+.10*math.sin(5*a)),.10*math.sin(a)) for a in np.linspace(-1.4,1.4,20)]+[(0,.10)],cl,(0,0,0),32)
+            for f in TT: b.location=tuple((corner(f,sx,sy)-off)/Q); b.keyframe_insert('location',frame=f)
+        zt=zs+EA; a_=K.lathe('suck',tight([(0,0),(.05,.01),(.16,-.035),(.17,-.02),(.08,.09),(.07,.18),(0,.18)]),ru,(0,0,0),48); w_=K.cyl('wire',.022,16.,(0,0,0),st,bev=.004)
+        for f in TT: h=.02+5.*sm(REL,REL+40,f)**1.5; a_.location=(0,0,zt+h); w_.location=(0,0,zt+h+8.15); a_.keyframe_insert('location',frame=f); w_.keyframe_insert('location',frame=f)
+    for o in set(bpy.data.objects)-had:
+        if o.parent is None: o.parent=root
+def faces(G_,shot):
+    face,b=G_['face'],G_['blink']; w=lambda *a:list(a); N=NS[shot]
+    if shot=='B':
+        face('Bob',dict(mouthSmile=w((1,.5),(72,.5),(92,.0)),browInnerUp=w((86,.1),(100,1.),(N,1.)),eyeWide=w((84,.0),(97,1.),(130,.2)),jawOpen=w((84,.0),(98,.7),(126,.2),(N,.1)),mouthFrown=w((100,.0),(128,.7),(N,.6)),eyeBlink=b([22,62,114,150]))); face('Luna',dict(mouthSmile=w((1,.3),(76,.2),(92,.0)),eyeWide=w((84,.0),(96,.9),(130,.2)),mouthStretch=w((88,.0),(98,.8),(126,.2)),browInnerUp=w((84,.1),(98,.9),(N,.4)),eyeBlink=b([30,70,118,148])))
+    else:
+        face('Luna',dict(mouthPress=w((10,.2),(66,.7),(100,.5),(128,.0)),browInnerUp=w((20,.2),(80,.8),(N,.6)),eyeWide=w((70,.1),(96,.8),(140,.2)),mouthSmile=w((112,.0),(146,.9),(N,1.)),jawOpen=w((120,.0),(150,.4),(N,.25)),eyeBlink=b([24,58,108,160,200]))); face('Bob',dict(mouthStretch=w((40,.1),(90,.8),(112,.2),(130,.0)),browInnerUp=w((20,.3),(80,1.),(N,.8)),eyeWide=w((70,.1),(94,1.),(150,.4),(N,.2)),eyeSquint=w((60,.0),(88,.4),(98,.0)),jawOpen=w((96,.0),(120,.55),(160,.3),(N,.3)),mouthSmile=w((116,.0),(150,1.),(N,1.)),eyeBlink=b([30,66,112,170,212])))
+if __name__=='__main__': print('hit',round(HIT,1),'egg starts',EGG.round(2),round(OT[2]+zs*Q,2),'stone top',round(OB[2]+zc*Q,3),'sheet corner',corner(1,1,1).round(3),'egg rests',(cE[-1]*Q+OT).round(3),'strongest push / g',round(pk,1))
