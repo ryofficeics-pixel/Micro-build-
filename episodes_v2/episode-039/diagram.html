@@ -4,12 +4,12 @@ const seg=(P,u,c,w)=>{let L=[];for(let i=1;i<P.length;i++)L.push(Math.hypot(P[i]
 const eye=(x,y,s=1)=>{X.save();X.translate(x,y);X.scale(s,s);X.beginPath();X.moveTo(-95,0);X.quadraticCurveTo(0,-85,95,0);X.quadraticCurveTo(0,85,-95,0);X.closePath();X.fillStyle='#fff';X.fill();X.strokeStyle=INK;X.lineWidth=9;X.stroke();X.restore();disc(x,y,30*s,'#6b4a2c',INK,6);disc(x,y,12*s,INK)};
 const coin=(x,y)=>rect(x-85,y,170,26,GO,10,INK,7);
 const glass=(w,x0=250,x1=650)=>{if(w)rect(x0,620,x1-x0,540,WB);line([[x0,540],[x0,1160],[x1,1160],[x1,540]],INK,12);line([[70,1210],[1010,1210]],INK,8)};
+const who=(k,i,x,y,H)=>{let L=IMG[k],m=L[i%L.length],w=m.width*H/m.height;X.drawImage(m,x-w/2,y-H,w,H)};
 function draw(R){bg(R);play(R,[
- (r,d,k)=>{head('LIGHT FROM THE COIN',S(0,.3,R));line([[70,1100],[1010,1100]],INK,8);coin(320,1072);eye(840,640,1.2);seg([[340,1060],[760,700]],k(.25,.55),RED,14)},
- (r,d,k)=>{head('EMPTY: YOU SEE IT',S(0,.4,r));glass(0);coin(440,1182);eye(930,760,.9);seg([[470,1175],[650,1010],[850,820]],k(.2,.55),RED,14)},
+ (r,d,k)=>{head('EMPTY: YOU SEE IT',S(0,.3,R));glass(0);coin(440,1182);eye(930,760,.9);seg([[470,1175],[650,1010],[850,820]],k(.2,.55),RED,14)},
  (r,d,k)=>{head('WATER BENDS IT UP',S(0,.4,r));glass(1);coin(440,1182);dash([[470,1160],[700,950]],'#8a8f96',7);seg([[440,1182],[470,1160],[610,890]],k(.2,.55),RED,14);txt('water',350,720,54,INK)},
- (r,d,k)=>{head('THE WALL IS A MIRROR',S(0,.4,r));glass(1);coin(440,1182);seg([[440,1182],[470,1160],[646,820],[552,640]],k(.1,.5),RED,14);disc(650,820,50,null,RED,9);eye(930,820,.9);al(k(.55,.65),()=>{line([[850,740],[1010,900]],RED,12)});txt('no light',930,1000,52,RED,'center',k(.55,.65))},
- (r,d,k)=>{head('ONLY FROM THE TOP',S(0,.4,r));glass(1);coin(440,1182);seg([[440,1182],[446,1160],[470,620],[480,520]],k(.1,.45),RED,14);eye(490,440,.8);txt('there it is',800,460,54,GRN,'center',k(.4,.55));eye(930,900,.8);al(k(.2,.3),()=>line([[860,830],[1000,970]],RED,12))},
- (r,d,k)=>{head('TRY IT AT HOME',S(0,.4,r));let u=k(.35,.75);X.save();rect(250,1160-500*u,400,500*u,WB);X.restore();glass(0);al(1-k(.5,.75)*.85,()=>coin(450,1182));if(u>0&&u<1)line([[450,430],[450,1150-500*u]],'#6db3dc',22);eye(930,850,.9);txt('coin under the glass',540,1290,54,INK,'center',k(.1,.2))}
+ (r,d,k)=>{head('THE WALL IS A MIRROR',S(0,.4,r));glass(1);coin(440,1182);seg([[440,1182],[470,1160],[646,820],[552,640]],k(.1,.5),RED,14);disc(650,820,50,null,RED,9);eye(930,820,.9);al(k(.55,.65),()=>{line([[850,740],[1010,900]],RED,12)});txt('no light',930,1000,52,RED,'center',k(.55,.65));txt('mirror',800,640,54,INK,'center',k(.4,.5));arrow(760,670,672,790,INK,12,k(.42,.52))},
+ (r,d,k)=>{head('WHEN IS WATER A MIRROR?',S(0,.4,r));let a=(20+50*k(.12,.62))*Math.PI/180,b=a*180/Math.PI,x=560,y=760;rect(150,460,410,600,WB);line([[560,460],[560,1060]],INK,10);dash([[260,760],[860,760]],'#8a8f96',6);let c=Math.cos(a),s=Math.sin(a);line([[x-360*c,y+360*s],[x,y]],RED,16);if(b<48.6){let q=Math.asin(1.333*s);arrow(x,y,x+330*Math.cos(q),y-330*Math.sin(q),RED,16)}else arrow(x,y,x-330*c,y-330*s,RED,16);txt(Math.round(b)+'°',330,700,70,INK);txt('water',240,500,48,INK);txt('air',800,500,48,INK);al(k(.66,.76),()=>txt('beyond 49°: all of it turns back',540,1150,56,RED))},
+ (r,d,k)=>{head('TRY IT AT HOME',S(0,.4,r));let u=k(.35,.75);X.save();rect(250,1160-500*u,400,500*u,WB);X.restore();glass(0);al(1-k(.5,.75)*.85,()=>coin(450,1182));if(u>0&&u<1)line([[450,430],[450,1150-500*u]],'#6db3dc',22);eye(930,800,.8);who('C',0,900,1206,330);txt('coin under the glass',440,1290,54,INK,'center',k(.1,.2))}
 ])}
 </script>

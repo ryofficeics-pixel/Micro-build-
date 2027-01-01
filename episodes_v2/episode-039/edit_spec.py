@@ -1,14 +1,15 @@
-STORY=[('A',1,110,[("Where did the coin go?",["WHERE DID","*THE COIN GO?"])],None),
- ('X',1,130,[("Closer. It sits under the glass. Now pour.",["CLOSER.","IT'S UNDER","THE GLASS.","*NOW POUR."])],None),
- ('W',1,90,[("Gone. Nobody took it.",["GONE.","*NOBODY TOOK IT."])],None),
- ('C',1,104,[("Look from above. There it is!",["LOOK FROM ABOVE.","*THERE IT IS!"])],None),
- ('Z',1,90,[("It never moved.",["*IT NEVER MOVED."])],None)]
-EXPL=[("Here's why. You see the coin when its light reaches your eye.",["HERE'S WHY.","YOU SEE THE COIN","*WHEN ITS LIGHT","REACHES YOU."]),
- ("Empty glass. The light goes out through the side. Easy.",["EMPTY GLASS.","THE LIGHT GOES","*OUT THE SIDE."]),
- ("With water, the light bends upward as it goes in.",["WITH WATER,","THE LIGHT","*BENDS UPWARD."]),
- ("Now it hits the side too steeply. The wall acts like a mirror, and sends it up.",["TOO STEEP","FOR THE WALL.","*IT ACTS LIKE","A MIRROR."]),
- ("So no light comes out the side. Only from the top.",["NO LIGHT COMES","OUT THE SIDE.","*ONLY FROM","THE TOP."]),
- ("Try it. Keep the coin dry, under the glass, and look from the side.",["*TRY IT.","KEEP THE COIN DRY,","UNDER THE GLASS.","*LOOK FROM","THE SIDE."])]
-PAY=('A',1,110,"Can you make it come back?",["CAN YOU MAKE IT","*COME BACK?"])
+GAP=.85
+CAPY=dict()
+STORY=[('X',8,140,[("Hey! Where did Bob's gold coin go?",["WHERE DID","BOB'S GOLD COIN","*GO?"])],None),
+ ('P',4,60,[("It was right here, under the glass.",["IT WAS HERE,","*UNDER THE GLASS."])],None),
+ ('Z',44,110,[("Then came the water. And it was gone.",["THEN CAME WATER.","*AND IT WAS GONE."])],None),
+ ('Q',14,140,[("Luna took it! No, says Luna. Look from above.",["LUNA TOOK IT!","NO...","*LOOK FROM ABOVE."])],None),
+ ('U',24,100,[("There it is! It never moved.",["THERE IT IS!","*IT NEVER MOVED."])],None)]
+EXPL=[("So what happened? You see a coin when its light reaches your eye. Through an empty glass, that's easy.",["WHAT HAPPENED?","YOU SEE A COIN WHEN","*ITS LIGHT REACHES YOU."]),
+ ("But water bends the light upward.",["WATER BENDS","*THE LIGHT UPWARD."]),
+ ("Now it only grazes the wall. So the wall acts like a mirror, and sends it up, past your eyes.",["IT ONLY GRAZES","THE WALL.","*THE WALL ACTS","LIKE A MIRROR."]),
+ ("Water does that to all light that hits beyond forty-nine degrees.",["BEYOND 49 DEGREES:","*A PERFECT MIRROR."]),
+ ("Try it. Put a dry coin under a glass, pour in water, and look from the side.",["TRY IT:","DRY COIN, GLASS ON TOP.","ADD WATER.","*LOOK FROM THE SIDE."])]
+PAY=('B',88,76,"Nobody stole it. The water hid it!",["NOBODY STOLE IT.","*THE WATER HID IT!"])
 CHORDS=[[45,52,57,60],[43,50,55,59],[41,48,53,57],[48,55,60,64]]
-FX=[('splash','A1',.1,dict(g=.2)),('rustle','A1',.1,dict(d=2.4,g=.28)),('splash','A0',.1,dict(g=.22)),('rustle','A0',.1,dict(d=2.2,g=.3)),('splash','X0',.05,dict(g=.25)),('rustle','X0',.05,dict(d=3.2,g=.35)),('pop',3,1.5,{})]
+FX=[('splash',1,1.0,dict(g=.2)),('rustle',1,1.1,dict(d=1.2,g=.26)),('rustle',2,.05,dict(d=1.6,g=.28)),('pop',4,.5,{})]

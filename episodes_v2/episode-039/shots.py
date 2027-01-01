@@ -1,12 +1,13 @@
-import math
 def soft(bpy):
     o=bpy.data.objects['bounce']; o.visible_glossy=False; o.visible_transmission=False; c=bpy.context.scene.cycles; c.transmission_bounces=max(c.transmission_bounces,14); c.max_bounces=max(c.max_bounces,16)
-k=lambda s,n:dict(tweak=soft,blend=f'v4/ep039/w{s}.blend',N=n,lock_objs=('stream','coin'),lock=(1,n),grow=40)
-def rise(f,u):
-    q=min(1,max(0,(f-14)/76)); q=q*q*(3-2*q); a=math.radians(20+57*q); d=5.6+.9*q; return (.15,-.1-d*math.cos(a),.8-.35*q+d*math.sin(a)),(0,-.1+.08*q,.80-.4*q),32+5*q,(0,-.4*(1-q),.5),2.2
+def no(*who):
+    def g(bpy): soft(bpy); [setattr(o,'hide_render',True) for o in bpy.data.objects if o.name.startswith(who)]
+    return g
+k=lambda s,n,cam,**q:dict(dict(tweak=soft,blend=f'v4/ep039/w{s}.blend',N=n,lock_objs=('waterJ','jar','coin','stream'),lock=(1,n),pad=(30,30,30,30),cam=lambda f,u:cam),**q)
 SHOTS=dict(
- A=dict(k('T',130),cam=lambda f,u:((-.2,-8.0,3.1),(0,-.1,1.05),30,(.0,-.6,.9),2.4)),
- X=dict(k('T',130),cam=lambda f,u:((.15,-5.0,2.1),(0,-.1,.80),32,(.0,-.5,.5),1.8)),
- C=dict({**k('H',130),'lock':None},cam=rise),
- W=dict(k('H',130),cam=lambda f,u:((.5,-7.4,2.7),(.05,-.1,1.1),31,(.0,-.6,.8),2.2)),
- Z=dict(k('H',130),cam=lambda f,u:((.15,-1.55,6.6),(0,-.02,.4),40,(.0,-.0,.3),2.2)))
+ X=k('H',150,((.1,-6.6,1.05),(.28,.1,.92),46,(.2,.1,1.),2.6)),                 # hook: Bob searches round the glass
+ P=k('P',185,((0,-7.2,1.15),(0,.1,1.0),46,(0,.2,1.1),2.8)),                    # pour, and it is gone
+ Z=k('P',185,((-.25,-4.4,.62),(0,0,.46),52,(0,0,.4),1.5),tweak=no('Luna','Bob')),   # close: the coin fades out
+ Q=k('Q',160,((0,-6.8,1.35),(0,.1,1.08),46,(0,.2,1.2),2.8)),                   # did you take it?
+ U=k('U',165,((.1,-2.2,3.55),(0,.10,.72),44,(0,.2,.8),2.0)),                   # from above: there it is
+ B=k('U',165,((.3,-4.6,1.9),(0,.6,1.36),50,(0,.7,1.5),2.0)))                   # his face

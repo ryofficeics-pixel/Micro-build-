@@ -1,14 +1,15 @@
-STORY=[('A',1,110,[("Can a tiny hole take a picture?",["CAN A TINY HOLE","*TAKE A PICTURE?"])],None),
- ('X',1,125,[("No lens. And there is Bob, upside down.",["NO LENS.","*BOB, UPSIDE DOWN."])],None),
- ('W',1,128,[("Follow the light. His hat goes low, his boots go high.",["FOLLOW THE LIGHT.","HAT GOES LOW,","*BOOTS GO HIGH."])],None),
- ('C',36,140,[("Pull the paper back. The picture grows.",["PULL THE PAPER BACK.","*THE PICTURE","GROWS."])],None),
- ('X',60,130,[("And he moves!",["*AND HE MOVES!"])],None)]
-EXPL=[("Here's why. Light leaves every spot of Bob, in every direction.",["HERE'S WHY.","LIGHT LEAVES","EVERY SPOT.","*IN EVERY DIRECTION."]),
- ("On bare paper it all lands everywhere. So you just see a blur of light.",["ON BARE PAPER","IT ALL MIXES.","*NO PICTURE."]),
- ("The tiny hole lets only one thin ray through from each spot.",["THE HOLE LETS","*ONE THIN RAY","FROM EACH SPOT."]),
- ("Straight lines cross in the hole. So top becomes bottom.",["STRAIGHT LINES","CROSS IN THE HOLE.","*TOP BECOMES","BOTTOM."]),
- ("Your eye does this too. Your brain turns the picture back up.",["YOUR EYE","DOES IT TOO.","*YOUR BRAIN","TURNS IT BACK."]),
- ("Try it. A box, a pinhole, and baking paper. Point it at a bright window.",["*TRY IT.","A BOX, A PINHOLE,","AND BAKING PAPER.","*FACE A BRIGHT","WINDOW."])]
-PAY=('C',30,140,"What if you make two holes?",["WHAT IF YOU MAKE","*TWO HOLES?"])
+GAP=.85
+CAPY=dict()
+STORY=[('X',8,120,[("Why is Bob upside down in here?",["WHY IS BOB","*UPSIDE DOWN?"])],None),
+ ('A',20,120,[("This box is a camera. No lens, just a tiny hole. And Bob, waving.",["A CAMERA","WITH NO LENS.","*JUST A TINY HOLE."])],None),
+ ('L',30,90,[("Luna can't stop laughing.",["LUNA CAN'T","*STOP LAUGHING."])],None),
+ ('T',26,110,[("She pulls the paper back. And Bob gets bigger!",["PULL THE PAPER BACK:","*BOB GETS BIGGER!"])],None),
+ ('C',100,90,[("He dances, and so does his picture!",["HE DANCES.","*SO DOES HIS PICTURE!"])],None)]
+EXPL=[("So why is he upside down? Light leaves every spot of Bob, in every direction. On bare paper it all mixes, and you see nothing.",["WHY UPSIDE DOWN?","LIGHT GOES EVERYWHERE.","*ON BARE PAPER","IT ALL MIXES."]),
+ ("The tiny hole lets just one thin ray through from each spot.",["THE HOLE LETS","*ONE THIN RAY","FROM EACH SPOT."]),
+ ("Those rays are straight, and they cross in the hole. His hat lands low, his boots land high.",["RAYS CROSS","IN THE HOLE.","HAT LANDS LOW.","*BOOTS LAND HIGH."]),
+ ("Move the paper twice as far away, and the picture is twice as big.",["TWICE AS FAR:","*TWICE AS BIG."]),
+ ("Try it. A box, a pinhole, and baking paper. Point it at a bright window.",["TRY IT:","A BOX, A PINHOLE,","BAKING PAPER.","*FACE A WINDOW."])]
+PAY=('T',124,64,"A camera with no lens. And it works!",["NO LENS.","*AND IT WORKS!"])
 CHORDS=[[43,50,55,59],[45,52,57,60],[48,55,60,64],[41,48,53,57]]
-FX=[('rustle','C0',.1,dict(d=2.8,g=.35)),('pop',1,.8,{})]
+FX=[('rustle',3,.6,dict(d=1.8,g=.3)),('pop',1,.3,{})]

@@ -1,10 +1,22 @@
-"""Ep 42: a pinhole camera cut open. Bob is really photographed from the pinhole, frame by frame (post.py); every point of the screen shows what a straight line through the hole meets. Units: 1 = 4 cm; z 0 = desk."""
-import sys,math,os,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,watch
-BOOKS=[]; DESK_Z=0.; TOP=0.; HO=np.array([0.,0.,.86]); A=np.array([.8,-.6,0.]); W=np.array([.6,.8,0.]); UP=np.array([0,0,1.]); LB,HB,WB=2.15,1.62,1.60; DB=2.35; FOV=.95      # hole; direction hole -> Bob; sideways; box length, height, width; distance to Bob
-PB=HO+A*DB
-who=dict(Bob=('ep005:K',(PB[0],PB[1],0,108),0),Luna=('ep009:U',(-2.45,-.10,0,60),0)); bn=((-1.2,-6.4,4.2),(0,-.2,1.2),300)
-SHOTS={s:dict(N=n,who=['Bob','Luna'],cast=who,bounce=bn) for s,n in(('H',130),('T',160))}
-def dist(shot,f): return 1.35 if shot=='H' else .85+1.05*sm(34,128,f)      # hole to screen
+"""Ep 42: Luna's box camera has no lens, just a pinhole. Bob waves and dances in front of it; inside he hangs upside down. Luna pulls the paper back with both hands and he grows. Bob is really photographed from the pinhole, frame by frame (post.py); every point of the screen shows what a straight line through the hole meets.
+Scenes: H (he waves, she peeks in), T (she pulls, he dances). Units: 1 = 4 cm; z 0 = desk."""
+import sys,math,os,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm
+BOOKS=[]; DESK_Z=0.; TOP=0.; HO=np.array([0.,0.,.86]); A=np.array([.8,-.6,0.]); W=np.array([.6,.8,0.]); UP=np.array([0,0,1.]); LB,HB,WB=1.60,1.62,1.60; DB=1.95; FOV=.95      # hole; direction hole -> Bob; sideways; box length, height, width; distance to Bob
+PB=HO+A*DB; RODL,RODZ=.78,.98; NS=dict(H=160,T=190); Q1,Q2=42,112; fl=lambda f,x,y:(0.,np.array([0,0,1.]))
+def dist(shot,f): return 1.05 if shot=='H' else .88+.52*sm(Q1,Q2,f)      # hole to screen
+at=lambda a,w,z=0.: HO*[1,1,0]-A*a+W*w+UP*z
+def rod(f,Sm):      # both hands on the handle of the screen
+    a=dist('T',f)+RODL; w=sm(2,16,f)*(1-sm(Q2+14,Q2+36,f)); return {s:(at(a-.02-.09*(k<0),k*.034,RODZ),tuple(A+[0,0,.35]),tuple(-k*W),w) for s,k in(('l',1),('r',-1))}
+def dance(f,Sm):      # both arms high, swinging from side to side
+    w=sm(4,24,f); q=f*2*math.pi/52; sw=math.sin(q); return {s:(Sm-W*(k*.31+.10*sw)+UP*(.44-.07*abs(sw)+.05*k*sw)-A*.06,tuple(-W*(.45*sw)+UP),tuple(-A*.9+W*k*.3),w) for s,k in(('l',1),('r',-1))}
+LH,LT=at(2.25,-.62),at(2.16,0.)
+TAKES=dict(
+ H=dict(N=NS['H'],cast=dict(Bob=dict(clip='wave1',start=lambda i:12+48*(.5-.5*math.cos(max(0,i)*2*math.pi/96)),x=PB[0],y=PB[1],stand=(PB[0],PB[1]),aim=143,floor=fl,neck=.4),
+                            Luna=dict(clip='scare2',start=lambda i:150+max(0,i)*.5,x=LH[0],y=LH[1],stand=(LH[0],LH[1]),aim=-12,floor=fl,neck=.4,lift=lambda f:-10+5*math.sin(f*.5)*sm(30,44,f)*(1-sm(96,120,f)),keys=lambda f:(0,-4,0)))),
+ T=dict(N=NS['T'],cast=dict(Bob=dict(clip='shrug2',start=lambda i:12+max(0,i)*.5,hold=dance,lift=4,x=PB[0],y=PB[1],stand=(PB[0],PB[1]),aim=143,floor=fl,neck=.4),
+                            Luna=dict(clip='shrug2',start=lambda i:12+max(0,i)*.5,x=LT[0],y=LT[1],stand=(LT[0],LT[1]),aim=-37,floor=fl,neck=.4,lift=lambda f:-24+28*sm(Q1,Q2,f),keys=lambda f:(-22*sm(Q2+10,Q2+30,f),-4,0),hold=rod))))
+bn=((-1.2,-6.4,4.2),(0,-.2,1.2),300)
+SHOTS={s:dict(N=NS[s],who=['Bob','Luna'],bounce=bn) for s in TAKES}
 def set_(G):
     K=Kit(G); shot=G['shot']; K.park(); bpy=K.bpy; TT=range(K.F0,K.F0+K.T); ins=K.mat('blackcard',(.022,.021,.020),rough=.9); br=K.mat('carton',(.40,.26,.15),rough=.85); yaw=math.atan2(-A[1],-A[0])
     def P(a,w,z): return HO*[1,1,0]-A*a+W*w+UP*z
@@ -30,14 +42,15 @@ def set_(G):
     for i,e in((0,-W),(1,UP)): k(mt('ADD',mt('DIVIDE',mt('DIVIDE',vm('DOT_PRODUCT',d,e),da),2*FOV),.5),cm.inputs[i])
     ti=N('ShaderNodeTexImage'); ti.name='pin'; ti.extension='EXTEND'; k(cm.outputs[0],ti.inputs[0]); em=N('ShaderNodeEmission'); k(ti.outputs[0],em.inputs[0]); k(mt('DIVIDE',1.9,mt('MULTIPLY',da,da)),em.inputs[1]); df=N('ShaderNodeBsdfDiffuse'); df.inputs[0].default_value=(.10,.10,.10,1); ad=N('ShaderNodeAddShader'); k(em.outputs[0],ad.inputs[0]); k(df.outputs[0],ad.inputs[1]); k(ad.outputs[0],u.inputs[0])
     g=h-t-.02; fw=K.wood('frame',(.45,.27,.13),(.70,.48,.27),axis=0,rough=.5); pp=slab('paper',0,.012,-g+.04,g-.04,t+.05,HB-t-.06,m); L=[pp]+[slab(f'fr{i}',-.012,.04,*c,fw) for i,c in enumerate(((-g,-g+.05,t+.002,HB-t-.02),(g-.05,g,t+.002,HB-t-.02),(-g+.05,g-.05,t+.002,t+.052),(-g+.05,g-.05,HB-t-.07,HB-t-.02)))]
+    rd=K.tube('rod',[at(.02,0,RODZ),at(RODL,0,RODZ)],.030,K.wood('rodwood',(.55,.30,.12),(.78,.52,.28),rough=.5),14); L.append(rd)
     for f in TT:
         for o in L: o.location=-A*dist(shot,f); o.keyframe_insert('location',frame=f)
-    # two straight light paths: hat and boots, drawn as thin threads from frame 60
-    if shot=='T':
-        for i,(zb,c) in enumerate(((1.62,(1.,.42,.03)),(.06,(.05,.55,1.)))):
-            mm,t2,p2=K.nt(f'ray{i}'); t2.nodes.remove(p2); e=t2.nodes.new('ShaderNodeEmission'); e.inputs[0].default_value=(*c,1); e.inputs[1].default_value=2.2; t2.links.new(e.outputs[0],next(x for x in t2.nodes if x.type=='OUTPUT_MATERIAL').inputs[0]); s0=PB*[1,1,0]+UP*zb-A*.16; fr=[]
-            for f in TT:
-                v=HO-s0; v=v/np.linalg.norm(v); tot=np.linalg.norm(HO-s0)*(1+dist(shot,f)/(DB-.16)); g_=sm(4,30,f); b=s0+v*tot*g_ if g_>0 else s0-[0,0,9]; a=s0 if g_>0 else s0-[0,0,9]; e1=np.cross(v,UP); e1/=np.linalg.norm(e1); e2=np.cross(v,e1); fr.append(np.array([x+.0085*(math.cos(q)*e1+math.sin(q)*e2) for x in(a,b) for q in np.linspace(0,2*np.pi,8,endpoint=False)]))
-            o=K.mesh(f'ray{i}',fr[0],[(j,(j+1)%8,8+(j+1)%8,8+j) for j in range(8)],mm); o.visible_shadow=False; o.visible_diffuse=False; K.anim(o,fr)
-def faces(G,shot): watch(G,dict(H=60,T=50)[shot],shot=='T')
-if __name__=='__main__': print('Bob',PB.round(2),'picture height at f 1,160:',[round(1.7*dist('T',f)/DB,2) for f in(1,160)])
+def faces(G,shot):
+    face,b=G['face'],G['blink']; w=lambda *a:list(a); N=NS[shot]
+    if shot=='H':
+        face('Bob',dict(mouthSmile=w((1,.8),(N,1.)),jawOpen=w((1,.1),(30,.3),(80,.1),(120,.3)),browInnerUp=w((1,.3),(N,.4)),eyeBlink=b([24,76,130])))
+        face('Luna',dict(mouthSmile=w((1,.6),(40,1.),(N,1.)),jawOpen=w((10,.05),(36,.45),(70,.2),(100,.5),(140,.25)),eyeSquint=w((1,.1),(40,.6),(N,.4)),browInnerUp=w((1,.4),(50,.2)),eyeBlink=b([18,72,126])))
+    else:
+        face('Bob',dict(mouthSmile=w((1,.8),(N,1.)),jawOpen=w((1,.1),(60,.35),(110,.15),(150,.4)),browOuterUpLeft=w((1,.2),(90,.5)),eyeBlink=b([30,88,142])))
+        face('Luna',dict(mouthPress=w((1,.3),(Q2-10,.3),(Q2,.0)),mouthSmile=w((60,.2),(Q2,.8),(N,1.)),eyeWide=w((60,.0),(Q2,.4),(N,.1)),jawOpen=w((Q2-6,.0),(Q2+12,.35),(N,.15)),eyeBlink=b([22,74,Q2+24,170])))
+if __name__=='__main__': print('Bob',PB.round(2),'Luna',LT.round(2),'picture height at f 1,160:',[round(1.7*dist('T',f)/DB,2) for f in(1,160)])

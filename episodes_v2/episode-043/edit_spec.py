@@ -1,14 +1,15 @@
-STORY=[('A',1,110,[("How can Bob be a giant?",["HOW CAN BOB","*BE A GIANT?"])],None),
- ('W',1,125,[("Lamp far away. His shadow is just a little bigger than him.",["LAMP FAR AWAY.","A SMALL SHADOW."])],None),
- ('X',1,136,[("Now bring the lamp closer. Watch the wall.",["BRING THE LAMP CLOSER.","*WATCH THE WALL."])],None),
- ('C',1,120,[("Luna stands near the wall. Hers hardly grew.",["LUNA IS NEAR","THE WALL.","*HERS HARDLY GREW."])],None),
- ('A',60,120,[("Bob likes this.",["*BOB LIKES THIS."])],None)]
-EXPL=[("Here's why. Light travels in straight lines. Bob blocks some of them.",["HERE'S WHY.","LIGHT GOES STRAIGHT.","*BOB BLOCKS SOME."]),
- ("His shadow is the place on the wall those lines can't reach.",["HIS SHADOW IS","THE PLACE","*LIGHT CAN'T REACH."]),
- ("Lines from the lamp spread out. The farther they go, the wider they get.",["THE LINES","SPREAD OUT.","*FARTHER MEANS","WIDER."]),
- ("Move the lamp close to Bob, and he blocks a much wider fan.",["LAMP CLOSE:","*HE BLOCKS A","MUCH WIDER FAN."]),
- ("The sun is so far away that its lines hardly spread. So your shadow on a wall stays your size.",["THE SUN IS SO FAR,","ITS LINES","HARDLY SPREAD.","*SAME SIZE."]),
- ("Try it. A phone light, a dark room, and your hands.",["*TRY IT.","A PHONE LIGHT,","A DARK ROOM,","*AND YOUR HANDS."])]
-PAY=('A',1,120,"Can you make a shadow smaller than the thing?",["CAN A SHADOW BE","*SMALLER THAN","THE THING?"])
+GAP=.85
+CAPY=dict()
+STORY=[('X',8,110,[("Help! Who is that giant behind Bob?",["HELP!","*WHO IS THAT GIANT?"])],None),
+ ('B',14,90,[("It copies every move he makes.",["IT COPIES","*EVERY MOVE."])],None),
+ ('T',4,105,[("Luna steps back with the light. And the giant shrinks!",["LUNA STEPS BACK.","*THE GIANT SHRINKS!"])],None),
+ ('C',116,98,[("She comes closer. It grows again!",["SHE COMES CLOSER.","*IT GROWS AGAIN!"])],None),
+ ('G',20,120,[("Wait. That's his own shadow! Now Bob loves it.",["IT'S HIS OWN SHADOW!","*NOW BOB LOVES IT."])],None)]
+EXPL=[("So what happened? Light goes in straight lines. Bob blocks some of them, and that leaves a shadow.",["WHAT HAPPENED?","LIGHT GOES STRAIGHT.","*BOB BLOCKS SOME."]),
+ ("The lines spread out as they go. The farther they get, the wider they are.",["THE LINES SPREAD:","*FARTHER IS WIDER."]),
+ ("So when the light is close to Bob, he blocks a much wider fan. Giant shadow!",["LIGHT CLOSE TO BOB:","HE BLOCKS MORE.","*GIANT SHADOW!"]),
+ ("If the wall is twice as far from the light as you are, your shadow is twice your size.",["WALL TWICE AS FAR:","*SHADOW TWICE","YOUR SIZE."]),
+ ("Try it tonight. One phone light, a dark room, and your hands.",["TRY IT TONIGHT:","A PHONE LIGHT,","A DARK ROOM,","*YOUR HANDS."])]
+PAY=('G',62,86,"Want to be a giant? Stand close to the light!",["WANT TO BE A GIANT?","*STAND CLOSE","TO THE LIGHT!"])
 CHORDS=[[41,48,53,56],[43,50,55,58],[45,52,57,60],[48,55,60,63]]
-FX=[]
+FX=[('whoosh',3,.6,dict(g=.13)),('chime',4,1.3,dict(f=520,g=.18))]

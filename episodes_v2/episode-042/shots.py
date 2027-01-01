@@ -1,7 +1,8 @@
 def soft(bpy): o=bpy.data.objects['bounce']; o.visible_glossy=False
-k=lambda s,n:dict(tweak=soft,blend=f'v4/ep042/w{s}.blend',N=n,lock_objs=('paper','fr?','ray*'),lock=(1,n))
+k=lambda s,n,cam,**q:dict(dict(tweak=soft,blend=f'v4/ep042/w{s}.blend',N=n,lock_objs=('paper','fr?','rod'),lock=(1,n),cam=lambda f,u:cam),**q)
 SHOTS=dict(
- A=dict(k('H',130),cam=lambda f,u:((-.7,-8.9,2.6),(-.10,0,.95),31,(-.4,0,.8),2.4)),
- W=dict(k('T',160),cam=lambda f,u:((-.9,-8.7,2.8),(-.10,.1,.95),31,(-.4,0,.8),2.4)),
- X=dict(k('H',130),zoom=(1.07,1.13,1,0.45),cam=lambda f,u:((-1.35,-4.5,1.5),(-1.0,.6,.80),35,(-1.05,.75,.8),2.2)),
- C=dict(k('T',160),zoom=(1.16,1.24,1,0.45),cam=lambda f,u:((-1.75,-4.7,1.7),(-1.0,.5,.80),33,(-1.1,.8,.8),2.2)))
+ X=k('H',160,((-1.35,-4.3,1.5),(-.72,.5,.84),40,(-.84,.63,.8),2.2),zoom=(1.0,1.06,1,.45)),      # hook: inside the box
+ A=k('H',160,((-.9,-9.2,2.3),(-.18,0,.95),38,(-.2,0,.9),3.0)),                                 # the whole thing
+ L=k('H',160,((-.55,-4.4,1.75),(-2.05,.75,1.36),48,(-2.15,.85,1.45),2.2)),                      # Luna's face
+ T=k('T',190,((-.9,-9.2,2.3),(-.18,0,.95),38,(-.2,0,.9),3.0)),                                 # she pulls the paper back
+ C=k('T',190,((-1.35,-4.4,1.6),(-.85,.6,.84),38,(-1.,.8,.8),2.2)))                              # the picture grows and dances
