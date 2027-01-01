@@ -26,11 +26,11 @@ bob=lambda **q:dict(dict(clip='shrug2',start=lambda i:12+max(0,i)*.3,x=XB,y=0,st
 luna=lambda **q:dict(dict(clip='scare2',start=lambda i:150+max(0,i)*.3,x=XL,y=.05,stand=(XL,.05),aim=180,floor=fp,neck=.4),**q)
 TAKES=dict(
  A=dict(N=NS['A'],cast=dict(Bob=bob(curl=(56,70,40),hold=pull(-1),lift=lambda f:-5-9*press(f)+10*sm(114,132,f),keys=lambda f:(-46*sm(118,136,f),12+6*press(f)-10*sm(118,136,f),0)),
-                            Luna=luna(curl=(56,70,40),hold=pull(1),lift=lambda f:-4-8*press(f)+9*sm(114,132,f),keys=lambda f:(56*sm(70,125,f)+26*sm(120,138,f),12+6*press(f)-8*sm(118,136,f),0)))),
- T=dict(N=NS['T'],cast=dict(Bob=bob(x=XB-.02,stand=(XB-.02,0),start=lambda i:12+max(0,i)*.4,lift=lambda f:-17-4*math.sin(f*.05)+17*sm(LAND-2,LAND+10,f),keys=lambda f:(5*math.sin(f*.07),8+12*sm(IN,OUT,f)+6*sm(OUT,LAND,f)-8*sm(LAND+20,LAND+36,f),0)),
-                            Luna=luna(x=XL+.02,stand=(XL+.02,.05),start=lambda i:150+max(0,i)*.28,lift=lambda f:-15+4*math.sin(f*.045+1)+15*sm(LAND-2,LAND+10,f),keys=lambda f:(58*sm(78,135,f)+5*math.sin(f*.06+2),8+12*sm(IN,OUT,f)+6*sm(OUT,LAND,f)-8*sm(LAND+20,LAND+36,f),0)))),
+                            Luna=luna(curl=(56,70,40),hold=pull(1),lift=lambda f:-4-8*press(f)+9*sm(114,132,f),keys=lambda f:(56*sm(70,125,f)+26*sm(120,138,f),-12+14*sm(118,136,f),0)))),
+ T=dict(N=NS['T'],cast=dict(Bob=bob(x=XB-.02,stand=(XB-.02,0),start=lambda i:12+max(0,i)*.4,lift=lambda f:-17-4*math.sin(f*.05)+17*sm(LAND-2,LAND+10,f),keys=lambda f:(5*math.sin(f*.07),4-20*sm(IN,OUT,f)-8*sm(OUT,LAND,f)+18*sm(LAND+20,LAND+36,f),0)),
+                            Luna=luna(x=XL+.02,stand=(XL+.02,.05),start=lambda i:150+max(0,i)*.28,lift=lambda f:-15+4*math.sin(f*.045+1)+15*sm(LAND-2,LAND+10,f),keys=lambda f:(58*sm(78,135,f)+5*math.sin(f*.06+2),-8-16*sm(IN,OUT,f)-6*sm(OUT,LAND,f)+22*sm(LAND+20,LAND+36,f),0)))),
  C=dict(N=NS['C'],cast=dict(Bob=bob(curl=(10,12,8),hold=feel,lift=lambda f:-19*sm(6,24,f)*(1-sm(108,120,f))-12*sm(118,138,f)*(1-sm(172,190,f)),keys=lambda f:(-44*sm(184,202,f),14+10*sm(10,28,f)*(1-sm(104,118,f))-12*sm(118,134,f)-4*sm(184,202,f),0)),
-                            Luna=luna(keys=lambda f:(58*sm(70,125,f),8-3*sm(112,130,f),0)))))
+                            Luna=luna(keys=lambda f:(58*sm(70,125,f),-14+2*sm(112,130,f),0)))))
 for T_ in TAKES.values():
     for c in T_['cast'].values(): c['keys']=yw(c['keys'],33)
 bn=((-1.2,-6.4,4.2),(0,-.2,1.5),300)

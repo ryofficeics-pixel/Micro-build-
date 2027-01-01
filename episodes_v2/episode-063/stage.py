@@ -77,11 +77,11 @@ FA=falls(); HIT=[max(p[4] for p in P) for P in FA]
 yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
 TAKES=dict(
  P=dict(N=NS['P'],cast=dict(Bob=dict(clip='shrug2',start=lambda i:12+max(0,i)*.3,x=XB,y=0,stand=(XB,0),aim=0,floor=fp,neck=.4,curl=(14,18,10),hold=hug('P'),lift=lambda f:-22*sm(2,14,f)-5*press(f)+24*sm(114,132,f),keys=lambda f:(-44*sm(118,136,f),12-10*sm(116,134,f),0)),
-                            Luna=dict(clip='scare2',start=lambda i:150+max(0,i)*.3,x=XL,y=.15,stand=(XL,.15),aim=184,floor=fp,neck=.4,keys=lambda f:(56*sm(70,125,f),8,0)))),
- I=dict(N=NS['I'],cast=dict(Luna=dict(clip='scare2',start=lambda i:150+max(0,i)*.3,x=XS-.10,y=.90,stand=(XS-.10,.90),aim=-90,floor=fp,neck=.4,curl=(60,74,44),hold=sweep,lift=lambda f:-26*sm(.05,.75,(.16-yb(f))/.86)*(1-sm(112,130,f)),keys=lambda f:(56*sm(70,125,f)-50*sm(118,138,f),12-6*sm(116,134,f),0)),
+                            Luna=dict(clip='scare2',start=lambda i:150+max(0,i)*.3,x=XL,y=.15,stand=(XL,.15),aim=184,floor=fp,neck=.4,keys=lambda f:(56*sm(70,125,f),-10+10*sm(116,136,f),0)))),
+ I=dict(N=NS['I'],cast=dict(Luna=dict(clip='scare2',start=lambda i:150+max(0,i)*.3,x=XS-.10,y=.90,stand=(XS-.10,.90),aim=-90,floor=fp,neck=.4,curl=(60,74,44),hold=sweep,lift=lambda f:-26*sm(.05,.75,(.16-yb(f))/.86)*(1-sm(112,130,f)),keys=lambda f:(56*sm(70,125,f)-50*sm(118,138,f),-10+14*sm(116,134,f),0)),
                             Bob=dict(clip='shrug2',start=lambda i:12+max(0,i)*.3,x=XB-.1,y=.1,stand=(XB-.1,.1),aim=-8,floor=fp,neck=.4,keys=lambda f:(0,10,0)))),
  E=dict(N=NS['E'],cast=dict(Bob=dict(clip='shrug2',start=lambda i:12+max(0,i)*.25,x=XB,y=0,stand=(XB,0),aim=0,floor=fp,neck=.4,curl=(14,18,10),hold=hug('E'),lift=lambda f:-26+18*sm(LETGO,LETGO+14,f)-9*sm(POP+14,POP+34,f)*(1-sm(178,200,f))+8*sm(178,200,f),keys=lambda f:(-46*sm(186,206,f),14+12*sm(POP+14,POP+30,f)*(1-sm(178,196,f))-8*sm(186,206,f),0)),
-                            Luna=dict(clip='scare2',start=lambda i:150+max(0,i)*.25,x=XL,y=.15,stand=(XL,.15),aim=184,floor=fp,neck=.4,lift=lambda f:-8*sm(POP,POP+20,f)*(1-sm(178,200,f)),keys=lambda f:(60*sm(85,145,f),10+10*sm(POP,POP+20,f)-14*sm(178,200,f),0)))))
+                            Luna=dict(clip='scare2',start=lambda i:150+max(0,i)*.25,x=XL,y=.15,stand=(XL,.15),aim=184,floor=fp,neck=.4,lift=lambda f:-8*sm(POP,POP+20,f)*(1-sm(178,200,f)),keys=lambda f:(60*sm(85,145,f),-8-10*sm(POP,POP+20,f)+18*sm(178,200,f),0)))))
 for T_ in TAKES.values():
     for c in T_['cast'].values(): c['keys']=yw(c['keys'],33)
 bn=((-1.2,-6.4,8.2),(0,-.2,5.4),300)

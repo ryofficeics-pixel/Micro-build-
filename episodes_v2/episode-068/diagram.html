@@ -5,7 +5,6 @@ const tri=(a)=>{let q=a%2;return q<1?q:2-q};
 const mols=(x,w,r,v,c,n)=>{for(let i=0;i<n;i++){let a=fr(i,.618)*6.283,px=x-w/2+34+(w-68)*tri(fr(i,.755)*2+r*v*Math.cos(a)+8),py=640+540*tri(fr(i,.569)*2+r*v*Math.sin(a)*.8+8);disc(px,py,17,c,INK,5)}};
 const loop=(x,rx,u,s,col)=>{for(let i=0;i<4;i++){let a=s*(u+i*Math.PI/2),q=a+s*.55,P=[];for(let j=0;j<=8;j++){let b=a+(q-a)*j/8;P.push([x+rx*Math.cos(b),910+235*Math.sin(b)])}line(P,col,13);let e=P[8],b=q+s*Math.PI/2,dx=Math.cos(b)*rx,dy=Math.sin(b)*235,l=Math.hypot(dx,dy);dx/=l;dy/=l;poly([[e[0]+30*dx,e[1]+30*dy],[e[0]-20*dy,e[1]+20*dx],[e[0]+20*dy,e[1]-20*dx]],col)}};
 function draw(R){bg(R);play(R,[
- (r,d,k)=>{head('NEVER STILL',S(0,.3,R));glass(540,560,WA);mols(540,540,r,.35,BL,22)},
  (r,d,k)=>{head('HOT MOVES FASTER',S(0,.4,r));glass(290,370,WA);glass(790,370,HO);mols(290,360,r,.16,BL,13);mols(790,360,r,.75,RED,13);txt('cold',290,1310,60,BL);txt('hot',790,1310,60,RED)},
  (r,d,k)=>{head('THE TOP COOLS, SINKS',S(0,.4,r));glass(540,560,HO);let u=k(.05,.35);rect(262,604,556,70*u,BL,6);for(let i=0;i<3;i++){let x=390+i*150,P=[];for(let j=0;j<=12;j++)P.push([x+13*Math.sin(j*.9+r*4),570-j*9*u]);al(u,()=>line(P,'#9aa3ab',9))}let v=k(.45,.9);al(k(.4,.5),()=>{rect(500,640,80,330*v,BL,36);arrow(540,700+300*v,540,790+330*v,BL,34)})},
  (r,d,k)=>{head('ROUND AND ROUND',S(0,.4,r));glass(540,600,HO);let u=k(.05,.25);al(u,()=>{loop(400,95,r*1.3,1,RED);loop(680,95,r*1.3,-1,RED)})},

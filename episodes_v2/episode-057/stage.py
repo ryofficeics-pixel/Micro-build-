@@ -38,7 +38,7 @@ def pail(f,Sm):
 yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
 TAKES=dict(
  A=dict(N=NS['A'],cast=dict(Bob=dict(clip='shrug2',start=lambda i:12+max(0,i)*.3,x=XB,y=0,stand=(XB,0),aim=0,floor=fl,neck=.4,hold=grab,lift=lambda f:-10-17*sm(8,26,f)+9*sm(40,50,f)-10*sm(56,70,f)+22*sm(112,138,f),keys=lambda f:(-42*sm(116,136,f),8+8*sm(10,30,f)-18*sm(116,136,f),0)),
-                            Luna=dict(clip='scare2',start=lambda i:150+max(0,i)*.3,x=XL,y=.10,stand=(XL,.10),aim=185,floor=fu,neck=.4,keys=lambda f:(50*sm(70,125,f),10-8*sm(116,136,f),0)))),
+                            Luna=dict(clip='scare2',start=lambda i:150+max(0,i)*.3,x=XL,y=.10,stand=(XL,.10),aim=185,floor=fu,neck=.4,keys=lambda f:(50*sm(70,125,f),-8+10*sm(116,136,f),0)))),
  B=dict(N=NS['B'],cast=dict(Bob=dict(clip='shrug2',start=lambda i:12+max(0,i)*.25,x=XB,y=0,stand=(XB,0),aim=0,floor=fl,neck=.4,curl=(40,56,36),hold=stir,lift=lambda f:-9-28*sm(GRAB-24,GRAB-4,f)+6*sm(GRAB+8,GRAB+34,f)+1.5*math.sin(2*math.pi*(f-44)/34)*sm(40,54,f)*(1-sm(148,160,f)),keys=lambda f:(0,2+9*sm(30,46,f)-12*sm(GRAB+10,GRAB+34,f),0)),
                             Luna=dict(clip='scare2',start=lambda i:150+max(0,i)*.2,x=XL,y=.05,stand=(XL,.05),aim=180,floor=fu,neck=.4,hold=pail,lift=lambda f:-4*sm(6,30,f)*(1-sm(T1+10,T1+40,f)),keys=lambda f:(56*sm(110,190,f),6+4*sm(100,130,f)-8*sm(GRAB+10,GRAB+34,f),0)))))
 for T_ in TAKES.values():

@@ -40,7 +40,7 @@ def knock(f,Sm):      # left hand on the glass, right knuckles knock
 yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
 TAKES=dict(
  O=dict(N=NS['O'],cast=dict(Bob=dict(clip='shrug2',start=lambda i:12+max(0,i)*.25,x=XB,y=0,stand=(XB,0),aim=0,floor=fb,neck=.4,hold=pail,keys=lambda f:(0,8-8*sm(120,150,f),0)),
-                            Luna=dict(clip='scare2',start=lambda i:150+max(0,i)*.3,x=XL,y=.05,stand=(XL,.05),aim=180,floor=fu,neck=.4,keys=lambda f:(60*sm(70,125,f),12-6*sm(120,150,f),0)))),
+                            Luna=dict(clip='scare2',start=lambda i:150+max(0,i)*.3,x=XL,y=.05,stand=(XL,.05),aim=180,floor=fu,neck=.4,keys=lambda f:(60*sm(70,125,f),-4+10*sm(120,150,f),0)))),
  G=dict(N=NS['G'],cast=dict(Luna=dict(clip='scare2',start=lambda i:150+max(0,i)*.25,x=XL,y=.05,stand=(XL,.05),aim=180,floor=fu,neck=.4,hold=drop(0,1),lift=lambda f:-15*(1-sm(REL[0]+20,REL[0]+44,f)),keys=lambda f:(60*sm(85,145,f),4+16*sm(REL[0],REL[0]+20,f)-10*sm(190,214,f),0)),
                             Bob=dict(clip='shrug2',start=lambda i:12+max(0,i)*.25,x=XB,y=0,stand=(XB,0),aim=0,floor=fb,neck=.4,hold=drop(1,-1),lift=lambda f:-13*(1-sm(REL[1]+20,REL[1]+44,f)),keys=lambda f:(0,0+20*sm(REL[0]+6,REL[0]+24,f)-18*sm(84,100,f)+22*sm(REL[1],REL[1]+14,f)-16*sm(190,214,f),0)))),
  B=dict(N=NS['B'],cast=dict(Bob=dict(clip='shrug2',start=lambda i:12+max(0,i)*.3,x=-1.50,y=0,stand=(-1.50,0),aim=0,floor=f0,neck=.4,curl=(30,46,26),hold=knock,lift=lambda f:-14*sm(1,24,f)+12*sm(112,134,f),keys=lambda f:(-44*sm(114,132,f),4+8*sm(1,24,f)-10*sm(112,132,f),0)),
