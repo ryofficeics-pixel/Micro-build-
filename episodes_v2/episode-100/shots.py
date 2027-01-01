@@ -1,11 +1,9 @@
 def soft(bpy):
     o=bpy.data.objects['bounce']; o.visible_glossy=False; o.visible_transmission=False
-def no(who):       # someone only half in the picture: leave them out of this shot
-    def g(bpy): soft(bpy); [setattr(o,'hide_render',True) for o in bpy.data.objects if o.name.startswith(who)]
-    return g
-k=dict(tweak=soft,blend='v4/ep100/wT.blend',N=320,lock=(1,320))
+k=lambda s,n,cam,**q:dict(dict(tweak=soft,blend=f'v4/ep100/w{s}.blend',N=n,lock_objs=('plate','tick*','bar*','bell*'),lock=(1,n),grow=34,cam=cam if callable(cam) else (lambda f,u:cam)),**q)
 SHOTS=dict(
- A=dict(k,cam=lambda f,u:((-0.30,-10.28,3.67),(0.00,0.00,2.05),31,(0,-.6,2.1),2.8)),
- W=dict(k,cam=lambda f,u:((1.36,-9.53,3.82),(0.00,0.00,2.00),31,(0,-.6,2.0),2.6)),
- X=dict(k,tweak=no(('Bob', 'Luna')),cam=lambda f,u:((-0.73,-6.95,4.42),(0.00,0.00,2.45),35,(0,-.2,2.5),2.4)),
- C=dict(k,zoom=(1.,1.07,1.000,.45),cam=lambda f,u:((-1.51,-9.09,2.51),(0.00,-0.10,2.05),32.0,(0,-.6,2.1),2.4)))
+ X=k('S',330,((.35,-4.9,1.75),(-.16,0,1.14),48,(0,0,1.1),3.0)),              # hook: in go the weights
+ B=k('B',150,((-.40,-4.6,1.75),(.22,0,1.10),47,(0,0,1.1),2.8)),              # Bob only wiggles
+ S=k('S',330,((-.55,-4.8,1.75),(-.22,0,1.12),48,(0,0,1.1),3.0)),             # one push, a slow turn
+ C=k('S',330,((.20,-3.7,1.70),(-.03,0,1.26),46,(0,0,1.2),2.6)),              # three times as fast
+ D=k('S',330,((-.15,-4.9,1.80),(-.20,0,1.14),48,(0,0,1.1),3.0)))             # arms out again

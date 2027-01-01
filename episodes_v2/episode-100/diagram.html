@@ -5,11 +5,10 @@ const ball=(r_,a,c)=>{const x=CX+r_*Math.cos(a),y=CY-r_*Math.sin(a);line([[CX,CY
 // stick skater: arm half-length L, turning shown by the arms' width; a = angle
 const skater=(x,y,L,a)=>{const w=L*Math.cos(a);line([[x,y+60],[x-34,y+290]],INK,24);line([[x,y+60],[x+34,y+290]],INK,24);poly([[x-52,y-80],[x+52,y-80],[x+96,y+110],[x-96,y+110]],RED,INK,11);line([[x-w,y-60],[x+w,y-60]],INK,24);disc(x,y-140,54,'#f1c8a0',INK,11)};
 function draw(R){bg(R);play(R,[
- (r,d,k)=>{head('FAR OUT',S(0,.3,R));ring(330);ball(330,r*1.1)},
- (r,d,k)=>{head('CLOSE IN',S(0,.4,r));ring(330);ring(165,BL,8);ball(165,r*4.4)},
+ (r,d,k)=>{let z=k(.52,.57);al(1-z,()=>{head('FAR OUT',S(0,.3,R));ring(330);ball(330,r*1.1)});al(z,()=>{head('CLOSE IN',S(0,.4,r));ring(330);ring(165,BL,8);ball(165,r*4.4)})},
  (r,d,k)=>{head('IT SPEEDS UP',S(0,.4,r));const u=k(.1,.85),n=120,r0=330,r1=165;let P=[],a=0,q=r0;for(let i=0;i<=n;i++){const v=u*i/n;q=r0+(r1-r0)*v;if(i)a+=u/n*2.6*(r0/q)**2;P.push([CX+q*Math.cos(a),CY-q*Math.sin(a)])}ring(330);line(P,BL,14);ball(q,a);const t=a+Math.PI/2,x=CX+q*Math.cos(a),y=CY-q*Math.sin(a),l=150*r0/q;arrow(x+56*Math.cos(t),y-56*Math.sin(t),x+(56+l)*Math.cos(t),y-(56+l)*Math.sin(t),RED,20)},
  (r,d,k)=>{head('4 TIMES THE TURNS',S(0,.4,r));const a=r*1.5;ring(330);ring(165);ball(330,a);ball(165,4*a,RED);txt('1 turn',300,1320,64,GO);txt('4 turns',780,1320,64,RED)},
  (r,d,k)=>{head('SPIN STAYS THE SAME',S(0,.4,r));const L=230-150*k(.4,.55),a=r*(1.6);let p=a;const t0=d*.47;if(r>t0)p=t0*1.6+(r-t0)*8;skater(540,820,L,p);txt(L>150?'wide and slow':'slim and fast',540,1290,66,BL)},
- (r,d,k)=>{head('ARMS IN, CURL UP',S(0,.4,r));skater(300,820,90,r*8);al(k(.4,.5),()=>{X.save();X.translate(770,840);X.rotate(r*6);X.beginPath();X.arc(0,0,105,.5,5.2);X.strokeStyle=INK;X.lineWidth=74;X.lineCap='round';X.stroke();X.strokeStyle=BL;X.lineWidth=50;X.stroke();disc(95,-55,50,'#f1c8a0',INK,11);X.restore();txt('diver',770,1180,60,INK)});txt('skater',300,1180,60,INK)}
+ (r,d,k)=>{head('ARMS IN. SLOWLY!',S(0,.4,r));const q=k(.55,.68),L=250-170*q,t0=d*.6;let a=r*1.3;if(r>t0)a=t0*1.3+(r-t0)*4.5;const w=L*Math.cos(a);X.lineCap='round';line([[540,1080],[540,1210]],INK,26);for(const x of[-150,0,150]){line([[540,1205],[540+x,1270]],INK,22);disc(540+x,1285,20,'#5b6168',INK,8)}rect(400,1020,280,62,RED,24,INK,12);line([[540,1010],[540,770]],INK,90);line([[540,1010],[540,770]],BL,66);line([[470,1020],[430,1180]],INK,34);line([[610,1020],[650,1180]],INK,34);line([[540-w,800],[540+w,800]],INK,28);for(const s_ of[-1,1]){rect(540+s_*w-26,735,52,120,'#8fc6ee',12,INK,10);rect(540+s_*w-14,712,28,26,GO,5,INK,8)}disc(540,670,62,'#f1c8a0',INK,11)}
 ])}
 </script>
