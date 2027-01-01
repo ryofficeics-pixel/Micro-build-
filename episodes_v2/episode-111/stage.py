@@ -1,57 +1,83 @@
-"""Ep 111: a glass water tower with three spouts, one above the other. A strip with three plugs is pulled off: the lowest spout squirts furthest. As the water sinks all squirts get shorter, and the top one stops. Units: 1 = 4 cm; z 0 = desk."""
-import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,watch,tight,glassware,liquid,tank,pool
-BOOKS=[]; DESK_Z=0.; TOP=0.; N=310; G=245.; REL=30; XT=-1.95; RT,HT=.80,1.95; Z0=2.95; FL=.14; HOLES=(.20,.70,1.20); YS=(-.24,0.,.24); LV0=1.62; RH=.030; XN=RT+.13; WT=.30; X0,X1=-1.0,3.25      # tower: middle, radius, height, foot height; spouts over the floor, sideways; water depth; spout radius; spout end; tray water level; tray ends
+"""Ep 111: a tall glass of water with two spouts, one four times as deep under the surface as the other. Bob catches the top squirt, Luna the bottom one. The low one goes farther and fills her jug; the top one gets shorter and gives up.
+Scene S. Units: 1 = 1 m for the water (time slowed by SLOW), people 1.7 tall; z 0 = floor."""
+import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,glassware,liquid
+BOOKS=[]; DESK_Z=0.; TOP=0.; UP=np.array([0,0,1.]); N=300; NS=dict(S=N); G=9.8; SLOW=1.25; REL=84; Q=.1; TZ=.73; RT,HT=.085,.50; RJ,HJ=.094,.17; FL=.014      # plugs out; size factor of the glassware; table; tank; jugs; thickness of their floors
+LV0=.45; HO=(.09,.36); YS=(.024,-.024); RH=.0085; RIM=TZ+HJ; Z0=RIM+.42-FL-HO[0]; XN=RT+.022      # water; spouts over the floor: bottom, top; half width of a spout; foot of the tank; mouth of the spouts
 def solve():
-    h=LV0; O=[]; A=math.pi*(RT-.05)**2
+    h=LV0; O=[]; A=math.pi*(RT-.004)**2; V=[0.,0.]; W=[]; AJ=math.pi*(RJ-.006)**2; v_=[0.,0.]
     for f in range(-39,N+6):
-        O.append(h)
-        if f>=REL: h-=sum(.62*math.pi*(RH*1.15)**2*math.sqrt(2*G*max(0,h-z)) for z in HOLES)/A/30
+        O.append((h,V[0]/AJ,V[1]/AJ))
+        if f>=REL:
+            for _ in range(10):
+                dt=1/300/SLOW
+                for i in(0,1): v=.97*math.sqrt(2*G*max(0,h-HO[i]-.004)); q=(.62*math.pi*RH**2*v if v>.35 else 0.)*dt; h-=q/A; V[i]+=q
     return O
-LO=solve(); lev=lambda f:LO[min(max(0,f+39),len(LO)-1)]
-def jet(i,f):      # speed and reach of spout i
-    d=max(0,lev(f)-HOLES[i]-.012); v=.97*math.sqrt(2*G*d) if f>=REL else 0.; y=Z0+FL+HOLES[i]-WT; return v,v*math.sqrt(2*y/G)
-who=dict(Bob=('ep005:K',(-.60,-2.1,0,-20),0),Luna=('ep009:U',(1.45,-2.1,0,-175),0)); bn=((-1.2,-6.4,4.2),(0,-.2,2.4),300)
-SHOTS=dict(T=dict(N=N,who=['Bob','Luna'],cast=who,bounce=bn))
+SO=solve(); st_=lambda f:SO[int(min(max(0,f+39),len(SO)-1))]; lev=lambda f:st_(f)[0]
+def speed(i,f): v=.97*math.sqrt(2*G*max(0,lev(f)-HO[i]-.004)); return v if f>=REL and v>.35 else 0.
+def reach(i,f,z): v=speed(i,max(f,REL)); return XN+v*math.sqrt(2*(Z0+FL+HO[i]-z)/G)
+def jug_(i,f): return .5*(reach(i,f,RIM)+reach(i,f,TZ+FL+st_(f)[1+i]))
+JB=[0]*(N+50); last=[.0,.0]; JX=[[],[]]
+for f_ in range(-39,N+6):      # where the jugs stand: pushed along under the squirts
+    for i_ in(0,1):
+        x_=jug_(i_,f_) if speed(i_,max(f_,REL))>0 else last[i_]; x_=max(x_,.215); last[i_]=x_; JX[i_].append(x_)
+def jx(i,f): k=int(min(max(0,f+39),len(JX[i])-1)); a,b=max(0,k-6),min(len(JX[i]),k+7); return float(np.mean(JX[i][a:b]))+(.10 if i==0 else .03)*(1-sm(20,58,f))
+def strip(f):      # the bar with the two plugs, in Bob's right hand
+    u=sm(REL-1,REL+3,f); w=sm(REL+2,REL+20,f); return np.array([XN+.016+.045*u+.06*w,.19*w,Z0+FL+.5*(HO[0]+HO[1])+.05-.20*w-.01*u])
+def bob_h(f,Sm):
+    u=sm(40,66,f); p=strip(f); return {'r':(p+[.026+.10*(1-u),.012+.10*(1-u),-.10*(1-u)],(-.42,-.90,.05),(-.90,.42,0),u),'l':((jx(1,f)+RJ+.008,.030,TZ+.128),(-.30,-.95,-.05),(-.97,.24,0),sm(1,14,f))}
+def luna_h(f,Sm): return {s:(np.array([jx(0,f)+k*(RJ+.006),.032,TZ+.128]),(-k*.30,-.95,-.05),(-k*.97,.24,0),sm(1,14,f)) for s,k in(('l',1),('r',-1))}
+f0=lambda f,x,y:(0.,UP)
+yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
+BX,LX=.43,.90
+TAKES=dict(S=dict(N=N,cast=dict(
+ Bob=dict(clip='shrug2',start=lambda i:12+max(0,i)*.25,floor=f0,neck=.4,curl=(16,22,16),x=BX,y=.32,stand=(BX,.32),aim=-96,hold=bob_h,lift=lambda f:-9,keys=lambda f:(2-14*sm(36,60,f)*(1-sm(REL+6,REL+24,f))+26*sm(232,252,f),-10+4*sm(60,100,f)+8*sm(40,62,f)+6*sm(REL,REL+16,f)*(1-sm(140,165,f))-5*sm(150,180,f)-5*sm(170,200,f)*(1-sm(232,252,f))+10*sm(232,252,f),0)),
+ Luna=dict(clip='scare2',start=lambda i:150+max(0,i)*.23,floor=f0,neck=.4,curl=(16,22,16),x=LX,y=.32,stand=(LX,.32),aim=-94,hold=luna_h,lift=lambda f:-7,keys=lambda f:(60*sm(85,145,f)-22*sm(40,60,f)*(1-sm(REL+14,REL+34,f))-26*sm(236,256,f),-8+4*sm(40,60,f)+3*sm(236,256,f),0)))))
+for T_ in TAKES.values():
+    for c in T_['cast'].values(): c['keys']=yw(c['keys'],33)
+bn=((-1.2,-6.4,4.2),(0,-.2,1.5),300)
+SHOTS=dict(S=dict(N=N,who=['Bob','Luna'],bounce=bn))
 def set_(G_):
-    K=Kit(G_); K.park(); from mathutils import Matrix as M; TT=range(K.F0,K.F0+K.T); wz=K.wood('postz',(.18,.09,.04),(.38,.21,.10),axis=2,rough=.45); wx=K.wood('postw',(.18,.09,.04),(.38,.21,.10),axis=0,rough=.45); br=K.mat('brass',(.80,.56,.20),rough=.2,metal=1); wa=K.mat('water',(.40,.74,.96),rough=0,trans=1,ior=1.333); rd=K.mat('plug',(.75,.03,.02),rough=.45,coat=.2); fo=K.mat('foam',(.93,.97,1.),rough=.25,trans=.5,ior=1.333)
+    K=Kit(G_); K.park(); TT=range(K.F0,K.F0+K.T); E_=lambda n:(lambda e:(K.col.objects.link(e),e)[1])(K.bpy.data.objects.new(n,None))
+    def small(at,make):      # glass is made ten times as large and then shrunk
+        r=E_('root'); r.location=at; r.scale=(Q,Q,Q); had=set(K.bpy.data.objects); make()
+        for o in set(K.bpy.data.objects)-had:
+            if o.parent is None: o.parent=r
+        return r
+    gl=K.mat('glass',(.97,.99,.985),rough=0,trans=1,ior=1.47); wa=K.mat('water',(.40,.74,.96),rough=0,trans=1,ior=1.333); br=K.mat('brass',(.80,.56,.20),rough=.2,metal=1); rd=K.mat('plugr',(.72,.03,.02),rough=.35); tp=K.wood('tablew',(.45,.27,.13),(.70,.48,.27),axis=0,rough=.5); tl=K.wood('tablel',(.45,.27,.13),(.70,.48,.27),axis=2,rough=.5); wz=K.wood('postz',(.18,.09,.04),(.38,.21,.10),axis=2,rough=.45); wx=K.wood('postw',(.18,.09,.04),(.38,.21,.10),axis=0,rough=.45)
+    small((0,0,Z0),lambda:(glassware(K,'tower',(0,0,0),RT/Q,HT/Q,gl,floor=FL/Q),liquid(K,'towerw',(0,0,0),RT/Q,HT/Q,lambda f:lev(f)/Q,wa,floor=FL/Q)))
+    for i,nm in enumerate(('jugL','jugB')):
+        r=small((0,0,TZ+.0005),lambda:(glassware(K,nm,(0,0,0),RJ/Q,HJ/Q,gl,floor=FL/Q),liquid(K,nm+'w',(0,0,0),RJ/Q,HJ/Q,lambda f:st_(f)[1+i]/Q,wa,floor=FL/Q,wave=lambda f,a,b:(.035*math.sin(a*7-f*1.3)*math.exp(-a*1.2) if speed(i,f)>0 and f>REL+14 else 0.))))
+        for f in TT: r.location=(jx(i,f),0,TZ+.0005); r.keyframe_insert('location',frame=f)
+    for i,h in enumerate(HO): x0=RT-.006; n=K.lathe(f'spout{i}',[(RH,0),(RH+.006,0),(RH+.006,.006),(RH+.003,.008),(RH+.003,XN-x0),(RH,XN-x0),(RH,0)],br,(x0,YS[i],Z0+FL+h),32); n.rotation_euler=(0,math.pi/2,0)
+    # the stand of the tank, and the table
+    K.box('deck',(.22,.22,.022),(0,0,Z0-.011),wx,.004); hs=Z0-.022-TZ
     for sx in(-1,1):
-        for sy in(-1,1): K.box(f'leg{sx}{sy}',(.15,.15,Z0-.10),(XT+sx*.60,sy*.60,(Z0-.10)/2),wz,.02)
-        K.box(f'rail{sx}',(.09,1.12,.12),(XT+sx*.60,0,1.45),wx,.015)
-    for sy in(-1,1): K.box(f'raily{sy}',(1.12,.09,.12),(XT,sy*.60,1.0),wx,.015)
-    K.box('deck',(1.62,1.62,.10),(XT,0,Z0-.05),wx,.02); glassware(K,'tower',(XT,0,Z0),RT,HT,floor=FL); liquid(K,'towerw',(XT,0,Z0),RT,HT,lev,wa,floor=FL)
-    for i,(h,y) in enumerate(zip(HOLES,YS)):
-        x0=XT+math.sqrt((RT-.03)**2-y*y); n=K.lathe(f'spout{i}',tight([(RH+.004,0),(RH+.045,0),(RH+.045,.05),(RH+.02,.06),(RH+.02,XN+XT-x0),(RH+.004,XN+XT-x0),(RH+.004,0)]),br,(x0,y,Z0+FL+h),32); n.rotation_euler=(0,math.pi/2,0)
-    hx,hy=(X1-X0)/2,.95; xm=(X0+X1)/2; tank(K,'tray',hx,hy,.62,at=(xm,0,0),wall=.05,floor=.08); land=lambda i,f:(XT+XN+jet(i,f)[1],YS[i],jet(i,f)[0])
-    def wave(f,x,y):
-        x+=0; s=0.
-        for i in range(3):
-            lx,ly,v=land(i,f)
-            if f>REL+4 and v>3: d=math.hypot(x-(lx-xm if abs(x)<=hx+.1 else lx),y-ly); s+=.016*math.sin(11*d-f*1.1+i*2)*math.exp(-d*1.5)
-        return s
-    pool(K,'trayw',hx,hy,lambda f:WT+(LV0-lev(f))*2.0/(4*hx*hy)*1.,wa,at=(xm,0,0),floor=.08,wave=wave,rings=30)
-    g=np.random.default_rng(6); m=60
-    for i in range(3):
-        ph=g.uniform(0,6.28,4); C=[]
+        for sy in(-1,1): K.box(f'sl{sx}{sy}',(.024,.024,hs),(sx*.092,sy*.092,TZ+hs/2),wz,.003)
+        K.box(f'sr{sx}',(.016,.16,.022),(sx*.092,0,TZ+hs*.55),wx,.003); K.box(f'sq{sx}',(.16,.016,.022),(0,sx*.092,TZ+hs*.35),wx,.003)
+    K.box('tab',(1.46,.40,.045),(.50,0,TZ-.0225),tp,.006); K.box('apron',(1.36,.025,.07),(.50,-.16,TZ-.08),tp,.004); [K.box(f'leg{sx}{sy}',(.05,.05,TZ-.045),(.50+sx*.67,sy*.15,(TZ-.045)/2),tl,.006) for sx in(-1,1) for sy in(-1,1)]
+    g=np.random.default_rng(6); m=70; k=14; a=np.linspace(0,2*np.pi,k,endpoint=False)
+    for i in(0,1):
+        ph=g.uniform(0,6.28,4); fr=[]; top=Z0+FL+HO[i]
         for f in TT:
-            v,_=jet(i,f); z0=Z0+FL+HOLES[i]; Tm=math.sqrt(2*(z0-WT+.03)/G); te=min(Tm,max(0,(f-REL)/30)) if v>3 else 0.; q=np.linspace(0,1,m)*te; w=.010*(q/Tm)*np.sin(60*q/Tm-f*2.1+ph[0]) if te else 0*q
-            C.append(np.c_[XT+XN-.03+v*q,YS[i]+w,z0-.5*G*q*q+.8*w] if te else np.c_[np.full(m,XT+XN-.06),np.full(m,YS[i]),np.linspace(z0,z0-.002,m)])
-        r=RH*(1-.22*np.linspace(0,1,m)); k=14; a=np.linspace(0,2*np.pi,k,endpoint=False); fr=[]
-        for f,c in zip(TT,C):
-            d=np.gradient(c,axis=0); d/=np.linalg.norm(d,axis=1)[:,None]+1e-9; u=np.tile([0,1.,0],(m,1)); w=np.cross(d,u); w/=np.linalg.norm(w,axis=1)[:,None]+1e-9; bump=1+.13*np.linspace(0,1,m)*np.sin(np.arange(m)*1.15-f*2.3+ph[1]); rr=(r*bump*(1 if jet(i,f)[0]>3 and f>=REL else .02))[:,None,None]; fr.append((c[:,None]+rr*(np.cos(a)[None,:,None]*u[:,None]+np.sin(a)[None,:,None]*w[:,None])).reshape(-1,3))
+            v=speed(i,f); zw=TZ+FL+max(.004,st_(f)[1+i])-.004; Tm=math.sqrt(2*(top-zw)/G); te=min(Tm,max(.002,(f-REL+1)/30/SLOW)) if v else 0.; t=np.linspace(0,1,m)*te; w=.0022*(t/Tm)*np.sin(50*t/Tm-f*2.1+ph[0])
+            if not te: fr.append(np.tile([0.,0.,Z0-.012],(m*k,1))+1e-5*np.random.default_rng(1).normal(size=(m*k,3))); continue
+            c=np.c_[XN-.004+v*t,YS[i]+w,top-.5*G*t*t+.8*w]; d=np.gradient(c,axis=0); d/=np.linalg.norm(d,axis=1)[:,None]+1e-9; u=np.tile([0,1.,0],(m,1)); n=np.cross(d,u); n/=np.linalg.norm(n,axis=1)[:,None]+1e-9
+            rr=(RH*.97*np.sqrt(v/np.sqrt(v*v+(G*t)**2))*(1+.11*np.linspace(0,1,m)*np.sin(np.arange(m)*1.05-f*2.3+ph[1])))[:,None,None]; fr.append((c[:,None]+rr*(np.cos(a)[None,:,None]*u[:,None]+np.sin(a)[None,:,None]*n[:,None])).reshape(-1,3))
         o=K.mesh(f'jet{i}',fr[0],[(j*k+q,j*k+(q+1)%k,(j+1)*k+(q+1)%k,(j+1)*k+q) for j in range(m-1) for q in range(k)]+[tuple(range(k))[::-1],tuple((m-1)*k+q for q in range(k))],wa); K.anim(o,fr); o.visible_shadow=False
-        # drops thrown up where it lands
-        th=np.linspace(0,np.pi,6); be=np.linspace(0,2*np.pi,8,endpoint=False); U=np.array([(math.sin(p_)*math.cos(q_),math.sin(p_)*math.sin(q_),math.cos(p_)) for p_ in th for q_ in be]); D=16; fr=[]; pa=g.uniform(0,1,(D,5))
+        # drops thrown up in the jug
+        th=np.linspace(0,np.pi,6); be=np.linspace(0,2*np.pi,8,endpoint=False); U=np.array([(math.sin(p_)*math.cos(q_),math.sin(p_)*math.sin(q_),math.cos(p_)) for p_ in th for q_ in be]); D=18; fr=[]; pa=g.uniform(0,1,(D,2))
         for f in TT:
-            lx,ly,v=land(i,f); V=[]
+            zw=TZ+FL+st_(f)[1+i]; lx=reach(i,f,zw) if speed(i,f) else 0; V=[]
             for j in range(D):
-                T_=5+6*pa[j,0]; u=(f*1.+pa[j,1]*T_)%T_; cy=int((f+pa[j,1]*T_)//T_); h=np.random.default_rng(100000+1000*i+97*j+cy); an=h.uniform(0,6.28); vz=G*T_/30/2; s=h.uniform(.010,.026); d=h.uniform(.4,2.4)*u/30+.03; z=WT+vz*(u/30)-.5*G*(u/30)**2; V.append(U*s+[lx+d*math.cos(an)+.02,ly+d*math.sin(an),z] if v>3 and f>REL+6 else U*.001+[xm,0,.02])
+                T_=6+5*pa[j,0]; u=(f+pa[j,1]*T_)%T_; cy=int((f+pa[j,1]*T_)//T_); h=np.random.default_rng(100000+1000*i+97*j+cy); an=h.uniform(0,6.28); tt=u/30/SLOW; vz=G*T_/30/SLOW/2; s=h.uniform(.0016,.0040); d=h.uniform(.05,.22)*tt+.006; x=min(jx(i,f)+.07,max(jx(i,f)-.07,lx+d*math.cos(an))); V.append(U*s+[x,YS[i]+d*math.sin(an),zw+vz*tt-.5*G*tt*tt] if speed(i,f) and f>REL+16 else U*1e-5+[0,0,Z0-.012])
             fr.append(np.concatenate(V))
-        o=K.mesh(f'drops{i}',fr[0],[(j*48+p_*8+q_,j*48+(p_+1)*8+q_,j*48+(p_+1)*8+(q_+1)%8,j*48+p_*8+(q_+1)%8) for j in range(D) for p_ in range(5) for q_ in range(8)],fo); K.anim(o,fr); o.visible_shadow=False
-    # the strip with its three plugs is whisked away along +x, then up
-    P=[K.box('strip',(.035,.72,.13),(0,0,0),rd,.012),K.box('strip2',(.029,.13,1.35),(0,0,0),rd,.012)]+[K.cyl(f'plug{i}',.042,.10,(0,0,0),rd,(0,math.pi/2,0),.01) for i in range(3)]+[K.box(f'cross{i}',(.041,.30,.10),(0,0,0),rd,.012) for i in range(3)]
-    base=[(.05,0,.70),(.05,0,.70)]+[(0,YS[i],HOLES[i]) for i in range(3)]+[(.05,YS[i]*.55,HOLES[i]) for i in range(3)]
+        o=K.mesh(f'drops{i}',fr[0],[(j*48+p_*8+q_,j*48+(p_+1)*8+q_,j*48+(p_+1)*8+(q_+1)%8,j*48+p_*8+(q_+1)%8) for j in range(D) for p_ in range(5) for q_ in range(8)],wa); K.anim(o,fr); o.visible_shadow=False
+    dz=.5*(HO[1]-HO[0]); P=[(K.box('strip',(.014,.080,.34),(0,0,0),rd,.004),(0,0,-.05))]+[(K.cyl(f'plug{i}',.0115,.030,(0,0,0),rd,(0,math.pi/2,0),.002),(-.014,YS[i],(-dz if i==0 else dz)-.05)) for i in(0,1)]
     for f in TT:
-        k=max(0,f-REL+1); dx,dy=.16*min(k,2)+.05*k,-.0-.36*max(0,k-1)
-        for o,(x,y,z) in zip(P,base): o.location=(XT+XN+.045+x+dx,y+dy,Z0+FL+z+.10*max(0,k-1)); o.keyframe_insert('location',frame=f)
-def faces(G_,shot): watch(G_,REL+20,True)
-if __name__=='__main__': print([(f,round(lev(f),2))+tuple(round(jet(i,f)[1],2) for i in range(3)) for f in range(30,310,25)],'top spout stops',next((f for f in range(REL,N) if jet(2,f)[0]<3),None))
+        p=strip(f)
+        for o,d in P: o.location=tuple(p+d); o.keyframe_insert('location',frame=f)
+def faces(G_,shot):
+    face,b=G_['face'],G_['blink']; w=lambda *a:list(a)
+    face('Bob',dict(mouthSmile=w((1,.7),(REL-10,.5),(REL+20,.8),(150,.3),(190,.0),(236,.0),(266,.5),(N,.6)),eyeWide=w((REL,.0),(REL+8,.9),(REL+40,.3),(180,.2),(210,.7),(240,.2)),jawOpen=w((REL,.0),(REL+10,.5),(REL+34,.1),(190,.0),(214,.4),(240,.1)),browInnerUp=w((REL,.2),(REL+8,.8),(150,.2),(200,1.),(N,.8)),mouthFrown=w((190,.0),(222,.7),(244,.2),(262,.0)),eyeBlink=b([22,50,REL+2,REL+40,160,206,240,272])))
+    face('Luna',dict(mouthSmile=w((1,.5),(REL,.4),(REL+30,.9),(200,.8),(N,1.)),eyeWide=w((REL,.0),(REL+6,.7),(REL+30,.1)),jawOpen=w((REL,.0),(REL+12,.4),(REL+40,.1),(244,.0),(262,.35),(N,.15)),browInnerUp=w((40,.1),(REL+10,.7),(N,.4)),eyeBlink=b([16,46,80,120,150,190,232,268])))
+if __name__=='__main__': print('tank foot',round(Z0,2)); print([(f,round(lev(f),3),[round(reach(i,f,RIM),2) for i in(0,1)],[round(jx(i,f),2) for i in(0,1)],[round(x,3) for x in st_(f)[1:]],[round(speed(i,f),2) for i in(0,1)]) for f in(1,60,84,90,120,150,180,200,210,220,240,270,300)])
