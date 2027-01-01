@@ -44,7 +44,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 36 | Cartesian diver | Can you sink this diver, without touching it? | Squeezed air, less buoyancy | done (43.5 s, 9.5 MB) |
 | 37 | Rainbow glass | How do seven colours hide in white light? | Dispersion | done (43.2 s, 20.0 MB) |
 | 38 | Bent pencil | Did water break this pencil? | Refraction | done (38.7 s, 19.9 MB) |
-| 39 | Disappearing coin | Where did the coin go? | Total internal reflection | done (41.3 s, 19.8 MB) |
+| 39 | Disappearing coin | Where did Bob's gold coin go? | Total internal reflection | done (43.5 s, 9.4 MB) |
 | 40 | Laser in a stream | Can water carry light? | Light pipes | done (46.0 s, 19.8 MB) |
 | 41 | Soap film colours | Why do bubbles have rainbows? | Thin film interference | done (45.6 s, 20.0 MB) |
 | 42 | Pinhole box | Can a tiny hole take a picture? | Pinhole images are upside down | done (44.0 s, 20.0 MB) |

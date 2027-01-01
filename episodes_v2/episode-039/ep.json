@@ -1,59 +1,65 @@
 {
- "dur": 41.3,
+ "dur": 43.5,
  "out": "MICRO_BUILD_EP039.mp4",
  "shots": [
   [
    "r",
    "fn",
-   "A",
-   1,
-   73,
-   [
-    1.0,
-    1.07,
-    0.5,
-    0.45
-   ]
-  ],
-  [
-   "r",
-   "fn",
    "X",
-   1,
-   119,
+   8,
+   82,
    [
     1.0,
-    1.07,
-    0.5,
+    1.04,
+    0.3,
     0.45
    ]
   ],
   [
    "r",
    "fn",
-   "W",
-   1,
-   76,
+   "P",
+   4,
+   80,
    [
     1.0,
     1.07,
     0.5,
     0.45
    ]
-  ],
-  [
-   "r",
-   "fn",
-   "C",
-   1,
-   94
   ],
   [
    "r",
    "fn",
    "Z",
-   1,
-   69,
+   44,
+   81,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "Q",
+   14,
+   113,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "U",
+   24,
+   65,
    [
     1.0,
     1.07,
@@ -66,14 +72,14 @@
    "diag",
    "D",
    1,
-   723
+   789
   ],
   [
    "r",
    "fn",
-   "A",
-   1,
-   85,
+   "B",
+   71,
+   95,
    [
     1.0,
     1.07,
@@ -111,72 +117,76 @@
  "vo": [
   [
    0.18,
-   "Where did the coin go?",
+   "Hey! Where did Bob's gold coin go?",
    [
     [
      "WHERE DID",
      0
     ],
     [
-     "THE COIN GO?",
+     "BOB'S GOLD COIN",
+     0
+    ],
+    [
+     "GO?",
      1
     ]
    ]
   ],
   [
-   2.827,
-   "Closer. It sits under the glass. Now pour.",
+   2.927,
+   "It was right here, under the glass.",
    [
     [
-     "CLOSER.",
+     "IT WAS HERE,",
      0
     ],
     [
-     "IT'S UNDER",
-     0
-    ],
-    [
-     "THE GLASS.",
-     0
-    ],
-    [
-     "NOW POUR.",
+     "UNDER THE GLASS.",
      1
     ]
    ]
   ],
   [
-   6.789,
-   "Gone. Nobody took it.",
+   5.585,
+   "Then came the water. And it was gone.",
    [
     [
-     "GONE.",
+     "THEN CAME WATER.",
      0
     ],
     [
-     "NOBODY TOOK IT.",
+     "AND IT WAS GONE.",
      1
     ]
    ]
   ],
   [
-   9.328,
-   "Look from above. There it is!",
+   8.282,
+   "Luna took it! No, says Luna. Look from above.",
    [
+    [
+     "LUNA TOOK IT!",
+     0
+    ],
+    [
+     "NO...",
+     0
+    ],
     [
      "LOOK FROM ABOVE.",
-     0
-    ],
-    [
-     "THERE IT IS!",
      1
     ]
    ]
   ],
   [
-   12.463,
-   "It never moved.",
+   12.052,
+   "There it is! It never moved.",
    [
+    [
+     "THERE IT IS!",
+     0
+    ],
     [
      "IT NEVER MOVED.",
      1
@@ -184,143 +194,105 @@
    ]
   ],
   [
-   14.517,
-   "Here's why. You see the coin when its light reaches your eye.",
+   14.183,
+   "So what happened? You see a coin when its light reaches your eye. Through an empty glass, that's easy.",
    [
     [
-     "HERE'S WHY.",
+     "WHAT HAPPENED?",
      0
     ],
     [
-     "YOU SEE THE COIN",
+     "YOU SEE A COIN WHEN",
      0
     ],
     [
-     "WHEN ITS LIGHT",
-     1
-    ],
-    [
-     "REACHES YOU.",
-     0
-    ]
-   ]
-  ],
-  [
-   17.99,
-   "Empty glass. The light goes out through the side. Easy.",
-   [
-    [
-     "EMPTY GLASS.",
-     0
-    ],
-    [
-     "THE LIGHT GOES",
-     0
-    ],
-    [
-     "OUT THE SIDE.",
+     "ITS LIGHT REACHES YOU.",
      1
     ]
    ]
   ],
   [
-   21.684,
-   "With water, the light bends upward as it goes in.",
+   21.12,
+   "But water bends the light upward.",
    [
     [
-     "WITH WATER,",
+     "WATER BENDS",
      0
     ],
     [
-     "THE LIGHT",
-     0
-    ],
-    [
-     "BENDS UPWARD.",
+     "THE LIGHT UPWARD.",
      1
     ]
    ]
   ],
   [
-   24.687,
-   "Now it hits the side too steeply. The wall acts like a mirror, and sends it up.",
+   24.028,
+   "Now it only grazes the wall. So the wall acts like a mirror, and sends it up, past your eyes.",
    [
     [
-     "TOO STEEP",
+     "IT ONLY GRAZES",
      0
     ],
     [
-     "FOR THE WALL.",
+     "THE WALL.",
      0
     ],
     [
-     "IT ACTS LIKE",
+     "THE WALL ACTS",
      1
     ],
     [
-     "A MIRROR.",
+     "LIKE A MIRROR.",
      0
     ]
    ]
   ],
   [
-   30.947,
-   "So no light comes out the side. Only from the top.",
+   30.195,
+   "Water does that to all light that hits beyond forty-nine degrees.",
    [
     [
-     "NO LIGHT COMES",
+     "BEYOND 49 DEGREES:",
      0
     ],
     [
-     "OUT THE SIDE.",
-     0
-    ],
-    [
-     "ONLY FROM",
+     "A PERFECT MIRROR.",
      1
-    ],
-    [
-     "THE TOP.",
-     0
     ]
    ]
   ],
   [
-   34.121,
-   "Try it. Keep the coin dry, under the glass, and look from the side.",
+   34.424,
+   "Try it. Put a dry coin under a glass, pour in water, and look from the side.",
    [
     [
-     "TRY IT.",
+     "TRY IT:",
+     0
+    ],
+    [
+     "DRY COIN, GLASS ON TOP.",
+     0
+    ],
+    [
+     "ADD WATER.",
+     0
+    ],
+    [
+     "LOOK FROM THE SIDE.",
      1
-    ],
-    [
-     "KEEP THE COIN DRY,",
-     0
-    ],
-    [
-     "UNDER THE GLASS.",
-     0
-    ],
-    [
-     "LOOK FROM",
-     1
-    ],
-    [
-     "THE SIDE.",
-     0
     ]
    ]
   ],
   [
-   38.975,
-   "Can you make it come back?",
+   40.645,
+   "Nobody stole it. The water hid it!",
    [
     [
-     "CAN YOU MAKE IT",
+     "NOBODY STOLE IT.",
      0
     ],
     [
-     "COME BACK?",
+     "THE WATER HID IT!",
      1
     ]
    ]
@@ -329,124 +301,95 @@
  "steps": [],
  "fx": [
   [
-   "splash",
-   0.1,
-   {
-    "g": 0.22
-   }
-  ],
-  [
-   "rustle",
-   0.1,
-   {
-    "d": 2.2,
-    "g": 0.3
-   }
-  ],
-  [
    "whoosh",
-   2.433,
+   2.733,
    {}
   ],
   [
    "splash",
-   2.483,
-   {
-    "g": 0.25
-   }
-  ],
-  [
-   "rustle",
-   2.483,
-   {
-    "d": 3.2,
-    "g": 0.35
-   }
-  ],
-  [
-   "whoosh",
-   6.4,
-   {}
-  ],
-  [
-   "whoosh",
-   8.933,
-   {}
-  ],
-  [
-   "whoosh",
-   12.067,
-   {}
-  ],
-  [
-   "whoosh",
-   14.367,
-   {}
-  ],
-  [
-   "whoosh",
-   17.84,
-   {
-    "d": 0.6,
-    "g": 0.8
-   }
-  ],
-  [
-   "whoosh",
-   21.534,
-   {
-    "d": 0.6,
-    "g": 0.8
-   }
-  ],
-  [
-   "whoosh",
-   24.537,
-   {
-    "d": 0.6,
-    "g": 0.8
-   }
-  ],
-  [
-   "pop",
-   26.037,
-   {}
-  ],
-  [
-   "whoosh",
-   30.797,
-   {
-    "d": 0.6,
-    "g": 0.8
-   }
-  ],
-  [
-   "whoosh",
-   33.971,
-   {
-    "d": 0.6,
-    "g": 0.8
-   }
-  ],
-  [
-   "whoosh",
-   38.467,
-   {}
-  ],
-  [
-   "splash",
-   38.567,
+   3.733,
    {
     "g": 0.2
    }
   ],
   [
    "rustle",
-   38.567,
+   3.833,
    {
-    "d": 2.4,
+    "d": 1.2,
+    "g": 0.26
+   }
+  ],
+  [
+   "whoosh",
+   5.4,
+   {}
+  ],
+  [
+   "rustle",
+   5.45,
+   {
+    "d": 1.6,
     "g": 0.28
    }
+  ],
+  [
+   "whoosh",
+   8.1,
+   {}
+  ],
+  [
+   "whoosh",
+   11.867,
+   {}
+  ],
+  [
+   "pop",
+   12.367,
+   {}
+  ],
+  [
+   "whoosh",
+   14.033,
+   {}
+  ],
+  [
+   "whoosh",
+   20.97,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   23.878,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   30.045,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   34.274,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   40.333,
+   {}
   ]
- ]
+ ],
+ "capy": {}
 }
