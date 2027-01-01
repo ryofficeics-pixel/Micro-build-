@@ -6,16 +6,16 @@ Uploads: 2 a day; Ep 31 about 15 January 2027. Stay ahead of them.
 
 | Ep | Topic | New story | Status |
 |---|---|---|---|
-| 31 | Marble and bowl |  |  |
-| 32 | Pendulum pair |  |  |
-| 33 | Newton's cradle |  |  |
-| 34 | Spinning egg |  |  |
-| 35 | Siphon tube |  |  |
-| 36 | Cartesian diver |  |  |
-| 39 | Disappearing coin |  |  |
-| 42 | Pinhole box |  |  |
-| 43 | Shadow size |  |  |
-| 44 | Water glass xylophone |  |  |
+| 31 | Marble and bowl | Bob hugs a marble on a hill: it always runs away. Luna flips the hill into a valley; they shove it to and fro, it comes back | in work |
+| 32 | Pendulum pair | Bob is heavier and sure he swings faster; it is a tie. Luna wins on a shorter rope | in work |
+| 33 | Newton's cradle | Bob lets a steel ball go, Luna backs off: only the last ball jumps; then Luna sends it back | in work |
+| 34 | Spinning egg | Which egg is raw? Same push for both, stop both by hand: Bob's starts again by itself | in work |
+| 35 | Siphon tube | The full glass is too heavy for Bob; Luna hangs a full tube over the rim and lets go | in work |
+| 36 | Cartesian diver | Bob tries magic on a diver, fails, leans on the lid in a huff: it obeys | in work |
+| 39 | Disappearing coin | Bob's gold coin is gone once water is in the glass; he blames Luna; he finds it from above | in work |
+| 42 | Pinhole box | Luna's box camera: Bob waves and dances upside down; she pulls the paper back by hand | in work |
+| 43 | Shadow size | A giant behind Bob: his own shadow. Luna walks the flashlight back and forth; Bob flexes | in work |
+| 44 | Water glass xylophone | Bob can't play a song on four equal glasses; with water he and Luna are a band | in work |
 | 45 | Bottle flute |  |  |
 | 46 | Spoon bell |  |  |
 | 48 | Two metronomes |  |  |
