@@ -1,11 +1,9 @@
 def soft(bpy):
     o=bpy.data.objects['bounce']; o.visible_glossy=False; o.visible_transmission=False
-def no(who):       # someone only half in the picture: leave them out of this shot
-    def g(bpy): soft(bpy); [setattr(o,'hide_render',True) for o in bpy.data.objects if o.name.startswith(who)]
-    return g
-k=dict(tweak=soft,blend='v4/ep140/wT.blend',N=420,lock_objs=('beam','weight*','hang*','ball','sling*','catch','towertop'),lock=(1,420))
+k=lambda t,n,cam,**q:dict(dict(tweak=soft,blend=f'v4/ep140/w{t}.blend',N=n,lock_objs=('ball*','beam*','weight*','sling*','bucket*'),lock=(1,n),grow=24,cam=cam if callable(cam) else (lambda f,u:cam)),**q)
 SHOTS=dict(
- A=dict(k,cam=lambda f,u:((-.2,-12.0,3.6),(-.25,0,2.25),30,(-.2,-.2,2.0),2.8)),
- W=dict(k,cam=lambda f,u:((1.9,-11.8,3.4),(-.25,0,2.2),30,(-.2,-.2,2.0),2.8)),
- X=dict(k,tweak=no(('Bob','Luna')),cam=lambda f,u:((-2.3,-7.6,2.6),(-1.55,0,2.0),29,(-1.4,-.1,1.8),2.6)),
- C=dict(k,tweak=no(('Bob','Luna')),cam=lambda f,u:((.3,-6.4,2.2),(1.60,0,1.40),33,(1.8,0,1.4),2.6)))
+ X=k('B',250,((.05,-4.9,1.55),(.12,0,1.26),46,(0,0,1.2),2.55)),              # hook: the big throw
+ A=k('A',200,((.05,-4.9,1.50),(.12,0,1.20),46,(0,0,1.1),2.55)),              # two blocks: plop
+ W=k('B',250,((-.70,-2.5,1.12),(-.50,0,.98),46,(-.5,0,1.),1.35)),            # close: three blocks, she pulls the pin
+ B=k('B',250,((.05,-4.9,1.55),(.12,0,1.26),46,(0,0,1.2),2.55)),              # the throw
+ C=k('B',250,((.72,-2.4,1.56),(.93,0,1.28),48,(.9,0,1.2),1.05)))             # Bob catches it

@@ -1,6 +1,7 @@
-"""Ep 141: Heron's fountain. An open bowl on top, a closed jar full of water in the middle, a closed jar full of air at the bottom, joined by glass tubes. A clip opens, water falls into the bottom jar, the squeezed air pushes the water of the middle jar up through a spout. Units: 1 = 4 cm; z 0 = desk."""
-import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,watch,glassware,liquid,curve
-BOOKS=[]; DESK_Z=0.; TOP=0.; N=541; SLOW=3.; DT=1/(30*SLOW); G_=245.; OPEN=128; ZC,ZB,ZA=.12,1.72,3.36; RJ,HJ=.72,1.10; RA,HA=1.12,.56; WA=.27; ZW=ZA+.14+WA; ZN=ZW+.13; B0,C0=.80,.05; RN=.052; LOSS=.60; CLIPZ=2.35      # 3 times slower; feet of the three vessels; jars, bowl; depth and level of the bowl's water; spout; first depths in the two jars; spout radius; share of the push left after friction
+"""Ep 141: Heron's fountain. Bob looks for the pump: no plug, no battery, nothing. He leans over the spout; Luna opens the clip, water falls into the closed bottom jar, the squeezed air pushes the water of the middle jar up, and Bob gets it in the face.
+Scene T. The fountain is worked out in its own units and made larger by Q; it stands on a low table. Units: people 1.7 tall; z 0 = floor."""
+import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,idle,smooth as sm,glassware,liquid,curve
+BOOKS=[]; DESK_Z=0.; TOP=0.; UP=np.array([0,0,1.]); N=330; NS=dict(T=N); MB=.5; Q=.20; TZ=.50; YT=-.04; SLOW=2.; DT=1/(30*SLOW); G_=9.8/Q; OPEN=112; ZC,ZB,ZA=.12,1.72,3.36; RJ,HJ=.72,1.10; RA,HA=1.12,.56; WA=.27; ZW=ZA+.14+WA; ZN=ZW+.13; B0,C0=.80,.05; RN=.052; LOSS=.60; CLIPZ=2.35      # feet of the three vessels; jars, bowl; depth and level of the bowl's water; spout; first depths in the two jars; spout radius; share of the push left after friction
 def run():
     b,c=B0,C0; O=[]; AJ=math.pi*(RJ-.05)**2
     for f in range(-60,N+61):
@@ -8,10 +9,24 @@ def run():
         c+=d if f>OPEN+14 else 0.
     return np.array(O)
 O_=run(); st=lambda f:O_[int(min(max(round(f)+60,0),len(O_)-1))]; hj=lambda f:st(f)[2]**2/(2*G_)
-who=dict(Bob=('ep005:K',(-1.95,-1.55,0,-30),0),Luna=('ep009:U',(1.95,-1.5,0,-150),0)); bn=((-1.2,-6.4,5.2),(0,-.2,2.6),320)
-SHOTS=dict(T=dict(N=N,who=['Bob','Luna'],cast=who,bounce=bn))
+W=lambda x,y,z:np.array([Q*x,YT+Q*y,TZ+.0004+Q*z]); CL=W(-.88,0,CLIPZ); HITF=OPEN+40      # the clip; about when the jet is up
+def luna_h(f,Sm):
+    u=sm(OPEN-46,OPEN-16,f)*(1-sm(OPEN+74,OPEN+100,f)); sq=.010*sm(OPEN-6,OPEN+1,f); return {'l':(CL+[-.070+sq-.06*(1-u),.030,.012+.03*(1-u)],(.95,-.28,-.10),(-.28,-.95,0),u)}
+lean=lambda f:sm(40,74,f)*(1-sm(HITF-6,HITF+7,f))      # Bob over the spout, then quickly back
+def bob_h(f,Sm):
+    u=sm(HITF-4,HITF+8,f)*(1-sm(HITF+56,HITF+82,f)); return {k:((BX+d*.17,.20,1.42),(d*-.15,-.25,.95),(0,-1.,.15),u) for k,d in(('l',1),('r',-1))}
+BX=.13
+f0=lambda f,x,y:(0.,UP)
+yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
+TAKES=dict(T=dict(N=N,cast=dict(
+ Bob=dict(clip='shrug2',start=lambda i:12+max(0,i)*.20,floor=f0,neck=.4,curl=(10,14,10),x=BX,y=.44,stand=(BX,.44),aim=-98,hold=bob_h,lift=lambda f:-13*lean(f)+4*sm(HITF-2,HITF+8,f)*(1-sm(HITF+40,HITF+70,f)),keys=lambda f:(-10+10*lean(f)-30*sm(HITF+70,HITF+90,f)*(1-sm(292,310,f)),-6-9*lean(f)+5*sm(60,100,f)+6*sm(HITF-4,HITF+6,f)-2*sm(HITF+70,HITF+90,f),0)),
+ Luna=dict(clip='scare2',start=idle(.21),floor=f0,neck=.4,curl=(40,50,30),x=-.50,y=.34,stand=(-.50,.34),aim=-58,hold=luna_h,lift=lambda f:-2*sm(OPEN-46,OPEN-16,f)*(1-sm(OPEN+74,OPEN+100,f)),keys=lambda f:(60*sm(85,145,f)-4,-5-5*sm(OPEN-40,OPEN-16,f)*(1-sm(OPEN+6,OPEN+24,f)),0)))))
+for T_ in TAKES.values():
+    for c in T_['cast'].values(): c['keys']=yw(c['keys'],33)
+bn=((-1.2,-6.4,4.2),(0,-.2,1.5),300)
+SHOTS=dict(T=dict(N=N,who=['Bob','Luna'],bounce=bn))
 def set_(G):
-    K=Kit(G); K.park(); TT=range(K.F0,K.F0+K.T); wa=K.mat('water',(.06,.42,.95),rough=.02,trans=.55,ior=1.33,coat=.3); dr=K.mat('drops',(.30,.62,.98),rough=.03,trans=.5,ior=1.33,coat=.4); gl=K.mat('glass',(.97,.99,.985),rough=0,trans=1,ior=1.45); tg=K.mat('tubeglass',(.97,.99,.985),rough=0,trans=1,ior=1.2); br=K.mat('brass',(.80,.56,.20),rough=.2,metal=1); re=K.mat('clipred',(.80,.06,.04),rough=.35,coat=.4); wd=K.wood('base',(.36,.20,.09),(.58,.37,.19),axis=0,rough=.5); wz=K.wood('postw',(.36,.20,.09),(.58,.37,.19),axis=2,rough=.5)
+    K=Kit(G); K.park(); TT=range(K.F0,K.F0+K.T); root=K.bpy.data.objects.new('froot',None); K.col.objects.link(root); root.scale=(Q,)*3; root.location=(0,YT,TZ+.0004); had=set(K.bpy.data.objects); wa=K.mat('water',(.06,.42,.95),rough=.02,trans=.55,ior=1.33,coat=.3); dr=K.mat('drops',(.30,.62,.98),rough=.03,trans=.5,ior=1.33,coat=.4); gl=K.mat('glass',(.97,.99,.985),rough=0,trans=1,ior=1.45); tg=K.mat('tubeglass',(.97,.99,.985),rough=0,trans=1,ior=1.2); br=K.mat('brass',(.80,.56,.20),rough=.2,metal=1); re=K.mat('clipred',(.80,.06,.04),rough=.35,coat=.4); wd=K.wood('base',(.36,.20,.09),(.58,.37,.19),axis=0,rough=.5); wz=K.wood('postw',(.36,.20,.09),(.58,.37,.19),axis=2,rough=.5)
     # stand
     K.box('foot',(2.5,2.1,.12),(0,.15,.06),wd,.03); K.box('shelfB',(2.02,1.9,.10),(0,.22,ZB-.05),wd,.025); K.box('shelfA',(2.35,2.2,.10),(0,.10,ZA-.05),wd,.025); [K.box(f'post{s}',(.20,.20,ZA-.10),(s*.80,1.02,(ZA-.10)/2),wz,.025) for s in(-1,1)]
     glassware(K,'jarC',(0,0,ZC),RJ,HJ,gl); glassware(K,'jarB',(0,0,ZB),RJ,HJ,gl); glassware(K,'bowl',(0,0,ZA),RA,HA,gl)
@@ -50,7 +65,12 @@ def set_(G):
             ok=v>4 and .72*tv<t<T; V.append(U*s*min(1,(t-.72*tv)*30+.2)+[w*t*math.cos(a),w*t*math.sin(a),z] if ok else U*.0005+[0,0,ZA+.2])
         fr.append(np.concatenate(V))
     o=K.mesh('drops',fr[-1],[(j*48+a*8+b,j*48+(a+1)*8+b,j*48+(a+1)*8+(b+1)%8,j*48+a*8+(b+1)%8) for j in range(D) for a in range(5) for b in range(8)],dr); o.visible_shadow=False; K.anim(o,fr)
-def faces(G,shot): watch(G,OPEN+45,True)
+    for o in set(K.bpy.data.objects)-had:
+        if o.parent is None: o.parent=root
+    tp=K.wood('tablew',(.40,.22,.10),(.62,.40,.21),axis=0,rough=.5); tl=K.wood('tablel',(.40,.22,.10),(.62,.40,.21),axis=2,rough=.5); K.box('tab',(1.10,.56,.04),(0,YT+.02,TZ-.02),tp,.006); K.box('apron',(1.0,.02,.07),(0,YT-.22,TZ-.075),tp,.003); [K.box(f'tleg{a}{b}',(.05,.05,TZ-.04),(a*.50,YT+.02+b*.23,(TZ-.04)/2),tl,.006) for a in(-1,1) for b in(-1,1)]
+def faces(G,shot):
+    face,b=G['face'],G['blink']; w=lambda *a:list(a); h=HITF
+    face('Bob',dict(browInnerUp=w((1,.8),(70,.7),(h-10,.6),(h,1.),(N,.7)),mouthPucker=w((40,.0),(70,.4),(h-10,.4),(h-4,.0)),eyeSquint=w((50,.0),(74,.5),(h-10,.4),(h-2,.0),(h+3,.9),(h+22,.7),(h+36,.0)),eyeWide=w((h-9,.0),(h-3,.9),(h+2,.0),(h+40,.0),(h+52,.9),(N,.4)),jawOpen=w((1,.1),(h-5,.1),(h+3,.7),(h+30,.5),(h+60,.35),(N,.3)),mouthFrown=w((1,.3),(60,.2),(h-10,.0)),mouthSmile=w((h+20,.0),(h+56,.7),(h+90,1.),(N,1.)),eyeBlink=b([22,58,h+4,h+12,h+20,h+66,h+110]))); face('Luna',dict(mouthSmile=w((1,.4),(OPEN-20,.7),(h-4,.6),(h+12,1.),(N,1.)),browInnerUp=w((1,.3),(h+8,.8),(h+60,.4)),eyeWide=w((h-4,.1),(h+6,.7),(h+50,.1)),jawOpen=w((h,.0),(h+12,.5),(h+60,.25),(N,.15)),eyeBlink=b([30,86,h+34,h+84,h+126])))
 if __name__=='__main__':
-    for f in(60,90,120,200,300,400,470): print(f,'middle jar',round(st(f)[0],2),'bottom jar',round(st(f)[1],2),'jet height cm',round(hj(f)*4,1))
-    print('spout',ZN,'jet top',round(ZN+max(hj(f) for f in range(N)),2),'drop flight frames',round(2*max(O_[:,2])/G_/DT))
+    for f in(60,113,150,200,260,330): print(f,'middle jar',round(st(f)[0],2),'bottom jar',round(st(f)[1],2),'jet cm',round(hj(f)*Q*100,1))
+    print('spout z',W(0,0,ZN).round(3),'jet top',round(W(0,0,ZN+max(hj(f) for f in range(N)))[2],2),'clip',CL.round(3),'litres of middle jar',round(math.pi*(RJ*Q)**2*B0*Q*1000,1))

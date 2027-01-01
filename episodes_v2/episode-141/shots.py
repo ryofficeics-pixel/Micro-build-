@@ -1,11 +1,9 @@
 def soft(bpy):
     o=bpy.data.objects['bounce']; o.visible_glossy=False; o.visible_transmission=False
-def no(who):       # someone only half in the picture: leave them out of this shot
-    def g(bpy): soft(bpy); [setattr(o,'hide_render',True) for o in bpy.data.objects if o.name.startswith(who)]
-    return g
-k=dict(tweak=soft,blend='v4/ep141/wT.blend',N=541,lock_objs=('water*','jet','drops','clip*'),lock=(1,541))
+k=lambda n,cam,**q:dict(dict(tweak=soft,blend='v4/ep141/wT.blend',N=n,lock_objs=('water*','jet','drops','clip*'),lock=(1,n),grow=24,cam=cam if callable(cam) else (lambda f,u:cam)),**q)
 SHOTS=dict(
- A=dict(k,cam=lambda f,u:((-.6,-13.4,4.2),(0,-.2,2.45),37,(0,-.5,2.3),2.8)),
- W=dict(k,cam=lambda f,u:((2.4,-13.0,3.8),(0,-.2,2.45),37,(0,-.5,2.3),2.8)),
- X=dict(k,tweak=no(('Bob','Luna')),cam=lambda f,u:((-1.3,-7.4,5.0),(0,0,3.75),36,(0,-.3,3.9),2.8)),
- C=dict(k,tweak=no(('Bob','Luna')),cam=lambda f,u:((-1.5,-7.6,2.5),(0,0,1.75),36,(0,-.5,1.7),2.8)))
+ X=k(330,((.10,-4.0,1.62),(-.06,0,1.14),46,(0,0,1.2),2.1)),                  # hook: he looks into the spout
+ A=k(330,((.22,-3.2,1.50),(.02,0,1.30),46,(0,0,1.3),1.65)),                  # he leans over it; she opens the clip
+ B=k(330,((.24,-1.9,1.56),(.06,0,1.42),50,(.03,.05,1.4),.95)),               # close: right in the face
+ C=k(330,((-.10,-2.4,1.06),(.0,0,.86),46,(0,0,.85),1.15)),                   # the jars
+ D=k(330,((.12,-4.0,1.62),(-.06,0,1.14),46,(0,0,1.2),2.1)))                  # both laugh

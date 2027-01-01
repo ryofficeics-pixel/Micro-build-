@@ -1,14 +1,15 @@
-STORY=[('A',170,105,[("How were castles hit from far away?",["HOW WERE CASTLES HIT", "*FROM FAR AWAY?"])],None),
- ('W',1,140,[("Heavy weight, short arm. Little ball, long arm.",["HEAVY WEIGHT,","SHORT ARM.","*LITTLE BALL,","LONG ARM."])],None),
- ('X',134,130,[("Let go! The sling whips the ball over.",["LET GO!","*THE SLING WHIPS","THE BALL OVER."])],None),
- ('C',198,90,[("Bull's-eye. Off comes the top!",["*BULL'S-EYE!"])],None),
- ('A',148,130,[("Three centimeters down. Twenty across!",["3 CM DOWN.", "*20 CM ACROSS!"])],None)]
-EXPL=[("Here's why. The weight falls a little way, but with a lot of force.",["HERE'S WHY.","A SHORT FALL,","*A LOT OF FORCE."]),
- ("The long arm turns that around. Its far end moves almost four times as fast.",["THE LONG ARM:","*4 TIMES FASTER."]),
- ("And the sling adds one more arm. It swings around even faster.",["THE SLING IS","*ONE MORE ARM."]),
- ("Then one end slips off its hook, at just the right moment. And the ball flies free.",["IT SLIPS OFF","*AT THE RIGHT MOMENT."]),
- ("Too early, and it goes straight up. Too late, and it hits the ground in front.",["TOO EARLY: UP.","*TOO LATE: DOWN."]),
- ("The big ones threw stones of a hundred kilos over two hundred meters.",["THE BIG ONES:","*100 KG, 200 METERS!"])]
-PAY=('C',262,105,"Which block would you aim at?",["WHICH BLOCK","*WOULD YOU AIM AT?"])
+GAP=.85
+CAPY=dict()
+STORY=[('X',70,95,[("Can a falling weight throw a ball?",["CAN A FALLING WEIGHT","*THROW A BALL?"])],None),
+ ('A',46,115,[("Two blocks on the short arm. Luna pulls the pin. Plop!",["TWO BLOCKS.","PULL THE PIN...","*PLOP!"])],None),
+ ('W',24,75,[("So they add just one more.",["SO THEY ADD","*ONE MORE."])],None),
+ ('B',84,85,[("And it flies all the way to Bob!",["*IT FLIES ALL THE WAY","TO BOB!"])],None),
+ ('C',140,108,[("Right into the bucket! Good catch.",["*RIGHT INTO","THE BUCKET!"])],None)]
+EXPL=[("So how does it throw so far? The weight falls only a little way, but with a lot of force.",["A SHORT FALL,","*A LOT OF FORCE."]),
+ ("The long arm turns that into speed. Its far end moves almost four times as fast.",["THE LONG ARM:","*4 TIMES FASTER."]),
+ ("And the sling is one more arm. It whips around, and lets go at just the right moment.",["THE SLING IS","*ONE MORE ARM.","IT LETS GO","*AT THE RIGHT MOMENT."]),
+ ("The big ones threw stones of a hundred kilos, over two hundred meters!",["THE BIG ONES:","*100 KG, 200 METERS!"]),
+ ("Try it! Put a ruler over a pencil, a paper ball on the long end, and tap the short end.",["*TRY IT!","RULER OVER A PENCIL.","PAPER BALL.","*TAP THE SHORT END!"])]
+PAY=('A',70,100,"How far could yours throw?",["HOW FAR","*COULD YOURS THROW?"])
 CHORDS=[[45,52,57,60],[41,48,53,57],[48,55,60,64],[43,50,55,59]]
-FX=[('whoosh',0,10/30,dict(d=.6,g=.24,f=360)),('thud',0,48/30,dict(g=.35)),('whoosh',2,38/30,dict(d=.7,g=.3,f=360)),('thud',3,20/30,dict(g=.45)),('thud',3,51/30,dict(g=.35)),('whoosh',4,30/30,dict(d=.7,g=.26,f=360)),('thud',4,70/30,dict(g=.35))]
+FX=[('whoosh',0,4/30,dict(d=.9,g=.28,f=340)),('thud',0,(162-70)/30,dict(g=.35)),('pop',1,(60-46)/30,dict(f=320,g=.3)),('thud',1,(153-46)/30,dict(g=.45)),('pop',2,(60-24)/30,dict(f=320,g=.35)),('whoosh',3,8/30,dict(d=.8,g=.28,f=340)),('thud',4,(168-140)/30,dict(g=.5)),('thud',4,(184-140)/30,dict(g=.25))]
