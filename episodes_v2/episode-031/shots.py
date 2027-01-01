@@ -1,8 +1,12 @@
-def soft(bpy):
-    o=bpy.data.objects['bounce']; o.visible_glossy=False; o.visible_transmission=False; c=bpy.context.scene.cycles; c.transmission_bounces=max(c.transmission_bounces,12); c.max_bounces=max(c.max_bounces,14)
-k=lambda s,n,*o:dict(tweak=soft,blend=f'v4/ep031/w{s}.blend',N=n,lock_objs=o or ('marble*','bowl','dome'),lock=(1,n),pad=(30,30,30,30))
+def soft(bpy): bpy.data.objects['bounce'].visible_glossy=False
+def no(*who):       # someone only half in the picture: leave them out of this shot
+    def g(bpy): soft(bpy); [setattr(o,'hide_render',True) for o in bpy.data.objects if o.name.startswith(who)]
+    return g
+def S(sc,N,cam,mv=(),**k): return dict(dict(tweak=soft,blend=f'v4/ep031/w{sc}.blend',N=N,lock=(1,N),lock_objs=('marble','board','rail*','leg*','bar*')+tuple(mv),cam=lambda f,u:cam),**k)
 SHOTS=dict(
- A=dict(k('H',130),cam=lambda f,u:((0,-12.2,4.0),(0,-.1,.95),31,(0,-.5,.8),2.6)),
- W=dict(k('T',150),cam=lambda f,u:((.3,-11.6,3.9),(.2,-.1,.95),31,(0,-.5,.8),2.6)),
- X=dict(k('T',150),cam=lambda f,u:((-1.9,-5.6,2.5),(-1.6,0,.70),33,(-1.5,-.3,.6),1.8)),
- C=dict(k('T',150),cam=lambda f,u:((1.3,-7.8,2.4),(1.60,-.3,.80),30,(2.2,-.6,.8),1.8)))
+ X=S('H',150,((.25,-6.6,1.75),(.25,.1,1.22),42,(0,.1,1.3),3.2)),          # hook: he lets go of the marble, it rolls away
+ U=S('U',130,((1.1,-5.6,1.62),(.9,-1.1,1.18),50,(.85,-1.15,1.3),2.2),tweak=no('Luna')),   # Bob has had enough
+ L=S('U',130,((-2.9,-5.9,1.35),(-1.62,-.9,1.28),54,(-1.75,-.95,1.4),2.4),tweak=no('Bob')),   # Luna: flip it over!
+ V=S('V',215,((0,-8.8,1.95),(0,.1,1.12),42,(0,0,1.2),3.4)),               # to and fro between them
+ C=S('V',215,((.1,-5.2,1.45),(0,0,.95),52,(0,-.2,1.0),2.6),tweak=no('Bob','Luna')),   # close: always back through the middle
+ P=S('P',150,((0,-8.0,1.75),(0,.1,1.12),42,(0,.3,1.2),3.4)))              # it settles by itself

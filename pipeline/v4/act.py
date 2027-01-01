@@ -60,6 +60,9 @@ for nm,c in TK['cast'].items():
     if c.get('grip'):      # both fists hold lines overhead: (forward, half gap, up) from the middle of the shoulders
         a_,g_,u_=c['grip']; Sm=gf(np.array([(Q['upperarm_l'][:3,3]+Q['upperarm_r'][:3,3])/2 for Q in P]),2,axis=0); ac=np.array([Q['upperarm_l'][:3,3]-Q['upperarm_r'][:3,3] for Q in P]); ac=gf(ac*[1,1,0],3,axis=0); ac/=np.linalg.norm(ac,axis=1)[:,None]; fw_=np.cross(ac,UP)
         P,i=move(arm,bo,cl_,c['start'],T,floor=mk(c.get('floor')),hands=lambda f:{s:(Sm[f]+fw_[f]*a_+ac[f]*g_*k+UP*u_,UP*.9+fw_[f]*.25,fw_[f]) for s,k in(('l',1),('r',-1))},**kw)
+    if c.get('hold'):      # hands on anything: hold(f, shoulders)->{'l':(palm point, finger direction, palm normal[, weight 0..1])}, f in take frames; 0 hands the arm back to the capture
+        Sm=gf(np.array([(Q['upperarm_l'][:3,3]+Q['upperarm_r'][:3,3])/2 for Q in P]),3,axis=0); P,i=move(arm,bo,cl_,c['start'],T,floor=mk(c.get('floor')),hands=lambda f:c['hold'](f-SET+1,Sm[f]),**kw)
+    for s_ in 'lr': D[nm+'_palm_'+s_]=np.array([.5*(Q['hand_'+s_][:3,3]+Q['middle_01_'+s_][:3,3]) for Q in P[SET:]])
     if c.get('at'):      # hang the whole take on a point: mean pelvis position in the first second
         o_=np.mean([Q['pelvis'][:3,3] for Q in P[SET:SET+30]],0)
         for Q in P:

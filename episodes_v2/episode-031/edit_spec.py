@@ -1,13 +1,16 @@
-STORY=[('A',1,130,[("Why does the marble always come back?",["WHY DOES THE MARBLE","*ALWAYS COME BACK?"])],None),
- ('W',1,130,[("Same marble. Same bowl, turned over.",["SAME MARBLE.","*SAME BOWL,","TURNED OVER."])],None),
- ('X',14,130,[("In the bowl, it swings and settles.",["IN THE BOWL,","*IT SWINGS","AND SETTLES."])],None),
- ('C',14,120,[("On top, one tiny nudge and it's gone.",["ON TOP,","ONE TINY NUDGE","*AND IT'S GONE."])],None)]
-EXPL=[("Here's why. Gravity always pulls downhill.",["HERE'S WHY.","GRAVITY PULLS","*DOWNHILL."]),
- ("In a bowl, downhill always points back to the middle.",["IN A BOWL,","DOWNHILL POINTS","*BACK TO THE MIDDLE."]),
- ("So each push is undone. That's called stable.",["EACH PUSH","IS UNDONE.","*THAT'S STABLE."]),
- ("On a dome, downhill points away. The further it goes, the harder it's pulled.",["ON A DOME,","DOWNHILL POINTS AWAY.","THE FURTHER IT GOES,","*THE HARDER IT'S PULLED."]),
- ("That's why a hanging lamp comes to rest, and a pencil won't stand on its tip.",["A HANGING LAMP","COMES TO REST.","A PENCIL WON'T","*STAND ON ITS TIP."]),
- ("Try it. One marble, one bowl. Then turn the bowl over.",["*TRY IT.","ONE MARBLE,","ONE BOWL.","*THEN TURN IT OVER."])]
-PAY=('A',1,120,"What else always finds its way back?",["WHAT ELSE ALWAYS","*FINDS ITS WAY BACK?"])
-CHORDS=[[45,52,57,61],[43,50,55,59],[48,55,60,64],[41,48,53,57]]
-FX=[('pop',2,2.4,{}),('pop',4,1.0,{})]
+GAP=.85
+CAPY=dict()
+STORY=[('X',16,120,[("Why won't this marble stay on top?",["WHY WON'T","THIS MARBLE","*STAY ON TOP?"])],None),
+ ('U',8,100,[("Bob tries again and again. It always rolls off!",["AGAIN AND AGAIN:","*IT ROLLS OFF!"])],None),
+ ('L',6,110,[("Luna has an idea. Flip the hill over!",["LUNA'S IDEA:","*FLIP THE HILL!"])],None),
+ ('V',20,160,[("Now Bob lets go, and it runs away again. But look, it comes back!",["BOB LETS GO.","IT RUNS AWAY...","*AND COMES BACK!"])],None),
+ ('C',60,110,[("Push it left. Push it right.",["PUSH IT LEFT.","PUSH IT RIGHT."])],None),
+ ('P',8,120,[("It always finds the middle, all by itself.",["IT FINDS THE MIDDLE","*ALL BY ITSELF."])],None)]
+EXPL=[("So what changed? On a hill, every way is down. One tiny nudge, and gravity pulls the marble further away.",["ON A HILL:","EVERY WAY IS DOWN.","*GRAVITY PULLS IT AWAY."]),
+ ("In a valley, every way is up. So gravity always pulls it back.",["IN A VALLEY:","EVERY WAY IS UP.","*GRAVITY PULLS IT BACK."]),
+ ("How tiny is a nudge? Just one millimetre off the top, and it's gone in under a second.",["ONE MILLIMETRE","OFF THE TOP:","*GONE IN 1 SECOND."]),
+ ("That's why a hanging lamp stays still, but a pencil on its tip falls over.",["A HANGING LAMP STAYS.","*A PENCIL ON ITS TIP FALLS."]),
+ ("Try it with a marble and a bowl. Then turn the bowl over.",["TRY IT:","MARBLE AND BOWL.","*THEN FLIP THE BOWL."])]
+PAY=('P',60,90,"Hill, or valley? Now you know.",["HILL OR VALLEY?","*NOW YOU KNOW."])
+CHORDS=[[45,52,57,60],[41,48,53,57],[48,55,60,64],[43,50,55,59]]
+FX=[('hum',0,1.1,dict(d=1.6,g=.14)),('whoosh',2,2.2,dict(g=.2)),('hum',3,.4,dict(d=3.4,g=.12)),('chime',5,2.0,dict(f=520,g=.2))]
