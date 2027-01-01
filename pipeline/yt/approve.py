@@ -6,5 +6,5 @@ from pipeline.yt import post as P
 S = Path(os.environ['MB_V2_WORK']) / 'v4'; old = json.loads(P.APPROVED.read_text()) if P.APPROVED.exists() else {}; out = {}
 for n in P.finished():
     q = [p for p in (S / f'ep{n:03d}/MICRO_BUILD_EP{n:03d}.mp4', S / f'small/MICRO_BUILD_EP{n:03d}_small.mp4') if p.exists()]
-    out[str(n)] = [hashlib.md5(p.read_bytes()).hexdigest() for p in q] or old[str(n)]
+    out[str(n)] = [hashlib.md5(p.read_bytes()).hexdigest() for p in q] if len(q) == 2 else old[str(n)]      # no master here: a remake is in work, the filed video stays approved
 P.APPROVED.write_text(json.dumps(out, indent=0) + '\n'); print(len(out), 'episodes approved; changed:', *[n for n in out if out[n] != old.get(n)][:40])
