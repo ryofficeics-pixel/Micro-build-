@@ -1,9 +1,9 @@
-import sys; sys.path.insert(0,'pipeline/v4')
-def eve(bpy):
-    from props import dusk; dusk(bpy,.40,.22,.60); o=bpy.data.objects['bounce']; o.visible_glossy=False; o.visible_transmission=False
-k=dict(tweak=eve,blend='v4/ep080/wT.blend',N=376,lock=(1,376),full=True)
+def soft(bpy):
+    o=bpy.data.objects['bounce']; o.visible_glossy=False; o.visible_transmission=False; c=bpy.context.scene.cycles; c.transmission_bounces=max(c.transmission_bounces,12); c.max_bounces=max(c.max_bounces,14)
+k=lambda s,n,cam,**q:dict(dict(tweak=soft,blend=f'v4/ep080/w{s}.blend',N=n,lock_objs=('led*','lhead','pin*','ptip','pbody','pcap','plus','minus'),lock=(1,n),grow=24,cam=cam if callable(cam) else (lambda f,u:cam)),**q)
 SHOTS=dict(
- A=dict(k,cam=lambda f,u:((-0.34,-11.13,3.35),(0.00,-0.30,1.35),31,(0,-1.4,1.3),2.8)),
- W=dict(k,cam=lambda f,u:((1.33,-11.02,3.76),(0.05,-0.30,1.35),32,(0,-1.2,1.3),2.6)),
- X=dict(k,cam=lambda f,u:((-1.1,-6.2,2.1),(0,-1.3,1.25),35,(0,-1.45,1.4),2.4)),
- C=dict(k,zoom=(1,1.07,0.05,0.45),cam=lambda f,u:((-1.9,-6.6,3.2),(-.95,-.1,1.15),34,(-.9,0,1.2),2.6)))
+ X=k('R',225,((.15,-4.9,1.95),(.38,0,1.15),48,(.3,0,1.1),2.8)),               # hook: four lemons, the lamp shines
+ O=k('O',200,((-.10,-4.0,1.9),(.24,0,1.17),46,(.2,0,1.1),2.6)),               # one lemon: nothing
+ G=k('O',200,((.20,-3.0,1.65),(.62,0,1.24),43,(.7,0,1.2),2.2)),               # a tiny glow
+ R=k('R',225,((-.25,-3.8,2.05),(.34,0,1.14),46,(.3,0,1.1),2.6)),              # three, four
+ B=k('R',225,((.45,-3.0,1.6),(.78,0,1.36),42,(.9,0,1.3),2.0)))                # Luna and the lamp
