@@ -40,7 +40,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 32 | Pendulum pair | Who swings faster, Bob or Luna? | Pendulum period depends on length only | done (47.2 s, 9.4 MB) |
 | 33 | Newton's cradle | Why does only the last ball jump? | Momentum and energy pass along | done (48.2 s, 9.4 MB) |
 | 34 | Spinning egg | One egg is raw. But which one? | Liquid inside lags behind | done (48.2 s, 9.5 MB) |
-| 35 | Siphon tube | Can water climb out and never stop? | Siphon: height difference drives the flow | done (42.1 s, 19.9 MB) |
+| 35 | Siphon tube | Too heavy! How can Bob empty this glass? | Siphon: height difference drives the flow | done (41.1 s, 9.4 MB) |
 | 36 | Cartesian diver | Can you sink this diver, without touching it? | Squeezed air, less buoyancy | done (43.5 s, 9.5 MB) |
 | 37 | Rainbow glass | How do seven colours hide in white light? | Dispersion | done (43.2 s, 20.0 MB) |
 | 38 | Bent pencil | Did water break this pencil? | Refraction | done (38.7 s, 19.9 MB) |

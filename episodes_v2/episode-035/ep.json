@@ -1,39 +1,13 @@
 {
- "dur": 42.1,
+ "dur": 41.067,
  "out": "MICRO_BUILD_EP035.mp4",
  "shots": [
   [
    "r",
    "fn",
-   "A",
-   1,
-   104,
-   [
-    1.0,
-    1.07,
-    0.5,
-    0.45
-   ]
-  ],
-  [
-   "r",
-   "fn",
-   "W",
-   1,
-   124,
-   [
-    1.0,
-    1.07,
-    0.5,
-    0.45
-   ]
-  ],
-  [
-   "r",
-   "fn",
    "X",
-   20,
-   75,
+   8,
+   93,
    [
     1.0,
     1.07,
@@ -44,9 +18,48 @@
   [
    "r",
    "fn",
-   "C",
-   30,
-   120,
+   "T",
+   4,
+   117,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "R",
+   66,
+   77,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "B",
+   60,
+   97,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "Y",
+   96,
+   54,
    [
     1.0,
     1.07,
@@ -59,14 +72,14 @@
    "diag",
    "D",
    1,
-   747
+   716
   ],
   [
    "r",
    "fn",
-   "Y",
-   1,
-   93,
+   "T",
+   118,
+   78,
    [
     1.0,
     1.07,
@@ -104,42 +117,70 @@
  "vo": [
   [
    0.18,
-   "Can water climb out of a glass by itself?",
+   "Too heavy! How can Bob empty this glass?",
    [
     [
-     "CAN WATER CLIMB",
+     "TOO HEAVY!",
      0
     ],
     [
-     "OUT OF A GLASS",
+     "HOW CAN BOB",
      0
     ],
     [
-     "BY ITSELF?",
+     "EMPTY THIS GLASS?",
      1
     ]
    ]
   ],
   [
-   3.885,
-   "The tube is full of water. Open the clip.",
+   3.29,
+   "Luna has a tube full of water. She lets go of the end.",
    [
     [
-     "THE TUBE",
+     "A TUBE",
      0
     ],
     [
-     "IS FULL OF WATER.",
+     "FULL OF WATER.",
      0
     ],
     [
-     "OPEN THE CLIP.",
+     "LET GO OF THE END.",
      1
     ]
    ]
   ],
   [
-   8.018,
+   7.189,
+   "The water climbs up, and over the rim!",
+   [
+    [
+     "IT CLIMBS UP,",
+     0
+    ],
+    [
+     "AND OVER THE RIM!",
+     1
+    ]
+   ]
+  ],
+  [
+   9.748,
+   "Bob can't believe it. Nobody is pumping!",
+   [
+    [
+     "BOB CAN'T BELIEVE IT.",
+     0
+    ],
+    [
+     "NOBODY IS PUMPING!",
+     1
+    ]
+   ]
+  ],
+  [
+   12.981,
    "And it keeps on coming.",
    [
     [
@@ -153,25 +194,11 @@
    ]
   ],
   [
-   10.431,
-   "Up, over the rim, with no pump at all.",
+   14.75,
+   "So why does it climb? The long side holds more water, so it is heavier, and it falls.",
    [
     [
-     "UP, OVER THE RIM,",
-     0
-    ],
-    [
-     "WITH NO PUMP.",
-     1
-    ]
-   ]
-  ],
-  [
-   14.25,
-   "Here's why. The water in the long side is heavier than the water in the short side.",
-   [
-    [
-     "HERE'S WHY.",
+     "WHY DOES IT CLIMB?",
      0
     ],
     [
@@ -180,122 +207,92 @@
     ],
     [
      "IS HEAVIER.",
+     0
+    ],
+    [
+     "IT FALLS.",
      1
     ]
    ]
   ],
   [
-   19.05,
-   "As it falls, it would leave a gap at the top.",
+   20.833,
+   "That would leave a gap at the top. So the air pushes more water up, to fill it.",
    [
     [
-     "AS IT FALLS,",
+     "A GAP AT THE TOP?",
      0
     ],
     [
-     "IT WOULD LEAVE",
+     "THE AIR PUSHES",
      0
     ],
     [
-     "A GAP AT THE TOP.",
+     "MORE WATER UP.",
      1
     ]
    ]
   ],
   [
-   21.567,
-   "But air is pressing down on the glass, and pushes more water up to fill it.",
-   [
-    [
-     "BUT AIR PRESSES",
-     0
-    ],
-    [
-     "ON THE WATER",
-     0
-    ],
-    [
-     "AND PUSHES MORE UP.",
-     1
-    ]
-   ]
-  ],
-  [
-   25.649,
-   "It only stops when both levels match, or air gets in.",
+   26.005,
+   "It only stops when both levels match.",
    [
     [
      "IT STOPS WHEN",
      0
     ],
     [
-     "THE LEVELS MATCH,",
-     0
-    ],
-    [
-     "OR AIR GETS IN.",
+     "THE LEVELS MATCH.",
      1
     ]
    ]
   ],
   [
-   29.688,
-   "The bigger the drop, the faster it runs. People empty fish tanks this way.",
+   28.955,
+   "Make the drop four times bigger, and it runs twice as fast.",
    [
     [
-     "BIGGER DROP,",
+     "4 TIMES THE DROP:",
      0
     ],
     [
-     "FASTER FLOW.",
-     1
-    ],
-    [
-     "THAT'S HOW YOU",
-     0
-    ],
-    [
-     "EMPTY A FISH TANK.",
-     0
-    ]
-   ]
-  ],
-  [
-   34.94,
-   "Try it. Fill a tube under water, cover one end, and lower it.",
-   [
-    [
-     "TRY IT.",
-     1
-    ],
-    [
-     "FILL A TUBE",
-     0
-    ],
-    [
-     "UNDER WATER.",
-     0
-    ],
-    [
-     "COVER ONE END.",
-     0
-    ],
-    [
-     "LOWER IT.",
+     "TWICE AS FAST.",
      1
     ]
    ]
   ],
   [
-   39.53,
-   "What would you empty first?",
+   33.012,
+   "Try it in the sink. Fill a tube, cover one end, hang it low, and let go.",
    [
     [
-     "WHAT WOULD YOU",
+     "TRY IT IN THE SINK:",
      0
     ],
     [
-     "EMPTY FIRST?",
+     "FILL. COVER.",
+     0
+    ],
+    [
+     "HANG IT LOW.",
+     0
+    ],
+    [
+     "LET GO.",
+     1
+    ]
+   ]
+  ],
+  [
+   38.777,
+   "Bob's glass empties itself!",
+   [
+    [
+     "BOB'S GLASS",
+     0
+    ],
+    [
+     "EMPTIES ITSELF!",
      1
     ]
    ]
@@ -304,57 +301,47 @@
  "steps": [],
  "fx": [
   [
-   "whoosh",
-   3.467,
-   {}
-  ],
-  [
-   "whoosh",
-   7.6,
-   {}
-  ],
-  [
-   "whoosh",
-   10.1,
-   {}
-  ],
-  [
-   "whoosh",
-   14.1,
-   {}
-  ],
-  [
-   "whoosh",
-   18.9,
+   "thud",
+   1.9,
    {
-    "d": 0.6,
-    "g": 0.8
+    "g": 0.16
    }
   ],
   [
    "whoosh",
-   21.417,
-   {
-    "d": 0.6,
-    "g": 0.8
-   }
-  ],
-  [
-   "whoosh",
-   25.499,
-   {
-    "d": 0.6,
-    "g": 0.8
-   }
+   3.1,
+   {}
   ],
   [
    "pop",
-   28.499,
+   4.85,
+   {
+    "g": 0.25
+   }
+  ],
+  [
+   "whoosh",
+   7.0,
    {}
   ],
   [
    "whoosh",
-   29.538,
+   9.567,
+   {}
+  ],
+  [
+   "whoosh",
+   12.8,
+   {}
+  ],
+  [
+   "whoosh",
+   14.6,
+   {}
+  ],
+  [
+   "whoosh",
+   20.683,
    {
     "d": 0.6,
     "g": 0.8
@@ -362,7 +349,7 @@
   ],
   [
    "whoosh",
-   34.79,
+   25.855,
    {
     "d": 0.6,
     "g": 0.8
@@ -370,8 +357,25 @@
   ],
   [
    "whoosh",
-   39.0,
+   28.805,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   32.862,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   38.467,
    {}
   ]
- ]
+ ],
+ "capy": {}
 }
