@@ -1,7 +1,11 @@
-def soft(bpy): o=bpy.data.objects['bounce']; o.visible_glossy=False
-k=dict(tweak=soft,blend='v4/ep053/wT.blend',N=220,lock_objs=('sheet','dart*','jaw*'),lock=(1,220))
+def soft(bpy): bpy.data.objects['bounce'].visible_glossy=False
+def no(*who):
+    def g(bpy): soft(bpy); [setattr(o,'hide_render',True) for o in bpy.data.objects if o.name.startswith(who)]
+    return g
+k=lambda s,n,cam,**q:dict(dict(tweak=soft,blend=f'v4/ep053/w{s}.blend',N=n,lock_objs=('sheet',) if s=='S' else ('dart*',),lock=(1,n),grow=20,cam=lambda f,u:cam),**q)
 SHOTS=dict(
- A=dict(k,cam=lambda f,u:((.6,-18.5,4.6),(-.55,0,4.2),29,(0,-.3,4.),2.8)),
- W=dict(k,cam=lambda f,u:((2.2,-11.4,3.4),(.6,0,3.2),31,(.8,-.6,3.),2.6)),
- X=dict(k,cam=lambda f,u:((6.2,-7.2,1.5),(-.3,0,3.5),33,(1.,-.8,3.),2.6)),
- C=dict(k,cam=lambda f,u:((.6,-9.0,8.6),(-2.55,.2,7.2),31,(-2.8,0,7.5),2.6)))
+ X=k('S',165,((-.3,-6.9,1.6),(-.82,0,1.02),50,(-1.,0,1.3),2.8),tweak=no('Luna')),          # hook: Bob throws, it flops
+ L=k('P',180,((-.7,-5.0,1.55),(-1.45,0,1.20),54,(-1.7,-.1,1.4),2.3),tweak=no('Bob')),      # Luna throws the folded one
+ W=k('P',180,((.2,-9.6,1.9),(0,0,1.12),47,(0,-.1,1.3),3.0)),                              # right across; Bob ducks
+ F=k('P',180,((5.0,-2.7,1.35),(.4,-.1,1.22),42,(1.7,-.2,1.5),2.8)),                       # it comes at us over Bob
+ B=k('S',165,((-.2,-9.3,1.8),(0,0,1.05),47,(0,0,1.3),3.0)))                              # both look at the flat one
