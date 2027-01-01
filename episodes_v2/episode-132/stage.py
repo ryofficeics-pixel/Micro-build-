@@ -22,9 +22,9 @@ f0=lambda f,x,y:(0.,UP)
 yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
 GRIP=(60,74,46)
 TAKES=dict(
- P=dict(N=NS['P'],cast=dict(Bob=dict(clip='shrug2',start=lambda i:12+max(0,i)*.28,floor=f0,neck=.4,curl=GRIP,x=XBOB,y=.10,stand=(XBOB,.10),aim=-158,hold=bob_h('P'),lift=lambda f:4*sm(8,30,f)+5*sm(H0-2,H0+12,f)*(1-sm(H0+30,H0+50,f)),keys=lambda f:(-10+38*sm(H0+44,H0+60,f),-4+4*sm(60,100,f),0)),
+ P=dict(N=NS['P'],cast=dict(Bob=dict(clip='shrug2',start=lambda i:12+max(0,i)*.28,floor=f0,neck=.4,curl=GRIP,x=XBOB,y=.10,stand=(XBOB,.10),aim=-146,hold=bob_h('P'),lift=lambda f:4*sm(8,30,f)+5*sm(H0-2,H0+12,f)*(1-sm(H0+30,H0+50,f)),keys=lambda f:(8+20*sm(H0+44,H0+60,f),-4+4*sm(60,100,f),0)),
   Luna=dict(clip='scare2',start=idle(.25),floor=f0,neck=.4,curl=GRIP,x=XLU['P'],y=.16,stand=(XLU['P'],.16),aim=-22,hold=luna_p,carry=carry,lift=lambda f:3*sm(8,30,f)*(1-sm(H0,H0+6,f))-5*sm(H0,H0+9,f)*(1-sm(H0+24,H0+44,f)),keys=lambda f:(60*sm(85,145,f)+6-26*sm(H0+50,H0+66,f),-3,0)))),
- W=dict(N=NS['W'],cast=dict(Bob=dict(clip='shrug2',start=lambda i:12+max(0,i)*.25,floor=f0,neck=.4,curl=GRIP,x=XBOB,y=.10,stand=(XBOB,.10),aim=-158,hold=bob_h('W'),lift=lambda f:(5+3.5*tug(f))*sm(1,24,f)*(1-sm(188,210,f)),keys=lambda f:(-10+34*sm(204,222,f),-4+4*sm(60,100,f)+4*sm(200,220,f),0)),
+ W=dict(N=NS['W'],cast=dict(Bob=dict(clip='shrug2',start=lambda i:12+max(0,i)*.25,floor=f0,neck=.4,curl=GRIP,x=XBOB,y=.10,stand=(XBOB,.10),aim=-146,hold=bob_h('W'),lift=lambda f:(5+3.5*tug(f))*sm(1,24,f)*(1-sm(188,210,f)),keys=lambda f:(8+16*sm(204,222,f),-4+4*sm(60,100,f)+4*sm(200,220,f),0)),
   Luna=dict(clip='scare2',start=idle(.24),floor=f0,neck=.4,curl=dict(l=(6,8,6),r=(38,40,20)),x=XLU['W'],y=.16,stand=(XLU['W'],.16),aim=-48,hold=luna_w,lift=0,keys=lambda f:(60*sm(85,145,f)+22*sm(100,116,f)*(1-sm(196,214,f)),0,0)))))
 for T_ in TAKES.values():
     for c in T_['cast'].values(): c['keys']=yw(c['keys'],33)

@@ -1,11 +1,8 @@
 def soft(bpy):
     o=bpy.data.objects['bounce']; o.visible_glossy=False; o.visible_transmission=False
-def no(who):       # someone only half in the picture: leave them out of this shot
-    def g(bpy): soft(bpy); [setattr(o,'hide_render',True) for o in bpy.data.objects if o.name.startswith(who)]
-    return g
-k=dict(tweak=soft,blend='v4/ep146/wT.blend',N=500,lock_objs=('glider*','bar','tab*','pul*','spoke*'),lock=(1,500))
+k=lambda t,n,cam,**q:dict(dict(tweak=soft,blend=f'v4/ep146/w{t}.blend',N=n,lock_objs=('glider','band','stick'),lock=(1,n),grow=24,cam=cam if callable(cam) else (lambda f,u:cam)),**q)
 SHOTS=dict(
- A=dict(k,cam=lambda f,u:((1.2,-17.4,4.5),(-.25,-.2,2.75),33,(-.5,-.3,2.6),2.8)),
- W=dict(k,tweak=no(('Bob','Luna')),cam=lambda f,u:((.4,-9.8,3.9),(-3.75,-.1,1.75),34,(-3.4,0,1.9),2.8)),
- X=dict(k,tweak=no(('Bob','Luna')),cam=lambda f,u:((2.8,-11.6,3.4),(1.3,0,2.7),33,(-.6,0,3.2),2.8)),
- C=dict(k,tweak=no(('Bob','Luna')),cam=lambda f,u:((1.8,-9.8,4.4),(.1,.6,3.75),34,(-.9,1.0,4.3),2.8)))
+ X=k('B',300,((.05,-4.7,1.46),(.06,0,1.06),46,(.06,-.15,1.),2.5)),             # hook: the cups climb and float over
+ A=k('A',190,((.0,-4.3,1.30),(.0,0,.92),46,(0,-.15,.9),2.30)),                 # Bob throws: it drops
+ W=k('B',300,((-.62,-2.5,1.52),(-.66,0,1.26),46,(-.66,-.15,1.25),1.05)),       # Luna winds the band, pulls, lets go
+ D=k('B',300,((.92,-2.9,1.56),(.90,0,1.30),46,(.9,-.1,1.3),1.20)))             # it floats down into Bob's hands

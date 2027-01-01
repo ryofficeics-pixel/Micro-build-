@@ -37,11 +37,11 @@ def luna_h(f,Sm):
 f0=lambda f,x,y:(0.,UP)
 yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
 trip=lambda shot,f:(at_(shot,f)[0]-XS)/(XE-XS)      # 0 at the low end, 1 at the top: eyes follow
-bob=lambda **q:dict(dict(clip='shrug2',start=lambda i:12+max(0,i)*.25,floor=f0,neck=.4,curl=(16,20,14),x=.34,y=.37,stand=(.34,.37),aim=-104),**q)
-luna=lambda **q:dict(dict(clip='scare2',start=idle(.22),floor=f0,neck=.4,curl=(16,20,14),x=-.36,y=.34,stand=(-.36,.34),aim=-74),**q)
+bob=lambda **q:dict(dict(clip='shrug2',start=lambda i:12+max(0,i)*.25,floor=f0,neck=.4,curl=(16,20,14),x=.27,y=.345,stand=(.27,.345),aim=-104),**q)
+luna=lambda **q:dict(dict(clip='scare2',start=idle(.22),floor=f0,neck=.4,curl=(16,20,14),x=-.35,y=.315,stand=(-.35,.315),aim=-74),**q)
 TAKES=dict(
- B=dict(N=NS['B'],cast=dict(Bob=bob(hold=bob_h('B'),lift=-4,keys=lambda f:(2-22*trip('B',f)+14*sm(HIT['B']+14,HIT['B']+28,f),-11+7*sm(60,100,f)+8*trip('B',f)+14*sm(HIT['B']+14,HIT['B']+30,f),0)),Luna=luna(lift=0,keys=lambda f:(60*sm(85,145,f)+16-14*trip('B',f),-10-4*trip('B',f)+8*sm(HIT['B']+10,HIT['B']+26,f),0)))),
- L=dict(N=NS['L'],cast=dict(Bob=bob(hold=bob_h('L'),lift=-4,keys=lambda f:(2-24*trip('L',f),-11+7*sm(60,100,f)+12*trip('L',f),0)),Luna=luna(hold=luna_h,lift=lambda f:-3*sm(HIT['L']-34,HIT['L']-8,f),keys=lambda f:(60*sm(85,145,f)+16-16*trip('L',f)-6*sm(HIT['L']+16,HIT['L']+30,f),-10-6*trip('L',f)+14*sm(HIT['L']+14,HIT['L']+30,f),0)))))
+ B=dict(N=NS['B'],cast=dict(Bob=bob(hold=bob_h('B'),lift=-7,keys=lambda f:(2-22*trip('B',f)+14*sm(HIT['B']+14,HIT['B']+28,f),-11+7*sm(60,100,f)+8*trip('B',f)+14*sm(HIT['B']+14,HIT['B']+30,f),0)),Luna=luna(lift=0,keys=lambda f:(60*sm(85,145,f)+16-14*trip('B',f),-10-4*trip('B',f)+8*sm(HIT['B']+10,HIT['B']+26,f),0)))),
+ L=dict(N=NS['L'],cast=dict(Bob=bob(hold=bob_h('L'),lift=-7,keys=lambda f:(2-24*trip('L',f),-11+7*sm(60,100,f)+12*trip('L',f),0)),Luna=luna(hold=luna_h,lift=lambda f:-7*sm(HIT['L']-34,HIT['L']-8,f),keys=lambda f:(60*sm(85,145,f)+16-16*trip('L',f)-6*sm(HIT['L']+16,HIT['L']+30,f),-10-6*trip('L',f)+14*sm(HIT['L']+14,HIT['L']+30,f),0)))))
 for T_ in TAKES.values():
     for c in T_['cast'].values(): c['keys']=yw(c['keys'],33)
 bn=((-1.2,-6.4,4.2),(0,-.2,1.5),300)

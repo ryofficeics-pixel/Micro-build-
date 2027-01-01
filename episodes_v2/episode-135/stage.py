@@ -29,7 +29,7 @@ def hold_bob(f,Sm):
     o={}; lg=sm(LET-2,LET+8,f); w_=sm(LET+2,LET+18,f); nod=sm(250,272,f)
     for k,d in(('l',1),('r',-1)):
         a=HB+[0,0,TZ]; a[1]*=d; p=a+[-.006*math.sin(f*.3)*sm(40,80,f)-.035*lg,0,.0]
-        if k=='r': p=p*(1-w_)+np.array([-.86,-.34,1.50+.02*math.sin(f*.5)])*w_ if not nod else (np.array([-.86,-.34,1.50])*(1-nod)+np.array([-.80,-.20,1.02])*nod); fd=np.array([.90,0,-.35])*(1-w_)+np.array([.10+.35*math.sin(f*.5)*(1-nod),-.25,.95])*w_; n=np.array([0,1.,0])*(1-w_)+np.array([.55,-.80,.1])*w_
+        if k=='r': p=p*(1-w_)+np.array([-.70,-.24,1.46+.02*math.sin(f*.5)])*w_ if not nod else (np.array([-.70,-.24,1.46])*(1-nod)+np.array([-.80,-.20,1.02])*nod); fd=np.array([.90,0,-.35])*(1-w_)+np.array([.10+.35*math.sin(f*.5)*(1-nod),-.25,.95])*w_; n=np.array([0,1.,0])*(1-w_)+np.array([.55,-.80,.1])*w_
         else: fd=np.array([.90,0,-.35]); n=np.array([0,-1.,0])
         o[k]=(p,tuple(fd),tuple(n),1-sm(LET+10,LET+34,f)*(k=='l')-nod*.0)
     return o
@@ -43,7 +43,7 @@ TAKES=dict(
  A=dict(N=NS['A'],cast=dict(Bob=bob(x=-1.02,y=.06,stand=(-1.02,.06),aim=-18,hold=push,curl=(20,26,20),lift=lambda f:-9*sm(6,26,f)*(1-sm(GA[0]+30,GA[0]+56,f)),keys=lambda f:(-4-34*sm(118,134,f),-14+4*sm(60,100,f)+10*sm(118,136,f),0)),
   Luna=luna(x=.92,y=.26,stand=(.92,.26),aim=-142,lift=0,curl=(16,20,14),keys=lambda f:(60*sm(85,145,f),-8,0)))),
  H=dict(N=NS['H'],cast=dict(Bob=bob(x=-1.08,y=.0,stand=(-1.08,.0),aim=-8,hold=hold_bob,curl=dict(l=(64,78,50),r=(64,78,50)),lift=lambda f:3*sm(30,70,f)*(1-sm(LET-4,LET+10,f)),keys=lambda f:(-8-40*sm(LET-26,LET-12,f)*(1-sm(LET+16,LET+28,f))-38*sm(270,286,f),-10+4*sm(60,100,f)+8*sm(LET-26,LET-12,f)*(1-sm(LET+16,LET+28,f))+8*sm(270,286,f),0)),
-  Luna=luna(x=1.08,y=.0,stand=(1.08,.0),aim=188,hold=hold_luna,curl=(64,78,50),lift=lambda f:3*sm(30,70,f)*(1-sm(LET+4,LET+24,f)),keys=lambda f:(60*sm(85,145,f)+14*sm(LET+30,LET+46,f),-6,0)))))
+  Luna=luna(x=1.08,y=.0,stand=(1.08,.0),aim=216,hold=hold_luna,curl=(64,78,50),lift=lambda f:3*sm(30,70,f)*(1-sm(LET+4,LET+24,f)),keys=lambda f:(60*sm(85,145,f)-16+22*sm(LET+30,LET+46,f),-6,0)))))
 for T_ in TAKES.values():
     for c in T_['cast'].values(): c['keys']=yw(c['keys'],33)
 bn=((-1.2,-6.4,4.2),(0,-.2,1.5),300)
