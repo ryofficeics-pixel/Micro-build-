@@ -1,13 +1,15 @@
-STORY=[('A',1,120,[("Raw or boiled? Spin them and see.",["RAW OR BOILED?","*SPIN THEM AND SEE."])],None),
- ('W',1,130,[("Same twist. One spins, one drags.",["SAME TWIST.","ONE SPINS,","*ONE DRAGS."])],None),
- ('X',1,140,[("Now stop them both, and let go.",["NOW STOP THEM BOTH,","*AND LET GO."])],None),
- ('C',30,120,[("That one starts again. By itself.",["THAT ONE","STARTS AGAIN.","*BY ITSELF."])],None)]
-EXPL=[("Here's why. A boiled egg is solid. It all turns as one.",["HERE'S WHY.","BOILED IS SOLID.","*IT TURNS AS ONE."]),
- ("In a raw egg, your fingers only turn the shell.",["IN A RAW EGG,","YOUR FINGERS","*ONLY TURN","THE SHELL."]),
- ("The liquid inside lags behind, and holds it back.",["THE LIQUID","LAGS BEHIND,","*AND HOLDS IT BACK."]),
- ("Stop the shell, and the liquid keeps turning. Let go, and it drags the shell round again.",["STOP THE SHELL.","THE LIQUID","KEEPS TURNING.","LET GO.","*IT DRAGS THE SHELL","ROUND AGAIN."]),
- ("That's inertia. It's why soup keeps swirling after you stop stirring.",["THAT'S INERTIA.","SOUP KEEPS SWIRLING","*AFTER YOU","STOP STIRRING."]),
- ("Try it. Two eggs, a flat table, and a gentle spin.",["*TRY IT.","TWO EGGS,","A FLAT TABLE,","*A GENTLE SPIN."])]
-PAY=('X',20,110,"So which one is raw?",["SO WHICH ONE","*IS RAW?"])
-CHORDS=[[43,50,55,59],[45,52,57,60],[48,55,60,64],[41,48,53,57]]
-FX=[('thud','X0',.55,dict(g=.25)),('pop',4,3.0,{})]
+GAP=.85
+CAPY=dict()
+STORY=[('X',8,120,[("One egg is raw. But which one?",["ONE EGG IS RAW.","*BUT WHICH ONE?"])],None),
+ ('S',14,110,[("Luna has a test. Give both the same push.",["LUNA'S TEST:","*THE SAME PUSH."])],None),
+ ('E',34,120,[("The left one spins. The right one just drags along.",["LEFT ONE SPINS.","*RIGHT ONE DRAGS."])],None),
+ ('T',8,105,[("Now stop them both. And let go.",["STOP THEM BOTH...","*AND LET GO."])],None),
+ ('R',66,130,[("Whoa! Bob's egg starts again, all by itself!",["WHOA!","IT STARTS AGAIN,","*ALL BY ITSELF!"])],None)]
+EXPL=[("So what's inside? A boiled egg is solid. Push the shell, and all of it turns.",["WHAT'S INSIDE?","BOILED = SOLID.","*IT ALL TURNS."]),
+ ("A raw egg is full of liquid. The shell turns, but the liquid lags behind, and holds it back.",["RAW = LIQUID.","THE LIQUID LAGS","*AND HOLDS IT BACK."]),
+ ("Half a second later, the raw egg is only half as fast.",["HALF A SECOND LATER:","*HALF AS FAST."]),
+ ("And when you stop the shell, the liquid inside keeps turning. So it drags the shell along again.",["STOP THE SHELL:","THE LIQUID KEEPS GOING","*AND DRAGS IT ALONG."]),
+ ("Try it. Spin an egg, touch it for a second, and let go.",["TRY IT:","SPIN. TOUCH.","*LET GO."])]
+PAY=('T',138,75,"So Bob's egg was the raw one!",["BOB'S EGG","*WAS THE RAW ONE!"])
+CHORDS=[[48,55,60,64],[45,52,57,60],[41,48,53,57],[43,50,55,59]]
+FX=[('whoosh',1,.45,dict(g=.14)),('step',3,.95,dict(g=.2)),('chime',4,.9,dict(f=520,g=.2))]

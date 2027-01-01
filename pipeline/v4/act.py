@@ -58,7 +58,8 @@ for nm,c in TK['cast'].items():
         hs=lambda f:{s:(ux*(X_[f]-(0 if s==F_ else g))+np.array([0,q['y'],q['z']])-UP*.0+(-ux*(ux@np.array([0,q['y'],0]))),nz(ux*.45+UP*.75-sd*k*.25),nz(-sd*k-UP*.15)) for s,k in(('l',1),('r',-1))}
         P,i=move(arm,bo,cl_,c['start'],T,floor=mk(c.get('floor')),hands=hs,**kw); D['haul_x']=(X_*ux[0])[SET:]; print('  rope path',D['haul_x'][::15].round(2))
     if c.get('grip'):      # both fists hold lines overhead: (forward, half gap, up) from the middle of the shoulders
-        a_,g_,u_=c['grip']; Sm=gf(np.array([(Q['upperarm_l'][:3,3]+Q['upperarm_r'][:3,3])/2 for Q in P]),2,axis=0); ac=np.array([Q['upperarm_l'][:3,3]-Q['upperarm_r'][:3,3] for Q in P]); ac=gf(ac*[1,1,0],3,axis=0); ac/=np.linalg.norm(ac,axis=1)[:,None]; fw_=np.cross(ac,UP)
+        a_,g_,u_,*ax_=c['grip']; Sm=gf(np.array([(Q['upperarm_l'][:3,3]+Q['upperarm_r'][:3,3])/2 for Q in P]),2,axis=0); ac=np.array([Q['upperarm_l'][:3,3]-Q['upperarm_r'][:3,3] for Q in P]); ac=gf(ac*[1,1,0],3,axis=0); ac/=np.linalg.norm(ac,axis=1)[:,None]; ac=ac if not ax_ else np.tile(np.array(ax_[0],float),(len(ac),1));      # 4th value: direction right->left fist of a bar that cannot turn
+        fw_=np.cross(ac,UP)
         P,i=move(arm,bo,cl_,c['start'],T,floor=mk(c.get('floor')),hands=lambda f:{s:(Sm[f]+fw_[f]*a_+ac[f]*g_*k+UP*u_,UP*.9+fw_[f]*.25,fw_[f]) for s,k in(('l',1),('r',-1))},**kw)
     if c.get('hold'):      # hands on anything: hold(f, shoulders)->{'l':(palm point, finger direction, palm normal[, weight 0..1])}, f in take frames; 0 hands the arm back to the capture
         Sm=gf(np.array([(Q['upperarm_l'][:3,3]+Q['upperarm_r'][:3,3])/2 for Q in P]),3,axis=0); P,i=move(arm,bo,cl_,c['start'],T,floor=mk(c.get('floor')),hands=lambda f:c['hold'](f-SET+1,Sm[f]),**kw)

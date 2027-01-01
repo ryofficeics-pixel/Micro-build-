@@ -75,7 +75,7 @@ TAKES=dict(
 bn=((-1.2,-6.6,4.2),(0,-.2,1.0),300)
 SHOTS={s:dict(N=NS[s],who=['Bob','Luna'],bounce=bn) for s in TAKES}
 def set_(G):
-    K=Kit(G); K.park(); K.closeup(4.6); shot=G['shot']; F0,T=K.F0,K.T
+    K=Kit(G); K.park(); shot=G['shot']; F0,T=K.F0,K.T
     w1=K.wood('beech',(.50,.29,.13),(.76,.52,.29)); w2=K.wood('walnut',(.16,.075,.035),(.33,.17,.08)); brass=K.mat('brass',(.80,.55,.20),.25,metal=1)
     up=shot in('H','U')      # hill or valley: the same bent board, the other way up
     def bent(r0,r1,hw,name,m,q=QE,n=90,cz=0.,s=1):
@@ -95,13 +95,12 @@ def set_(G):
     for x,z in P_:
         for y in(-HW+.07,HW-.07): K.cyl(f'leg{x:.1f}{y:.1f}',.055,z+.02,(x,y,(z+.02)/2),w2)
         K.cyl(f'bar{x:.1f}',.035,2*HW-.12,(x,0,.16),w2,(pi/2,0,0))
-    if not up: K.box('foot',(.9,2*HW,.05),(0,0,.022),w2,.015)
     m,t,p=K.nt('marble'); n=t.nodes.new; k=t.links.new; tc=n('ShaderNodeTexCoord'); w=n('ShaderNodeTexWave'); w.inputs['Scale'].default_value=1.2; w.inputs['Distortion'].default_value=5; w.inputs['Detail'].default_value=2; k(tc.outputs['Object'],w.inputs['Vector']); r=n('ShaderNodeValToRGB'); e=r.color_ramp.elements; e[0].position=.35; e[0].color=(.02,.10,.42,1); e[1].position=.55; e[1].color=(.85,.83,.78,1); k(w.outputs[0],r.inputs[0]); k(r.outputs[0],p.inputs['Base Color']); p.inputs['Roughness'].default_value=.06; p.inputs['Coat Weight'].default_value=1
     o=K.lathe('marble',[(RM*math.sin(v),-RM*math.cos(v)) for v in np.linspace(0,pi,48)],m,n=72)
     def pos(f):
         i=min(max(f,1),NS[shot])-1
         if shot=='H': x,z,a_=H_[i]; return (x,0,z),(0,a_,.3)
-        if shot=='U': return (1.95,-1.05,RM),(.4,2.1,.3)
+        if shot=='U': return (1.62,-1.2,RM),(.4,2.1,.3)
         q=(VQ if shot=='V' else PQ)[i]; x,z=vp(q); return (x,0,z),(0,-q*LV/RM,.3)
     K.key(o,pos)
 def faces(G,shot):

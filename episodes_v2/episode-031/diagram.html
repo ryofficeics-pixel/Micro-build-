@@ -7,8 +7,7 @@ const ball=(x,y,a)=>{disc(x,y,MB,BL,INK,7);X.save();X.translate(x,y);X.rotate(a)
 const inV=(x,y,q,r=560)=>{let L=r-20-MB,p=[x+L*Math.sin(q),y-r+L*Math.cos(q)];ball(p[0],p[1],-q*L/MB);return p},onH=(x,y,q,r=560)=>{let L=r+20+MB,p=[x+L*Math.sin(q),y+r-L*Math.cos(q)];ball(p[0],p[1],q*L/MB);return p};
 const who=(k,i,x,y,H)=>{let L=IMG[k],m=L[i%L.length],w=m.width*H/m.height;X.drawImage(m,x-w/2,y-H,w,H)};
 function draw(R){bg(R);play(R,[
- (r,d,k)=>{head('ON A HILL: EVERY WAY IS DOWN',S(0,.3,R));hill(540,700);table(1000);who('A',0,540,1000,0.01);
-  al(k(.04,.14)*(1-k(.40,.48)),()=>{arrow(470,620,250,700,GRN,20);arrow(610,620,830,700,GRN,20);txt('down',240,620,58,GRN);txt('down',840,620,58,GRN)});
+ (r,d,k)=>{head('ON A HILL: EVERY WAY IS DOWN',S(0,.3,R));hill(540,700);table(1000);  al(k(.04,.14)*(1-k(.40,.48)),()=>{arrow(470,620,250,700,GRN,20);arrow(610,620,830,700,GRN,20);txt('down',240,620,58,GRN);txt('down',840,620,58,GRN)});
   let q=.006+.60*k(.5,.97)**3,p=onH(540,700,q);al(k(.36,.44)*(1-k(.52,.6)),()=>{arrow(330,636,478,640,INK,18);txt('tiny nudge',300,570,54,INK)});al(k(.62,.70),()=>{arrow(p[0],p[1],p[0],p[1]+190,RED,20);txt('gravity',p[0]+ (p[0]>760?-150:150),p[1]+210,54,RED)})},
  (r,d,k)=>{head('IN A VALLEY: EVERY WAY IS UP',S(0,.4,r));valley(540,960);table(1030);
   al(k(.06,.18)*(1-k(.5,.58)),()=>{arrow(450,830,240,740,GRN,20);arrow(630,830,840,740,GRN,20);txt('up',210,660,58,GRN);txt('up',870,660,58,GRN)});

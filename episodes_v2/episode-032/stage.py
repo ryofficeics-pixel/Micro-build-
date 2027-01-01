@@ -1,34 +1,73 @@
-"""Ep 32: steel and cork on threads of the same length swing together; a thread a quarter as long swings twice as fast. Both solved with air drag, shown SLOW times slower. Units: 1 = 4 cm; z 0 = desk."""
-import sys,math,os,numpy as np; sys.path.insert(0,'pipeline/v4'); import props; from props import Kit,smooth as sm
-BOOKS=[]; DESK_Z=0.; TOP=0.; HR=2.75; XP=1.12; RB=.20; LL=2.0; SLOW=4.; A0=.46; START=12
-who=dict(Bob=('ep005:K',(-2.05,-1.35,0,-55),0),Luna=('ep009:U',(2.05,-1.30,0,-140),0)); bn=((-1.2,-6.6,4.2),(0,-.2,1.2),300)
-SHOTS={s:dict(N=n,who=['Bob','Luna'],cast=who,bounce=bn) for s,n in(('H',160),('T',150))}
-MASS=dict(steel=7850,cork=200)
-def swing(L,rho,f0=START,n=240):
-    """pendulum with quadratic air drag on the ball; L in units. angle'' = -g/L sin - drag/m"""
-    l=L*.04; r=RB*.04; m=rho*4/3*math.pi*r**3; k=.5*1.2*.47*math.pi*r*r/m; q,w=-A0,0.; dt=1/30/SLOW/40; out=[]
-    for f in range(-39,n-39):
-        out.append(q)
-        if f<f0: continue
-        for _ in range(40): w+=(-9.81/l*math.sin(q)-k*l*w*abs(w))*dt; q+=w*dt
-    return np.array(out)
+"""Ep 32: who swings faster, heavy Bob or light Luna? On ropes of the same length it is a tie; on a rope a quarter as long Luna swings twice as fast.
+Takes: B Bob shows his muscles, D both hang from a bar. Scenes: B boast, Q two swings started at different times (the question), R started together, T Luna's short rope.
+Each swing is a solved pendulum (any weight: the same), shown SLOW times slower; the whole person turns about the ring in the beam. Units: 1 = 4 cm; z 0 = desk."""
+import sys,math,os,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm
+BOOKS=[]; DESK_Z=0.; TOP=0.; SLOW=3.; PZ=5.45; L1=4.0; L2=L1/4; XB,XL=.95,-.95; A0=.40      # height of the rings, pendulum lengths (ring to the middle of the body), sides, largest angle
+NS=dict(B=130,D=230); N3=dict(Q=130,R=215,T=230); pi=math.pi; fl=lambda f,x,y:(0.,np.array([0,0,1.]))
+def swing(L,f0,a=A0,n=420):
+    """pendulum from rest at angle a on frame f0 (may be before the scene starts); angle on frames -60.."""
+    q,w=a,0.; Q=[]; l=L*.04; dt=1/30/SLOW/20
+    for f in range(f0,f0+n):
+        Q.append(q)
+        for _ in range(20): w+=-9.81/l*math.sin(q)*dt; q+=w*dt
+    return lambda f:Q[int(f)-f0]
+START=dict(Q=(-96,-96-27),R=(-76,-76),T=(-76,-76))
+ang={s:(swing(L1,a),swing(L2 if s=='T' else L1,b)) for s,(a,b) in START.items()}              # Bob, Luna
+def muscles(f,Sm):      # both arms up, fists beside the head; he pumps them twice
+    k=.5-.5*math.cos(max(0,f-26)*2*pi/36) if f>26 else 0.; w=sm(4,24,f)
+    return {h:(Sm+np.array([s*(.47-.05*k),-.06,.25+.05*k]),(-s*.45,.05,1.),(-s,.25,-.35),w) for h,s in(('l',1),('r',-1))}
+TAKES=dict(
+ B=dict(N=NS['B'],cast=dict(Bob=dict(clip='shrug2',start=lambda i:12+max(0,i)*.8,x=.55,y=-1.5,stand=(.55,-1.5),aim=-96,floor=fl,neck=.4,curl=(70,80,58),hold=muscles,keys=lambda f:(-34*(sm(56,70,f)-sm(104,118,f)),2,0)),
+                            Luna=dict(clip='hat1',start=lambda i:46+max(0,i)*.72,x=-1.05,y=-1.05,stand=(-1.05,-1.05),aim=-58,floor=fl,neck=.3,keys=lambda f:(18,0,0)))),
+ D=dict(N=NS['D'],cast=dict(Bob=dict(clip='hang1',start=lambda i:893+27*(1-math.cos(max(0,i)*2*pi/128)),x=0,y=0,air=1,at=(0,0,1.05),aim=-90,neck=.35,curl=(74,84,62),grip=(.05,.21,.44,(1,0,0)),keys=lambda f:(-38*(sm(30,46,f)-sm(92,106,f)+sm(150,164,f)),4,0)),
+                            Luna=dict(clip='hang2',start=lambda i:300+30*(1-math.cos(max(0,i)*2*pi/112)),x=0,y=0,air=1,at=(0,0,1.0),aim=-90,neck=.35,curl=(74,84,62),grip=(.05,.19,.42,(1,0,0)),keys=lambda f:(36*(sm(12,28,f)-sm(70,84,f)+sm(120,134,f)),4,0)))))
+bn=((-1.4,-6.6,4.6),(0,-.2,2.4),330)
+def carry(shot,who):
+    g=ang[shot][0 if who=='Bob' else 1]
+    def f_(f):      # turn about the x axis through the ring
+        q=g(f); c,s=math.cos(q),math.sin(q); M=np.eye(4); M[1:3,1:3]=[[c,-s],[s,c]]; p=np.array([0,0,PZ,1.]); M[:3,3]=p[:3]-(M@np.array([0,0,PZ,0]))[:3]; return M
+    return f_
+def hang(nm):       # height of the middle of the fists and of the body in the take
+    d=np.load(os.environ['MB_V2_WORK']+'/v4/ep032/perf_D.npz',allow_pickle=True); n=list(d[nm+'_names']); P=d[nm+'_pose'][int(d['PRE']):]; g=lambda k:P[:,n.index(k),:3,3]
+    return sum(.4*g('hand_'+q)+.6*g('middle_01_'+q) for q in 'lr').mean(0)/2,g('pelvis').mean(0)+[0,0,.12]
+def place(nm,L): h,c=hang(nm); return PZ-L-c[2],h[2]-c[2]                                     # how much the take is lifted, fists above the middle of the body
+SHOTS=dict(B=dict(N=NS['B'],who=['Bob','Luna'],bounce=bn))
+try:
+    for s in N3:
+        zb,zl=place('Bob',L1)[0],place('Luna',L2 if s=='T' else L1)[0]; o=dict(Q=60,R=0,T=0)[s]
+        SHOTS[s]=dict(N=N3[s],who=['Bob','Luna'],bounce=bn,cast=dict(Bob=('ep032:D',(XB,0,zb,0),o,'grip'),Luna=('ep032:D',(XL,0,zl,0),o,'grip')),carry=dict(Bob=carry(s,'Bob'),Luna=carry(s,'Luna')))
+except FileNotFoundError: pass
 def set_(G):
-    K=Kit(G); bpy=K.bpy; shot=G['shot']; K.park(); wd=K.wood('beech',(.50,.30,.14),(.76,.55,.32),axis=2,rough=.5,scale=1.); wx=K.wood('beechx',(.50,.30,.14),(.76,.55,.32),axis=0,rough=.5,scale=1.); st=K.mat('steelball',(.72,.73,.75),rough=.10,metal=1); th=K.mat('thread',(.80,.76,.66),rough=.9); br=K.mat('brass',(.80,.58,.24),rough=.25,metal=1)
-    m,t,p=K.nt('corkball'); n=t.nodes.new; k=t.links.new; tc=n('ShaderNodeTexCoord'); vo=n('ShaderNodeTexVoronoi'); vo.inputs['Scale'].default_value=9; k(tc.outputs['Object'],vo.inputs['Vector']); r=n('ShaderNodeValToRGB'); e=r.color_ramp.elements; e[0].color=(.26,.13,.05,1); e[0].position=.05; e[1].color=(.62,.40,.20,1); e[1].position=.45; k(vo.outputs[0],r.inputs[0]); k(r.outputs[0],p.inputs['Base Color']); p.inputs['Roughness'].default_value=.85
-    K.cyl('rail',.10,5.1,(0,0,HR+.06),wx,(0,math.pi/2,0),bev=.03)
-    for x in(-2.35,2.35): K.cyl(f'post{x:.0f}',.11,HR,(x,0,HR/2),wd,bev=.02); K.box(f'foot{x:.0f}',(.42,1.7,.12),(x,0,.06),wx,.03)
-    ball=[(0,-RB)]+[(RB*math.cos(u),RB*math.sin(u)) for u in np.linspace(-1.5,1.5,34)]+[(0,RB)]
-    S=[('steel',-XP,LL,st,'steel')]+([('cork',XP,LL,m,'cork')] if shot=='H' else [('short',XP,LL/4,st,'steel')])
-    for nm,x,L,mt,rho in S:
-        q=swing(L,MASS[rho]); zp=HR-.05
-        b=K.lathe('ball'+nm,[(a,z-L) for a,z in ball],mt,(x,0,zp),64); c=K.lathe('line'+nm,[(.011,-L+RB+.03),(.011,-L*.5),(.011,0)],th,(x,0,zp),10); h=K.lathe('eye'+nm,[(0,-L+RB-.02),(.05,-L+RB-.02),(.05,-L+RB+.05),(.02,-L+RB+.07),(0,-L+RB+.07)],br,(x,0,zp),24); K.cyl('knot'+nm,.115,.07,(x,0,HR+.06),th,(0,math.pi/2,0),bev=.02)
-        for o in(b,c,h):
-            o.rotation_mode='XYZ'
-            for i in range(K.T): o.rotation_euler=(0,-q[min(i,len(q)-1)],0); o.keyframe_insert('rotation_euler',frame=K.F0+i)
+    K=Kit(G); K.park(); shot=G['shot']; F0,T=K.F0,K.T
+    w1=K.wood('beech',(.50,.29,.13),(.76,.52,.29),axis=2); w2=K.wood('beechx',(.50,.29,.13),(.76,.52,.29),axis=0); wd=K.wood('walnut',(.16,.075,.035),(.33,.17,.08)); st=K.mat('steel',(.66,.67,.69),rough=.2,metal=1); cord=K.mat('cord',(.80,.74,.62),rough=.9,bump=(60,.4))
+    K.cyl('beam',.14,4.9,(0,0,PZ+.26),w2,(0,pi/2,0),.03)
+    for x in(-2.25,2.25):
+        K.box(f'post{x:.0f}',(.24,.24,PZ+.26),(x,0,(PZ+.26)/2),w1,.03); K.box(f'foot{x:.0f}',(.34,2.3,.14),(x,0,.07),wd,.03)
+        for s in(-1,1): K.box(f'brace{x:.0f}{s}',(.10,.12,1.2),(x,s*.40,.55),w1,.02,rot=(s*.62,0,0))
+    for nm,x in(('Bob',XB),('Luna',XL)):
+        L=L2 if (shot=='T' and nm=='Luna') else L1; h,c=hang(nm); zf=PZ-L+(h[2]-c[2]) if shot!='B' else PZ-L+.72; hw=.36 if nm=='Bob' else .33
+        g=ang[shot][0 if nm=='Bob' else 1] if shot!='B' else (lambda f:0.)
+        for s in(-1,1): K.cyl(f'eye{nm}{s}',.05,.10,(x+s*hw,0,PZ+.10),st,None,.01,20)
+        fy=(h[1]-c[1]) if shot!='B' else 0.
+        o=[K.cyl('bar'+nm,.030,2*hw+.16,(0,0,0),wd,(0,pi/2,0),.01,24)]+[K.cyl(f'cord{nm}{s}',.016,PZ-zf+.06,(0,0,0),cord,None,.002,12) for s in(-1,1)]
+        for i,b in enumerate(o):
+            def pos(f,i=i,g=g,zf=zf,x=x,hw=hw):
+                q=g(f); r=PZ-zf; d=r if i==0 else r/2; X=x+(0 if i==0 else (-hw if i==1 else hw)); return (X,d*math.sin(q),PZ-d*math.cos(q)),((q,pi/2,0) if i==0 else (q,0,0))
+            K.key(b,pos)
+        print('SWING',shot,nm,'fists z',round(zf,2),'feet about',round(PZ-L-.95,2))
 def faces(G,shot):
-    face,eyes,blink=G['face'],G['eyes'],G['blink']; w=lambda *a:list(a); T=shot=='T'
-    face('Bob',dict(browInnerUp=w((1,.4),(40,.7),(108,.5)),eyeWide=w((1,.1),(40,.5),(108,.3)),jawOpen=w((1,.02),(50,.18),(100,.05)),mouthSmile=w((1,.3),(54,.15),(120,.5)),eyeBlink=blink([10,74,108,138])))
-    face('Luna',dict(browInnerUp=w((1,.2),(46,.4),(108,.3)),mouthSmile=w((1,.3),(50,.6),(100,1.)),eyeBlink=blink([12,62,98,133])))
+    face,b=G['face'],G['blink']; w=lambda *a:list(a); N=NS['B'] if shot=='B' else N3[shot]
+    if shot=='B':
+        face('Bob',dict(mouthSmile=w((1,.7),(60,1.),(N,.9)),jawOpen=w((1,.05),(40,.18),(70,.04)),browOuterUpLeft=w((1,.5),(N,.8)),browOuterUpRight=w((1,.3),(N,.5)),eyeSquint=w((1,.3),(N,.45)),cheekPuff=w((30,.0),(60,.25),(90,.0)),eyeBlink=b([18,71,112])))
+        face('Luna',dict(mouthSmile=w((1,.3),(60,.8),(N,.9)),browInnerUp=w((1,.3),(50,.5)),eyeSquint=w((1,.1),(60,.4)),jawOpen=w((50,.0),(66,.15),(90,.03)),eyeBlink=b([30,84,120])))
+    elif shot=='Q':
+        face('Bob',dict(mouthSmile=w((1,.8),(N,.9)),jawOpen=w((1,.15),(50,.3),(90,.1)),browOuterUpLeft=w((1,.4),(N,.4)),eyeBlink=b([22,80])))
+        face('Luna',dict(mouthSmile=w((1,.8),(N,1.)),jawOpen=w((1,.1),(40,.3),(80,.12)),eyeBlink=b([35,92])))
+    elif shot=='R':
+        face('Bob',dict(mouthSmile=w((1,.8),(40,.6),(64,.0)),browInnerUp=w((40,.1),(66,.9),(N,.8)),eyeWide=w((40,.0),(62,.6),(120,.3),(165,.6),(N,.3)),jawOpen=w((40,.05),(62,.38),(100,.12),(150,.1),(168,.34),(200,.1)),mouthFrown=w((64,.0),(90,.5),(N,.6)),eyeBlink=b([20,58,110,150,190])))
+        face('Luna',dict(mouthSmile=w((1,.7),(60,1.),(N,1.)),jawOpen=w((1,.1),(50,.3),(90,.1),(140,.35),(180,.12)),eyeSquint=w((1,.2),(60,.5)),eyeBlink=b([28,74,133,181])))
+    else:
+        face('Bob',dict(mouthSmile=w((1,.0),(120,.1),(190,.8),(N,.9)),browInnerUp=w((1,.6),(N,.7)),eyeWide=w((1,.4),(60,.6),(N,.2)),jawOpen=w((1,.1),(50,.4),(90,.15),(200,.35)),eyeBlink=b([16,70,124,188])))
+        face('Luna',dict(mouthSmile=w((1,1.),(N,1.)),jawOpen=w((1,.3),(30,.5),(60,.25),(110,.5),(160,.3),(N,.45)),eyeSquint=w((1,.5),(N,.5)),eyeBlink=b([25,66,112,170,214])))
 if __name__=='__main__':
-    for L,m in((LL,'steel'),(LL,'cork'),(LL/4,'steel')):
-        q=swing(L,MASS[m],0,1200)[39:]; z=np.where((q[:-1]<0)&(q[1:]>=0))[0]; print(L*4,'cm',m,'period real s',round((z[1]-z[0])/30/SLOW,3),'swing after 5 s shown',round(np.abs(q[130:170]).max(),3))
+    for L in(L1,L2): print('length cm',L*4,'real s per swing',round(2*pi*math.sqrt(L*.04/9.81),2),'frames',round(2*pi*math.sqrt(L*.04/9.81)*30*SLOW,1))
