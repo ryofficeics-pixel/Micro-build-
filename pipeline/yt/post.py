@@ -38,7 +38,7 @@ def finished(): return [n for n, c in rows() if c[4].startswith('done')]
 def details(c, n):
     row = dict(rows())[n]; own = c.get('episode', {}).get(str(n), {}); j = EP / f'episode-{n:03d}/ep.json'
     lines = [american(x) for x in (own.get('lines') or [x[1] for x in json.loads(j.read_text())['vo']])]
-    hook = lines[0]; k = next((i for i, x in enumerate(lines) if x.startswith("Here's why")), 1)
+    hook = lines[0]; k = next((i for i, x in enumerate(lines) if x.startswith(("Here's why", 'So what changed', 'So why'))), 1)
     why = [re.sub(r"^Here's why[.:]\s*", '', x) for x in lines[k:]]; why = [x for x in why if x]
     tryit = [i for i, x in enumerate(why) if x.startswith('Try it')]; t = tryit[0] if tryit else len(why)
     law = american(own.get('law', row[3])); law = law[0].upper() + law[1:]

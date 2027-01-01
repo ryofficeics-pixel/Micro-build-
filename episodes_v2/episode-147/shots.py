@@ -5,7 +5,7 @@ def no(*who):       # someone only half in the picture: leave them out of this s
     return g
 def S(sc,N,cam,mv=(),**k): return dict(dict(tweak=soft,blend=f'v4/ep147/w{sc}.blend',N=N,lock=(1,N),lock_objs=('stream','bottle*','sheet','drops','drip*','shelf','clamp','eye','bar','pulley*')+tuple(mv),cam=lambda f,u:cam),**k)
 SHOTS=dict(
- X=S('R',170,((-1.3,-8.6,1.5),(.15,-.2,2.30),43,(.2,-.9,1.4),3.2)),                 # hook: the bottle above him, water raining down, he ducks
+ X=S('R',170,((-1.3,-8.6,1.5),(.15,-.2,2.30),43,(.2,-.9,1.4),3.2),tweak=no('Luna')),                 # hook: the bottle above him, water raining down, he ducks
  N=S('R',170,((.9,-5.2,3.95),(.02,0,3.42),62,(0,-.1,3.7),2.6),tweak=no('Bob','Luna')),   # the neck: too narrow for the stream
  F=S('C',130,((.55,-5.1,1.42),(1.02,-1.7,1.32),56,(1.02,-1.85,1.5),2.0),tweak=no('Luna')),   # soaked
  L=S('C',130,((-3.1,-6.6,1.25),(-1.05,-.7,1.95),46,(-1.75,-1.2,1.4),3.0),tweak=no('Bob')),    # Luna: down!

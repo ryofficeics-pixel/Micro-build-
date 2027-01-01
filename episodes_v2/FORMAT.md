@@ -8,6 +8,19 @@
 
 **Premise:** Luna and Bob are thumb-sized in a human-sized world. An everyday object is a giant obstacle. A real physical law gets them past it.
 
+## Character-led style (operator approved 2026-12-31 on Ep 147; every new or remade episode)
+1. Luna or Bob has a problem, and one of them does the experiment with their own hands or body. They cause what happens; they do not watch it.
+2. Story: try, fail, idea, physics solves it, both react.
+3. At least one close-up of a face that reacts. People large in the picture in at least half of the animated shots; captions never on a face or on the person acting (`CAPY`).
+4. Three ideas in the explainer, not six: why it failed, what changed, one number, then the home test. `GAP=.85` between lines.
+5. New movement in every episode: captured clips picked for the action, never the old standing takes `ep005:K` / `ep009:U`. No two neighbouring episodes with the same story pattern, camera plan or opening.
+6. The explainer uses cut-outs of this episode's own people (`run/cutout.py`, `run/cutlight.py`, folder `epNNN/cut`).
+7. Posture: `posture.py` on every take. Standing people: back 8-20 degrees, neck in line. Look at the side view.
+8. Clothes: `run/cloth.sh` (simulates, then `vestfix.py`). Look at the chest and shoulders at full size.
+9. Never below Ep 147. Look at the whole video before sending it.
+
+Which older episodes are remade: `REMAKE.md`.
+
 | Part | Length | Job |
 |---|---|---|
 | Hook | 0-3 s | Danger on frame 0. Narrator asks the question. |
