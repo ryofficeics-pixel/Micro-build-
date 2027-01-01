@@ -81,7 +81,7 @@ def move(arm,boots,clip,start,N,x0=0,y0=0,heading=0.,speed=1.,floor=None,curl=(2
                 for i,fi in enumerate(('_01','_02','_03')):
                     if b_.endswith(fi) and b_[:-3] in('index','middle','ring','pinky'):
                         u=T0['middle_01'+s]-T0['hand'+s]; pa=T0['index_01'+s]-T0['pinky_01'+s]; ax=Rp@nz(pa)*(1 if s=='_r' else -1); sg=PALM[s]; ex=dict(index=.7,middle=.95,ring=1.1,pinky=1.2)[b_[:-3]]
-                        Rp=rv(ax,math.radians(curl[i]*ex)*sg)@Rp
+                        Rp=rv(ax,math.radians((curl[s[1]] if isinstance(curl,dict) else curl)[i]*ex)*sg)@Rp
                 if n in ADD: Rp=Rp@ADD[n]
                 M[:3,:3]=Rp@R0[n]; M[:3,3]=P[p][:3,3]+(P[p][:3,:3]@R0[p].T)@(T0[n]-T0[p]); P[n]=M; continue
             R=G[n][f]@A[n]
