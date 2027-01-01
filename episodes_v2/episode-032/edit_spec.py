@@ -11,6 +11,6 @@ EXPL=[("So why was it a tie? Bob is heavier, so gravity pulls him harder.",["WHY
  ("So only the rope counts. A long rope means a long, slow path.",["ONLY THE ROPE COUNTS.","*LONG ROPE = SLOW."]),
  ("Make the rope four times shorter, and every swing takes half the time.",["4 TIMES SHORTER:","*HALF THE TIME."]),
  ("Try it. Hang your keys on a string, and swing them. Then make the string short.",["TRY IT:","KEYS ON A STRING.","*THEN MAKE IT SHORT."])]
-PAY=('T',135,90,"Heavy or light? The rope decides!",["HEAVY OR LIGHT?","*THE ROPE DECIDES!"])
+PAY=('T',130,95,"Heavy or light? The rope decides!",["HEAVY OR LIGHT?","*THE ROPE DECIDES!"])
 CHORDS=[[43,50,55,59],[48,55,60,64],[45,52,57,60],[41,48,53,57]]
 FX=[('whoosh',0,.9,dict(g=.10)),('whoosh',2,1.2,dict(g=.10)),('whoosh',4,1.0,dict(g=.12)),('chime',5,1.2,dict(f=520,g=.2))]

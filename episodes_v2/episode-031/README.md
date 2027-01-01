@@ -1,4 +1,7 @@
-# Ep 31 (v2) "The marble that comes back": stable balance
+# Ep 31: Why won't this marble stay on top? (remake, character-led)
 
-Solved: a 1.6 cm marble rolling without slipping in a glass bowl (6.2 cm inner radius). angle'' = -5g/(7L) sin(angle), with rolling loss. On the turned-over bowl the sign flips; the marble starts 0.1 rad (6 degrees) off the top, leaves the glass where the curve drops away faster than it can follow, lands and rolls on. Both shown 3 times slower.
-Chosen: the loss rate in the bowl, and the bounce of the landing.
+- Story: Bob hugs a marble on top of a hill and lets go; it rolls off every time. Luna flips the hill into a valley. Now they shove the marble to and fro and it always comes back to the middle.
+- Physics: unstable and stable balance. The marble's path on the hill and in the valley is solved (rolling, with friction), pushes are short kicks at the frames where a hand touches it.
+- Number: 1 mm off the top, and it is gone in under a second (solved: 0.8 s).
+- Home test: a marble in a bowl, and on the bowl turned over.
+- Sets H (hill), U (upset / idea), V (valley), P (settled).
