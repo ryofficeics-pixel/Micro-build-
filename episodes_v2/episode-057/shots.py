@@ -1,8 +1,10 @@
-def soft(bpy):
-    o=bpy.data.objects['bounce']; o.visible_glossy=False; o.visible_transmission=False; c=bpy.context.scene.cycles; c.transmission_bounces=max(c.transmission_bounces,14); c.max_bounces=max(c.max_bounces,16)
-k=dict(tweak=soft,blend='v4/ep057/wT.blend',N=260,lock_objs=('water?','stream?','egg?'),lock=(1,260),grow=30)
+def soft(bpy): bpy.data.objects['bounce'].visible_glossy=False
+sm=lambda a,b,f:(lambda t:t*t*(3-2*t))(min(1,max(0,(f-a)/(b-a))))
+k=lambda s,n,cam,**q:dict(dict(tweak=soft,blend=f'v4/ep057/w{s}.blend',N=n,lock_objs=('egg',) if s=='A' else ('egg','stick','pail','heap','grains'),lock=(1,n),grow=20,cam=cam if callable(cam) else (lambda f,u:cam)),**q)
+def rise(f,u): z=.55+.45*sm(118,160,f); return ((.35,-3.5,z+.10),(.05,0,z),40,(.1,-.3,z),4.)      # follows the egg
 SHOTS=dict(
- A=dict(k,cam=lambda f,u:((-.3,-14.8,4.4),(0,0,2.35),30,(0,-.6,2.2),2.8)),
- W=dict(k,cam=lambda f,u:((.6,-10.4,3.2),(.05,0,2.1),31,(0,-.4,2.),2.8)),
- X=dict(k,cam=lambda f,u:((2.1,-8.4,3.0),(1.3,0,2.15),32,(1.35,-.4,2.1),2.4)),
- C=dict(k,cam=lambda f,u:((.7,-7.6,2.5),(.15,-.6,1.0),32,(.1,-1.0,.9),2.2)))
+ X=k('A',150,((.35,-5.6,2.05),(-.30,0,1.18),48,(-.5,0,1.3),2.8)),              # hook: the arm is too short
+ S=k('B',250,((-.25,-5.8,2.15),(.10,0,1.40),52,(.3,0,1.6),2.8)),               # Luna tips in the salt
+ R=k('B',250,((.35,-5.0,2.30),(-.35,0,1.30),48,(-.4,0,1.4),2.8)),              # Bob stirs
+ E=k('B',250,rise),                                                          # the egg leaves the floor
+ C=k('B',250,((.75,-3.9,2.10),(-.62,0,1.50),43,(-.8,0,1.6),2.3)))              # Bob and his egg
