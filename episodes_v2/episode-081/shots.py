@@ -1,11 +1,9 @@
 def soft(bpy):
     o=bpy.data.objects['bounce']; o.visible_glossy=False; o.visible_transmission=False
-def no(who):       # someone only half in the picture: leave them out of this shot
-    def g(bpy): soft(bpy); [setattr(o,'hide_render',True) for o in bpy.data.objects if o.name.startswith(who)]
-    return g
-k=dict(tweak=soft,blend='v4/ep081/wT.blend',N=363,lock_objs=('wire*','tw*'),lock=(1,363),grow=34)
+k=lambda s,n,cam,**q:dict(dict(tweak=soft,blend=f'v4/ep081/w{s}.blend',N=n,lock_objs=('wire',),lock=(1,n),grow=30,cam=cam if callable(cam) else (lambda f,u:cam)),**q)
 SHOTS=dict(
- A=dict(k,every=True,zoom=(1,1.03,0.25,0.45),cam=lambda f,u:((-0.32,-10.22,3.41),(0.00,0.00,1.45),31,(0,-.7,1.2),2.8)),
- W=dict(k,cam=lambda f,u:((1.08,-9.59,3.14),(-0.05,0.00,1.40),29,(0,-.7,1.2),2.6)),
- X=dict(k,every=True,zoom=(1,1.03,0,0.45),cam=lambda f,u:((-1.9,-6.0,2.9),(-1.25,0,1.30),35,(-1.3,-.4,1.2),2.4)),
- C=dict(k,every=True,tweak=no(('Bob','Luna')),cam=lambda f,u:((.6,-6.0,2.7),(1.28,0,1.20),35,(1.3,-.4,1.2),2.4)))
+ X=k('M',255,((-.35,-4.1,1.75),(.10,0,1.16),47,(.1,0,1.1),2.6)),              # hook: it spins
+ P=k('P',170,((.45,-4.0,1.8),(-.10,0,1.16),47,(-.2,0,1.1),2.6)),              # no magnet: nothing
+ M=k('M',255,((.10,-2.5,1.45),(.02,0,1.02),42,(0,0,1.0),1.8)),                # magnet under it, let go
+ C=k('M',255,((-.55,-3.7,1.65),(.14,0,1.20),45,(.1,0,1.1),2.4)),              # both look
+ B=k('M',255,((.60,-3.2,1.65),(-.22,0,1.36),43,(-.4,0,1.5),2.0)))             # Bob's motor

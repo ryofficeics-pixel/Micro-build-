@@ -1,11 +1,9 @@
 def soft(bpy):
-    o=bpy.data.objects['bounce']; o.visible_glossy=False; o.visible_transmission=False; c=bpy.context.scene.cycles; c.transmission_bounces=max(c.transmission_bounces,12); c.max_bounces=max(c.max_bounces,14)
-def no(who):       # someone only half in the picture: leave them out of this shot
-    def g(bpy): soft(bpy); [setattr(o,'hide_render',True) for o in bpy.data.objects if o.name.startswith(who)]
-    return g
-k=dict(tweak=soft,blend='v4/ep083/wT.blend',N=290,lock=(1,290))
+    o=bpy.data.objects['bounce']; o.visible_glossy=False; o.visible_transmission=False; c=bpy.context.scene.cycles; c.transmission_bounces=max(c.transmission_bounces,14); c.max_bounces=max(c.max_bounces,16)
+k=lambda s,n,cam,**q:dict(dict(tweak=soft,blend=f'v4/ep083/w{s}.blend',N=n,lock_objs=('comb','tooth*','woolpad') if s=='R' else ('jet','pond','mugwater','comb','tooth*'),lock=(1,n),grow=24,cam=cam if callable(cam) else (lambda f,u:cam)),**q)
 SHOTS=dict(
- A=dict(k,cam=lambda f,u:((-0.29,-10.96,4.01),(0.05,0.00,2.85),31,(0,-.5,2.6),2.8)),
- W=dict(k,cam=lambda f,u:((1.15,-10.03,3.56),(0.10,0.00,2.85),32,(0,-.5,2.6),2.6)),
- X=dict(k,cam=lambda f,u:((-.7,-6.2,3.5),(.12,0,3.15),35,(-.1,0,3.1),2.4)),
- C=dict(k,tweak=no(('Luna',)),cam=lambda f,u:((-.9,-7.6,3.2),(-.10,-.1,1.55),35,(-.1,-.3,1.5),2.4)))
+ X=k('W',265,((.30,-4.3,1.8),(-.08,0,1.24),47,(0,0,1.2),2.6)),                # hook: the stream bends
+ N=k('N',150,((-.45,-4.2,1.85),(-.06,0,1.22),47,(-.1,0,1.2),2.6)),            # plain comb: nothing
+ R=k('R',130,((.20,-3.4,1.85),(-.06,0,1.28),45,(0,0,1.2),2.2)),               # rubs it on wool
+ W=k('W',265,((-.10,-2.6,1.55),(-.05,0,1.08),43,(0,0,1.1),2.0)),              # close: out of the mug
+ B=k('W',265,((-.75,-3.5,1.7),(.16,0,1.30),43,(.3,0,1.3),2.0)))               # again, both laugh
