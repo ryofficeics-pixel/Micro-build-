@@ -16,9 +16,9 @@ Uploads: 2 a day; Ep 31 about 15 January 2027. Stay ahead of them.
 | 42 | Pinhole box | Luna's box camera: Bob waves and dances upside down; she pulls the paper back by hand | in work |
 | 43 | Shadow size | A giant behind Bob: his own shadow. Luna walks the flashlight back and forth; Bob flexes | in work |
 | 44 | Water glass xylophone | Bob can't play a song on four equal glasses; with water he and Luna are a band | in work |
-| 45 | Bottle flute |  |  |
-| 46 | Spoon bell |  |  |
-| 48 | Two metronomes |  |  |
+| 45 | Bottle flute | Bob blows into his bottle: nothing. Luna blows across hers and it sings; then Bob's sings too, lower | in work |
+| 46 | Spoon bell | Luna hears church bells through a string, Bob only a clink; they swap places | in work |
+| 48 | Two metronomes | Bob conducts three metronomes, nobody follows; Luna puts their board on cans and they agree | in work |
 | 50 | Hover disc (was dry ice puck) |  |  |
 | 53 | Paper plane |  |  |
 | 54 | Paper helicopter |  |  |

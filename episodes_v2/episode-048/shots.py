@@ -1,7 +1,11 @@
 def soft(bpy): o=bpy.data.objects['bounce']; o.visible_glossy=False
-k=dict(tweak=soft,blend='v4/ep048/wT.blend',N=330,lock_objs=('board','can*','met*','rod*','weight*','pivot*'),lock=(1,330))
+def no(*who):
+    def g(bpy): soft(bpy); [setattr(o,'hide_render',True) for o in bpy.data.objects if o.name.startswith(who)]
+    return g
+k=lambda s,n,cam,**q:dict(dict(tweak=soft,blend=f'v4/ep048/w{s}.blend',N=n,lock_objs=('board','can*','met*','rod*','weight*','pivot*'),lock=(1,n),cam=lambda f,u:cam),**q)
 SHOTS=dict(
- A=dict(k,cam=lambda f,u:((-.5,-11.4,3.6),(0,0,1.85),30,(0,-.4,2.),2.8)),
- W=dict(k,zoom0=(1.03,1.09,0.5,0.45),zoom1=(1.09,1.13,0.22,0.45),cam=lambda f,u:((.6,-7.2,3.6),(0,0,2.45),30,(0,-.4,2.5),2.4)),
- X=dict(k,cam=lambda f,u:((2.5,-5.3,1.7),(1.15,-.3,1.35),31,(1.35,-.9,1.1),2.2)),
- C=dict(k,zoom=(1,1,0.5,0.45),cam=lambda f,u:((-.9,-9.2,3.0),(0,0,2.15),30,(0,-.4,2.2),2.6)))
+ X=k('U',160,((-1.3,-8.8,1.75),(-.28,0,1.0),48,(-.6,-.3,1.3),3.0)),                       # hook: Bob conducts, nobody follows
+ L=k('T',330,((1.9,-5.2,1.35),(1.05,0,.98),52,(1.3,-.1,1.),2.4),tweak=no('Bob')),         # Luna nudges the board on its cans
+ C=k('T',330,((0,-4.7,1.75),(0,0,1.25),50,(0,-.2,1.3),2.0),tweak=no('Bob','Luna')),       # closer and closer together
+ B=k('T',330,((-.5,-4.9,1.55),(-1.45,-.2,1.18),54,(-1.9,-.35,1.5),2.3),tweak=no('Luna')), # Bob hears it
+ W=k('T',330,((.3,-9.0,1.9),(-.05,0,1.05),49,(0,-.3,1.3),3.0)))                           # the band
