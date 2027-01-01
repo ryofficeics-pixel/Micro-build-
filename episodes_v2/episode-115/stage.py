@@ -1,6 +1,6 @@
 """Ep 115: Bob stands on wet sand. Luna lets water in from below: the sand turns runny and he sinks, but only to the waist. Water off: the sand locks, and a hard pull does nothing. Water on again: he leans back, and floats up flat.
 Scene S. Units: people 1.7 tall; z 0 = floor; sand and deck at ZS."""
-import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,tank
+import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,idle,smooth as sm,tank
 BOOKS=[]; DESK_Z=0.; TOP=0.; UP=np.array([0,0,1.]); N=360; NS=dict(S=N); G=245.; ZS,XP,HX,HY=1.08,-.42,1.30,.62; XM=0.; RHO=2.0      # sand level; pool: middle, half sizes; Bob; sand is twice as heavy as he is
 ON1,OFF,PULL,REL=20,98,(112,142),192; DK=XP+HX+.05      # water on, off; the pull; water on again; edge of the deck
 quick=lambda f:max(sm(ON1,ON1+14,f)*(1-sm(OFF-4,OFF+8,f)),sm(REL-2,REL+10,f))
@@ -55,7 +55,7 @@ f0=lambda f,x,y:(0.,UP)
 yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
 TAKES=dict(S=dict(N=N,cast=dict(
  Bob=dict(clip='shrug2',start=lambda i:12+max(0,i)*.20,floor=f0,neck=.4,curl=dict(l=(16,20,16),r=(48,62,38)),x=0,y=Y0,stand=(0,Y0),aim=-22,hold=bob_h,carry=carry,lift=lambda f:-3*sm(H0,H1,f)*(1-sm(REL-4,REL+10,f))+4*sm(REL+4,REL+40,f),keys=lambda f:(4-30*sm(ON1+14,ON1+30,f)*(1-sm(OFF-10,OFF+4,f))-34*sm(REL+70,REL+96,f),-4-12*sm(ON1+6,ON1+20,f)*(1-sm(ON1+40,ON1+58,f))+4*sm(60,100,f)+8*sm(H0,H1,f)*(1-sm(REL-4,REL+10,f))+10*sm(REL+70,REL+96,f)*0,0)),
- Luna=dict(clip='scare2',start=lambda i:150+max(0,i)*.19,floor=f0,neck=.4,curl=dict(l=(62,76,50),r=(30,40,24)),x=XL,y=.05,stand=(XL,.05),aim=196,hold=luna_h,carry=deck,lift=lambda f:5*sm(H0,H1,f)*(1-sm(REL-20,REL-4,f))+2.5*jerk(f),keys=lambda f:(56*sm(85,145,f)-14*sm(1,ON1,f)*(1-sm(ON1+4,ON1+20,f))+16*sm(REL+80,REL+100,f),-8-4*sm(ON1+20,ON1+44,f)-6*sm(REL+30,REL+70,f),0)))))
+ Luna=dict(clip='scare2',start=idle(.19),floor=f0,neck=.4,curl=dict(l=(62,76,50),r=(30,40,24)),x=XL,y=.05,stand=(XL,.05),aim=196,hold=luna_h,carry=deck,lift=lambda f:5*sm(H0,H1,f)*(1-sm(REL-20,REL-4,f))+2.5*jerk(f),keys=lambda f:(56*sm(85,145,f)-14*sm(1,ON1,f)*(1-sm(ON1+4,ON1+20,f))+16*sm(REL+80,REL+100,f),-8-4*sm(ON1+20,ON1+44,f)-6*sm(REL+30,REL+70,f),0)))))
 for T_ in TAKES.values():
     for c in T_['cast'].values(): c['keys']=yw(c['keys'],33)
 bn=((-1.2,-6.4,4.2),(0,-.2,2.2),300)

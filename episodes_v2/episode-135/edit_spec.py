@@ -1,14 +1,15 @@
-STORY=[('C',290,95,[("How can string hold up a road?",["HOW CAN STRING","*HOLD UP A ROAD?"])],None),
- ('W',1,150,[("Two thin roads. Only one has strings.",["TWO THIN ROADS.", "*ONLY ONE HAS STRINGS."])],None),
- ('X',150,125,[("Blue truck first. The road gives up.",["BLUE TRUCK FIRST.","*THE ROAD GIVES UP."])],None),
- ('X',270,140,[("Now the yellow one. This road hangs on strings.",["NOW THE YELLOW ONE.","*THIS ROAD HANGS","ON STRINGS."])],None),
- ('A',335,120,[("It hardly moves. The truck rolls across!",["IT HARDLY MOVES.", "*IT ROLLS ACROSS!"])],None)]
-EXPL=[("Here's why. A thin road bends easily. But a string is hard to tear.",["HERE'S WHY.","EASY TO BEND,","*HARD TO TEAR."]),
- ("So every bit of the road hangs from its own little string.",["EVERY BIT HANGS","*FROM ITS OWN STRING."]),
- ("The little strings pull on the big cable. The cable pulls on the towers.",["LITTLE STRINGS","PULL THE CABLE.","*THE CABLE PULLS","THE TOWERS."]),
- ("The towers get squeezed straight down. Wood and steel are good at that.",["TOWERS GET SQUEEZED.","*THEY'RE GOOD AT IT."]),
- ("And the ends? They're tied to the ground. Or both towers would fall inward.",["THE ENDS ARE TIED","*TO THE GROUND."]),
- ("The longest bridges in the world work like this. One spans two kilometers in one leap.",["THE LONGEST BRIDGES:","*2 KILOMETERS","IN ONE LEAP."])]
-PAY=('A',395,85,"Would you walk across?",["*WOULD YOU","WALK ACROSS?"])
+GAP=.85
+CAPY=dict()
+STORY=[('X',84,90,[("Can string hold up a road?",["CAN STRING","*HOLD UP A ROAD?"])],None),
+ ('A',24,110,[("A thin road, and a truck. Oh no. Stuck!",["A THIN ROAD.","A TRUCK.","*STUCK!"])],None),
+ ('H',20,110,[("Now the road hangs on two cables. Bob and Luna hold the ends.",["TWO CABLES.","BOB AND LUNA","*HOLD THE ENDS."])],None),
+ ('C',104,80,[("And the truck rolls right across!",["*THE TRUCK ROLLS","RIGHT ACROSS!"])],None),
+ ('W',172,125,[("But then Bob waves. Oh, Bob!",["BUT THEN","BOB WAVES...","*OH, BOB!"])],None)]
+EXPL=[("So how does it work? A thin road bends easily. But a string is very hard to tear.",["EASY TO BEND.","*HARD TO TEAR."]),
+ ("So every bit of the road hangs on its own little string. They pull on the cable, and the cable pulls on the towers.",["EVERY BIT HANGS.","THE STRINGS PULL","THE CABLE,","*THE CABLE PULLS","THE TOWERS."]),
+ ("And the ends? They must be tied to the ground. Let go of one, and it all falls down!",["THE ENDS ARE TIED","TO THE GROUND.","*LET GO?","IT ALL FALLS!"]),
+ ("The longest bridges in the world work like this. One of them leaps two kilometers!",["THE LONGEST BRIDGES:","*2 KILOMETERS","IN ONE LEAP!"]),
+ ("Try it! Two chairs, two strings, and a strip of paper.",["*TRY IT!","TWO CHAIRS,","TWO STRINGS,","*A STRIP OF PAPER."])]
+PAY=('H',60,100,"Would you walk across?",["*WOULD YOU","WALK ACROSS?"])
 CHORDS=[[45,52,57,60],[41,48,53,57],[48,55,60,64],[43,50,55,59]]
-FX=[('hum',0,.2,dict(f=110,d=2.6,g=.3)),('hum',2,.2,dict(f=110,d=3.,g=.3)),('hum',3,.2,dict(f=120,d=3.6,g=.3)),('hum',4,.1,dict(f=120,d=3.,g=.25))]
+FX=[('hum',0,.1,dict(f=120,d=2.6,g=.25)),('hum',1,(38-24)/30,dict(f=110,d=1.8,g=.28)),('hum',2,.2,dict(f=120,d=3.,g=.25)),('hum',3,.1,dict(f=120,d=2.2,g=.25)),('whoosh',4,(206-172)/30,dict(d=.4,g=.22,f=340)),('thud',4,(218-172)/30,dict(g=.5)),('rustle',4,(219-172)/30,dict(d=.5,g=.25))]

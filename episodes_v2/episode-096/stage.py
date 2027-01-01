@@ -1,6 +1,6 @@
 """Ep 96: Bob lets a steel ball go as high as the loop: it falls off near the top. Luna points higher up. From half as high again the ball makes it all the way round, upside down, into the cup.
 Scenes: H (too low), L (higher). Units: 1 = 4 cm; z 0 = desk. The track is worked out at four times its size and then made smaller."""
-import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,tight
+import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,idle,smooth as sm,tight
 BOOKS=[]; DESK_Z=0.; TOP=0.; N=190; SLOW=5.; G=245.; RB=.15; RHO=1.05; ZL=1.25; RA,AN=1.5,math.radians(64); XEND=2.45; YO=.27      # ball; loop radius for the ball's middle; height of the lowest point of its path; ramp: arc and slope; end; half of the sideways shift through the loop
 H1,H2=2.0*RHO,3.05*RHO; REL1=REL2=44; LOSS=.035; HTOP=3.35*RHO      # start heights above the lowest point; releases; energy lost per unit of way, as a share of g
 ZEX=lambda x: -.26*(np.asarray(x)/XEND)**1.5      # the way out falls gently
@@ -50,7 +50,7 @@ def cheer(f,Sm): u=sm(146,164,f); return {'l':(Sm+np.array([-.10,-.24,.17+.035*m
 f0=lambda f,x,y:(0.,UP)
 yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
 bob=lambda s,**q:dict(dict(clip='shrug2',start=lambda i:12+max(0,i)*.28,x=XB[s],y=.10,stand=(XB[s],.10),aim=-10,floor=f0,neck=.4,curl=(24,42,36),hold=let(s),lift=lambda f:-9+6*sm(REL1+10,REL1+34,f)),**q)
-luna=lambda **q:dict(dict(clip='scare2',start=lambda i:150+max(0,i)*.25,x=XL,y=.06,stand=(XL,.06),aim=182,floor=f0,neck=.4),**q)
+luna=lambda **q:dict(dict(clip='scare2',start=idle(.25),x=XL,y=.06,stand=(XL,.06),aim=182,floor=f0,neck=.4),**q)
 TAKES=dict(
  H=dict(N=NS['H'],cast=dict(Bob=bob('H',keys=lambda f:(8-46*sm(140,158,f),-4+4*sm(60,100,f)-8*sm(REL1+14,REL1+40,f)+12*sm(138,156,f),0)),Luna=luna(hold=point,curl=(4,60,54),keys=lambda f:(60*sm(85,145,f),-5-4*sm(REL1+20,REL1+50,f)+6*sm(124,140,f),0)))),
  L=dict(N=NS['L'],cast=dict(Bob=bob('L',keys=lambda f:(8-46*sm(160,176,f),4+2*sm(60,100,f)-14*sm(REL1+14,REL1+40,f)+14*sm(156,172,f),0)),Luna=luna(hold=cheer,curl=(50,64,46),keys=lambda f:(60*sm(85,145,f)+30*sm(160,176,f),-3-6*sm(REL1+20,REL1+50,f)+8*sm(150,166,f),0)))))

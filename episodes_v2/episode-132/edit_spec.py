@@ -1,15 +1,15 @@
-STORY=[('C',146,95,[("Can a tiny bead hold up a giant weight?",["CAN A TINY BEAD HOLD","*A GIANT WEIGHT?"])],None),
- ('W',1,155,[("Two weights, two ropes. On each other end, a wooden bead.",["TWO WEIGHTS.","TWO ROPES.","ON EACH OTHER END,","*A WOODEN BEAD."])],None),
- ('A',142,105,[("Whoosh! Half a turn can't hold it.",["*WHOOSH!","HALF A TURN","CAN'T HOLD IT."])],None),
- ('X',190,115,[("Blue goes round three more times. And holds!",["BLUE GOES ROUND","THREE MORE TIMES.","*AND HOLDS!"])],None),
- ('C',290,115,[("It's two hundred times heavier than the bead.",["*200 TIMES","HEAVIER THAN","THE BEAD."])],None)]
-EXPL=[("Here's why. The rope presses on the post, and the post grips the rope.",["HERE'S WHY.","*THE POST GRIPS","THE ROPE."]),
- ("Every bit of the way round takes away a part of the pull.",["EVERY BIT TAKES","*A PART OF THE PULL."]),
- ("And the next bit takes a part of what is left. So the pull melts away.",["THEN A PART OF","WHAT IS LEFT.","*THE PULL MELTS AWAY."]),
- ("On this post, one full turn makes the pull more than six times smaller.",["ONE FULL TURN:","*6 TIMES SMALLER."]),
- ("Three and a half turns: seven hundred times. So one sailor can hold a ship.",["3 AND A HALF TURNS:","*700 TIMES!"]),
- ("Try it. Wind a string round a broomstick, and let a friend pull.",["TRY IT:","A STRING,","*A BROOMSTICK."])]
-PAY=('A',300,110,"How many turns would you need to hold a car?",["HOW MANY TURNS","*TO HOLD A CAR?"])
+GAP=.85
+CAPY=dict()
+STORY=[('X',48,90,[("Can two fingers beat Bob?",["CAN TWO FINGERS","*BEAT BOB?"])],None),
+ ('P',16,105,[("On a plain rope? No chance!",["A PLAIN ROPE?","*NO CHANCE!"])],None),
+ ('W',18,100,[("But now the rope goes three times round a post.",["NOW THREE TIMES","*ROUND A POST."])],None),
+ ('C',76,90,[("Bob pulls and pulls. She holds it with two fingers!",["BOB PULLS...","*SHE HOLDS IT WITH","TWO FINGERS!"])],None),
+ ('D',160,90,[("Where did all his strength go?",["WHERE DID HIS","*STRENGTH GO?"])],None)]
+EXPL=[("So where did it go? Into the post! The rope presses on it, and the post grips the rope.",["INTO THE POST!","*IT GRIPS","THE ROPE."]),
+ ("Every bit of the way round takes a part of the pull. And the next bit takes a part of what is left.",["EVERY BIT TAKES","A PART.","THEN A PART OF","*WHAT IS LEFT."]),
+ ("One full turn makes the pull six times smaller. Three turns? Almost three hundred times!",["1 TURN:","6 TIMES SMALLER.","3 TURNS:","*ALMOST 300 TIMES!"]),
+ ("That's how one sailor can hold a whole ship.",["ONE SAILOR","*HOLDS A SHIP."]),
+ ("Try it! Wind a string round a broomstick, and let a friend pull.",["*TRY IT!","A STRING,","A BROOMSTICK,","*A FRIEND."])]
+PAY=('W',110,100,"How many turns would you need to hold a car?",["HOW MANY TURNS","*TO HOLD A CAR?"])
 CHORDS=[[43,50,55,59],[45,52,57,60],[48,55,60,64],[41,48,53,57]]
-FX=[('whoosh',2,8/30,dict(d=.6,g=.3,f=360)),('thud',2,15/30,dict(g=.4)),('hum',3,.2,dict(f=120,d=2.8,g=.3)),('hum',4,.2,dict(f=130,d=2.6,g=.3))]
-CAPY=dict(X=290)      # above the drums, so Luna stays visible
+FX=[('rustle',0,(62-48)/30,dict(d=.3,g=.2)),('rustle',0,(84-48)/30,dict(d=.3,g=.2)),('whoosh',1,(54-16)/30,dict(d=.6,g=.26,f=340)),('rustle',1,(58-16)/30,dict(d=.8,g=.28)),('rustle',2,(40-18)/30,dict(d=.3,g=.2)),('rustle',2,(62-18)/30,dict(d=.3,g=.2)),('rustle',3,(84-76)/30,dict(d=.3,g=.22)),('rustle',3,(118-76)/30,dict(d=.3,g=.22)),('chime',3,(130-76)/30,dict(f=523,g=.16))]

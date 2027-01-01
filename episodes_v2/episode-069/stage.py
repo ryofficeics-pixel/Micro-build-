@@ -1,6 +1,6 @@
 """Ep 69: Bob wants to fan a thermometer colder. He waves like mad: not one degree. Luna pours a little water on the cloth round the bulb. Bob fans again, and the red column falls seven degrees.
 Scenes: F (fanning it dry), P (Luna pours), G (fanning it wet; the column in time lapse, two minutes). Units: 1 = 4 cm; z 0 = desk."""
-import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,tight
+import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,idle,smooth as sm,tight
 BOOKS=[]; DESK_Z=0.; TOP=0.; UP=np.array([0,0,1.]); NS=dict(F=150,P=135,G=235); G_=245/900; HBL=.50; BZ=.98; Z5,PER=1.34,.052; TA,RH=22.,45.      # room 22 C at 45 % humidity; block, bulb, height of the 5-degree mark, units per degree
 TW=TA*math.atan(.151977*(RH+8.313659)**.5)+math.atan(TA+RH)-math.atan(RH-1.676331)+.00391838*RH**1.5*math.atan(.023101*RH)-4.686035      # wet-bulb temperature, Stull 2011
 XB,XL=-1.58,1.00; zt=lambda T:Z5+(T-5)*PER; P0,P1=34,84      # when the water runs
@@ -27,11 +27,11 @@ f0=lambda f,x,y:(0.,UP)
 yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
 def bob(shot,**q):
     a,b=RUN[shot]; return dict(dict(clip='shrug2',start=lambda i:12+max(0,i)*.3,x=XB,y=0,stand=(XB,0),aim=0,floor=f0,neck=.4,curl=(56,70,40),hold=fan(shot),lift=lambda f:-3-3.5*math.sin(W_*(f-a)-1.2)*sm(a,a+8,f)*(1-sm(b-8,b,f))),**q)
-luna=lambda **q:dict(dict(clip='scare2',start=lambda i:150+max(0,i)*.3,x=XL,y=.05,stand=(XL,.05),aim=180,floor=f0,neck=.4),**q)
+luna=lambda **q:dict(dict(clip='scare2',start=idle(.3),x=XL,y=.05,stand=(XL,.05),aim=180,floor=f0,neck=.4),**q)
 TAKES=dict(
  F=dict(N=NS['F'],cast=dict(Bob=bob('F',keys=lambda f:(-46*sm(122,138,f),10-6*sm(122,138,f),0)),Luna=luna(x=XL+.15,stand=(XL+.15,.05),keys=lambda f:(56*sm(70,125,f),-9+10*sm(116,136,f),0)))),
  P=dict(N=NS['P'],cast=dict(Bob=bob('P',keys=lambda f:(0,2-4*sm(30,50,f),0)),Luna=luna(y=-.14,stand=(XL-.08,-.14),x=XL-.08,curl=(24,30,18),hold=hold_cup,lift=-9,keys=lambda f:(56*sm(70,125,f),-10+10*sm(P1+6,P1+24,f),0)))),
- G=dict(N=NS['G'],cast=dict(Bob=bob('G',keys=lambda f:(-48*sm(196,214,f),10+4*sm(60,120,f)-4*sm(150,170,f),0)),Luna=luna(x=XL+.15,stand=(XL+.15,.05),start=lambda i:150+max(0,i)*.25,hold=clap,keys=lambda f:(60*sm(85,145,f),-8+8*sm(CL[1]-20,CL[1],f),0)))))
+ G=dict(N=NS['G'],cast=dict(Bob=bob('G',keys=lambda f:(-48*sm(196,214,f),10+4*sm(60,120,f)-4*sm(150,170,f),0)),Luna=luna(x=XL+.15,stand=(XL+.15,.05),start=idle(.25),hold=clap,keys=lambda f:(60*sm(85,145,f),-8+8*sm(CL[1]-20,CL[1],f),0)))))
 TAKES['G']['cast']['Bob']['lift']=(lambda l:lambda f:l(f)-9*sm(146,166,f)*(1-sm(190,208,f)))(TAKES['G']['cast']['Bob']['lift'])
 for T_ in TAKES.values():
     for c in T_['cast'].values(): c['keys']=yw(c['keys'],33)

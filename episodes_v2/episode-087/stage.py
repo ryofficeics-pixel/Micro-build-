@@ -1,6 +1,6 @@
 """Ep 87: Bob swings his hammer at a piece of firewood: it does not care. Then a thin steel wedge stands on it. He hits that three times: the wedge pushes the wood apart sideways, a crack runs ahead of it, and the log falls in two.
 Scenes: H (hammer on wood), W (hammer on wedge). Units: 1 = 4 cm; z 0 = desk."""
-import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,tight
+import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,idle,smooth as sm,tight
 BOOKS=[]; DESK_Z=0.; TOP=0.; UP=np.array([0,0,1.]); NS=dict(H=150,W=285); SLOW=3.; G=245.; ZB=.30; RW,LW=.20,.50; WH,WY=.30,.20; WT=WH/7.25; E_,GC=8e9,1200.; HA=RW*.78*.04      # chopping block, log (radius, length); wedge: height, width, thickness at the top; stiffness and toughness of wood; mean thickness of a half
 HITS=dict(H=[46,96],W=[48,100,152]); YB=.76; XL=1.22; LHN=.40; HDH=.16      # blows; hammer: handle, head
 crack=lambda d: (3*E_*(d*.04)**2*HA**3/(16*GC))**.25/.04      # crack length when the wood is held d apart
@@ -46,7 +46,7 @@ yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 3
 bump=lambda shot,f: sum(math.exp(-(f-h)/6.) for h in HITS[shot] if f>=h)
 up_=lambda shot,f: hammer(shot,f)[1]/math.radians(104) if hammer(shot,f)[1]>0 else 0.
 bob=lambda s,**q:dict(dict(clip='shrug2',start=lambda i:12+max(0,i)*.28,x=0,y=YB,stand=(0,YB),aim=-90,floor=f0,neck=.4,curl=(48,62,46),hold=swing(s)),**q)
-luna=lambda **q:dict(dict(clip='scare2',start=lambda i:150+max(0,i)*.25,x=XL,y=.10,stand=(XL,.10),aim=184,floor=f0,neck=.4),**q)
+luna=lambda **q:dict(dict(clip='scare2',start=idle(.25),x=XL,y=.10,stand=(XL,.10),aim=184,floor=f0,neck=.4),**q)
 TAKES=dict(
  H=dict(N=NS['H'],cast=dict(Bob=bob('H',lift=lambda f:-15+13*up_('H',f)+9*sm(112,136,f),keys=lambda f:(0,-10+6*up_('H',f)+10*sm(112,130,f),0)),Luna=luna(keys=lambda f:(56*sm(85,145,f),-6+2*sm(110,130,f),0)))),
  W=dict(N=NS['W'],cast=dict(Bob=bob('W',start=lambda i:12+max(0,i)*.25,lift=lambda f:-9+9*up_('W',f)+6*sm(H3+20,H3+44,f),keys=lambda f:(-20*sm(H3+6,H3+12,f)*(1-sm(H3+22,H3+32,f))+22*sm(H3+28,H3+40,f)*(1-sm(H3+66,H3+82,f)),-8+4*up_('W',f)+4*sm(60,100,f)+4*sm(H3+66,H3+86,f),0)),Luna=luna(hold=ears,lift=2,keys=lambda f:(60*sm(85,145,f)+36*sm(H3+70,H3+88,f),-8+6*sm(H3+50,H3+70,f),0)))))

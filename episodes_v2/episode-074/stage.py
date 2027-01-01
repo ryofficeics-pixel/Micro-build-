@@ -1,6 +1,6 @@
 """Ep 74: Bob twists the lid of a little jar with all he has: stuck. Luna tips a pail of hot water over the lid, only the lid. Bob takes the same grip, and now it turns. He lifts it off: sweets!
 Scenes: T (Bob strains), W (hot water), O (it opens). Units: 1 = 4 cm; z 0 = desk."""
-import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,tight
+import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,idle,smooth as sm,tight
 BOOKS=[]; DESK_Z=0.; TOP=0.; UP=np.array([0,0,1.]); NS=dict(T=150,W=150,O=225); RJ,HJ,RL,HL,ZL=.30,1.06,.262,.145,.985; HS=.36; XB,XL=-.43,1.02; G2=.045      # jar, lid, height of the lid's lower edge, Luna's step
 AS=12e-6; GROW=2*RL*.04*AS*(65-22)*1000      # how much wider a 65 C lid is, mm
 S1,S2,LF=(24,46),(58,80),(94,122)      # two turns, then the lid comes off
@@ -24,11 +24,11 @@ def hold_pail(f,Sm): c,q=pail(f); return {s:(c+np.array([0,k*(RK+.012),-.02]),(-
 f0=lambda f,x,y:(0.,UP); fs=lambda f,x,y:(HS,UP)
 yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
 bob=lambda **q:dict(dict(clip='shrug2',start=lambda i:12+max(0,i)*.3,x=XB,y=0,stand=(XB,0),aim=0,floor=f0,neck=.4),**q)
-luna=lambda **q:dict(dict(clip='scare2',start=lambda i:150+max(0,i)*.3,x=XL,y=.05,stand=(XL,.05),aim=180,floor=f0,neck=.4),**q)
+luna=lambda **q:dict(dict(clip='scare2',start=idle(.3),x=XL,y=.05,stand=(XL,.05),aim=180,floor=f0,neck=.4),**q)
 TAKES=dict(
  T=dict(N=NS['T'],cast=dict(Bob=bob(curl=(26,34,20),hold=twist,lift=lambda f:-15+5*strain(f)+12*sm(108,122,f),keys=lambda f:(-46*sm(122,138,f)+7*strain(f)*math.sin(f*.5),2-8*strain(f)+6*sm(112,126,f),0)),Luna=luna(keys=lambda f:(56*sm(70,125,f),-9+6*sm(110,130,f),0)))),
  W=dict(N=NS['W'],cast=dict(Luna=luna(x=.87,stand=(.87,0),y=0,floor=fs,hold=hold_pail,lift=-6,keys=lambda f:(56*sm(70,125,f),-16+12*sm(T1+8,T1+30,f),0)),Bob=bob(x=-1.02,stand=(-1.02,.10),y=.10,keys=lambda f:(-44*sm(124,140,f),-2-4*sm(20,50,f)+8*sm(120,140,f),0)))),
- O=dict(N=NS['O'],cast=dict(Bob=bob(curl=(26,34,20),hold=open_,lift=lambda f:-15+3*sm(*S1,f)+14*sm(*LF,f),keys=lambda f:(-48*sm(168,186,f),0+4*sm(*S1,f)-12*sm(128,146,f)*(1-sm(160,178,f)),0)),Luna=luna(start=lambda i:150+max(0,i)*.25,keys=lambda f:(60*sm(85,145,f),-9+10*sm(*LF,f),0)))))
+ O=dict(N=NS['O'],cast=dict(Bob=bob(curl=(26,34,20),hold=open_,lift=lambda f:-15+3*sm(*S1,f)+14*sm(*LF,f),keys=lambda f:(-48*sm(168,186,f),0+4*sm(*S1,f)-12*sm(128,146,f)*(1-sm(160,178,f)),0)),Luna=luna(start=idle(.25),keys=lambda f:(60*sm(85,145,f),-9+10*sm(*LF,f),0)))))
 for T_ in TAKES.values():
     for c in T_['cast'].values(): c['keys']=yw(c['keys'],33)
 bn=((-1.2,-6.4,4.2),(0,-.2,1.5),300)

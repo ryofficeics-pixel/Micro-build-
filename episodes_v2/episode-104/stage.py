@@ -1,6 +1,6 @@
 """Ep 104: Bob throws a red ball sideways, Luna lets a blue one fall at the same moment, from the same height. Both land together. Bob throws twice as hard: farther, but still together.
 Scenes: G (gently), H (hard). Falls and bounces are solved; shown 2 times slower. Units: 1 = 4 cm; z 0 = desk."""
-import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,tight
+import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,idle,smooth as sm,tight
 BOOKS=[]; DESK_Z=0.; TOP=0.; UP=np.array([0,0,1.]); NS=dict(G=150,H=190); VX=dict(G=1.45,H=2.9); REL=dict(G=56,H=64); SLOW=2.; GR=9.8; R=.055; E=.55; ZH=1.24; XB,XL=-.38,-1.02; XR=.10; YR,YB=-.30,-.26; BX=XL+.02      # throw speeds; frames of letting go; ball; height of both; Bob, Luna; where the red ball leaves the hand
 FALL=math.sqrt(2*(ZH-R)/GR)*30*SLOW
 def solve(shot):
@@ -33,7 +33,7 @@ yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 3
 def cast(s):
     r=REL[s]; L=r+FALL
     return dict(Bob=dict(clip='shrug2',start=lambda i:12+max(0,i)*.26,floor=f0,neck=.4,curl=(26,34,26),x=XB,y=-.02,stand=(XB,-.02),aim=-12,hold=throw(s),lift=lambda f:-4-4*sm(r-16,r,f)+6*sm(r+14,r+40,f),keys=lambda f:(-6-22*sm(L+10,L+28,f),-3-14*sm(r,L,f)+4*sm(60,100,f)+16*sm(L+8,L+26,f),0)),
-        Luna=dict(clip='scare2',start=lambda i:150+max(0,i)*.23,floor=f0,neck=.4,curl=(14,20,14),x=XL,y=.10,stand=(XL,.10),aim=-82,hold=drop(s),lift=-3,keys=lambda f:(60*sm(85,145,f)+6+26*sm(L+6,L+24,f),-6-14*sm(r,L-4,f)+18*sm(L+8,L+26,f),0)))
+        Luna=dict(clip='scare2',start=idle(.23),floor=f0,neck=.4,curl=(14,20,14),x=XL,y=.10,stand=(XL,.10),aim=-82,hold=drop(s),lift=-3,keys=lambda f:(60*sm(85,145,f)+6+26*sm(L+6,L+24,f),-6-14*sm(r,L-4,f)+18*sm(L+8,L+26,f),0)))
 TAKES={s:dict(N=NS[s],cast=cast(s)) for s in NS}
 for T_ in TAKES.values():
     for c in T_['cast'].values(): c['keys']=yw(c['keys'],33)

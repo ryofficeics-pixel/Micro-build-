@@ -1,6 +1,6 @@
 """Ep 80: Bob tries to light a little lamp with lemons. A strip of copper and a strip of zinc in each, wired one to the next. Luna holds the lamp, Bob touches the wire to one lemon: nothing. Two: a tiny glow. Three, four: now it shines.
 Scenes: O (one, two), R (three, four). Units: 1 = 4 cm; z 0 = desk."""
-import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,tight
+import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,idle,smooth as sm,tight
 BOOKS=[]; DESK_Z=0.; TOP=0.; UP=np.array([0,0,1.]); NS=dict(O=200,R=225); HB=.82; XS=[-.42,-.14,.14,.42]; RL,HL_=.118,.172; ZC=HB+.018+RL; ZT=1.15; WX=.042      # bench, lemons (radius, half length), their middle; top of the strips
 VC,RI=.92,900.; C=dict(O=[(34,58,1),(72,98,1),(124,240,2)],R=[(28,78,3),(104,260,4)]); YB=.44; XL=1.30
 def led(n):      # current of n lemons in a row through a red LED (A)
@@ -29,7 +29,7 @@ def hold_lamp(shot): return lambda f,Sm: {s:(lamp(shot,f)+np.array([.0,k*.092,.0
 f0=lambda f,x,y:(0.,UP)
 yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
 bob=lambda s,**q:dict(dict(clip='shrug2',start=lambda i:12+max(0,i)*.28,x=0,y=YB,stand=(0,YB),aim=-90,floor=f0,neck=.4,curl=(50,62,46),hold=touch(s),lift=-5),**q)
-luna=lambda s,**q:dict(dict(clip='scare2',start=lambda i:150+max(0,i)*.25,x=XL,y=.03,stand=(XL,.03),aim=180,floor=f0,neck=.4,curl=(14,20,12),hold=hold_lamp(s),lift=-3),**q)
+luna=lambda s,**q:dict(dict(clip='scare2',start=idle(.25),x=XL,y=.03,stand=(XL,.03),aim=180,floor=f0,neck=.4,curl=(14,20,12),hold=hold_lamp(s),lift=-3),**q)
 TAKES=dict(
  O=dict(N=NS['O'],cast=dict(Bob=bob('O',keys=lambda f:(-14+26*sm(128,140,f)+14*sm(104,122,f)*(1-sm(126,138,f)),-8+6*sm(60,110,f)+4*sm(128,140,f),0)),Luna=luna('O',keys=lambda f:(56*sm(85,145,f)+34*sm(162,178,f),-10+2*sm(162,178,f),0)))),
  R=dict(N=NS['R'],cast=dict(Bob=bob('R',keys=lambda f:(10+14*sm(30,42,f)*(1-sm(80,94,f))+16*sm(106,120,f)-18*sm(176,192,f),-8+6*sm(60,110,f)+4*sm(106,120,f)+2*sm(176,192,f),0)),Luna=luna('R',keys=lambda f:(60*sm(85,145,f)+40*sm(150,168,f),-10+8*sm(150,168,f),0)))))

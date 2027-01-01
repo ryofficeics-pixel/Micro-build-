@@ -1,6 +1,6 @@
 """Ep 67: Luna and Bob pull a copper wire down over a block of ice, one on each side: not a scratch. Two heavy nuts do it in an hour (time lapse): the wire walks down through the ice and falls out below. Bob feels for the cut, and there is none: the ice closed again behind the wire.
 Scenes: A (both pull), T (time lapse, one hour in six seconds), C (Bob looks for the cut). Units: 1 = 4 cm; z 0 = desk."""
-import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm
+import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,idle,smooth as sm
 BOOKS=[]; DESK_Z=0.; TOP=0.; UP=np.array([0,0,1.]); NS=dict(A=150,T=230,C=230); Z0,H,HX,HY=.95,.72,.52,.62; RW=.016; IN,OUT=8,176; G_=245/900      # block: bottom, height, half width, half depth; wire radius (0.6 mm)
 WX=HX+.055; LA=.44; NZ0=.40; HP=.30; XB,XL=-1.06,1.06      # the wire hangs down beside the block; length to the toggles; to the nuts; height of their steps
 def top(shot,f):      # height of the wire where it crosses the ice
@@ -23,12 +23,12 @@ def feel(f,Sm):      # Bob's palms slide over the top, along the place where the
 fp=lambda f,x,y:(HP,UP)
 yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
 bob=lambda **q:dict(dict(clip='shrug2',start=lambda i:12+max(0,i)*.3,x=XB,y=0,stand=(XB,0),aim=0,floor=fp,neck=.4),**q)
-luna=lambda **q:dict(dict(clip='scare2',start=lambda i:150+max(0,i)*.3,x=XL,y=.05,stand=(XL,.05),aim=180,floor=fp,neck=.4),**q)
+luna=lambda **q:dict(dict(clip='scare2',start=idle(.3),x=XL,y=.05,stand=(XL,.05),aim=180,floor=fp,neck=.4),**q)
 TAKES=dict(
  A=dict(N=NS['A'],cast=dict(Bob=bob(curl=(56,70,40),hold=pull(-1),lift=lambda f:-5-9*press(f)+10*sm(114,132,f),keys=lambda f:(-46*sm(118,136,f),12+6*press(f)-10*sm(118,136,f),0)),
                             Luna=luna(curl=(56,70,40),hold=pull(1),lift=lambda f:-4-8*press(f)+9*sm(114,132,f),keys=lambda f:(56*sm(70,125,f)+26*sm(120,138,f),-12+14*sm(118,136,f),0)))),
  T=dict(N=NS['T'],cast=dict(Bob=bob(x=XB-.02,stand=(XB-.02,0),start=lambda i:12+max(0,i)*.4,lift=lambda f:-17-4*math.sin(f*.05)+17*sm(LAND-2,LAND+10,f),keys=lambda f:(5*math.sin(f*.07),4-20*sm(IN,OUT,f)-8*sm(OUT,LAND,f)+18*sm(LAND+20,LAND+36,f),0)),
-                            Luna=luna(x=XL+.02,stand=(XL+.02,.05),start=lambda i:150+max(0,i)*.28,lift=lambda f:-15+4*math.sin(f*.045+1)+15*sm(LAND-2,LAND+10,f),keys=lambda f:(58*sm(78,135,f)+5*math.sin(f*.06+2),-8-16*sm(IN,OUT,f)-6*sm(OUT,LAND,f)+22*sm(LAND+20,LAND+36,f),0)))),
+                            Luna=luna(x=XL+.02,stand=(XL+.02,.05),start=idle(.28),lift=lambda f:-15+4*math.sin(f*.045+1)+15*sm(LAND-2,LAND+10,f),keys=lambda f:(58*sm(78,135,f)+5*math.sin(f*.06+2),-8-16*sm(IN,OUT,f)-6*sm(OUT,LAND,f)+22*sm(LAND+20,LAND+36,f),0)))),
  C=dict(N=NS['C'],cast=dict(Bob=bob(curl=(10,12,8),hold=feel,lift=lambda f:-19*sm(6,24,f)*(1-sm(108,120,f))-12*sm(118,138,f)*(1-sm(172,190,f)),keys=lambda f:(-44*sm(184,202,f),14+10*sm(10,28,f)*(1-sm(104,118,f))-12*sm(118,134,f)-4*sm(184,202,f),0)),
                             Luna=luna(keys=lambda f:(58*sm(70,125,f),-14+2*sm(112,130,f),0)))))
 for T_ in TAKES.values():

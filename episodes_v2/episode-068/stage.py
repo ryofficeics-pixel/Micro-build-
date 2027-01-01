@@ -1,6 +1,6 @@
 """Ep 68: a race. Bob drips blue ink into cold water, Luna into hot water. Nobody stirs. Bob's ink sinks and lies on the floor; Luna's glass turns blue by itself. Bob walks over, puts both hands on her glass: ouch, it is hot.
 Scenes: D (both drip), H (Bob at the hot glass). The flow in both glasses is solved (flow.py). Units: 1 = 4 cm; z 0 = desk."""
-import sys,os,math,numpy as np; sys.path[:0]=['pipeline/v4',os.path.dirname(os.path.abspath(__file__))]; from props import Kit,smooth as sm,glassware,liquid,tight
+import sys,os,math,numpy as np; sys.path[:0]=['pipeline/v4',os.path.dirname(os.path.abspath(__file__))]; from props import Kit,idle,smooth as sm,glassware,liquid,tight
 import flow
 BOOKS=[]; DESK_Z=0.; TOP=0.; UP=np.array([0,0,1.]); NS=dict(D=200,H=210); N=280; Q=.60; RG,HG=1.35*Q,1.78; FLR=.14; LW=2.2*Q; B=.05; GX=.92; GC=dict(D=-.92,H=-1.62); T0=44; ST=9; OUT=(52,52,44); G_=245/900; TIP=B+FLR+LW+.50; W=os.environ.get('MB_V2_WORK','/tmp')+'/v4/ep068'
 CLOCK=dict(D=lambda f:f,H=lambda f:130+.69*max(0,f))      # which frame of the solved flow is shown
@@ -43,9 +43,9 @@ fb=lambda f,x,y:(HB,UP); f0=lambda f,x,y:(0.,UP)
 yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
 TAKES=dict(
  D=dict(N=NS['D'],cast=dict(Bob=dict(clip='shrug2',start=lambda i:12+max(0,i)*.3,x=-XP,y=0,stand=(-XP,0),aim=0,floor=fb,neck=.4,curl=(30,38,24),hold=squeeze(-1),lift=lambda f:-13+7*sm(HIT[2]+10,HIT[2]+34,f)-11*sm(112,136,f),keys=lambda f:(-30*sm(168,184,f),-12-4*sm(112,134,f)*(1-sm(160,176,f))+14*sm(164,182,f),0)),
-                            Luna=dict(clip='scare2',start=lambda i:150+max(0,i)*.3,x=XP,y=.04,stand=(XP,.04),aim=180,floor=fb,neck=.4,curl=(30,38,24),hold=squeeze(1),lift=lambda f:-12+5*sm(HIT[2]+10,HIT[2]+34,f),keys=lambda f:(58*sm(70,125,f),-16,0)))),
+                            Luna=dict(clip='scare2',start=idle(.3),x=XP,y=.04,stand=(XP,.04),aim=180,floor=fb,neck=.4,curl=(30,38,24),hold=squeeze(1),lift=lambda f:-12+5*sm(HIT[2]+10,HIT[2]+34,f),keys=lambda f:(58*sm(70,125,f),-16,0)))),
  H=dict(N=NS['H'],cast=dict(Bob=dict(clip='shrug2',start=lambda i:12+max(0,i)*.3,x=-.43,y=0,stand=(-.43,0),aim=0,floor=f0,neck=.4,curl=(8,10,6),hold=ouch,lift=lambda f:-7*sm(8,TCH,f)*(1-sm(OW,OW+8,f))+9*sm(OW,OW+8,f)*(1-sm(OW+30,OW+56,f)),keys=lambda f:(-52*sm(OW+6,OW+24,f)+18*sm(150,172,f),10*sm(8,24,f)-4*sm(OW,OW+10,f)+10*sm(OW+20,OW+34,f)*(1-sm(140,156,f)),0)),
-                            Luna=dict(clip='scare2',start=lambda i:150+max(0,i)*.3,x=XP,y=.04,stand=(XP,.04),aim=180,floor=fb,neck=.4,keys=lambda f:(58*sm(70,125,f),-18,0)))))
+                            Luna=dict(clip='scare2',start=idle(.3),x=XP,y=.04,stand=(XP,.04),aim=180,floor=fb,neck=.4,keys=lambda f:(58*sm(70,125,f),-18,0)))))
 for T_ in TAKES.values():
     for c in T_['cast'].values(): c['keys']=yw(c['keys'],33)
 bn=((-1.2,-6.4,4.2),(0,-.2,1.8),300)

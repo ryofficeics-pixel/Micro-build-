@@ -1,6 +1,6 @@
 """Ep 79: Bob dips a nail wrapped in wire into a bowl of steel balls and lifts it: nothing. Luna closes the switch to a battery. Now he lifts a whole bunch. She opens the switch, and they all drop. Every ball is solved.
 Scenes: N (no current), S (switch on, lift, switch off). Units: 1 = 4 cm; z 0 = desk."""
-import sys,math,os,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,tight
+import sys,math,os,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,idle,smooth as sm,tight
 BOOKS=[]; DESK_Z=0.; TOP=0.; UP=np.array([0,0,1.]); NS=dict(N=150,S=300); BB=.34; XB,XL=-.56,1.17      # height of the bowl's block
 SLOW=2.; NB=64; RB=.050; RN=.055; RD,HW=.31,.20; ZD=BB+.035; G=245.; QP=dict(N=0.,S=15.); ON,OFF=44,206      # balls (2 mm), nail, bowl; pole strength of the nail's tip in A m; switch frames
 def tip(shot,f):      # height of the nail's lower end
@@ -45,10 +45,10 @@ def press(f,Sm): w=sm(ON-34,ON-16,f)*(1-sm(ON+22,ON+44,f))+sm(OFF-44,OFF-20,f)*(
 f0=lambda f,x,y:(0.,UP)
 yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
 bob=lambda s,**q:dict(dict(clip='shrug2',start=lambda i:12+max(0,i)*.3,x=XB,y=0,stand=(XB,0),aim=0,floor=f0,neck=.4,curl=(44,60,44),hold=dip(s)),**q)
-luna=lambda **q:dict(dict(clip='scare2',start=lambda i:150+max(0,i)*.3,x=XL,y=.03,stand=(XL,.03),aim=180,floor=f0,neck=.4),**q)
+luna=lambda **q:dict(dict(clip='scare2',start=idle(.3),x=XL,y=.03,stand=(XL,.03),aim=180,floor=f0,neck=.4),**q)
 TAKES=dict(
  N=dict(N=NS['N'],cast=dict(Bob=bob('N',lift=lambda f:-4-14*sm(8,34,f)*(1-sm(52,84,f)),keys=lambda f:(-50*sm(118,134,f),-6+6*sm(112,128,f),0)),Luna=luna(keys=lambda f:(56*sm(70,125,f),-9+4*sm(110,130,f),0)))),
- S=dict(N=NS['S'],cast=dict(Bob=bob('S',start=lambda i:12+max(0,i)*.25,lift=lambda f:-18+16*sm(66,104,f),keys=lambda f:(-46*sm(150,166,f)*(1-sm(192,202,f))-44*sm(262,278,f),-5+6*sm(110,126,f)-6*sm(OFF,OFF+8,f)+5*sm(256,272,f),0)),Luna=luna(start=lambda i:150+max(0,i)*.22,curl=(20,26,16),hold=press,lift=lambda f:-5,keys=lambda f:(64*sm(100,170,f),-10+8*sm(70,104,f)-3*sm(180,200,f)+3*sm(240,256,f),0)))))
+ S=dict(N=NS['S'],cast=dict(Bob=bob('S',start=lambda i:12+max(0,i)*.25,lift=lambda f:-18+16*sm(66,104,f),keys=lambda f:(-46*sm(150,166,f)*(1-sm(192,202,f))-44*sm(262,278,f),-5+6*sm(110,126,f)-6*sm(OFF,OFF+8,f)+5*sm(256,272,f),0)),Luna=luna(start=idle(.22),curl=(20,26,16),hold=press,lift=lambda f:-5,keys=lambda f:(64*sm(100,170,f),-10+8*sm(70,104,f)-3*sm(180,200,f)+3*sm(240,256,f),0)))))
 for T_ in TAKES.values():
     for c in T_['cast'].values(): c['keys']=yw(c['keys'],33)
 bn=((-1.2,-6.4,4.2),(0,-.2,1.5),300)

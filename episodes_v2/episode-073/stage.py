@@ -1,6 +1,6 @@
 """Ep 73: Bob bends a metal strip up with both hands until it touches a contact: the lamp lights, but the strip springs straight back. Luna lights a candle under it with a match. Nobody touches it, and it curls up all by itself. Click, light! Bob holds up his hands: it wasn't me.
 The strip is two metals, brass below, invar steel on top; its heating and bending are solved. Scenes: H (Bob's hands), C (the candle, 4 x time lapse). Units: 1 = 4 cm; z 0 = desk."""
-import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,tight,candle,flame
+import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,idle,smooth as sm,tight,candle,flame
 BOOKS=[]; DESK_Z=0.; TOP=0.; UP=np.array([0,0,1.]); NS=dict(H=150,C=285); X0,LS,ZS=-.74,1.62,1.10; TK=.0004; HC=.47; XF=-.16; FL=.46; GAP=.25; LAPSE=4.; LIT=40      # clamp, free length, height of the strip; thickness in m; candle; gap to the contact; the wick catches fire
 DA=(19.-1.5)*1e-6; RCP=.5*(8500*380+8100*515); KM=.5*(115+11); HL=34.; Q=62e3; TA=22.; M=59
 def solve():
@@ -35,8 +35,8 @@ f0=lambda f,x,y:(0.,UP); XB,XL,YL=1.31,-1.14,-.40
 yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
 TAKES=dict(
  H=dict(N=NS['H'],cast=dict(Bob=dict(clip='shrug2',start=lambda i:12+max(0,i)*.3,x=XB,y=0,stand=(XB,0),aim=180,floor=f0,neck=.4,curl=(10,14,8),hold=lift_,lift=lambda f:-9*sm(2,14,f)+9*sm(U0,U1,f)-4*sm(U2+6,U2+22,f),keys=lambda f:(46*sm(124,140,f),4-8*sm(U2+6,U2+22,f)+10*sm(122,138,f),0)),
-                            Luna=dict(clip='scare2',start=lambda i:150+max(0,i)*.3,x=XL-.10,y=YL+.2,stand=(XL-.10,YL+.2),aim=8,floor=f0,neck=.4,keys=lambda f:(56*sm(70,125,f),-9+6*sm(110,130,f),0)))),
- C=dict(N=NS['C'],cast=dict(Luna=dict(clip='scare2',start=lambda i:150+max(0,i)*.25,x=XL,y=YL,stand=(XL,YL),aim=12,floor=f0,neck=.4,curl=(50,62,36),hold=torchy,lift=lambda f:-20*sm(4,TP0,f)*(1-sm(TP1,TP1+22,f)),keys=lambda f:(60*sm(85,145,f)-56*sm(ON+70,ON+88,f),-10+8*sm(ON+70,ON+88,f),0)),
+                            Luna=dict(clip='scare2',start=idle(.3),x=XL-.10,y=YL+.2,stand=(XL-.10,YL+.2),aim=8,floor=f0,neck=.4,keys=lambda f:(56*sm(70,125,f),-9+6*sm(110,130,f),0)))),
+ C=dict(N=NS['C'],cast=dict(Luna=dict(clip='scare2',start=idle(.25),x=XL,y=YL,stand=(XL,YL),aim=12,floor=f0,neck=.4,curl=(50,62,36),hold=torchy,lift=lambda f:-20*sm(4,TP0,f)*(1-sm(TP1,TP1+22,f)),keys=lambda f:(60*sm(85,145,f)-56*sm(ON+70,ON+88,f),-10+8*sm(ON+70,ON+88,f),0)),
                             Bob=dict(clip='shrug2',start=lambda i:12+max(0,i)*.25,x=XB+.06,y=.02,stand=(XB+.06,.02),aim=222,floor=f0,neck=.4,curl=(6,8,5),hold=notme,lift=lambda f:-13*sm(70,100,f)*(1-sm(ON,ON+8,f))+6*sm(ON,ON+8,f)*(1-sm(ON+30,ON+50,f)),keys=lambda f:(-38+50*sm(ON+22,ON+40,f),-4+8*sm(ON,ON+8,f),0)))))
 for T_ in TAKES.values():
     for c in T_['cast'].values(): c['keys']=yw(c['keys'],33)

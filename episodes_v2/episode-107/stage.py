@@ -1,6 +1,6 @@
 """Ep 107: Bob presses a balloon onto one nail: it bursts (time slowed for the burst). Luna presses one onto a hundred nails: it only gets flat, even when she leans on it.
 Scenes: B (one nail), L (a hundred). Balloon and nails are worked out at five times their size, then made smaller by Q. Units: 1 = 4 cm; z 0 = desk."""
-import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,tight
+import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,idle,smooth as sm,tight
 BOOKS=[]; DESK_Z=0.; TOP=0.; UP=np.array([0,0,1.]); NS=dict(B=150,L=200); Q=.19; TZ=.70; ZT=.92; RB=.98; PF,PS=58,22; ROOT=np.array([0,0,TZ])      # size factor; table; nail tips over the table (big units); balloon; burst: frame, how many frames are slowed
 VOL=4/3*math.pi*RB**3
 def patch(h):      # flat radius of the squeezed balloon with height h, same volume
@@ -23,7 +23,7 @@ def ears(f,Sm): w=eo(f); d=np.array([math.cos(math.radians(-52)),math.sin(math.r
 f0=lambda f,x,y:(0.,UP)
 yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
 bob=lambda **q:dict(dict(clip='shrug2',start=lambda i:12+max(0,i)*.28,floor=f0,neck=.4),**q)
-luna=lambda **q:dict(dict(clip='scare2',start=lambda i:150+max(0,i)*.22,floor=f0,neck=.4),**q)
+luna=lambda **q:dict(dict(clip='scare2',start=idle(.22),floor=f0,neck=.4),**q)
 TAKES=dict(
  B=dict(N=NS['B'],cast=dict(Bob=bob(x=0,y=.37,stand=(0,.37),aim=-90,hold=press('B'),curl=(8,12,8),lift=lambda f:-7+9*sm(PF,PF+5,f)-3*sm(PF+14,PF+40,f),keys=lambda f:(2-14*sm(PF,PF+5,f)*(1-sm(PF+16,PF+34,f)),-12+16*sm(PF,PF+5,f)+4*sm(60,100,f)-4*sm(PF+18,PF+36,f),0)),Luna=luna(x=.66,y=.24,stand=(.66,.24),aim=-132,lift=lambda f:3*sm(PF,PF+6,f),keys=lambda f:(56*sm(85,145,f)+16*sm(PF,PF+6,f)*(1-sm(PF+16,PF+34,f)),-6+8*sm(PF,PF+6,f),0)))),
  L=dict(N=NS['L'],cast=dict(Luna=luna(x=0,y=.33,stand=(0,.33),aim=-90,hold=press('L'),curl=(8,12,8),lift=lambda f:-7-4*sm(118,146,f)+4*sm(172,194,f),keys=lambda f:(60*sm(85,145,f)-30*sm(150,170,f),-10+4*sm(60,84,f)-4*sm(118,140,f)+14*sm(148,168,f),0)),Bob=bob(x=-.66,y=.24,stand=(-.66,.24),aim=-52,hold=ears,curl=(10,14,10),start=lambda i:12+max(0,i)*.25,keys=lambda f:(-20*sm(20,36,f)*(1-sm(92,112,f)),-4+4*sm(60,100,f)+10*sm(150,170,f),0)))))

@@ -1,6 +1,6 @@
 """Ep 105: Luna's and Bob's dolls ride a cart down a ramp into a stop. Luna's doll wears a belt and stays; Bob's has none, keeps going and lands on a cushion. Then both wear belts: both stay.
 Scenes: N (Bob's doll has no belt), B (two belts). Cart and doll are worked out at four times their size, then made smaller by Q. Units: 1 = 4 cm; z 0 = desk."""
-import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,watch,tight
+import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,idle,smooth as sm,watch,tight
 BOOKS=[]; DESK_Z=0.; TOP=0.; N=200; NS=dict(N=175,B=165); UP=np.array([0,0,1.]); Q=.25; TZ=.72; SLOW=5.; G=245.; REL=44; RWH=.24; CL=2.05; DK=.62; XSTOP=.55      # wheel radius; cart length; deck height; front of the cart when it meets the stop
 H1=.90; XR0,XR1=-4.45,-2.55      # ramp: height, from, to (place of the cart's middle)
 PW,PH,HR=.40,.60,.205; CUS=(XSTOP+.62,XSTOP+3.05,.42)      # peg: body width, height, head; cushion x from, to, height
@@ -40,7 +40,7 @@ def ohno(f,Sm): w=sm(HIT+4,HIT+18,f); return {s:(Sm+np.array([k*.185,-.075,.265]
 def hooray(f,Sm): w=sm(HIT+14,HIT+34,f); b=.02*math.sin((f-HIT)*.45); return {s:(Sm+np.array([k*.30,-.14,.32+b]),(k*.1,0,1.),(-k*.3,-.95,0),w) for s,k in(('l',1),('r',-1))}
 f0=lambda f,x,y:(0.,UP)
 yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
-luna=lambda **q:dict(dict(clip='scare2',start=lambda i:150+max(0,i)*.23,floor=f0,neck=.4,curl=(40,52,40),x=-1.06,y=.41,stand=(-1.06,.41),aim=-84,hold=start,lift=-3),**q)
+luna=lambda **q:dict(dict(clip='scare2',start=idle(.23),floor=f0,neck=.4,curl=(40,52,40),x=-1.06,y=.41,stand=(-1.06,.41),aim=-84,hold=start,lift=-3),**q)
 bob=lambda **q:dict(dict(clip='shrug2',start=lambda i:12+max(0,i)*.27,floor=f0,neck=.4,curl=(16,22,16),x=.56,y=.44,stand=(.56,.44),aim=-100),**q)
 TAKES=dict(
  N=dict(N=NS['N'],cast=dict(Luna=luna(keys=lambda f:(60*sm(85,145,f)-20*(1-sm(REL,REL+14,f))+34*sm(REL+4,HIT,f),-6-5*sm(REL,HIT,f)+5*sm(HIT+20,HIT+40,f),0)),Bob=bob(hold=ohno,keys=lambda f:(-30+38*sm(REL+12,HIT+22,f),-14+4*sm(60,100,f)-6*sm(HIT,HIT+14,f)+20*sm(HIT+18,HIT+34,f),0)))),

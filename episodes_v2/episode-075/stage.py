@@ -1,6 +1,6 @@
 """Ep 75: Bob spins a sewing needle on a floating slice of cork: it stops anywhere. Luna strokes the needle with a magnet, always the same way, puts it back and lets go. It swings round by itself and stops where the compass points: north.
 Scenes: P (Bob spins it), M (the magnet), C (it finds north). Units: 1 = 4 cm; z 0 = desk."""
-import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm
+import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,idle,smooth as sm
 BOOKS=[]; DESK_Z=0.; TOP=0.; UP=np.array([0,0,1.]); NS=dict(P=170,M=150,C=255); NORTH=math.radians(32); HB=.66; RD,HD=.50,.22; LV=HB+.155; RC,TC=.17,.055; LN=.64; REL=26; XB,XL=-.90,.90      # block, dish, water height, cork, needle
 M_=.0035; BH=25e-6; MN=.35e-3; MC=math.pi*(RC*.04)**2*TC*.04*200; I_=MN*(LN*.04)**2/12+MC*(RC*.04)**2*2.; W2=M_*BH/I_; CD=.34*2*math.sqrt(W2)
 def solve(a0,sub=40):
@@ -38,11 +38,11 @@ def point(f,Sm): w=sm(150,168,f)*(1-sm(236,252,f)*0); return {'l':(Sm+np.array([
 f0=lambda f,x,y:(0.,UP)
 yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
 bob=lambda **q:dict(dict(clip='shrug2',start=lambda i:12+max(0,i)*.3,x=XB,y=.03,stand=(XB,.03),aim=0,floor=f0,neck=.4),**q)
-luna=lambda **q:dict(dict(clip='scare2',start=lambda i:150+max(0,i)*.3,x=XL,y=.05,stand=(XL,.05),aim=180,floor=f0,neck=.4),**q)
+luna=lambda **q:dict(dict(clip='scare2',start=idle(.3),x=XL,y=.05,stand=(XL,.05),aim=180,floor=f0,neck=.4),**q)
 TAKES=dict(
  P=dict(N=NS['P'],cast=dict(Bob=bob(curl=(14,20,12),hold=spin,lift=lambda f:-20*sm(2,14,f)+18*sm(146,162,f),keys=lambda f:(-46*sm(148,162,f),-4+8*sm(146,160,f),0)),Luna=luna(x=1.02,stand=(1.02,.05),keys=lambda f:(56*sm(70,125,f),-11+6*sm(130,150,f),0)))),
  M=dict(N=NS['M'],cast=dict(Luna=luna(x=0.,y=.45,stand=(0.,.45),aim=-90,curl=(40,52,30),hold=stroke,lift=-4,keys=lambda f:(56*sm(70,125,f)-33,-16+10*sm(126,142,f),0)),Bob=bob(x=-1.02,stand=(-1.02,.02),keys=lambda f:(0,-4,0)))),
- C=dict(N=NS['C'],cast=dict(Luna=luna(start=lambda i:150+max(0,i)*.25,curl=(20,28,16),hold=let_go,lift=lambda f:-20*(1-sm(REL+10,REL+34,f)),keys=lambda f:(60*sm(85,145,f),-12+4*sm(REL+10,REL+34,f)+6*sm(196,214,f),0)),Bob=bob(start=lambda i:12+max(0,i)*.25,curl=(8,46,40),hold=point,lift=lambda f:-9*sm(40,70,f)*(1-sm(140,158,f)),keys=lambda f:(18*sm(160,176,f)*(1-sm(192,206,f))-50*sm(194,210,f),-3+8*sm(146,162,f),0)))))
+ C=dict(N=NS['C'],cast=dict(Luna=luna(start=idle(.25),curl=(20,28,16),hold=let_go,lift=lambda f:-20*(1-sm(REL+10,REL+34,f)),keys=lambda f:(60*sm(85,145,f),-12+4*sm(REL+10,REL+34,f)+6*sm(196,214,f),0)),Bob=bob(start=lambda i:12+max(0,i)*.25,curl=(8,46,40),hold=point,lift=lambda f:-9*sm(40,70,f)*(1-sm(140,158,f)),keys=lambda f:(18*sm(160,176,f)*(1-sm(192,206,f))-50*sm(194,210,f),-3+8*sm(146,162,f),0)))))
 for T_ in TAKES.values():
     for c in T_['cast'].values(): c['keys']=yw(c['keys'],33)
 bn=((-1.2,-6.4,4.2),(0,-.2,1.5),300)

@@ -1,6 +1,6 @@
 """Ep 97: Bob turns a bucket of little foam balls over, slowly: they all fall out (contact simulation). Luna swings a cup of water on a long handle, a bit more each time, until it goes right over the top, again and again: not one drop falls out.
 Scenes: B (slowly), S (fast). Units: 1 = 4 cm; z 0 = desk. The swing is worked out at four times its size and then made smaller."""
-import sys,os,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,tight
+import sys,os,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,idle,smooth as sm,tight
 BOOKS=[]; DESK_Z=0.; TOP=0.; UP=np.array([0,0,1.]); NS=dict(B=150,S=330); N=330; SLOW=5.; G=245.; RM=1.75; RC,HC,WC=.48,1.05,.035; LV=.50; BOT=RM+LV/2      # radius of the water's middle; cup radius, depth, wall; water depth; distance hub - cup floor (inside)
 Q=.235; HUB=np.array([-.24,-.33,1.30]); XL,YL=.27,.08; XBB=-.52
 # energy that each push brings the cup to, in units of G*RM above the bottom
@@ -46,7 +46,7 @@ def grip(f,Sm): a=at(f)[0]; w=.022; return {'r':(HUB+np.array([w*math.sin(a),.11
 f0=lambda f,x,y:(0.,UP)
 yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
 bob=lambda **q:dict(dict(clip='shrug2',start=lambda i:12+max(0,i)*.28,x=XBB,y=.36,stand=(XBB,.36),aim=-88,floor=f0,neck=.4,curl=(14,22,16)),**q)
-luna=lambda **q:dict(dict(clip='scare2',start=lambda i:150+max(0,i)*.22,x=XL,y=YL,stand=(XL,YL),aim=-100,floor=f0,neck=.4),**q)
+luna=lambda **q:dict(dict(clip='scare2',start=idle(.22),x=XL,y=YL,stand=(XL,YL),aim=-100,floor=f0,neck=.4),**q)
 OVER=150
 TAKES=dict(
  B=dict(N=NS['B'],cast=dict(Bob=bob(hold=turn,lift=-3,keys=lambda f:(6+44*sm(116,132,f),-6-10*sm(44,64,f)+4*sm(60,100,f)+16*sm(112,128,f),0)),Luna=luna(x=.38,stand=(.38,.30),aim=-94,keys=lambda f:(56*sm(85,145,f)-42,-8-8*sm(60,84,f)+14*sm(112,128,f),0)))),

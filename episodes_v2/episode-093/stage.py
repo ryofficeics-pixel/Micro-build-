@@ -1,6 +1,6 @@
 """Ep 93: Bob stands a wooden doll on a steel wire and lets go: it falls at once. Luna gives hers a long pole with brass balls. They let go together, both dolls lean by 2 degrees: his is down long before hers has really begun to tip, and she has time to set it straight again.
 Scenes: A (Bob alone), B (both). Units: 1 = 4 cm; z 0 = desk."""
-import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,tight
+import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,idle,smooth as sm,tight
 BOOKS=[]; DESK_Z=0.; TOP=0.; UP=np.array([0,0,1.]); NS=dict(A=150,B=270); SLOW=10.; G=245.; H=.36; ZT=.66; ZW=.93; RW=.010; A0=math.radians(2.); q_=H/1.25; ZP=.70*q_; LP=.52; XA,XB_=-.44,.34; YD=-.06; YS=.43      # slowed down so that one can see it; doll; table; wire (height, half thickness); lean at the start; pole height and half length; places
 REL=dict(A=34,B=58); FIX=(122,148); MD,MP,MBL=7.,2.,8.      # release; Luna sets hers straight; grams: doll, pole, each ball
 def body(pole):      # moment of inertia about the feet, weight moment, mass, height of the middle of mass
@@ -42,7 +42,7 @@ def hands(shot,k):
 f0=lambda f,x,y:(0.,UP)
 yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
 bob=lambda **q:dict(dict(clip='shrug2',start=lambda i:12+max(0,i)*.25,x=XA-.10,y=YS,stand=(XA-.10,YS),aim=-84,floor=f0,neck=.4,curl=(22,40,34),lift=-4),**q)
-luna=lambda **q:dict(dict(clip='scare2',start=lambda i:150+max(0,i)*.22,x=XB_+.10,y=YS,stand=(XB_+.10,YS),aim=-94,floor=f0,neck=.4,curl=(22,40,34),lift=-3),**q)
+luna=lambda **q:dict(dict(clip='scare2',start=idle(.22),x=XB_+.10,y=YS,stand=(XB_+.10,YS),aim=-94,floor=f0,neck=.4,curl=(22,40,34),lift=-3),**q)
 RA,RB=REL['A'],REL['B']
 TAKES=dict(
  A=dict(N=NS['A'],cast=dict(Bob=bob(hold=hands('A','A'),start=lambda i:12+max(0,i)*.28,keys=lambda f:(10-16*sm(RA+16,RA+32,f)+48*sm(104,122,f),-8-9*sm(RA+20,RA+36,f)+4*sm(60,100,f)+14*sm(100,118,f),0)),Luna=luna(x=.40,stand=(.40,YS),keys=lambda f:(56*sm(85,145,f)-40,-9+6*sm(100,120,f),0)))),

@@ -1,11 +1,10 @@
 def soft(bpy):
     o=bpy.data.objects['bounce']; o.visible_glossy=False; o.visible_transmission=False
-def no(who):       # someone only half in the picture: leave them out of this shot
-    def g(bpy): soft(bpy); [setattr(o,'hide_render',True) for o in bpy.data.objects if o.name.startswith(who)]
-    return g
-k=dict(tweak=soft,blend='v4/ep124/wT.blend',N=350,lock=(1,350))
+k=lambda t,n,cam,**q:dict(dict(tweak=soft,blend=f'v4/ep124/w{t}.blend',N=n,lock_objs=('pole*','head*','bristle*','cap*'),lock=(1,n),grow=24,cam=cam if callable(cam) else (lambda f,u:cam)),**q)
 SHOTS=dict(
- A=dict(k,cam=lambda f,u:((-.3,-10.9,4.9),(0,-.4,1.05),31,(0,-.8,1.1),2.8)),
- W=dict(k,zoom=(1.,1.06,0.064,.45),cam=lambda f,u:((1.5,-10.6,4.6),(0,-.4,1.05),33,(0,-.8,1.1),2.6)),
- X=dict(k,tweak=no(('Bob',)),cam=lambda f,u:((-.4,-7.4,3.1),(0,0,1.25),34,(0,-.2,1.3),2.4)),
- C=dict(k,cam=lambda f,u:((.5,-5.4,2.6),(0,0,1.40),36,(0,-.2,1.4),2.4)))
+ X=k('L',290,((.02,-4.0,1.50),(.02,0,1.16),46,(.2,0,1.1),2.6)),               # hook: eyes shut, hands sliding
+ A=k('P',190,((.12,-4.0,1.46),(.14,0,1.00),46,(0,0,1.),2.6)),                 # Bob's guess
+ B=k('P',190,((-.02,-2.4,1.56),(.10,0,1.34),46,(0,.1,1.3),1.7)),              # his face
+ L=k('L',290,((.06,-3.6,1.50),(.06,0,1.18),46,(.2,0,1.1),2.4)),               # eyes shut
+ C=k('L',290,((.20,-1.9,1.36),(.21,0,1.12),45,(.2,0,1.12),1.25)),             # close: in turns
+ D=k('L',290,((.10,-3.1,1.50),(.06,0,1.22),46,(.2,0,1.15),2.1)))              # on one hand

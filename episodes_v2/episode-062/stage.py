@@ -1,6 +1,6 @@
 """Ep 62: Bob hugs a can and squeezes with all he has: not a dent. Luna hangs a hot can full of steam over a bowl of cold water, upside down, and cranks it down. The steam turns back to water, almost nothing is left inside to push back, and the air outside crushes the can. Bob covers his head, then looks at his own hands.
 Scenes: P (Bob squeezes), C (the winch and the crunch). Units: 1 = 4 cm; z 0 = desk."""
-import sys,math,os,numpy as np; sys.path.insert(0,'pipeline/v4'); sys.path.insert(0,'episodes_v2/episode-062'); from props import Kit,smooth as sm,glassware,liquid,gantry; import crush
+import sys,math,os,numpy as np; sys.path.insert(0,'pipeline/v4'); sys.path.insert(0,'episodes_v2/episode-062'); from props import Kit,idle,smooth as sm,glassware,liquid,gantry; import crush
 BOOKS=[]; DESK_Z=0.; TOP=0.; UP=np.array([0,0,1.]); NS=dict(P=150,C=250); FLR=.14; RG,HG=1.28,.80; LW=.44; Z0=FLR+.02; F0_,F1,FC=8,92,116      # the crank starts, the can stands in the bowl, the crunch begins
 R=crush.R; LIFT=2.3; RD=.14; XW,ZW,RC=1.72,1.12,.12      # drum radius; crank axle and arm
 e_=lambda u:(lambda u:u*u*(3-2*u))(min(1,max(0,u)))
@@ -25,8 +25,8 @@ def cover(f,Sm):      # both hands fly to the helmet, come down again and are lo
 yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
 TAKES=dict(
  P=dict(N=NS['P'],cast=dict(Bob=dict(clip='shrug2',start=lambda i:12+max(0,i)*.3,x=XB,y=0,stand=(XB,0),aim=0,floor=f0,neck=.4,hold=squeeze,lift=lambda f:-6*sm(2,12,f)-10*press(f)+8*sm(114,130,f),keys=lambda f:(-8*math.sin(f*.9)*press(f)*.3-50*sm(118,136,f),10*press(f)-8*sm(118,136,f),0)),
-                            Luna=dict(clip='scare2',start=lambda i:150+max(0,i)*.3,x=1.62,y=-.25,stand=(1.62,-.25),aim=188,floor=f0,neck=.4,keys=lambda f:(56*sm(70,125,f),-9+6*sm(116,136,f),0)))),
- C=dict(N=NS['C'],cast=dict(Luna=dict(clip='scare2',start=lambda i:150+max(0,i)*.25,x=XL,y=0,stand=(XL,0),aim=180,floor=f0,neck=.4,curl=(56,70,40),hold=crank,lift=lambda f:-10*(1-sm(F1+8,F1+30,f)),keys=lambda f:(60*sm(85,145,f),-4-6*sm(F0_,30,f)*(1-sm(60,F1,f)),0)),
+                            Luna=dict(clip='scare2',start=idle(.3),x=1.62,y=-.25,stand=(1.62,-.25),aim=188,floor=f0,neck=.4,keys=lambda f:(56*sm(70,125,f),-9+6*sm(116,136,f),0)))),
+ C=dict(N=NS['C'],cast=dict(Luna=dict(clip='scare2',start=idle(.25),x=XL,y=0,stand=(XL,0),aim=180,floor=f0,neck=.4,curl=(56,70,40),hold=crank,lift=lambda f:-10*(1-sm(F1+8,F1+30,f)),keys=lambda f:(60*sm(85,145,f),-4-6*sm(F0_,30,f)*(1-sm(60,F1,f)),0)),
                             Bob=dict(clip='shrug2',start=lambda i:12+max(0,i)*.25,x=-1.86,y=-.1,stand=(-1.86,-.1),aim=0,floor=f0,neck=.4,hold=cover,lift=lambda f:13*sm(FC+2,FC+11,f)*(1-sm(FC+50,FC+70,f)),keys=lambda f:(0-34*sm(FC+70,FC+86,f)*(1-sm(232,246,f)),-16*(1-sm(40,F1,f))+2+8*sm(FC+3,FC+12,f)*(1-sm(FC+30,FC+50,f))+22*sm(FC+70,FC+86,f),0)))))
 for T_ in TAKES.values():
     for c in T_['cast'].values(): c['keys']=yw(c['keys'],33)

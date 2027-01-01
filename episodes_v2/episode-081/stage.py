@@ -1,6 +1,6 @@
 """Ep 81: Bob balances a bent copper wire on a battery: it just sits there, and a poke does not help. Luna puts a magnet under the battery. He lets go again, and the wire spins all by itself: a motor.
 Scenes: P (no magnet), M (with the magnet). Units: 1 = 4 cm; z 0 = desk."""
-import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,curve,tight
+import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,idle,smooth as sm,curve,tight
 BOOKS=[]; DESK_Z=0.; TOP=0.; UP=np.array([0,0,1.]); NS=dict(P=170,M=255); SLOW=2.; XB,XL=-.55,.98; REL=dict(P=36,M=60); POKE=96
 sc=.275; RB,HB,RM,HM,ZB=.39*sc,1.42*sc,.42*sc,.24*sc,.62; RW=.0105; WX=.262      # battery, magnet, height of the block; wire and its half width
 z0=lambda shot: ZB+(HM if shot=='M' else 0.); ZN=lambda shot: z0(shot)+HB+.07*sc
@@ -28,7 +28,7 @@ def steady(f,Sm): w=1-sm(26,50,f); o=sm(14,26,f); return {s:(np.array([.03+.10*o
 f0=lambda f,x,y:(0.,UP)
 yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
 bob=lambda s,**q:dict(dict(clip='shrug2',start=lambda i:12+max(0,i)*.28,x=XB,y=0,stand=(XB,0),aim=0,floor=f0,neck=.4,curl=(26,40,26),hold=grip(s)),**q)
-luna=lambda **q:dict(dict(clip='scare2',start=lambda i:150+max(0,i)*.25,x=XL,y=.03,stand=(XL,.03),aim=180,floor=f0,neck=.4),**q)
+luna=lambda **q:dict(dict(clip='scare2',start=idle(.25),x=XL,y=.03,stand=(XL,.03),aim=180,floor=f0,neck=.4),**q)
 TAKES=dict(
  P=dict(N=NS['P'],cast=dict(Bob=bob('P',lift=lambda f:-9+5*sm(140,158,f),keys=lambda f:(-50*sm(134,152,f),-3+5*sm(130,146,f),0)),Luna=luna(keys=lambda f:(56*sm(85,145,f),-9+4*sm(130,150,f),0)))),
  M=dict(N=NS['M'],cast=dict(Bob=bob('M',lift=lambda f:-9+15*sm(REL['M']+14,REL['M']+34,f)-4*sm(150,180,f),keys=lambda f:(-48*sm(196,214,f),-3+5*sm(80,110,f),0)),Luna=luna(x=.56,stand=(.56,.03),hold=steady,lift=lambda f:-17*(1-sm(26,50,f))+5*sm(REL['M']+10,REL['M']+34,f),keys=lambda f:(60*sm(85,145,f),-12+6*sm(26,50,f),0)))))

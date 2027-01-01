@@ -1,6 +1,6 @@
 """Ep 106: a card lies on a glass, a coin on the card. Bob pulls the card away slowly: the coin comes along. Luna jerks it away: the coin stays where it is and drops into the glass.
 Scenes: P (slow pull, real time), J (jerk, shown 4 times slower). Units: 1 = 4 cm; z 0 = desk."""
-import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,tight,coin
+import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,idle,smooth as sm,tight,coin
 BOOKS=[]; DESK_Z=0.; TOP=0.; UP=np.array([0,0,1.]); NS=dict(P=150,J=190); TZ=.70; RG,HG,FL,WL=.125,.44,.026,.010; CW,CT=.36,.004; RC,CH=.060,.010; ZC=TZ+HG+CT; MU=.18; G=9.8
 P0,P1,DX=26,112,.37      # slow pull: first and last frame, how far
 REL,V,SLOW=66,3.6,4.     # the jerk: frame, speed (m/s), times slowed
@@ -31,7 +31,7 @@ def hands(shot):
 f0=lambda f,x,y:(0.,UP)
 yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
 bob=lambda **q:dict(dict(clip='shrug2',start=lambda i:12+max(0,i)*.28,floor=f0,neck=.4),**q)
-luna=lambda **q:dict(dict(clip='scare2',start=lambda i:150+max(0,i)*.23,floor=f0,neck=.4),**q)
+luna=lambda **q:dict(dict(clip='scare2',start=idle(.23),floor=f0,neck=.4),**q)
 LAND=LOG['land']
 def hey(f,Sm): w=sm(LAND+10,LAND+26,f); return {s:(Sm+np.array([k*.30+.05,-.20,-.06]),(k*.55,-.75,.35),(0,-.3,.95),w) for s,k in(('l',1),('r',-1))}
 TAKES=dict(

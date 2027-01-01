@@ -1,6 +1,6 @@
 """Ep 56: Bob's steel ball goes straight to the bottom. Luna comes paddling in a boat that is made of just as much steel as the ball. He drops the same ball into it: it dips, rocks, and carries both.
 Scenes: D (Bob drops the ball in the water), R (Luna paddles up, he drops it in the boat). 4 times slower than life. Units: 1 = 4 cm; z 0 = desk."""
-import sys,math,os,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,tank,pool,loft,lay,rrect
+import sys,math,os,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,idle,smooth as sm,tank,pool,loft,lay,rrect
 BOOKS=[]; DESK_Z=0.; TOP=0.; UP=np.array([0,0,1.]); SLOW=4.; HX,HY,HT=2.60,1.02,.95; LV=.72; RB=.14; A0,A1,HB=(.92,.38),(1.05,.50),.42; NS=dict(D=165,R=225); G2=9.81/.04/(30*SLOW)**2      # glass tray, water height, ball, half sizes of hull at floor and rim, its height; gravity in units per frame2
 MASS=7.85*4/3*math.pi*(RB*4)**3; WALL=MASS/7.85/((2*A0[0]*2*A0[1]+(A0[0]+A1[0]+A0[1]+A1[1])*2*HB)*16); MAN=4.5      # g; cm of sheet if the boat weighs as much as the ball; a 1.7 m, 70 kg person made 25 times smaller
 half=lambda d:(A0[0]+(A1[0]-A0[0])*d/HB,A0[1]+(A1[1]-A0[1])*d/HB)
@@ -59,8 +59,8 @@ yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 3
 XB=HX+.27
 TAKES=dict(
  D=dict(N=NS['D'],cast=dict(Bob=dict(clip='shrug2',start=lambda i:12+max(0,i)*.4,x=XB,y=0,stand=(XB,0),aim=180,floor=fl,neck=.4,hold=drop('D'),lift=lambda f:-9-6*sm(FD['D']+10,FD['D']+34,f)+8*sm(96,126,f),keys=lambda f:(42*sm(108,128,f),2+22*sm(FD['D'],FD['D']+16,f)-20*sm(108,128,f),0)),
-                            Luna=dict(clip='scare2',start=lambda i:150+max(0,i)*.3,x=.95,y=1.52,stand=(.95,1.52),aim=-50,floor=fl,neck=.4,keys=lambda f:(60*sm(70,120,f),0+10*sm(FD['D'],FD['D']+16,f),0)))),
- R=dict(N=NS['R'],cast=dict(Luna=dict(clip='scare2',start=lambda i:150+max(0,i)*.2,x=XL,y=.05,stand=(XL,.05),aim=0,floor=fl,neck=.4,curl=(46,60,40),hold=paddle,carry=carry,lift=lambda f:-1-5*math.cos(2*math.pi*phase(f)[1])*(phase(f)[0]>=0)*sm(1,10,f)+3*sm(FD['R']+12,FD['R']+30,f),keys=lambda f:(56*sm(60,120,f),-2+12*sm(FD['R']-4,FD['R']+12,f)*(1-sm(178,198,f)),0)),
+                            Luna=dict(clip='scare2',start=idle(.3),x=.95,y=1.52,stand=(.95,1.52),aim=-50,floor=fl,neck=.4,keys=lambda f:(60*sm(70,120,f),0+10*sm(FD['D'],FD['D']+16,f),0)))),
+ R=dict(N=NS['R'],cast=dict(Luna=dict(clip='scare2',start=idle(.2),x=XL,y=.05,stand=(XL,.05),aim=0,floor=fl,neck=.4,curl=(46,60,40),hold=paddle,carry=carry,lift=lambda f:-1-5*math.cos(2*math.pi*phase(f)[1])*(phase(f)[0]>=0)*sm(1,10,f)+3*sm(FD['R']+12,FD['R']+30,f),keys=lambda f:(56*sm(60,120,f),-2+12*sm(FD['R']-4,FD['R']+12,f)*(1-sm(178,198,f)),0)),
                             Bob=dict(clip='shrug2',start=lambda i:12+max(0,i)*.3,x=XB,y=0,stand=(XB,0),aim=180,floor=fl,neck=.4,hold=drop('R'),lift=lambda f:-9-5*sm(FD['R']+10,FD['R']+30,f)+9*sm(190,212,f),keys=lambda f:(0,-8*sm(20,50,f)+8*sm(90,120,f)+2+16*sm(FD['R']-10,FD['R']+10,f)-12*sm(184,204,f),0)))))
 for T_ in TAKES.values():
     for c in T_['cast'].values(): c['keys']=yw(c['keys'],33)

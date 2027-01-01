@@ -1,6 +1,6 @@
 """Ep 57: Bob's quail egg lies at the bottom of a glass of water, and his arm is far too short. Luna tips in a bucket of salt, Bob stirs, and the egg comes up to him all by itself.
 Scenes: A (Bob reaches and fails), B (salt, stirring, the egg rises, Bob hugs it). Units: 1 = 4 cm; z 0 = desk."""
-import sys,math,os,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,glassware,liquid
+import sys,math,os,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,idle,smooth as sm,glassware,liquid
 BOOKS=[]; DESK_Z=0.; TOP=0.; UP=np.array([0,0,1.]); SLOW=1.5; RG,HG=.86,1.34; FLR=.14; B0=1.16; EA,EB=.38,.29; HB=.32; NS=dict(A=150,B=250); LV=FLR+B0-.022      # glass, water depth, half length and half width of the egg, height of the blocks they stand on
 VE=4/3*math.pi*EA*EB*EB*64; VW=math.pi*(RG-.05)**2*B0*64-VE; DE=1.070; SALT=20.; RHO=(VW+SALT)/(VW+SALT/2.16*.55)      # cm3, g/cm3; grams of salt Luna tips in; brine in the end (dissolved salt takes up a good half of its own space)
 S0,S1=46,140; dens=lambda f:1+(RHO-1)*sm(S0,S1,f)
@@ -38,9 +38,9 @@ def pail(f,Sm):
 yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
 TAKES=dict(
  A=dict(N=NS['A'],cast=dict(Bob=dict(clip='shrug2',start=lambda i:12+max(0,i)*.3,x=XB,y=0,stand=(XB,0),aim=0,floor=fl,neck=.4,hold=grab,lift=lambda f:-10-17*sm(8,26,f)+9*sm(40,50,f)-10*sm(56,70,f)+22*sm(112,138,f),keys=lambda f:(-42*sm(116,136,f),8+8*sm(10,30,f)-18*sm(116,136,f),0)),
-                            Luna=dict(clip='scare2',start=lambda i:150+max(0,i)*.3,x=XL,y=.10,stand=(XL,.10),aim=185,floor=fu,neck=.4,keys=lambda f:(50*sm(70,125,f),-8+10*sm(116,136,f),0)))),
+                            Luna=dict(clip='scare2',start=idle(.3),x=XL,y=.10,stand=(XL,.10),aim=185,floor=fu,neck=.4,keys=lambda f:(50*sm(70,125,f),-8+10*sm(116,136,f),0)))),
  B=dict(N=NS['B'],cast=dict(Bob=dict(clip='shrug2',start=lambda i:12+max(0,i)*.25,x=XB,y=0,stand=(XB,0),aim=0,floor=fl,neck=.4,curl=(40,56,36),hold=stir,lift=lambda f:-9-28*sm(GRAB-24,GRAB-4,f)+6*sm(GRAB+8,GRAB+34,f)+1.5*math.sin(2*math.pi*(f-44)/34)*sm(40,54,f)*(1-sm(148,160,f)),keys=lambda f:(0,2+9*sm(30,46,f)-12*sm(GRAB+10,GRAB+34,f),0)),
-                            Luna=dict(clip='scare2',start=lambda i:150+max(0,i)*.2,x=XL,y=.05,stand=(XL,.05),aim=180,floor=fu,neck=.4,hold=pail,lift=lambda f:-4*sm(6,30,f)*(1-sm(T1+10,T1+40,f)),keys=lambda f:(56*sm(110,190,f),6+4*sm(100,130,f)-8*sm(GRAB+10,GRAB+34,f),0)))))
+                            Luna=dict(clip='scare2',start=idle(.2),x=XL,y=.05,stand=(XL,.05),aim=180,floor=fu,neck=.4,hold=pail,lift=lambda f:-4*sm(6,30,f)*(1-sm(T1+10,T1+40,f)),keys=lambda f:(56*sm(110,190,f),6+4*sm(100,130,f)-8*sm(GRAB+10,GRAB+34,f),0)))))
 for T_ in TAKES.values():
     for c in T_['cast'].values(): c['keys']=yw(c['keys'],33)
 bn=((-1.2,-6.4,4.2),(0,-.2,1.5),300)

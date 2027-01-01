@@ -1,6 +1,6 @@
 """Ep 101: Bob lets a small rubber ball fall: it comes back only half way. Luna has an idea: she holds a big ball, Bob sets the small one on top, and they let go together. The small ball shoots up high over their heads, and comes down on Bob's hard hat.
 Scenes: A (alone), S (stacked). Bounces are solved; shown 1.6 times slower. Units: 1 = 4 cm; z 0 = desk."""
-import sys,os,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,tight
+import sys,os,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,idle,smooth as sm,tight
 BOOKS=[]; DESK_Z=0.; TOP=0.; UP=np.array([0,0,1.]); NS=dict(A=150,S=215); SLOW=1.6; G=9.8; R,r=.14,.055; E=.72; MR=(R/r)**3
 BC=np.array([-.05,-.10,.86]); SC=BC+[0,0,R+r]; AC=np.array([-.34,-.10,SC[2]]); RELA,RELS=46,70      # big and small ball at the start; the lone one starts as high; frames of letting go
 IDLE=np.array([.18,-.42,R])
@@ -48,12 +48,12 @@ def top(f,Sm): u=sm(8,34,f); o=.13*sm(RELS-1,RELS+4,f); return {'l':(SC+np.array
 f0=lambda f,x,y:(0.,UP)
 yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
 bob=lambda **q:dict(dict(clip='shrug2',start=lambda i:12+max(0,i)*.28,floor=f0,neck=.4,curl=(14,20,14)),**q)
-luna=lambda **q:dict(dict(clip='scare2',start=lambda i:150+max(0,i)*.25,floor=f0,neck=.4,curl=(14,20,14)),**q)
+luna=lambda **q:dict(dict(clip='scare2',start=idle(.25),floor=f0,neck=.4,curl=(14,20,14)),**q)
 def idea(f,Sm): w=sm(104,122,f); return {'r':(Sm+np.array([-.24,-.24,.20]),(0,-.1,1.),(-.3,-.9,0),w)}
 HIT=141
 TAKES=dict(
  A=dict(N=NS['A'],cast=dict(Bob=bob(x=AC[0],y=.25,stand=(AC[0],.25),aim=-86,hold=drop,lift=-3,keys=lambda f:(4+34*sm(108,126,f),-12-10*sm(48,64,f)+8*sm(68,84,f)+4*sm(60,100,f)+12*sm(106,124,f),0)),Luna=luna(x=.56,y=.20,stand=(.56,.20),aim=-112,hold=idea,curl=(60,20,60),keys=lambda f:(56*sm(85,145,f)-28,-4-10*sm(48,64,f)+12*sm(98,116,f),0)))),
- S=dict(N=NS['S'],cast=dict(Luna=luna(x=-.14,y=.22,stand=(-.14,.22),aim=-90,hold=big,lift=-8,start=lambda i:150+max(0,i)*.22,keys=lambda f:(60*sm(85,145,f)+4+30*sm(128,142,f),-10-6*sm(70,84,f)+44*sm(88,104,f)-34*sm(124,144,f),0)),Bob=bob(x=.47,y=.07,stand=(.47,.07),aim=-155,hold=top,lift=lambda f:-9+9*sm(74,92,f),start=lambda i:12+max(0,i)*.25,keys=lambda f:(4-6*sm(146,168,f),-8-8*sm(70,84,f)+50*sm(88,104,f)-38*sm(HIT-4,HIT+5,f)+6*sm(150,170,f),0)))))
+ S=dict(N=NS['S'],cast=dict(Luna=luna(x=-.14,y=.22,stand=(-.14,.22),aim=-90,hold=big,lift=-8,start=idle(.22),keys=lambda f:(60*sm(85,145,f)+4+30*sm(128,142,f),-10-6*sm(70,84,f)+44*sm(88,104,f)-34*sm(124,144,f),0)),Bob=bob(x=.47,y=.07,stand=(.47,.07),aim=-155,hold=top,lift=lambda f:-9+9*sm(74,92,f),start=lambda i:12+max(0,i)*.25,keys=lambda f:(4-6*sm(146,168,f),-8-8*sm(70,84,f)+50*sm(88,104,f)-38*sm(HIT-4,HIT+5,f)+6*sm(150,170,f),0)))))
 for T_ in TAKES.values():
     for c in T_['cast'].values(): c['keys']=yw(c['keys'],33)
 bn=((-1.2,-6.4,4.2),(0,-.2,1.5),300)

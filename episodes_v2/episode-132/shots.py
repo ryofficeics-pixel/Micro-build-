@@ -1,11 +1,9 @@
 def soft(bpy):
     o=bpy.data.objects['bounce']; o.visible_glossy=False; o.visible_transmission=False
-def no(who):       # someone only half in the picture: leave them out of this shot
-    def g(bpy): soft(bpy); [setattr(o,'hide_render',True) for o in bpy.data.objects if o.name.startswith(who)]
-    return g
-k=dict(tweak=soft,blend='v4/ep132/wT.blend',N=430,lock=(1,430))
+k=lambda t,n,cam,**q:dict(dict(tweak=soft,blend=f'v4/ep132/w{t}.blend',N=n,lock_objs=('rope*',),lock=(1,n),grow=24,cam=cam if callable(cam) else (lambda f,u:cam)),**q)
 SHOTS=dict(
- A=dict(k,zoom=(1.,1.044,0.763,.45),cam=lambda f,u:((-.4,-11.6,4.4),(0,-.5,1.45),31,(0,-.6,1.6),2.8)),
- W=dict(k,zoom=(1.,1.023,0.341,.45),cam=lambda f,u:((2.0,-11.4,4.6),(0,-.5,1.45),32,(0,-.6,1.6),2.6)),
- X=dict(k,cam=lambda f,u:((3.6,-6.6,4.6),(1.30,0,2.05),36,(1.4,-.2,2.2),2.4)),
- C=dict(k,tweak=no(('Bob',)),cam=lambda f,u:((-.5,-9.2,3.0),(.0,-.1,1.75),32,(.5,-.2,1.9),2.4)))
+ X=k('W',250,((.05,-4.3,1.46),(-.02,0,1.08),46,(0,0,1.),2.7)),                # hook: strength against two fingers
+ P=k('P',150,((-.05,-4.7,1.48),(-.08,0,1.06),46,(0,0,1.),2.95)),              # plain rope: one heave
+ W=k('W',250,((-.05,-4.1,1.46),(-.04,0,1.10),46,(0,0,1.),2.6)),               # round the post
+ C=k('W',250,((-.35,-1.7,1.24),(-.24,0,1.02),45,(-.2,0,1.),1.05)),            # close: the turns and her fingers
+ D=k('W',250,((.25,-3.4,1.52),(.10,.05,1.22),46,(.1,0,1.2),2.3)))             # he gives up

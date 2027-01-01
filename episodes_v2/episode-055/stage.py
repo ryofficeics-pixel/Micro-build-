@@ -1,6 +1,6 @@
 """Ep 55: a balloon hangs from a straw on a string. Bob shoves it as hard as he can: it creeps a hand's width and stops. Then he opens its end, and it shoots off all by itself, blowing its air into his face, right into Luna's hands.
 Scenes: P (tied shut, Bob pushes), R (Bob lets the air out). Their time runs 14 times slower than ours. Units: 1 = 4 cm; z 0 = desk."""
-import sys,math,os,runpy,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm
+import sys,math,os,runpy,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,idle,smooth as sm
 BOOKS=[]; DESK_Z=0.; TOP=0.; UP=np.array([0,0,1.]); _H=os.path.dirname(os.path.abspath(__file__)); _S=runpy.run_path(_H+'/solve.py'); NS=dict(P=190,R=190); REL=46; X0=-2.70; Z1=2.25; GAP=.13; XE=5.9
 FL=_S['fly'](220); R0=FL[0,1]*25; XEND=X0+FL[-1,0]*25; HIT=int(np.argmax(FL[:,0]>=_S['TRACK']-1e-3)); PU,PD,PV=34,20,.42*25/_S['SLOW']/30; PA=(_S['MUS']*9.81+.09/.0028*.0028)*25/(_S['SLOW']*30)**2      # shove: first frame, how long, speed in units a frame (0.42 m/s), and how fast the rubbing straw slows it
 def ball(shot,f):
@@ -28,9 +28,9 @@ def catch(f,Sm):      # Luna's palms wait for the front of the balloon and keep 
 yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
 TAKES=dict(
  P=dict(N=NS['P'],cast=dict(Bob=dict(clip='shrug2',start=lambda i:12+max(0,i)*.4,x=X0-1.37,y=0,stand=(X0-1.37,0),aim=0,floor=fl,neck=.4,hold=shove,lift=lambda f:3*sm(8,PU,f)*(1-sm(PU,PU+PD,f))-23*sm(PU,PU+PD,f)*(1-sm(PU+PD+6,PU+PD+46,f)),keys=lambda f:(-30*sm(140,158,f),-2+9*sm(70,120,f)-8*sm(140,158,f),0)),
-                            Luna=dict(clip='scare2',start=lambda i:150+max(0,i)*.3,x=.62,y=0,stand=(.62,0),aim=180,floor=fl,neck=.4,hold=waits,keys=lambda f:(66*sm(70,125,f),-2+8*sm(90,130,f),0)))),
+                            Luna=dict(clip='scare2',start=idle(.3),x=.62,y=0,stand=(.62,0),aim=180,floor=fl,neck=.4,hold=waits,keys=lambda f:(66*sm(70,125,f),-2+8*sm(90,130,f),0)))),
  R=dict(N=NS['R'],cast=dict(Bob=dict(clip='shrug2',start=lambda i:12+max(0,i)*.3,x=X0-1.66,y=0,stand=(X0-1.66,0),aim=0,floor=fl,neck=.4,curl=(40,56,36),hold=nip,lift=lambda f:-5+25*sm(REL+2,REL+16,f)-17*sm(REL+44,REL+76,f),keys=lambda f:(16*sm(REL+6,REL+18,f)*(1-sm(REL+40,REL+60,f)),4-14*sm(REL+4,REL+18,f)+10*sm(REL+44,REL+70,f),0)),
-                            Luna=dict(clip='scare2',start=lambda i:150+max(0,i)*.3,x=XEND+.93,y=0,stand=(XEND+.93,0),aim=180,floor=fl,neck=.4,hold=catch,lift=lambda f:-4+7*sm(REL+HIT,REL+HIT+10,f)-12*sm(REL+HIT+12,REL+HIT+40,f),keys=lambda f:(66*sm(70,125,f),-4-4*sm(REL+HIT,REL+HIT+10,f),0)))))
+                            Luna=dict(clip='scare2',start=idle(.3),x=XEND+.93,y=0,stand=(XEND+.93,0),aim=180,floor=fl,neck=.4,hold=catch,lift=lambda f:-4+7*sm(REL+HIT,REL+HIT+10,f)-12*sm(REL+HIT+12,REL+HIT+40,f),keys=lambda f:(66*sm(70,125,f),-4-4*sm(REL+HIT,REL+HIT+10,f),0)))))
 for T_ in TAKES.values():
     for c in T_['cast'].values(): c['keys']=yw(c['keys'],33)
 bn=((-1.2,-6.4,4.2),(0,-.2,1.6),300)

@@ -1,6 +1,6 @@
 """Ep 114: corn starch and water. Bob punches it: hard as a rock. He leaves his fist on it, and slowly it sinks in. Pulled fast, it is stuck; pulled slowly, it comes out.
 Scenes: P (punch, then sink), Q (stuck, then slowly out). Units: people 1.7 tall; z 0 = floor; the tub is made ten times as large and shrunk."""
-import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,tank
+import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,idle,smooth as sm,tank
 BOOKS=[]; DESK_Z=0.; TOP=0.; UP=np.array([0,0,1.]); NS=dict(P=190,Q=175); Q_=.1; TZ=.76; HX,HY,HT=1.95,1.35,1.62; ZS=1.34; SF=TZ+ZS*Q_; HITS=(38,60,82); RS=90; KN=.050; FX_,FY=-.045,-.005      # size factor; table; tub; surface; punches; fist starts to sink; palm over the knuckles; where he hits
 TUG=((26,.018),(50,.026)); SL=(92,158)      # two hard tugs; the slow pull
 def depth(shot,f):      # knuckles under the surface (m)
@@ -27,7 +27,7 @@ pu=lambda f,T_,a=3,b=8:sum(sm(t-a,t,f)*(1-sm(t+2,t+b,f)) for t in T_)
 f0=lambda f,x,y:(0.,UP)
 yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
 bob=lambda **q:dict(dict(clip='shrug2',start=lambda i:12+max(0,i)*.25,floor=f0,neck=.4,curl=dict(l=(14,18,14),r=(78,92,62)),x=.06,y=.33,stand=(.06,.33),aim=-94),**q)
-luna=lambda **q:dict(dict(clip='scare2',start=lambda i:150+max(0,i)*.23,floor=f0,neck=.4,curl=(12,16,10),x=.62,y=.27,stand=(.62,.27),aim=-130),**q)
+luna=lambda **q:dict(dict(clip='scare2',start=idle(.23),floor=f0,neck=.4,curl=(12,16,10),x=.62,y=.27,stand=(.62,.27),aim=-130),**q)
 TAKES=dict(
  P=dict(N=NS['P'],cast=dict(Bob=bob(hold=bobh('P'),lift=lambda f:-6-4*pu(f,HITS)-5*sm(RS,RS+70,f),keys=lambda f:(1,-12+4*sm(60,100,f)+9*sm(66,86,f)-4*sm(125,150,f),0)),Luna=luna(lift=0,keys=lambda f:(60*sm(85,145,f),-6+2*sm(40,60,f),0)))),
  Q=dict(N=NS['Q'],cast=dict(Bob=bob(hold=bobh('Q'),lift=lambda f:-11+6*pu(f,[t+3 for t,_ in TUG],4,14)+3*sm(*SL,f),keys=lambda f:(1+34*sm(66,80,f)*(1-sm(98,112,f)),-14+4*sm(60,100,f)+12*sm(66,80,f)*(1-sm(98,112,f))+8*sm(98,112,f)*(1-sm(135,150,f))+4*sm(140,165,f),0)),Luna=luna(hold=slow,lift=lambda f:-2*sm(56,74,f)*(1-sm(120,140,f)),keys=lambda f:(60*sm(85,145,f)+4*sm(66,80,f),-6+6*sm(60,76,f)*(1-sm(104,120,f)),0)))))

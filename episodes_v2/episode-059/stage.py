@@ -1,6 +1,6 @@
 """Ep 59: Bob tips the last pail into a glass: honey, dish soap, water and oil lie on each other like a cake. Luna lets a red ball go and it stops halfway down, on nothing but soap. Bob's steel ball goes straight to the floor. He puts his nose to the glass and knocks: the red ball only bobs.
 Scenes: O (pouring the oil), G (the two balls), B (Bob at the glass). 4 times slower than life. Units: 1 = 4 cm; z 0 = desk."""
-import sys,math,os,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,glassware,layer,liquid
+import sys,math,os,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,idle,smooth as sm,glassware,layer,liquid
 BOOKS=[]; DESK_Z=0.; TOP=0.; UP=np.array([0,0,1.]); SLOW=4.; RG,HG=.92,1.80; FLR=.14; NS=dict(O=190,G=240,B=150); R=.13; G2=9.81/.04/(30*SLOW)**2
 LIQ=[('honey',1.42,80.,.36,(.96,.60,.12),1.49),('soap',1.06,4.,.36,(.10,.62,.22),1.38),('water',1.00,.01,.36,(.16,.50,.93),1.333),('oil',.92,.7,.32,(.98,.78,.16),1.47)]      # name, density, thickness (poise), depth in units, color, ior
 BALL=[('red',1.03,.50,(.78,.03,.05)),('steel',7.8,-.50,(.86,.86,.88))]; REL=[34,118]; ZB=2.05
@@ -40,11 +40,11 @@ def knock(f,Sm):      # left hand on the glass, right knuckles knock
 yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
 TAKES=dict(
  O=dict(N=NS['O'],cast=dict(Bob=dict(clip='shrug2',start=lambda i:12+max(0,i)*.25,x=XB,y=0,stand=(XB,0),aim=0,floor=fb,neck=.4,hold=pail,keys=lambda f:(0,8-8*sm(120,150,f),0)),
-                            Luna=dict(clip='scare2',start=lambda i:150+max(0,i)*.3,x=XL,y=.05,stand=(XL,.05),aim=180,floor=fu,neck=.4,keys=lambda f:(60*sm(70,125,f),-4+10*sm(120,150,f),0)))),
- G=dict(N=NS['G'],cast=dict(Luna=dict(clip='scare2',start=lambda i:150+max(0,i)*.25,x=XL,y=.05,stand=(XL,.05),aim=180,floor=fu,neck=.4,hold=drop(0,1),lift=lambda f:-15*(1-sm(REL[0]+20,REL[0]+44,f)),keys=lambda f:(60*sm(85,145,f),4+16*sm(REL[0],REL[0]+20,f)-10*sm(190,214,f),0)),
+                            Luna=dict(clip='scare2',start=idle(.3),x=XL,y=.05,stand=(XL,.05),aim=180,floor=fu,neck=.4,keys=lambda f:(60*sm(70,125,f),-4+10*sm(120,150,f),0)))),
+ G=dict(N=NS['G'],cast=dict(Luna=dict(clip='scare2',start=idle(.25),x=XL,y=.05,stand=(XL,.05),aim=180,floor=fu,neck=.4,hold=drop(0,1),lift=lambda f:-15*(1-sm(REL[0]+20,REL[0]+44,f)),keys=lambda f:(60*sm(85,145,f),4+16*sm(REL[0],REL[0]+20,f)-10*sm(190,214,f),0)),
                             Bob=dict(clip='shrug2',start=lambda i:12+max(0,i)*.25,x=XB,y=0,stand=(XB,0),aim=0,floor=fb,neck=.4,hold=drop(1,-1),lift=lambda f:-13*(1-sm(REL[1]+20,REL[1]+44,f)),keys=lambda f:(0,0+20*sm(REL[0]+6,REL[0]+24,f)-18*sm(84,100,f)+22*sm(REL[1],REL[1]+14,f)-16*sm(190,214,f),0)))),
  B=dict(N=NS['B'],cast=dict(Bob=dict(clip='shrug2',start=lambda i:12+max(0,i)*.3,x=-1.50,y=0,stand=(-1.50,0),aim=0,floor=f0,neck=.4,curl=(30,46,26),hold=knock,lift=lambda f:-14*sm(1,24,f)+12*sm(112,134,f),keys=lambda f:(-44*sm(114,132,f),4+8*sm(1,24,f)-10*sm(112,132,f),0)),
-                            Luna=dict(clip='scare2',start=lambda i:150+max(0,i)*.3,x=1.50,y=.25,stand=(1.50,.25),aim=190,floor=f0,neck=.4,keys=lambda f:(50*sm(70,125,f),4,0)))))
+                            Luna=dict(clip='scare2',start=idle(.3),x=1.50,y=.25,stand=(1.50,.25),aim=190,floor=f0,neck=.4,keys=lambda f:(50*sm(70,125,f),4,0)))))
 for T_ in TAKES.values():
     for c in T_['cast'].values(): c['keys']=yw(c['keys'],33)
 bn=((-1.2,-6.4,4.2),(0,-.2,1.6),300)

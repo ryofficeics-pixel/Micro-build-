@@ -1,6 +1,6 @@
 """Ep 102: Bob lets an egg fall onto a stone block: smash. Then he and Luna hold a loose bed sheet between them, and a second egg falls just as far into it: the sheet gives way, stops it gently, and it stays whole.
 Scenes: B (stone), T (sheet). The sheet and the egg are worked out at their own size (sums as before), then made smaller by Q. Units: 1 = 4 cm; z 0 = desk."""
-import sys,os,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,watch,tight
+import sys,os,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,idle,smooth as sm,watch,tight
 BOOKS=[]; DESK_Z=0.; TOP=0.; N=338; NS=dict(B=170,T=235); UP=np.array([0,0,1.]); Q=.24; OB=np.array([0,0,-.205]); OT=np.array([0,0,.29]); SLOW=5.; G=245.; REL=72; EA,EB=.70,.545; XE,XC=-1.55,1.55; D0=1.04; HP=2.95      # egg half length, half width; places; half distance of the rods; their height
 NG=33; SIDE=2.75; MC=6.; ME=57.; KP=16000.; WP=300.      # sheet: points a side, length, grams (a little heavy, for the sums); egg grams; rod stiffness (g/s2) and way it is damped
 CACHE=os.path.join(os.environ.get('MB_V2_WORK','/tmp'),'v4/ep102/sheet_v3.npz')
@@ -48,7 +48,7 @@ def sheet(sx): return lambda f,Sm: {h:(corner(f,sx,sy)+np.array([sx*.030,0,-.004
 f0=lambda f,x,y:(0.,UP)
 yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
 bob=lambda **q:dict(dict(clip='shrug2',start=lambda i:12+max(0,i)*.27,floor=f0,neck=.4,curl=(14,22,16)),**q)
-luna=lambda **q:dict(dict(clip='scare2',start=lambda i:150+max(0,i)*.23,floor=f0,neck=.4),**q)
+luna=lambda **q:dict(dict(clip='scare2',start=idle(.23),floor=f0,neck=.4),**q)
 TAKES=dict(
  B=dict(N=NS['B'],cast=dict(Bob=bob(x=0,y=.37,stand=(0,.37),aim=-90,hold=drop,lift=-7,keys=lambda f:(2+36*sm(128,146,f),-10-12*sm(74,92,f)+4*sm(60,100,f)+14*sm(126,142,f),0)),Luna=luna(x=.70,y=.16,stand=(.70,.16),aim=-150,keys=lambda f:(56*sm(85,145,f)+2,-6-12*sm(74,90,f)+10*sm(126,142,f),0)))),
  T=dict(N=NS['T'],cast=dict(Luna=luna(x=-.66,y=.03,stand=(-.66,.03),aim=-4,hold=sheet(-1),curl=(58,72,56),lift=-3,keys=lambda f:(60*sm(85,145,f)-6,-2+10*sm(6,30,f)-22*sm(REL,HIT,f)+14*sm(150,172,f),0)),Bob=bob(x=.68,y=.03,stand=(.68,.03),aim=184,hold=sheet(1),curl=(58,72,56),lift=-3,start=lambda i:12+max(0,i)*.25,keys=lambda f:(6,-2+8*sm(6,30,f)-24*sm(REL,HIT,f)+4*sm(60,100,f)+16*sm(150,172,f),0)))))

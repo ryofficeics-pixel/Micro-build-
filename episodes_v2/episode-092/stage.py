@@ -1,6 +1,6 @@
 """Ep 92: Bob pulls a book over the edge of a table: past the middle it tips and falls. Luna pushes five books out one after the other, the top one by half its length, then the top two by a quarter, then a sixth, an eighth, a tenth: now the top book is completely past the edge. Bob gives it one nudge, and down they come (contact simulation).
 Scenes: P (one book), S (five books). Units: 1 = 4 cm; z 0 = desk."""
-import sys,math,os,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm
+import sys,math,os,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,idle,smooth as sm
 BOOKS=[]; DESK_Z=0.; TOP=0.; UP=np.array([0,0,1.]); NS=dict(P=150,S=340); L,TH,WD=.50,.068,.36; EDGE,HZ=0.,.84; SAFE=.96; ST,LEN=(30,68,106,138,168),22; NUDGE=(246,258); PULL=(22,62); FALL=dict(P=62,S=258); SLOW=2.2; G=245.; MU,MUD=.35,.45
 X0=EDGE-L/2-.008; XL,YL=-.33,.50; XB=.92
 NB=dict(P=1,S=5); HEAP=4      # in scene P four more books lie at the back of the table
@@ -56,7 +56,7 @@ def nudge(f,Sm):      # a finger taps the top cover
 f0=lambda f,x,y:(0.,UP)
 yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
 bob=lambda **q:dict(dict(clip='shrug2',start=lambda i:12+max(0,i)*.25,x=XB,y=.02,stand=(XB,.02),aim=186,floor=f0,neck=.4),**q)
-luna=lambda **q:dict(dict(clip='scare2',start=lambda i:150+max(0,i)*.22,x=XL,y=YL,stand=(XL,YL),aim=-90,floor=f0,neck=.4),**q)
+luna=lambda **q:dict(dict(clip='scare2',start=idle(.22),x=XL,y=YL,stand=(XL,YL),aim=-90,floor=f0,neck=.4),**q)
 TAKES=dict(
  P=dict(N=NS['P'],cast=dict(Bob=bob(x=.34,y=.46,stand=(.34,.46),aim=-96,start=lambda i:12+max(0,i)*.28,hold=pull,curl=(6,10,8),lift=lambda f:-9+6*sm(66,86,f),keys=lambda f:(-16+14*sm(64,74,f)-34*sm(104,122,f),-10-14*sm(64,74,f)+8*sm(60,100,f)+20*sm(98,118,f),0)),Luna=luna(x=-.38,stand=(-.38,.50),keys=lambda f:(56*sm(85,145,f)+44-12*sm(104,122,f),-9-6*sm(64,74,f)+12*sm(98,118,f),0)))),
  S=dict(N=NS['S'],cast=dict(Bob=bob(x=.68,y=.47,stand=(.68,.47),aim=-112,hold=nudge,curl=(4,62,52),lift=lambda f:-3-5*sm(216,238,f)*(1-sm(262,284,f)),keys=lambda f:(-18-22*sm(196,210,f)*(1-sm(222,234,f))+10*sm(262,272,f)-34*sm(300,318,f),-8+4*sm(60,100,f)-16*sm(262,272,f)*(1-sm(292,310,f)),0)),Luna=luna(hold=slide,curl=(6,8,6),lift=-4,keys=lambda f:(60*sm(85,145,f)+6+32*sm(196,212,f)-8*sm(262,274,f),-11+5*sm(196,212,f)-8*sm(264,274,f)+10*sm(300,316,f),0)))))

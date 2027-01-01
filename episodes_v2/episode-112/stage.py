@@ -1,6 +1,6 @@
 """Ep 112: two full bottles stand upside down on corks. Luna gives hers a swirl, then both are lifted off. Bob's goes glug, glug: water and air take turns. In Luna's a whirlpool opens a tunnel for the air, and it is empty in half the time.
 Scene S. Bottles and water are worked out at 1 = 4 cm times 1.9 and shrunk by Q. Units: people 1.7 tall; z 0 = floor."""
-import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,tight,tank,pool
+import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,idle,smooth as sm,tight,tank,pool
 BOOKS=[]; DESK_Z=0.; TOP=0.; UP=np.array([0,0,1.]); N=285; NS=dict(S=N); Q=.13; REL=72; RB,RNK=.66,.165; HB=2.75; L0=2.35; WT=.25; TR,TL=4.7,9.6; TZ=.72; ZN=TZ+.100; XB=dict(L=-.33,R=.33)      # size factor; corks out; bottle, neck; length; water over the mouth; water in the tray; seconds to empty; table; mouth over the floor; Bob's, Luna's bottle
 def wall(z):      # inside radius at height z over the mouth
     z=np.asarray(z,float); u=np.clip((z-.42)/.62,0,1); return RNK+(RB-RNK)*(u*u*(3-2*u))
@@ -25,7 +25,7 @@ f0=lambda f,x,y:(0.,UP)
 yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
 TAKES=dict(S=dict(N=N,cast=dict(
  Bob=dict(clip='shrug2',start=lambda i:12+max(0,i)*.26,floor=f0,neck=.4,curl=(18,24,18),x=-.35,y=.34,stand=(-.35,.34),aim=-86,hold=grip('L'),lift=lambda f:-5,keys=lambda f:(4+30*sm(118,136,f)*(1-sm(166,182,f))+34*sm(EMP-4,EMP+12,f)*(1-sm(EMP+40,EMP+54,f)),-12+4*sm(60,100,f)+8*sm(66,86,f)*(1-sm(118,136,f))+6*sm(118,136,f)*(1-sm(166,182,f))+12*sm(EMP-4,EMP+12,f)*(1-sm(EMP+40,EMP+54,f)),0)),
- Luna=dict(clip='scare2',start=lambda i:150+max(0,i)*.23,floor=f0,neck=.4,curl=(18,24,18),x=.35,y=.34,stand=(.35,.34),aim=-94,hold=grip('R'),lift=lambda f:-4,keys=lambda f:(60*sm(85,145,f)-26*sm(30,46,f)*(1-sm(86,104,f))-30*sm(EMP+12,EMP+30,f),-8+5*sm(EMP+4,EMP+24,f),0)))))
+ Luna=dict(clip='scare2',start=idle(.23),floor=f0,neck=.4,curl=(18,24,18),x=.35,y=.34,stand=(.35,.34),aim=-94,hold=grip('R'),lift=lambda f:-4,keys=lambda f:(60*sm(85,145,f)-26*sm(30,46,f)*(1-sm(86,104,f))-30*sm(EMP+12,EMP+30,f),-8+5*sm(EMP+4,EMP+24,f),0)))))
 for T_ in TAKES.values():
     for c in T_['cast'].values(): c['keys']=yw(c['keys'],33)
 bn=((-1.2,-6.4,4.2),(0,-.2,1.5),300)

@@ -1,11 +1,9 @@
 def soft(bpy):
     o=bpy.data.objects['bounce']; o.visible_glossy=False; o.visible_transmission=False
-def no(who):       # someone only half in the picture: leave them out of this shot
-    def g(bpy): soft(bpy); [setattr(o,'hide_render',True) for o in bpy.data.objects if o.name.startswith(who)]
-    return g
-k=dict(tweak=soft,blend='v4/ep125/wT.blend',N=330,lock=(1,330))
+k=lambda t,n,cam,**q:dict(dict(tweak=soft,blend=f'v4/ep125/w{t}.blend',N=n,lock_objs=('cone*','tip*','roller*','mk*'),lock=(1,n),grow=24,cam=cam if callable(cam) else (lambda f,u:cam)),**q)
 SHOTS=dict(
- A=dict(k,zoom=(1.,1.07,0.798,.45),cam=lambda f,u:((-.3,-11.0,5.2),(0,-.7,.80),31,(0,-.9,.9),2.8)),
- W=dict(k,zoom=(1.,1.025,0.444,.45),cam=lambda f,u:((1.7,-10.7,5.6),(0,-.7,.80),31.5,(0,-.9,.9),2.6)),
- X=dict(k,tweak=no(('Bob',)),cam=lambda f,u:((-.2,-9.6,2.3),(0,0,.90),33,(0,-.4,.9),2.4)),
- C=dict(k,cam=lambda f,u:((.7,-7.6,6.4),(.05,-.2,.75),35,(.4,-.2,.9),2.4)))
+ X=k('L',250,((-1.05,-1.95,1.62),(-.02,0,.93),45,(0,0,.9),1.25)),             # hook: the cone alone on the rails
+ A=k('B',185,((-1.15,-3.35,1.62),(.02,0,1.08),46,(0,0,.95),2.3)),             # roller up, and back
+ B=k('L',250,((-1.05,-3.35,1.60),(.02,0,1.10),46,(0,0,.95),2.3)),             # he only lets go
+ C=k('L',250,((-1.25,-1.35,1.30),(-.05,-.01,.88),45,(0,0,.88),.95)),          # close: the middle sinks between the rails
+ D=k('L',250,((-.55,-2.9,1.58),(.0,.1,1.16),46,(0,.1,1.1),1.95)))             # Luna has it; his face

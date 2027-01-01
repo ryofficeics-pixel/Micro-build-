@@ -1,6 +1,6 @@
 """Ep 86: a ring of solid iron sits on a screw. Bob pulls up with all he has: it does not move. Luna just turns the handle on top, and the iron climbs the thread. Bob pushes down on it: it stays up.
 Scenes: B (Bob pulls), L (Luna turns). Units: 1 = 4 cm; z 0 = desk."""
-import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,tight
+import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,idle,smooth as sm,tight
 BOOKS=[]; DESK_Z=0.; TOP=0.; UP=np.array([0,0,1.]); NS=dict(B=165,L=285); ZP=.79; LEAD,RS,TD=.084,.062,.021; ZS1=1.245; TU=(18,172); TURNS=2.5; AC=.13; RI,HI,HN=.265,.13,.055; XB,XL=-.49,.50      # pedestal; screw: rise per turn, core radius, thread depth, top; cranking; crank arm; iron ring, nut
 turn=lambda shot,f: 0. if shot=='B' else TURNS*2*math.pi*(.85*min(1,max(0,(f-TU[0])/(TU[1]-TU[0])))+.15*sm(TU[0],TU[1],f))
 nut=lambda shot,f: ZP+.004+LEAD*turn(shot,f)/(2*math.pi)
@@ -14,7 +14,7 @@ def crank(f,Sm): w=1-sm(TU[1]+6,TU[1]+26,f); return {'l':(knob('L',f)+np.array([
 f0=lambda f,x,y:(0.,UP)
 yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
 bob=lambda **q:dict(dict(clip='shrug2',start=lambda i:12+max(0,i)*.28,x=XB,y=0,stand=(XB,0),aim=0,floor=f0,neck=.4),**q)
-luna=lambda **q:dict(dict(clip='scare2',start=lambda i:150+max(0,i)*.22,x=XL,y=.03,stand=(XL,.03),aim=180,floor=f0,neck=.4),**q)
+luna=lambda **q:dict(dict(clip='scare2',start=idle(.22),x=XL,y=.03,stand=(XL,.03),aim=180,floor=f0,neck=.4),**q)
 TAKES=dict(
  B=dict(N=NS['B'],cast=dict(Bob=bob(curl=(30,42,28),hold=pull,lift=lambda f:-20*sm(3,16,f)*(1-sm(120,136,f))+5*strain(f),keys=lambda f:(-50*sm(132,148,f)+6*strain(f)*math.sin(f*.5),0-6*strain(f)+5*sm(120,136,f),0)),Luna=luna(x=1.02,stand=(1.02,.05),keys=lambda f:(56*sm(85,145,f),-8+4*sm(120,140,f),0)))),
  L=dict(N=NS['L'],cast=dict(Luna=luna(curl=(44,58,42),hold=crank,lift=-6,keys=lambda f:(60*sm(85,145,f)+36*sm(246,264,f),-8+4*sm(140,170,f),0)),Bob=bob(start=lambda i:12+max(0,i)*.25,x=-.62,stand=(-.62,0),curl=(8,10,6),hold=lean,lift=lambda f:-9*sm(192,210,f)*(1-sm(252,268,f)),keys=lambda f:(-42*sm(258,274,f),-4+6*sm(60,100,f)-8*sm(196,212,f)+10*sm(252,268,f),0)))))

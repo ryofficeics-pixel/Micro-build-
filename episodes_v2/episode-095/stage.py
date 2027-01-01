@@ -1,6 +1,6 @@
 """Ep 95: a race down a ramp. Bob's jar is empty and light, Luna's is full of water: hers wins, because the water slides along without turning. Bob wants a rematch with a jar full of ice: now everything inside has to spin, and he loses again, but closer.
 Scenes: E (empty against water), I (ice against water). Units: 1 = 4 cm; z 0 = desk."""
-import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,tight
+import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,idle,smooth as sm,tight
 BOOKS=[]; DESK_Z=0.; TOP=0.; UP=np.array([0,0,1.]); NS=dict(E=230,I=230); SLOW=7.; G=245.; TH=math.radians(17.); R,LJ,W=.125,.36,.006; REL=80; TRAVEL=1.45; X1,X2=-.29,.29; YT,ZT=.02,.98; YS=.43      # slowed down; ramp angle; jar radius, length, wall; release; way; lanes (Bob, Luna); middle of the jar at the start; where the two stand
 ms=2*math.pi*R*LJ*W*1.2; me=2*math.pi*R**2*W*1.2; mw=math.pi*(R-W)**2*(LJ-2*W); film=2*math.pi*R*LJ*.0012; Ij=ms+me/2      # masses: wall, both ends, water; the skin of water that the wall drags along
 SH=dict(empty=(ms+me)/(ms+me+Ij),water=(ms+me+mw)/(ms+me+mw+Ij+film),ice=(ms+me+mw)/(ms+me+mw+Ij+mw/2)); HAS=dict(E='empty',I='ice')      # share of g sin(angle) that each jar gets
@@ -26,7 +26,7 @@ def lunah(f,Sm): return hold(X2,'water')(f,Sm) if f<REL+36 else cheer(f,Sm)
 f0=lambda f,x,y:(0.,UP)
 yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
 bob=lambda s,**q:dict(dict(clip='shrug2',start=lambda i:12+max(0,i)*.25,x=X1-.06,y=YS,stand=(X1-.06,YS),aim=-88,floor=f0,neck=.4,curl=(16,24,18),hold=hold(X1,HAS[s]),lift=lambda f:-7+4*sm(REL+12,REL+34,f)),**q)
-luna=lambda **q:dict(dict(clip='scare2',start=lambda i:150+max(0,i)*.22,x=X2+.06,y=YS,stand=(X2+.06,YS),aim=-92,floor=f0,neck=.4,curl=(16,24,18),hold=lunah,lift=lambda f:-6+5*sm(REL+12,REL+34,f)),**q)
+luna=lambda **q:dict(dict(clip='scare2',start=idle(.22),x=X2+.06,y=YS,stand=(X2+.06,YS),aim=-92,floor=f0,neck=.4,curl=(16,24,18),hold=lunah,lift=lambda f:-6+5*sm(REL+12,REL+34,f)),**q)
 TAKES=dict(
  E=dict(N=NS['E'],cast=dict(Bob=bob('E',keys=lambda f:(28*sm(20,34,f)*(1-sm(56,68,f))-2+40*sm(WIN+20,WIN+36,f),-6+4*sm(60,100,f)-9*sm(REL+10,REL+30,f)+12*sm(WIN+20,WIN+36,f),0)),Luna=luna(keys=lambda f:(60*sm(85,145,f)+4-34*sm(28,42,f)*(1-sm(56,68,f))-34*sm(WIN+26,WIN+42,f),-8-6*sm(REL+10,REL+30,f)+12*sm(WIN+10,WIN+26,f),0)))),
  I=dict(N=NS['I'],cast=dict(Bob=bob('I',keys=lambda f:(4-4*sm(30,50,f)+34*sm(WIN+26,WIN+42,f),-8+4*sm(60,100,f)-9*sm(REL+10,REL+30,f)+14*sm(WIN+24,WIN+40,f),0)),Luna=luna(keys=lambda f:(60*sm(85,145,f)+4-30*sm(WIN+20,WIN+36,f),-9-5*sm(REL+10,REL+30,f)+12*sm(WIN+10,WIN+26,f),0)))))

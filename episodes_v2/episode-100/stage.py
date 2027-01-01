@@ -1,6 +1,6 @@
 """Ep 100: Bob stands on a turning plate and swings his arms: he only wiggles. Then he gives Luna one push. She turns slowly, two brass weights far out in her hands; she pulls them in and spins three times as fast; she stretches her arms again and slows down.
 Scenes: B (Bob wiggles), S (Luna spins). Units: 1 = 4 cm; z 0 = desk."""
-import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,tight
+import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,idle,smooth as sm,tight
 BOOKS=[]; DESK_Z=0.; TOP=0.; UP=np.array([0,0,1.]); NS=dict(B=150,S=330); ZP=.085; RP=.36; RO,RI=.40,.10; PUSH_=(8,24); IN=(112,134); OUT=(226,250); MB=4.5; IB=1.2; OM0=1.7; DRAG=.03      # plate; hands out and in (sideways); push; weights drawn in, let out; kilograms of a weight, body and plate (kg m2), spin after the push (rad/s)
 r_=lambda f: RO-(RO-RI)*(sm(*IN,f)-sm(*OUT,f)); fwd=lambda f: .06+.15*(1-(r_(f)-RI)/(RO-RI))
 side=lambda f: .20+r_(f) if r_(f)>.2 else .055+(r_(f)-RI)*3.45      # how far out the hands are
@@ -25,7 +25,7 @@ def swing(f,Sm): u=sway(f); w=sm(6,22,f)*(1-sm(118,136,f)); return {s:(Sm+np.arr
 f0=lambda f,x,y:(0.,UP); fp=lambda f,x,y:(ZP,UP)
 yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
 bob=lambda **q:dict(dict(clip='shrug2',start=lambda i:12+max(0,i)*.25,neck=.4),**q)
-luna=lambda **q:dict(dict(clip='scare2',start=lambda i:150+max(0,i)*.22,neck=.4),**q)
+luna=lambda **q:dict(dict(clip='scare2',start=idle(.22),neck=.4),**q)
 TAKES=dict(
  B=dict(N=NS['B'],cast=dict(Bob=bob(x=0,y=0,stand=(0,0),aim=-90,floor=fp,start=lambda i:12+max(0,i)*.28,hold=swing,curl=(12,18,14),carry=carry('B'),keys=lambda f:(12*sway(f)+30*sm(116,132,f),-6+4*sm(60,100,f)+12*sm(112,128,f),0)),Luna=luna(x=1.02,y=.12,stand=(1.02,.12),aim=196,floor=f0,keys=lambda f:(56*sm(85,145,f),-3+2*sm(100,120,f),0)))),
  S=dict(N=NS['S'],cast=dict(Luna=luna(x=0,y=0,stand=(0,0),aim=-90,floor=fp,hold=weights,curl=(52,66,50),carry=carry('S'),keys=lambda f:(60*sm(85,145,f),-3+2*sm(90,120,f),0)),Bob=bob(x=-1.02,y=.27,stand=(-1.02,.27),aim=-12,floor=f0,hold=give,curl=(8,12,8),lift=lambda f:-6+5*sm(24,46,f),keys=lambda f:(8-10*sm(30,60,f),-4+5*sm(60,100,f)+4*sm(190,210,f),0)))))

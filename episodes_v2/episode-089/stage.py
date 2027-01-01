@@ -1,6 +1,6 @@
 """Ep 89: Bob cranks a big wheel. The pinwheel next to it does not care. Luna brings a belt: now one wheel turns the other without touching it, twice as fast. And when the belt is crossed, the pinwheel turns backward.
 Scenes: N (no belt), B (belt), C (crossed belt). Units: 1 = 4 cm; z 0 = desk."""
-import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,tight
+import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,idle,smooth as sm,tight
 BOOKS=[]; DESK_Z=0.; TOP=0.; UP=np.array([0,0,1.]); NS=dict(N=150,B=215,C=215); ZC=1.06; XA,XW=-.26,.44; RA,RB=.24,.12; D=XW-XA; BR_=.012; RK=.115; YK=-.20; XB,XL=-.68,1.10; T0,PER=16,62      # wheels: height, places, belt radii; belt thickness; crank radius, its front; start, frames per turn
 ang=lambda f: 2*math.pi/PER*(max(0,f-T0)-12*(1-math.exp(-max(0,f-T0)/12)))      # positive = clockwise as seen from the front
 def path(kind):
@@ -20,7 +20,7 @@ def circle(f,Sm): w=sm(104,122,f)*(1-sm(176,194,f)); a=-2*math.pi*(f-104)/40.; r
 f0=lambda f,x,y:(0.,UP)
 yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
 bob=lambda **q:dict(dict(clip='shrug2',start=lambda i:12+max(0,i)*.28,x=XB,y=.02,stand=(XB,.02),aim=-8,floor=f0,neck=.4,curl=(46,60,44),hold=crank,lift=-8),**q)
-luna=lambda **q:dict(dict(clip='scare2',start=lambda i:150+max(0,i)*.25,x=XL,y=.03,stand=(XL,.03),aim=180,floor=f0,neck=.4),**q)
+luna=lambda **q:dict(dict(clip='scare2',start=idle(.25),x=XL,y=.03,stand=(XL,.03),aim=180,floor=f0,neck=.4),**q)
 TAKES=dict(
  N=dict(N=NS['N'],cast=dict(Bob=bob(keys=lambda f:(6*sm(30,50,f)-46*sm(108,124,f)*(1-sm(140,150,f)*0),-3+5*sm(70,100,f)+3*sm(108,124,f),0)),Luna=luna(x=1.14,stand=(1.14,.03),curl=(46,60,44),hold=showbelt,keys=lambda f:(56*sm(85,145,f),-6-6*sm(56,70,f)+6*sm(84,98,f),0)))),
  B=dict(N=NS['B'],cast=dict(Bob=bob(keys=lambda f:(6,-3+5*sm(60,100,f),0)),Luna=luna(keys=lambda f:(60*sm(85,145,f)+36*sm(168,186,f),-7+5*sm(168,186,f),0)))),

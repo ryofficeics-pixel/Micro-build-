@@ -1,6 +1,6 @@
 """Ep 76: Bob wants to catch a toy car with his magnet, but the car runs away from it. Luna has a magnet too: they bat the car to and fro without touching it. Then Bob turns his magnet over, and the car jumps on.
 Scenes: R (it runs away), G (ping-pong), F (turned over). Units: 1 = 4 cm; z 0 = desk."""
-import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm
+import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,idle,smooth as sm
 BOOKS=[]; DESK_Z=0.; TOP=0.; UP=np.array([0,0,1.]); NS=dict(R=185,G=170,F=250); HB=.90; RWH=.055; LC=.34; ZM=HB+RWH+.085; XB,XL=-1.02,1.02; HX,HY,HZ=.13,.24,.17      # bench top, wheel, car length, height of the magnets, magnet size
 MC,MM,MU=.022,.014,.008; KF=3*4e-7*math.pi*MM**2/(2*math.pi)/.04**5/MC; G=245.; SLOW=2.4; TM=.05      # car kg, magnet A m2, rolling drag, push = KF/d^4; slow motion; thickness of the car's magnets
 SG,MG=.20,.022; FLIP=(66,98); LIFT=(146,184)
@@ -40,11 +40,11 @@ def clap(f,Sm): w=sm(158,172,f); o=.055+.07*(1+math.cos(2*math.pi*(f-172)/15.));
 f0=lambda f,x,y:(0.,UP)
 yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
 bob=lambda s,**q:dict(dict(clip='shrug2',start=lambda i:12+max(0,i)*.3,x=XB,y=0,stand=(XB,0),aim=0,floor=f0,neck=.4,curl=(24,30,18),hold=hold(s,'Bob')),**q)
-luna=lambda **q:dict(dict(clip='scare2',start=lambda i:150+max(0,i)*.3,x=XL,y=.03,stand=(XL,.03),aim=180,floor=f0,neck=.4),**q)
+luna=lambda **q:dict(dict(clip='scare2',start=idle(.3),x=XL,y=.03,stand=(XL,.03),aim=180,floor=f0,neck=.4),**q)
 TAKES=dict(
  R=dict(N=NS['R'],cast=dict(Bob=bob('R',lift=lambda f:-9-5*sm(62,92,f)+10*sm(118,140,f),keys=lambda f:(-52*sm(138,156,f),-2+6*sm(118,140,f),0)),Luna=luna(x=1.16,stand=(1.16,.05),keys=lambda f:(56*sm(70,125,f),-8+4*sm(120,140,f),0)))),
  G=dict(N=NS['G'],cast=dict(Bob=bob('G',lift=-10,keys=lambda f:(0,-2,0)),Luna=luna(curl=(24,30,18),hold=hold('G','Luna'),lift=-9,keys=lambda f:(56*sm(70,125,f),-9+2*sm(70,125,f),0)))),
- F=dict(N=NS['F'],cast=dict(Bob=bob('F',start=lambda i:12+max(0,i)*.25,lift=lambda f:-10+8*sm(*LIFT,f),keys=lambda f:(-50*sm(184,202,f),-2+4*sm(130,150,f),0)),Luna=luna(start=lambda i:150+max(0,i)*.25,x=1.16,stand=(1.16,.05),hold=clap,keys=lambda f:(60*sm(85,145,f),-9+6*sm(*LIFT,f),0)))))
+ F=dict(N=NS['F'],cast=dict(Bob=bob('F',start=lambda i:12+max(0,i)*.25,lift=lambda f:-10+8*sm(*LIFT,f),keys=lambda f:(-50*sm(184,202,f),-2+4*sm(130,150,f),0)),Luna=luna(start=idle(.25),x=1.16,stand=(1.16,.05),hold=clap,keys=lambda f:(60*sm(85,145,f),-9+6*sm(*LIFT,f),0)))))
 for T_ in TAKES.values():
     for c in T_['cast'].values(): c['keys']=yw(c['keys'],33)
 bn=((-1.2,-6.4,4.2),(0,-.2,1.5),300)

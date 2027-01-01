@@ -1,6 +1,6 @@
 """Ep 91: Bob hangs a load on the long arm of his crane: it tips. Luna hangs three times the weight on the short arm, three times closer: level. Bob moves his load out, it tips again; Luna moves her iron out too, and the arm is level once more.
 Scenes: T (it tips), W (the counterweight). Units: 1 = 4 cm; z 0 = desk."""
-import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,tight
+import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,idle,smooth as sm,tight
 BOOKS=[]; DESK_Z=0.; TOP=0.; UP=np.array([0,0,1.]); NS=dict(T=150,W=330); SLOW=2.; G=245.; ZP=1.13; LONG,SHORT=.86,.40; HB=.038; XBB,XLL=-.54,.27; YS=.41      # the pin; arm lengths; half height of the arm; where the two stand, behind it
 ML,MC,MA=100.,300.,60.; XA=.06; DROP=.20; ROPE=.24; STOP=math.radians(17)      # grams: load, iron, arm; middle of the arm's own mass; how far everything hangs below the pin; rope; how far it can tip
 X0,X1=.42,.66; HK=dict(T=(16,40),W=(30,58)); OUT=(128,160); FOL=(206,240)
@@ -30,7 +30,7 @@ def two(shot,who,w_):      # a hand on each side of the ring
 f0=lambda f,x,y:(0.,UP)
 yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
 bob=lambda **q:dict(dict(clip='shrug2',start=lambda i:12+max(0,i)*.28,x=XBB,y=YS,stand=(XBB,YS),aim=-90,floor=f0,neck=.4,curl=(40,52,38)),**q)
-luna=lambda **q:dict(dict(clip='scare2',start=lambda i:150+max(0,i)*.22,x=XLL,y=YS,stand=(XLL,YS),aim=-90,floor=f0,neck=.4,curl=(40,52,38)),**q)
+luna=lambda **q:dict(dict(clip='scare2',start=idle(.22),x=XLL,y=YS,stand=(XLL,YS),aim=-90,floor=f0,neck=.4,curl=(40,52,38)),**q)
 wb=lambda f:1-sm(68,86,f); wb2=lambda f:sm(100,122,f)*(1-sm(168,186,f)); wl=lambda f:max(1-sm(82,100,f),sm(184,202,f)*(1-sm(262,282,f)))
 TAKES=dict(
  T=dict(N=NS['T'],cast=dict(Bob=bob(hold=two('T','load',wb),lift=-6,keys=lambda f:(-4+22*sm(96,112,f),-8-4*sm(50,70,f)+10*sm(96,112,f),0)),Luna=luna(keys=lambda f:(56*sm(85,145,f)-38,-9+5*sm(110,130,f),0)))),

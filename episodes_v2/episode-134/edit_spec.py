@@ -1,14 +1,15 @@
-STORY=[('C',276,104,[("Can loose sticks carry this weight?",["CAN LOOSE STICKS","*CARRY THIS WEIGHT?"])],None),
- ('W',1,140,[("No nails. No glue. Just sticks, over and under.",["NO NAILS. NO GLUE.","*OVER AND UNDER."])],None),
- ('X',136,130,[("Take the support away. It stands by itself!",["SUPPORT AWAY.","*IT STANDS!"])],None),
- ('C',270,125,[("Now drop a block of solid brass on it.",["NOW DROP","*SOLID BRASS."])],None),
- ('A',340,125,[("It holds. The weight locks it even tighter!",["IT HOLDS.","*THE WEIGHT LOCKS IT!"])],None)]
-EXPL=[("Here's why. Every long stick goes over one red stick, under the next, and over again.",["HERE'S WHY.","OVER, UNDER,","*OVER AGAIN."]),
- ("Push down on the top. The ends press on their neighbors, and those press back.",["PUSH DOWN.","*THE NEIGHBORS","PRESS BACK."]),
- ("So every stick is pinched. The harder you push, the harder it grips.",["EVERY STICK IS PINCHED.","*MORE LOAD,","MORE GRIP."]),
- ("But lift it from below, and nothing pinches. It falls apart in your hands.",["LIFT IT:","*IT FALLS APART."]),
- ("Leonardo da Vinci drew it five hundred years ago, for armies that had to cross a river fast.",["LEONARDO DREW IT","*500 YEARS AGO."]),
- ("Try it with ice cream sticks. You need no glue at all.",["TRY IT WITH","*ICE CREAM STICKS."])]
-PAY=('A',370,110,"How long could you make it?",["HOW LONG","*COULD YOU MAKE IT?"])
+GAP=.85
+CAPY=dict()
+STORY=[('X',70,90,[("Can loose sticks carry Bob?",["CAN LOOSE STICKS","*CARRY BOB?"])],None),
+ ('A',16,110,[("No nails, no glue. Luna presses on it, and it holds!",["NO NAILS.","NO GLUE.","*IT HOLDS!"])],None),
+ ('B',116,115,[("Bob lifts it to take a look. Oh no!",["BOB LIFTS IT","TO TAKE A LOOK.","*OH NO!"])],None),
+ ('C',60,70,[("So they build a big one.",["*SO THEY BUILD","A BIG ONE."])],None),
+ ('S',100,112,[("It carries him! Even when he bounces.",["*IT CARRIES HIM!","EVEN WHEN","HE BOUNCES."])],None)]
+EXPL=[("So why does it hold? Every stick goes over one red stick, under the next, and over again.",["OVER, UNDER,","*OVER AGAIN."]),
+ ("Push down, and the neighbors press back. So every stick is pinched. The harder you push, the harder it grips!",["PUSH DOWN:","THE NEIGHBORS","PRESS BACK.","*MORE PUSH,","MORE GRIP!"]),
+ ("But lift it, and nothing pinches anymore. It falls apart.",["LIFT IT:","NOTHING PINCHES.","*IT FALLS APART."]),
+ ("Leonardo da Vinci drew it more than five hundred years ago, for armies that had to cross a river fast.",["LEONARDO DREW IT","*500 YEARS AGO."]),
+ ("Try it with ice cream sticks. No glue allowed!",["*TRY IT!","ICE CREAM STICKS.","*NO GLUE!"])]
+PAY=('S',110,104,"How long could you make it?",["HOW LONG","*COULD YOU MAKE IT?"])
 CHORDS=[[45,52,57,60],[41,48,53,57],[48,55,60,64],[43,50,55,59]]
-FX=[('thud',0,30/30,dict(g=.45)),('hum',2,.2,dict(f=140,d=2.4,g=.25)),('thud',3,36/30,dict(g=.45)),('chime',4,1.2,dict(f=520,g=.10))]
+FX=[('rustle',0,(92-70)/30,dict(d=.25,g=.15)),('rustle',1,(36-16)/30,dict(d=.5,g=.15)),('rustle',2,(140-116)/30,dict(d=.9,g=.4)),('thud',2,(152-116)/30,dict(g=.3)),('thud',2,(158-116)/30,dict(g=.2)),('rustle',4,(110-100)/30,dict(d=.3,g=.15)),('chime',4,(154-100)/30,dict(f=523,g=.18))]

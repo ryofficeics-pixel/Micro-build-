@@ -1,6 +1,6 @@
 """Ep 83: Luna fills her mug at a thin stream of water. Bob holds his comb next to it: nothing. He rubs the comb on her wool, holds it there again without touching, and the stream bends right out of her mug.
 Scenes: N (plain comb), R (rubbing), W (the stream bends). Units: 1 = 4 cm; z 0 = desk."""
-import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,curve,tight
+import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,idle,smooth as sm,curve,tight
 BOOKS=[]; DESK_Z=0.; TOP=0.; UP=np.array([0,0,1.]); NS=dict(N=150,R=130,W=265); SLOW=2.; G=245.; HB=.34; ZT,V0,R0=1.80,5.,.021; ZC=1.46; LC=.46; RC,HC=.105,.19; RBW,HBW=.40,.17; ZW=HB+.085; XB,XL=-1.05,.53      # block; nozzle height, speed and radius of the stream there; comb; mug; bowl and its water
 QC=2.55e-9; Sx=np.linspace(.02,LC*.68,16)      # the comb's charge (C), spread along it
 MUG=np.array([.060,0,.88])      # middle of the mug's bottom
@@ -30,7 +30,7 @@ def holdwool(f,Sm): s=.018*stroke(f); return {q:(WO+np.array([s+.02,k*.175,-.005
 f0=lambda f,x,y:(0.,UP)
 yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
 bob=lambda s,**q:dict(dict(clip='shrug2',start=lambda i:12+max(0,i)*.28,x=XB,y=.06,stand=(XB,.06),aim=-3,floor=f0,neck=.4,curl=(44,58,42),hold=holdcomb(s),lift=-4),**q)
-luna=lambda **q:dict(dict(clip='scare2',start=lambda i:150+max(0,i)*.25,x=XL,y=.03,stand=(XL,.03),aim=180,floor=f0,neck=.4,curl=(18,26,16),lift=-6),**q)
+luna=lambda **q:dict(dict(clip='scare2',start=idle(.25),x=XL,y=.03,stand=(XL,.03),aim=180,floor=f0,neck=.4,curl=(18,26,16),lift=-6),**q)
 TAKES=dict(
  N=dict(N=NS['N'],cast=dict(Bob=bob('N',keys=lambda f:(-48*sm(112,130,f),0+5*sm(60,100,f),0)),Luna=luna(hold=holdmug,keys=lambda f:(56*sm(85,145,f),-10+5*sm(36,50,f),0)))),
  R=dict(N=NS['R'],cast=dict(Bob=bob('R',x=-.84,stand=(-.84,.06),keys=lambda f:(0,-4+4*sm(60,100,f),0)),Luna=luna(x=.60,stand=(.60,.03),lift=-3,hold=holdwool,keys=lambda f:(40*sm(85,130,f),-10,0)))),

@@ -1,5 +1,8 @@
 """props.py : shared set-building kit for stage.py files. K=Kit(G) inside set_(G); units: 1 = 4 cm."""
 import math,numpy as np
+def idle(r,a=150.,c=43.5,A=9.5):
+    """clip frame for Luna's calm standing (scare2), r clip frames per film frame. Past clip frame ~205 she turns her head away, so longer takes sway to and fro between 184 and 203"""
+    return lambda i:a+(lambda x:x if x<=c else c+A*math.sin((x-c)/A))(max(0,i)*r)
 def smooth(a,b,x):
     t=np.clip((np.asarray(x,float)-a)/(b-a),0,1); t=t*t*(3-2*t); return t if t.ndim else float(t)
 class Kit:

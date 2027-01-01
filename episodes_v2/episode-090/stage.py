@@ -1,6 +1,6 @@
 """Ep 90: Luna tries to lift Bob: no way. But he stands on a wide piston, and a hose full of water leads to a narrow one. She leans on that with her hands, and up he goes. She lets go, and he sinks back.
 Scenes: A (she heaves), P (she pushes the piston). Units: 1 = 4 cm; z 0 = desk."""
-import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,tight
+import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,idle,smooth as sm,tight
 BOOKS=[]; DESK_Z=0.; TOP=0.; UP=np.array([0,0,1.]); NS=dict(A=150,P=300); R1,R2=.20,.40; X1,X2=.58,-.36; F0=.075; H1,H2=.84,.17; T1,T2=.055,.07; L1,L2=.34,.10; TP=.028; DOWN=.52; XL=1.13      # inner radii, places, floor of the water, depths; piston thickness, rods, plates; Luna's push
 PU=(34,128); RE=(182,262)
 s_=lambda f: DOWN*(sm(*PU,f)-sm(*RE,f))      # how far the narrow piston is down
@@ -17,7 +17,7 @@ def balance(shot):
 f0=lambda f,x,y:(0.,UP)
 yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
 bob=lambda s,**q:dict(dict(clip='shrug2',start=lambda i:12+max(0,i)*.25,x=X2,y=.0,stand=(X2,.0),aim=-14,floor=lambda f,x,y:(top2(s,f),UP),neck=.4,curl=(8,10,8),hold=balance(s)),**q)
-luna=lambda **q:dict(dict(clip='scare2',start=lambda i:150+max(0,i)*.22,x=XL,y=.03,stand=(XL,.03),aim=180,floor=f0,neck=.4,curl=(6,8,4)),**q)
+luna=lambda **q:dict(dict(clip='scare2',start=idle(.22),x=XL,y=.03,stand=(XL,.03),aim=180,floor=f0,neck=.4,curl=(6,8,4)),**q)
 TAKES=dict(
  A=dict(N=NS['A'],cast=dict(Luna=luna(x=.34,stand=(.34,.03),hold=heave,lift=lambda f:-6+4*strain(f),keys=lambda f:(56*sm(85,145,f)+34*sm(122,138,f),4-4*strain(f),0)),Bob=bob('A',start=lambda i:12+max(0,i)*.28,keys=lambda f:(14-50*sm(116,134,f),-16+4*sm(60,100,f)+14*sm(112,130,f),0)))),
  P=dict(N=NS['P'],cast=dict(Luna=luna(hold=push,lift=lambda f:-7-24*s_(f)/DOWN*(1-sm(184,212,f)),keys=lambda f:(64*sm(100,170,f),-4+12*s_(f)/DOWN+6*sm(190,215,f),0)),Bob=bob('P',lift=lambda f:3*math.sin(f*.2)*sm(40,60,f)*(1-sm(150,170,f)),keys=lambda f:(14-54*sm(132,148,f)*(1-sm(178,190,f))-50*sm(262,280,f),-14+4*sm(60,100,f)+10*sm(132,148,f)*(1-sm(178,190,f))+12*sm(262,280,f),0)))))

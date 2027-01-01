@@ -1,6 +1,6 @@
 """Ep 109: Bob pulls on a suction cup with all his strength: it does not let go, the whole table comes up. Luna lifts its edge with one finger: pop.
 Scenes: P (Bob pulls), F (the finger). Units: 1 = 4 cm; z 0 = desk."""
-import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,tight
+import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,idle,smooth as sm,tight
 BOOKS=[]; DESK_Z=0.; TOP=0.; UP=np.array([0,0,1.]); NS=dict(P=150,F=190); Q=.20; TZ=.78; REL=70; BH=.165      # size factor of the cup; table; edge lifted; bar over the middle of the cup
 def cup(q,n=26):
     """section of a cup stuck to a ceiling at z = 0, mouth up: q 0 = pressed flat, 1 = open bell. Inner then outer side, (radius, height)"""
@@ -22,7 +22,7 @@ def finger(f,Sm):      # down to the edge, a small lift, then away
 f0=lambda f,x,y:(0.,UP)
 yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
 bob=lambda **q:dict(dict(clip='shrug2',start=lambda i:12+max(0,i)*.26,floor=f0,neck=.4,x=0,y=.36,stand=(0,.36),aim=-90,curl=(58,70,40)),**q)
-luna=lambda **q:dict(dict(clip='scare2',start=lambda i:150+max(0,i)*.23,floor=f0,neck=.4,curl=(12,16,10)),**q)
+luna=lambda **q:dict(dict(clip='scare2',start=idle(.23),floor=f0,neck=.4,curl=(12,16,10)),**q)
 TAKES=dict(
  P=dict(N=NS['P'],cast=dict(Bob=bob(hold=lambda f,Sm:grip(f,Sm,'P'),lift=lambda f:-9*(1-sm(56,86,f))+2*sm(62,90,f)-6*sm(112,120,f),keys=lambda f:(2+1.5*math.sin(f*.8)*sm(50,64,f)*(1-sm(108,116,f)),-10+4*sm(60,100,f)+10*sm(60,84,f)-8*sm(112,122,f),0)),Luna=luna(x=.64,y=.26,stand=(.64,.26),aim=-130,lift=0,keys=lambda f:(60*sm(85,145,f),-6-4*sm(70,90,f)+6*sm(120,140,f),0)))),
  F=dict(N=NS['F'],cast=dict(Bob=bob(hold=lambda f,Sm:grip(f,Sm,'F'),start=lambda i:12+max(0,i)*.25,lift=lambda f:-7+17*(sm(REL,REL+6,f)-.55*sm(REL+12,REL+40,f)),keys=lambda f:(2+1.5*math.sin(f*.8)*(f<REL)+30*sm(REL+34,REL+52,f),-10+4*sm(60,100,f)+18*sm(REL,REL+6,f)-10*sm(REL+20,REL+44,f),0)),Luna=luna(x=.53,y=.20,stand=(.53,.20),aim=-140,hold=finger,lift=lambda f:-9*sm(18,50,f)*(1-sm(REL+6,REL+32,f)),keys=lambda f:(60*sm(85,145,f)-6*sm(REL+20,REL+40,f),-8-4*sm(20,50,f)+14*sm(REL+4,REL+28,f),0)))))

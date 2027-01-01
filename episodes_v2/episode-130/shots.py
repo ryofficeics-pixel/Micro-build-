@@ -1,11 +1,10 @@
 def soft(bpy):
     o=bpy.data.objects['bounce']; o.visible_glossy=False; o.visible_transmission=False
-def no(who):       # someone only half in the picture: leave them out of this shot
-    def g(bpy): soft(bpy); [setattr(o,'hide_render',True) for o in bpy.data.objects if o.name.startswith(who)]
-    return g
-k=dict(tweak=soft,blend='v4/ep130/wT.blend',N=450,lock_objs=('ball*','string','paddle','paddlerod'),lock=(1,450))
+k=lambda t,n,cam,**q:dict(dict(tweak=soft,blend=f'v4/ep130/w{t}.blend',N=n,lock_objs=('ball*','rope*'),lock=(1,n),grow=24,cam=cam if callable(cam) else (lambda f,u:cam)),**q)
 SHOTS=dict(
- A=dict(k,cam=lambda f,u:((-.4,-12.2,3.4),(-.15,0,2.25),30,(.4,0,1.7),2.8)),
- W=dict(k,cam=lambda f,u:((2.2,-11.8,3.2),(-.1,0,2.25),30,(.8,0,1.7),2.6)),
- X=dict(k,zoom=(1.,1.07,0.049,.45),cam=lambda f,u:((-1.0,-10.6,2.3),(0,0,1.95),31,(.6,0,1.6),2.4)),
- C=dict(k,tweak=no('Bob'),cam=lambda f,u:((.75,-4.9,1.95),(1.72,0,1.42),40,(2.0,0,1.45),2.6)))
+ X=k('L',250,((-.55,-3.6,1.56),(-.42,0,1.36),48,(-.6,0,1.4),2.1)),            # hook: it comes back at her face
+ A=k('B',215,((-.10,-4.6,1.60),(-.08,0,1.32),46,(-.3,0,1.3),2.9)),            # Bob lets go
+ B=k('B',215,((-.60,-2.5,1.58),(-.72,0,1.44),48,(-.8,0,1.45),1.5)),           # he leans away
+ L=k('L',250,((-.10,-4.5,1.56),(-.08,0,1.30),46,(-.3,0,1.3),2.85)),           # Luna only lets go
+ C=k('L',250,((-.62,-2.0,1.46),(-.68,0,1.38),48,(-.75,0,1.4),1.15)),          # close: just short of her nose
+ D=k('L',250,((.10,-3.8,1.56),(-.14,.1,1.36),46,(-.2,.2,1.4),2.45)))          # both faces

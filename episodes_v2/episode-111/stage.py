@@ -1,6 +1,6 @@
 """Ep 111: a tall glass of water with two spouts, one four times as deep under the surface as the other. Bob catches the top squirt, Luna the bottom one. The low one goes farther and fills her jug; the top one gets shorter and gives up.
 Scene S. Units: 1 = 1 m for the water (time slowed by SLOW), people 1.7 tall; z 0 = floor."""
-import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,glassware,liquid
+import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,idle,smooth as sm,glassware,liquid
 BOOKS=[]; DESK_Z=0.; TOP=0.; UP=np.array([0,0,1.]); N=300; NS=dict(S=N); G=9.8; SLOW=1.25; REL=84; Q=.1; TZ=.73; RT,HT=.085,.50; RJ,HJ=.094,.17; FL=.014      # plugs out; size factor of the glassware; table; tank; jugs; thickness of their floors
 LV0=.45; HO=(.09,.36); YS=(.024,-.024); RH=.0085; RIM=TZ+HJ; Z0=RIM+.42-FL-HO[0]; XN=RT+.022      # water; spouts over the floor: bottom, top; half width of a spout; foot of the tank; mouth of the spouts
 def solve():
@@ -31,7 +31,7 @@ yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 3
 BX,LX=.43,.90
 TAKES=dict(S=dict(N=N,cast=dict(
  Bob=dict(clip='shrug2',start=lambda i:12+max(0,i)*.25,floor=f0,neck=.4,curl=(16,22,16),x=BX,y=.32,stand=(BX,.32),aim=-96,hold=bob_h,lift=lambda f:-9,keys=lambda f:(2-14*sm(36,60,f)*(1-sm(REL+6,REL+24,f))+26*sm(232,252,f),-10+4*sm(60,100,f)+8*sm(40,62,f)+6*sm(REL,REL+16,f)*(1-sm(140,165,f))-5*sm(150,180,f)-5*sm(170,200,f)*(1-sm(232,252,f))+10*sm(232,252,f),0)),
- Luna=dict(clip='scare2',start=lambda i:150+max(0,i)*.23,floor=f0,neck=.4,curl=(16,22,16),x=LX,y=.32,stand=(LX,.32),aim=-94,hold=luna_h,lift=lambda f:-7,keys=lambda f:(60*sm(85,145,f)-22*sm(40,60,f)*(1-sm(REL+14,REL+34,f))-26*sm(236,256,f),-8+4*sm(40,60,f)+3*sm(236,256,f),0)))))
+ Luna=dict(clip='scare2',start=idle(.23),floor=f0,neck=.4,curl=(16,22,16),x=LX,y=.32,stand=(LX,.32),aim=-94,hold=luna_h,lift=lambda f:-7,keys=lambda f:(60*sm(85,145,f)-22*sm(40,60,f)*(1-sm(REL+14,REL+34,f))-26*sm(236,256,f),-8+4*sm(40,60,f)+3*sm(236,256,f),0)))))
 for T_ in TAKES.values():
     for c in T_['cast'].values(): c['keys']=yw(c['keys'],33)
 bn=((-1.2,-6.4,4.2),(0,-.2,1.5),300)

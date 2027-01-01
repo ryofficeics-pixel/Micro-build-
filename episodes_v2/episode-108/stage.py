@@ -1,6 +1,6 @@
 """Ep 108: Bob stands on deep, soft snow in his boots. The crust breaks: down to his shins, down to his knees, up to his hips. Luna, on snowshoes, hardly leaves a mark, and gives him a hand.
 Scene S. Units: 1 = 4 cm; z 0 = desk."""
-import sys,os,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,tight
+import sys,os,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,idle,smooth as sm,tight
 BOOKS=[]; DESK_Z=0.; TOP=0.; UP=np.array([0,0,1.]); N=320; NS=dict(S=N); ZS=.92; HX,HY=1.02,.50; XB,XL,Y0=-.34,.47,.02; SA,SB=.32,.100      # top of the snow; box; Bob, Luna; snowshoe half length and width
 BREAK=[(64,.27),(100,.25),(136,.26)]; G=9.8; SLOW=1.5      # frames at which the snow gives way, how much deeper he goes; time slowed
 DL=.035
@@ -29,7 +29,7 @@ f0=lambda f,x,y:(0.,UP)
 yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
 TAKES=dict(S=dict(N=N,cast=dict(
  Bob=dict(clip='shrug2',start=lambda i:12+max(0,i)*.22,floor=f0,neck=.4,curl=(10,14,10),x=XB,y=Y0,stand=(XB,Y0),aim=-82,hold=sink,carry=carry('Bob'),lift=lambda f:-2-4*sm(64,80,f)+2*sm(150,176,f),keys=lambda f:(4+34*sm(160,184,f),-6-4*sm(62,74,f)+4*sm(60,100,f)+24*sm(160,186,f),0)),
- Luna=dict(clip='scare2',start=lambda i:150+max(0,i)*.21,floor=f0,neck=.4,curl=(10,14,10),x=XL,y=Y0,stand=(XL,Y0),aim=-98,hold=help_,carry=carry('Luna'),lift=lambda f:-3-9*sm(T1-16,T2,f),keys=lambda f:(60*sm(85,145,f)-32*sm(56,72,f)-22*sm(104,136,f),-4-18*sm(64,150,f),0)))))
+ Luna=dict(clip='scare2',start=idle(.21),floor=f0,neck=.4,curl=(10,14,10),x=XL,y=Y0,stand=(XL,Y0),aim=-98,hold=help_,carry=carry('Luna'),lift=lambda f:-3-9*sm(T1-16,T2,f),keys=lambda f:(60*sm(85,145,f)-32*sm(56,72,f)-22*sm(104,136,f),-4-18*sm(64,150,f),0)))))
 for T_ in TAKES.values():
     for c in T_['cast'].values(): c['keys']=yw(c['keys'],33)
 def feet(nm):      # middle of each boot and the way it points, in the first second (before the carrying)
