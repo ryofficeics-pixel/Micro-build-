@@ -1,11 +1,9 @@
 def soft(bpy):
-    o=bpy.data.objects['bounce']; o.visible_glossy=False; o.visible_transmission=False; c_=bpy.context.scene.cycles; c_.transmission_bounces=max(c_.transmission_bounces,12); c_.max_bounces=max(c_.max_bounces,14)
-def no(who):       # someone only half in the picture: leave them out of this shot
-    def g(bpy): soft(bpy); [setattr(o,'hide_render',True) for o in bpy.data.objects if o.name.startswith(who)]
-    return g
-k=dict(tweak=soft,blend='v4/ep106/wT.blend',N=300,lock=(1,300))
+    o=bpy.data.objects['bounce']; o.visible_glossy=False; o.visible_transmission=False; c=bpy.context.scene.cycles; c.transmission_bounces=max(c.transmission_bounces,16); c.max_bounces=max(c.max_bounces,18)
+k=lambda s,n,cam,**q:dict(dict(tweak=soft,blend=f'v4/ep106/w{s}.blend',N=n,lock_objs=('glass','card','frame','coin'),lock=(1,n),grow=24,cam=cam if callable(cam) else (lambda f,u:cam)),**q)
 SHOTS=dict(
- A=dict(k,cam=lambda f,u:((-0.46,-11.59,4.07),(0.15,-0.20,1.75),31,(0,-.7,1.8),2.8)),
- W=dict(k,cam=lambda f,u:((1.48,-10.73,4.71),(0.30,-0.10,1.80),33,(.2,-.6,1.9),2.6)),
- X=dict(k,zoom=(1.,1.07,0.000,.45),cam=lambda f,u:((-1.6,-6.6,3.9),(-.70,0,1.65),33.1,(-.9,-.3,1.8),2.4)),
- C=dict(k,tweak=no(('Bob', 'Luna')),cam=lambda f,u:((-0.86,-8.40,5.06),(0.05,0.00,2.00),35,(-.2,-.2,2.2),2.4)))
+ X=k('J',190,((.20,-3.2,1.70),(-.06,0,1.14),45,(0,0,1.1),2.2)),              # hook: the jerk
+ P=k('P',150,((-.30,-3.9,1.75),(-.12,0,1.06),46,(0,0,1.1),2.6)),             # slowly
+ J=k('J',190,((-.25,-3.8,1.80),(-.13,0,1.08),46,(0,0,1.1),2.6)),             # quickly
+ C=k('J',190,((.06,-1.9,1.34),(.02,0,1.00),44,(0,0,1.0),1.5)),               # into the glass
+ D=k('J',190,((.30,-3.2,1.65),(-.20,0,1.20),46,(-.1,0,1.2),2.2)))            # both

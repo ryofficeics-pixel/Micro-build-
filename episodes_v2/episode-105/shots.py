@@ -1,11 +1,9 @@
 def soft(bpy):
     o=bpy.data.objects['bounce']; o.visible_glossy=False; o.visible_transmission=False
-def no(who):       # someone only half in the picture: leave them out of this shot
-    def g(bpy): soft(bpy); [setattr(o,'hide_render',True) for o in bpy.data.objects if o.name.startswith(who)]
-    return g
-k=dict(tweak=soft,blend='v4/ep105/wT.blend',N=322,lock=(1,322))
+k=lambda s,n,cam,**q:dict(dict(tweak=soft,blend=f'v4/ep105/w{s}.blend',N=n,lock_objs=('body*','head*','eye*','hat*','deck','ax*','wh*','hb*','dot*','bpost*','belt*','cushion'),lock=(1,n),grow=24,cam=cam if callable(cam) else (lambda f,u:cam)),**q)
 SHOTS=dict(
- A=dict(k,cam=lambda f,u:((-0.29,-10.87,6.11),(0.10,-0.50,0.85),31,(0,-.8,1.2),2.8)),
- W=dict(k,tweak=no(('Luna',)),cam=lambda f,u:((-1.99,-10.24,5.90),(-0.45,-0.50,0.85),33,(-.3,-.7,1.2),2.6)),
- X=dict(k,tweak=no(('Luna',)),cam=lambda f,u:((1.14,-6.13,3.77),(0.75,-0.10,0.75),36,(.7,-.2,.9),2.4)),
- C=dict(k,tweak=no(('Bob',)),cam=lambda f,u:((1.61,-10.17,5.31),(0.20,-0.50,0.85),34,(.2,-.6,1.1),2.4)))
+ X=k('N',175,((.45,-4.3,1.55),(.20,0,1.10),46,(.2,0,1.0),2.8)),              # hook: bump
+ N=k('N',175,((-.55,-5.7,1.75),(-.24,0,.98),46,(-.2,0,1.0),3.4)),            # down the ramp
+ F=k('N',175,((.30,-2.9,1.45),(.50,0,1.22),46,(.5,0,1.2),2.0)),              # Bob can't believe it
+ B=k('B',165,((.0,-5.5,1.75),(-.22,0,1.0),46,(-.2,0,1.0),3.4)),              # two belts
+ C=k('B',165,((.55,-3.4,1.50),(.20,0,1.14),46,(.1,0,1.0),2.4)))              # both stay
