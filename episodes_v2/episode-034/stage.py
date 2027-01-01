@@ -1,12 +1,13 @@
 """Ep 34: one egg is boiled, one is raw. Bob cannot tell; Luna and he give both the same push, then stop both with their hands: the raw one starts again under Bob's nose.
 Scenes: A (Bob puzzled), S (the push), T (stop, hold, let go). Shell and liquid are two bodies that drag on each other, shown SLOW times slower. Units: 1 = 4 cm; z 0 = desk."""
 import sys,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm
-BOOKS=[]; DESK_Z=0.; TOP=0.; SLOW=3.; W0=2*math.pi*2.6; IL=.62; TAU=.25; FR=.22; XE=.86; HP=.50; EA,EB=.50,.385; ZE=HP+EB      # liquid share of the turning mass, drag time, slowing on the wood; stands, half length and half width of an egg
+BOOKS=[]; DESK_Z=0.; TOP=0.; SLOW=3.; W0=2*math.pi*2.6; IL=.62; TAU=.25; FR=.22; XE=.86; HP=.32; EA,EB=.50,.385; ZE=HP+EB      # liquid share of the turning mass, drag time, slowing on the wood; stands, half length and half width of an egg
 NS=dict(A=130,S=170,T=215); PU=(26,35); T1,T2,T3=36,42,70; pi=math.pi; fl=lambda f,x,y:(0.,np.array([0,0,1.]))      # S: push between these frames. T: palms touch, eggs stopped, palms lift
 def spin(raw,shot):
     """turn angle of the shell on frames 1..N"""
     n=NS[shot]; il=IL if raw else 0.; is_=1-il; ws=wl=0.; a=0.; out=[]; dt=1/30/SLOW/20; w0=W0
     if shot=='T': w0=W0*.62; ws=wl=w0; a=.6      # spun a while ago: the liquid has caught up
+    if shot=='S': a=-.55      # a little turned, so that the hands reach it
     for f in range(1,n+1):
         out.append(a)
         if shot=='A': continue
@@ -22,7 +23,7 @@ def spin(raw,shot):
 SP={(r,s):spin(r,s) for r in(0,1) for s in NS}
 def pushes(x,raw):      # right palm behind the near end of the egg, goes with it for a third of a turn
     def g(f,Sm):
-        q=SP[raw,'S'][min(max(int(f),1),PU[1]-1)-1]; e=np.array([-math.cos(q),-math.sin(q),0]); t=np.array([math.sin(q),-math.cos(q),0]); gap=.10*(1-sm(PU[0]-12,PU[0],f)); p=np.array([x,0,ZE+.02])+.36*e-(.27+gap)*t
+        q=SP[raw,'S'][min(max(int(f),1),PU[1]-1)-1]; e=np.array([-math.cos(q),-math.sin(q),0]); t=np.array([math.sin(q),-math.cos(q),0]); gap=.10*(1-sm(PU[0]-12,PU[0],f)); p=np.array([x,0,ZE+.19])+.33*e-(.245+gap)*t
         return {'r':(p,(.25*e[0],.25*e[1]-.1,1.),t,sm(2,16,f)*(1-sm(PU[1]-1,PU[1]+13,f)))}
     return g
 def stops(x,scare):
@@ -51,7 +52,7 @@ def set_(G):
         x=n('ShaderNodeMix'); x.data_type='RGBA'; k(lt.outputs[0],x.inputs[0]); k(r.outputs[0],x.inputs[6]); x.inputs[7].default_value=(*band,1); k(x.outputs[2],p.inputs['Base Color']); p.inputs['Roughness'].default_value=.42; p.inputs['Subsurface Weight'].default_value=.12; p.inputs['Subsurface Radius'].default_value=(.2,.1,.05)
         b=n('ShaderNodeBump'); b.inputs['Strength'].default_value=.10; b.inputs['Distance'].default_value=.004; no2=n('ShaderNodeTexNoise'); no2.inputs['Scale'].default_value=80; k(tc.outputs['Object'],no2.inputs['Vector']); k(no2.outputs[0],b.inputs['Height']); k(b.outputs[0],p.inputs['Normal']); return m
     for nm,raw,x,bnd in(('boiled',0,-XE,(.03,.12,.42)),('raw',1,XE,(.52,.03,.02))):
-        K.lathe('stand'+nm,[(0,0),(.33,0),(.36,.03),(.36,.07),(.17,.13),(.14,.20),(.14,.30),(.20,.38),(.40,.43),(.42,.46),(.42,HP-.02),(.40,HP),(0,HP)],wd,(x,0,0),72); K.lathe('ring'+nm,[(.421,.445),(.428,.45),(.428,.475),(.421,.48)],wb,(x,0,0),72)
+        K.lathe('stand'+nm,[(0,0),(.33,0),(.36,.02),(.36,.05),(.19,.09),(.16,.13),(.16,.17),(.22,.215),(.40,.26),(.42,.285),(.42,HP-.02),(.40,HP),(0,HP)],wd,(x,0,0),72); K.lathe('ring'+nm,[(.421,.272),(.428,.276),(.428,.294),(.421,.298)],wb,(x,0,0),72)
         o=K.lathe('egg'+nm,prof,egg(nm,(.50,.27,.15),(.60,.36,.22),bnd),(x,0,ZE),96); a=SP[raw,shot]; v=np.gradient(a)
         K.key(o,lambda f,a=a,x=x,raw=raw,v=v:(lambda i:((x,0,ZE),(.035*raw*math.sin(a[i]*1.0)*min(1,v[i]/.06),pi/2+.05*raw*math.sin(a[i]*.5+1)*min(1,v[i]/.06),pi+float(a[i]))))(min(max(f,1),NS[shot])-1))
 def faces(G,shot):
