@@ -19,7 +19,7 @@ BX=.13
 f0=lambda f,x,y:(0.,UP)
 yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
 TAKES=dict(T=dict(N=N,cast=dict(
- Bob=dict(clip='shrug2',start=lambda i:12+max(0,i)*.20,floor=f0,neck=.4,curl=(10,14,10),x=BX,y=.44,stand=(BX,.44),aim=-98,hold=bob_h,lift=lambda f:-13*lean(f)+4*sm(HITF-2,HITF+8,f)*(1-sm(HITF+40,HITF+70,f)),keys=lambda f:(-10+10*lean(f)-30*sm(HITF+70,HITF+90,f)*(1-sm(292,310,f)),-6-9*lean(f)+5*sm(60,100,f)+6*sm(HITF-4,HITF+6,f)-2*sm(HITF+70,HITF+90,f),0)),
+ Bob=dict(clip='shrug2',start=lambda i:12+max(0,i)*.20,floor=f0,neck=.4,curl=(10,14,10),x=BX,y=.44,stand=(BX,.44),aim=-98,hold=bob_h,lift=lambda f:-10*lean(f)+4*sm(HITF-2,HITF+8,f)*(1-sm(HITF+40,HITF+70,f)),keys=lambda f:(-10+10*lean(f)-30*sm(HITF+70,HITF+90,f)*(1-sm(292,310,f)),-4+4*lean(f)+8*sm(60,100,f)*(1-sm(155,175,f))+6*sm(HITF-4,HITF+6,f)-2*sm(HITF+70,HITF+90,f),0)),
  Luna=dict(clip='scare2',start=idle(.21),floor=f0,neck=.4,curl=(40,50,30),x=-.50,y=.34,stand=(-.50,.34),aim=-58,hold=luna_h,lift=lambda f:-2*sm(OPEN-46,OPEN-16,f)*(1-sm(OPEN+74,OPEN+100,f)),keys=lambda f:(60*sm(85,145,f)-4,-5-5*sm(OPEN-40,OPEN-16,f)*(1-sm(OPEN+6,OPEN+24,f)),0)))))
 for T_ in TAKES.values():
     for c in T_['cast'].values(): c['keys']=yw(c['keys'],33)

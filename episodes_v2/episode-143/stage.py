@@ -46,7 +46,7 @@ def liftA(f): return .115*sm(34,62,f)*(1-sm(112,134,f))*(1+.045*math.sin(f*1.1)*
 up=lambda shot,f:(liftA(f)/Q if shot=='A' else rise(f))      # machine units
 bar=lambda shot,f:W(X1,YS,NUT0+up(shot,f)+HGT)
 def bob_h(f,Sm): b=bar('A',f); u=sm(4,26,f)*(1-sm(142,164,f)); return {k:(b+BL_*d*.062+np.array([0,0,.024+.10*(1-u)])-BD*.012,tuple(BD*.86+np.array([0,0,-.42])),(.0,.0,-1.),u) for k,d in(('l',1),('r',-1))}
-LP=np.array([Q*SX,.30,TZ+Q*(SZ+.42)+.085]); LL=.20; lev=lambda f:math.radians(180+52*sm(OPEN-12,OPEN+4,f)); LE=lambda f:LP+LL*np.array([math.cos(lev(f)),math.sin(lev(f)),0])      # lever of the tap
+LP=np.array([Q*SX,.30,TZ+Q*(SZ+.42)+.085]); LL=.27; lev=lambda f:math.radians(180+30*sm(OPEN-12,OPEN+4,f)); LE=lambda f:LP+LL*np.array([math.cos(lev(f)),math.sin(lev(f)),0])      # lever of the tap
 def luna_h(f,Sm): u=sm(6,28,f)*(1-sm(OPEN+22,OPEN+46,f)); a=lev(f); return {'l':(LE(f)+[-.018*math.cos(a)*0,0,.022+.05*(1-u)],(.62,-.74,-.18),(0,-.05,-1.),u)}
 f0=lambda f,x,y:(0.,UP)
 yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
@@ -54,8 +54,8 @@ DEG=math.degrees(AIM)%360; BP=(BX,BY)
 bob=lambda **q:dict(dict(clip='shrug2',start=lambda i:12+max(0,i)*.20,floor=f0,neck=.4,curl=(66,80,52),x=BX,y=BY,stand=BP),**q)
 luna=lambda **q:dict(dict(clip='scare2',start=idle(.21),floor=f0,neck=.4,curl=(44,54,36),x=-.67,y=.42,stand=(-.67,.42)),**q)
 TAKES=dict(
- A=dict(N=NS['A'],cast=dict(Bob=bob(aim=DEG,hold=bob_h,lift=lambda f:-7*sm(4,26,f)*(1-sm(36,60,f))+4*sm(40,62,f)*(1-sm(108,130,f))-5*sm(112,132,f)*(1-sm(144,164,f)),keys=lambda f:(14,-10+4*sm(60,100,f)+4*sm(36,60,f),0)),Luna=luna(aim=-62,lift=0,keys=lambda f:(60*sm(85,145,f)+4,-5,0)))),
- B=dict(N=NS['B'],cast=dict(Luna=luna(aim=-66,hold=luna_h,lift=0,keys=lambda f:(60*sm(85,145,f)+8,2-8*sm(OPEN+10,OPEN+30,f),0)),Bob=bob(aim=DEG+18,keys=lambda f:(0,-5+4*sm(60,100,f)+7*sm(TURN+20,TURN+140,f),0)))))
+ A=dict(N=NS['A'],cast=dict(Bob=bob(aim=DEG,hold=bob_h,lift=lambda f:-7*sm(4,26,f)*(1-sm(36,60,f))+4*sm(40,62,f)*(1-sm(108,130,f))-5*sm(112,132,f)*(1-sm(144,164,f)),keys=lambda f:(14,-9+8*sm(60,100,f)+3*sm(36,60,f),0)),Luna=luna(aim=-62,lift=0,keys=lambda f:(60*sm(85,145,f)+4,-5,0)))),
+ B=dict(N=NS['B'],cast=dict(Luna=luna(aim=-66,hold=luna_h,lift=0,keys=lambda f:(60*sm(85,145,f)+8,2-8*sm(OPEN+10,OPEN+30,f),0)),Bob=bob(aim=DEG+18,keys=lambda f:(0,-5+9*sm(60,100,f)+3*sm(TURN+20,TURN+140,f),0)))))
 for T_ in TAKES.values():
     for c in T_['cast'].values(): c['keys']=yw(c['keys'],33)
 bn=((-1.2,-6.4,4.2),(0,-.2,1.5),300)
