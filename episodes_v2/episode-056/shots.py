@@ -1,4 +1,5 @@
-def soft(bpy): bpy.data.objects['bounce'].visible_glossy=False
+def soft(bpy):
+    bpy.data.objects['bounce'].visible_glossy=False; bpy.data.objects['bounce'].visible_transmission=False; c=bpy.context.scene.cycles; c.transmission_bounces=max(c.transmission_bounces,16); c.max_bounces=max(c.max_bounces,18)
 sm=lambda a,b,f:(lambda t:t*t*(3-2*t))(min(1,max(0,(f-a)/(b-a))))
 k=lambda s,n,cam,**q:dict(dict(tweak=soft,blend=f'v4/ep056/w{s}.blend',N=n,lock_objs=('ball',) if s=='D' else ('ball','boat','stick*'),lock=(1,n),grow=20,cam=cam if callable(cam) else (lambda f,u:cam)),**q)
 def ride(f,u): x=-1.55+2.35*sm(1,118,f); return ((x+1.0,-5.6,1.95),(x,0,1.18),48,(x,0,1.5),2.8)      # glides along with the boat

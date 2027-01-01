@@ -27,7 +27,7 @@ def ball(shot,i,f):
 HB,HL=.74,.98; fb=lambda f,x,y:(HB,UP); fu=lambda f,x,y:(HL,UP); f0=lambda f,x,y:(0.,UP); XB,XL=-1.07,1.10
 RK,HK=.38,.72; T0,T1=14,104
 def bucket(f):
-    q=1.95*sm(8,34,f)*(1-sm(T1+4,T1+26,f)); e=sm(T1+14,T1+40,f); return np.array([-.84-.16*e,0,2.40-.30*e+.015*math.sin(f*.5)*(T0+14<f<T1)]),q      # tilts to the right
+    q=1.95*sm(8,34,f)*(1-sm(T1+4,T1+26,f)); e=sm(T1+14,T1+40,f); return np.array([-.54-.12*e,0,2.25+.05*e+.015*math.sin(f*.5)*(T0+14<f<T1)]),q      # tilts to the right
 def lip(f): c,q=bucket(f); return c+np.array([RK*math.cos(q)+HK/2*math.sin(q),0,-RK*math.sin(q)+HK/2*math.cos(q)])
 def pail(f,Sm):
     c,q=bucket(f); w=1-sm(150,172,f); return {s:(c+np.array([0,-k*(RK+.012),-.02]),(math.cos(q*.35),0,math.sin(q*.35)+.15),(0,k,0),w) for s,k in(('l',-1),('r',1))}
