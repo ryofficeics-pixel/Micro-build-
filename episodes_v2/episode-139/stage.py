@@ -1,49 +1,62 @@
-"""Ep 139: a small leather whip on a spring arm. The arm snaps over, a loop runs down the whip and the thin tip cracks. Units: 1 = 4 cm; z 0 = desk."""
-import sys,os,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,watch
-BOOKS=[]; DESK_Z=0.; TOP=0.; N=470; L=3.; A=.95; A0,A1,HANG=170,30,1.2; M=48; RATIO=30.; PX,PZ=-.35,2.92; REL=110      # whip, arm; arm angles (0 = right, 90 = up), how steeply the whip hangs at first; links; how much lighter the tip is; pivot; arm let go
-TX_=[(-999,0.),(REL,0.),(REL+100,.86),(REL+145,1.055),(N+60,2.15)]      # film frame -> time of the simulation (slowest round the crack)
-def sim(nt=70000,t_end=2.2):
-    """whip as links of fixed length on a driven arm; gravity is too slow to matter here; a little air drag after the crack"""
-    l=L/M; r=np.linspace(1,1/math.sqrt(RATIO),M+1); m=r**2; iw=1/m; iw[0]=0.; s=lambda x:x*x*(3-2*x); a0,a1=math.radians(A0),math.radians(A1); f=lambda t:A*np.array([math.cos(a0+(a1-a0)*s(min(1,max(0,t)))),math.sin(a0+(a1-a0)*s(min(1,max(0,t))))])
-    P=f(0)+np.arange(M+1)[:,None]*l*np.array([-math.cos(HANG),-math.sin(HANG)]); V=np.zeros_like(P); dt=t_end/nt; out=[]; R=range(M); R1=range(M-1); R2=range(1,M)
-    for i in range(nt+1):
-        t=i*dt
-        if i%50==0: out.append(np.r_[t,np.linalg.norm(V[-1]),P.ravel()])
-        P[0]=f(t); V[0]=(f(t+1e-5)-f(t-1e-5))/2e-5; ah=(f(t+2e-4)-2*f(t)+f(t-2e-4))/4e-8; D=np.diff(P,axis=0); W=np.diff(V,axis=0); acc=-V*(.0 if t<1. else .9*min(1,(t-1.)*4))*(1+.05*np.linalg.norm(V,axis=1)[:,None]); acc[0]=ah
-        dd=(D*D).sum(1); g=(D*np.diff(acc,axis=0)).sum(1)+(W*W).sum(1)+60*(D*W).sum(1)+450*(dd-l*l); Q=np.zeros((M,M)); Q[R,R]=dd*(iw[:-1]+iw[1:]); o=(D[:-1]*D[1:]).sum(1)*iw[1:-1]; Q[R1,R2]=-o; Q[R2,R1]=-o; lam=np.linalg.solve(Q,g); G=np.zeros_like(P); G[:-1]+=lam[:,None]*D; G[1:]-=lam[:,None]*D; acc+=G*iw[:,None]; acc[0]=ah; V+=acc*dt; P+=V*dt
-    return np.array(out)
-FN=os.path.join(os.environ.get('MB_V2_WORK','/tmp'),'v4/ep139/whip.npz')
-def load():
-    if not os.path.exists(FN): os.makedirs(os.path.dirname(FN),exist_ok=True); np.savez_compressed(FN,o=sim())
-    return np.load(FN)['o']
-O=load(); tm=lambda f:float(np.interp(f,[a for a,_ in TX_],[b for _,b in TX_])); iv=O[:,0]<1.6; KC=int(np.argmax(np.where(iv,O[:,1],0))); TC=O[KC,0]; CR=next(f for f in range(REL,N) if tm(f)>=TC); TIP=O[KC,2:].reshape(-1,2)[-1]
-def shape(f):
-    t=tm(f); i=min(int(np.searchsorted(O[:,0],t)),len(O)-1); i=max(i,1); u=np.clip((t-O[i-1,0])/(O[i,0]-O[i-1,0]),0,1); return (O[i-1,2:]*(1-u)+O[i,2:]*u).reshape(-1,2)
-def ang(f): x=min(1,max(0,tm(f))); return math.radians(A0+(A1-A0)*x*x*(3-2*x))
-who=dict(Bob=('ep005:K',(-2.6,-1.75,0,-35),0),Luna=('ep009:U',(2.15,-1.7,0,-150),0)); bn=((-1.2,-6.4,5.2),(0,-.2,2.6),320)
-SHOTS=dict(T=dict(N=N,who=['Bob','Luna'],cast=who,bounce=bn))
+"""Ep 139: what makes a whip crack. Bob swings the whip slowly: it flops. Luna throws her hand forward and stops it: a loop runs down the whip, the thin tip passes the speed of sound (ring of squeezed air), and Bob covers his ears.
+Scenes: B (Bob), L (Luna). The whip is worked out in solve.py; the throw goes towards the camera's right. Units: m; people 1.7 tall; z 0 = floor."""
+import sys,os,math,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,idle,smooth as sm
+BOOKS=[]; DESK_Z=0.; TOP=0.; UP=np.array([0,0,1.]); NS=dict(B=185,L=270); MB=.5; PSI=math.radians(-30); E1=np.array([math.cos(PSI),math.sin(PSI),0]); LEFT=np.array([-E1[1],E1[0],0]); BODY=np.array([-.34,.0,0]); SH=dict(B=BODY-LEFT*.25+[0,0,1.40],L=BODY-LEFT*.22+[0,0,1.27]); ARM=dict(B=1.,L=.95); HN=.17; VS=340.      # way of the throw; shoulders; handle; speed of sound
+W_=os.environ.get('MB_V2_WORK','/tmp')+'/v4/ep139/'; O_={s:np.load(W_+f'whip_{n}.npz')['o'] for s,n in(('B','S'),('L','F'))}; P_={s:o[:,2:].reshape(len(o),-1,2) for s,o in O_.items()}
+KC=int(np.argmax(O_['L'][:,1])); TC=O_['L'][KC,0]; TF,TS=.085,1.1; REL=dict(B=38,L=40)
+CR=next((f for f in range(41,200) if f>=128),128)      # film frame of the crack
+def smooth_through(X,Y):      # smooth rising curve through the points, never turning back
+    X,Y=np.array(X,float),np.array(Y,float); h=np.diff(X); d=np.diff(Y)/h; m=np.zeros(len(X)); m[-1]=d[-1]
+    for i in range(1,len(X)-1): m[i]=0 if d[i-1]*d[i]<=0 else (2*h[i]+h[i-1]+h[i]+2*h[i-1])/((2*h[i]+h[i-1])/d[i-1]+(h[i]+2*h[i-1])/d[i])
+    def f(x): i=min(max(0,int(np.searchsorted(X,x))-1),len(h)-1); t=(x-X[i])/h[i]; return Y[i]*(1+2*t)*(1-t)**2+h[i]*m[i]*t*(1-t)**2+Y[i+1]*t*t*(3-2*t)+h[i]*m[i+1]*t*t*(t-1)
+    return f
+TM=dict(B=lambda f:max(0.,min(2.6,(f-REL['B'])/30/1.75)),L=(lambda p:(lambda f:float(p(min(280,max(-60,f))))))(smooth_through([-60,REL['L'],70,106,CR,CR+13,CR+40,CR+90,280],[0,0,.34*TC,TC-.0072,TC,TC+.0046,TC+.0165,TC+.0480,TC+.0720])))
+def ss(x): u=min(1,max(0,x)); return u*u*(3-2*u)
+def arm(p): u=ss(p); a=math.radians(122+(20-122)*u); r=.33+.13*math.sin(math.pi/2*min(1,2*u)); b=math.radians(150+(24-150)*ss(p*1.15-.15)); return np.array([r*math.cos(a),r*math.sin(a)]),b      # the same as in solve.py
+to=lambda shot,P:SH[shot]+np.asarray(P)[...,:1]*E1+np.asarray(P)[...,1:2]*UP
+def grip(shot,f): h,b=arm(TM[shot](f)/(TS if shot=='B' else TF)); return h*ARM[shot],b      # hand in the plane of the throw, handle angle
+def whip(shot,f):
+    o=O_[shot]; t=TM[shot](f); i=min(max(1,int(np.searchsorted(o[:,0],t))),len(o)-1); u=min(1,max(0,(t-o[i-1,0])/(o[i,0]-o[i-1,0]))); P=P_[shot][i-1]*(1-u)+P_[shot][i]*u; h0,_=arm(t/(TS if shot=='B' else TF)); h,_=grip(shot,f); return P+(h-h0)
+def hold(shot):
+    def h(f,Sm):
+        g,b=grip(shot,f); a=b-math.radians(62); return {'r':(to(shot,g)-LEFT*.022,tuple(math.cos(a)*E1+math.sin(a)*UP),tuple(LEFT),1.)}
+    return h
+BX=np.array([.66,.78]); BA=math.radians(-118); BD=np.array([math.cos(BA),math.sin(BA),0]); BL=np.array([-BD[1],BD[0],0])
+def ears(f,Sm): u=sm(CR+1,CR+12,f)*(1-sm(246,268,f)); c=np.array([*BX,1.545])+BD*.02; return {k:(c+BL*d*.118,tuple(BL*d*-.10+np.array([0,0,.98])-BD*.12),tuple(-BL*d),u) for k,d in(('l',1),('r',-1))}
+f0=lambda f,x,y:(0.,UP)
+yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
+bob=lambda **q:dict(dict(clip='shrug2',start=lambda i:12+max(0,i)*.24,floor=f0,neck=.4),**q)
+luna=lambda **q:dict(dict(clip='scare2',start=idle(.22),floor=f0,neck=.4),**q)
+st=tuple(BODY[:2]); G_=dict(r=(62,76,48),l=(18,24,16)); R=REL
+TAKES=dict(
+ B=dict(N=NS['B'],cast=dict(Bob=bob(x=st[0],y=st[1],stand=st,aim=-34,hold=hold('B'),curl=G_,lift=lambda f:3-6*sm(R['B'],R['B']+50,f),keys=lambda f:(-6-30*sm(128,146,f),-4+5*sm(60,100,f)-6*sm(70,100,f)*(1-sm(128,146,f)),0)),Luna=luna(x=.66,y=.78,stand=(.66,.78),aim=-122,keys=lambda f:(60*sm(85,145,f)-2,-5,0)))),
+ L=dict(N=NS['L'],cast=dict(Luna=luna(x=st[0],y=st[1],stand=st,aim=-34,hold=hold('L'),curl=G_,lift=lambda f:3-5*sm(R['L'],CR-20,f),keys=lambda f:(60*sm(85,145,f)-6+18*sm(222,240,f),-3+4*sm(222,240,f),0)),Bob=bob(x=BX[0],y=BX[1],stand=tuple(BX),aim=-118,hold=ears,curl=(10,14,10),lift=lambda f:-3*sm(CR,CR+8,f)*(1-sm(246,266,f)),keys=lambda f:(-6,-4+6*sm(60,100,f)-5*sm(CR,CR+8,f)*(1-sm(240,262,f)),0)))))
+for T_ in TAKES.values():
+    for c in T_['cast'].values(): c['keys']=yw(c['keys'],33)
+bn=((-1.2,-6.4,4.2),(0,-.2,1.5),300)
+SHOTS={s:dict(N=NS[s],who=['Bob','Luna'],bounce=bn) for s in TAKES}
 def set_(G):
-    K=Kit(G); K.park(); TT=range(K.F0,K.F0+K.T); le=K.mat('leather',(.42,.16,.05),rough=.5,coat=.25,bump=(60,.25)); re=K.mat('tip',(.85,.05,.03),rough=.5); br=K.mat('brass',(.80,.56,.20),rough=.2,metal=1); st=K.mat('steel',(.66,.67,.69),rough=.2,metal=1); wd=K.wood('base',(.36,.20,.09),(.58,.37,.19),axis=0,rough=.5); wz=K.wood('postw',(.36,.20,.09),(.58,.37,.19),axis=2,rough=.5)
-    k=12; q=np.linspace(0,2*math.pi,k,endpoint=False); n=140; rr=np.interp(np.linspace(0,1,n),[0,.03,.06,.90,.905,.93,1.],[.15,.15,.135,.045,.062,.062,.022]); fr=[]
+    K=Kit(G); shot=G['shot']; K.park(); TT=range(K.F0,K.F0+K.T); le=K.mat('leather',(.42,.16,.05),rough=.5,coat=.25,bump=(160,.25)); re=K.mat('tip',(.85,.05,.03),rough=.5); br=K.mat('brass',(.80,.56,.20),rough=.2,metal=1); hw=K.wood('handlew',(.20,.09,.04),(.40,.20,.09),axis=0,rough=.35)
+    k=12; n=170; q=np.linspace(0,2*math.pi,k,endpoint=False); rr=np.interp(np.linspace(0,1,n),[0,.04,.10,.93,.935,.955,1.],[.0125,.0125,.0095,.0030,.0052,.0052,.0022]); fr=[]
     for f in TT:
-        P=shape(f); s=np.r_[0,np.cumsum(np.linalg.norm(np.diff(P,axis=0),axis=1))]; u=np.linspace(0,s[-1],n); C=np.c_[np.interp(u,s,P[:,0]),np.interp(u,s,P[:,1])]; h=np.array([1,2,3,2,1.])/9; C[2:-2]=np.stack([np.convolve(C[:,i],h,'valid') for i in(0,1)],1); T=np.gradient(C,axis=0); T/=np.linalg.norm(T,axis=1)[:,None]+1e-9
-        fr.append(np.stack([C[:,None,0]-rr[:,None]*np.cos(q)*T[:,None,1],np.sin(q)*rr[:,None],C[:,None,1]+rr[:,None]*np.cos(q)*T[:,None,0]],-1).reshape(-1,3)+[PX,0,PZ])
-    F=[(i*k+j,i*k+(j+1)%k,(i+1)*k+(j+1)%k,(i+1)*k+j) for i in range(n-1) for j in range(k)]+[tuple(range(k))[::-1],tuple((n-1)*k+j for j in range(k))]; o=K.mesh('whip',fr[0],F,le); o.data.materials.append(re); o.data.polygons.foreach_set('material_index',[int(i//k>.905*(n-1)) for i in range(len(o.data.polygons))]); K.anim(o,fr)
-    # the ring of squeezed air that spreads from the crack
-    wh=K.mat('boom',(1,1,1),rough=.6,emit=((1,1,1),.9),alpha=.55); a=np.linspace(0,2*math.pi,72,endpoint=False); fr=[]; q8=np.linspace(0,2*math.pi,8,endpoint=False)
+        P=whip(shot,f); s=np.r_[0,np.cumsum(np.linalg.norm(np.diff(P,axis=0),axis=1))]; u=np.linspace(0,s[-1],n); C=np.c_[np.interp(u,s,P[:,0]),np.interp(u,s,P[:,1])]; h=np.array([1,2,3,2,1.])/9
+        for _ in range(2): C[2:-2]=np.stack([np.convolve(C[:,i],h,'valid') for i in(0,1)],1)
+        T=np.gradient(C,axis=0); T/=np.linalg.norm(T,axis=1)[:,None]+1e-9; N_=np.c_[-T[:,1],T[:,0]]; Q=to(shot,C); Nw=N_[:,:1]*E1+N_[:,1:]*UP; fr.append((Q[:,None]+rr[:,None,None]*(np.cos(q)[None,:,None]*Nw[:,None]+np.sin(q)[None,:,None]*LEFT)).reshape(-1,3))
+    F=[(i*k+j,i*k+(j+1)%k,(i+1)*k+(j+1)%k,(i+1)*k+j) for i in range(n-1) for j in range(k)]+[tuple(range(k))[::-1],tuple((n-1)*k+j for j in range(k))]; o=K.mesh('whip',fr[0],F,le); o.data.materials.append(re); o.data.polygons.foreach_set('material_index',[int(i//k>.932*(n-1)) for i in range(len(o.data.polygons))]); K.anim(o,fr)
+    from mathutils import Matrix as M
+    root=K.bpy.data.objects.new('hroot',None); K.col.objects.link(root); root.rotation_mode='QUATERNION'
+    for nm,r,L_,x,m in(('handle',.0135,HN+.10,(HN-.10)/2,hw),('hcap',.0175,.020,-.108,br),('hring',.0160,.014,HN-.006,br)): o=K.cyl(nm,r,L_,(0,0,0),m,bev=.003); o.data.transform(M.Translation((x,0,0))@M.Rotation(math.pi/2,4,'Y')); o.parent=root
     for f in TT:
-        d=f-CR; R_=.05+.135*max(0,d); w=.030*max(0.,1-d/17)*(d>=0); fr.append(np.array([((R_+w*math.cos(b))*math.cos(x),w*math.sin(b),(R_+w*math.cos(b))*math.sin(x)) for x in a for b in q8] if w>0 else np.zeros((576,3)))+[PX+TIP[0],0 if w>0 else .3,PZ+TIP[1] if w>0 else -2.])
-    o=K.mesh('ring',[(math.cos(x),.1*math.sin(b),math.sin(x)) for x in a for b in q8],[(i*8+j,i*8+(j+1)%8,((i+1)%72)*8+(j+1)%8,((i+1)%72)*8+j) for i in range(72) for j in range(8)],wh); o.visible_shadow=False; K.anim(o,fr)
-    # arm, hub, spring and post
-    def turn(o): K.key(o,lambda f:((PX,0,PZ),(0,-ang(f),0)))
-    o=K.box('arm',(A-.06,.12,.15),(0,0,0),br,.03)
-    for v in o.data.vertices: v.co.x+=A/2-.02
-    turn(o); o=K.cyl('socket',.135,.30,(0,0,0),st,None,.03,40)
-    for v in o.data.vertices: v.co=(v.co.x+A,v.co.y,v.co.z)
-    turn(o); K.cyl('hub',.20,.34,(PX,0,PZ),st,(math.pi/2,0,0),.03,48)
-    sp=[(PX+(.20+.012*t)*math.cos(t),.30+.0*t,PZ+(.20+.012*t)*math.sin(t)) for t in np.linspace(0,8*math.pi,260)]; K.tube('spring',sp,.022,st,8)
-    K.cyl('axle',.07,.75,(PX,.36,PZ),br,(math.pi/2,0,0),.01,32); K.box('post',(.30,.28,PZ+.25),(PX,.72,(PZ+.25)/2),wz,.03); K.box('foot',(2.1,1.5,.14),(PX,.55,.07),wd,.03)
-    t0=REL; K.box('stop',(.16,.80,.12),(PX+.62*math.cos(math.radians(A1))+.10,.42,PZ+.62*math.sin(math.radians(A1))-.17),wd,.02); K.box('stoparm',(.72,.10,.10),(PX+.32,.80,PZ+.16),wd,.02)
-def faces(G,shot): watch(G,CR,True)
+        g,b=grip(shot,f); X=math.cos(b)*E1+math.sin(b)*UP; Y=LEFT; Z=np.cross(X,Y); root.location=tuple(to(shot,g)); root.rotation_quaternion=M(np.c_[X,Y,Z].tolist()).to_quaternion(); [root.keyframe_insert(c,frame=f) for c in('location','rotation_quaternion')]
+    if shot=='L':      # the ring of squeezed air that leaves the tip at the speed of sound
+        wh=K.mat('boom',(1,1,1),rough=.6,emit=((1,1,1),.9),alpha=.5); a=np.linspace(0,2*math.pi,72,endpoint=False); q8=np.linspace(0,2*math.pi,8,endpoint=False); c0=to('L',whip('L',CR)[-1]); fr=[]
+        for f in TT:
+            R_=VS*(TM['L'](f)-TC)+.012; w=.016*max(0.,1-R_/1.25)*(f>=CR); fr.append(np.array([c0+(R_+w*math.cos(b))*(math.cos(x)*E1+math.sin(x)*UP)+w*math.sin(b)*LEFT for x in a for b in q8]) if w>0 else np.zeros((576,3))+[0,3.,-2.])
+        o=K.mesh('ring',fr[0],[(i*8+j,i*8+(j+1)%8,((i+1)%72)*8+(j+1)%8,((i+1)%72)*8+j) for i in range(72) for j in range(8)],wh); o.visible_shadow=False; K.anim(o,fr)
+def faces(G,shot):
+    face,b=G['face'],G['blink']; w=lambda *a:list(a); N=NS[shot]
+    if shot=='B': face('Bob',dict(mouthSmile=w((1,.8),(70,.7),(105,.1),(N,.0)),browInnerUp=w((1,.2),(100,.3),(126,1.),(N,.9)),mouthFrown=w((110,.0),(136,.7),(N,.7)),eyeWide=w((1,.3),(40,.5),(110,.1)),eyeBlink=b([22,78,120,160]))); face('Luna',dict(mouthSmile=w((1,.3),(100,.4),(130,1.),(N,.9)),jawOpen=w((118,.0),(134,.35),(156,.1)),browInnerUp=w((1,.3),(120,.6),(N,.4)),eyeBlink=b([30,88,142])))
+    else: face('Luna',dict(mouthPress=w((1,.2),(50,.8),(CR-6,.7),(CR+4,.0)),browDown=w((30,.0),(60,.6),(CR,.4),(CR+10,.0)),mouthSmile=w((CR,.0),(CR+16,.9),(N,1.)),eyeWide=w((CR-2,.0),(CR+8,.6),(CR+50,.1)),browInnerUp=w((CR+2,.0),(CR+14,.6),(N,.4)),eyeBlink=b([24,80,CR+36,CR+84]))); face('Bob',dict(eyeWide=w((1,.2),(CR-30,.4),(CR-1,.5),(CR+4,.0),(CR+40,.0),(CR+56,1.),(N,.5)),eyeSquint=w((CR,.0),(CR+5,1.),(CR+34,.8),(CR+50,.0)),eyeBlink=b([30,76]),jawOpen=w((CR-2,.05),(CR+8,.6),(CR+30,.4),(CR+60,.5),(N,.2)),browInnerUp=w((1,.3),(CR+2,.5),(CR+50,1.),(N,.9)),mouthSmile=w((CR+80,.0),(CR+110,.6),(N,.8))))
 if __name__=='__main__':
-    X=np.array([shape(f) for f in range(1,N+1)]); print('crack at frame',CR,'t',round(TC,3),'tip',(PX+TIP[0]).round(2),(PZ+TIP[1]).round(2),'speed ratio tip/arm',round(O[KC,1]/(A*math.radians(A0-A1)*1.5),1)); print('x',(PX+X[...,0].min()).round(2),(PX+X[...,0].max()).round(2),'z',(PZ+X[...,1].min()).round(2),(PZ+X[...,1].max()).round(2),'stretch',round(max(np.linalg.norm(np.diff(x,axis=0),axis=1).sum() for x in X)/L,3)); print([(f,shape(f)[-1].round(1).tolist(),round(float(np.interp(tm(f),O[:,0],O[:,1])),1)) for f in range(150,471,20)])
+    print('crack t',round(TC,4),'tip m/s',round(O_['L'][KC,1]),'at',to('L',whip('L',CR)[-1]).round(2),'ring at',[round(VS*(TM['L'](f)-TC),2) for f in(CR+1,CR+4,CR+8,CR+13)])
+    for s in NS: A=np.array([to(s,whip(s,f)) for f in range(1,NS[s]+1)]); print(s,'x',A[...,0].min().round(2),A[...,0].max().round(2),'y',A[...,1].min().round(2),A[...,1].max().round(2),'z',A[...,2].min().round(2),A[...,2].max().round(2))
