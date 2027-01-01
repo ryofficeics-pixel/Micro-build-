@@ -1,7 +1,11 @@
-def soft(bpy): o=bpy.data.objects['bounce']; o.visible_glossy=False
-k=dict(tweak=soft,blend='v4/ep050/wT.blend',N=230,lock_objs=('disc*','label*','cap*','balloon*','rul*'),lock=(1,230))
+def soft(bpy):
+    o=bpy.data.objects['bounce']; o.visible_glossy=False; o.visible_transmission=False; c=bpy.context.scene.cycles; c.transmission_bounces=max(c.transmission_bounces,12); c.max_bounces=max(c.max_bounces,14)
+def no(*who):
+    def g(bpy): soft(bpy); [setattr(o,'hide_render',True) for o in bpy.data.objects if o.name.startswith(who)]
+    return g
+k=lambda s,n,cam,**q:dict(dict(tweak=soft,blend=f'v4/ep050/w{s}.blend',N=n,lock_objs=('lid*','bneck','bring','bcap','balloon'),lock=(1,n),grow=14,cam=lambda f,u:cam),**q)
 SHOTS=dict(
- A=dict(k,cam=lambda f,u:((-.6,-12.6,5.4),(.15,0,1.15),30,(0,-.4,1.),2.8)),
- W=dict(k,cam=lambda f,u:((-3.4,-9.9,6.4),(-.15,0,.70),31,(-.6,0,.9),2.8)),
- X=dict(k,cam=lambda f,u:((-.4,-6.0,1.5),(-.65,-.2,.95),33,(-.8,-.9,.4),2.2)),
- C=dict(k,cam=lambda f,u:((-1.6,-7.6,3.8),(1.35,.2,1.1),31,(1.4,-1.0,1.2),2.6)))
+ X=k('S',165,((-.9,-5.6,1.6),(-.42,0,1.02),50,(-.8,-.1,1.3),2.4),tweak=no('Luna')),        # hook: Bob shoves, it stops dead
+ G=k('G',250,((0,-8.6,1.9),(0,0,1.12),47,(0,-.1,1.3),3.0)),                               # Luna pushes: it glides, to and fro
+ C=k('G',250,((-.2,-5.0,.95),(-.45,0,.72),52,(-.6,-.1,.8),2.4)),                          # low: floating past, into Bob's hands
+ B=k('G',250,((-.35,-4.6,1.65),(-1.05,0,1.25),54,(-1.3,-.1,1.5),2.3),tweak=no('Luna')))   # Bob cannot believe it

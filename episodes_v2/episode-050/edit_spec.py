@@ -1,14 +1,14 @@
-STORY=[('A',40,150,[("What makes it glide with no wheels?",["WHAT MAKES IT GLIDE","*WITH NO WHEELS?"])],None),
- ('W',1,110,[("Two discs. One push for both.",["TWO DISCS.","*ONE PUSH FOR BOTH."])],None),
- ('X',44,150,[("The plain one stops at once.",["THE PLAIN ONE","*STOPS AT ONCE."])],None),
- ('C',62,196,[("The one with the balloon keeps going. And comes back.",["THE BALLOON ONE","KEEPS GOING.","*AND COMES BACK."])],None),
- ('A',150,228,[("And goes again.",["*AND GOES AGAIN."])],None)]
-EXPL=[("Here's why. Up close, a table and a disc are both rough.",["HERE'S WHY.","UP CLOSE,","*BOTH ARE ROUGH."]),
- ("The bumps lock together. That's friction, and it eats the push.",["THE BUMPS LOCK.","THAT'S FRICTION.","*IT EATS THE PUSH."]),
- ("But air leaks from the balloon, down through the hole, and out under the disc.",["AIR LEAKS DOWN","THROUGH THE HOLE,","*AND OUT UNDER","THE DISC."]),
- ("It lifts the disc by a quarter of a millimeter. Thinner than a fingernail.",["IT LIFTS THE DISC","*A QUARTER OF A","MILLIMETER."]),
- ("Now the bumps never touch. So nothing eats the push.",["THE BUMPS","NEVER TOUCH.","*NOTHING EATS","THE PUSH."]),
- ("Try it. Glue a sports bottle cap on an old CD, and add a balloon.",["*TRY IT.","SPORTS CAP, OLD CD,","ONE BALLOON.","*GLUE AND GLIDE."])]
-PAY=('A',58,160,"How far could yours glide?",["HOW FAR","*COULD YOURS GLIDE?"])
+GAP=.85
+CAPY=dict()
+STORY=[('X',16,150,[("Bob pushes as hard as he can. Why does it stop at once?",["BOB PUSHES HARD.","*WHY DOES IT","STOP AT ONCE?"])],None),
+ ('G',4,124,[("Luna puts a balloon on top. One little push, and it glides!",["ADD A BALLOON.","ONE LITTLE PUSH:","*IT GLIDES!"])],None),
+ ('B',62,112,[("Whoa! Bob stops it, and sends it right back.",["WHOA!","*BOB SENDS IT","RIGHT BACK."])],None),
+ ('C',112,139,[("No wheels. No ice. It's floating on air.",["NO WHEELS. NO ICE.","*IT FLOATS ON AIR."])],None)]
+EXPL=[("So why did it stop? Up close, the table and the lid are both rough. The bumps lock together.",["UP CLOSE:","BOTH ARE ROUGH.","*THE BUMPS LOCK."]),
+ ("That's friction. It eats up the push.",["THAT'S FRICTION.","*IT EATS THE PUSH."]),
+ ("The balloon blows air down through the hole, and out under the lid. It lifts the lid.",["AIR BLOWS DOWN,","*AND OUT UNDER","THE LID."]),
+ ("Only by a sixth of a millimeter. Like two sheets of paper. But now the bumps never touch.",["ONLY 1/6 OF","A MILLIMETER.","*THE BUMPS","NEVER TOUCH."]),
+ ("Try it. Glue a sports bottle cap on an old CD, and add a balloon.",["TRY IT:","SPORTS CAP, OLD CD,","ONE BALLOON.","*GLUE AND GLIDE."])]
+PAY=('G',186,64,"Who wants to play?",["WHO WANTS","*TO PLAY?"])
 CHORDS=[[43,50,55,59],[41,48,53,57],[45,52,57,60],[43,50,55,62]]
-FX=[('pop',1,45/30,dict(f=250,g=.6)),('thud',3,(98-62)/30,dict(g=.4)),('thud',0,(98-40)/30,dict(g=.35)),('thud',4,3/30,dict(g=.3))]
+FX=[('rustle',0,(30-16)/30,dict(d=.45,g=.5)),('rustle',0,(92-16)/30,dict(d=.45,g=.6)),('thud',0,(43-16)/30,dict(g=.25)),('thud',0,(106-16)/30,dict(g=.3)),('whoosh',1,(24-4)/30,dict(d=2.,g=.35,f=600)),('thud',2,(79-62)/30,dict(g=.22)),('whoosh',2,(113-62)/30,dict(d=1.6,g=.3,f=600)),('whoosh',3,.1,dict(d=2.2,g=.35,f=600)),('thud',3,(168-112)/30,dict(g=.22)),('whoosh',4,(202-186)/30,dict(d=1.4,g=.35,f=600))]
