@@ -1,11 +1,9 @@
 def soft(bpy):
-    o=bpy.data.objects['bounce']; o.visible_glossy=False; o.visible_transmission=False; c=bpy.context.scene.cycles; c.transparent_max_bounces=max(c.transparent_max_bounces,16); c.transmission_bounces=max(c.transmission_bounces,12); c.max_bounces=max(c.max_bounces,14)
-def no(who):       # someone only half in the picture: leave them out of this shot
-    def g(bpy): soft(bpy); [setattr(o,'hide_render',True) for o in bpy.data.objects if o.name.startswith(who)]
-    return g
-k=dict(tweak=soft,blend='v4/ep072/wT.blend',N=286,lock=(1,286),full=True)
+    o=bpy.data.objects['bounce']; o.visible_glossy=False; o.visible_transmission=False; c=bpy.context.scene.cycles; c.transmission_bounces=max(c.transmission_bounces,16); c.max_bounces=max(c.max_bounces,18); c.transparent_max_bounces=max(c.transparent_max_bounces,16)
+k=lambda s,n,cam,**q:dict(dict(tweak=soft,blend=f'v4/ep072/w{s}.blend',N=n,lock_objs=dict(A=('balloon','knot','string','rod','grip','flame','scrap*'),W=('balloon','balloonwater','soot','knot','string','rod','grip','flame'))[s],lock=(1,n),grow=24,cam=cam if callable(cam) else (lambda f,u:cam)),**q)
 SHOTS=dict(
- A=dict(k,cam=lambda f,u:((-0.31,-10.63,3.74),(0.00,0.00,2.85),30,(0,-.8,2.4),2.8)),
- W=dict(k,zoom=(1,1,0,0.45),cam=lambda f,u:((1.17,-9.70,3.52),(0.00,0.00,2.80),31,(0,-.8,2.4),2.6)),
- X=dict(k,cam=lambda f,u:((-.6,-8.6,2.6),(-.75,0,2.35),33,(-1.1,0,2.2),2.6)),
- C=dict(k,tweak=no(('Luna',)),cam=lambda f,u:((1.7,-5.6,2.0),(1.2,0,1.95),35,(1.18,-.3,1.7),2.2)))
+ X=k('W',250,((-.5,-5.9,2.0),(0,0,1.22),49,(0,-.2,1.1),2.8)),                   # hook: it sits in the fire
+ A=k('A',150,((.55,-4.9,2.0),(-.32,0,1.30),48,(-.3,0,1.3),2.8)),               # Bob's balloon pops
+ W=k('W',250,((.3,-5.2,1.95),(.05,0,1.28),48,(0,0,1.2),2.8)),                  # Luna's balloon; Bob covers his ears
+ C=k('W',250,((.5,-2.6,1.05),(.02,0,.86),38,(0,-.3,.8),2.2)),                  # close: flame, water, soot
+ B=k('W',250,((.45,-3.5,1.75),(-.72,0,1.38),42,(-1.0,0,1.6),2.0)))             # Bob leans in
