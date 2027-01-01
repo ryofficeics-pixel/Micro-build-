@@ -1,39 +1,52 @@
 {
- "dur": 42.867,
+ "dur": 51.433,
  "out": "MICRO_BUILD_EP031.mp4",
  "shots": [
   [
    "r",
    "fn",
-   "A",
-   1,
-   84,
-   [
-    1.0,
-    1.07,
-    0.5,
-    0.45
-   ]
-  ],
-  [
-   "r",
-   "fn",
-   "W",
-   1,
-   115,
-   [
-    1.0,
-    1.07,
-    0.5,
-    0.45
-   ]
-  ],
-  [
-   "r",
-   "fn",
    "X",
-   14,
-   97,
+   16,
+   69,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "U",
+   8,
+   112,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "L",
+   6,
+   85,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "V",
+   20,
+   150,
    [
     1.0,
     1.07,
@@ -45,8 +58,21 @@
    "r",
    "fn",
    "C",
-   14,
-   120,
+   60,
+   64,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "P",
+   8,
+   93,
    [
     1.0,
     1.07,
@@ -59,14 +85,14 @@
    "diag",
    "D",
    1,
-   770
+   880
   ],
   [
    "r",
    "fn",
-   "A",
-   1,
-   100,
+   "W",
+   60,
+   90,
    [
     1.0,
     1.07,
@@ -80,13 +106,13 @@
    45,
    52,
    57,
-   61
+   60
   ],
   [
-   43,
-   50,
-   55,
-   59
+   41,
+   48,
+   53,
+   57
   ],
   [
    48,
@@ -95,211 +121,201 @@
    64
   ],
   [
-   41,
-   48,
-   53,
-   57
+   43,
+   50,
+   55,
+   59
   ]
  ],
  "vo": [
   [
    0.18,
-   "Why does the marble always come back?",
+   "Why won't this marble stay on top?",
    [
     [
-     "WHY DOES THE MARBLE",
+     "WHY WON'T",
      0
     ],
     [
-     "ALWAYS COME BACK?",
+     "THIS MARBLE",
+     0
+    ],
+    [
+     "STAY ON TOP?",
      1
     ]
    ]
   ],
   [
-   3.144,
-   "Same marble. Same bowl, turned over.",
+   2.483,
+   "Bob tries again and again. It always rolls off!",
    [
     [
-     "SAME MARBLE.",
+     "AGAIN AND AGAIN:",
      0
     ],
     [
-     "SAME BOWL,",
-     1
-    ],
-    [
-     "TURNED OVER.",
-     0
-    ]
-   ]
-  ],
-  [
-   6.977,
-   "In the bowl, it swings and settles.",
-   [
-    [
-     "IN THE BOWL,",
-     0
-    ],
-    [
-     "IT SWINGS",
-     1
-    ],
-    [
-     "AND SETTLES.",
-     0
-    ]
-   ]
-  ],
-  [
-   10.177,
-   "On top, one tiny nudge and it's gone.",
-   [
-    [
-     "ON TOP,",
-     0
-    ],
-    [
-     "ONE TINY NUDGE",
-     0
-    ],
-    [
-     "AND IT'S GONE.",
+     "IT ROLLS OFF!",
      1
     ]
    ]
   ],
   [
-   14.017,
-   "Here's why. Gravity always pulls downhill.",
+   6.218,
+   "Luna has an idea. Flip the hill over!",
    [
     [
-     "HERE'S WHY.",
+     "LUNA'S IDEA:",
      0
     ],
     [
-     "GRAVITY PULLS",
-     0
-    ],
-    [
-     "DOWNHILL.",
+     "FLIP THE HILL!",
      1
     ]
    ]
   ],
   [
-   17.661,
-   "In a bowl, downhill always points back to the middle.",
+   9.052,
+   "Now Bob lets go, and it runs away again. But look, it comes back!",
    [
     [
-     "IN A BOWL,",
+     "BOB LETS GO.",
      0
     ],
     [
-     "DOWNHILL POINTS",
+     "IT RUNS AWAY...",
      0
     ],
     [
-     "BACK TO THE MIDDLE.",
+     "AND COMES BACK!",
      1
     ]
    ]
   ],
   [
-   21.581,
-   "So each push is undone. That's called stable.",
+   14.054,
+   "Push it left. Push it right.",
    [
     [
-     "EACH PUSH",
+     "PUSH IT LEFT.",
      0
     ],
     [
-     "IS UNDONE.",
+     "PUSH IT RIGHT.",
+     0
+    ]
+   ]
+  ],
+  [
+   16.184,
+   "It always finds the middle, all by itself.",
+   [
+    [
+     "IT FINDS THE MIDDLE",
      0
     ],
     [
-     "THAT'S STABLE.",
+     "ALL BY ITSELF.",
      1
     ]
    ]
   ],
   [
-   25.225,
-   "On a dome, downhill points away. The further it goes, the harder it's pulled.",
+   19.25,
+   "So what changed? On a hill, every way is down. One tiny nudge, and gravity pulls the marble further away.",
    [
     [
-     "ON A DOME,",
+     "ON A HILL:",
      0
     ],
     [
-     "DOWNHILL POINTS AWAY.",
+     "EVERY WAY IS DOWN.",
      0
     ],
     [
-     "THE FURTHER IT GOES,",
-     0
-    ],
-    [
-     "THE HARDER IT'S PULLED.",
+     "GRAVITY PULLS IT AWAY.",
      1
     ]
    ]
   ],
   [
-   30.622,
-   "That's why a hanging lamp comes to rest, and a pencil won't stand on its tip.",
+   27.674,
+   "In a valley, every way is up. So gravity always pulls it back.",
    [
     [
-     "A HANGING LAMP",
+     "IN A VALLEY:",
      0
     ],
     [
-     "COMES TO REST.",
+     "EVERY WAY IS UP.",
      0
     ],
     [
-     "A PENCIL WON'T",
-     0
-    ],
-    [
-     "STAND ON ITS TIP.",
+     "GRAVITY PULLS IT BACK.",
      1
     ]
    ]
   ],
   [
-   35.004,
-   "Try it. One marble, one bowl. Then turn the bowl over.",
+   32.581,
+   "How tiny is a nudge? Just one millimetre off the top, and it's gone in under a second.",
    [
     [
-     "TRY IT.",
-     1
-    ],
-    [
-     "ONE MARBLE,",
+     "ONE MILLIMETRE",
      0
     ],
     [
-     "ONE BOWL.",
+     "OFF THE TOP:",
      0
     ],
     [
-     "THEN TURN IT OVER.",
+     "GONE IN 1 SECOND.",
      1
     ]
    ]
   ],
   [
-   40.002,
-   "What else always finds its way back?",
+   39.287,
+   "That's why a hanging lamp stays still, but a pencil on its tip falls over.",
    [
     [
-     "WHAT ELSE ALWAYS",
+     "A HANGING LAMP STAYS.",
      0
     ],
     [
-     "FINDS ITS WAY BACK?",
+     "A PENCIL ON ITS TIP FALLS.",
+     1
+    ]
+   ]
+  ],
+  [
+   44.373,
+   "Try it with a marble and a bowl. Then turn the bowl over.",
+   [
+    [
+     "TRY IT:",
+     0
+    ],
+    [
+     "MARBLE AND BOWL.",
+     0
+    ],
+    [
+     "THEN FLIP THE BOWL.",
+     1
+    ]
+   ]
+  ],
+  [
+   48.745,
+   "Hill, or valley? Now you know.",
+   [
+    [
+     "HILL OR VALLEY?",
+     0
+    ],
+    [
+     "NOW YOU KNOW.",
      1
     ]
    ]
@@ -308,19 +324,42 @@
  "steps": [],
  "fx": [
   [
+   "rustle",
+   1.1,
+   {
+    "d": 1.6,
+    "g": 0.14
+   }
+  ],
+  [
    "whoosh",
-   2.8,
+   2.3,
    {}
   ],
   [
    "whoosh",
-   6.633,
+   6.033,
    {}
   ],
   [
    "whoosh",
-   9.867,
+   8.233,
+   {
+    "g": 0.2
+   }
+  ],
+  [
+   "whoosh",
+   8.867,
    {}
+  ],
+  [
+   "rustle",
+   9.267,
+   {
+    "d": 3.4,
+    "g": 0.12
+   }
   ],
   [
    "whoosh",
@@ -329,28 +368,25 @@
   ],
   [
    "whoosh",
-   17.511,
+   16.0,
+   {}
+  ],
+  [
+   "chime",
+   18.0,
    {
-    "d": 0.6,
-    "g": 0.8
+    "f": 520,
+    "g": 0.2
    }
   ],
   [
    "whoosh",
-   21.431,
-   {
-    "d": 0.6,
-    "g": 0.8
-   }
-  ],
-  [
-   "pop",
-   23.831,
+   19.1,
    {}
   ],
   [
    "whoosh",
-   25.075,
+   27.524,
    {
     "d": 0.6,
     "g": 0.8
@@ -358,20 +394,7 @@
   ],
   [
    "whoosh",
-   30.472,
-   {
-    "d": 0.6,
-    "g": 0.8
-   }
-  ],
-  [
-   "pop",
-   31.472,
-   {}
-  ],
-  [
-   "whoosh",
-   34.854,
+   32.431,
    {
     "d": 0.6,
     "g": 0.8
@@ -379,8 +402,25 @@
   ],
   [
    "whoosh",
-   39.533,
+   39.137,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   44.223,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   48.433,
    {}
   ]
- ]
+ ],
+ "capy": {}
 }

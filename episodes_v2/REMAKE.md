@@ -6,7 +6,7 @@ Uploads: 2 a day; Ep 31 about 15 January 2027. Stay ahead of them.
 
 | Ep | Topic | New story | Status |
 |---|---|---|---|
-| 31 | Marble and bowl | Bob hugs a marble on a hill: it always runs away. Luna flips the hill into a valley; they shove it to and fro, it comes back | in work |
+| 31 | Marble and bowl | Bob hugs a marble on a hill: it always runs away. Luna flips the hill into a valley; they shove it to and fro, it comes back | done 2027-01-01 |
 | 32 | Pendulum pair | Bob is heavier and sure he swings faster; it is a tie. Luna wins on a shorter rope | in work |
 | 33 | Newton's cradle | Bob lets a steel ball go, Luna backs off: only the last ball jumps; then Luna sends it back | in work |
 | 34 | Spinning egg | Which egg is raw? Same push for both, stop both by hand: Bob's starts again by itself | in work |

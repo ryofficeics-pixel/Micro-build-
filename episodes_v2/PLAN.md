@@ -36,7 +36,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 28 | Ketchup | Why is ketchup stuck, then everywhere? | Shear thinning | done (44.9 s, 20.0 MB) |
 | 29 | Mirror periscope | Can you see around a corner? | Reflection angles | done (45.7 s, 20.1 MB) |
 | 30 | Toothpick tower | Which shape never folds? | Triangles are rigid | done (44.7 s, 20.1 MB) |
-| 31 | Marble and bowl | Why does the marble always come back? | Stable equilibrium: lowest point wins | done (42.9 s, 20.0 MB) |
+| 31 | Marble and bowl | Why won't this marble stay on top? | Stable equilibrium: lowest point wins | done (51.4 s, 9.5 MB) |
 | 32 | Pendulum pair | Which swings faster, heavy or light? | Pendulum period depends on length only | done (41.9 s, 20.0 MB) |
 | 33 | Newton's cradle | How does the last ball know? | Momentum and energy pass along | done (44.2 s, 20.0 MB) |
 | 34 | Spinning egg | Raw or boiled? Spin it and see. | Liquid inside lags behind | done (41.9 s, 20.0 MB) |
