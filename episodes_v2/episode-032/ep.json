@@ -1,39 +1,13 @@
 {
- "dur": 41.867,
+ "dur": 47.167,
  "out": "MICRO_BUILD_EP032.mp4",
  "shots": [
   [
    "r",
    "fn",
-   "A",
-   1,
-   101,
-   [
-    1.0,
-    1.07,
-    0.5,
-    0.45
-   ]
-  ],
-  [
-   "r",
-   "fn",
-   "W",
-   1,
-   158,
-   [
-    1.0,
-    1.07,
-    0.5,
-    0.45
-   ]
-  ],
-  [
-   "r",
-   "fn",
    "X",
-   1,
-   87,
+   6,
+   74,
    [
     1.0,
     1.07,
@@ -44,9 +18,61 @@
   [
    "r",
    "fn",
-   "C",
-   10,
-   78,
+   "B",
+   8,
+   77,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "R",
+   4,
+   166,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "F",
+   40,
+   67,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "T",
+   4,
+   71,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "L",
+   60,
+   86,
    [
     1.0,
     1.07,
@@ -59,14 +85,14 @@
    "diag",
    "D",
    1,
-   740
+   780
   ],
   [
    "r",
    "fn",
-   "A",
-   1,
-   92,
+   "T",
+   130,
+   94,
    [
     1.0,
     1.07,
@@ -92,7 +118,7 @@
    45,
    52,
    57,
-   61
+   60
   ],
   [
    41,
@@ -104,94 +130,112 @@
  "vo": [
   [
    0.18,
-   "Which swings faster, heavy or light?",
+   "Who swings faster, Bob or Luna?",
    [
     [
-     "WHICH SWINGS FASTER,",
+     "WHO SWINGS FASTER:",
      0
     ],
     [
-     "HEAVY OR LIGHT?",
+     "BOB OR LUNA?",
      1
     ]
    ]
   ],
   [
-   3.652,
-   "One ball is steel. The other is cork.",
+   2.649,
+   "Bob is heavier, so he's sure he'll win.",
    [
     [
-     "ONE BALL IS STEEL.",
+     "BOB IS HEAVIER.",
      0
     ],
     [
-     "THE OTHER IS CORK.",
+     "HE'S SURE HE'LL WIN!",
      1
     ]
    ]
   ],
   [
-   7.346,
-   "They swing together.",
+   5.216,
+   "They start together. And look! They stay together, swing after swing.",
    [
     [
-     "THEY SWING TOGETHER.",
+     "THEY START TOGETHER...",
+     0
+    ],
+    [
+     "AND STAY TOGETHER!",
      1
     ]
    ]
   ],
   [
-   8.983,
-   "Now make one thread shorter.",
+   10.752,
+   "It's a tie! Bob can't believe it.",
    [
     [
-     "NOW MAKE",
+     "IT'S A TIE!",
      0
     ],
     [
-     "ONE THREAD SHORTER.",
+     "BOB CAN'T BELIEVE IT.",
      1
     ]
    ]
   ],
   [
-   11.882,
-   "Two swings, for every one.",
+   12.985,
+   "So Luna tries a much shorter rope.",
    [
     [
-     "TWO SWINGS,",
+     "LUNA'S TRICK:",
      0
     ],
     [
-     "FOR EVERY ONE.",
+     "A SHORTER ROPE.",
      1
     ]
    ]
   ],
   [
-   14.283,
-   "Here's why. Gravity pulls harder on the heavy ball.",
+   15.348,
+   "Wow! Now she's twice as fast!",
    [
     [
-     "HERE'S WHY.",
+     "WOW!",
      0
     ],
     [
-     "GRAVITY PULLS HARDER",
-     0
-    ],
-    [
-     "ON THE HEAVY BALL.",
+     "TWICE AS FAST!",
      1
     ]
    ]
   ],
   [
-   17.767,
-   "But a heavy ball is also harder to get moving. The two cancel out.",
+   18.183,
+   "So why was it a tie? Bob is heavier, so gravity pulls him harder.",
    [
     [
-     "BUT IT'S ALSO",
+     "WHY A TIE?",
+     0
+    ],
+    [
+     "HEAVY BOB:",
+     0
+    ],
+    [
+     "GRAVITY PULLS HARDER.",
+     1
+    ]
+   ]
+  ],
+  [
+   23.693,
+   "But a heavy body is also harder to get moving. The two cancel out.",
+   [
+    [
+     "BUT HEAVY IS ALSO",
      0
     ],
     [
@@ -199,109 +243,67 @@
      0
     ],
     [
-     "THE TWO CANCEL OUT.",
+     "THEY CANCEL OUT.",
      1
     ]
    ]
   ],
   [
-   22.313,
-   "So weight doesn't matter. Length does.",
+   28.367,
+   "So only the rope counts. A long rope means a long, slow path.",
    [
     [
-     "WEIGHT",
+     "ONLY THE ROPE COUNTS.",
      0
     ],
     [
-     "DOESN'T MATTER.",
-     0
-    ],
-    [
-     "LENGTH DOES.",
+     "LONG ROPE = SLOW.",
      1
     ]
    ]
   ],
   [
-   24.985,
-   "A short thread has less far to go, on a steeper curve.",
+   33.552,
+   "Make the rope four times shorter, and every swing takes half the time.",
    [
     [
-     "A SHORT THREAD",
+     "4 TIMES SHORTER:",
      0
     ],
     [
-     "HAS LESS FAR TO GO,",
-     0
-    ],
-    [
-     "ON A STEEPER CURVE.",
+     "HALF THE TIME.",
      1
     ]
    ]
   ],
   [
-   28.865,
-   "A quarter of the length swings twice as fast. Old clocks were set this way.",
+   38.497,
+   "Try it. Hang your keys on a string, and swing them. Then make the string short.",
    [
     [
-     "A QUARTER",
+     "TRY IT:",
      0
     ],
     [
-     "OF THE LENGTH,",
+     "KEYS ON A STRING.",
      0
     ],
     [
-     "TWICE AS FAST.",
+     "THEN MAKE IT SHORT.",
      1
-    ],
-    [
-     "THAT'S HOW",
-     0
-    ],
-    [
-     "OLD CLOCKS WERE SET.",
-     0
     ]
    ]
   ],
   [
-   34.312,
-   "Try it. Tie a key to a string. Then change only the length.",
+   44.341,
+   "Heavy or light? The rope decides!",
    [
     [
-     "TRY IT.",
-     1
-    ],
-    [
-     "TIE A KEY",
+     "HEAVY OR LIGHT?",
      0
     ],
     [
-     "TO A STRING.",
-     0
-    ],
-    [
-     "CHANGE ONLY",
-     1
-    ],
-    [
-     "THE LENGTH.",
-     0
-    ]
-   ]
-  ],
-  [
-   39.267,
-   "What swings near you right now?",
-   [
-    [
-     "WHAT SWINGS NEAR YOU",
-     0
-    ],
-    [
-     "RIGHT NOW?",
+     "THE ROPE DECIDES!",
      1
     ]
    ]
@@ -311,27 +313,66 @@
  "fx": [
   [
    "whoosh",
-   3.367,
+   0.9,
+   {
+    "g": 0.1
+   }
+  ],
+  [
+   "whoosh",
+   2.467,
    {}
   ],
   [
    "whoosh",
-   8.633,
+   5.033,
    {}
   ],
   [
    "whoosh",
-   11.533,
+   6.233,
+   {
+    "g": 0.1
+   }
+  ],
+  [
+   "whoosh",
+   10.567,
    {}
   ],
   [
    "whoosh",
-   14.133,
+   12.8,
    {}
   ],
   [
    "whoosh",
-   17.617,
+   13.8,
+   {
+    "g": 0.12
+   }
+  ],
+  [
+   "whoosh",
+   15.167,
+   {}
+  ],
+  [
+   "chime",
+   16.367,
+   {
+    "f": 520,
+    "g": 0.2
+   }
+  ],
+  [
+   "whoosh",
+   18.033,
+   {}
+  ],
+  [
+   "whoosh",
+   23.543,
    {
     "d": 0.6,
     "g": 0.8
@@ -339,20 +380,7 @@
   ],
   [
    "whoosh",
-   22.163,
-   {
-    "d": 0.6,
-    "g": 0.8
-   }
-  ],
-  [
-   "pop",
-   24.563,
-   {}
-  ],
-  [
-   "whoosh",
-   24.835,
+   28.217,
    {
     "d": 0.6,
     "g": 0.8
@@ -360,20 +388,7 @@
   ],
   [
    "whoosh",
-   28.715,
-   {
-    "d": 0.6,
-    "g": 0.8
-   }
-  ],
-  [
-   "pop",
-   29.715,
-   {}
-  ],
-  [
-   "whoosh",
-   34.162,
+   33.402,
    {
     "d": 0.6,
     "g": 0.8
@@ -381,8 +396,17 @@
   ],
   [
    "whoosh",
-   38.8,
+   38.347,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   44.033,
    {}
   ]
- ]
+ ],
+ "capy": {}
 }

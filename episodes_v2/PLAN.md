@@ -37,7 +37,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 29 | Mirror periscope | Can you see around a corner? | Reflection angles | done (45.7 s, 20.1 MB) |
 | 30 | Toothpick tower | Which shape never folds? | Triangles are rigid | done (44.7 s, 20.1 MB) |
 | 31 | Marble and bowl | Why won't this marble stay on top? | Stable equilibrium: lowest point wins | done (51.4 s, 9.5 MB) |
-| 32 | Pendulum pair | Which swings faster, heavy or light? | Pendulum period depends on length only | done (41.9 s, 20.0 MB) |
+| 32 | Pendulum pair | Who swings faster, Bob or Luna? | Pendulum period depends on length only | done (47.2 s, 9.4 MB) |
 | 33 | Newton's cradle | How does the last ball know? | Momentum and energy pass along | done (44.2 s, 20.0 MB) |
 | 34 | Spinning egg | Raw or boiled? Spin it and see. | Liquid inside lags behind | done (41.9 s, 20.0 MB) |
 | 35 | Siphon tube | Can water climb out and never stop? | Siphon: height difference drives the flow | done (42.1 s, 19.9 MB) |
