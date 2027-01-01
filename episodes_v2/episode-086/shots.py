@@ -1,11 +1,9 @@
 def soft(bpy):
     o=bpy.data.objects['bounce']; o.visible_glossy=False; o.visible_transmission=False
-def no(who):       # someone only half in the picture: leave them out of this shot
-    def g(bpy): soft(bpy); [setattr(o,'hide_render',True) for o in bpy.data.objects if o.name.startswith(who)]
-    return g
-k=dict(tweak=soft,blend='v4/ep086/wT.blend',N=300,lock=(1,300))
+k=lambda s,n,cam,**q:dict(dict(tweak=soft,blend=f'v4/ep086/w{s}.blend',N=n,lock_objs=('screw','crank','cknob','ccap','nut','iron'),lock=(1,n),grow=24,cam=cam if callable(cam) else (lambda f,u:cam)),**q)
 SHOTS=dict(
- A=dict(k,cam=lambda f,u:((-0.26,-11.76,3.91),(0.05,0.00,1.85),31,(0,-.7,1.7),2.8)),
- W=dict(k,cam=lambda f,u:((-2.01,-10.13,3.51),(-0.25,0.00,1.75),32,(-.3,-.6,1.6),2.6)),
- X=dict(k,tweak=no(('Bob', 'Luna')),cam=lambda f,u:((-1.3,-5.8,2.9),(-.55,0,1.45),36,(-.4,-.2,1.5),2.4)),
- C=dict(k,tweak=no(('Bob', 'Luna')),cam=lambda f,u:((2.4,-6.4,3.0),(1.40,0,1.70),36,(1.4,-.4,1.6),2.4)))
+ X=k('L',285,((-.35,-4.0,1.75),(.02,0,1.16),47,(0,0,1.1),2.6)),               # hook: Luna lifts iron with one hand
+ B=k('B',165,((.50,-4.1,1.75),(.04,0,1.14),47,(-.1,0,1.1),2.6)),              # Bob pulls
+ L=k('L',285,((.35,-3.5,1.75),(.10,0,1.20),45,(.1,0,1.1),2.4)),               # she turns, it climbs
+ C=k('L',285,((-.20,-1.9,1.28),(0,0,1.06),42,(0,0,1.05),1.4)),                # close: the thread
+ P=k('L',285,((.50,-3.6,1.75),(-.06,0,1.24),44,(-.2,0,1.2),2.2)))             # he pushes, it stays

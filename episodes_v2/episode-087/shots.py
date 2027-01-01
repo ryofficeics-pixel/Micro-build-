@@ -1,11 +1,9 @@
 def soft(bpy):
     o=bpy.data.objects['bounce']; o.visible_glossy=False; o.visible_transmission=False
-def no(who):       # someone only half in the picture: leave them out of this shot
-    def g(bpy): soft(bpy); [setattr(o,'hide_render',True) for o in bpy.data.objects if o.name.startswith(who)]
-    return g
-k=dict(tweak=soft,blend='v4/ep087/wT.blend',N=290,lock=(1,290))
+k=lambda s,n,cam,**q:dict(dict(tweak=soft,blend=f'v4/ep087/w{s}.blend',N=n,lock_objs=('half*','wedge','h*'),lock=(1,n),grow=24,cam=cam if callable(cam) else (lambda f,u:cam)),**q)
 SHOTS=dict(
- A=dict(k,cam=lambda f,u:((-0.28,-10.31,3.91),(0.05,0.00,2.55),31,(0,-.5,2.3),2.8)),
- W=dict(k,cam=lambda f,u:((1.36,-9.65,3.62),(0.05,0.00,2.55),32,(0,-.5,2.3),2.6)),
- X=dict(k,tweak=no(('Bob', 'Luna')),cam=lambda f,u:((-.7,-6.6,3.4),(.0,0,2.05),36,(0,-.6,2.1),2.4)),
- C=dict(k,cam=lambda f,u:((.6,-8.8,2.9),(.05,-.2,1.55),30.5,(0,-.6,1.5),2.4)))
+ X=k('W',285,((-.55,-4.5,1.75),(.26,0,1.12),47,(.2,0,1.0),2.8)),             # hook: the log falls in two
+ H=k('H',150,((.55,-4.3,1.85),(.28,0,1.14),47,(.2,0,1.1),2.8)),              # hammer on wood: nothing
+ W=k('W',285,((-.85,-3.9,1.75),(.12,0,1.10),46,(.1,0,1.0),2.6)),             # wedge, first blow
+ C=k('W',285,((-.45,-2.1,1.15),(.02,0,.76),42,(0,0,.7),1.6)),                # close: the crack
+ D=k('W',285,((.35,-4.1,1.7),(.30,0,1.16),46,(.3,0,1.1),2.6)))               # in two; both look
