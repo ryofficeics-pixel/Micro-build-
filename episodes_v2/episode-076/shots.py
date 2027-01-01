@@ -1,11 +1,9 @@
 def soft(bpy):
     o=bpy.data.objects['bounce']; o.visible_glossy=False; o.visible_transmission=False
-def no(who):       # someone only half in the picture: leave them out of this shot
-    def g(bpy): soft(bpy); [setattr(o,'hide_render',True) for o in bpy.data.objects if o.name.startswith(who)]
-    return g
-k=dict(tweak=soft,blend='v4/ep076/wT.blend',N=384,lock=(1,384))
+k=lambda s,n,cam,**q:dict(dict(tweak=soft,blend=f'v4/ep076/w{s}.blend',N=n,lock_objs=('hm*','cbody','ccab','cw*','cd*','cm*','cf*'),lock=(1,n),grow=24,cam=cam if callable(cam) else (lambda f,u:cam)),**q)
 SHOTS=dict(
- A=dict(k,cam=lambda f,u:((-.3,-10.9,5.9),(-.1,-.4,.75),31,(0,-.8,.9),2.8)),
- W=dict(k,zoom=(1,1.05,0.35,0.45),cam=lambda f,u:((1.0,-10.6,5.5),(-.1,-.4,.75),33,(0,-.8,.9),2.6)),
- X=dict(k,cam=lambda f,u:((-.7,-5.6,3.0),(-.1,0,.62),34,(-.1,-.2,.6),2.4)),
- C=dict(k,tweak=no('Luna'),cam=lambda f,u:((.1,-5.9,3.0),(1.70,0,.62),35,(1.9,-.2,.6),2.4)))
+ X=k('R',185,((-.35,-4.9,1.9),(.06,0,1.16),48,(-.1,0,1.1),2.8)),              # hook: it runs away
+ R=k('R',185,((.55,-4.3,1.75),(-.16,0,1.22),47,(-.3,0,1.2),2.8)),             # he follows, out of reach
+ G=k('G',170,((.25,-5.0,2.0),(0,0,1.18),48,(0,0,1.1),2.8)),                   # magnet ping-pong
+ F=k('F',250,((.35,-3.3,1.6),(-.20,0,1.18),43,(-.3,-.1,1.1),2.4)),            # he turns it over, clack
+ B=k('F',250,((.55,-3.4,1.7),(-.48,0,1.38),43,(-.6,0,1.5),2.0)))              # caught
