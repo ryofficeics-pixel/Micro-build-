@@ -12,9 +12,11 @@ export PATH=/root/.local/bin:$PATH
 if [ ! -d $R/.git ]; then say "Mengunduh kode..."; git clone -q --depth 1 -b $B https://github.com/ryofficeics-pixel/Micro-build-.git $R || exit 1; fi
 pull(){ cd $R && git fetch -q --depth 1 origin $B && git reset -q --hard FETCH_HEAD; cp $R/pipeline/v4/run/*.sh $R/pipeline/v4/run/*.py $R/pc/clothq.txt $W/v4/ 2>/dev/null; chmod +x $W/v4/*.sh; }
 # characters, clips, textures
-if [ ! -f /opt/mb/kit1 ]; then K="$H/mb_kit.tar"; [ -f "$K" ] || { ls "$H"/mb_kit.tar.0* >/dev/null 2>&1 && cat "$H"/mb_kit.tar.0* > "$K"; }
- [ -f "$K" ] || { say "File mb_kit.tar belum ada di folder ini. Simpan dulu dari chat, lalu jalankan lagi."; exit 1; }
- say "Membuka paket karakter..."; tar xf "$K" -C $W && touch /opt/mb/kit1 || { say "mb_kit.tar rusak: unduh ulang."; exit 1; }; fi
+if [ ! -f /opt/mb/kit1 ]; then K="$H/mb_kit.tar"; for q in 1 2; do [ -f "$K" -o -f "$K.0$q" ] || { for d in /mnt/?/Users/*/Downloads /mnt/?/Downloads; do [ -f "$d/mb_kit.tar.0$q" ] && { say "Mengambil mb_kit.tar.0$q dari folder Downloads"; cp "$d/mb_kit.tar.0$q" "$H/"; break; }; done; }; done
+ [ -f "$K" ] || { [ -f "$K.01" -a -f "$K.02" ] && cat "$K.01" "$K.02" > "$K"; }
+ [ -f "$K" ] || { say "mb_kit.tar.01 dan mb_kit.tar.02 belum ada. Unduh dari chat (boleh tetap di folder Downloads), lalu jalankan lagi."; exit 1; }
+ say "Memeriksa dan membuka paket karakter..."; echo "89cae5c1caa24087b2ad469085d12aa137358116d991e2a07503a8dea8660e86  $K" | sha256sum -c --quiet || { rm -f "$K"; say "Paket belum lengkap: unduh ulang mb_kit.tar.01 dan .02 dari chat."; exit 1; }
+ tar xf "$K" -C $W && touch /opt/mb/kit1 || { say "mb_kit.tar rusak: unduh ulang."; exit 1; }; fi
 mkdir -p $W/v4/small $W/v4/ttest; pull || say "Tidak bisa mengambil kode terbaru, pakai yang ada."
 if [ "$(cat /opt/mb/py 2>/dev/null)" != "$(md5sum < $R/pc/requirements.txt)" ]; then say "Memasang Blender dan pustaka Python (sekitar 1 GB, sekali saja)..."
  command -v uv >/dev/null || curl -LsSf https://astral.sh/uv/install.sh | sh >"$H/log/uv.log" 2>&1
