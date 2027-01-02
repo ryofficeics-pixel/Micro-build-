@@ -1,7 +1,7 @@
 #!/bin/bash
 # quick.sh NNN.. : props and stand-ins only, small rough frames of every shot -> epNNN/q/s.png (finds errors and bad cameras in a minute or two)
 S=/tmp/claude-0/s/869988156575/scratchpad; cd /home/user/Micro-build-; export QUICK=1 MB_V2_WORK=$S PYTHONPATH=$S/lib OMP_NUM_THREADS=1 SPP_K=1 TH=2; renice -n 10 $$ >/dev/null
-mw(){ while :; do [ $(free -m | awk 'NR==2{print $7}') -gt 2800 ] && break; sleep 5; done; }
+mw(){ while :; do [ $(free -m | awk 'NR==2{print $7}') -gt 4500 ] && break; sleep 5; done; }
 for n in $*; do e=episodes_v2/episode-$n; w=$S/v4/ep$n; mkdir -p $w; t0=$(date +%s); rm -rf $w/q $w/qcache $w/q*.blend*; mkdir -p $w/q
  eval $(.venv/bin/python - $e <<'P'
 import runpy,re,sys
