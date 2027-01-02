@@ -1,39 +1,13 @@
 {
- "dur": 45.233,
+ "dur": 48.367,
  "out": "MICRO_BUILD_EP053.mp4",
  "shots": [
   [
    "r",
    "fn",
-   "A",
-   24,
-   75,
-   [
-    1.0,
-    1.07,
-    0.5,
-    0.45
-   ]
-  ],
-  [
-   "r",
-   "fn",
-   "C",
-   1,
-   124,
-   [
-    1.0,
-    1.07,
-    0.5,
-    0.45
-   ]
-  ],
-  [
-   "r",
-   "fn",
    "X",
-   50,
-   96,
+   16,
+   146,
    [
     1.0,
     1.07,
@@ -44,9 +18,9 @@
   [
    "r",
    "fn",
-   "A",
-   104,
-   92,
+   "L",
+   10,
+   90,
    [
     1.0,
     1.07,
@@ -58,8 +32,21 @@
    "r",
    "fn",
    "W",
-   56,
-   54,
+   30,
+   66,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "F",
+   34,
+   126,
    [
     1.0,
     1.07,
@@ -72,14 +59,14 @@
    "diag",
    "D",
    1,
-   841
+   935
   ],
   [
    "r",
    "fn",
-   "X",
+   "W",
    44,
-   75,
+   88,
    [
     1.0,
     1.07,
@@ -117,92 +104,70 @@
  "vo": [
   [
    0.18,
-   "Why won't a flat sheet fly far?",
+   "Bob throws it as hard as he can. Why won't a flat sheet fly?",
    [
     [
-     "WHY WON'T",
+     "BOB THROWS HARD.",
      0
     ],
     [
-     "A FLAT SHEET",
+     "WHY WON'T A FLAT",
+     1
+    ],
+    [
+     "SHEET FLY?",
+     0
+    ]
+   ]
+  ],
+  [
+   5.095,
+   "Luna takes the same paper, and folds it.",
+   [
+    [
+     "SAME PAPER.",
      0
     ],
     [
-     "FLY FAR?",
+     "BUT FOLDED.",
      1
     ]
    ]
   ],
   [
-   2.744,
-   "Same paper, same size. One is folded.",
+   8.312,
+   "Duck, Bob!",
    [
     [
-     "SAME PAPER,",
-     0
-    ],
-    [
-     "SAME SIZE.",
-     0
-    ],
-    [
-     "ONE IS FOLDED.",
+     "DUCK, BOB!",
      1
     ]
    ]
   ],
   [
-   6.878,
-   "The folded one dives, and swoops.",
+   10.424,
+   "It flies right over him. All the way across the desk!",
    [
     [
-     "THE FOLDED ONE",
+     "RIGHT OVER HIM!",
      0
     ],
     [
-     "DIVES, AND SWOOPS.",
+     "ALL THE WAY",
      1
+    ],
+    [
+     "ACROSS THE DESK.",
+     0
     ]
    ]
   ],
   [
-   10.077,
-   "The flat one rocks, tips, and drops.",
+   14.417,
+   "So why did Bob's sheet flop? Its weight is in the middle. But the air pushes near the front edge.",
    [
     [
-     "THE FLAT ONE",
-     0
-    ],
-    [
-     "ROCKS, TIPS,",
-     0
-    ],
-    [
-     "AND DROPS.",
-     1
-    ]
-   ]
-  ],
-  [
-   13.132,
-   "Look at that nose.",
-   [
-    [
-     "LOOK AT THAT NOSE.",
-     1
-    ]
-   ]
-  ],
-  [
-   14.85,
-   "Here's why. A sheet has its weight in the middle. But the air pushes near the front edge.",
-   [
-    [
-     "HERE'S WHY.",
-     0
-    ],
-    [
-     "WEIGHT IN THE MIDDLE,",
+     "WEIGHT: IN THE MIDDLE.",
      0
     ],
     [
@@ -216,29 +181,25 @@
    ]
   ],
   [
-   20.303,
-   "So the air tips it up. It stalls, slides back, and tips the other way.",
+   21.182,
+   "So the air tips it up. It stops, slides back, and drops.",
    [
     [
      "THE AIR TIPS IT UP.",
      0
     ],
     [
-     "IT STALLS,",
-     0
-    ],
-    [
-     "SLIDES BACK,",
-     0
-    ],
-    [
-     "AND TIPS AGAIN.",
+     "IT STOPS,",
      1
+    ],
+    [
+     "AND DROPS.",
+     0
     ]
    ]
   ],
   [
-   25.133,
+   26.067,
    "Folding puts many layers in the nose. Now the weight sits in front.",
    [
     [
@@ -256,65 +217,51 @@
    ]
   ],
   [
-   29.156,
-   "If the nose swings up, the air pushes the tail back in line. Like an arrow.",
+   30.605,
+   "If the nose swings up, the air pushes the tail back in line. So it glides. Six meters along for every meter down.",
    [
     [
-     "NOSE SWINGS UP?",
+     "THE TAIL KEEPS IT",
      0
     ],
     [
-     "AIR PUSHES THE TAIL",
+     "IN LINE.",
+     0
+    ],
+    [
+     "6 METERS ALONG,",
      1
     ],
     [
-     "BACK IN LINE.",
+     "1 METER DOWN.",
      0
     ]
    ]
   ],
   [
-   33.875,
-   "Kept straight, the wings can trade falling for flying.",
+   39.429,
+   "Try it. Throw a flat sheet, and a paper plane. Then add a paper clip to the nose.",
    [
     [
-     "KEPT STRAIGHT,",
+     "TRY IT:",
      0
-    ],
-    [
-     "WINGS TRADE FALLING",
-     1
-    ],
-    [
-     "FOR FLYING.",
-     0
-    ]
-   ]
-  ],
-  [
-   37.246,
-   "Try it. Drop a flat sheet and a paper plane. Then add a paper clip to the nose.",
-   [
-    [
-     "TRY IT.",
-     1
     ],
     [
      "FLAT SHEET VS PLANE.",
      0
     ],
     [
-     "THEN ADD A PAPER",
+     "THEN ADD A",
      1
     ],
     [
-     "CLIP TO THE NOSE.",
+     "PAPER CLIP.",
      0
     ]
    ]
   ],
   [
-   43.097,
+   45.922,
    "How far does yours fly?",
    [
     [
@@ -332,58 +279,79 @@
  "fx": [
   [
    "whoosh",
-   2.5,
-   {}
+   0.567,
+   {
+    "d": 0.8,
+    "g": 0.5,
+    "f": 700
+   }
   ],
   [
-   "pop",
-   3.467,
+   "rustle",
+   1.467,
    {
-    "f": 260,
-    "g": 0.6
+    "d": 0.7,
+    "g": 0.35
+   }
+  ],
+  [
+   "rustle",
+   2.2,
+   {
+    "d": 0.35,
+    "g": 0.35
    }
   ],
   [
    "whoosh",
-   6.633,
+   4.867,
    {}
   ],
   [
    "whoosh",
-   8.3,
+   5.7,
    {
-    "d": 1.4,
-    "g": 0.7,
+    "d": 0.9,
+    "g": 0.5,
     "f": 700
    }
   ],
   [
    "whoosh",
-   9.833,
+   7.867,
    {}
   ],
   [
    "whoosh",
-   12.9,
-   {}
-  ],
-  [
-   "whoosh",
-   14.3,
+   8.067,
    {
-    "d": 1.4,
+    "d": 1.6,
+    "g": 0.55,
+    "f": 650
+   }
+  ],
+  [
+   "whoosh",
+   10.067,
+   {}
+  ],
+  [
+   "whoosh",
+   10.4,
+   {
+    "d": 1.8,
     "g": 0.6,
-    "f": 700
+    "f": 600
    }
   ],
   [
    "whoosh",
-   14.7,
+   14.267,
    {}
   ],
   [
    "whoosh",
-   20.153,
+   21.032,
    {
     "d": 0.6,
     "g": 0.8
@@ -391,7 +359,7 @@
   ],
   [
    "whoosh",
-   24.983,
+   25.917,
    {
     "d": 0.6,
     "g": 0.8
@@ -399,7 +367,7 @@
   ],
   [
    "whoosh",
-   29.006,
+   30.455,
    {
     "d": 0.6,
     "g": 0.8
@@ -407,7 +375,7 @@
   ],
   [
    "whoosh",
-   33.725,
+   39.279,
    {
     "d": 0.6,
     "g": 0.8
@@ -415,25 +383,18 @@
   ],
   [
    "whoosh",
-   37.096,
-   {
-    "d": 0.6,
-    "g": 0.8
-   }
-  ],
-  [
-   "whoosh",
-   42.733,
+   45.433,
    {}
   ],
   [
    "whoosh",
-   44.6,
+   45.533,
    {
     "d": 1.4,
-    "g": 0.56,
-    "f": 700
+    "g": 0.35,
+    "f": 650
    }
   ]
- ]
+ ],
+ "capy": {}
 }
