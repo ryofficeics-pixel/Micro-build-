@@ -51,14 +51,14 @@ def fish(shot):
     return g
 fb=lambda f,x,y:(HB,UP); fu=lambda f,x,y:(HL,UP)
 yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
-bob=lambda shot,**q:dict(dict(clip='shrug2',start=lambda i:12+max(0,i)*.3,x=XB,y=0,stand=(XB,0),aim=0,floor=fb,neck=.4,curl=(58,74,46),hold=fish(shot)),**q)
+bob=lambda shot,**q:dict(dict(clip='shrug2',start=lambda i:12+max(0,i)*.3,x=XB,y=0,stand=(XB,0),aim=-50,floor=fb,neck=.4,curl=(58,74,46),hold=fish(shot)),**q)
 luna=lambda **q:dict(dict(clip='scare2',start=idle(.3),x=XL,y=.05,stand=(XL,.05),aim=180,floor=fu,neck=.4,keys=lambda f:(56*sm(70,125,f),-12+12*sm(116,136,f),0)),**q)
 TAKES=dict(
  A=dict(N=NS['A'],cast=dict(Bob=bob('A',lift=lambda f:-4+8*up('A',f),keys=lambda f:(-44*sm(112,130,f),-4+14*up('A',f),0)),Luna=luna())),
  S=dict(N=NS['S'],cast=dict(Luna=luna(curl=(24,30,18),hold=toss,lift=lambda f:-6*sm(10,38,f)-6*sm(TH-7,TH+4,f)+12*sm(TH+14,TH+34,f),keys=lambda f:(56*sm(70,125,f),-10-8*sm(16,38,f)+6*sm(TH-4,TH+6,f)+10*sm(TH+14,TH+34,f),0)),Bob=bob('S',lift=-4,keys=lambda f:(0,0-6*sm(20,40,f)+6*sm(TH+10,TH+24,f),0)))),
  E=dict(N=NS['E'],cast=dict(Bob=bob('E',lift=lambda f:-5+15*up('E',f),keys=lambda f:(-46*sm(170,190,f),-4+10*up('E',f)-2*sm(170,190,f),0)),Luna=luna(start=idle(.25),hold=clap,keys=lambda f:(60*sm(85,145,f),-12+8*sm(*LIFT,f)+4*sm(150,170,f),0)))))
 for T_ in TAKES.values():
-    for c in T_['cast'].values(): c['keys']=yw(c['keys'],33)
+    for n_,c in T_['cast'].items(): c['keys']=yw(c['keys'],63 if n_=='Bob' else 33)      # Bob stands turned to us and looks to the ice
 bn=((-1.2,-6.4,4.2),(0,-.2,1.9),300)
 SHOTS={s:dict(N=NS[s],who=['Bob','Luna'],bounce=bn) for s in TAKES}
 def set_(G):
