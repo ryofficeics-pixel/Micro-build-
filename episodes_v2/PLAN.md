@@ -50,7 +50,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 42 | Pinhole box | Can a tiny hole take a picture? | Pinhole images are upside down | done (44.0 s, 20.0 MB) |
 | 43 | Shadow size | How can you be a giant? | Shadow size and light distance | done (45.2 s, 20.1 MB) |
 | 44 | Water glass xylophone | Why can't Bob play a song on these glasses? | Resonance and mass | done (45.6 s, 9.4 MB) |
-| 45 | Bottle flute | How does a bottle sing? | Helmholtz resonance | done (43.6 s, 20.0 MB) |
+| 45 | Bottle flute | Why won't Bob's bottle sing? | Helmholtz resonance | done (45.4 s, 9.5 MB) |
 | 46 | Spoon bell | Can you hear church bells in a spoon? | Solids carry sound better than air | done (43.2 s, 19.9 MB) |
 | 47 | Sand on a drum | Can sound draw a picture? | Standing waves | done (43.8 s, 19.8 MB) |
 | 48 | Two metronomes | How do they agree without talking? | Coupled oscillators synchronise | done (41.1 s, 19.9 MB) |
