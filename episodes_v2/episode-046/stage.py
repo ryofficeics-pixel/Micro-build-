@@ -1,28 +1,28 @@
 """Ep 46: Luna hangs a spoon from a string and presses the ends of the string to her ears; Bob pokes the spoon with a matchstick. He hears a tiny clink, she hears church bells. Then they swap places. The shaking climbs the string; hardly any of it gets into the air.
 Scenes: H (Luna listens, Bob pokes), G (swapped). Units: 1 = 4 cm; z 0 = desk."""
 import sys,math,os,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm
-BOOKS=[]; DESK_Z=0.; TOP=0.; UP=np.array([0,0,1.]); LSP=3.05; SC=.72; ZB=1.90; YF=-.22; D_=.62; XT=1.30; NS=dict(H=170,G=200); HIT=dict(H=[36,112],G=[46,122]); HI=dict(H='Luna',G='Bob'); LO=dict(H='Bob',G='Luna'); YS=-.45      # spoon length and scale; stand; its front edge; ears to knot; place of the one with the stick; pokes
+BOOKS=[]; DESK_Z=0.; TOP=0.; UP=np.array([0,0,1.]); LSP=3.05; SC=.72; ZB=1.90; YF=-.22; D_=.62; XT=1.46; NS=dict(H=170,G=200); HIT=dict(H=[36,112],G=[46,122]); HI=dict(H='Luna',G='Bob'); LO=dict(H='Bob',G='Luna'); YS=-.45      # spoon length and scale; stand; its front edge; ears to knot; place of the one with the stick; pokes
 w_=math.sqrt(9.81/((D_+LSP*SC*.62)*.04))/30/2.2      # pendulum, 2.2 times slower
 th=lambda shot,f:sum(.085*math.sin(w_*(f-h))*math.exp(-(f-h)/200) for h in HIT[shot] if f>=h)
 def gap(shot,f):      # match head to spoon: rests, is drawn back, pokes, rests again
     g=.13
     for h in HIT[shot]: g+=.11*(sm(h-22,h-9,f)-sm(h-9,h-1,f))-.13*sm(h-9,h-1,f)+.17*sm(h+1,h+13,f)-.04*sm(h+13,h+26,f)
     return g
-RB_=LSP*SC; BX=lambda shot,f:.245+gap(shot,f); DR=np.array([-1.,0,-.20]); DR/=np.linalg.norm(DR); LM=.98
+RB_=LSP*SC; BX=lambda shot,f:.245+gap(shot,f); DR=np.array([-1.,0,-.20]); DR/=np.linalg.norm(DR); LM=.92
 tipm=lambda shot,f:np.array([BX(shot,f)+.045,YS,.80+.0])
 def poke(shot):
-    def g(f,Sm): t=tipm(shot,f); return {s:(t-DR*(.56+.17*(k<0))+np.array([0,-k*.034,0]),tuple(-np.array([1.,0,0])+[0,0,.35]),(0,k,0),1.) for s,k in(('l',1),('r',-1))}
+    def g(f,Sm): t=tipm(shot,f); return {s:(t-DR*(.69+.13*(k<0))+np.array([0,-k*.034,0]),tuple(-np.array([1.,0,0])+[0,0,.35]),(0,k,0),1.,5.) for s,k in(('l',1),('r',-1))}
     return g
 def ears(f,Sm): return {s:(Sm+np.array([k*.135,-.075,.165]),(-k*.10,.35,1.),(-k,.05,0),1.) for s,k in(('l',1),('r',-1))}
 fl=lambda f,x,y:(0.,UP); fu=lambda f,x,y:(ZB,UP)
 def up(nm,st,**k): return dict(dict(clip='scare2' if nm=='Luna' else 'shrug2',start=st,x=0,y=-.03,stand=(0,-.03),aim=-90,floor=fu,neck=.4,hold=ears),**k)
-def low(nm,shot,st,**k): return dict(dict(clip='scare2' if nm=='Luna' else 'shrug2',start=st,x=XT,y=YS,stand=(XT,YS),aim=180,floor=fl,neck=.4,curl=(62,74,50),hold=poke(shot)),**k)
+def low(nm,shot,st,**k): return dict(dict(clip='scare2' if nm=='Luna' else 'shrug2',start=st,x=XT,y=YS+.11,stand=(XT,YS+.11),aim=180,floor=fl,neck=.4,curl=(62,74,50),hold=poke(shot)),**k)
 lean=lambda shot,a:lambda f:a-40*(.13-gap(shot,f))
 yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
 TAKES=dict(
  H=dict(N=NS['H'],cast=dict(Luna=up('Luna',lambda i:150+max(0,i)*.15,lift=lambda f:-20-4*math.sin(f*.13)*sm(40,56,f),keys=lambda f:(0,2-9*(sm(38,50,f)-sm(92,108,f)),5*math.sin(f*.09)*sm(40,60,f))),
                             Bob=low('Bob','H',lambda i:12+max(0,i)*.4,lift=lean('H',-9),keys=lambda f:(88*(sm(58,72,f)-sm(90,102,f))+60*sm(132,146,f),4-10*(sm(50,64,f)-sm(90,104,f))-8*sm(130,146,f),0)))),
- G=dict(N=NS['G'],cast=dict(Bob=up('Bob',lambda i:12+max(0,i)*.15,lift=lambda f:-23-4*math.sin(f*.16)*sm(50,66,f),keys=lambda f:(16*math.sin((f-50)*.17)*sm(56,72,f),4-12*sm(48,60,f),6*math.sin(f*.16)*sm(56,76,f))),
+ G=dict(N=NS['G'],cast=dict(Bob=up('Bob',lambda i:12+max(0,i)*.15,lift=lambda f:-23-4*math.sin(f*.16)*sm(50,66,f),keys=lambda f:(10*math.sin((f-50)*.17)*sm(56,72,f),18+2*sm(48,60,f)+11*sm(106,136,f),6*math.sin(f*.16)*sm(56,76,f))),
                             Luna=low('Luna','G',lambda i:150+max(0,i)*.3,lift=lean('G',-9),keys=lambda f:(8*sm(70,84,f)*(1-sm(100,112,f))+26*sm(140,156,f),4-13*(sm(66,80,f)-sm(98,112,f))-11*sm(140,156,f),0)))))
 bn=((-1.2,-6.4,4.2),(0,-.2,2.0),300)
 SHOTS={s:dict(N=NS[s],who=['Bob','Luna'],bounce=bn) for s in TAKES}

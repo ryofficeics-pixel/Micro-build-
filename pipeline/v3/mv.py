@@ -136,7 +136,7 @@ def move(arm,boots,clip,start,N,x0=0,y0=0,heading=0.,speed=1.,floor=None,curl=(2
 def plant(P,tgt,PALM,R0,T0,B,short):
     """two-bone arm solve: palm flat on a surface point, elbow stays on its captured side; fingers keep their curl"""
     for s,(pt,fin,nor,*wt) in tgt.items():      # 4th value 0..1: how firmly the palm is on its mark (0: the captured arm)
-        wt=wt[0] if wt else 1.
+        out=wt[1] if len(wt)>1 else .5; wt=wt[0] if wt else 1.      # 5th value: how strongly the elbow points away from the body
         if wt<=.001: continue
         u,l,h=('upperarm_'+s,'lowerarm_'+s,'hand_'+s); sub=[b.name for b in B[u].children_recursive]; loc={n:np.linalg.inv(P[B[n].parent.name])@P[n] for n in sub}
         m0=nz(T0['middle_01_'+s]-T0[h]); pa=nz(T0['index_01_'+s]-T0['pinky_01_'+s]); n0=nz(np.cross(m0,pa)); th=T0['thumb_03_'+s]-T0['index_01_'+s]; n0=n0*np.sign(n0@th)       # palm side at rest
@@ -144,7 +144,7 @@ def plant(P,tgt,PALM,R0,T0,B,short):
         if wt<1: c0=Ro.from_matrix(orth(P[h][:3,:3]@R0[h].T)); Rh=(c0*Ro.from_rotvec((c0.inv()*Ro.from_matrix(orth(Rh))).as_rotvec()*wt)).as_matrix(); tg=P[h][:3,3]*(1-wt)+tg*wt
         a=P[u][:3,3]; k=P[l][:3,3].copy(); w=P[h][:3,3].copy(); L1=np.linalg.norm(T0[l]-T0[u]); L2=np.linalg.norm(T0[h]-T0[l]); d=tg-a; L=np.linalg.norm(d); Lm=(L1+L2)*.995; short.append(max(0,L-Lm)*(wt>.9))
         if L>Lm: d=d/L*Lm; L=Lm; tg=a+d
-        e=d/L; pole=k-a; pole=pole-e*(pole@e); pole=nz(nz(pole)*min(1,np.linalg.norm(pole)/.04)+np.array([0,0,-.6])+nz(np.cross(e,UP))*(.5 if s=='r' else -.5)); pole=nz(pole-e*(pole@e)); cs=(L1**2+L*L-L2**2)/(2*L1*L); kn=a+L1*(e*cs+pole*math.sqrt(max(0,1-cs*cs)))
+        e=d/L; pole=k-a; pole=pole-e*(pole@e); pole=nz(nz(pole)*min(1,np.linalg.norm(pole)/.04)+np.array([0,0,-.6])+nz(np.cross(e,UP))*(out if s=='r' else -out)); pole=nz(pole-e*(pole@e)); cs=(L1**2+L*L-L2**2)/(2*L1*L); kn=a+L1*(e*cs+pole*math.sqrt(max(0,1-cs*cs)))
         P[u][:3,:3]=r2(k-a,kn-a)@P[u][:3,:3]; new={l:(r2(w-k,tg-kn)@P[l][:3,:3],kn),h:(Rh@R0[h],tg)}
         for n in sub:
             if n in new: P[n]=np.eye(4); P[n][:3,:3],P[n][:3,3]=new[n]
