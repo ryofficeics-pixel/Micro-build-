@@ -47,14 +47,14 @@ def hug(shot):
 XS=1.28; ST=[(16,46),(70,100)]; LG=1.48; LH=1.46
 def yb(f):
     y=.16
-    for a,b in ST: y=y-.86*sm(a,b,f)+(.86 if b<80 else .0)*sm(b+4,b+20,f)
+    for a,b in ST: y=y-.86*sm(a,b,f)+.86*sm(b+4,b+20,f)
     return y
-def head(f): l=.10*max(sm(b+2,b+8,f)*(1-sm(b+14,b+21,f)) for a,b in ST[:1]); return np.array([XS,yb(f),ZP+.10+l])
+def head(f): l=.10*max(sm(b+2,b+8,f)*(1-sm(b+14,b+21,f)) for a,b in ST); return np.array([XS,yb(f),ZP+.10+l])
 rest=lambda f:(yb(f)+.70)/.86      # 1 = broom near her, 0 = pushed out
 def top_hand(f): h=head(f); y=.54+.02*rest(f); return np.array([XS,y,h[2]+math.sqrt((LG-.25*rest(f))**2-(y-h[1])**2)])      # the grip slides a little, always in front of her
 def stick(f): h=head(f); d=top_hand(f)-h; n=np.linalg.norm(d); return h,d/n,n
 def sweep(f,Sm):
-    h,v,n=stick(f); w=1-sm(112,132,f); return {'l':(h+v*(n-.13-.11*rest(f))+[0,.03,0],(-.8,-.1,.35),(.1,-.6,-.8),w),'r':(h+v*n+[0,.03,0],(.8,-.1,.35),(-.1,-.6,-.8),w)}
+    h,v,n=stick(f); w=1.; return {'l':(h+v*(n-.13-.11*rest(f))+[0,.03,0],(-.8,-.1,.35),(.1,-.6,-.8),w),'r':(h+v*n+[0,.03,0],(.8,-.1,.35),(-.1,-.6,-.8),w)}
 # the ice: size, x, y at the start, which stroke takes it
 SZ=.32; CU=[(.96,-.10,0),(1.33,-.16,0),(1.66,-.08,0),(1.10,-.14,1),(1.50,-.10,1)]; EDGE=-.74; rn=np.random.default_rng(7); RT=rn.uniform(-.5,.5,(5,3))
 def falls():
@@ -100,7 +100,7 @@ def set_(G):
     from scipy.interpolate import CubicSpline; L_=np.array([(.075,-.34),(.095,-.27),(.16,-.225),(.235,-.185),(.272,-.13),(.282,-.075),(.270,-.032),(.238,-.004),(.195,.005),(.140,-.010)]); u=np.r_[0,np.cumsum(np.linalg.norm(np.diff(L_,axis=0),axis=1))]; LIP=[(RN+a,ZL+b) for a,b in CubicSpline(u,L_)(np.linspace(0,u[-1],46)[:-1])]      # a rounded bead, no sharp edge
     zz=np.concatenate([np.linspace(ZN0-1.2,ZN0,26),np.linspace(ZN0+.1,ZL-.16,6),np.linspace(ZL-.13,ZL-.01,6)]); w=.075; inn=[(float(rin(z)),z) for z in zz[::-1]]+[(RB,2.0),(RB,FL+.30),(RB-.06,FL+.12),(RB-.22,FL+.02),(.001,FL)]; out=[(.001,DF+.02),(RB-.25,DF+.02),(RB,DF+.08),(RB+w,DF+.28),(RB+w,2.0)]+[(float(rin(z))+w,z) for z in zz[:32] if z<ZL-.36]+LIP
     bo=K.lathe('bottle',tight(out+inn),K.mat('bottleglass',(.93,.985,.965),rough=0,trans=1,ior=1.47),(0,0,0)); bo.visible_shadow=False
-    ic=K.mat('ice',(.80,.92,1.),rough=.16,trans=.5,ior=1.31,coat=.5)
+    ic=K.mat('ice',(.84,.96,1.),rough=.24,trans=.82,ior=1.31,coat=.9,emit=((.45,.78,1.),.07))
     if shot=='I':
         for i,(x,y,st) in enumerate(CU):
             o=K.box(f'ice{i}',(SZ,SZ*.96,SZ),(0,0,0),ic,.045)
