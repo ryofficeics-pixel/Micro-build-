@@ -30,6 +30,28 @@ def look(base,keys,wide,neck=.4,lift=0,hips=0,chest=0):      # chest: opens a ro
         if n not in wt or not keys: return None
         y,p,r=[math.radians(q)*wt[n] for q in keys(f-SET)]; S_=np.cross(base,UP); return rv(UP,y)@rv(S_,p)@rv(base,r)
     return a
+def reach_sway(P,i,hold,again,kw,most=.11):
+    """a hand that cannot reach its mark, or whose mark is right at the belly: the body shifts its weight that way, feet stay where they are (as people do)"""
+    T_=len(P); S0=np.array(kw.get('sway',np.zeros((T_,3))),float); add=np.zeros((T_,3)); first=None
+    for it in range(4):
+        q=np.zeros((T_,3)); far=0.
+        for f,Q in enumerate(P):
+            hh=hold(f) or {}; n=[]; lat=nz((Q['upperarm_l'][:3,3]-Q['upperarm_r'][:3,3])*[1,1,0]); fw=np.cross(lat,UP); sp=(Q['spine_02'][:3,3]+Q['spine_03'][:3,3])/2
+            for s_,v in hh.items():
+                w=float(v[3]) if len(v)>3 else 1.
+                if w<.3: continue
+                a,k,h=(Q[b+s_][:3,3] for b in('upperarm_','lowerarm_','hand_')); pal=.5*(h+Q['middle_01_'+s_][:3,3]); m=np.asarray(v[0],float)-pal; L=np.linalg.norm(m); st=np.linalg.norm(h-a)/(np.linalg.norm(k-a)+np.linalg.norm(h-k)); e=max(0.,L-.05)
+                if w>.95: far=max(far,e*(st>.97))
+                if st>.97 and e>0: d=m/L*e*w; n.append(d*[1,1,0]*min(2.,L/max(np.linalg.norm(m[:2]),.35*L)))
+                g=.15-(np.asarray(v[0],float)-sp)@fw
+                if g>0 and abs((np.asarray(v[0],float)-sp)@lat)<.20 and st<.97: n.append(-fw*min(g,.08)*w)
+            if n: q[f]=sum(n)/max(1,len(n))
+        if first is None: first=far
+        q=gf(q,6,axis=0)
+        if np.linalg.norm(q,axis=1).max()<.006: break
+        if it==3: break
+        add=add+q*1.15; r=np.linalg.norm(add,axis=1); add=add*np.minimum(1,most/np.maximum(r,1e-6))[:,None]; kw['sway']=S0+gf(add,3,axis=0); P,i=again()
+    print(f'  sway towards the work: up to {np.linalg.norm(add,axis=1).max()*100:.0f} cm; hands off by {first*100:.0f} -> {far*100:.0f} cm'); return P,i
 D={}
 for nm,c in TK['cast'].items():
     arm,bo=person(nm); hd=c.get('heading',0.); h=np.array(c.get('face',(math.cos(hd),math.sin(hd),0)),float); kw=dict(air=bool(c.get('air')),bob=c.get('bob',1.),curl=c.get('curl',(22,32,16)),x0=c['x'],y0=c['y'],heading=hd,speed=c.get('speed',1.),add=look(h,c.get('keys'),c.get('wide',0),c.get('neck',.4),c.get('lift',0),c.get('hips',0),c.get('chest',0))); T=N+SET; cl_=Clip(c['clip']); c['start']=(lambda i,w_=c['start']:w_(i-SET+1)) if callable(c['start']) else c['start']
@@ -63,6 +85,7 @@ for nm,c in TK['cast'].items():
         P,i=move(arm,bo,cl_,c['start'],T,floor=mk(c.get('floor')),hands=lambda f:{s:(Sm[f]+fw_[f]*a_+ac[f]*g_*k+UP*u_,UP*.9+fw_[f]*.25,fw_[f]) for s,k in(('l',1),('r',-1))},**kw)
     if c.get('hold'):      # hands on anything: hold(f, shoulders)->{'l':(palm point, finger direction, palm normal[, weight 0..1])}, f in take frames; 0 hands the arm back to the capture
         Sm=gf(np.array([(Q['upperarm_l'][:3,3]+Q['upperarm_r'][:3,3])/2 for Q in P]),3,axis=0); P,i=move(arm,bo,cl_,c['start'],T,floor=mk(c.get('floor')),hands=lambda f:c['hold'](f-SET+1,Sm[f]),**kw)
+        if not c.get('sway_off'): P,i=reach_sway(P,i,lambda f:c['hold'](f-SET+1,Sm[f]),lambda: move(arm,bo,cl_,c['start'],T,floor=mk(c.get('floor')),hands=lambda f:c['hold'](f-SET+1,Sm[f]),**kw),kw)
     if c.get('at'):      # hang the whole take on a point: mean pelvis position in the first second
         o_=np.mean([Q['pelvis'][:3,3] for Q in P[SET:SET+30]],0)
         for Q in P:

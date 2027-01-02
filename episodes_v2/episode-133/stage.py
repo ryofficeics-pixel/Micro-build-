@@ -35,7 +35,7 @@ yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 3
 TAKES=dict(
  F=dict(N=NS['F'],cast=dict(Bob=dict(clip='shrug2',start=lambda i:12+max(0,i)*.28,floor=f0,neck=.4,curl=(6,8,6),x=.0,y=.36,stand=(.0,.36),aim=-90,hold=bob_f,lift=-2,keys=lambda f:(-2+28*sm(REL+44,REL+58,f),-12+4*sm(60,100,f)-5*sm(REL,REL+8,f)*(1-sm(REL+30,REL+46,f))+10*sm(REL+34,REL+54,f),0)),
   Luna=dict(clip='scare2',start=idle(.25),floor=f0,neck=.4,curl=(16,20,14),x=.56,y=.40,stand=(.56,.40),aim=-122,lift=0,keys=lambda f:(60*sm(85,145,f)+4,-8+6*sm(REL+30,REL+50,f),0)))),
- A=dict(N=NS['A'],cast=dict(Luna=dict(clip='scare2',start=idle(.21),floor=f0,neck=.4,curl=(40,52,36),x=.10,y=.47,stand=(.10,.47),aim=-94,hold=luna_a,lift=lambda f:-7*sm(8,34,f)*(1-sm(P0,P1,f)),keys=lambda f:(60*sm(85,145,f)-16*sm(W0,W1,f)*(1-sm(250,266,f)),-8+6*sm(P1,P1+20,f),0)),
+ A=dict(N=NS['A'],cast=dict(Luna=dict(clip='scare2',start=idle(.21),floor=f0,neck=.4,curl=(40,52,36),x=.05,y=.62,stand=(.05,.62),aim=-110,hold=luna_a,lift=lambda f:-7*sm(8,34,f)*(1-sm(P0,P1,f)),keys=lambda f:(60*sm(85,145,f)-16*sm(W0,W1,f)*(1-sm(250,266,f)),-8+6*sm(P1,P1+20,f),0)),
   Bob=dict(clip='shrug2',start=lambda i:12+max(0,i)*.22,floor=f0,neck=.4,curl=(22,30,22),x=-.40,y=.36,stand=(-.40,.36),aim=-74,hold=bob_a,lift=lambda f:-4*sm(W2+6,W2+26,f)*(1-sm(262,284,f)),keys=lambda f:(2+16*sm(1,20,f)*(1-sm(W0-20,W0-4,f))+14*sm(W1,W2,f),-10+4*sm(60,100,f)-4*sm(W0-20,W0,f)*(1-sm(W1,W2,f))+10*sm(264,284,f),0)))))
 for T_ in TAKES.values():
     for c in T_['cast'].values(): c['keys']=yw(c['keys'],33)

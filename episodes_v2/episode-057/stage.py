@@ -34,7 +34,7 @@ def bucket(f):
     """middle, tilt towards the glass"""
     up=1.; q=1.95*sm(8,34,f)*(1-sm(T1+4,T1+26,f)); e=sm(T1+14,T1+40,f); return np.array([.86+.16*e,0,1.60+.34*up-.30*e+.02*math.sin(f*.8)*(T0+14<f<T1)]),q
 def pail(f,Sm):
-    c,q=bucket(f); w=1-sm(150,172,f); return {s:(c+np.array([0,k*(RK+.012),-.02]),(-math.cos(q*.35),0,math.sin(q*.35)+.15),(0,-k,0),w) for s,k in(('l',1),('r',-1))}
+    c,q=bucket(f); w=1-sm(150,172,f); return {s:(c+np.array([0,k*(RK+.012),-.02]),(-math.cos(q*.35),0,math.sin(q*.35)+.15),(0,-k,0),w) for s,k in(('l',-1),('r',1))}      # she faces -x: her left is -y
 yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
 TAKES=dict(
  A=dict(N=NS['A'],cast=dict(Bob=dict(clip='shrug2',start=lambda i:12+max(0,i)*.3,x=XB,y=0,stand=(XB,0),aim=0,floor=fl,neck=.4,hold=grab,lift=lambda f:-10-17*sm(8,26,f)+9*sm(40,50,f)-10*sm(56,70,f)+22*sm(112,138,f),keys=lambda f:(-42*sm(116,136,f),8+8*sm(10,30,f)-18*sm(116,136,f),0)),
