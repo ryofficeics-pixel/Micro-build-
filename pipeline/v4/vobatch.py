@@ -10,8 +10,12 @@ for go in range(4):
     L=[q for q in json.load(open(sys.argv[1])) if not os.path.exists(q[1])]
     if not L: break
     L.sort(key=lambda q:len(q[0]))      # similar lengths together
-    for i in range(0,len(L),B):
-        b=sorted(L[i:i+B],key=lambda q:len(q[0])); t=time.time(); cap=int(12.5*(max(len(q[0].split()) for q in b)/1.5+2)); torch.manual_seed((int(hashlib.sha256(''.join(q[0] for q in b).encode()).hexdigest()[:8],16)+cfg['seed']+7919*go)%2**31)
+    G=[[]]      # at most B lines and 130 words x lines in one pass: ten long lines need over 9 GB
+    for q in L:
+        if len(G[-1])>=B or (len(G[-1])+1)*max(len(r[0].split()) for r in G[-1]+[q])>130: G.append([])
+        G[-1].append(q)
+    for b in filter(None,G):
+        t=time.time(); cap=int(12.5*(max(len(q[0].split()) for q in b)/1.5+2)); torch.manual_seed((int(hashlib.sha256(''.join(q[0] for q in b).encode()).hexdigest()[:8],16)+cfg['seed']+7919*go)%2**31)
         w,sr=m.generate_voice_clone(text=[q[0] for q in b],language=[cfg['language']]*len(b),voice_clone_prompt=pr,max_new_tokens=cap)      # cap: a line that never ends would hold up the batch
         bad=0
         for (x,o),y in zip(b,w):
