@@ -16,7 +16,7 @@ LX=-.50      # her front hand on the plain rope
 def luna_p(f,Sm): return {'r':((LX,YR-.016,ZL_),(.88,.02,-.42),(0,1.,0),1.),'l':((LX-.15,YR+.016,ZL_-.01),(.88,-.02,-.42),(0,-1.,0),1.)}      # the whole take is moved along with the slide
 GW=np.array([-.50,YR-.02,.99])      # her two fingers
 def luna_w(f,Sm):
-    w=sm(120,138,f)*(1-sm(176,194,f)); a=math.sin(f*.42); return {'r':(GW+[-.070,.004,.030],(.90,.10,-.42),(.25,.20,-.94),1.),'l':((-.70+.06*a,.10,1.40),(.25+.45*a,-.20,.90),(.55,-.80,.10),w)}
+    w=sm(120,138,f)*(1-sm(176,194,f)); a=math.sin(f*.42); return {'r':(GW+[-.070,.004,.030],(.90,.10,-.42),(.25,.20,-.94),1.),'l':((-.46+.06*a,.32,1.38),(.25+.45*a,-.05,.90),(.55,-.80,.10),w)}
 def carry(f): M=np.eye(4); M[0,3]=slide(f); return M
 f0=lambda f,x,y:(0.,UP)
 yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
