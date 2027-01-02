@@ -2,7 +2,7 @@
 Scenes: O (pouring the oil), G (the two balls), B (Bob at the glass). 4 times slower than life. Units: 1 = 4 cm; z 0 = desk."""
 import sys,math,os,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,idle,smooth as sm,glassware,layer,liquid
 BOOKS=[]; DESK_Z=0.; TOP=0.; UP=np.array([0,0,1.]); SLOW=4.; RG,HG=.92,1.80; FLR=.14; NS=dict(O=190,G=240,B=150); R=.13; G2=9.81/.04/(30*SLOW)**2
-LIQ=[('honey',1.42,80.,.36,(.96,.60,.12),1.49),('soap',1.06,4.,.36,(.10,.62,.22),1.38),('water',1.00,.01,.36,(.16,.50,.93),1.333),('oil',.92,.7,.32,(.98,.78,.16),1.47)]      # name, density, thickness (poise), depth in units, color, ior
+LIQ=[('honey',1.42,80.,.36,(1.,.80,.36),1.49),('soap',1.06,4.,.36,(.10,.62,.22),1.38),('water',1.00,.01,.36,(.16,.50,.93),1.333),('oil',.92,.7,.32,(.98,.78,.16),1.47)]      # name, density, thickness (poise), depth in units, color, ior
 BALL=[('red',1.03,.50,(.78,.03,.05)),('steel',7.8,-.50,(.075,.08,.095))]; REL=[34,118]; ZB=2.05
 Z_=np.r_[0,np.cumsum([l[3] for l in LIQ])]+FLR; ZT=Z_[-1]
 cap=lambda h:np.clip(h,0,2)**2*(3-np.clip(h,0,2))/4      # share of a ball below a level, h = depth / radius
@@ -21,8 +21,8 @@ def solve(n=NS['G']+8,sub=50):
     return np.array(out)
 SO=solve(); ENTER=[int(np.argmax(o<ZT+R)) for o in SO]; REST=float(SO[0,-1]); KN=[46,58,92,104]      # frames of Bob's knocks
 def ball(shot,i,f):
-    if shot=='G': return BALL[i][2],0.,SO[i,int(min(max(f,0),SO.shape[1]-1))]
-    if i: return -.30,.10,FLR+R+.005
+    if shot=='G': return BALL[i][2]+(.20*sm(146,196,f) if i else 0),0.,SO[i,int(min(max(f,0),SO.shape[1]-1))]
+    if i: return -.30,0.,FLR+R+.005
     return BALL[0][2]-.42,-.10,REST+sum(.030*math.exp(-(f-k)/22)*math.sin((f-k)*.30) for k in KN if f>=k)
 HB,HL=.74,.98; fb=lambda f,x,y:(HB,UP); fu=lambda f,x,y:(HL,UP); f0=lambda f,x,y:(0.,UP); XB,XL=-1.07,1.10
 RK,HK=.38,.72; T0,T1=14,104
