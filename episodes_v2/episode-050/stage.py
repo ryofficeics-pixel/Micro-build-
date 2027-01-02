@@ -1,9 +1,9 @@
 """Ep 50: Bob shoves a jar lid with a bottle neck on it: it stops dead, every time. Luna puts a balloon on the neck; the air leaks out under the lid, it rides on a film of air, and the two of them pass it to and fro like an air hockey puck.
 Scenes: S (shove, stop), G (glide and catch). Units: 1 = 4 cm; z 0 = desk."""
 import sys,math,os,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,smooth as sm,tight
-BOOKS=[]; DESK_Z=0.; TOP=0.; UP=np.array([0,0,1.]); R=.72; RN=.17; HN=1.12; ZH=.93; XE,DX=1.10,.28; TP=14; V=2*DX/TP; NS=dict(S=165,G=250)      # lid, neck, hands; where it is held, length of a push, frames, speed
-# the air film (SI): 30 g, lid 2.9 cm radius, hole 4 mm radius, leak 30 cubic cm per second
-MU,Q,M=1.8e-5,30e-6,.030; A_=R*.04; LN=math.log(A_/.004); PR=M*9.81*2*LN/(math.pi*(A_**2-.004**2)); HF=(6*MU*Q*LN/(math.pi*PR))**(1/3); TAU=M*HF/(MU*math.pi*A_**2); STOP=(V*.04*30)**2/(2*.3*9.81)      # film thickness, seconds to lose most of its speed; sliding without the film
+BOOKS=[]; DESK_Z=0.; TOP=0.; UP=np.array([0,0,1.]); R=.50; RN=.17; HN=1.12; ZH=.96; XE,DX=1.10,.28; TP=14; V=2*DX/TP; NS=dict(S=165,G=250)      # lid, neck, hands; where it is held, length of a push, frames, speed
+# the air film (SI): 15 g, lid 2 cm radius, hole 4 mm radius, leak 30 cubic cm per second
+MU,Q,M=1.8e-5,30e-6,.015; A_=R*.04; LN=math.log(A_/.004); PR=M*9.81*2*LN/(math.pi*(A_**2-.004**2)); HF=(6*MU*Q*LN/(math.pi*PR))**(1/3); TAU=M*HF/(MU*math.pi*A_**2); STOP=(V*.04*30)**2/(2*.3*9.81)      # film thickness, seconds to lose most of its speed; sliding without the film
 T1=24; TG=(2*(XE-DX))/V; T2=T1+TP+TG+TP; T3=T2+20; T4=T3+TP+TG+TP; T5=T4+20
 def gx(f):
     """x of the lid in G: Luna pushes, Bob stops it and pushes it back, Luna stops it, pushes again"""
@@ -26,19 +26,19 @@ def palms(shot,who):
         else: px=x-RN-.004; z=ZH; back=max([sm(b+1,b+10,f)*(1-sm(b+24,b+40,f)) for a,b,d in SH]); px-=.10*back; w=1-sm(122,134,f)
         return {s:(np.array([px,-k*q*.095,z]),(-k*.45,0,1.),(-k,0,0),w) for s,q in(('l',1),('r',-1))}
     return g
-fl=lambda f,x,y:(0.,UP); PX=1.56
+fl=lambda f,x,y:(0.,UP); PX=1.73
 yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
 def lg(who):
-    k=1 if who=='Luna' else -1; return lambda f:-10-(46 if k>0 else 56)*(XE-min(max(k*gx(f),XE-DX),XE))
-def ls(f): return -11-62*(sx(f)-XS)*(1-sm(118,132,f))+5*sm(122,136,f)
+    k=1 if who=='Luna' else -1; return lambda f:(-18 if k>0 else -21)-(46 if k>0 else 56)*(XE-min(max(k*gx(f),XE-DX),XE))
+def ls(f): return -19-85*(sx(f)-XS)*(1-sm(118,132,f))+13*sm(122,136,f)
 def two(f,Sm):      # after the second shove: what is wrong with you?
     o=palms('S','Bob')(f,Sm)
     if f>122: v=sm(124,138,f); o={s:(Sm+np.array([.28,q*.36,-.10]),(.6,q*.3,.35),(0,0,-1.) if 0 else (-.2,0,1.),v) for s,q in(('l',1),('r',-1))}
     return o
 TAKES=dict(
- S=dict(N=NS['S'],cast=dict(Bob=dict(clip='shrug2',start=lambda i:12+max(0,i)*.3,x=XS-.46,y=0,stand=(XS-.46,0),aim=0,floor=fl,neck=.4,lift=ls,keys=lambda f:(-44*sm(128,144,f),4-4*sm(128,142,f),0),hold=two),
+ S=dict(N=NS['S'],cast=dict(Bob=dict(clip='shrug2',start=lambda i:12+max(0,i)*.3,x=XS-.65,y=0,stand=(XS-.65,0),aim=0,floor=fl,neck=.4,lift=ls,keys=lambda f:(-44*sm(128,144,f),4-4*sm(128,142,f),0),hold=two),
                             Luna=dict(clip='scare2',start=lambda i:150+max(0,i)*.4,x=PX,y=.1,stand=(PX,.1),aim=190,floor=fl,neck=.4,keys=lambda f:(0,2+3*math.sin(f*.1),0)))),
- G=dict(N=NS['G'],cast=dict(Bob=dict(clip='shrug2',start=lambda i:12+max(0,i)*.2,x=-1.50,y=0,stand=(-1.50,0),aim=0,floor=fl,neck=.4,lift=lg('Bob'),keys=lambda f:(-10*sm(150,170,f),0,0),hold=palms('G','Bob')),
+ G=dict(N=NS['G'],cast=dict(Bob=dict(clip='shrug2',start=lambda i:12+max(0,i)*.2,x=-1.72,y=0,stand=(-1.72,0),aim=0,floor=fl,neck=.4,lift=lg('Bob'),keys=lambda f:(-10*sm(150,170,f),0,0),hold=palms('G','Bob')),
                             Luna=dict(clip='scare2',start=lambda i:150+max(0,i)*.15,x=PX,y=0,stand=(PX,0),aim=180,floor=fl,neck=.4,lift=lg('Luna'),keys=lambda f:(12*sm(40,56,f)*(1-sm(130,150,f)),0,0),hold=palms('G','Luna')))))
 for T_ in TAKES.values():
     for c in T_['cast'].values(): c['keys']=yw(c['keys'],33)
@@ -47,12 +47,12 @@ SHOTS={s:dict(N=NS[s],who=['Bob','Luna'],bounce=bn) for s in TAKES}
 def set_(G):
     K=Kit(G); shot=G['shot']; K.park(); TT=range(K.F0,K.F0+K.T); lid=K.mat('lid',(.62,.05,.04),rough=.3,coat=.4); wh=K.mat('lidw',(.88,.86,.80),rough=.35,coat=.3); pl=K.mat('neck',(.80,.90,.96),rough=.05,trans=1,ior=1.2); cp=K.mat('ring',(.05,.22,.55),rough=.35,coat=.3); L=[]
     L.append(K.lathe('lid',[(0,.012),(R-.05,.012),(R-.015,.004),(R,.02),(R,.15),(R-.03,.18),(R-.10,.185),(R-.13,.165),(0,.165)],lid,(0,0,0),120)); L.append(K.lathe('lidtop',[(R-.15,.166),(R-.19,.174),(0,.174)],wh,(0,0,0),90))
-    z0=.174; out=[(.44,z0),(.45,z0+.05),(.43,z0+.16),(.30,z0+.36),(.19,z0+.50),(.155,z0+.56),(.15,HN)]; inn=[(.125,HN),(.128,z0+.56),(.16,z0+.49),(.27,z0+.35),(.40,z0+.16),(.41,z0+.04),(0,z0+.02)]
+    z0=.174; out=[(.325,z0),(.335,z0+.05),(.32,z0+.16),(.255,z0+.36),(.19,z0+.50),(.155,z0+.56),(.15,HN)]; inn=[(.125,HN),(.128,z0+.56),(.16,z0+.49),(.225,z0+.35),(.29,z0+.16),(.305,z0+.04),(0,z0+.02)]
     L.append(K.lathe('bneck',tight(out+inn),pl,(0,0,0),80)); L.append(K.lathe('bring',[(.15,z0+.57),(.195,z0+.575),(.20,z0+.60),(.195,z0+.63),(.15,z0+.635)],cp,(0,0,0),64)); L.append(K.lathe('bcap',[(.152,.84),(RN-.004,.845),(RN,.86),(RN,1.02),(RN-.004,1.035),(.152,1.04)],cp,(0,0,0),64))
     if shot=='G':
         m=K.mat('balloon',(.96,.52,.04),rough=.14,coat=.6,trans=.35,ior=1.05); nq,n=64,72; fr=[]
         for f in TT:
-            k=1.-.16*(f/NS['G']); rb=.60*k**.5; hb=.78*k**.5; P=[]
+            k=1.-.16*(f/NS['G']); rb=.41*k**.5; hb=.56*k**.5; P=[]
             zt=HN-.11
             for j in range(n):
                 u=j/(n-1)
