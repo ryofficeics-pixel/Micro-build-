@@ -41,7 +41,7 @@ bob=lambda **q:dict(dict(clip='shrug2',start=lambda i:12+max(0,i)*.3,x=XB,y=.03,
 luna=lambda **q:dict(dict(clip='scare2',start=idle(.3),x=XL,y=.05,stand=(XL,.05),aim=180,floor=f0,neck=.4),**q)
 TAKES=dict(
  P=dict(N=NS['P'],cast=dict(Bob=bob(curl=(14,20,12),hold=spin,lift=lambda f:-20*sm(2,14,f)+18*sm(146,162,f),keys=lambda f:(-46*sm(148,162,f),-4+8*sm(146,160,f),0)),Luna=luna(x=1.02,stand=(1.02,.05),keys=lambda f:(56*sm(70,125,f),-11+6*sm(130,150,f),0)))),
- M=dict(N=NS['M'],cast=dict(Luna=luna(square=-110,x=0.,y=.45,stand=(0.,.45),aim=-90,curl=(40,52,30),hold=stroke,lift=-4,keys=lambda f:(56*sm(70,125,f)-33,-16+10*sm(126,142,f),0)),Bob=bob(x=-1.02,stand=(-1.02,.02),keys=lambda f:(0,-4,0)))),
+ M=dict(N=NS['M'],cast=dict(Luna=luna(square='hands',x=0.,y=.45,stand=(0.,.45),aim=-90,curl=(40,52,30),hold=stroke,lift=-4,keys=lambda f:(56*sm(70,125,f)-33,-16+10*sm(126,142,f),0)),Bob=bob(x=-1.02,stand=(-1.02,.02),keys=lambda f:(0,-4,0)))),
  C=dict(N=NS['C'],cast=dict(Luna=luna(start=idle(.25),curl=(20,28,16),hold=let_go,lift=lambda f:-20*(1-sm(REL+10,REL+34,f)),keys=lambda f:(60*sm(85,145,f),-12+4*sm(REL+10,REL+34,f)+6*sm(196,214,f),0)),Bob=bob(start=lambda i:12+max(0,i)*.25,curl=(8,46,40),hold=point,lift=lambda f:-9*sm(40,70,f)*(1-sm(140,158,f)),keys=lambda f:(18*sm(160,176,f)*(1-sm(192,206,f))-50*sm(194,210,f),-3+8*sm(146,162,f),0)))))
 for T_ in TAKES.values():
     for c in T_['cast'].values(): c['keys']=yw(c['keys'],33)

@@ -27,7 +27,7 @@ yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 3
 bob=lambda **q:dict(dict(clip='shrug2',start=lambda i:12+max(0,i)*.25,neck=.4),**q)
 luna=lambda **q:dict(dict(clip='scare2',start=idle(.22),neck=.4),**q)
 TAKES=dict(
- B=dict(N=NS['B'],cast=dict(Bob=bob(square=-98,x=0,y=0,stand=(0,0),aim=-90,floor=fp,start=lambda i:12+max(0,i)*.28,hold=swing,curl=(12,18,14),carry=carry('B'),keys=lambda f:(12*sway(f)+30*sm(116,132,f),-6+4*sm(60,100,f)+12*sm(112,128,f),0)),Luna=luna(x=1.02,y=.12,stand=(1.02,.12),aim=196,floor=f0,keys=lambda f:(56*sm(85,145,f),-3+2*sm(100,120,f),0)))),
+ B=dict(N=NS['B'],cast=dict(Bob=bob(square='hands',x=0,y=0,stand=(0,0),aim=-90,floor=fp,start=lambda i:12+max(0,i)*.28,hold=swing,curl=(12,18,14),carry=carry('B'),keys=lambda f:(12*sway(f)+30*sm(116,132,f),-6+4*sm(60,100,f)+12*sm(112,128,f),0)),Luna=luna(x=1.02,y=.12,stand=(1.02,.12),aim=196,floor=f0,keys=lambda f:(56*sm(85,145,f),-3+2*sm(100,120,f),0)))),
  S=dict(N=NS['S'],cast=dict(Luna=luna(x=0,y=0,stand=(0,0),aim=-90,floor=fp,hold=weights,curl=(52,66,50),carry=carry('S'),keys=lambda f:(60*sm(85,145,f),-3+2*sm(90,120,f),0)),Bob=bob(x=-1.02,y=.27,stand=(-1.02,.27),aim=-12,floor=f0,hold=give,curl=(8,12,8),lift=lambda f:-6+5*sm(24,46,f),keys=lambda f:(8-10*sm(30,60,f),-4+5*sm(60,100,f)+4*sm(190,210,f),0)))))
 for T_ in TAKES.values():
     for c in T_['cast'].values(): c['keys']=yw(c['keys'],33)

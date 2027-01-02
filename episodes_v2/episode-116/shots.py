@@ -10,3 +10,6 @@ SHOTS=dict(
 
 import sys; sys.path.insert(0,'pipeline/v4'); from framing import wide      # everybody whole in the picture (framing.py --fix)
 for n_,a_ in dict(C=(0.72, 0.15)).items(): SHOTS[n_]['cam']=wide(SHOTS[n_]['cam'],*a_)
+
+import sys; sys.path.insert(0,'pipeline/v4'); from framing import wide      # everybody whole in the picture (framing.py --fix)
+for n_,a_ in dict(C=(0.98, 0.03),D=(1.0, 0.03)).items(): SHOTS[n_]['cam']=wide(SHOTS[n_]['cam'],*a_)

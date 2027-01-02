@@ -96,7 +96,11 @@ for nm,c in TK['cast'].items():
         if 'stand' in c or 'stand0' in c:      # stand0: only the opening second counts (he moves later)
             c.setdefault('stand',c.get('stand0')); w=np.stack([i['con'][q] for q in c.get('on','lr')],1); w[30:]*=0 if 'stand0' in c else 1; q_=np.stack([[ .5*(Q['foot_'+s][:2,3]+Q['ball_'+s][:2,3]) for s in c.get('on','lr')] for Q in P]); m=(q_*w[...,None]).sum((0,1))/w.sum(); kw['x0']+=c['stand'][0]-m[0]; kw['y0']+=c['stand'][1]-m[1]
     if c.get('square') is not None and c.get('square') is not False:      # square: the chest faces this way (deg; True = aim) whatever the clip does; waist turns along, head and feet stay as they are
-        P,i=move(arm,bo,cl_,c['start'],T,**kw); g_=c['square'] if callable(c['square']) else (lambda f,v_=(c['aim'] if c['square'] is True else c['square']):v_)
+        P,i=move(arm,bo,cl_,c['start'],T,**kw); sp_=[Q['spine_03'][:3,3] for Q in P]
+        def hands_(f,was={}):      # 'hands': towards the middle of the held points
+            k_=min(max(0,int(f)+SET),len(P)-1); h_=c['hold'](f,(P[k_]['upperarm_l'][:3,3]+P[k_]['upperarm_r'][:3,3])/2) or {}; pt=[(np.asarray(v[0],float)-sp_[k_],float(v[3]) if len(v)>3 else 1.) for v in h_.values()]; d_=sum((nz(q*[1,1,0])*w for q,w in pt),np.zeros(3))
+            return math.degrees(math.atan2(d_[1],d_[0])) if np.linalg.norm(d_)>.1 else c.get('aim',0.)
+        g_=hands_ if c['square']=='hands' else c['square'] if callable(c['square']) else (lambda f,v_=(c['aim'] if c['square'] is True else c['square']):v_)
         cy=np.array([math.degrees(math.atan2(-(l:=Q['upperarm_l'][:3,3]-Q['upperarm_r'][:3,3])[0],l[1])) for Q in P]); th=np.array([(g_(k_-SET)-y_+180)%360-180 for k_,y_ in enumerate(cy)]); th=gf(np.clip(np.degrees(np.unwrap(np.radians(th))),-50,50),5); old=kw['add']
         def add_(f,n,old=old,th=th):
             w_=0. if n.startswith(('thigh','calf','foot','ball','pelvis','root','head')) else dict(spine_01=.3,spine_02=.65,neck_01=.5).get(n,1.); e=old(f,n); t_=th[min(max(int(f),0),len(th)-1)]*w_
