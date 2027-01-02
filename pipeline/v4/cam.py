@@ -97,6 +97,7 @@ if LOCK:
     from PIL import ImageDraw; from mathutils.geometry import convex_hull_2d; Mi=np.array(co.matrix_world.inverted()); Mw=co.matrix_world.copy(); MV=set(mv); MN={o.name for o in mv}; LN={o.name for o in LE}; HU={}; CL=8; GRW=float(C.get('grow',26))
     sun=next((o for o in bpy.data.objects if o.type=='LIGHT' and o.data.type=='SUN' and not o.hide_render),None); SD=(sun.matrix_world.to_3x3()@Vector((0,0,-1))).normalized() if sun else None
     foc_=c.dof.focus_distance; CD=1.2; cb=c.lens/1000/(2*c.dof.aperture_fstop)*(1/CD-1/foc_)*k if c.dof.use_dof else 0; blur=lambda z:c.lens/1000/(2*c.dof.aperture_fstop)*abs(1/z-1/foc_)*k if c.dof.use_dof else 0
+    if cb/2+18>GRW: print(f'mask margin {GRW:.0f} -> {cb/2+18:.0f} px (lens blur of the card {cb:.0f} px)',flush=True); GRW=cb/2+18      # else the soft edge eats thin things: a matchstick lost its middle (Ep 46)
     cm=bpy.data.materials.new('mask'); cm.use_nodes=True; nt_=cm.node_tree; nt_.nodes.clear(); em=nt_.nodes.new('ShaderNodeEmission'); em.inputs[1].default_value=0; ou=nt_.nodes.new('ShaderNodeOutputMaterial'); nt_.links.new(em.outputs[0],ou.inputs[0]); card=bpy.data.objects.new('maskcard',bpy.data.meshes.new('maskcard')); s.collection.objects.link(card); card.data.materials.append(cm); card.matrix_world=Mw
     for q_ in('diffuse','glossy','transmission','shadow','volume_scatter'): setattr(card,'visible_'+q_,False)
     ALW=[]
