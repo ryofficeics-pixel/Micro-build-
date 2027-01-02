@@ -35,6 +35,8 @@ def cast(s):
     return dict(Bob=dict(clip='shrug2',start=lambda i:12+max(0,i)*.26,floor=f0,neck=.4,curl=(26,34,26),x=XB,y=-.02,stand=(XB,-.02),aim=-12,hold=throw(s),lift=lambda f:-4-4*sm(r-16,r,f)+6*sm(r+14,r+40,f),keys=lambda f:(-6-22*sm(L+10,L+28,f),-3-14*sm(r,L,f)+4*sm(60,100,f)+16*sm(L+8,L+26,f),0)),
         Luna=dict(clip='scare2',start=idle(.23),floor=f0,neck=.4,curl=(14,20,14),x=XL,y=.10,stand=(XL,.10),aim=-82,hold=drop(s),lift=-3,keys=lambda f:(60*sm(85,145,f)+6+26*sm(L+6,L+24,f),-6-14*sm(r,L-4,f)+18*sm(L+8,L+26,f),0)))
 TAKES={s:dict(N=NS[s],cast=cast(s)) for s in NS}
+for t_ in 'GH':
+    if t_ in TAKES: TAKES[t_]['cast']['Bob']['square']=-35      # his chest turns to the hand that throws
 for T_ in TAKES.values():
     for c in T_['cast'].values(): c['keys']=yw(c['keys'],33)
 bn=((-1.2,-6.4,4.2),(.2,-.2,1.5),300)

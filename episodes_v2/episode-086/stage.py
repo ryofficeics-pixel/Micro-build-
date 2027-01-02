@@ -17,7 +17,7 @@ bob=lambda **q:dict(dict(clip='shrug2',start=lambda i:12+max(0,i)*.28,x=XB,y=0,s
 luna=lambda **q:dict(dict(clip='scare2',start=idle(.22),x=XL,y=.03,stand=(XL,.03),aim=180,floor=f0,neck=.4),**q)
 TAKES=dict(
  B=dict(N=NS['B'],cast=dict(Bob=bob(curl=(30,42,28),hold=pull,lift=lambda f:-20*sm(3,16,f)*(1-sm(120,136,f))+5*strain(f),keys=lambda f:(-50*sm(132,148,f)+6*strain(f)*math.sin(f*.5),0-6*strain(f)+5*sm(120,136,f),0)),Luna=luna(x=1.02,stand=(1.02,.05),keys=lambda f:(56*sm(85,145,f),-8+4*sm(120,140,f),0)))),
- L=dict(N=NS['L'],cast=dict(Luna=luna(curl=(44,58,42),hold=crank,lift=-6,keys=lambda f:(60*sm(85,145,f)+36*sm(246,264,f),-8+4*sm(140,170,f),0)),Bob=bob(start=lambda i:12+max(0,i)*.25,x=-.62,stand=(-.62,0),curl=(8,10,6),hold=lean,lift=lambda f:-9*sm(192,210,f)*(1-sm(252,268,f)),keys=lambda f:(-42*sm(258,274,f),-4+6*sm(60,100,f)-8*sm(196,212,f)+10*sm(252,268,f),0)))))
+ L=dict(N=NS['L'],cast=dict(Luna=luna(square=172,curl=(44,58,42),hold=crank,lift=-6,keys=lambda f:(60*sm(85,145,f)+36*sm(246,264,f),-8+4*sm(140,170,f),0)),Bob=bob(start=lambda i:12+max(0,i)*.25,x=-.62,stand=(-.62,0),curl=(8,10,6),hold=lean,lift=lambda f:-9*sm(192,210,f)*(1-sm(252,268,f)),keys=lambda f:(-42*sm(258,274,f),-4+6*sm(60,100,f)-8*sm(196,212,f)+10*sm(252,268,f),0)))))
 for T_ in TAKES.values():
     for c in T_['cast'].values(): c['keys']=yw(c['keys'],33)
 bn=((-1.2,-6.4,4.2),(0,-.2,1.5),300)

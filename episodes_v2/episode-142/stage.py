@@ -58,8 +58,8 @@ bob=lambda **q:dict(dict(clip='shrug2',start=lambda i:12+max(0,i)*.20,floor=f0,n
 luna=lambda **q:dict(dict(clip='scare2',start=idle(.21),floor=f0,neck=.4,curl=(24,30,20),x=.36,y=.44,stand=(.36,.44),aim=-92,hold=luna_h),**q)
 sway=lambda shot,f:1.5*math.sin(2*math.pi*turns(shot,f))      # his body goes with the crank a little
 TAKES=dict(
- A=dict(N=NS['A'],cast=dict(Bob=bob(hold=bob_h('A'),lift=lambda f:-3+sway('A',f),keys=lambda f:(-10+8*sm(112,126,f),-6+8*sm(60,100,f)-3*sm(84,100,f),0)),Luna=luna(lift=0,keys=lambda f:(60*sm(85,145,f)+4+20*sm(122,138,f),-12-4*sm(70,90,f)+12*sm(122,138,f),0)))),
- B=dict(N=NS['B'],cast=dict(Bob=bob(hold=bob_h('B'),lift=lambda f:-3+sway('B',f),keys=lambda f:(-10,-6+8*sm(60,100,f)+3*sm(FIRST,FIRST+14,f),0)),Luna=luna(lift=0,keys=lambda f:(60*sm(85,145,f)-14+18*sm(FIRST-14,FIRST,f)+16*sm(FIRST+84,FIRST+100,f),-6-9*sm(FIRST-14,FIRST,f)*(1-sm(FIRST+84,FIRST+100,f)),0)))))
+ A=dict(N=NS['A'],cast=dict(Bob=bob(square=-178,hold=bob_h('A'),lift=lambda f:-3+sway('A',f),keys=lambda f:(-10+8*sm(112,126,f),-6+8*sm(60,100,f)-3*sm(84,100,f),0)),Luna=luna(lift=0,keys=lambda f:(60*sm(85,145,f)+4+20*sm(122,138,f),-12-4*sm(70,90,f)+12*sm(122,138,f),0)))),
+ B=dict(N=NS['B'],cast=dict(Bob=bob(square=-178,hold=bob_h('B'),lift=lambda f:-3+sway('B',f),keys=lambda f:(-10,-6+8*sm(60,100,f)+3*sm(FIRST,FIRST+14,f),0)),Luna=luna(lift=0,keys=lambda f:(60*sm(85,145,f)-14+18*sm(FIRST-14,FIRST,f)+16*sm(FIRST+84,FIRST+100,f),-6-9*sm(FIRST-14,FIRST,f)*(1-sm(FIRST+84,FIRST+100,f)),0)))))
 for T_ in TAKES.values():
     for c in T_['cast'].values(): c['keys']=yw(c['keys'],33)
 bn=((-1.2,-6.4,4.2),(0,-.2,1.5),300)

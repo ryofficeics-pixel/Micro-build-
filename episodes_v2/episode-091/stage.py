@@ -34,7 +34,7 @@ luna=lambda **q:dict(dict(clip='scare2',start=idle(.22),x=XLL,y=YS,stand=(XLL,YS
 wb=lambda f:1-sm(68,86,f); wb2=lambda f:sm(100,122,f)*(1-sm(168,186,f)); wl=lambda f:max(1-sm(82,100,f),sm(184,202,f)*(1-sm(262,282,f)))
 TAKES=dict(
  T=dict(N=NS['T'],cast=dict(Bob=bob(hold=two('T','load',wb),lift=-6,keys=lambda f:(-4+22*sm(96,112,f),-8-4*sm(50,70,f)+10*sm(96,112,f),0)),Luna=luna(keys=lambda f:(56*sm(85,145,f)-38,-9+5*sm(110,130,f),0)))),
- W=dict(N=NS['W'],cast=dict(Bob=bob(start=lambda i:12+max(0,i)*.25,hold=two('W','load',wb2),lift=-6,keys=lambda f:(30-26*sm(92,108,f)+28*sm(176,194,f),-10+4*sm(60,100,f)-3*sm(150,170,f)+6*sm(250,270,f),0)),Luna=luna(hold=two('W','iron',wl),lift=-5,keys=lambda f:(60*sm(85,145,f)-6-32*sm(96,112,f)+30*sm(184,200,f)-32*sm(268,288,f),-10-2*sm(60,80,f)+5*sm(262,282,f),0)))))
+ W=dict(N=NS['W'],cast=dict(Bob=bob(start=lambda i:12+max(0,i)*.25,hold=two('W','load',wb2),lift=-6,keys=lambda f:(30-26*sm(92,108,f)+28*sm(176,194,f),-10+4*sm(60,100,f)-3*sm(150,170,f)+6*sm(250,270,f),0)),Luna=luna(square=-100,hold=two('W','iron',wl),lift=-5,keys=lambda f:(60*sm(85,145,f)-6-32*sm(96,112,f)+30*sm(184,200,f)-32*sm(268,288,f),-10-2*sm(60,80,f)+5*sm(262,282,f),0)))))
 for T_ in TAKES.values():
     for c in T_['cast'].values(): c['keys']=yw(c['keys'],33)
 bn=((-1.2,-6.4,4.2),(-.1,-.2,1.5),300)

@@ -46,7 +46,7 @@ luna=lambda **q:dict(dict(clip='scare2',start=idle(.22),x=XB_+.10,y=YS,stand=(XB
 RA,RB=REL['A'],REL['B']
 TAKES=dict(
  A=dict(N=NS['A'],cast=dict(Bob=bob(hold=hands('A','A'),start=lambda i:12+max(0,i)*.28,keys=lambda f:(10-16*sm(RA+16,RA+32,f)+48*sm(104,122,f),-8-9*sm(RA+20,RA+36,f)+4*sm(60,100,f)+14*sm(100,118,f),0)),Luna=luna(x=.40,stand=(.40,YS),keys=lambda f:(56*sm(85,145,f)-40,-9+6*sm(100,120,f),0)))),
- B=dict(N=NS['B'],cast=dict(Bob=bob(hold=hands('B','B'),keys=lambda f:(8-14*sm(RB+16,RB+32,f)+44*sm(112,128,f),-8-9*sm(RB+20,RB+36,f)+4*sm(60,100,f)+15*sm(108,126,f),0)),Luna=luna(hold=hands('B','P'),keys=lambda f:(60*sm(85,145,f)-10-36*sm(206,224,f),-10+4*sm(206,224,f),0)))))
+ B=dict(N=NS['B'],cast=dict(Bob=bob(hold=hands('B','B'),keys=lambda f:(8-14*sm(RB+16,RB+32,f)+44*sm(112,128,f),-8-9*sm(RB+20,RB+36,f)+4*sm(60,100,f)+15*sm(108,126,f),0)),Luna=luna(square=-108,hold=hands('B','P'),keys=lambda f:(60*sm(85,145,f)-10-36*sm(206,224,f),-10+4*sm(206,224,f),0)))))
 for T_ in TAKES.values():
     for c in T_['cast'].values(): c['keys']=yw(c['keys'],33)
 bn=((-1.2,-6.4,4.2),(-.1,-.2,1.5),300)

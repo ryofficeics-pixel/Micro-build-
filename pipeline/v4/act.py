@@ -95,6 +95,13 @@ for nm,c in TK['cast'].items():
             v=np.mean([Q['thigh_l'][:3,3]-Q['thigh_r'][:3,3] for Q in P],0); fw=np.cross(v,UP); kw['heading']+=math.radians(c['aim'])-math.atan2(fw[1],fw[0]); h=np.array([math.cos(math.radians(c['aim'])),math.sin(math.radians(c['aim'])),0]); kw['add']=look(h,c.get('keys'),c.get('wide',0),c.get('neck',.4),c.get('lift',0),c.get('hips',0),c.get('chest',0)); P,i=move(arm,bo,cl_,c['start'],T,**kw)
         if 'stand' in c or 'stand0' in c:      # stand0: only the opening second counts (he moves later)
             c.setdefault('stand',c.get('stand0')); w=np.stack([i['con'][q] for q in c.get('on','lr')],1); w[30:]*=0 if 'stand0' in c else 1; q_=np.stack([[ .5*(Q['foot_'+s][:2,3]+Q['ball_'+s][:2,3]) for s in c.get('on','lr')] for Q in P]); m=(q_*w[...,None]).sum((0,1))/w.sum(); kw['x0']+=c['stand'][0]-m[0]; kw['y0']+=c['stand'][1]-m[1]
+    if c.get('square') is not None and c.get('square') is not False:      # square: the chest faces this way (deg; True = aim) whatever the clip does; waist turns along, head and feet stay as they are
+        P,i=move(arm,bo,cl_,c['start'],T,**kw); g_=c['square'] if callable(c['square']) else (lambda f,v_=(c['aim'] if c['square'] is True else c['square']):v_)
+        cy=np.array([math.degrees(math.atan2(-(l:=Q['upperarm_l'][:3,3]-Q['upperarm_r'][:3,3])[0],l[1])) for Q in P]); th=np.array([(g_(k_-SET)-y_+180)%360-180 for k_,y_ in enumerate(cy)]); th=gf(np.clip(np.degrees(np.unwrap(np.radians(th))),-50,50),5); old=kw['add']
+        def add_(f,n,old=old,th=th):
+            w_=0. if n.startswith(('thigh','calf','foot','ball','pelvis','root','head')) else dict(spine_01=.3,spine_02=.65,neck_01=.5).get(n,1.); e=old(f,n); t_=th[min(max(int(f),0),len(th)-1)]*w_
+            return e if not w_ else rv(UP,math.radians(t_)) if e is None else rv(UP,math.radians(t_))@e
+        kw['add']=add_; print(f'  {nm}: chest turned by {th.min():.0f}..{th.max():.0f} degrees')
     if c.get('world'):
         P,i=move(arm,bo,cl_,c['start'],T,**kw)
         for _ in range(2): fl=c['world'](np.array([Q['spine_01'][:3,3] for Q in P])[SET:]); P,i=move(arm,bo,cl_,c['start'],T,floor=mk(fl),**kw)

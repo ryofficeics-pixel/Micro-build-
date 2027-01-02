@@ -36,7 +36,7 @@ LAND=LOG['land']
 def hey(f,Sm): w=sm(LAND+10,LAND+26,f); return {s:(Sm+np.array([k*.30+.05,-.20,-.06]),(k*.55,-.75,.35),(0,-.3,.95),w) for s,k in(('l',1),('r',-1))}
 TAKES=dict(
  P=dict(N=NS['P'],cast=dict(Bob=bob(x=.10,y=.40,stand=(.10,.40),aim=-88,hold=hands('P'),curl=(26,34,26),lift=-5,keys=lambda f:(-8+16*sm(P0,P1,f)-34*sm(P1+8,P1+26,f),-12+4*sm(60,100,f)+12*sm(P1+6,P1+24,f),0)),Luna=luna(x=-.60,y=.28,stand=(-.60,.28),aim=-48,keys=lambda f:(56*sm(85,145,f),-6+12*sm(P1,P1+18,f),0)))),
- J=dict(N=NS['J'],cast=dict(Luna=luna(x=.10,y=.33,stand=(.10,.33),aim=-88,hold=hands('J'),curl=(26,34,26),lift=-6,keys=lambda f:(60*sm(85,145,f)-6-34*sm(LAND+16,LAND+34,f),-10+14*sm(LAND+8,LAND+28,f),0)),Bob=bob(x=-.62,y=.30,stand=(-.62,.30),aim=-50,hold=hey,curl=(12,18,14),start=lambda i:12+max(0,i)*.25,lift=-4,keys=lambda f:(0,-6-8*sm(REL,LAND,f)+4*sm(60,100,f)+12*sm(LAND+8,LAND+26,f),0)))))
+ J=dict(N=NS['J'],cast=dict(Luna=luna(x=.10,y=.33,stand=(.10,.33),aim=-88,hold=hands('J'),curl=(26,34,26),lift=-6,keys=lambda f:(60*sm(85,145,f)-6-34*sm(LAND+16,LAND+34,f),-10+14*sm(LAND+8,LAND+28,f),0)),Bob=bob(square=-72,x=-.62,y=.30,stand=(-.62,.30),aim=-50,hold=hey,curl=(12,18,14),start=lambda i:12+max(0,i)*.25,lift=-4,keys=lambda f:(0,-6-8*sm(REL,LAND,f)+4*sm(60,100,f)+12*sm(LAND+8,LAND+26,f),0)))))
 for T_ in TAKES.values():
     for c in T_['cast'].values(): c['keys']=yw(c['keys'],33)
 bn=((-1.2,-6.4,4.2),(-.1,-.2,1.5),300)

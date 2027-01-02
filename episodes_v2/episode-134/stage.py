@@ -37,7 +37,7 @@ yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 3
 from props import Kit,idle,tight
 TAKES=dict(
  T=dict(N=NS['T'],cast=dict(Luna=dict(clip='scare2',start=idle(.23),floor=f0,neck=.4,curl=(10,14,10),x=-.22,y=.38,stand=(-.22,.38),aim=-78,hold=luna_t,lift=lambda f:-5*sm(PR0-22,PR0,f)*(1-sm(PR1,PR1+24,f)),keys=lambda f:(60*sm(85,145,f)+2+6*sm(PR1,LIFT,f)-22*sm(LIFT+56,LIFT+72,f)*0,-8-4*sm(PR0-10,PR0+6,f)*(1-sm(PR1,PR1+14,f))+4*sm(LIFT+50,LIFT+70,f),0)),
-  Bob=dict(clip='shrug2',start=lambda i:12+max(0,i)*.24,floor=f0,neck=.4,curl=(44,54,34),x=.24,y=.40,stand=(.24,.40),aim=-102,hold=bob_t,lift=lambda f:-4*sm(LIFT-40,LIFT-10,f)*(1-sm(LIFT,LIFT+30,f)),keys=lambda f:(-10+6*sm(LIFT-30,LIFT-6,f)+26*sm(LIFT+62,LIFT+78,f)*0,-10+4*sm(60,100,f)-3*sm(LIFT-20,LIFT,f)+7*sm(LIFT+52,LIFT+72,f),0)))),
+  Bob=dict(square=lambda f:-100-27*sm(96,118,f),clip='shrug2',start=lambda i:12+max(0,i)*.24,floor=f0,neck=.4,curl=(44,54,34),x=.24,y=.40,stand=(.24,.40),aim=-102,hold=bob_t,lift=lambda f:-4*sm(LIFT-40,LIFT-10,f)*(1-sm(LIFT,LIFT+30,f)),keys=lambda f:(-10+6*sm(LIFT-30,LIFT-6,f)+26*sm(LIFT+62,LIFT+78,f)*0,-10+4*sm(60,100,f)-3*sm(LIFT-20,LIFT,f)+7*sm(LIFT+52,LIFT+72,f),0)))),
  S=dict(N=NS['S'],cast=dict(Bob=dict(clip='shrug2',start=lambda i:12+max(0,i)*.20,floor=f0,neck=.4,curl=(12,18,14),x=0,y=.02,stand=(0,.02),aim=-90,hold=arms,carry=deck,lift=0,keys=lambda f:(-6+14*sm(1,40,f)-8*sm(140,156,f),-14+4*sm(60,100,f)+12*sm(140,156,f),0)),
   Luna=dict(clip='scare2',start=idle(.22),floor=f0,neck=.4,curl=(16,20,14),x=.62,y=.34,stand=(.62,.34),aim=-116,lift=0,keys=lambda f:(60*sm(85,145,f)-4,8+4*sm(140,156,f),0)))))
 for T_ in TAKES.values():
