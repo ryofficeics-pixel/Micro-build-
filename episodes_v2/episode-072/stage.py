@@ -30,7 +30,7 @@ HG={'A':hang('A',90)}; low=lambda shot,f:at(shot,f)[1]-(STR+.10+HT)*math.cos(at(
 TOUCH=dict(A=next(f for f in range(1,100) if low('A',f)<TIP and abs(lowx('A',f))<.16)); POP=TOUCH['A']+max(2,round(TPOP*30)); HG=dict(A=hang('A'),W=hang('W')); TOUCH['W']=next(f for f in range(1,200) if low('W',f)<TIP and abs(lowx('W',f))<.16)
 def grip(shot):
     sd=-1 if shot=='A' else 1
-    def g(f,Sm): h,d=rod(shot,f); return {s:(h+d*o+UP*.026,(-sd*.55,sd*k*.75,.35),(-sd*.15,sd*k*.45,-.88)) for s,k,o in(('l',1,0.),('r',-1,-.30))}
+    def g(f,Sm): h,d=rod(shot,f); return {s:(h+d*o+UP*.026,(-sd*.55,sd*k*.75,.35),(-sd*.15,sd*k*.45,-.88)) for s,k,o in(('l',1,0.),('r',-1,-.30 if shot=='A' else -.20))}
     return g
 def ears(sd,a,b,c,e):      # both palms on the ears; sd = where the person stands
     def g(f,Sm): w=sm(a,b,f)*(1-sm(c,e,f)); return {s:(Sm+np.array([-sd*.02,-sd*k*.150,.262]),(sd*.45,sd*k*.05,.88),(0,sd*k,0),w) for s,k in(('l',1),('r',-1))}
@@ -40,7 +40,7 @@ yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 3
 TAKES=dict(
  A=dict(N=NS['A'],cast=dict(Bob=dict(clip='shrug2',start=lambda i:12+max(0,i)*.3,x=XB,y=0,stand=(XB,0),aim=0,floor=f0,neck=.4,curl=(56,70,40),hold=grip('A'),lift=lambda f:-5*sm(*DN['A'],f)+19*sm(POP,POP+5,f)*(1-sm(POP+30,POP+56,f)),keys=lambda f:(-50*sm(POP+30,POP+48,f),2+6*sm(POP,POP+6,f),0)),
                             Luna=dict(clip='scare2',start=idle(.3),x=XL,y=.05,stand=(XL,.05),aim=180,floor=f0,neck=.4,hold=ears(1,16,34,POP+26,POP+46),keys=lambda f:(56*sm(70,125,f),-8+6*sm(POP+20,POP+40,f),0)))),
- W=dict(N=NS['W'],cast=dict(Luna=dict(clip='scare2',start=idle(.25),x=XL,y=0,stand=(XL,0),aim=180,square=170,floor=f0,neck=.4,curl=(56,70,40),hold=grip('W'),lift=lambda f:-3-5*sm(*DN['W'],f),keys=lambda f:(60*sm(85,145,f)+40*sm(205,222,f),-12+12*sm(205,222,f),0)),
+ W=dict(N=NS['W'],cast=dict(Luna=dict(clip='scare2',start=idle(.25),x=XL+.05,y=0,stand=(XL+.05,0),aim=180,square=170,floor=f0,neck=.4,curl=(56,70,40),hold=grip('W'),lift=lambda f:-3-5*sm(*DN['W'],f),keys=lambda f:(60*sm(85,145,f)+40*sm(205,222,f),-12+12*sm(205,222,f),0)),
                             Bob=dict(clip='shrug2',start=lambda i:12+max(0,i)*.25,x=XB,y=.05,stand=(XB,.05),aim=0,floor=f0,neck=.4,hold=ears(-1,E0,E0+16,E1,E1+20),lift=lambda f:7*sm(E0,E0+18,f)*(1-sm(E1-16,E1+4,f))-17*sm(E1+10,E1+36,f)*(1-sm(200,220,f)),keys=lambda f:(-20*sm(E0+8,E0+22,f)*(1-sm(E1-18,E1,f))-48*sm(206,224,f),4-4*sm(E1+10,E1+34,f),0)))))
 for T_ in TAKES.values():
     for c in T_['cast'].values(): c['keys']=yw(c['keys'],33)
