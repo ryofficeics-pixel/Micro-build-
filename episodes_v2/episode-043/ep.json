@@ -1,59 +1,53 @@
 {
- "dur": 45.167,
+ "dur": 49.167,
  "out": "MICRO_BUILD_EP043.mp4",
  "shots": [
   [
    "r",
    "fn",
-   "A",
-   1,
-   62,
-   [
-    1.0,
-    1.07,
-    0.5,
-    0.45
-   ]
-  ],
-  [
-   "r",
-   "fn",
-   "W",
-   1,
-   117,
-   [
-    1.0,
-    1.07,
-    0.5,
-    0.45
-   ]
-  ],
-  [
-   "r",
-   "fn",
    "X",
-   1,
-   87
+   8,
+   86,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "B",
+   14,
+   67,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "T",
+   4,
+   122
   ],
   [
    "r",
    "fn",
    "C",
-   1,
-   110,
-   [
-    1.0,
-    1.07,
-    0.5,
-    0.45
-   ]
+   116,
+   76
   ],
   [
    "r",
    "fn",
-   "A",
-   60,
-   48,
+   "G",
+   20,
+   120,
    [
     1.0,
     1.07,
@@ -66,14 +60,14 @@
    "diag",
    "D",
    1,
-   839
+   888
   ],
   [
    "r",
    "fn",
-   "A",
-   1,
-   92,
+   "G",
+   35,
+   116,
    [
     1.0,
     1.07,
@@ -111,80 +105,80 @@
  "vo": [
   [
    0.18,
-   "How can Bob be a giant?",
+   "Help! Who is that giant behind Bob?",
    [
     [
-     "HOW CAN BOB",
+     "HELP!",
      0
     ],
     [
-     "BE A GIANT?",
+     "WHO IS THAT GIANT?",
      1
     ]
    ]
   ],
   [
-   2.285,
-   "Lamp far away. His shadow is just a little bigger than him.",
+   3.052,
+   "It copies every move he makes.",
    [
     [
-     "LAMP FAR AWAY.",
+     "IT COPIES",
      0
     ],
     [
-     "A SMALL SHADOW.",
-     0
-    ]
-   ]
-  ],
-  [
-   6.176,
-   "Now bring the lamp closer. Watch the wall.",
-   [
-    [
-     "BRING THE LAMP CLOSER.",
-     0
-    ],
-    [
-     "WATCH THE WALL.",
+     "EVERY MOVE.",
      1
     ]
    ]
   ],
   [
-   9.076,
-   "Luna stands near the wall. Hers hardly grew.",
+   5.283,
+   "Luna steps back with the light. And the giant shrinks!",
    [
     [
-     "LUNA IS NEAR",
+     "LUNA STEPS BACK.",
      0
     ],
     [
-     "THE WALL.",
-     0
-    ],
-    [
-     "HERS HARDLY GREW.",
+     "THE GIANT SHRINKS!",
      1
     ]
    ]
   ],
   [
-   12.783,
-   "Bob likes this.",
+   9.35,
+   "She comes closer. It grows again!",
    [
     [
-     "BOB LIKES THIS.",
+     "SHE COMES CLOSER.",
+     0
+    ],
+    [
+     "IT GROWS AGAIN!",
      1
     ]
    ]
   ],
   [
-   14.283,
-   "Here's why. Light travels in straight lines. Bob blocks some of them.",
+   11.885,
+   "Wait. That's his own shadow! Now Bob loves it.",
    [
     [
-     "HERE'S WHY.",
+     "IT'S HIS OWN SHADOW!",
+     0
+    ],
+    [
+     "NOW BOB LOVES IT.",
+     1
+    ]
+   ]
+  ],
+  [
+   15.85,
+   "So what happened? Light goes in straight lines. Bob blocks some of them, and that leaves a shadow.",
+   [
+    [
+     "WHAT HAPPENED?",
      0
     ],
     [
@@ -198,92 +192,62 @@
    ]
   ],
   [
-   19.203,
-   "His shadow is the place on the wall those lines can't reach.",
+   22.837,
+   "The lines spread out as they go. The farther they get, the wider they are.",
    [
     [
-     "HIS SHADOW IS",
+     "THE LINES SPREAD:",
      0
     ],
     [
-     "THE PLACE",
-     0
-    ],
-    [
-     "LIGHT CAN'T REACH.",
+     "FARTHER IS WIDER.",
      1
     ]
    ]
   ],
   [
-   22.661,
-   "Lines from the lamp spread out. The farther they go, the wider they get.",
+   27.965,
+   "So when the light is close to Bob, he blocks a much wider fan. Giant shadow!",
    [
     [
-     "THE LINES",
+     "LIGHT CLOSE TO BOB:",
      0
     ],
     [
-     "SPREAD OUT.",
+     "HE BLOCKS MORE.",
      0
     ],
     [
-     "FARTHER MEANS",
-     1
-    ],
-    [
-     "WIDER.",
-     0
-    ]
-   ]
-  ],
-  [
-   27.226,
-   "Move the lamp close to Bob, and he blocks a much wider fan.",
-   [
-    [
-     "LAMP CLOSE:",
-     0
-    ],
-    [
-     "HE BLOCKS A",
-     1
-    ],
-    [
-     "MUCH WIDER FAN.",
-     0
-    ]
-   ]
-  ],
-  [
-   31.423,
-   "The sun is so far away that its lines hardly spread. So your shadow on a wall stays your size.",
-   [
-    [
-     "THE SUN IS SO FAR,",
-     0
-    ],
-    [
-     "ITS LINES",
-     0
-    ],
-    [
-     "HARDLY SPREAD.",
-     0
-    ],
-    [
-     "SAME SIZE.",
+     "GIANT SHADOW!",
      1
     ]
    ]
   ],
   [
-   37.975,
-   "Try it. A phone light, a dark room, and your hands.",
+   34.534,
+   "If the wall is twice as far from the light as you are, your shadow is twice your size.",
    [
     [
-     "TRY IT.",
+     "WALL TWICE AS FAR:",
+     0
+    ],
+    [
+     "SHADOW TWICE",
      1
+    ],
+    [
+     "YOUR SIZE.",
+     0
+    ]
+   ]
+  ],
+  [
+   40.535,
+   "Try it tonight. One phone light, a dark room, and your hands.",
+   [
+    [
+     "TRY IT TONIGHT:",
+     0
     ],
     [
      "A PHONE LIGHT,",
@@ -294,25 +258,25 @@
      0
     ],
     [
-     "AND YOUR HANDS.",
+     "YOUR HANDS.",
      1
     ]
    ]
   ],
   [
-   42.437,
-   "Can you make a shadow smaller than the thing?",
+   45.615,
+   "Want to be a giant? Stand close to the light!",
    [
     [
-     "CAN A SHADOW BE",
+     "WANT TO BE A GIANT?",
      0
     ],
     [
-     "SMALLER THAN",
+     "STAND CLOSE",
      1
     ],
     [
-     "THE THING?",
+     "TO THE LIGHT!",
      0
     ]
    ]
@@ -322,32 +286,47 @@
  "fx": [
   [
    "whoosh",
-   2.067,
+   2.867,
    {}
   ],
   [
    "whoosh",
-   5.967,
+   5.1,
    {}
   ],
   [
    "whoosh",
-   8.867,
+   9.167,
    {}
   ],
   [
    "whoosh",
-   12.533,
+   9.767,
+   {
+    "g": 0.13
+   }
+  ],
+  [
+   "whoosh",
+   11.7,
+   {}
+  ],
+  [
+   "chime",
+   13.0,
+   {
+    "f": 520,
+    "g": 0.18
+   }
+  ],
+  [
+   "whoosh",
+   15.7,
    {}
   ],
   [
    "whoosh",
-   14.133,
-   {}
-  ],
-  [
-   "whoosh",
-   19.053,
+   22.687,
    {
     "d": 0.6,
     "g": 0.8
@@ -355,7 +334,7 @@
   ],
   [
    "whoosh",
-   22.511,
+   27.815,
    {
     "d": 0.6,
     "g": 0.8
@@ -363,7 +342,7 @@
   ],
   [
    "whoosh",
-   27.076,
+   34.384,
    {
     "d": 0.6,
     "g": 0.8
@@ -371,7 +350,7 @@
   ],
   [
    "whoosh",
-   31.273,
+   40.385,
    {
     "d": 0.6,
     "g": 0.8
@@ -379,16 +358,17 @@
   ],
   [
    "whoosh",
-   37.825,
-   {
-    "d": 0.6,
-    "g": 0.8
-   }
-  ],
-  [
-   "whoosh",
-   42.1,
+   45.3,
    {}
+  ],
+  [
+   "chime",
+   46.1,
+   {
+    "f": 520,
+    "g": 0.144
+   }
   ]
- ]
+ ],
+ "capy": {}
 }
