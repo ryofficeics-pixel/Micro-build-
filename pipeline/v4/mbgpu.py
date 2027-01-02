@@ -1,4 +1,4 @@
-"""gpu.on(bpy): renders on the graphics card when MB_GPU=OPTIX or CUDA is set; without it nothing changes. Run by itself: prints the first kind that really renders (OPTIX, CUDA or CPU)"""
+"""mbgpu.on(bpy): renders on the graphics card when MB_GPU=OPTIX or CUDA is set; without it nothing changes. Run by itself: prints the first kind that really renders (OPTIX, CUDA or CPU)"""
 import os
 def on(bpy,kind=None):
     k=kind or os.environ.get('MB_GPU','')

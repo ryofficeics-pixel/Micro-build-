@@ -16,7 +16,7 @@ if C.get('cam'):
         co.location=loc; co.rotation_quaternion=(Vector(at)-loc).to_track_quat('-Z','Y'); c.lens=lens; c.dof.focus_distance=(Vector(foc)-loc).length; c.dof.aperture_fstop=fs
         for d,p in((co,'location'),(co,'rotation_quaternion'),(c,'lens'),(c.dof,'focus_distance'),(c.dof,'aperture_fstop')): d.keyframe_insert(p,frame=f)
 if C.get('tweak'): C['tweak'](bpy)
-sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); import gpu; gpu.on(bpy)      # only with MB_GPU set
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); import mbgpu; mbgpu.on(bpy)      # only with MB_GPU set
 OLD=os.environ.get('PATCH')      # folder with finished frames: only the area around Bob's old and new head is rendered and blended into them
 if OLD:
     import numpy as np,shutil; from PIL import Image,ImageFilter; PO_=[q for q in os.environ.get('PATCH_OBJS','').split(',') if q]; NK=None if PO_ else np.load(os.environ['MB_V2_WORK']+'/'+C['blend'][:-6]+'.neck.npz'); r.film_transparent=False

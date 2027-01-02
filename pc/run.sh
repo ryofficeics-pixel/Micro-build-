@@ -25,7 +25,7 @@ if [ "$(cat /opt/mb/tts 2>/dev/null)" != "$(md5sum < $R/pc/requirements-tts.txt)
  md5sum < $R/pc/requirements-tts.txt > /opt/mb/tts; fi
 if [ ! -f /opt/mb/node1 ]; then say "Memasang peramban untuk diagram..."; (npm install -g playwright@1.63.0 && npx playwright install --with-deps chromium) >"$H/log/node.log" 2>&1 || { tail -5 "$H/log/node.log"; say "GAGAL memasang peramban"; exit 1; }; touch /opt/mb/node1; fi
 export NODE_PATH=$(npm root -g) LD_LIBRARY_PATH=/usr/lib/wsl/lib MB_GPU=CPU
-cd $R; export MB_GPU=$(.venv/bin/python pipeline/v4/gpu.py 2>"$H/log/gpu.log" | tail -1); N=$(nproc); export TH=$((N/2>2?N/2:2)); M=$(free -g | awk 'NR==2{print $2}')
+cd $R; export MB_GPU=$(.venv/bin/python pipeline/v4/mbgpu.py 2>"$H/log/gpu.log" | tail -1); N=$(nproc); export TH=$((N/2>2?N/2:2)); M=$(free -g | awk 'NR==2{print $2}')
 say "Perender: $MB_GPU $(nvidia-smi --query-gpu=name,memory.total --format=csv,noheader 2>/dev/null) | $N inti | $M GB memori"
 [ "$MB_GPU" = CPU ] && { say "VGA belum terbaca. Update driver NVIDIA, jalankan 'wsl --update', restart PC. Detail: log/gpu.log"; [ "$MB_ANYWAY" ] || exit 1; }
 [ "$1" = cek ] && exit 0
