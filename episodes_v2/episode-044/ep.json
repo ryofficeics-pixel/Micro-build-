@@ -1,13 +1,13 @@
 {
- "dur": 42.9,
+ "dur": 45.6,
  "out": "MICRO_BUILD_EP044.mp4",
  "shots": [
   [
    "r",
    "fn",
-   "A",
-   1,
-   99,
+   "X",
+   8,
+   93,
    [
     1.0,
     1.07,
@@ -19,8 +19,8 @@
    "r",
    "fn",
    "W",
-   1,
-   138,
+   4,
+   169,
    [
     1.0,
     1.07,
@@ -31,9 +31,9 @@
   [
    "r",
    "fn",
-   "X",
-   80,
-   91,
+   "M",
+   14,
+   104,
    [
     1.0,
     1.07,
@@ -44,9 +44,9 @@
   [
    "r",
    "fn",
-   "C",
-   1,
-   88,
+   "L",
+   126,
+   68,
    [
     1.0,
     1.07,
@@ -59,14 +59,14 @@
    "diag",
    "D",
    1,
-   771
+   852
   ],
   [
    "r",
    "fn",
-   "C",
-   30,
-   100,
+   "M",
+   14,
+   82,
    [
     1.0,
     1.07,
@@ -104,42 +104,56 @@
  "vo": [
   [
    0.18,
-   "Why does more water sound lower?",
+   "Why can't Bob play a song on these glasses?",
    [
     [
-     "WHY DOES MORE WATER",
+     "WHY CAN'T BOB",
      0
     ],
     [
-     "SOUND LOWER?",
+     "PLAY A SONG?",
      1
     ]
    ]
   ],
   [
-   3.797,
-   "Five equal glasses. Only the water is different.",
+   3.288,
+   "They all sound the same! So Luna calls for water. A lot here. A little there.",
    [
     [
-     "FIVE EQUAL GLASSES.",
+     "THEY ALL SOUND THE SAME!",
      0
     ],
     [
-     "ONLY THE WATER",
+     "ADD WATER:",
+     0
+    ],
+    [
+     "A LOT. OR A LITTLE.",
      1
-    ],
-    [
-     "IS DIFFERENT.",
-     0
     ]
    ]
   ],
   [
-   8.298,
-   "More water. Lower note.",
+   8.956,
+   "And now, every glass has its own note.",
    [
     [
-     "MORE WATER.",
+     "NOW EVERY GLASS",
+     0
+    ],
+    [
+     "HAS ITS OWN NOTE.",
+     1
+    ]
+   ]
+  ],
+  [
+   12.425,
+   "More water, lower note.",
+   [
+    [
+     "MORE WATER,",
      0
     ],
     [
@@ -149,65 +163,29 @@
    ]
   ],
   [
-   11.43,
-   "Now, a tune.",
+   14.617,
+   "So what changed? Tap a glass, and its wall shakes. Fast shaking is a high note. Slow shaking is a low one.",
    [
     [
-     "NOW, A TUNE.",
+     "TAP IT: THE WALL SHAKES.",
+     0
+    ],
+    [
+     "FAST: HIGH NOTE.",
+     0
+    ],
+    [
+     "SLOW: LOW NOTE.",
      1
     ]
    ]
   ],
   [
-   14.017,
-   "Here's why. Tap a glass, and its wall shakes, in and out.",
-   [
-    [
-     "HERE'S WHY.",
-     0
-    ],
-    [
-     "TAP A GLASS:",
-     0
-    ],
-    [
-     "ITS WALL SHAKES.",
-     1
-    ]
-   ]
-  ],
-  [
-   17.985,
-   "The wall pushes the air. Fast shaking is a high note. Slow shaking is a low one.",
-   [
-    [
-     "FAST SHAKING:",
-     0
-    ],
-    [
-     "A HIGH NOTE.",
-     0
-    ],
-    [
-     "SLOW SHAKING:",
-     1
-    ],
-    [
-     "A LOW ONE.",
-     0
-    ]
-   ]
-  ],
-  [
-   23.793,
+   22.947,
    "Water sticks to the wall. So the wall has to push the water too.",
    [
     [
-     "WATER STICKS",
-     0
-    ],
-    [
-     "TO THE WALL.",
+     "WATER STICKS TO IT.",
      0
     ],
     [
@@ -221,51 +199,47 @@
    ]
   ],
   [
-   27.33,
-   "More to push means slower shaking. That's a lower note.",
+   27.233,
+   "More to push means slower shaking, and a lower note.",
    [
     [
-     "MORE TO PUSH,",
+     "MORE TO PUSH:",
      0
     ],
     [
-     "SLOWER SHAKING,",
+     "SLOWER. LOWER.",
      1
-    ],
-    [
-     "LOWER NOTE.",
-     0
     ]
    ]
   ],
   [
-   31.081,
-   "The rim shakes the most. So water near the rim matters most.",
+   30.914,
+   "The empty glass shakes almost six hundred times a second. The fullest one, just four hundred.",
    [
     [
-     "THE RIM SHAKES MOST.",
+     "EMPTY: 587 TIMES",
      0
     ],
     [
-     "WATER UP THERE",
+     "A SECOND.",
+     0
+    ],
+    [
+     "FULLEST: 392.",
      1
-    ],
-    [
-     "MATTERS MOST.",
-     0
     ]
    ]
   ],
   [
-   35.373,
-   "Try it. Five glasses, a pencil, and tap gently.",
+   37.41,
+   "Try it. Four glasses, some water, and a pencil. Tap gently.",
    [
     [
-     "TRY IT.",
-     1
+     "TRY IT:",
+     0
     ],
     [
-     "FIVE GLASSES,",
+     "GLASSES, WATER,",
      0
     ],
     [
@@ -279,15 +253,15 @@
    ]
   ],
   [
-   40.097,
-   "Which song will you play?",
+   43.209,
+   "Bob and Luna are a band!",
    [
     [
-     "WHICH SONG",
+     "BOB AND LUNA",
      0
     ],
     [
-     "WILL YOU PLAY?",
+     "ARE A BAND!",
      1
     ]
    ]
@@ -297,215 +271,245 @@
  "fx": [
   [
    "chime",
-   2.433,
-   {
-    "f": 659.0
-   }
-  ],
-  [
-   "chime",
-   3.233,
-   {
-    "f": 392.0
-   }
-  ],
-  [
-   "whoosh",
-   3.3,
-   {}
-  ],
-  [
-   "chime",
-   5.2,
-   {
-    "f": 659.0
-   }
-  ],
-  [
-   "chime",
-   5.867,
-   {
-    "f": 587.0
-   }
-  ],
-  [
-   "chime",
-   6.533,
-   {
-    "f": 523.0
-   }
-  ],
-  [
-   "chime",
-   7.2,
-   {
-    "f": 440.0
-   }
-  ],
-  [
-   "whoosh",
-   7.9,
-   {}
-  ],
-  [
-   "chime",
-   8.5,
-   {
-    "f": 523.0
-   }
-  ],
-  [
-   "chime",
-   9.167,
-   {
-    "f": 440.0
-   }
-  ],
-  [
-   "chime",
-   9.833,
-   {
-    "f": 392.0
-   }
-  ],
-  [
-   "whoosh",
-   10.933,
-   {}
-  ],
-  [
-   "chime",
-   12.1,
-   {
-    "f": 659.0
-   }
-  ],
-  [
-   "chime",
-   12.567,
-   {
-    "f": 587.0
-   }
-  ],
-  [
-   "chime",
-   13.033,
-   {
-    "f": 523.0
-   }
-  ],
-  [
-   "chime",
-   13.5,
-   {
-    "f": 587.0
-   }
-  ],
-  [
-   "whoosh",
-   13.867,
-   {}
-  ],
-  [
-   "whoosh",
-   17.835,
-   {
-    "d": 0.6,
-    "g": 0.8
-   }
-  ],
-  [
-   "whoosh",
-   23.643,
-   {
-    "d": 0.6,
-    "g": 0.8
-   }
-  ],
-  [
-   "whoosh",
-   27.18,
-   {
-    "d": 0.6,
-    "g": 0.8
-   }
-  ],
-  [
-   "whoosh",
-   30.931,
-   {
-    "d": 0.6,
-    "g": 0.8
-   }
-  ],
-  [
-   "whoosh",
-   35.223,
-   {
-    "d": 0.6,
-    "g": 0.8
-   }
-  ],
-  [
-   "whoosh",
-   39.567,
-   {}
-  ],
-  [
-   "chime",
-   39.767,
-   {
-    "f": 659.0,
-    "g": 0.6
-   }
-  ],
-  [
-   "chime",
-   40.233,
+   0.467,
    {
     "f": 587.0,
-    "g": 0.6
+    "g": 0.5
    }
   ],
   [
    "chime",
-   40.7,
-   {
-    "f": 523.0,
-    "g": 0.6
-   }
-  ],
-  [
-   "chime",
-   41.167,
+   1.0,
    {
     "f": 587.0,
-    "g": 0.6
+    "g": 0.5
    }
   ],
   [
    "chime",
-   41.633,
+   1.533,
    {
-    "f": 659.0,
-    "g": 0.6
+    "f": 587.0,
+    "g": 0.5
    }
   ],
   [
    "chime",
-   42.1,
+   1.867,
    {
-    "f": 659.0,
-    "g": 0.6
+    "f": 587.0,
+    "g": 0.5
    }
   ],
   [
    "chime",
-   42.567,
+   2.133,
    {
-    "f": 659.0,
-    "g": 0.6
+    "f": 587.0,
+    "g": 0.5
+   }
+  ],
+  [
+   "chime",
+   2.4,
+   {
+    "f": 587.0,
+    "g": 0.5
+   }
+  ],
+  [
+   "whoosh",
+   3.1,
+   {}
+  ],
+  [
+   "rustle",
+   4.267,
+   {
+    "d": 2.6,
+    "g": 0.26
+   }
+  ],
+  [
+   "whoosh",
+   8.733,
+   {}
+  ],
+  [
+   "chime",
+   8.933,
+   {
+    "f": 494.0,
+    "g": 0.5
+   }
+  ],
+  [
+   "chime",
+   9.4,
+   {
+    "f": 440.0,
+    "g": 0.5
+   }
+  ],
+  [
+   "chime",
+   9.867,
+   {
+    "f": 392.0,
+    "g": 0.5
+   }
+  ],
+  [
+   "chime",
+   10.333,
+   {
+    "f": 440.0,
+    "g": 0.5
+   }
+  ],
+  [
+   "chime",
+   10.8,
+   {
+    "f": 494.0,
+    "g": 0.5
+   }
+  ],
+  [
+   "chime",
+   11.267,
+   {
+    "f": 494.0,
+    "g": 0.5
+   }
+  ],
+  [
+   "chime",
+   11.733,
+   {
+    "f": 494.0,
+    "g": 0.5
+   }
+  ],
+  [
+   "whoosh",
+   12.2,
+   {}
+  ],
+  [
+   "chime",
+   12.4,
+   {
+    "f": 440.0,
+    "g": 0.5
+   }
+  ],
+  [
+   "chime",
+   12.867,
+   {
+    "f": 440.0,
+    "g": 0.5
+   }
+  ],
+  [
+   "chime",
+   13.333,
+   {
+    "f": 440.0,
+    "g": 0.5
+   }
+  ],
+  [
+   "chime",
+   14.267,
+   {
+    "f": 494.0,
+    "g": 0.5
+   }
+  ],
+  [
+   "whoosh",
+   14.467,
+   {}
+  ],
+  [
+   "whoosh",
+   22.797,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   27.083,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   30.764,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   37.26,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   42.867,
+   {}
+  ],
+  [
+   "chime",
+   43.067,
+   {
+    "f": 494.0,
+    "g": 0.5
+   }
+  ],
+  [
+   "chime",
+   43.533,
+   {
+    "f": 440.0,
+    "g": 0.5
+   }
+  ],
+  [
+   "chime",
+   44.0,
+   {
+    "f": 392.0,
+    "g": 0.5
+   }
+  ],
+  [
+   "chime",
+   44.467,
+   {
+    "f": 440.0,
+    "g": 0.5
+   }
+  ],
+  [
+   "chime",
+   44.933,
+   {
+    "f": 494.0,
+    "g": 0.5
    }
   ]
- ]
+ ],
+ "capy": {}
 }
