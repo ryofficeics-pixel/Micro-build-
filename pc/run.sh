@@ -4,10 +4,10 @@ H=$(pwd); B=ccr-1b6e8146-lxehy7; R=/home/user/Micro-build-; W=/opt/mb/work; L=/t
 say(){ echo "[$(date +%H:%M)] $*"; }
 exec 9>/var/lock/microbuild; flock -n 9 || { echo "Sudah berjalan di jendela lain."; exit 1; }
 mkdir -p $W $L /home/user "$H/selesai" "$H/periksa" "$H/log"; [ -L $L/scratchpad ] || ln -sfn $W $L/scratchpad      # the code expects this path
-if [ ! -f /opt/mb/apt3 ]; then say "Memasang program (sekali saja)..."
+if [ ! -f /opt/mb/apt4 ]; then say "Memasang program (sekali saja)..."
  export DEBIAN_FRONTEND=noninteractive; apt-get update -q >"$H/log/apt.log" 2>&1
- apt-get install -y -q git curl ca-certificates ffmpeg sox python3 nodejs npm xz-utils procps libx11-6 libxrender1 libxfixes3 libxi6 libxxf86vm1 libxkbcommon0 libsm6 libice6 libgl1 libegl1 libgomp1 >>"$H/log/apt.log" 2>&1 || { tail -5 "$H/log/apt.log"; say "GAGAL memasang program"; exit 1; }
- touch /opt/mb/apt3; fi
+ apt-get install -y -q git curl ca-certificates ffmpeg sox python3 xz-utils procps libx11-6 libxrender1 libxfixes3 libxi6 libxxf86vm1 libxkbcommon0 libsm6 libice6 libgl1 libegl1 libgomp1 >>"$H/log/apt.log" 2>&1 || { tail -5 "$H/log/apt.log"; say "GAGAL memasang program"; exit 1; }
+ touch /opt/mb/apt4; fi
 export PATH=/root/.local/bin:$PATH
 if [ ! -d $R/.git ]; then say "Mengunduh kode..."; git clone -q --depth 1 -b $B https://github.com/ryofficeics-pixel/Micro-build-.git $R || exit 1; fi
 pull(){ cd $R && git fetch -q --depth 1 origin $B && git reset -q --hard FETCH_HEAD; cp $R/pipeline/v4/run/*.sh $R/pipeline/v4/run/*.py $R/pc/clothq.txt $W/v4/ 2>/dev/null; chmod +x $W/v4/*.sh; }
@@ -25,7 +25,10 @@ if [ "$(cat /opt/mb/py 2>/dev/null)" != "$(md5sum < $R/pc/requirements.txt)" ]; 
 if [ "$(cat /opt/mb/tts 2>/dev/null)" != "$(md5sum < $R/pc/requirements-tts.txt)" ]; then say "Memasang suara narator (sekitar 4 GB, sekali saja)..."
  cd $R && uv venv -q --clear --python 3.13 .venv-tts && uv pip install -q --python .venv-tts/bin/python -r pc/requirements-tts.txt || { say "GAGAL memasang suara"; exit 1; }
  md5sum < $R/pc/requirements-tts.txt > /opt/mb/tts; fi
-if [ ! -f /opt/mb/node1 ]; then say "Memasang peramban untuk diagram..."; (npm install -g playwright@1.63.0 && npx playwright install --with-deps chromium) >"$H/log/node.log" 2>&1 || { tail -5 "$H/log/node.log"; say "GAGAL memasang peramban"; exit 1; }; touch /opt/mb/node1; fi
+export PATH=/opt/mb/node/bin:/root/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/lib/wsl/lib      # Linux programs only, not the Windows ones
+if [ ! -f /opt/mb/node2 ]; then say "Memasang peramban untuk diagram..."
+ ( set -e; U=https://nodejs.org/dist/latest-v22.x; F=$(curl -fsSL $U/SHASUMS256.txt | grep -oE "node-v[0-9.]+-linux-x64.tar.xz" | head -1); echo "$F"; rm -rf /opt/mb/node; mkdir -p /opt/mb/node; curl -fsSL $U/$F | tar xJ -C /opt/mb/node --strip-components=1
+  node -v; npm install -g playwright@1.63.0; cd /opt/mb/node/lib/node_modules/playwright; for t in 1 2 3; do node cli.js install --with-deps chromium && exit 0; sleep 5; done; exit 1 ) >"$H/log/node.log" 2>&1 || { tail -8 "$H/log/node.log"; say "GAGAL memasang peramban (kirim file log/node.log)"; exit 1; }; touch /opt/mb/node2; fi
 export NODE_PATH=$(npm root -g) LD_LIBRARY_PATH=/usr/lib/wsl/lib MB_GPU=CPU
 cd $R; export MB_GPU=$(.venv/bin/python pipeline/v4/mbgpu.py 2>"$H/log/gpu.log" | tail -1); N=$(nproc); export TH=$((N/2>2?N/2:2)); M=$(free -g | awk 'NR==2{print $2}')
 say "Perender: $MB_GPU $(nvidia-smi --query-gpu=name,memory.total --format=csv,noheader 2>/dev/null) | $N inti | $M GB memori"
