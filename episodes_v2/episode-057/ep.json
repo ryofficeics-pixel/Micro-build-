@@ -1,13 +1,52 @@
 {
- "dur": 45.4,
+ "dur": 47.4,
  "out": "MICRO_BUILD_EP057.mp4",
  "shots": [
   [
    "r",
    "fn",
-   "A",
-   100,
-   61,
+   "X",
+   18,
+   102,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "S",
+   12,
+   77,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "R",
+   66,
+   130,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "E",
+   112,
+   80,
    [
     1.0,
     1.07,
@@ -19,47 +58,8 @@
    "r",
    "fn",
    "C",
-   1,
-   103,
-   [
-    1.0,
-    1.07,
-    0.5,
-    0.45
-   ]
-  ],
-  [
-   "r",
-   "fn",
-   "W",
-   24,
-   127,
-   [
-    1.0,
-    1.07,
-    0.5,
-    0.45
-   ]
-  ],
-  [
-   "r",
-   "fn",
-   "X",
-   118,
-   89,
-   [
-    1.0,
-    1.07,
-    0.5,
-    0.45
-   ]
-  ],
-  [
-   "r",
-   "fn",
-   "A",
-   180,
-   59,
+   158,
+   51,
    [
     1.0,
     1.07,
@@ -72,14 +72,14 @@
    "diag",
    "D",
    1,
-   846
+   906
   ],
   [
    "r",
    "fn",
-   "X",
-   130,
-   77,
+   "E",
+   140,
+   76,
    [
     1.0,
     1.07,
@@ -117,90 +117,82 @@
  "vo": [
   [
    0.18,
-   "Can salt lift an egg?",
+   "Bob can't reach his egg! How could salt bring it up?",
    [
     [
-     "CAN SALT",
+     "BOB CAN'T REACH",
      0
     ],
     [
-     "LIFT AN EGG?",
+     "HIS EGG!",
+     0
+    ],
+    [
+     "HOW CAN SALT HELP?",
      1
     ]
    ]
   ],
   [
-   2.312,
-   "Two eggs in fresh water. Both lie on the bottom.",
+   3.638,
+   "Luna tips in a whole bucket of salt.",
    [
     [
-     "TWO EGGS,",
-     0
-    ],
-    [
-     "FRESH WATER.",
-     0
-    ],
-    [
-     "BOTH SINK.",
-     1
-    ]
-   ]
-  ],
-  [
-   5.733,
-   "Left, more fresh water. Right, very salty water.",
-   [
-    [
-     "LEFT: FRESH WATER.",
-     0
-    ],
-    [
-     "RIGHT: VERY",
+     "A WHOLE BUCKET",
      1
     ],
     [
-     "SALTY WATER.",
+     "OF SALT.",
      0
     ]
    ]
   ],
   [
-   9.972,
-   "Look. The right egg lets go of the floor.",
+   6.186,
+   "Bob stirs. And stirs. Wait, is it moving?",
    [
     [
-     "LOOK.",
+     "BOB STIRS. AND STIRS.",
      0
     ],
     [
-     "THE RIGHT EGG",
-     1
-    ],
-    [
-     "LETS GO.",
-     0
-    ]
-   ]
-  ],
-  [
-   12.936,
-   "The left one stays.",
-   [
-    [
-     "THE LEFT ONE STAYS.",
+     "WAIT! IS IT MOVING?",
      1
     ]
    ]
   ],
   [
-   14.783,
-   "Here's why. Take one egg, and the same space of water. The egg is a bit heavier.",
+   10.533,
+   "Up it comes, all by itself!",
    [
     [
-     "HERE'S WHY.",
-     0
+     "UP IT COMES,",
+     1
     ],
+    [
+     "ALL BY ITSELF!",
+     0
+    ]
+   ]
+  ],
+  [
+   13.214,
+   "Got you, little egg!",
+   [
+    [
+     "GOT YOU,",
+     1
+    ],
+    [
+     "LITTLE EGG!",
+     0
+    ]
+   ]
+  ],
+  [
+   14.817,
+   "So what changed? The egg is a bit heavier than the same amount of plain water. So it sinks.",
+   [
     [
      "SAME SPACE:",
      0
@@ -216,26 +208,8 @@
    ]
   ],
   [
-   20.32,
-   "So fresh water can't quite hold it up. The egg sinks.",
-   [
-    [
-     "FRESH WATER",
-     0
-    ],
-    [
-     "CAN'T HOLD IT.",
-     0
-    ],
-    [
-     "IT SINKS.",
-     1
-    ]
-   ]
-  ],
-  [
-   23.86,
-   "Salt slips in between the water. The same space now weighs more.",
+   20.618,
+   "Salt slips in between the water. Now the same space of water weighs more.",
    [
     [
      "SALT SLIPS IN.",
@@ -252,33 +226,33 @@
    ]
   ],
   [
-   28.14,
-   "Salty water is now heavier than the egg. So the egg gets pushed up.",
+   25.881,
+   "Just eight percent more is enough. Then the water is heavier than the egg, and pushes it up.",
    [
     [
-     "NOW THE WATER",
+     "ONLY 8% HEAVIER.",
      0
     ],
     [
-     "IS HEAVIER.",
-     0
+     "NOW THE WATER WINS.",
+     1
     ],
     [
      "THE EGG GOES UP.",
-     1
+     0
     ]
    ]
   ],
   [
-   32.445,
-   "The Dead Sea is so salty that people float with no effort.",
+   32.514,
+   "The Dead Sea is ten times saltier than the ocean. People float there without trying.",
    [
     [
-     "THE DEAD SEA",
+     "THE DEAD SEA:",
      0
     ],
     [
-     "IS SO SALTY,",
+     "10 TIMES SALTIER.",
      0
     ],
     [
@@ -288,12 +262,12 @@
    ]
   ],
   [
-   36.391,
-   "Try it. One glass, one egg, and about six spoons of salt. Stir, and wait.",
+   38.726,
+   "Try it. One glass, one egg, six spoons of salt. Stir, and wait.",
    [
     [
-     "TRY IT.",
-     1
+     "TRY IT:",
+     0
     ],
     [
      "GLASS, EGG,",
@@ -310,7 +284,7 @@
    ]
   ],
   [
-   43.228,
+   45.23,
    "Would a potato float too?",
    [
     [
@@ -328,53 +302,90 @@
  "fx": [
   [
    "splash",
-   0.1,
+   0.267,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "splash",
+   1.733,
+   {
+    "g": 0.35
+   }
+  ],
+  [
+   "whoosh",
+   3.4,
+   {}
+  ],
+  [
+   "rustle",
+   3.933,
+   {
+    "d": 1.5,
+    "g": 0.5
+   }
+  ],
+  [
+   "whoosh",
+   5.967,
+   {}
+  ],
+  [
+   "splash",
+   6.267,
+   {
+    "g": 0.16
+   }
+  ],
+  [
+   "splash",
+   7.367,
+   {
+    "g": 0.16
+   }
+  ],
+  [
+   "splash",
+   8.467,
+   {
+    "g": 0.14
+   }
+  ],
+  [
+   "whoosh",
+   10.3,
+   {}
+  ],
+  [
+   "chime",
+   10.833,
+   {
+    "f": 520,
+    "g": 0.18
+   }
+  ],
+  [
+   "whoosh",
+   12.967,
+   {}
+  ],
+  [
+   "splash",
+   13.833,
    {
     "g": 0.25
    }
   ],
   [
    "whoosh",
-   2.033,
+   14.667,
    {}
   ],
   [
    "whoosh",
-   5.467,
-   {}
-  ],
-  [
-   "splash",
-   5.933,
-   {
-    "g": 0.4
-   }
-  ],
-  [
-   "splash",
-   6.867,
-   {
-    "g": 0.25
-   }
-  ],
-  [
-   "whoosh",
-   9.7,
-   {}
-  ],
-  [
-   "whoosh",
-   12.667,
-   {}
-  ],
-  [
-   "whoosh",
-   14.633,
-   {}
-  ],
-  [
-   "whoosh",
-   20.17,
+   20.468,
    {
     "d": 0.6,
     "g": 0.8
@@ -382,7 +393,7 @@
   ],
   [
    "whoosh",
-   23.71,
+   25.731,
    {
     "d": 0.6,
     "g": 0.8
@@ -390,7 +401,7 @@
   ],
   [
    "whoosh",
-   27.99,
+   32.364,
    {
     "d": 0.6,
     "g": 0.8
@@ -398,7 +409,7 @@
   ],
   [
    "whoosh",
-   32.295,
+   38.576,
    {
     "d": 0.6,
     "g": 0.8
@@ -406,16 +417,9 @@
   ],
   [
    "whoosh",
-   36.241,
-   {
-    "d": 0.6,
-    "g": 0.8
-   }
-  ],
-  [
-   "whoosh",
-   42.833,
+   44.867,
    {}
   ]
- ]
+ ],
+ "capy": {}
 }
