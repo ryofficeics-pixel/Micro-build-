@@ -64,7 +64,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 56 | Steel boat | Steel sinks! So how can a steel boat float? | Displaced water: shape beats material | done (50.1 s, 9.4 MB) |
 | 57 | Salt and egg | Bob can't reach his egg! How could salt bring it up? | Denser liquid, more buoyancy | done (47.4 s, 9.4 MB) |
 | 58 | Oil and water | Why won't they stay mixed? | Density and unlike molecules | done (47.1 s, 19.8 MB) |
-| 59 | Layered glass | Can liquids stack like a cake? | Density layers | done (47.8 s, 19.7 MB) |
+| 59 | Layered glass | Luna's ball stops halfway down! What is holding it up? | Density layers | done (50.1 s, 9.3 MB) |
 | 60 | Fizz lamp (was lava lamp) | What makes the blob go round and round? | Gas lifts, then lets go: density changes | done (43.0 s, 19.5 MB) |
 | 61 | Cloud in a jar | Can you make a cloud at home? | Expanding air cools and water condenses | done (45.0 s, 20.0 MB) |
 | 62 | Crushed can | What can crush a can without touching it? | Steam condenses, air pressure wins | done (43.3 s, 20.0 MB) |
