@@ -55,7 +55,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 47 | Sand on a drum | Can sound draw a picture? | Standing waves | done (43.8 s, 19.8 MB) |
 | 48 | Two metronomes | Bob is the conductor. Why does nobody follow him? | Coupled oscillators synchronise | done (43.0 s, 9.5 MB) |
 | 49 | Slinky drop | Why does the bottom wait to fall? | Falling information travels as a wave | done (42.0 s, 19.9 MB) |
-| 50 | Hover disc (was dry ice puck) | What makes it glide with no wheels? | Air film removes friction | done (42.5 s, 19.9 MB) |
+| 50 | Hover disc (was dry ice puck) | Bob pushes as hard as he can. Why does it stop at once? | Air film removes friction | done (46.0 s, 9.5 MB) |
 | 51 | Hair dryer ball | What keeps the ball floating in the air? | Fast air curves round a ball and holds it | done (44.4 s, 20.0 MB) |
 | 52 | Paper strip lift | Can blowing down make paper rise? | Moving air turned by a surface gives lift | done (44.1 s, 20.0 MB) |
 | 53 | Paper plane | Why won't a flat sheet fly far? | Centre of mass ahead of centre of lift | done (45.2 s, 20.0 MB) |

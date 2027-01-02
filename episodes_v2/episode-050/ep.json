@@ -1,39 +1,39 @@
 {
- "dur": 42.533,
+ "dur": 46.0,
  "out": "MICRO_BUILD_EP050.mp4",
  "shots": [
   [
    "r",
    "fn",
-   "A",
-   40,
-   86,
-   [
-    1.0,
-    1.07,
-    0.5,
-    0.45
-   ]
-  ],
-  [
-   "r",
-   "fn",
-   "W",
-   1,
-   92,
-   [
-    1.0,
-    1.07,
-    0.5,
-    0.45
-   ]
-  ],
-  [
-   "r",
-   "fn",
    "X",
-   44,
-   76,
+   16,
+   125,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "G",
+   4,
+   130,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "B",
+   62,
+   116,
    [
     1.0,
     1.07,
@@ -45,21 +45,8 @@
    "r",
    "fn",
    "C",
-   62,
-   110,
-   [
-    1.0,
-    1.07,
-    0.5,
-    0.45
-   ]
-  ],
-  [
-   "r",
-   "fn",
-   "A",
-   150,
-   62,
+   112,
+   117,
    [
     1.0,
     1.07,
@@ -72,14 +59,14 @@
    "diag",
    "D",
    1,
-   760
+   832
   ],
   [
    "r",
    "fn",
-   "A",
-   58,
-   90,
+   "G",
+   186,
+   60,
    [
     1.0,
     1.07,
@@ -117,100 +104,94 @@
  "vo": [
   [
    0.18,
-   "What makes it glide with no wheels?",
+   "Bob pushes as hard as he can. Why does it stop at once?",
    [
     [
-     "WHAT MAKES IT GLIDE",
+     "BOB PUSHES HARD.",
      0
     ],
     [
-     "WITH NO WHEELS?",
+     "WHY DOES IT",
+     1
+    ],
+    [
+     "STOP AT ONCE?",
+     0
+    ]
+   ]
+  ],
+  [
+   4.352,
+   "Luna puts a balloon on top. One little push, and it glides!",
+   [
+    [
+     "ADD A BALLOON.",
+     0
+    ],
+    [
+     "ONE LITTLE PUSH:",
+     0
+    ],
+    [
+     "IT GLIDES!",
      1
     ]
    ]
   ],
   [
-   3.19,
-   "Two discs. One push for both.",
+   8.682,
+   "Whoa! Bob stops it, and sends it right back.",
    [
     [
-     "TWO DISCS.",
+     "WHOA!",
      0
     ],
     [
-     "ONE PUSH FOR BOTH.",
+     "BOB SENDS IT",
+     1
+    ],
+    [
+     "RIGHT BACK.",
+     0
+    ]
+   ]
+  ],
+  [
+   12.547,
+   "No wheels. No ice. It's floating on air.",
+   [
+    [
+     "NO WHEELS. NO ICE.",
+     0
+    ],
+    [
+     "IT FLOATS ON AIR.",
      1
     ]
    ]
   ],
   [
-   6.257,
-   "The plain one stops at once.",
+   16.417,
+   "So why did it stop? Up close, the table and the lid are both rough. The bumps lock together.",
    [
     [
-     "THE PLAIN ONE",
-     0
-    ],
-    [
-     "STOPS AT ONCE.",
-     1
-    ]
-   ]
-  ],
-  [
-   8.79,
-   "The one with the balloon keeps going. And comes back.",
-   [
-    [
-     "THE BALLOON ONE",
-     0
-    ],
-    [
-     "KEEPS GOING.",
-     0
-    ],
-    [
-     "AND COMES BACK.",
-     1
-    ]
-   ]
-  ],
-  [
-   12.51,
-   "And goes again.",
-   [
-    [
-     "AND GOES AGAIN.",
-     1
-    ]
-   ]
-  ],
-  [
-   14.35,
-   "Here's why. Up close, a table and a disc are both rough.",
-   [
-    [
-     "HERE'S WHY.",
-     0
-    ],
-    [
-     "UP CLOSE,",
+     "UP CLOSE:",
      0
     ],
     [
      "BOTH ARE ROUGH.",
+     0
+    ],
+    [
+     "THE BUMPS LOCK.",
      1
     ]
    ]
   ],
   [
-   18.169,
-   "The bumps lock together. That's friction, and it eats the push.",
+   23.018,
+   "That's friction. It eats up the push.",
    [
-    [
-     "THE BUMPS LOCK.",
-     0
-    ],
     [
      "THAT'S FRICTION.",
      0
@@ -222,15 +203,11 @@
    ]
   ],
   [
-   22.5,
-   "But air leaks from the balloon, down through the hole, and out under the disc.",
+   26.166,
+   "The balloon blows air down through the hole, and out under the lid. It lifts the lid.",
    [
     [
-     "AIR LEAKS DOWN",
-     0
-    ],
-    [
-     "THROUGH THE HOLE,",
+     "AIR BLOWS DOWN,",
      0
     ],
     [
@@ -238,58 +215,40 @@
      1
     ],
     [
-     "THE DISC.",
+     "THE LID.",
      0
     ]
    ]
   ],
   [
-   26.659,
-   "It lifts the disc by a quarter of a millimeter. Thinner than a fingernail.",
+   32.494,
+   "Only by a sixth of a millimeter. Like two sheets of paper. But now the bumps never touch.",
    [
     [
-     "IT LIFTS THE DISC",
+     "ONLY 1/6 OF",
      0
     ],
     [
-     "A QUARTER OF A",
-     1
-    ],
-    [
-     "MILLIMETER.",
+     "A MILLIMETER.",
      0
-    ]
-   ]
-  ],
-  [
-   31.015,
-   "Now the bumps never touch. So nothing eats the push.",
-   [
+    ],
     [
      "THE BUMPS",
-     0
+     1
     ],
     [
      "NEVER TOUCH.",
      0
-    ],
-    [
-     "NOTHING EATS",
-     1
-    ],
-    [
-     "THE PUSH.",
-     0
     ]
    ]
   ],
   [
-   34.575,
+   38.688,
    "Try it. Glue a sports bottle cap on an old CD, and add a balloon.",
    [
     [
-     "TRY IT.",
-     1
+     "TRY IT:",
+     0
     ],
     [
      "SPORTS CAP, OLD CD,",
@@ -306,15 +265,15 @@
    ]
   ],
   [
-   39.989,
-   "How far could yours glide?",
+   44.349,
+   "Who wants to play?",
    [
     [
-     "HOW FAR",
+     "WHO WANTS",
      0
     ],
     [
-     "COULD YOURS GLIDE?",
+     "TO PLAY?",
      1
     ]
    ]
@@ -323,110 +282,142 @@
  "steps": [],
  "fx": [
   [
-   "thud",
-   1.933,
+   "rustle",
+   0.467,
    {
-    "g": 0.35
+    "d": 0.45,
+    "g": 0.5
    }
   ],
   [
-   "whoosh",
-   2.867,
-   {}
+   "thud",
+   0.9,
+   {
+    "g": 0.25
+   }
   ],
   [
-   "pop",
-   4.367,
+   "rustle",
+   2.533,
    {
-    "f": 250,
+    "d": 0.45,
     "g": 0.6
    }
   ],
   [
-   "whoosh",
-   5.933,
-   {}
-  ],
-  [
-   "whoosh",
-   8.467,
-   {}
-  ],
-  [
    "thud",
-   9.667,
-   {
-    "g": 0.4
-   }
-  ],
-  [
-   "whoosh",
-   12.133,
-   {}
-  ],
-  [
-   "thud",
-   12.233,
+   3.0,
    {
     "g": 0.3
    }
   ],
   [
    "whoosh",
-   14.2,
+   4.167,
    {}
   ],
   [
    "whoosh",
-   18.019,
+   4.833,
    {
-    "d": 0.6,
-    "g": 0.8
+    "d": 2.0,
+    "g": 0.35,
+    "f": 600
    }
   ],
   [
    "whoosh",
-   22.35,
-   {
-    "d": 0.6,
-    "g": 0.8
-   }
-  ],
-  [
-   "whoosh",
-   26.509,
-   {
-    "d": 0.6,
-    "g": 0.8
-   }
-  ],
-  [
-   "whoosh",
-   30.865,
-   {
-    "d": 0.6,
-    "g": 0.8
-   }
-  ],
-  [
-   "whoosh",
-   34.425,
-   {
-    "d": 0.6,
-    "g": 0.8
-   }
-  ],
-  [
-   "whoosh",
-   39.533,
+   8.5,
    {}
   ],
   [
    "thud",
-   40.867,
+   9.067,
    {
-    "g": 0.28
+    "g": 0.22
+   }
+  ],
+  [
+   "whoosh",
+   10.2,
+   {
+    "d": 1.6,
+    "g": 0.3,
+    "f": 600
+   }
+  ],
+  [
+   "whoosh",
+   12.367,
+   {}
+  ],
+  [
+   "whoosh",
+   12.467,
+   {
+    "d": 2.2,
+    "g": 0.35,
+    "f": 600
+   }
+  ],
+  [
+   "thud",
+   14.233,
+   {
+    "g": 0.22
+   }
+  ],
+  [
+   "whoosh",
+   16.267,
+   {}
+  ],
+  [
+   "whoosh",
+   22.868,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   26.016,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   32.344,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   38.538,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   44.0,
+   {}
+  ],
+  [
+   "whoosh",
+   44.533,
+   {
+    "d": 1.4,
+    "g": 0.35,
+    "f": 600
    }
   ]
- ]
+ ],
+ "capy": {}
 }
