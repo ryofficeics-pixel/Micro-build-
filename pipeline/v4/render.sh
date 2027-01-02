@@ -7,6 +7,7 @@ ep=$1; out=$2; mkdir -p "$out"; IFS=';' read -ra J <<<"$3"; n=${#J[@]}; PY=${MB_
 job(){ TH=${TH:-2} OMP_NUM_THREADS=2 $PY pipeline/v4/cam.py "$ep/shots.py" "$1" "$2" $PCT "$3" "$out"; }
 left(){ local i; for ((i=$2;i<=$3;i++)); do [ -n "$HALF" ] && ((i%2==0 && i!=$2 && i!=$3)) && continue; [ -s "$out/$(printf '%s_%04d.png' $1 $i)" ] || return 0; done; return 1; }
 pass(){ (for ((k=0;k<n;k++)); do IFS='|' read -r s a b p <<<"${J[k]}"; left $s $a $b && job $s "range($a,$((b+1)))" $p; done) >> "$out.a.log" 2>&1 &
+[ "${WORKERS:-2}" = 1 ] && { wait; return; }      # WORKERS=1: little memory
 (for ((k=n-1;k>=0;k--)); do IFS='|' read -r s a b p <<<"${J[k]}"; left $s $a $b && job $s "range($b,$((a-1)),-1)" $p; done) >> "$out.b.log" 2>&1 & wait; }
 if [ -z "$NOHALF$PATCH" ]; then export HALF=1; pass; unset HALF; $PY pipeline/v4/between.py "$ep/shots.py" "$out" "$3"; fi
 pass; ls "$out" | grep -vc tmp

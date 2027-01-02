@@ -2,7 +2,10 @@
 # run.sh : started by MICRO_BUILD.bat inside its own WSL Ubuntu. Installs what is missing, fetches the newest code, then makes every episode of pc/queue.txt. Safe to stop and start again.
 H=$(pwd); B=ccr-1b6e8146-lxehy7; R=/home/user/Micro-build-; W=/opt/mb/work; L=/tmp/claude-0/s/869988156575
 say(){ echo "[$(date +%H:%M)] $*"; }
-exec 9>/var/lock/microbuild; flock -n 9 || { echo "Sudah berjalan di jendela lain."; exit 1; }
+exec 9>/var/lock/microbuild
+if ! flock -n 9; then read -r -p "Masih berjalan. Ketik M lalu Enter untuk menghentikan yang lama dan mulai ulang: " q; [ "$q" = M -o "$q" = m ] || exit 1
+ pkill -f "pc/one.sh"; pkill -f "microbuild_lane"; pkill -f "pipeline/v4"; kill $(cat /opt/mb/pid) 2>/dev/null; sleep 2; pkill -9 -f "pipeline/v4"; flock -w 20 9 || { echo "Tutup semua jendela Micro Build, jalankan: wsl --terminate MicroBuild"; exit 1; }; fi
+mkdir -p /opt/mb; echo $$ > /opt/mb/pid
 mkdir -p $W $L /home/user "$H/selesai" "$H/periksa" "$H/log"; [ -L $L/scratchpad ] || ln -sfn $W $L/scratchpad      # the code expects this path
 if [ ! -f /opt/mb/apt4 ]; then say "Memasang program (sekali saja)..."
  export DEBIAN_FRONTEND=noninteractive; apt-get update -q >"$H/log/apt.log" 2>&1
@@ -34,7 +37,9 @@ cd $R; export MB_GPU=$(.venv/bin/python pipeline/v4/mbgpu.py 2>"$H/log/gpu.log" 
 say "Perender: $MB_GPU $(nvidia-smi --query-gpu=name,memory.total --format=csv,noheader 2>/dev/null) | $N inti | $M GB memori"
 [ "$MB_GPU" = CPU ] && { say "VGA belum terbaca. Update driver NVIDIA, jalankan 'wsl --update', restart PC. Detail: log/gpu.log"; [ "$MB_ANYWAY" ] || exit 1; }
 [ "$1" = cek ] && exit 0
-T=0
+# clothes of the coming episodes are made while the graphics card renders
+lane(){ local n V; while :; do for n in $(grep -oE "^[0-9]{3}" pc/queue.txt); do V=$(awk -v n=$n '$1==n{print $2}' pc/queue.txt); [ -f /opt/mb/done/$n.${V:-1} ] && continue; OUT="$H" FRESH=$V nice -n 5 bash pc/one.sh $n baju >> "$H/log/baju.log" 2>&1; done; sleep 600; done; }
+export -f lane; export H; bash -c "lane # microbuild_lane" 9>&- & LANE=$!; trap 'kill $LANE 2>/dev/null; pkill -f "pipeline/v4"' EXIT; trap 'exit 1' INT TERM HUP
 while :; do did=
  for n in $(grep -oE "^[0-9]{3}" pc/queue.txt); do V=$(awk -v n=$n '$1==n{print $2}' pc/queue.txt); D=/opt/mb/done/$n.${V:-1}; [ -f $D ] && continue
   [ "$(cat /opt/mb/fail/$n.${V:-1} 2>/dev/null || echo 0)" -ge 2 ] && continue
