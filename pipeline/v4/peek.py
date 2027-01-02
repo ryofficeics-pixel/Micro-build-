@@ -15,4 +15,5 @@ bpy.ops.mesh.primitive_plane_add(size=40); w=bpy.data.worlds.new('w'); s.world=w
 c=bpy.data.cameras.new('c'); co=bpy.data.objects.new('c',c); s.collection.objects.link(co); s.camera=co; at=Vector(ST.get('PEEK',(0,0,1.1))) if 'PEEKAT' not in os.environ else Vector(eval(os.environ['PEEKAT'])[:3]); d=float(ST.get('PEEKD',7)) if 'PEEKAT' not in os.environ else eval(os.environ['PEEKAT'])[3]; co.location=at+Vector((d*math.cos(az),d*math.sin(az),1.2 if 'PEEKAT' not in os.environ else .05)); co.rotation_euler=(at-co.location).to_track_quat('-Z','Y').to_euler(); c.lens=50
 s.render.engine='CYCLES'; s.cycles.samples=6; s.cycles.max_bounces=2; s.render.resolution_x,s.render.resolution_y=520,420; s.render.threads_mode='FIXED'; s.render.threads=1; fs=[]
 for f in eval(frames): s.frame_set(f); p=out[:-4]+f'_{f}.png'; s.render.filepath=p; bpy.ops.render.render(write_still=True); fs.append(p)
+if len(fs)==1: os.replace(fs[0],out); sys.exit()
 subprocess.run(['ffmpeg','-v','error','-y',*sum([['-i',p] for p in fs],[]),'-filter_complex',f'xstack=inputs={len(fs)}:layout='+'|'.join(f'{(i%3)*520}_{i//3*420}' for i in range(len(fs)))+':fill=white',out]); [os.remove(p) for p in fs]
