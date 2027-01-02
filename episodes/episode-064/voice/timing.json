@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "Why do long bridges have piers?",
+  "raw": "Why do long bridges have piers?",
+  "at": 0.15,
+  "dur": 2.386,
+  "end": 2.536,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "A long span with a heavy truck on it.",
+   "raw": "A long span with a heavy truck on it.",
+   "at": 0.4,
+   "dur": 2.338,
+   "end": 2.738,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "The longer the span, the more it bends.",
+   "raw": "The longer the span, the more it bends.",
+   "at": 5.3,
+   "dur": 2.601,
+   "end": 7.901,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Luna adds a pier in the middle.",
+   "raw": "Luna adds a pier in the middle.",
+   "at": 10.7,
+   "dur": 1.598,
+   "end": 12.298,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "Two short spans, not one long.",
+   "raw": "Two short spans, not one long.",
+   "at": 15.5,
+   "dur": 2.099,
+   "end": 17.599,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Same deck, same truck, with and without.",
+   "raw": "Same deck, same truck, with and without.",
+   "at": 20.5,
+   "dur": 2.78,
+   "end": 23.28,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "No pier sags; with a pier it barely moves.",
+   "raw": "No pier sags; with a pier it barely moves.",
+   "at": 25.5,
+   "dur": 2.614,
+   "end": 28.114,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "Piers shorten the span.",
+   "raw": "Piers shorten the span.",
+   "at": 32.5,
+   "dur": 1.243,
+   "end": 33.743,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Break up long spans.",
+   "raw": "Break up long spans.",
+   "at": 36.8,
+   "dur": 1.438,
+   "end": 38.238,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}

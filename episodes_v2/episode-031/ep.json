@@ -1,0 +1,426 @@
+{
+ "dur": 51.433,
+ "out": "MICRO_BUILD_EP031.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "X",
+   16,
+   69,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "U",
+   8,
+   112,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "L",
+   6,
+   85,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "V",
+   20,
+   150,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   60,
+   64,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "P",
+   8,
+   93,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   880
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   60,
+   90,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Why won't this marble stay on top?",
+   [
+    [
+     "WHY WON'T",
+     0
+    ],
+    [
+     "THIS MARBLE",
+     0
+    ],
+    [
+     "STAY ON TOP?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.483,
+   "Bob tries again and again. It always rolls off!",
+   [
+    [
+     "AGAIN AND AGAIN:",
+     0
+    ],
+    [
+     "IT ROLLS OFF!",
+     1
+    ]
+   ]
+  ],
+  [
+   6.218,
+   "Luna has an idea. Flip the hill over!",
+   [
+    [
+     "LUNA'S IDEA:",
+     0
+    ],
+    [
+     "FLIP THE HILL!",
+     1
+    ]
+   ]
+  ],
+  [
+   9.052,
+   "Now Bob lets go, and it runs away again. But look, it comes back!",
+   [
+    [
+     "BOB LETS GO.",
+     0
+    ],
+    [
+     "IT RUNS AWAY...",
+     0
+    ],
+    [
+     "AND COMES BACK!",
+     1
+    ]
+   ]
+  ],
+  [
+   14.054,
+   "Push it left. Push it right.",
+   [
+    [
+     "PUSH IT LEFT.",
+     0
+    ],
+    [
+     "PUSH IT RIGHT.",
+     0
+    ]
+   ]
+  ],
+  [
+   16.184,
+   "It always finds the middle, all by itself.",
+   [
+    [
+     "IT FINDS THE MIDDLE",
+     0
+    ],
+    [
+     "ALL BY ITSELF.",
+     1
+    ]
+   ]
+  ],
+  [
+   19.25,
+   "So what changed? On a hill, every way is down. One tiny nudge, and gravity pulls the marble further away.",
+   [
+    [
+     "ON A HILL:",
+     0
+    ],
+    [
+     "EVERY WAY IS DOWN.",
+     0
+    ],
+    [
+     "GRAVITY PULLS IT AWAY.",
+     1
+    ]
+   ]
+  ],
+  [
+   27.674,
+   "In a valley, every way is up. So gravity always pulls it back.",
+   [
+    [
+     "IN A VALLEY:",
+     0
+    ],
+    [
+     "EVERY WAY IS UP.",
+     0
+    ],
+    [
+     "GRAVITY PULLS IT BACK.",
+     1
+    ]
+   ]
+  ],
+  [
+   32.581,
+   "How tiny is a nudge? Just one millimetre off the top, and it's gone in under a second.",
+   [
+    [
+     "ONE MILLIMETRE",
+     0
+    ],
+    [
+     "OFF THE TOP:",
+     0
+    ],
+    [
+     "GONE IN 1 SECOND.",
+     1
+    ]
+   ]
+  ],
+  [
+   39.287,
+   "That's why a hanging lamp stays still, but a pencil on its tip falls over.",
+   [
+    [
+     "A HANGING LAMP STAYS.",
+     0
+    ],
+    [
+     "A PENCIL ON ITS TIP FALLS.",
+     1
+    ]
+   ]
+  ],
+  [
+   44.373,
+   "Try it with a marble and a bowl. Then turn the bowl over.",
+   [
+    [
+     "TRY IT:",
+     0
+    ],
+    [
+     "MARBLE AND BOWL.",
+     0
+    ],
+    [
+     "THEN FLIP THE BOWL.",
+     1
+    ]
+   ]
+  ],
+  [
+   48.745,
+   "Hill, or valley? Now you know.",
+   [
+    [
+     "HILL OR VALLEY?",
+     0
+    ],
+    [
+     "NOW YOU KNOW.",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "rustle",
+   1.1,
+   {
+    "d": 1.6,
+    "g": 0.14
+   }
+  ],
+  [
+   "whoosh",
+   2.3,
+   {}
+  ],
+  [
+   "whoosh",
+   6.033,
+   {}
+  ],
+  [
+   "whoosh",
+   8.233,
+   {
+    "g": 0.2
+   }
+  ],
+  [
+   "whoosh",
+   8.867,
+   {}
+  ],
+  [
+   "rustle",
+   9.267,
+   {
+    "d": 3.4,
+    "g": 0.12
+   }
+  ],
+  [
+   "whoosh",
+   13.867,
+   {}
+  ],
+  [
+   "whoosh",
+   16.0,
+   {}
+  ],
+  [
+   "chime",
+   18.0,
+   {
+    "f": 520,
+    "g": 0.2
+   }
+  ],
+  [
+   "whoosh",
+   19.1,
+   {}
+  ],
+  [
+   "whoosh",
+   27.524,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   32.431,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   39.137,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   44.223,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   48.433,
+   {}
+  ]
+ ],
+ "capy": {}
+}

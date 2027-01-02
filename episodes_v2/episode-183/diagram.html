@@ -1,0 +1,16 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const AIR='#4f9bd0',WARM='#e0562b';
+const wav=(x,y,a,L,c,r,w=11,am=17,wl=62)=>{let P=[];for(let s=0;s<=L;s+=5){let v=am*Math.sin(6.283*s/wl-9*r)*Math.min(1,s/30,(L-s)/30+.01);P.push([x+s*Math.cos(a)-v*Math.sin(a),y+s*Math.sin(a)+v*Math.cos(a)])}if(P.length>1)line(P,c,w)};
+const vane=(x,y,h,left,right)=>{rect(x-26,y-h/2,26,h,left,0);rect(x,y-h/2,26,h,right,0);rect(x-26,y-h/2,52,h,null,4,INK,8)};
+const mill=(x,y,s,a)=>at(x,y,()=>{disc(0,0,205,'rgba(190,220,235,.45)',INK,9);poly([[-48,196],[48,196],[36,300],[-36,300]],'rgba(190,220,235,.6)',INK,8);rect(-110,296,220,44,'#8a5a36',10,INK,8);let L=[];for(let i=0;i<4;i++){let t=a+i*1.5708;L.push([Math.sin(t),Math.cos(t)])}L.sort((p,q)=>p[1]-q[1]);for(let[sx,cz]of L){let x0=125*sx,w=52*Math.abs(cz),bl=cz>0;line([[0,0],[x0,0]],'#b98a35',8);poly([[x0-w,0],[x0,-62],[x0+w,0],[x0,62]],bl?INK:'#dfe5e8',INK,6)}disc(0,0,13,'#b98a35',INK,5)},s);
+const tri=(p,m)=>{let q=((p%(2*m))+2*m)%(2*m);return q<m?q:2*m-q};
+const bits=(x,y,q,n,v,r)=>{for(let i=0;i<n;i++){let a=(i*.618034)%1,b=(i*.754878)%1,w=q*1.36,px=x-w/2+tri(a*w*2+r*v*(i%2?1:-1)+3000,w),py=y-w/2+tri(b*w*2+r*v*.8*(i%3?1:-1)+3000,w);disc(px,py,11,AIR,INK,4)}};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('BLACK GETS WARM',S(0,.3,R));let g=k(.25,.7);for(let i=0;i<3;i++){let u=(r*.6+i/3)%1;wav(110,700+i*130,0,430,YEL,r+i,13)}vane(620,830,480,INK,'#dfe5e8');al(g,()=>{rect(594,592,20,476,WARM,0);for(let i=0;i<4;i++){let P=[];for(let j=0;j<=14;j++)P.push([570-9*j*.0-38-14*Math.sin(j*.7+5*r+i),660+i*110-j*4+20]);line(P,WARM,9)}txt('warm',620,1140,58,WARM)})},
+ (r,d,k)=>{head('SILVER STAYS COOL',S(0,.4,r));vane(620,830,480,'#dfe5e8',INK);for(let i=0;i<3;i++){let y=690+i*110;wav(130,y,.10,460,YEL,r+i,12);let q=k(.15+.05*i,.4+.05*i);if(q>.05){let x1=590,y1=y+46;wav(x1-440*q*Math.cos(.32),y1+440*q*Math.sin(.32)*1,-.32,440*q,'#f3c65a',-r+i,12)}}txt('cooler',620,1140,58,BLUE)},
+ (r,d,k)=>{head('A LITTLE AIR',S(0,.4,r));disc(540,830,300,'rgba(190,220,235,.45)',INK,11);bits(540,830,300,14,150,r);al(k(.4,.55),()=>txt('almost empty',540,1200,56,INK))},
+ (r,d,k)=>{head('A HARDER KICK',S(0,.4,r));let push=10*Math.sin(5*r);vane(540+push,830,500,INK,'#dfe5e8');rect(514+push,582,18,496,WARM,0);let c=1.1;for(let i=0;i<3;i++){let u=((r+i*.37)%c)/c,y=690+i*140;if(u<.55){let q=u/.55;disc(180+310*q,y-60*(1-q),24,AIR,INK,6)}else{let q=(u-.55)/.45;line([[490-430*q+110,y+30*q],[490-430*q+30,y+34*q]],WARM,12);disc(490-430*q,y+40*q,24,WARM,INK,6)}let v=((r*.7+i*.31)%c)/c;let q2=v<.5?v/.5:(1-v)/.5;disc(890-300*q2,y+20,24,AIR,INK,6)}al(k(.45,.6),()=>arrow(600,1170,900,1170,RED,30))},
+ (r,d,k)=>{head('NO AIR',S(0,.4,r));let w=1-k(.15,.6),a=.5+1.5*d*(k(0,.6))*.9;mill(540,780,1.1,a);if(w>.02)al(w,()=>bits(540,780,190,10,170,r));wav(70,700,.1,230,YEL,r,13);wav(70,800,0,230,YEL,r+1,13);al(k(.6,.72),()=>txt('it stops',540,1210,60,RED))},
+ (r,d,k)=>{head('TOO MUCH AIR',S(0,.4,r));mill(540,780,1.1,.5+.05*Math.sin(3*r));bits(540,780,205,Math.floor(12+80*k(.05,.5)),120,r);wav(70,700,.1,230,YEL,r,13);wav(70,800,0,230,YEL,r+1,13);al(k(.5,.62),()=>txt('it only trembles',540,1210,60,RED))}
+])}
+</script>

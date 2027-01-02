@@ -1,0 +1,407 @@
+{
+ "dur": 38.233,
+ "out": "MICRO_BUILD_EP158.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "X",
+   160,
+   78,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   102,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   118,
+   80,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   222,
+   97,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   322,
+   80,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   631
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   444,
+   79,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Can a lamp glow with no wire?",
+   [
+    [
+     "CAN A LAMP GLOW",
+     0
+    ],
+    [
+     "WITH NO WIRE?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.827,
+   "This coil has power. The lamp has none.",
+   [
+    [
+     "THIS COIL HAS POWER.",
+     0
+    ],
+    [
+     "THE LAMP HAS NONE.",
+     1
+    ]
+   ]
+  ],
+  [
+   6.225,
+   "Roll it closer... and it lights up!",
+   [
+    [
+     "ROLL IT CLOSER...",
+     0
+    ],
+    [
+     "AND IT LIGHTS UP!",
+     1
+    ]
+   ]
+  ],
+  [
+   8.889,
+   "Look! Not one wire touches it.",
+   [
+    [
+     "LOOK!",
+     0
+    ],
+    [
+     "NOT ONE WIRE TOUCHES IT.",
+     1
+    ]
+   ]
+  ],
+  [
+   12.122,
+   "Put wood in between. Still glowing!",
+   [
+    [
+     "PUT WOOD IN BETWEEN.",
+     0
+    ],
+    [
+     "STILL GLOWING!",
+     1
+    ]
+   ]
+  ],
+  [
+   14.717,
+   "Here's why. Current in a coil makes a magnetic field around it.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "CURRENT IN A COIL",
+     0
+    ],
+    [
+     "MAKES A MAGNETIC FIELD.",
+     1
+    ]
+   ]
+  ],
+  [
+   18.786,
+   "This current flips back and forth, so the field keeps changing.",
+   [
+    [
+     "THE CURRENT FLIPS.",
+     0
+    ],
+    [
+     "THE FIELD KEEPS CHANGING.",
+     1
+    ]
+   ]
+  ],
+  [
+   22.487,
+   "A changing field pushes current through the second coil.",
+   [
+    [
+     "A CHANGING FIELD",
+     0
+    ],
+    [
+     "PUSHES CURRENT IN COIL TWO.",
+     1
+    ]
+   ]
+  ],
+  [
+   25.543,
+   "And that current lights the lamp. The field crossed the gap!",
+   [
+    [
+     "THAT CURRENT",
+     0
+    ],
+    [
+     "LIGHTS THE LAMP.",
+     0
+    ],
+    [
+     "THE FIELD CROSSED THE GAP!",
+     1
+    ]
+   ]
+  ],
+  [
+   29.015,
+   "Wood can't stop the field. But it fades fast with distance.",
+   [
+    [
+     "WOOD CAN'T STOP IT.",
+     0
+    ],
+    [
+     "DISTANCE MAKES IT FADE.",
+     1
+    ]
+   ]
+  ],
+  [
+   32.877,
+   "Wireless phone chargers work just like this.",
+   [
+    [
+     "WIRELESS CHARGERS",
+     0
+    ],
+    [
+     "WORK JUST LIKE THIS.",
+     1
+    ]
+   ]
+  ],
+  [
+   35.952,
+   "Could you charge a phone this way?",
+   [
+    [
+     "COULD YOU CHARGE",
+     0
+    ],
+    [
+     "A PHONE THIS WAY?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "chime",
+   0.733,
+   {
+    "f": 523,
+    "g": 0.22
+   }
+  ],
+  [
+   "whoosh",
+   2.6,
+   {}
+  ],
+  [
+   "whoosh",
+   6.0,
+   {}
+  ],
+  [
+   "step",
+   6.2,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "chime",
+   8.133,
+   {
+    "f": 523,
+    "g": 0.28
+   }
+  ],
+  [
+   "whoosh",
+   8.667,
+   {}
+  ],
+  [
+   "whoosh",
+   11.9,
+   {}
+  ],
+  [
+   "whoosh",
+   12.233,
+   {
+    "g": 0.25,
+    "d": 1.2
+   }
+  ],
+  [
+   "step",
+   13.433,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   14.567,
+   {}
+  ],
+  [
+   "whoosh",
+   18.636,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   22.337,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   25.393,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   28.865,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   32.727,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   35.6,
+   {}
+  ]
+ ],
+ "capy": {}
+}

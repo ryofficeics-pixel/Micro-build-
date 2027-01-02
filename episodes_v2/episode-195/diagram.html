@@ -1,0 +1,14 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const GO='#eab03a',BK='#2a2f36',GR='#2f8a4a';
+const coin=(x,y,q,a,w=7)=>{let c=Math.cos(a),s=Math.abs(c);X.beginPath();X.ellipse(x,y,q,Math.max(q*s,q*.10),0,0,7);X.fillStyle=c>=0?GO:BK;X.fill();X.strokeStyle=INK;X.lineWidth=w;X.stroke()};
+const rnd=i=>{let v=Math.sin(i*127.1+11.7)*43758.5453;return v-Math.floor(v)};
+const atom=(x,y,q,b,r,i)=>{if(b<=0){for(let j=0;j<5;j++){let t=j*1.2566;disc(x+q*.42*Math.cos(t),y+q*.42*Math.sin(t),q*.40,j%2?RED:BLUE,INK,3)}disc(x,y,q*.40,RED,INK,3)}else al(1-b*.75,()=>{for(let j=0;j<5;j++){let t=j*1.2566+i,d=q*(.42+1.1*b);disc(x+d*Math.cos(t),y+d*Math.sin(t),q*.28,'#9aa3aa',INK,3)}})};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('SAME CHANCE',S(0,.3,R));let t=(r%1.3)/1.3,y=900-330*4*t*(1-t);coin(540,y,120,2*Math.PI*2*t*(Math.floor(r/1.3)%2?1:1.25),10);line([[300,1030],[780,1030]],INK,9);al(k(.3,.45),()=>{coin(330,1130,52,0);txt('half',330,1240,50,'#b98200');coin(750,1130,52,Math.PI);txt('half',750,1240,50,INK)})},
+ (r,d,k)=>{head('ONE COIN?',S(0,.4,r));let t=r*5;coin(540,790+20*Math.sin(3*r),170,t,12);txt('?',540+0*r,1160+8*Math.sin(4*r),200,RED)},
+ (r,d,k)=>{head('MANY COINS',S(0,.4,r));let u=k(.1,.45),n=0;for(let j=0;j<10;j++)for(let i=0;i<10;i++){let g=rnd(j*10+i+3)<.5;if(g)n++;let w=Math.min(1,Math.max(0,u*1.6-(i+j)/30));coin(220+i*71,560+j*62,27,w*(g?4:5)*Math.PI,5)}al(k(.5,.62),()=>txt(n+' of 100',540,1250,72,GR))},
+ (r,d,k)=>{head('ATOMS DO IT TOO',S(0,.4,r));let u=r/d;for(let j=0;j<5;j++)for(let i=0;i<5;i++){let q=j*5+i,t=.15+1.5*rnd(q+40),b=cl((u-t)/.12);atom(220+i*160+3*Math.sin(4*r+q),580+j*130+3*Math.cos(5*r+q),46,b,r,q)}},
+ (r,d,k)=>{head('HALF-LIFE',S(0,.4,r));line([[150,1090],[980,1090]],INK,9);line([[150,1090],[150,520]],INK,9);let n=[100,50,25,13,6];for(let i=0;i<5;i++){let g=k(.05+.13*i,.15+.13*i),h=n[i]*5.2*g;if(h>1){rect(190+i*158,1090-h,104,h,i%2?'#5a9fd0':BLUE,4,INK,7);if(g>.9)txt(''+n[i],242+i*158,1090-h-24,46,INK)}}let P=[];for(let i=0;i<=60*k(.55,.9);i++){let t=i/60*4;P.push([242+t*158,1090-520*Math.pow(.5,t)])}if(P.length>1)line(P,RED,10);txt('time',900,1160,50,INK)},
+ (r,d,k)=>{head('HOW OLD?',S(0,.4,r));at(300,760,()=>{X.rotate(-.5);rect(-130,-30,260,60,'#efe6cf',26,INK,10);for(let s of[-1,1]){disc(s*140,-34,46,'#efe6cf',INK,10);disc(s*140,34,46,'#efe6cf',INK,10);rect(s*120-(s<0?0:30),-24,30,48,'#efe6cf',0)}});let u=k(.15,.75),y=Math.round(5700*u*2/100)*100,h=460*Math.pow(.5,2*u);rect(620,560,130,470,'#fff',12,INK,10);rect(630,1022-h*.98,110,h*.98,GO,6);txt('carbon left',685,1090,46,'#b98200');txt(y.toLocaleString('en-US')+' years',540,1230,74,RED);line([[600,1022-225],[590,1022-225]],INK,6);line([[600,1022-113],[590,1022-113]],INK,6)}
+])}
+</script>

@@ -1,0 +1,4 @@
+# Ep 138 (v2) "Why does spaghetti never break in two?": the second wave
+
+Solved: a 24 cm stick (1.7 mm thick, bending stiffness over mass per length 0.6 m2/s) is bent to a radius of 10 cm and snaps a little left of the middle. Each half is then a beam held at one end (finite elements, implicit steps): the free end straightens and a bending wave runs inwards. Where it passes 1.34 (1.37) times the curvature of the first snap, the half snaps again: after 0.6 and 1.0 ms. Explained by B. Audoly and S. Neukirch, Phys. Rev. Lett. 95, 095505 (2005). Shown 500 times slower, then 50 times slower while the pieces fall.
+Chosen: each half may snap only once more (a real stick can snap further), where the first snap is, the two limits (sticks are never even), the crumbs, how the pieces settle on the desk.

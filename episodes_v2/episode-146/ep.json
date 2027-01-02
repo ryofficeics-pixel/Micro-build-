@@ -1,0 +1,401 @@
+{
+ "dur": 39.933,
+ "out": "MICRO_BUILD_EP146.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "C",
+   208,
+   66,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   105,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   124,
+   108,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   226,
+   67,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   322,
+   60,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   682
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   352,
+   110,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Why does a spinning cup fly?",
+   [
+    [
+     "WHY DOES",
+     0
+    ],
+    [
+     "A SPINNING CUP FLY?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.421,
+   "Two paper-cup gliders. Red gets a spin.",
+   [
+    [
+     "TWO CUP GLIDERS.",
+     0
+    ],
+    [
+     "RED GETS A SPIN.",
+     1
+    ]
+   ]
+  ],
+  [
+   5.91,
+   "Same push. Blue drops, and red climbs!",
+   [
+    [
+     "SAME PUSH.",
+     0
+    ],
+    [
+     "BLUE DROPS,",
+     0
+    ],
+    [
+     "RED CLIMBS!",
+     1
+    ]
+   ]
+  ],
+  [
+   9.508,
+   "It hangs in the air, still spinning.",
+   [
+    [
+     "IT HANGS IN THE AIR,",
+     0
+    ],
+    [
+     "STILL SPINNING.",
+     1
+    ]
+   ]
+  ],
+  [
+   11.742,
+   "And floats down like a feather.",
+   [
+    [
+     "AND FLOATS DOWN",
+     0
+    ],
+    [
+     "LIKE A FEATHER.",
+     1
+    ]
+   ]
+  ],
+  [
+   13.683,
+   "Here's why. A spinning cup drags the air next to it around.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "IT DRAGS THE AIR",
+     0
+    ],
+    [
+     "AROUND WITH IT.",
+     1
+    ]
+   ]
+  ],
+  [
+   17.493,
+   "Now it flies. On top, the air gets carried along, and hurries.",
+   [
+    [
+     "ON TOP:",
+     0
+    ],
+    [
+     "THE AIR HURRIES.",
+     1
+    ]
+   ]
+  ],
+  [
+   22.09,
+   "Underneath, the cup turns against the wind. There the air is slowed.",
+   [
+    [
+     "UNDERNEATH:",
+     0
+    ],
+    [
+     "THE AIR IS SLOWED.",
+     1
+    ]
+   ]
+  ],
+  [
+   26.65,
+   "So the wind leaves the cup bent downward.",
+   [
+    [
+     "THE WIND LEAVES",
+     0
+    ],
+    [
+     "BENT DOWNWARD.",
+     1
+    ]
+   ]
+  ],
+  [
+   29.297,
+   "Air pushed down means the cup gets pushed up!",
+   [
+    [
+     "AIR GOES DOWN,",
+     0
+    ],
+    [
+     "THE CUP GOES UP!",
+     1
+    ]
+   ]
+  ],
+  [
+   32.018,
+   "Turn the spin on its side, and that's how a ball curves around a wall.",
+   [
+    [
+     "SPIN IT SIDEWAYS:",
+     0
+    ],
+    [
+     "A BALL CURVES!",
+     1
+    ]
+   ]
+  ],
+  [
+   36.606,
+   "Two cups, some tape. Will you try it?",
+   [
+    [
+     "TWO CUPS, SOME TAPE.",
+     0
+    ],
+    [
+     "WILL YOU TRY IT?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   2.2,
+   {}
+  ],
+  [
+   "hum",
+   3.8,
+   {
+    "f": 110,
+    "g": 0.25,
+    "d": 2.0
+   }
+  ],
+  [
+   "whoosh",
+   5.7,
+   {}
+  ],
+  [
+   "whoosh",
+   6.233,
+   {
+    "g": 0.5,
+    "d": 1.2
+   }
+  ],
+  [
+   "whoosh",
+   9.3,
+   {}
+  ],
+  [
+   "step",
+   10.567,
+   {
+    "g": 0.5
+   }
+  ],
+  [
+   "whoosh",
+   11.533,
+   {}
+  ],
+  [
+   "whoosh",
+   11.733,
+   {
+    "g": 0.3,
+    "d": 2.4
+   }
+  ],
+  [
+   "whoosh",
+   13.533,
+   {}
+  ],
+  [
+   "whoosh",
+   17.343,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   21.94,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   26.5,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   29.147,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   31.868,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   36.267,
+   {}
+  ]
+ ],
+ "capy": {}
+}

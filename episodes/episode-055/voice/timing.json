@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "Why do thin legs buckle?",
+  "raw": "Why do thin legs buckle?",
+  "at": 0.15,
+  "dur": 1.528,
+  "end": 1.678,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "A skinny leg holds up a heavy weight.",
+   "raw": "A skinny leg holds up a heavy weight.",
+   "at": 0.4,
+   "dur": 2.229,
+   "end": 2.629,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "Pressed from above, it bends sideways.",
+   "raw": "Pressed from above, it bends sideways.",
+   "at": 5.3,
+   "dur": 2.291,
+   "end": 7.591,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Luna gives the next leg more width.",
+   "raw": "Luna gives the next leg more width.",
+   "at": 10.7,
+   "dur": 1.98,
+   "end": 12.68,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "A wider leg stays straight.",
+   "raw": "A wider leg stays straight.",
+   "at": 15.5,
+   "dur": 1.688,
+   "end": 17.188,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Same weight, thin leg versus wide leg.",
+   "raw": "Same weight, thin leg versus wide leg.",
+   "at": 20.5,
+   "dur": 2.472,
+   "end": 22.972,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "The thin leg bows; the wide leg holds.",
+   "raw": "The thin leg bows; the wide leg holds.",
+   "at": 25.5,
+   "dur": 2.612,
+   "end": 28.112,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "Wider legs resist buckling.",
+   "raw": "Wider legs resist buckling.",
+   "at": 32.5,
+   "dur": 1.698,
+   "end": 34.198,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Widen your support.",
+   "raw": "Widen your support.",
+   "at": 36.8,
+   "dur": 0.92,
+   "end": 37.72,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}

@@ -1,0 +1,440 @@
+{
+ "dur": 44.133,
+ "out": "MICRO_BUILD_EP052.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   40,
+   83,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   121,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   130,
+   73,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   182,
+   116,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   196,
+   52,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   808
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   60,
+   71,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   43,
+   50,
+   55,
+   62
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Can blowing down make paper rise?",
+   [
+    [
+     "CAN BLOWING DOWN",
+     0
+    ],
+    [
+     "MAKE PAPER RISE?",
+     1
+    ]
+   ]
+  ],
+  [
+   3.007,
+   "One paper strip. The wind only touches the top.",
+   [
+    [
+     "ONE PAPER STRIP.",
+     0
+    ],
+    [
+     "WIND ON TOP ONLY.",
+     0
+    ],
+    [
+     "UP IT GOES.",
+     1
+    ]
+   ]
+  ],
+  [
+   7.045,
+   "Wind off, it drops.",
+   [
+    [
+     "WIND OFF, IT DROPS.",
+     1
+    ]
+   ]
+  ],
+  [
+   9.472,
+   "Wind on, it climbs. Nothing pushes from below.",
+   [
+    [
+     "WIND ON, IT CLIMBS.",
+     0
+    ],
+    [
+     "NOTHING BLOWS",
+     1
+    ],
+    [
+     "FROM BELOW.",
+     0
+    ]
+   ]
+  ],
+  [
+   13.394,
+   "So what lifts it?",
+   [
+    [
+     "WHAT LIFTS IT?",
+     1
+    ]
+   ]
+  ],
+  [
+   14.983,
+   "Here's why. Air sticks to a surface, and follows its curve.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "AIR STICKS TO",
+     0
+    ],
+    [
+     "A SURFACE.",
+     0
+    ],
+    [
+     "IT FOLLOWS",
+     1
+    ],
+    [
+     "THE CURVE.",
+     0
+    ]
+   ]
+  ],
+  [
+   18.836,
+   "The paper curves down. So the paper turns the wind down.",
+   [
+    [
+     "THE PAPER",
+     0
+    ],
+    [
+     "CURVES DOWN.",
+     0
+    ],
+    [
+     "IT TURNS THE",
+     1
+    ],
+    [
+     "WIND DOWN.",
+     0
+    ]
+   ]
+  ],
+  [
+   22.901,
+   "Push the wind down, and the wind pushes you up. Every push has a partner.",
+   [
+    [
+     "PUSH WIND DOWN,",
+     0
+    ],
+    [
+     "IT PUSHES YOU UP.",
+     1
+    ]
+   ]
+  ],
+  [
+   27.786,
+   "Rising makes the paper flatter. So it turns less wind, and stops where lift meets weight.",
+   [
+    [
+     "RISING MAKES",
+     0
+    ],
+    [
+     "IT FLATTER.",
+     0
+    ],
+    [
+     "IT STOPS WHERE",
+     1
+    ],
+    [
+     "LIFT = WEIGHT.",
+     0
+    ]
+   ]
+  ],
+  [
+   33.955,
+   "A wing does the same job. It throws air down, all the time.",
+   [
+    [
+     "A WING DOES",
+     0
+    ],
+    [
+     "THE SAME.",
+     0
+    ],
+    [
+     "IT THROWS",
+     1
+    ],
+    [
+     "AIR DOWN.",
+     0
+    ]
+   ]
+  ],
+  [
+   38.14,
+   "Try it. Hold a paper strip under your lip, and blow.",
+   [
+    [
+     "TRY IT.",
+     1
+    ],
+    [
+     "PAPER STRIP UNDER",
+     0
+    ],
+    [
+     "YOUR LIP.",
+     0
+    ],
+    [
+     "THEN BLOW.",
+     1
+    ]
+   ]
+  ],
+  [
+   42.134,
+   "Did it go where you guessed?",
+   [
+    [
+     "DID IT GO",
+     0
+    ],
+    [
+     "WHERE YOU GUESSED?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   2.2,
+   {
+    "d": 2.8,
+    "g": 0.7,
+    "f": 600
+   }
+  ],
+  [
+   "whoosh",
+   2.767,
+   {}
+  ],
+  [
+   "whoosh",
+   5.967,
+   {
+    "d": 2.4,
+    "g": 0.7,
+    "f": 600
+   }
+  ],
+  [
+   "whoosh",
+   6.8,
+   {}
+  ],
+  [
+   "whoosh",
+   9.233,
+   {}
+  ],
+  [
+   "whoosh",
+   11.133,
+   {
+    "d": 3.0,
+    "g": 0.7,
+    "f": 600
+   }
+  ],
+  [
+   "whoosh",
+   13.1,
+   {}
+  ],
+  [
+   "whoosh",
+   14.833,
+   {}
+  ],
+  [
+   "whoosh",
+   18.686,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   22.751,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   27.636,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   33.805,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   37.99,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   41.767,
+   {}
+  ],
+  [
+   "whoosh",
+   43.0,
+   {
+    "d": 2.4,
+    "g": 0.56,
+    "f": 600
+   }
+  ]
+ ]
+}

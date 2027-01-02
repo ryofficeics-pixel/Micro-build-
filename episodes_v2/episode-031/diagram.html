@@ -1,0 +1,23 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+// the two curves of the film: a board of radius R_, upright (hill, s=-1) or flipped (valley, s=1); the marble sits on it at angle q
+const WD='#c9935a',BL='#2f6fb0',MB=40,arcp=(cx,cy,r,a,b,n=48)=>Array.from({length:n+1},(_,i)=>{let q=a+(b-a)*i/n;return[cx+r*Math.sin(q),cy+r*Math.cos(q)]}),cur=P=>{line(P,INK,40);line(P,WD,28)};
+const valley=(x,y,r=560,a=.72)=>{[-1,1].forEach(s=>line([[x+s*r*.52,y-r+r*Math.cos(.55)+14],[x+s*r*.52,y+70]],INK,16));cur(arcp(x,y-r,r,-a,a))};
+const hill=(x,y,r=560,a=.72)=>cur(arcp(x,y+r,-r,-a,a));
+const ball=(x,y,a)=>{disc(x,y,MB,BL,INK,7);X.save();X.translate(x,y);X.rotate(a);X.strokeStyle='#dfe6ee';X.lineWidth=9;X.lineCap='round';X.beginPath();X.arc(0,0,MB*.5,-.9,.9);X.stroke();X.restore()};
+const inV=(x,y,q,r=560)=>{let L=r-20-MB,p=[x+L*Math.sin(q),y-r+L*Math.cos(q)];ball(p[0],p[1],-q*L/MB);return p},onH=(x,y,q,r=560)=>{let L=r+20+MB,p=[x+L*Math.sin(q),y+r-L*Math.cos(q)];ball(p[0],p[1],q*L/MB);return p};
+const who=(k,i,x,y,H)=>{let L=IMG[k],m=L[i%L.length],w=m.width*H/m.height;X.drawImage(m,x-w/2,y-H,w,H)};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('ON A HILL: EVERY WAY IS DOWN',S(0,.3,R));hill(540,700);table(1000);  al(k(.04,.14)*(1-k(.40,.48)),()=>{arrow(470,620,250,700,GRN,20);arrow(610,620,830,700,GRN,20);txt('down',240,620,58,GRN);txt('down',840,620,58,GRN)});
+  let q=.006+.60*k(.5,.97)**3,p=onH(540,700,q);al(k(.36,.44)*(1-k(.52,.6)),()=>{arrow(330,636,478,640,INK,18);txt('tiny nudge',300,570,54,INK)});al(k(.62,.70),()=>{arrow(p[0],p[1],p[0],p[1]+190,RED,20);txt('gravity',p[0]+ (p[0]>760?-150:150),p[1]+210,54,RED)})},
+ (r,d,k)=>{head('IN A VALLEY: EVERY WAY IS UP',S(0,.4,r));valley(540,960);table(1030);
+  al(k(.06,.18)*(1-k(.5,.58)),()=>{arrow(450,830,240,740,GRN,20);arrow(630,830,840,740,GRN,20);txt('up',210,660,58,GRN);txt('up',870,660,58,GRN)});
+  let q=r<.5*d?0:.5*Math.exp(-(r-.5*d)*.5)*Math.cos((r-.5*d)*4.2-Math.PI/2)*S(0,.3,r-.5*d)*1.15,p=inV(540,960,q);al(k(.6,.7),()=>{dash([[540,560],[540,1000]],RED,8);txt('pulled back',540,500,64,RED)})},
+ (r,d,k)=>{head('HOW TINY IS A NUDGE?',S(0,.4,r));hill(540,760);table(1060);let t=k(.66,.98),q=.006+.60*t**3;onH(540,760,q);
+  al(k(.26,.36)*(1-k(.60,.66)),()=>{dash([[540,470],[540,760]],INK,6);line([[552,470],[552,630]],RED,7);txt('1 mm',700,500,92,RED);});
+  al(k(.66,.74),()=>{txt('under 1 second',540,500,92,RED)})},
+ (r,d,k)=>{head('HANGING OR STANDING?',S(0,.4,r));let q=.42*Math.exp(-r*.5)*Math.cos(r*3.6),x=290+360*Math.sin(q),y=500+360*Math.cos(q);line([[150,494],[430,494]],INK,16);line([[290,500],[x,y]],INK,9);at(x,y,()=>{poly([[-34,0],[34,0],[104,112],[-104,112]],'#e0a63a',INK,7);disc(0,126,26,'#fff3b0',INK,6)},1,-q);al(k(.3,.42),()=>txt('like a valley',290,1060,58,GRN));
+  table(980,560,480);let w=1.5*k(.58,.85)**2.4;at(690,978,()=>{poly([[0,0],[-26,-80],[26,-80]],'#e8cfa0',INK,6);poly([[0,0],[-8,-25],[8,-25]],INK);rect(-26,-330,52,250,'#e3a92c',4,INK,7);rect(-26,-380,52,50,'#d98a8a',8,INK,7)},1,w);al(k(.74,.86),()=>txt('like a hill',800,1060,58,RED))},
+ (r,d,k)=>{head('TRY IT AT HOME',S(0,.4,r));table(1000);al(k(.06,.2),()=>{let b=arcp(290,760,190,-1.25,1.25);line(b,INK,30);line(b,'#8fc3d8',19);line([[240,964],[340,964]],INK,18);let q=.85*Math.exp(-r*.55)*Math.cos(r*5.5),L=141;disc(290+L*Math.sin(q),760+L*Math.cos(q),30,BL,INK,6);txt('stays',290,1080,62,GRN)});
+  al(k(.5,.62),()=>{let b=arcp(780,980,-190,-1.25,1.25);line(b,INK,30);line(b,'#8fc3d8',19);let u=k(.66,.97),q=.01+1.15*u**3,L=239;disc(780+L*Math.sin(q),980-L*Math.cos(q),30,BL,INK,6);txt('rolls off',780,1080,62,RED)});who('C',0,535,1000,300)}
+])}
+</script>

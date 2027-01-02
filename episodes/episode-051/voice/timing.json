@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "Why should joints never line up?",
+  "raw": "Why should joints never line up?",
+  "at": 0.15,
+  "dur": 2.005,
+  "end": 2.155,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "Tall stack, joints all in one line.",
+   "raw": "Tall stack, joints all in one line.",
+   "at": 0.4,
+   "dur": 2.34,
+   "end": 2.74,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "That line is a built-in weak spot.",
+   "raw": "That line is a built-in weak spot.",
+   "at": 5.3,
+   "dur": 2.124,
+   "end": 7.424,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Luna offsets every other row.",
+   "raw": "Luna offsets every other row.",
+   "at": 10.7,
+   "dur": 1.82,
+   "end": 12.52,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "Brick locks onto brick.",
+   "raw": "Brick locks onto brick.",
+   "at": 15.5,
+   "dur": 1.52,
+   "end": 17.02,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Same push on both walls.",
+   "raw": "Same push on both walls.",
+   "at": 20.5,
+   "dur": 1.64,
+   "end": 22.14,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "The straight seam breaks; the offset wall holds.",
+   "raw": "The straight seam breaks; the offset wall holds.",
+   "at": 25.5,
+   "dur": 2.803,
+   "end": 28.303,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "Offset joints share the load.",
+   "raw": "Offset joints share the load.",
+   "at": 32.5,
+   "dur": 1.794,
+   "end": 34.294,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Break the line.",
+   "raw": "Break the line.",
+   "at": 36.8,
+   "dur": 0.791,
+   "end": 37.591,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}

@@ -1,0 +1,416 @@
+{
+ "dur": 45.033,
+ "out": "MICRO_BUILD_EP151.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   60,
+   81,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   108,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   92,
+   84,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   126,
+   98,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   172,
+   63,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   835
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   150,
+   82,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Small or big: which balloon shrinks?",
+   [
+    [
+     "SMALL OR BIG:",
+     0
+    ],
+    [
+     "WHICH BALLOON SHRINKS?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.923,
+   "Two balloons, one pipe. The tap is closed.",
+   [
+    [
+     "TWO BALLOONS.",
+     0
+    ],
+    [
+     "ONE PIPE.",
+     0
+    ],
+    [
+     "THE TAP IS CLOSED.",
+     1
+    ]
+   ]
+  ],
+  [
+   6.516,
+   "Open it. Big fills small, right?",
+   [
+    [
+     "OPEN IT.",
+     0
+    ],
+    [
+     "BIG FILLS SMALL. RIGHT?",
+     1
+    ]
+   ]
+  ],
+  [
+   9.317,
+   "Wrong! The small one fills the big one.",
+   [
+    [
+     "WRONG!",
+     0
+    ],
+    [
+     "SMALL FILLS BIG.",
+     1
+    ]
+   ]
+  ],
+  [
+   12.585,
+   "The big one just got even bigger.",
+   [
+    [
+     "THE BIG ONE",
+     1
+    ],
+    [
+     "GOT EVEN BIGGER.",
+     0
+    ]
+   ]
+  ],
+  [
+   14.617,
+   "Here's why. The air goes from high pressure to low pressure. Always.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "AIR GOES FROM HIGH",
+     0
+    ],
+    [
+     "TO LOW PRESSURE.",
+     1
+    ]
+   ]
+  ],
+  [
+   19.497,
+   "And the small balloon has more pressure. Its skin is curved more tightly.",
+   [
+    [
+     "THE SMALL ONE",
+     0
+    ],
+    [
+     "HAS MORE PRESSURE.",
+     1
+    ]
+   ]
+  ],
+  [
+   24.117,
+   "Think of a tight curve. The stretched skin pulls inward hard.",
+   [
+    [
+     "TIGHT CURVE:",
+     0
+    ],
+    [
+     "IT PULLS IN HARD.",
+     1
+    ]
+   ]
+  ],
+  [
+   27.922,
+   "On a big balloon the skin is almost flat. It pulls mostly sideways.",
+   [
+    [
+     "ALMOST FLAT:",
+     0
+    ],
+    [
+     "IT PULLS SIDEWAYS.",
+     1
+    ]
+   ]
+  ],
+  [
+   32.502,
+   "You know this. The first puff into a balloon is the hardest one.",
+   [
+    [
+     "YOU KNOW THIS:",
+     0
+    ],
+    [
+     "THE FIRST PUFF",
+     1
+    ],
+    [
+     "IS THE HARDEST.",
+     0
+    ]
+   ]
+  ],
+  [
+   36.462,
+   "Your lungs have millions of tiny bubbles. A slippery film stops the small ones from emptying like this.",
+   [
+    [
+     "YOUR LUNGS HAVE",
+     0
+    ],
+    [
+     "MILLIONS OF BUBBLES.",
+     0
+    ],
+    [
+     "A FILM PROTECTS",
+     1
+    ],
+    [
+     "THE SMALL ONES.",
+     0
+    ]
+   ]
+  ],
+  [
+   42.646,
+   "What if both were the same size?",
+   [
+    [
+     "WHAT IF BOTH",
+     0
+    ],
+    [
+     "WERE THE SAME SIZE?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   1.867,
+   {
+    "d": 1.4,
+    "g": 0.2,
+    "f": 380
+   }
+  ],
+  [
+   "whoosh",
+   2.7,
+   {}
+  ],
+  [
+   "whoosh",
+   6.3,
+   {}
+  ],
+  [
+   "pop",
+   6.967,
+   {
+    "f": 260,
+    "g": 0.35
+   }
+  ],
+  [
+   "whoosh",
+   7.233,
+   {
+    "d": 2.2,
+    "g": 0.26,
+    "f": 400
+   }
+  ],
+  [
+   "whoosh",
+   9.1,
+   {}
+  ],
+  [
+   "whoosh",
+   9.2,
+   {
+    "d": 2.0,
+    "g": 0.22,
+    "f": 380
+   }
+  ],
+  [
+   "whoosh",
+   12.367,
+   {}
+  ],
+  [
+   "whoosh",
+   14.467,
+   {}
+  ],
+  [
+   "whoosh",
+   19.347,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   23.967,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   27.772,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   32.352,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   36.312,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   42.3,
+   {}
+  ]
+ ],
+ "capy": {}
+}

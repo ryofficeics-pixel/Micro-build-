@@ -1,0 +1,17 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const IR='#aab2b8',HOT='#f08a5a';
+const needle=(x,y,a,s=1)=>{X.save();X.translate(x,y);X.rotate(a);X.scale(s,s);poly([[0,-17],[48,0],[0,17]],RED,INK,5);poly([[0,-17],[-48,0],[0,17]],BLUE,INK,5);X.restore()};
+const mag=(x,y,w=250,h=170)=>{rect(x,y-h/2,w/2,h,RED,8,INK,10);rect(x+w/2,y-h/2,w/2,h,BLUE,8,INK,10)};
+const mix=(a,b,t)=>{let p=s=>[1,3,5].map(i=>parseInt(s.substr(i,2),16)),u=p(a),v=p(b);return`rgb(${u.map((q,i)=>Math.round(q+(v[i]-q)*t)).join(',')})`};
+// iron ball full of little magnets: o = order 0..1, sh = shaking
+const iron=(cx,cy,q,o,sh,r,hot=0)=>{disc(cx,cy,q,mix(IR,HOT,hot),INK,12);let n=0;for(let j=-2;j<=2;j++)for(let i=-2;i<=2;i++){n++;let x=cx+i*q*.36+(j%2?q*.0:0),y=cy+j*q*.36;if(Math.hypot(x-cx,y-cy)>q*.80)continue;let a=((n*.618034)%1)*6.283-3.1416;needle(x+sh*7*Math.sin(23*r+n*2),y+sh*7*Math.cos(19*r+n*3),a*(1-o)+sh*.5*Math.sin(17*r+n)+.05*Math.sin(3*r+n),q/290)}};
+const flame=(x,y,s,r)=>{let w=14*Math.sin(9*r);X.beginPath();X.moveTo(x-46*s,y);X.quadraticCurveTo(x-70*s,y-90*s,x+w*.4,y-(180+w)*s);X.quadraticCurveTo(x+70*s,y-90*s,x+46*s,y);X.closePath();X.fillStyle=YEL;X.fill();X.strokeStyle=RED;X.lineWidth=9;X.stroke()};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('TINY MAGNETS',S(0,.3,R));iron(540,830,290,0,.12,r)},
+ (r,d,k)=>{head('THEY LINE UP',S(0,.4,r));let o=k(.15,.5);iron(370,830,230,o,.05,r);mag(740+0*o,830,270,190);al(k(.55,.68),()=>arrow(250,1140,560,1140,RED,30))},
+ (r,d,k)=>{head('HEAT SHAKES THEM',S(0,.4,r));let h=k(.05,.9);iron(540,760,250,1-.25*h,.2+1.1*h,r,h*.7);flame(540,1230,.8+.4*h,r)},
+ (r,d,k)=>{head('NO MORE PULL',S(0,.4,r));let o=1-k(.05,.35),g=k(.4,.75);iron(370-70*g,830+30*g*Math.sin(3*r),220,.75*o,1.3,r,1);mag(740,830,270,190);al(k(.45,.6),()=>{line([[560,1080],[700,1220]],RED,26);line([[700,1080],[560,1220]],RED,26)})},
+ (r,d,k)=>{head('770 °C',S(0,.4,r));let u=k(.05,.7),T=Math.round(20+750*u),y=1080-470*u;rect(350,520,90,600,'#fff',45,INK,11);disc(395,1140,78,RED,INK,11);rect(372,y,46,1100-y,RED,10);for(let i=0;i<7;i++)line([[450,1060-i*78],[486,1060-i*78]],INK,7);line([[330,610],[700,610]],'#2f8a4a',10);txt('lets go',830,626,54,'#2f8a4a');txt(T+' °C',760,880,84,RED);flame(395,1330,.45,r)},
+ (r,d,k)=>{head('COOL AGAIN',S(0,.4,r));let o=k(.2,.6),g=k(.6,.78);iron(300+90*g,830,220,o,1.2*(1-o)+.05,r,1-o);mag(740,830,270,190);al(k(.76,.84),()=>txt('snap!',600,1170,80,RED))}
+])}
+</script>

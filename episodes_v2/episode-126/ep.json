@@ -1,0 +1,421 @@
+{
+ "dur": 46.4,
+ "out": "MICRO_BUILD_EP126.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   116,
+   61,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   30,
+   102,
+   [
+    1.0,
+    1.07,
+    0.692,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   114,
+   92,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   150,
+   136,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   118,
+   81,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   823
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   116,
+   97,
+   [
+    1.0,
+    1.07,
+    0.692,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Which slide is the fastest?",
+   [
+    [
+     "WHICH SLIDE",
+     0
+    ],
+    [
+     "IS THE FASTEST?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.218,
+   "Straight, steep, or curved? Pick one!",
+   [
+    [
+     "STRAIGHT,",
+     0
+    ],
+    [
+     "STEEP,",
+     0
+    ],
+    [
+     "OR CURVED?",
+     0
+    ],
+    [
+     "PICK ONE!",
+     1
+    ]
+   ]
+  ],
+  [
+   5.621,
+   "Straight is shortest. So blue must win.",
+   [
+    [
+     "STRAIGHT IS SHORTEST.",
+     0
+    ],
+    [
+     "SO BLUE MUST WIN.",
+     1
+    ]
+   ]
+  ],
+  [
+   8.681,
+   "No! Red. Then yellow. Blue is last!",
+   [
+    [
+     "RED WINS!",
+     1
+    ],
+    [
+     "BLUE IS LAST!",
+     0
+    ]
+   ]
+  ],
+  [
+   13.218,
+   "Once more. Watch the red one go.",
+   [
+    [
+     "ONCE MORE.",
+     0
+    ],
+    [
+     "WATCH RED.",
+     1
+    ]
+   ]
+  ],
+  [
+   15.883,
+   "Here's why. On the straight slide, the ball speeds up slowly, all the way.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "STRAIGHT:",
+     0
+    ],
+    [
+     "SLOW START.",
+     1
+    ]
+   ]
+  ],
+  [
+   20.703,
+   "The curve starts steep. So the ball gets fast early, and stays fast.",
+   [
+    [
+     "THE CURVE:",
+     0
+    ],
+    [
+     "FAST EARLY,",
+     1
+    ],
+    [
+     "STAYS FAST.",
+     0
+    ]
+   ]
+  ],
+  [
+   25.118,
+   "Its way is longer. But high speed is worth more than a short way.",
+   [
+    [
+     "LONGER WAY,",
+     0
+    ],
+    [
+     "MUCH FASTER.",
+     1
+    ]
+   ]
+  ],
+  [
+   29.287,
+   "Too steep is not the best either. Then the flat part gets too long.",
+   [
+    [
+     "TOO STEEP:",
+     0
+    ],
+    [
+     "THE FLAT PART",
+     1
+    ],
+    [
+     "IS TOO LONG.",
+     0
+    ]
+   ]
+  ],
+  [
+   33.871,
+   "This curve is the perfect mix. It beats the straight line by twenty percent.",
+   [
+    [
+     "THE PERFECT MIX:",
+     0
+    ],
+    [
+     "20 % FASTER.",
+     1
+    ]
+   ]
+  ],
+  [
+   38.549,
+   "It has a name, the cycloid. A dot on a rolling wheel draws it.",
+   [
+    [
+     "THE CYCLOID.",
+     0
+    ],
+    [
+     "A ROLLING WHEEL",
+     1
+    ],
+    [
+     "DRAWS IT.",
+     0
+    ]
+   ]
+  ],
+  [
+   43.481,
+   "What if the red ball starts halfway down?",
+   [
+    [
+     "WHAT IF RED STARTS",
+     0
+    ],
+    [
+     "HALFWAY DOWN?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   0.35,
+   {
+    "d": 2.0,
+    "g": 0.25,
+    "f": 420
+   }
+  ],
+  [
+   "whoosh",
+   2.033,
+   {}
+  ],
+  [
+   "whoosh",
+   5.067,
+   {
+    "d": 1.6,
+    "g": 0.25,
+    "f": 420
+   }
+  ],
+  [
+   "whoosh",
+   5.433,
+   {}
+  ],
+  [
+   "whoosh",
+   5.833,
+   {
+    "d": 2.0,
+    "g": 0.25,
+    "f": 420
+   }
+  ],
+  [
+   "whoosh",
+   8.5,
+   {}
+  ],
+  [
+   "whoosh",
+   13.033,
+   {}
+  ],
+  [
+   "whoosh",
+   13.333,
+   {
+    "d": 2.0,
+    "g": 0.25,
+    "f": 420
+   }
+  ],
+  [
+   "whoosh",
+   15.733,
+   {}
+  ],
+  [
+   "whoosh",
+   20.553,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   24.968,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   29.137,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   33.721,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   38.399,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   43.167,
+   {}
+  ]
+ ],
+ "capy": {}
+}

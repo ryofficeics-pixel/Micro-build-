@@ -1,0 +1,413 @@
+{
+ "dur": 42.233,
+ "out": "MICRO_BUILD_EP100.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   84,
+   99,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   100,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   88,
+   70,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   150,
+   61,
+   [
+    1.0,
+    1.07,
+    1.0,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   204,
+   96,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   751
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   96,
+   90,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Nobody pushes her. Why does she spin faster?",
+   [
+    [
+     "NOBODY PUSHES HER.",
+     0
+    ],
+    [
+     "WHY DOES SHE",
+     1
+    ],
+    [
+     "SPIN FASTER?",
+     0
+    ]
+   ]
+  ],
+  [
+   3.548,
+   "A slow turn, with the weights far out.",
+   [
+    [
+     "A SLOW TURN.",
+     0
+    ],
+    [
+     "WEIGHTS FAR OUT.",
+     1
+    ]
+   ]
+  ],
+  [
+   6.886,
+   "Now pull them in. Whoa!",
+   [
+    [
+     "PULL THEM IN.",
+     0
+    ],
+    [
+     "WHOA!",
+     1
+    ]
+   ]
+  ],
+  [
+   9.219,
+   "Eight times faster!",
+   [
+    [
+     "8 TIMES",
+     1
+    ],
+    [
+     "FASTER!",
+     0
+    ]
+   ]
+  ],
+  [
+   11.242,
+   "Let them out again, and she slows right down.",
+   [
+    [
+     "LET THEM OUT...",
+     0
+    ],
+    [
+     "SHE SLOWS DOWN.",
+     1
+    ]
+   ]
+  ],
+  [
+   14.35,
+   "Here's why. A weight far out has a long way to go around.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "FAR OUT:",
+     0
+    ],
+    [
+     "A LONG WAY AROUND.",
+     1
+    ]
+   ]
+  ],
+  [
+   18.24,
+   "Close in, the circle is tiny. The same weight gets around much sooner.",
+   [
+    [
+     "CLOSE IN:",
+     0
+    ],
+    [
+     "A TINY CIRCLE.",
+     1
+    ]
+   ]
+  ],
+  [
+   23.106,
+   "And pulling it in even speeds it up, like a ball rolling down a spiral.",
+   [
+    [
+     "PULLING IT IN",
+     0
+    ],
+    [
+     "SPEEDS IT UP.",
+     1
+    ]
+   ]
+  ],
+  [
+   27.605,
+   "Half as far out means four times as many turns.",
+   [
+    [
+     "HALF AS FAR OUT?",
+     0
+    ],
+    [
+     "4 TIMES THE TURNS.",
+     1
+    ]
+   ]
+  ],
+  [
+   30.742,
+   "Nothing turns the skater from outside. So her amount of spin stays the same.",
+   [
+    [
+     "NO PUSH FROM OUTSIDE.",
+     0
+    ],
+    [
+     "HER AMOUNT OF SPIN",
+     1
+    ],
+    [
+     "STAYS THE SAME.",
+     0
+    ]
+   ]
+  ],
+  [
+   35.423,
+   "Skaters do it with their arms. Divers do it by curling up.",
+   [
+    [
+     "SKATERS: ARMS IN.",
+     0
+    ],
+    [
+     "DIVERS: CURL UP.",
+     1
+    ]
+   ]
+  ],
+  [
+   39.583,
+   "Try it on an office chair. Slowly!",
+   [
+    [
+     "TRY IT ON",
+     0
+    ],
+    [
+     "AN OFFICE CHAIR.",
+     0
+    ],
+    [
+     "SLOWLY!",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   0.7,
+   {
+    "d": 1.6,
+    "g": 0.22,
+    "f": 440
+   }
+  ],
+  [
+   "whoosh",
+   3.3,
+   {}
+  ],
+  [
+   "whoosh",
+   6.633,
+   {}
+  ],
+  [
+   "whoosh",
+   7.133,
+   {
+    "d": 1.6,
+    "g": 0.24,
+    "f": 460
+   }
+  ],
+  [
+   "whoosh",
+   8.967,
+   {}
+  ],
+  [
+   "hum",
+   8.967,
+   {
+    "f": 180,
+    "d": 1.9,
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   11.0,
+   {}
+  ],
+  [
+   "whoosh",
+   11.4,
+   {
+    "d": 1.5,
+    "g": 0.18,
+    "f": 340
+   }
+  ],
+  [
+   "whoosh",
+   14.2,
+   {}
+  ],
+  [
+   "whoosh",
+   18.09,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   22.956,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   27.455,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   30.592,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   35.273,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   39.233,
+   {}
+  ]
+ ],
+ "capy": {}
+}

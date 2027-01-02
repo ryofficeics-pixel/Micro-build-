@@ -1,0 +1,15 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const SA='#e3bd7a',GR='#f1d49a',BL='#2f6fd0';
+// slope from (120,1240) rising to the right by angle a (degrees); returns point at distance s along it, lifted n
+const pt=(a,s,n)=>{const q=a*Math.PI/180;return[120+s*Math.cos(q)-n*Math.sin(q),1240-s*Math.sin(q)-n*Math.cos(q)]};
+const slope=(a)=>{const e=pt(a,860/Math.cos(a*Math.PI/180),0);poly([[120,1240],e,[980,1240]],SA,INK,14)};
+const cone=(x,y,R_,a,c)=>poly([[x-R_,y],[x,y-R_*Math.tan(a*Math.PI/180)],[x+R_,y]],c||SA,INK,12);
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('RUBBING HOLDS IT',S(0,.3,R));slope(30);const p=pt(30,480,70);disc(p[0],p[1],70,GR,INK,12);const a=pt(30,380,110),b=pt(30,190,110);arrow(a[0],a[1],b[0],b[1],RED,28,k(.15,.3));const e=pt(30,585,40),g=pt(30,780,40);arrow(e[0],e[1],g[0],g[1],BL,28,k(.4,.55));txt('slide',a[0]-190,a[1]-60,58,RED,'center',k(.15,.3));txt('rubbing',g[0]-120,g[1]-170,58,BL,'center',k(.4,.55))},
+ (r,d,k)=>{head('GENTLE: IT STAYS',S(0,.4,r));slope(18);for(let i=0;i<5;i++){const p=pt(18,170+150*i,58);disc(p[0],p[1],56,GR,INK,11)}txt('18°',620,1200,60,INK)},
+ (r,d,k)=>{head('TOO STEEP: IT SLIDES',S(0,.4,r));slope(44);const q=k(.15,.75);for(let i=0;i<5;i++){const s=230+170*i-(q*q)*(700-30*i);if(s>30){const p=pt(44,s,58);disc(p[0],p[1],56,GR,INK,11)}}txt('44°',420,1205,60,INK)},
+ (r,d,k)=>{head('IT STOPS AT 34°',S(0,.4,r));const a=50-16*k(.1,.6),V=70000,R_=Math.sqrt(V*2.2/Math.tan(a*Math.PI/180));cone(540,1240,R_,a);line([[90,1240],[990,1240]],INK,14);X.beginPath();X.arc(540-R_,1240,120,-a*Math.PI/180,0);X.strokeStyle=RED;X.lineWidth=12;X.stroke();txt(Math.round(a)+'°',540,760,120,RED)},
+ (r,d,k)=>{head('ONLY ITS NEIGHBORS',S(0,.4,r));cone(300,820,150,34);cone(700,820,280,34);const L=[[420,1080],[500,1080],[580,1080],[660,1080],[460,1150],[540,1150],[620,1150]];for(const[x,s]of[[300,150],[700,280]]){const X_=x-s*.5,Y_=820-s*.5*.6745-14;disc(X_,Y_,17,RED,INK,6);line([[X_,Y_+20],[X_<400?330:600,1000]],INK,6)}L.forEach(p=>disc(p[0]-40,p[1]+30,41,GR,INK,9));disc(500,1040,41,RED,INK,10);txt('same view',870,1190,52,INK,'center',k(.4,.55))},
+ (r,d,k)=>{head('GRAVEL OR BEADS',S(0,.4,r));line([[60,1100],[1020,1100]],INK,14);cone(300,1092,210,42,'#b9b3a6');cone(780,1092,225,23,'#9cc7ee');for(let j=0;j<4;j++)for(let i=0;i<5-j;i++){const x=300-(4-j)*38+i*76,y=1064-j*46;poly([[x-28,y+18],[x-20,y-18],[x+12,y-24],[x+30,y+4],[x+10,y+22]],'#d9d4c8',INK,7)}for(let j=0;j<2;j++)for(let i=0;i<6-j*3;i++)disc(780-(5-j*3)*30+i*60,1066-j*42,24,'#d6eafc',INK,7);txt('gravel',300,1200,60,INK);txt('beads',780,1200,60,INK);txt('42°',300,850,72,RED);txt('23°',780,930,72,RED)}
+])}
+</script>

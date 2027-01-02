@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "Why can steel columns be slim?",
+  "raw": "Why can steel columns be slim?",
+  "at": 0.15,
+  "dur": 1.825,
+  "end": 1.975,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "A slim wooden column under a heavy load.",
+   "raw": "A slim wooden column under a heavy load.",
+   "at": 0.4,
+   "dur": 2.287,
+   "end": 2.687,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "It bows out under the weight.",
+   "raw": "It bows out under the weight.",
+   "at": 5.3,
+   "dur": 1.348,
+   "end": 6.648,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Max swaps in a steel column.",
+   "raw": "Max swaps in a steel column.",
+   "at": 10.7,
+   "dur": 1.975,
+   "end": 12.675,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "Steel resists bowing far better.",
+   "raw": "Steel resists bowing far better.",
+   "at": 15.5,
+   "dur": 2.137,
+   "end": 17.637,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Same size, wood versus steel.",
+   "raw": "Same size, wood versus steel.",
+   "at": 20.5,
+   "dur": 2.235,
+   "end": 22.735,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "The wood bows; the steel stays straight.",
+   "raw": "The wood bows; the steel stays straight.",
+   "at": 25.5,
+   "dur": 2.259,
+   "end": 27.759,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "Steel columns carry big loads.",
+   "raw": "Steel columns carry big loads.",
+   "at": 32.5,
+   "dur": 1.98,
+   "end": 34.48,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Strong material, slim column.",
+   "raw": "Strong material, slim column.",
+   "at": 36.8,
+   "dur": 2.284,
+   "end": 39.084,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}

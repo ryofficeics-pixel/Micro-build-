@@ -1,0 +1,17 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const WA='#7ec3ea',SA='#dcb06a',GR='#2f8a4a';
+// tube with a funnel: x, top y, inner half width w, straight part h, funnel f
+const tube=(x,y,w,h,f)=>{line([[x-w,y],[x-w,y+h],[x-22,y+h+f],[x-22,y+h+f+30]],INK,12);line([[x+w,y],[x+w,y+h],[x+22,y+h+f],[x+22,y+h+f+30]],INK,12)};
+const fill=(x,y,w,h,f,l,c)=>{let yt=y+h-l;poly([[x-w,yt],[x+w,yt],[x+w,y+h],[x+22,y+h+f],[x+22,y+h+f+30],[x-22,y+h+f+30],[x-22,y+h+f],[x-w,y+h]],c)};
+const jet=(x,y,L,w,c,r)=>{rect(x-w/2,y,w,L,c,w/2);for(let i=0;i<4;i++){let u=(r*1.7+i/4)%1;rect(x-w/2+3,y+L*u*.9,w-6,18,'rgba(255,255,255,.55)',6)}};
+const G=[];for(let j=0;j<9;j++)for(let i=0;i<5-(j%2?1:0);i++)G.push([(i-(j%2?1.5:2))*62,j*54]);
+const grains=(x,y,r,c=SA)=>{for(let i=0;i<G.length;i++)disc(x+G[i][0]+1.5*Math.sin(3*r+i),y-G[i][1],30,c,INK,5)};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('WATER PRESSES DOWN',S(0,.3,R));fill(540,560,170,380,110,370,WA);tube(540,560,170,380,110);jet(540,1082,150,40,WA,r);for(let i=0;i<3;i++)al(k(.2+.1*i,.35+.1*i),()=>arrow(540+(i-1)*105,650+10*Math.sin(5*r),540+(i-1)*105,830+10*Math.sin(5*r),RED,24))},
+ (r,d,k)=>{head('LESS PUSH: SLOWER',S(0,.4,r));let l=370*(1-.85*k(0,1)),q=Math.sqrt(l/370);fill(540,560,170,380,110,l,WA);tube(540,560,170,380,110);jet(540,1082,150*q,40*(.4+.6*q),WA,r*q);if(l>90)arrow(540,940-l+30,540,940-l+30+.45*l+30,RED,12+14*q);let y=940-l;line([[330,y],[380,y]],BLUE,12)},
+ (r,d,k)=>{head('GRAINS LEAN',S(0,.4,r));grains(540,1090,r);line([[372,560],[372,1130],[708,1130],[708,560]],INK,12);al(k(.35,.5),()=>{let p=6*Math.sin(5*r);[[540,658,-1],[540,658,1],[571,766,-1],[509,766,1],[540,874,-1],[540,874,1]].forEach(([x,y,s])=>arrow(x+s*12,y+10,x+s*(34+p*.4),y+52+p,RED,11))})},
+ (r,d,k)=>{head('LITTLE ARCHES',S(0,.4,r));fill(540,540,230,560,10,540,SA);rect(290,520,28,620,'#8b939a',4,INK,8);rect(762,520,28,620,'#8b939a',4,INK,8);for(let j=0;j<3;j++)al(k(.06+.1*j,.2+.1*j),()=>{let y=715+j*140+4*Math.sin(4*r+j);for(let i=0;i<9;i++){let u=(i-4)/4;disc(540+u*192,y+75*u*u,26,'#f3d49b',INK,6)}arrow(330,y+72,262,y+128,RED,15);arrow(750,y+72,818,y+128,RED,15)})},
+ (r,d,k)=>{head('SAME AT THE HOLE',S(0,.4,r));[[300,370,'a lot'],[780,130,'a little']].forEach(([x,l,s])=>{fill(x,560,150,380,110,l,SA);tube(x,560,150,380,110);jet(x,1082,110,30,SA,r);txt(s,x,1262,52,INK)});al(k(.4,.55),()=>txt('=',540,1160,110,GR))},
+ (r,d,k)=>{head('AN HOURGLASS',S(0,.4,r));let u=k(.05,.98),w=170,h=250;rect(330,505,420,40,'#8a5a36',8,INK,8);rect(330,1165,420,40,'#8a5a36',8,INK,8);let yt=570+(h-20)*u,wt=16+(w-16)*(1-(yt-545)/310);poly([[540-wt,yt],[540+wt,yt],[540+12,855],[540-12,855]],SA);let q=u*150;if(q>2)poly([[540-Math.min(w-6,60+q*1.1),1165],[540-10,1165-q],[540+10,1165-q],[540+Math.min(w-6,60+q*1.1),1165]],SA);if(u<.98)jet(540,855,310-q,14,SA,r);line([[370,545],[528,855],[370,1165]],INK,11);line([[710,545],[552,855],[710,1165]],INK,11);for(let i=1;i<5;i++)al(k(.05+.19*i,.09+.19*i),()=>txt('tick',i%2?200:880,560+i*120,54,GR))}
+])}
+</script>

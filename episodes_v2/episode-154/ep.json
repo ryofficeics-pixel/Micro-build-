@@ -1,0 +1,403 @@
+{
+ "dur": 42.133,
+ "out": "MICRO_BUILD_EP154.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "X",
+   176,
+   69,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   101,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   118,
+   82,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   182,
+   104,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   304,
+   91,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   748
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   420,
+   69,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Can a liquid grow spikes?",
+   [
+    [
+     "CAN A LIQUID",
+     0
+    ],
+    [
+     "GROW SPIKES?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.562,
+   "A dish of black liquid, smooth as glass.",
+   [
+    [
+     "A DISH OF BLACK LIQUID,",
+     0
+    ],
+    [
+     "SMOOTH AS GLASS.",
+     1
+    ]
+   ]
+  ],
+  [
+   5.925,
+   "Now a magnet comes up from below...",
+   [
+    [
+     "NOW A MAGNET COMES UP",
+     0
+    ],
+    [
+     "FROM BELOW...",
+     1
+    ]
+   ]
+  ],
+  [
+   8.659,
+   "Boom! It grows spikes, like a hedgehog!",
+   [
+    [
+     "BOOM!",
+     0
+    ],
+    [
+     "SPIKES, LIKE A HEDGEHOG!",
+     1
+    ]
+   ]
+  ],
+  [
+   12.12,
+   "Move the magnet, and the spikes follow!",
+   [
+    [
+     "MOVE THE MAGNET,",
+     0
+    ],
+    [
+     "AND THE SPIKES FOLLOW!",
+     1
+    ]
+   ]
+  ],
+  [
+   15.05,
+   "Here's why. The liquid is oil, full of tiny magnetic bits.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "THE LIQUID IS FULL OF",
+     0
+    ],
+    [
+     "TINY MAGNETIC BITS.",
+     1
+    ]
+   ]
+  ],
+  [
+   19.959,
+   "With no magnet near, they point every way. So it lies flat.",
+   [
+    [
+     "NO MAGNET NEAR:",
+     0
+    ],
+    [
+     "THEY POINT EVERY WAY.",
+     0
+    ],
+    [
+     "IT LIES FLAT.",
+     1
+    ]
+   ]
+  ],
+  [
+   24.242,
+   "A strong magnet lines them up, and the liquid climbs toward the field.",
+   [
+    [
+     "A MAGNET LINES THEM UP.",
+     0
+    ],
+    [
+     "THE LIQUID CLIMBS.",
+     1
+    ]
+   ]
+  ],
+  [
+   28.332,
+   "But its weight and its skin pull it flat again.",
+   [
+    [
+     "WEIGHT AND SKIN",
+     0
+    ],
+    [
+     "PULL IT FLAT AGAIN.",
+     1
+    ]
+   ]
+  ],
+  [
+   31.092,
+   "When the magnet wins, spikes pop up. They stop where the pulls balance.",
+   [
+    [
+     "THE MAGNET WINS:",
+     0
+    ],
+    [
+     "SPIKES POP UP",
+     0
+    ],
+    [
+     "UNTIL THE PULLS BALANCE.",
+     1
+    ]
+   ]
+  ],
+  [
+   36.172,
+   "Some loudspeakers use this liquid to keep their coils cool.",
+   [
+    [
+     "SOME LOUDSPEAKERS USE IT",
+     0
+    ],
+    [
+     "TO KEEP COOL.",
+     1
+    ]
+   ]
+  ],
+  [
+   40.21,
+   "Would you dare to touch it?",
+   [
+    [
+     "WOULD YOU DARE",
+     0
+    ],
+    [
+     "TO TOUCH IT?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "rustle",
+   0.267,
+   {
+    "g": 0.25
+   }
+  ],
+  [
+   "whoosh",
+   2.3,
+   {}
+  ],
+  [
+   "whoosh",
+   5.667,
+   {}
+  ],
+  [
+   "whoosh",
+   6.0,
+   {
+    "g": 0.22,
+    "d": 1.8
+   }
+  ],
+  [
+   "whoosh",
+   8.4,
+   {}
+  ],
+  [
+   "rustle",
+   8.5,
+   {
+    "g": 0.28
+   }
+  ],
+  [
+   "whoosh",
+   11.867,
+   {}
+  ],
+  [
+   "whoosh",
+   12.2,
+   {
+    "g": 0.22,
+    "d": 1.4
+   }
+  ],
+  [
+   "whoosh",
+   14.9,
+   {}
+  ],
+  [
+   "whoosh",
+   19.809,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   24.092,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   28.182,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   30.942,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   36.022,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   39.833,
+   {}
+  ]
+ ],
+ "capy": {}
+}

@@ -1,0 +1,388 @@
+{
+ "dur": 38.967,
+ "out": "MICRO_BUILD_EP181.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "X",
+   250,
+   75,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   84,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   124,
+   86,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   234,
+   91,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   360,
+   109,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   653
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   484,
+   71,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Why does sand never slow down?",
+   [
+    [
+     "WHY DOES SAND",
+     0
+    ],
+    [
+     "NEVER SLOW DOWN?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.717,
+   "Sand in one tube. Water in the other.",
+   [
+    [
+     "SAND IN ONE TUBE.",
+     0
+    ],
+    [
+     "WATER IN THE OTHER.",
+     1
+    ]
+   ]
+  ],
+  [
+   5.519,
+   "Open both. The water rushes ahead!",
+   [
+    [
+     "OPEN BOTH.",
+     0
+    ],
+    [
+     "THE WATER RUSHES AHEAD!",
+     1
+    ]
+   ]
+  ],
+  [
+   8.387,
+   "But look: the water gets slower and slower.",
+   [
+    [
+     "BUT LOOK: THE WATER",
+     0
+    ],
+    [
+     "GETS SLOWER AND SLOWER.",
+     1
+    ]
+   ]
+  ],
+  [
+   11.418,
+   "The sand? Same speed, to the last grain!",
+   [
+    [
+     "THE SAND? SAME SPEED,",
+     0
+    ],
+    [
+     "TO THE LAST GRAIN!",
+     1
+    ]
+   ]
+  ],
+  [
+   14.983,
+   "Here's why. The water on top presses on the water below.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "WATER ON TOP PRESSES",
+     0
+    ],
+    [
+     "ON WATER BELOW.",
+     1
+    ]
+   ]
+  ],
+  [
+   19.477,
+   "Less water, less push. So it slows down.",
+   [
+    [
+     "LESS WATER, LESS PUSH.",
+     0
+    ],
+    [
+     "SO IT SLOWS DOWN.",
+     1
+    ]
+   ]
+  ],
+  [
+   23.237,
+   "But grains of sand lean on each other.",
+   [
+    [
+     "BUT GRAINS OF SAND",
+     0
+    ],
+    [
+     "LEAN ON EACH OTHER.",
+     1
+    ]
+   ]
+  ],
+  [
+   26.031,
+   "They make little arches, and the walls carry the weight.",
+   [
+    [
+     "THEY MAKE LITTLE ARCHES.",
+     0
+    ],
+    [
+     "THE WALLS CARRY THE WEIGHT.",
+     1
+    ]
+   ]
+  ],
+  [
+   29.757,
+   "So the hole can't feel how much sand is on top.",
+   [
+    [
+     "THE HOLE CAN'T FEEL",
+     0
+    ],
+    [
+     "HOW MUCH IS ON TOP.",
+     1
+    ]
+   ]
+  ],
+  [
+   32.613,
+   "Always the same speed. That's how an hourglass keeps time!",
+   [
+    [
+     "ALWAYS THE SAME SPEED:",
+     0
+    ],
+    [
+     "THAT'S AN HOURGLASS!",
+     1
+    ]
+   ]
+  ],
+  [
+   36.947,
+   "What would you time with sand?",
+   [
+    [
+     "WHAT WOULD YOU",
+     0
+    ],
+    [
+     "TIME WITH SAND?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   2.5,
+   {}
+  ],
+  [
+   "whoosh",
+   5.3,
+   {}
+  ],
+  [
+   "step",
+   5.833,
+   {
+    "g": 0.4
+   }
+  ],
+  [
+   "rustle",
+   5.967,
+   {
+    "d": 1.6,
+    "g": 0.35
+   }
+  ],
+  [
+   "whoosh",
+   8.167,
+   {}
+  ],
+  [
+   "whoosh",
+   11.2,
+   {}
+  ],
+  [
+   "rustle",
+   11.467,
+   {
+    "d": 2.2,
+    "g": 0.35
+   }
+  ],
+  [
+   "whoosh",
+   14.833,
+   {}
+  ],
+  [
+   "whoosh",
+   19.327,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   23.087,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   25.881,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   29.607,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   32.463,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   36.6,
+   {}
+  ]
+ ],
+ "capy": {}
+}

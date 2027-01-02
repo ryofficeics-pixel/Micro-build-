@@ -1,0 +1,344 @@
+{
+ "dur": 43.533,
+ "out": "MICRO_BUILD_EP036.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "X",
+   8,
+   89,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   30,
+   119,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "T",
+   14,
+   100,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   46,
+   107,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   788
+  ],
+  [
+   "r",
+   "fn",
+   "T",
+   113,
+   103,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   45,
+   52,
+   57,
+   61
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Can you sink this diver, without touching it?",
+   [
+    [
+     "CAN YOU SINK IT",
+     0
+    ],
+    [
+     "WITHOUT TOUCHING IT?",
+     1
+    ]
+   ]
+  ],
+  [
+   3.152,
+   "Bob tries magic. Nothing. Luna thinks it's funny.",
+   [
+    [
+     "BOB TRIES MAGIC.",
+     0
+    ],
+    [
+     "NOTHING.",
+     1
+    ]
+   ]
+  ],
+  [
+   7.12,
+   "Fed up, he leans on the lid. Wait, what?",
+   [
+    [
+     "HE LEANS ON THE LID...",
+     0
+    ],
+    [
+     "WAIT, WHAT?",
+     1
+    ]
+   ]
+  ],
+  [
+   10.453,
+   "Down it goes! And when he lets go, up it comes.",
+   [
+    [
+     "DOWN IT GOES!",
+     0
+    ],
+    [
+     "LET GO...",
+     0
+    ],
+    [
+     "UP IT COMES!",
+     1
+    ]
+   ]
+  ],
+  [
+   13.983,
+   "So what happened? The diver has a little air inside. That air keeps it afloat.",
+   [
+    [
+     "WHAT HAPPENED?",
+     0
+    ],
+    [
+     "A LITTLE AIR INSIDE",
+     0
+    ],
+    [
+     "KEEPS IT AFLOAT.",
+     1
+    ]
+   ]
+  ],
+  [
+   19.499,
+   "Water can't be squeezed. So Bob's push goes straight through it, to the diver.",
+   [
+    [
+     "WATER CAN'T",
+     0
+    ],
+    [
+     "BE SQUEEZED.",
+     0
+    ],
+    [
+     "THE PUSH GOES",
+     1
+    ],
+    [
+     "STRAIGHT THROUGH.",
+     0
+    ]
+   ]
+  ],
+  [
+   24.887,
+   "But air can. The bubble shrinks, water moves in, and the diver gets too heavy to float.",
+   [
+    [
+     "BUT AIR CAN.",
+     0
+    ],
+    [
+     "IT SHRINKS.",
+     0
+    ],
+    [
+     "WATER MOVES IN.",
+     0
+    ],
+    [
+     "TOO HEAVY TO FLOAT.",
+     1
+    ]
+   ]
+  ],
+  [
+   31.094,
+   "Only seven percent less air was enough.",
+   [
+    [
+     "ONLY 7% LESS AIR",
+     1
+    ],
+    [
+     "WAS ENOUGH.",
+     0
+    ]
+   ]
+  ],
+  [
+   34.606,
+   "Try it. Fill a bottle to the top, drop in a pen cap with a bit of clay, and squeeze.",
+   [
+    [
+     "TRY IT:",
+     0
+    ],
+    [
+     "A FULL BOTTLE,",
+     0
+    ],
+    [
+     "A PEN CAP + CLAY.",
+     0
+    ],
+    [
+     "SQUEEZE!",
+     1
+    ]
+   ]
+  ],
+  [
+   40.414,
+   "Now Bob is the boss of the diver!",
+   [
+    [
+     "NOW BOB",
+     0
+    ],
+    [
+     "IS THE BOSS!",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   2.967,
+   {}
+  ],
+  [
+   "whoosh",
+   6.933,
+   {}
+  ],
+  [
+   "pop",
+   7.683,
+   {}
+  ],
+  [
+   "whoosh",
+   10.267,
+   {}
+  ],
+  [
+   "whoosh",
+   13.833,
+   {}
+  ],
+  [
+   "whoosh",
+   19.349,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   24.737,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   30.944,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   34.456,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   40.1,
+   {}
+  ]
+ ],
+ "capy": {}
+}

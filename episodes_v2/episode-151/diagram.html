@@ -1,0 +1,13 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const RD='#e4574b',BL='#4f8fdf';
+const arc=(x,y,r,a,b,n=50)=>{let P=[];for(let i=0;i<=n;i++){let t=a+(b-a)*i/n;P.push([x+r*Math.cos(t),y+r*Math.sin(t)])}return P};
+const bal=(x,y,r,c)=>{rect(x-16,y+r-8,32,1050-y-r,'#c9963f',4,INK,9);disc(x,y,r,c,INK,12)};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('HIGH TO LOW',S(0,.3,R));let u=k(.35,.95),a=150-75*u,b=215+18*u;rect(270,1040,500,34,'#c9963f',8,INK,9);bal(270,1010-a-40,a,RD);bal(760,1010-b-40,b,BL);al(k(.3,.4),()=>arrow(410,970,560,970,INK,24));al(k(.12,.25),()=>{txt('high',270,1140,68,RED);txt('low',760,1140,68,BLUE)})},
+ (r,d,k)=>{head('TIGHT CURVE, MORE PRESSURE',S(0,.4,r));disc(290,740,130,RD,INK,12);disc(740,740,250,BL,INK,12);al(k(.35,.55),()=>{for(let i=0;i<8;i++){let a=i*Math.PI/4;arrow(290+40*Math.cos(a),740+40*Math.sin(a),290+112*Math.cos(a),740+112*Math.sin(a),'#fff',20)}for(let i=0;i<8;i++){let a=i*Math.PI/4;arrow(740+190*Math.cos(a),740+190*Math.sin(a),740+232*Math.cos(a),740+232*Math.sin(a),'#fff',10)}})},
+ (r,d,k)=>{head('SMALL: PULLED IN',S(0,.4,r));let P=arc(540,860,230,-Math.PI*.92,-Math.PI*.08);line(P,INK,44);line(P,RD,28);let u=k(.2,.45);al(u,()=>{arrow(320,790,300,960,YEL,30);arrow(760,790,780,960,YEL,30)});al(k(.5,.7),()=>{arrow(540,680,540,680+230*k(.5,.75),RED,46);txt('strong',540,1010,72,RED)})},
+ (r,d,k)=>{head('BIG: PULLED SIDEWAYS',S(0,.4,r));let P=arc(540,1580,900,-Math.PI*.645,-Math.PI*.355);line(P,INK,44);line(P,BL,28);let u=k(.2,.45);al(u,()=>{arrow(210,745,70,800,YEL,30);arrow(870,745,1010,800,YEL,30)});al(k(.5,.7),()=>{arrow(540,730,540,730+75*k(.5,.75),RED,22);txt('weak',540,900,72,RED)})},
+ (r,d,k)=>{head('THE FIRST PUFF',S(0,.4,r));line([[180,480],[180,1050],[960,1050]],INK,14);let f=q=>{let l=1+3*q;return 1050-760*(1/l-Math.pow(l,-7))},P=[],n=Math.round(80*k(.1,.75));for(let i=0;i<=n;i++)P.push([190+9.2*i,f(i/80)]);if(P.length>1)line(P,RED,20);txt('pressure',330,430,56,INK);txt('size',860,1120,56,INK);al(k(.35,.5),()=>{txt('hardest',420,530,64,RED)})},
+ (r,d,k)=>{head('IN YOUR LUNGS',S(0,.4,r));let C=[[430,640,120],[620,560,95],[720,730,130],[545,800,85],[380,850,110],[660,930,115],[500,980,80]];line([[540,400],[545,760]],INK,34);C.forEach(([x,y,q],i)=>al(k(.03+i*.04,.12+i*.04),()=>disc(x,y,q,'#f2b3ab',INK,11)));al(k(.6,.75),()=>C.forEach(([x,y,q])=>disc(x,y,q-19,null,BLUE,13)))}
+])}
+</script>

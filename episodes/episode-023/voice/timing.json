@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "Can one post stop a sag?",
+  "raw": "Can one post stop a sag?",
+  "at": 0.15,
+  "dur": 1.628,
+  "end": 1.778,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "A long plank, and the middle sags.",
+   "raw": "A long plank, and the middle sags.",
+   "at": 0.4,
+   "dur": 2.252,
+   "end": 2.652,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "Nothing is holding up the middle.",
+   "raw": "Nothing is holding up the middle.",
+   "at": 5.3,
+   "dur": 1.44,
+   "end": 6.74,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Bob adds a small post under it.",
+   "raw": "Bob adds a small post under it.",
+   "at": 10.7,
+   "dur": 1.91,
+   "end": 12.61,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "Now the load has support.",
+   "raw": "Now the load has support.",
+   "at": 15.5,
+   "dur": 1.642,
+   "end": 17.142,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Same plank, same crate, one extra post.",
+   "raw": "Same plank, same crate, one extra post.",
+   "at": 20.5,
+   "dur": 2.969,
+   "end": 23.469,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "The plain plank sags; the supported one stays flat.",
+   "raw": "The plain plank sags; the supported one stays flat.",
+   "at": 25.5,
+   "dur": 3.038,
+   "end": 28.538,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "One small post, big job.",
+   "raw": "One small post, big job.",
+   "at": 32.5,
+   "dur": 2.138,
+   "end": 34.638,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Support the middle.",
+   "raw": "Support the middle.",
+   "at": 36.8,
+   "dur": 0.72,
+   "end": 37.52,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}

@@ -1,0 +1,395 @@
+{
+ "dur": 43.5,
+ "out": "MICRO_BUILD_EP039.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "X",
+   8,
+   82,
+   [
+    1.0,
+    1.04,
+    0.3,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "P",
+   4,
+   80,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "Z",
+   44,
+   81,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "Q",
+   14,
+   113,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "U",
+   24,
+   65,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   789
+  ],
+  [
+   "r",
+   "fn",
+   "B",
+   71,
+   95,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Hey! Where did Bob's gold coin go?",
+   [
+    [
+     "WHERE DID",
+     0
+    ],
+    [
+     "BOB'S GOLD COIN",
+     0
+    ],
+    [
+     "GO?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.927,
+   "It was right here, under the glass.",
+   [
+    [
+     "IT WAS HERE,",
+     0
+    ],
+    [
+     "UNDER THE GLASS.",
+     1
+    ]
+   ]
+  ],
+  [
+   5.585,
+   "Then came the water. And it was gone.",
+   [
+    [
+     "THEN CAME WATER.",
+     0
+    ],
+    [
+     "AND IT WAS GONE.",
+     1
+    ]
+   ]
+  ],
+  [
+   8.282,
+   "Luna took it! No, says Luna. Look from above.",
+   [
+    [
+     "LUNA TOOK IT!",
+     0
+    ],
+    [
+     "NO...",
+     0
+    ],
+    [
+     "LOOK FROM ABOVE.",
+     1
+    ]
+   ]
+  ],
+  [
+   12.052,
+   "There it is! It never moved.",
+   [
+    [
+     "THERE IT IS!",
+     0
+    ],
+    [
+     "IT NEVER MOVED.",
+     1
+    ]
+   ]
+  ],
+  [
+   14.183,
+   "So what happened? You see a coin when its light reaches your eye. Through an empty glass, that's easy.",
+   [
+    [
+     "WHAT HAPPENED?",
+     0
+    ],
+    [
+     "YOU SEE A COIN WHEN",
+     0
+    ],
+    [
+     "ITS LIGHT REACHES YOU.",
+     1
+    ]
+   ]
+  ],
+  [
+   21.12,
+   "But water bends the light upward.",
+   [
+    [
+     "WATER BENDS",
+     0
+    ],
+    [
+     "THE LIGHT UPWARD.",
+     1
+    ]
+   ]
+  ],
+  [
+   24.028,
+   "Now it only grazes the wall. So the wall acts like a mirror, and sends it up, past your eyes.",
+   [
+    [
+     "IT ONLY GRAZES",
+     0
+    ],
+    [
+     "THE WALL.",
+     0
+    ],
+    [
+     "THE WALL ACTS",
+     1
+    ],
+    [
+     "LIKE A MIRROR.",
+     0
+    ]
+   ]
+  ],
+  [
+   30.195,
+   "Water does that to all light that hits beyond forty-nine degrees.",
+   [
+    [
+     "BEYOND 49 DEGREES:",
+     0
+    ],
+    [
+     "A PERFECT MIRROR.",
+     1
+    ]
+   ]
+  ],
+  [
+   34.424,
+   "Try it. Put a dry coin under a glass, pour in water, and look from the side.",
+   [
+    [
+     "TRY IT:",
+     0
+    ],
+    [
+     "DRY COIN, GLASS ON TOP.",
+     0
+    ],
+    [
+     "ADD WATER.",
+     0
+    ],
+    [
+     "LOOK FROM THE SIDE.",
+     1
+    ]
+   ]
+  ],
+  [
+   40.645,
+   "Nobody stole it. The water hid it!",
+   [
+    [
+     "NOBODY STOLE IT.",
+     0
+    ],
+    [
+     "THE WATER HID IT!",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   2.733,
+   {}
+  ],
+  [
+   "splash",
+   3.733,
+   {
+    "g": 0.2
+   }
+  ],
+  [
+   "rustle",
+   3.833,
+   {
+    "d": 1.2,
+    "g": 0.26
+   }
+  ],
+  [
+   "whoosh",
+   5.4,
+   {}
+  ],
+  [
+   "rustle",
+   5.45,
+   {
+    "d": 1.6,
+    "g": 0.28
+   }
+  ],
+  [
+   "whoosh",
+   8.1,
+   {}
+  ],
+  [
+   "whoosh",
+   11.867,
+   {}
+  ],
+  [
+   "pop",
+   12.367,
+   {}
+  ],
+  [
+   "whoosh",
+   14.033,
+   {}
+  ],
+  [
+   "whoosh",
+   20.97,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   23.878,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   30.045,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   34.274,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   40.333,
+   {}
+  ]
+ ],
+ "capy": {}
+}

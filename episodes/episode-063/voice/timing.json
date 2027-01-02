@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "Why do shelves need brackets?",
+  "raw": "Why do shelves need brackets?",
+  "at": 0.15,
+  "dur": 1.62,
+  "end": 1.77,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "A long thin shelf, loaded with a heavy box.",
+   "raw": "A long thin shelf, loaded with a heavy box.",
+   "at": 0.4,
+   "dur": 2.948,
+   "end": 3.348,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "It bows in the middle.",
+   "raw": "It bows in the middle.",
+   "at": 5.3,
+   "dur": 1.046,
+   "end": 6.346,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Max adds a bracket under the centre.",
+   "raw": "Max adds a bracket under the centre.",
+   "at": 10.7,
+   "dur": 2.255,
+   "end": 12.954,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "The bracket shares the load.",
+   "raw": "The bracket shares the load.",
+   "at": 15.5,
+   "dur": 1.448,
+   "end": 16.948,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Same shelf, same box, one bracket.",
+   "raw": "Same shelf, same box, one bracket.",
+   "at": 20.5,
+   "dur": 2.857,
+   "end": 23.357,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "Without it, the shelf sags; with it, flat.",
+   "raw": "Without it, the shelf sags; with it, flat.",
+   "at": 25.5,
+   "dur": 2.596,
+   "end": 28.096,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "Brackets keep shelves flat.",
+   "raw": "Brackets keep shelves flat.",
+   "at": 32.5,
+   "dur": 1.463,
+   "end": 33.963,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Support saves shelves.",
+   "raw": "Support saves shelves.",
+   "at": 36.8,
+   "dur": 1.436,
+   "end": 38.236,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}

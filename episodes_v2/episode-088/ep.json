@@ -1,0 +1,415 @@
+{
+ "dur": 50.367,
+ "out": "MICRO_BUILD_EP088.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   221,
+   78,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   20,
+   145,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   171,
+   85,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   261,
+   129,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   311,
+   75,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   913
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   221,
+   86,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Which of these gears spins faster?",
+   [
+    [
+     "WHICH GEAR",
+     0
+    ],
+    [
+     "SPINS FASTER?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.786,
+   "Big gear, forty teeth. Small gear, ten. And turn!",
+   [
+    [
+     "BIG: 40 TEETH.",
+     0
+    ],
+    [
+     "SMALL: 10.",
+     0
+    ],
+    [
+     "AND TURN!",
+     1
+    ]
+   ]
+  ],
+  [
+   7.615,
+   "The teeth lock together. One for one.",
+   [
+    [
+     "TEETH LOCK.",
+     0
+    ],
+    [
+     "ONE FOR ONE.",
+     1
+    ]
+   ]
+  ],
+  [
+   10.447,
+   "Count the red balls. One turn of the big one, four of the small one.",
+   [
+    [
+     "COUNT THE BALLS.",
+     0
+    ],
+    [
+     "1 BIG TURN =",
+     0
+    ],
+    [
+     "4 SMALL TURNS.",
+     1
+    ]
+   ]
+  ],
+  [
+   14.747,
+   "And they always turn opposite ways.",
+   [
+    [
+     "OPPOSITE WAYS,",
+     1
+    ],
+    [
+     "ALWAYS.",
+     0
+    ]
+   ]
+  ],
+  [
+   17.217,
+   "Here's why. Every tooth pushes exactly one tooth.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "ONE TOOTH PUSHES",
+     1
+    ],
+    [
+     "ONE TOOTH.",
+     0
+    ]
+   ]
+  ],
+  [
+   21.157,
+   "Ten teeth go by, and the small gear is all the way round.",
+   [
+    [
+     "10 TEETH GO BY:",
+     0
+    ],
+    [
+     "SMALL GEAR IS",
+     1
+    ],
+    [
+     "ALL THE WAY ROUND.",
+     0
+    ]
+   ]
+  ],
+  [
+   24.797,
+   "The big one has only made a quarter turn. Forty divided by ten is four.",
+   [
+    [
+     "BIG GEAR:",
+     0
+    ],
+    [
+     "A QUARTER TURN.",
+     0
+    ],
+    [
+     "40 / 10 = 4",
+     1
+    ]
+   ]
+  ],
+  [
+   30.094,
+   "But speed isn't free. The small one turns four times as fast, with a quarter of the turning force.",
+   [
+    [
+     "4 TIMES AS FAST,",
+     0
+    ],
+    [
+     "A QUARTER OF THE",
+     1
+    ],
+    [
+     "TURNING FORCE.",
+     0
+    ]
+   ]
+  ],
+  [
+   36.794,
+   "Swap them, and it's slow but strong. Four times the turning force.",
+   [
+    [
+     "SWAP THEM:",
+     0
+    ],
+    [
+     "SLOW BUT STRONG.",
+     1
+    ]
+   ]
+  ],
+  [
+   41.693,
+   "That's what your bike does. A big gear in back for hills. A small one for speed.",
+   [
+    [
+     "YOUR BIKE:",
+     0
+    ],
+    [
+     "BIG IN BACK: HILLS.",
+     0
+    ],
+    [
+     "SMALL: SPEED.",
+     1
+    ]
+   ]
+  ],
+  [
+   47.815,
+   "What if you put a third gear between them?",
+   [
+    [
+     "WHAT ABOUT",
+     0
+    ],
+    [
+     "A GEAR BETWEEN?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   2.6,
+   {}
+  ],
+  [
+   "hum",
+   6.867,
+   {
+    "f": 140,
+    "d": 1.0,
+    "g": 0.45
+   }
+  ],
+  [
+   "whoosh",
+   7.433,
+   {}
+  ],
+  [
+   "hum",
+   7.533,
+   {
+    "f": 140,
+    "d": 2.6,
+    "g": 0.5
+   }
+  ],
+  [
+   "whoosh",
+   10.267,
+   {}
+  ],
+  [
+   "hum",
+   10.367,
+   {
+    "f": 140,
+    "d": 3.8,
+    "g": 0.4
+   }
+  ],
+  [
+   "whoosh",
+   14.567,
+   {}
+  ],
+  [
+   "whoosh",
+   17.067,
+   {}
+  ],
+  [
+   "whoosh",
+   21.007,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   24.647,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   29.944,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   36.644,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   41.543,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   47.5,
+   {}
+  ]
+ ]
+}

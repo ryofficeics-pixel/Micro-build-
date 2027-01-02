@@ -1,0 +1,422 @@
+{
+ "dur": 42.1,
+ "out": "MICRO_BUILD_EP016.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   1,
+   90,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   8,
+   96,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "B",
+   20,
+   104,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   83,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   44,
+   65,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   747
+  ],
+  [
+   "r",
+   "fn",
+   "Y",
+   1,
+   78,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   56,
+   61
+  ],
+  [
+   42,
+   49,
+   57,
+   61
+  ],
+  [
+   47,
+   54,
+   57,
+   62
+  ],
+  [
+   40,
+   47,
+   56,
+   59
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Why does a falling coin speed up?",
+   [
+    [
+     "WHY DOES A FALLING COIN",
+     0
+    ],
+    [
+     "SPEED UP?",
+     1
+    ]
+   ]
+  ],
+  [
+   3.294,
+   "Spin it, and it tips over slowly.",
+   [
+    [
+     "SPIN IT, AND IT",
+     0
+    ],
+    [
+     "TIPS OVER SLOWLY.",
+     1
+    ]
+   ]
+  ],
+  [
+   6.478,
+   "But the lower it gets, the faster it goes.",
+   [
+    [
+     "BUT THE LOWER IT GETS,",
+     0
+    ],
+    [
+     "THE FASTER IT GOES.",
+     1
+    ]
+   ]
+  ],
+  [
+   9.975,
+   "Faster, and faster.",
+   [
+    [
+     "FASTER, AND FASTER.",
+     1
+    ]
+   ]
+  ],
+  [
+   12.746,
+   "Then, nothing.",
+   [
+    [
+     "THEN, NOTHING.",
+     1
+    ]
+   ]
+  ],
+  [
+   14.75,
+   "Here's why. A tilted coin touches the desk at just one point.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "A TILTED COIN",
+     0
+    ],
+    [
+     "TOUCHES THE DESK",
+     0
+    ],
+    [
+     "AT JUST ONE POINT.",
+     1
+    ]
+   ]
+  ],
+  [
+   19.028,
+   "Gravity keeps pulling it down. So that point must run around the rim to catch it.",
+   [
+    [
+     "GRAVITY KEEPS",
+     0
+    ],
+    [
+     "PULLING IT DOWN.",
+     0
+    ],
+    [
+     "SO THAT POINT MUST RUN",
+     0
+    ],
+    [
+     "AROUND THE RIM",
+     0
+    ],
+    [
+     "TO CATCH IT.",
+     1
+    ]
+   ]
+  ],
+  [
+   23.751,
+   "The flatter it lies, the faster it must run. From ten laps a second, to twenty four.",
+   [
+    [
+     "THE FLATTER IT LIES,",
+     0
+    ],
+    [
+     "THE FASTER IT MUST RUN.",
+     0
+    ],
+    [
+     "FROM 10 LAPS A SECOND,",
+     0
+    ],
+    [
+     "TO 24.",
+     1
+    ]
+   ]
+  ],
+  [
+   28.869,
+   "Rubbing and sound steal its energy, until it drops flat.",
+   [
+    [
+     "RUBBING AND SOUND",
+     0
+    ],
+    [
+     "STEAL ITS ENERGY,",
+     0
+    ],
+    [
+     "UNTIL IT DROPS FLAT.",
+     1
+    ]
+   ]
+  ],
+  [
+   32.502,
+   "A dropped pan lid does the same dance.",
+   [
+    [
+     "A DROPPED PAN LID",
+     0
+    ],
+    [
+     "DOES THE SAME DANCE.",
+     1
+    ]
+   ]
+  ],
+  [
+   35.008,
+   "Try it. Spin a coin, close your eyes, and listen to it speed up.",
+   [
+    [
+     "TRY IT.",
+     1
+    ],
+    [
+     "SPIN A COIN,",
+     0
+    ],
+    [
+     "CLOSE YOUR EYES,",
+     0
+    ],
+    [
+     "AND LISTEN TO IT",
+     1
+    ],
+    [
+     "SPEED UP.",
+     0
+    ]
+   ]
+  ],
+  [
+   39.939,
+   "What else could you spin?",
+   [
+    [
+     "WHAT ELSE",
+     1
+    ],
+    [
+     "COULD YOU SPIN?",
+     0
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   0.2,
+   {
+    "g": 0.25
+   }
+  ],
+  [
+   "whoosh",
+   3.0,
+   {}
+  ],
+  [
+   "whoosh",
+   6.2,
+   {}
+  ],
+  [
+   "whoosh",
+   9.667,
+   {}
+  ],
+  [
+   "whoosh",
+   12.433,
+   {}
+  ],
+  [
+   "thud",
+   14.183,
+   {
+    "g": 0.45
+   }
+  ],
+  [
+   "whoosh",
+   14.6,
+   {}
+  ],
+  [
+   "whoosh",
+   18.878,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   23.601,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "pop",
+   26.801,
+   {}
+  ],
+  [
+   "whoosh",
+   28.719,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "thud",
+   31.319,
+   {
+    "g": 0.4
+   }
+  ],
+  [
+   "whoosh",
+   32.352,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   34.858,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   39.5,
+   {}
+  ]
+ ]
+}

@@ -1,0 +1,402 @@
+{
+ "dur": 38.633,
+ "out": "MICRO_BUILD_EP171.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "X",
+   300,
+   70,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   102,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   120,
+   84,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   232,
+   96,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   350,
+   87,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   643
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   440,
+   77,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Why does this drink glow?",
+   [
+    [
+     "WHY DOES",
+     0
+    ],
+    [
+     "THIS DRINK GLOW?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.579,
+   "Two clear drinks: water, and tonic water.",
+   [
+    [
+     "TWO CLEAR DRINKS:",
+     0
+    ],
+    [
+     "WATER, AND TONIC WATER.",
+     1
+    ]
+   ]
+  ],
+  [
+   5.974,
+   "Switch on a purple lamp... whoa!",
+   [
+    [
+     "SWITCH ON",
+     0
+    ],
+    [
+     "A PURPLE LAMP...",
+     0
+    ],
+    [
+     "WHOA!",
+     1
+    ]
+   ]
+  ],
+  [
+   8.78,
+   "The tonic shines blue! The water doesn't.",
+   [
+    [
+     "THE TONIC SHINES BLUE!",
+     0
+    ],
+    [
+     "THE WATER DOESN'T.",
+     1
+    ]
+   ]
+  ],
+  [
+   11.974,
+   "Lamp off... the glow is gone.",
+   [
+    [
+     "LAMP OFF...",
+     0
+    ],
+    [
+     "THE GLOW IS GONE.",
+     1
+    ]
+   ]
+  ],
+  [
+   14.783,
+   "Here's why. This lamp also sends light that you can't see.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "THIS LAMP SENDS LIGHT",
+     0
+    ],
+    [
+     "THAT YOU CAN'T SEE.",
+     1
+    ]
+   ]
+  ],
+  [
+   19.095,
+   "It's called ultraviolet. It has more energy than violet.",
+   [
+    [
+     "IT'S ULTRAVIOLET:",
+     0
+    ],
+    [
+     "MORE ENERGY THAN VIOLET.",
+     1
+    ]
+   ]
+  ],
+  [
+   22.978,
+   "Tonic has quinine in it. Quinine soaks up that light.",
+   [
+    [
+     "TONIC HAS QUININE.",
+     0
+    ],
+    [
+     "IT SOAKS UP THAT LIGHT.",
+     1
+    ]
+   ]
+  ],
+  [
+   26.976,
+   "It keeps a little energy, and gives the rest back as blue.",
+   [
+    [
+     "IT KEEPS A LITTLE ENERGY.",
+     0
+    ],
+    [
+     "THE REST COMES OUT BLUE.",
+     1
+    ]
+   ]
+  ],
+  [
+   30.582,
+   "Plain water has nothing that can do this.",
+   [
+    [
+     "PLAIN WATER",
+     0
+    ],
+    [
+     "CAN'T DO THIS.",
+     1
+    ]
+   ]
+  ],
+  [
+   33.022,
+   "White shirts and many bank notes use the same trick.",
+   [
+    [
+     "WHITE SHIRTS",
+     0
+    ],
+    [
+     "AND BANK NOTES",
+     0
+    ],
+    [
+     "USE THE SAME TRICK.",
+     1
+    ]
+   ]
+  ],
+  [
+   36.438,
+   "What else glows at your house?",
+   [
+    [
+     "WHAT ELSE GLOWS",
+     0
+    ],
+    [
+     "AT YOUR HOUSE?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   2.333,
+   {}
+  ],
+  [
+   "whoosh",
+   5.733,
+   {}
+  ],
+  [
+   "step",
+   7.033,
+   {
+    "g": 0.35
+   }
+  ],
+  [
+   "chime",
+   7.4,
+   {
+    "f": 523,
+    "g": 0.22
+   }
+  ],
+  [
+   "whoosh",
+   8.533,
+   {}
+  ],
+  [
+   "whoosh",
+   11.733,
+   {}
+  ],
+  [
+   "step",
+   12.567,
+   {
+    "g": 0.35
+   }
+  ],
+  [
+   "whoosh",
+   14.633,
+   {}
+  ],
+  [
+   "whoosh",
+   18.945,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   22.828,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   26.826,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   30.432,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   32.872,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   36.067,
+   {}
+  ],
+  [
+   "step",
+   36.133,
+   {
+    "g": 0.3
+   }
+  ]
+ ],
+ "capy": {}
+}

@@ -1,0 +1,416 @@
+{
+ "dur": 45.1,
+ "out": "MICRO_BUILD_EP091.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   20,
+   71,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   20,
+   111,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   24,
+   108,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   140,
+   85,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   164,
+   96,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   802
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   110,
+   80,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Why doesn't a crane just fall over?",
+   [
+    [
+     "WHY DOESN'T A CRANE",
+     0
+    ],
+    [
+     "FALL OVER?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.548,
+   "The load rolls out. And the crane stays perfectly level.",
+   [
+    [
+     "THE LOAD ROLLS OUT.",
+     0
+    ],
+    [
+     "STILL LEVEL!",
+     1
+    ]
+   ]
+  ],
+  [
+   6.25,
+   "See why? Behind it, heavy iron moves out, too.",
+   [
+    [
+     "SEE WHY?",
+     0
+    ],
+    [
+     "IRON MOVES OUT,",
+     1
+    ],
+    [
+     "TOO.",
+     0
+    ]
+   ]
+  ],
+  [
+   9.853,
+   "Now only the load goes on. Too far!",
+   [
+    [
+     "NOW ONLY THE LOAD",
+     0
+    ],
+    [
+     "GOES ON...",
+     0
+    ],
+    [
+     "TOO FAR!",
+     1
+    ]
+   ]
+  ],
+  [
+   12.681,
+   "Same weight. Just a little farther out.",
+   [
+    [
+     "SAME WEIGHT.",
+     0
+    ],
+    [
+     "JUST FARTHER OUT.",
+     1
+    ]
+   ]
+  ],
+  [
+   15.85,
+   "Here's why. What counts is the weight, times how far out it is.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "WEIGHT TIMES",
+     0
+    ],
+    [
+     "DISTANCE.",
+     1
+    ]
+   ]
+  ],
+  [
+   20.456,
+   "Physicists call that torque. It's how hard something tries to turn you.",
+   [
+    [
+     "THAT'S TORQUE:",
+     0
+    ],
+    [
+     "IT TRIES TO TURN IT.",
+     1
+    ]
+   ]
+  ],
+  [
+   24.632,
+   "So three times the weight balances at a third of the distance.",
+   [
+    [
+     "3 TIMES THE WEIGHT,",
+     0
+    ],
+    [
+     "A THIRD OF",
+     1
+    ],
+    [
+     "THE DISTANCE.",
+     0
+    ]
+   ]
+  ],
+  [
+   28.312,
+   "Move the load out, and its torque grows. The iron has to follow.",
+   [
+    [
+     "LOAD GOES OUT,",
+     0
+    ],
+    [
+     "TORQUE GROWS.",
+     0
+    ],
+    [
+     "IRON FOLLOWS.",
+     1
+    ]
+   ]
+  ],
+  [
+   32.829,
+   "Real tower cranes have a fixed block, and a strong base that takes the rest.",
+   [
+    [
+     "REAL CRANES:",
+     0
+    ],
+    [
+     "A FIXED BLOCK",
+     0
+    ],
+    [
+     "AND A STRONG BASE.",
+     1
+    ]
+   ]
+  ],
+  [
+   37.527,
+   "That's why every crane has a limit. The farther out, the less it may lift.",
+   [
+    [
+     "FARTHER OUT?",
+     0
+    ],
+    [
+     "IT MAY LIFT LESS.",
+     1
+    ]
+   ]
+  ],
+  [
+   42.745,
+   "Where do you see this on a playground?",
+   [
+    [
+     "WHERE'S THIS ON",
+     0
+    ],
+    [
+     "A PLAYGROUND?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   2.367,
+   {}
+  ],
+  [
+   "hum",
+   2.467,
+   {
+    "f": 120,
+    "d": 3.0,
+    "g": 0.35
+   }
+  ],
+  [
+   "whoosh",
+   6.067,
+   {}
+  ],
+  [
+   "hum",
+   6.167,
+   {
+    "f": 120,
+    "d": 2.8,
+    "g": 0.35
+   }
+  ],
+  [
+   "whoosh",
+   9.667,
+   {}
+  ],
+  [
+   "thud",
+   11.567,
+   {
+    "g": 0.6
+   }
+  ],
+  [
+   "whoosh",
+   12.5,
+   {}
+  ],
+  [
+   "thud",
+   13.6,
+   {
+    "g": 0.5
+   }
+  ],
+  [
+   "whoosh",
+   15.7,
+   {}
+  ],
+  [
+   "whoosh",
+   20.306,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   24.482,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   28.162,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   32.679,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   37.377,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   42.433,
+   {}
+  ]
+ ]
+}

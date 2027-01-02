@@ -1,0 +1,381 @@
+{
+ "dur": 48.2,
+ "out": "MICRO_BUILD_EP034.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "X",
+   8,
+   83,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "S",
+   14,
+   97,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "E",
+   34,
+   103,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "T",
+   8,
+   83,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "R",
+   66,
+   138,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   857
+  ],
+  [
+   "r",
+   "fn",
+   "T",
+   126,
+   85,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "One egg is raw. But which one?",
+   [
+    [
+     "ONE EGG IS RAW.",
+     0
+    ],
+    [
+     "BUT WHICH ONE?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.954,
+   "Luna has a test. Give both the same push.",
+   [
+    [
+     "LUNA'S TEST:",
+     0
+    ],
+    [
+     "THE SAME PUSH.",
+     1
+    ]
+   ]
+  ],
+  [
+   6.185,
+   "The left one spins. The right one just drags along.",
+   [
+    [
+     "LEFT ONE SPINS.",
+     0
+    ],
+    [
+     "RIGHT ONE DRAGS.",
+     1
+    ]
+   ]
+  ],
+  [
+   9.618,
+   "Now stop them both. And let go.",
+   [
+    [
+     "STOP THEM BOTH...",
+     0
+    ],
+    [
+     "AND LET GO.",
+     1
+    ]
+   ]
+  ],
+  [
+   12.38,
+   "Whoa! Bob's egg starts again, all by itself!",
+   [
+    [
+     "WHOA!",
+     0
+    ],
+    [
+     "IT STARTS AGAIN,",
+     0
+    ],
+    [
+     "ALL BY ITSELF!",
+     1
+    ]
+   ]
+  ],
+  [
+   16.95,
+   "So what's inside? A boiled egg is solid. Push the shell, and all of it turns.",
+   [
+    [
+     "WHAT'S INSIDE?",
+     0
+    ],
+    [
+     "BOILED = SOLID.",
+     0
+    ],
+    [
+     "IT ALL TURNS.",
+     1
+    ]
+   ]
+  ],
+  [
+   22.898,
+   "A raw egg is full of liquid. The shell turns, but the liquid lags behind, and holds it back.",
+   [
+    [
+     "RAW = LIQUID.",
+     0
+    ],
+    [
+     "THE LIQUID LAGS",
+     0
+    ],
+    [
+     "AND HOLDS IT BACK.",
+     1
+    ]
+   ]
+  ],
+  [
+   29.386,
+   "Half a second later, the raw egg is only half as fast.",
+   [
+    [
+     "HALF A SECOND LATER:",
+     0
+    ],
+    [
+     "HALF AS FAST.",
+     1
+    ]
+   ]
+  ],
+  [
+   33.516,
+   "And when you stop the shell, the liquid inside keeps turning. So it drags the shell along again.",
+   [
+    [
+     "STOP THE SHELL:",
+     0
+    ],
+    [
+     "THE LIQUID KEEPS GOING",
+     0
+    ],
+    [
+     "AND DRAGS IT ALONG.",
+     1
+    ]
+   ]
+  ],
+  [
+   40.104,
+   "Try it. Spin an egg, touch it for a second, and let go.",
+   [
+    [
+     "TRY IT:",
+     0
+    ],
+    [
+     "SPIN. TOUCH.",
+     0
+    ],
+    [
+     "LET GO.",
+     1
+    ]
+   ]
+  ],
+  [
+   45.679,
+   "So Bob's egg was the raw one!",
+   [
+    [
+     "BOB'S EGG",
+     0
+    ],
+    [
+     "WAS THE RAW ONE!",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   2.767,
+   {}
+  ],
+  [
+   "whoosh",
+   3.217,
+   {
+    "g": 0.14
+   }
+  ],
+  [
+   "whoosh",
+   6.0,
+   {}
+  ],
+  [
+   "whoosh",
+   9.433,
+   {}
+  ],
+  [
+   "step",
+   10.383,
+   {
+    "g": 0.2
+   }
+  ],
+  [
+   "whoosh",
+   12.2,
+   {}
+  ],
+  [
+   "chime",
+   13.1,
+   {
+    "f": 520,
+    "g": 0.2
+   }
+  ],
+  [
+   "whoosh",
+   16.8,
+   {}
+  ],
+  [
+   "whoosh",
+   22.748,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   29.236,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   33.366,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   39.954,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   45.367,
+   {}
+  ]
+ ],
+ "capy": {}
+}

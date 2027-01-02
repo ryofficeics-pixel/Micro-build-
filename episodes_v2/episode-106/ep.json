@@ -1,0 +1,436 @@
+{
+ "dur": 42.167,
+ "out": "MICRO_BUILD_EP106.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   150,
+   78,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   22,
+   92,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   148,
+   57,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   164,
+   85,
+   [
+    1.0,
+    1.07,
+    0.0,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   159,
+   105,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   749
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   160,
+   99,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Can you drop a coin without touching it?",
+   [
+    [
+     "CAN YOU DROP",
+     0
+    ],
+    [
+     "A COIN WITHOUT",
+     0
+    ],
+    [
+     "TOUCHING IT?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.887,
+   "Pull slowly, and the coin comes along.",
+   [
+    [
+     "PULL SLOWLY:",
+     0
+    ],
+    [
+     "THE COIN COMES ALONG.",
+     1
+    ]
+   ]
+  ],
+  [
+   5.952,
+   "Now jerk it away!",
+   [
+    [
+     "NOW...",
+     0
+    ],
+    [
+     "JERK IT AWAY!",
+     1
+    ]
+   ]
+  ],
+  [
+   7.843,
+   "Plop. Straight into the glass.",
+   [
+    [
+     "PLOP!",
+     1
+    ],
+    [
+     "INTO THE GLASS.",
+     0
+    ]
+   ]
+  ],
+  [
+   10.675,
+   "The card is over there. The coin hardly moved.",
+   [
+    [
+     "THE CARD IS GONE.",
+     0
+    ],
+    [
+     "THE COIN",
+     1
+    ],
+    [
+     "HARDLY MOVED.",
+     0
+    ]
+   ]
+  ],
+  [
+   14.05,
+   "Here's why. The coin is lazy. It stays where it is, unless something pushes it.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "THE COIN IS LAZY.",
+     0
+    ],
+    [
+     "IT STAYS PUT.",
+     1
+    ]
+   ]
+  ],
+  [
+   19.467,
+   "The only thing pushing it sideways is the card, rubbing underneath.",
+   [
+    [
+     "THE ONLY PUSH:",
+     0
+    ],
+    [
+     "THE CARD RUBS",
+     1
+    ],
+    [
+     "UNDERNEATH.",
+     0
+    ]
+   ]
+  ],
+  [
+   23.774,
+   "Pull slowly, and rubbing has plenty of time to bring the coin along.",
+   [
+    [
+     "SLOW PULL:",
+     0
+    ],
+    [
+     "RUBBING HAS TIME.",
+     1
+    ]
+   ]
+  ],
+  [
+   27.235,
+   "Jerk it, and the card is gone before the coin gets going.",
+   [
+    [
+     "QUICK JERK:",
+     0
+    ],
+    [
+     "NO TIME AT ALL.",
+     1
+    ]
+   ]
+  ],
+  [
+   30.647,
+   "Then nothing holds the coin up. So it falls straight down.",
+   [
+    [
+     "NOTHING HOLDS IT UP.",
+     0
+    ],
+    [
+     "IT FALLS",
+     1
+    ],
+    [
+     "STRAIGHT DOWN.",
+     0
+    ]
+   ]
+  ],
+  [
+   34.054,
+   "The tablecloth trick is the very same thing. Practice with plastic cups first!",
+   [
+    [
+     "THE TABLECLOTH TRICK",
+     0
+    ],
+    [
+     "IS THE SAME.",
+     0
+    ],
+    [
+     "USE PLASTIC CUPS!",
+     1
+    ]
+   ]
+  ],
+  [
+   39.268,
+   "How many coins could you stack on the card?",
+   [
+    [
+     "HOW MANY COINS",
+     0
+    ],
+    [
+     "COULD YOU STACK?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   0.6,
+   {
+    "d": 0.7,
+    "g": 0.28,
+    "f": 480
+   }
+  ],
+  [
+   "chime",
+   1.7,
+   {
+    "f": 520,
+    "g": 0.2
+   }
+  ],
+  [
+   "whoosh",
+   2.6,
+   {}
+  ],
+  [
+   "rustle",
+   2.9,
+   {
+    "d": 2.0,
+    "g": 0.25
+   }
+  ],
+  [
+   "whoosh",
+   5.667,
+   {}
+  ],
+  [
+   "whoosh",
+   6.317,
+   {
+    "d": 0.7,
+    "g": 0.3,
+    "f": 480
+   }
+  ],
+  [
+   "whoosh",
+   7.567,
+   {}
+  ],
+  [
+   "whoosh",
+   7.667,
+   {
+    "d": 0.6,
+    "g": 0.25,
+    "f": 480
+   }
+  ],
+  [
+   "chime",
+   8.8,
+   {
+    "f": 520,
+    "g": 0.22
+   }
+  ],
+  [
+   "whoosh",
+   10.4,
+   {}
+  ],
+  [
+   "whoosh",
+   13.9,
+   {}
+  ],
+  [
+   "whoosh",
+   19.317,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   23.624,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   27.085,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   30.497,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   33.904,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   38.867,
+   {}
+  ]
+ ],
+ "capy": {}
+}

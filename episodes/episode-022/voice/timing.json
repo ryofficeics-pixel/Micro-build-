@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "Why do short spans bend less?",
+  "raw": "Why do short spans bend less?",
+  "at": 0.15,
+  "dur": 2.019,
+  "end": 2.169,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "Two supports far apart, and the plank sags.",
+   "raw": "Two supports far apart, and the plank sags.",
+   "at": 0.4,
+   "dur": 2.88,
+   "end": 3.28,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "A long span bends too much.",
+   "raw": "A long span bends too much.",
+   "at": 5.3,
+   "dur": 1.773,
+   "end": 7.073,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Luna slides the supports closer together.",
+   "raw": "Luna slides the supports closer together.",
+   "at": 10.7,
+   "dur": 2.34,
+   "end": 13.04,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "A shorter span is stiffer.",
+   "raw": "A shorter span is stiffer.",
+   "at": 15.5,
+   "dur": 1.58,
+   "end": 17.08,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Same crate, same plank, different spans.",
+   "raw": "Same crate, same plank, different spans.",
+   "at": 20.5,
+   "dur": 2.6,
+   "end": 23.1,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "The long span sags; the short span holds.",
+   "raw": "The long span sags; the short span holds.",
+   "at": 25.5,
+   "dur": 3.044,
+   "end": 28.544,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "Closer supports, less bending.",
+   "raw": "Closer supports, less bending.",
+   "at": 32.5,
+   "dur": 1.7,
+   "end": 34.2,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Shorten the span.",
+   "raw": "Shorten the span.",
+   "at": 36.8,
+   "dur": 0.92,
+   "end": 37.72,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}

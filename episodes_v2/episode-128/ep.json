@@ -1,0 +1,424 @@
+{
+ "dur": 47.067,
+ "out": "MICRO_BUILD_EP128.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   196,
+   72,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   32,
+   111,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   146,
+   86,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   222,
+   86,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "R",
+   290,
+   95
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   882
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   330,
+   80,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Can a swing prove that the Earth turns?",
+   [
+    [
+     "CAN A SWING PROVE",
+     0
+    ],
+    [
+     "THE EARTH TURNS?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.582,
+   "This ball swings along the red line. Now turn the table.",
+   [
+    [
+     "IT SWINGS ALONG",
+     0
+    ],
+    [
+     "THE RED LINE.",
+     0
+    ],
+    [
+     "NOW TURN",
+     1
+    ],
+    [
+     "THE TABLE.",
+     0
+    ]
+   ]
+  ],
+  [
+   6.287,
+   "The table turns. The swing doesn't care!",
+   [
+    [
+     "THE TABLE TURNS.",
+     0
+    ],
+    [
+     "THE SWING",
+     1
+    ],
+    [
+     "DOESN'T CARE!",
+     0
+    ]
+   ]
+  ],
+  [
+   9.149,
+   "Look: it swings right across the line.",
+   [
+    [
+     "LOOK:",
+     0
+    ],
+    [
+     "ACROSS THE LINE!",
+     1
+    ]
+   ]
+  ],
+  [
+   12.014,
+   "Ride along, and the swing seems to turn.",
+   [
+    [
+     "RIDE ALONG,",
+     0
+    ],
+    [
+     "AND THE SWING",
+     1
+    ],
+    [
+     "SEEMS TO TURN.",
+     0
+    ]
+   ]
+  ],
+  [
+   15.15,
+   "Here's why. The thread only pulls toward the middle. Nothing pushes the ball sideways.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "NOTHING PUSHES",
+     1
+    ],
+    [
+     "IT SIDEWAYS.",
+     0
+    ]
+   ]
+  ],
+  [
+   20.648,
+   "So the swing keeps its direction, whatever the floor below is doing.",
+   [
+    [
+     "THE SWING KEEPS",
+     0
+    ],
+    [
+     "ITS DIRECTION.",
+     1
+    ]
+   ]
+  ],
+  [
+   24.552,
+   "The Earth is a table like that. We ride along, so we see the swing turn.",
+   [
+    [
+     "THE EARTH TURNS.",
+     0
+    ],
+    [
+     "WE RIDE ALONG.",
+     1
+    ]
+   ]
+  ],
+  [
+   28.691,
+   "In Paris, in 1851, people watched it: eleven degrees every hour.",
+   [
+    [
+     "PARIS, 1851:",
+     0
+    ],
+    [
+     "11° EVERY HOUR.",
+     1
+    ]
+   ]
+  ],
+  [
+   34.463,
+   "At the North Pole, one full turn a day. At the equator, none at all.",
+   [
+    [
+     "POLE: 1 TURN A DAY.",
+     0
+    ],
+    [
+     "EQUATOR: NONE.",
+     1
+    ]
+   ]
+  ],
+  [
+   39.495,
+   "Try it. Swing a key on a string, and slowly turn on an office chair.",
+   [
+    [
+     "TRY IT:",
+     0
+    ],
+    [
+     "A KEY ON A STRING,",
+     0
+    ],
+    [
+     "A TURNING CHAIR.",
+     1
+    ]
+   ]
+  ],
+  [
+   44.711,
+   "Which way would it turn in Australia?",
+   [
+    [
+     "WHICH WAY WOULD IT",
+     0
+    ],
+    [
+     "TURN IN AUSTRALIA?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "hum",
+   0.2,
+   {
+    "f": 120,
+    "d": 2.4,
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   2.4,
+   {}
+  ],
+  [
+   "whoosh",
+   2.7,
+   {
+    "d": 0.8,
+    "g": 0.16,
+    "f": 320
+   }
+  ],
+  [
+   "whoosh",
+   6.1,
+   {}
+  ],
+  [
+   "hum",
+   6.2,
+   {
+    "f": 120,
+    "d": 2.8,
+    "g": 0.35
+   }
+  ],
+  [
+   "whoosh",
+   8.967,
+   {}
+  ],
+  [
+   "hum",
+   9.067,
+   {
+    "f": 130,
+    "d": 2.6,
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   11.833,
+   {}
+  ],
+  [
+   "hum",
+   11.933,
+   {
+    "f": 120,
+    "d": 3.0,
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   15.0,
+   {}
+  ],
+  [
+   "whoosh",
+   20.498,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   24.402,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   28.541,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   34.313,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   39.345,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   44.4,
+   {}
+  ]
+ ],
+ "capy": {}
+}

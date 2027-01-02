@@ -1,0 +1,476 @@
+{
+ "dur": 48.2,
+ "out": "MICRO_BUILD_EP033.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "X",
+   26,
+   83,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "L",
+   40,
+   79,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "N",
+   40,
+   100,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "F",
+   52,
+   89,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "T",
+   8,
+   66,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   52,
+   99,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   869
+  ],
+  [
+   "r",
+   "fn",
+   "T",
+   110,
+   61,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Why does only the last ball jump?",
+   [
+    [
+     "WHY DOES ONLY",
+     0
+    ],
+    [
+     "THE LAST BALL JUMP?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.955,
+   "Whoa! Luna didn't see that coming.",
+   [
+    [
+     "WHOA!",
+     0
+    ],
+    [
+     "SHE DIDN'T SEE",
+     1
+    ],
+    [
+     "THAT COMING.",
+     1
+    ]
+   ]
+  ],
+  [
+   5.588,
+   "And the three in the middle? They hardly move at all.",
+   [
+    [
+     "THE THREE IN THE MIDDLE?",
+     0
+    ],
+    [
+     "THEY HARDLY MOVE!",
+     1
+    ]
+   ]
+  ],
+  [
+   8.917,
+   "Bob lets go of one, and only one comes out.",
+   [
+    [
+     "ONE IN.",
+     0
+    ],
+    [
+     "ONLY ONE OUT.",
+     1
+    ]
+   ]
+  ],
+  [
+   11.881,
+   "So Luna tries two balls.",
+   [
+    [
+     "LUNA'S IDEA:",
+     0
+    ],
+    [
+     "TRY TWO!",
+     1
+    ]
+   ]
+  ],
+  [
+   14.085,
+   "Two in, two out. Every single time!",
+   [
+    [
+     "TWO IN.",
+     0
+    ],
+    [
+     "TWO OUT!",
+     1
+    ]
+   ]
+  ],
+  [
+   17.35,
+   "So what happened? A hit passes from ball to ball, like a push down a line.",
+   [
+    [
+     "WHAT HAPPENED?",
+     0
+    ],
+    [
+     "THE HIT PASSES",
+     0
+    ],
+    [
+     "FROM BALL TO BALL.",
+     1
+    ]
+   ]
+  ],
+  [
+   22.968,
+   "Each ball hands its push on, and stops. But the last one has nobody to give it to. So it flies.",
+   [
+    [
+     "EACH ONE HANDS IT ON.",
+     0
+    ],
+    [
+     "THE LAST ONE",
+     0
+    ],
+    [
+     "HAS NOBODY LEFT.",
+     1
+    ]
+   ]
+  ],
+  [
+   30.183,
+   "Why not one ball, twice as fast? That would need double the energy. And nobody paid for that.",
+   [
+    [
+     "ONE BALL, TWICE AS FAST?",
+     0
+    ],
+    [
+     "DOUBLE THE ENERGY.",
+     0
+    ],
+    [
+     "NOBODY PAID FOR THAT.",
+     1
+    ]
+   ]
+  ],
+  [
+   36.793,
+   "So two in always means two out.",
+   [
+    [
+     "SO TWO IN",
+     0
+    ],
+    [
+     "MEANS TWO OUT.",
+     1
+    ]
+   ]
+  ],
+  [
+   39.875,
+   "Try it with coins. Line up five, touching, and slide one into the end.",
+   [
+    [
+     "TRY IT:",
+     0
+    ],
+    [
+     "LINE UP COINS.",
+     0
+    ],
+    [
+     "SLIDE ONE IN.",
+     1
+    ]
+   ]
+  ],
+  [
+   46.478,
+   "What if you drop three?",
+   [
+    [
+     "WHAT IF YOU",
+     0
+    ],
+    [
+     "DROP THREE?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "thud",
+   1.07,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   2.767,
+   {}
+  ],
+  [
+   "thud",
+   3.367,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   5.4,
+   {}
+  ],
+  [
+   "thud",
+   6.0,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "thud",
+   7.1,
+   {
+    "g": 0.25
+   }
+  ],
+  [
+   "thud",
+   8.23,
+   {
+    "g": 0.25
+   }
+  ],
+  [
+   "whoosh",
+   8.733,
+   {}
+  ],
+  [
+   "thud",
+   8.933,
+   {
+    "g": 0.25
+   }
+  ],
+  [
+   "thud",
+   10.033,
+   {
+    "g": 0.25
+   }
+  ],
+  [
+   "whoosh",
+   11.7,
+   {}
+  ],
+  [
+   "thud",
+   13.5,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   13.9,
+   {}
+  ],
+  [
+   "thud",
+   14.23,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "thud",
+   15.37,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "chime",
+   15.9,
+   {
+    "f": 520,
+    "g": 0.16
+   }
+  ],
+  [
+   "thud",
+   16.47,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   17.2,
+   {}
+  ],
+  [
+   "whoosh",
+   22.818,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   30.033,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   36.643,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   39.725,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   46.167,
+   {}
+  ]
+ ],
+ "capy": {}
+}

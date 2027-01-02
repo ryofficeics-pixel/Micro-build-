@@ -1,0 +1,419 @@
+{
+ "dur": 47.533,
+ "out": "MICRO_BUILD_EP109.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   79,
+   79,
+   [
+    1.0,
+    1.063,
+    0.606,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   16,
+   98,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   209,
+   97,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   269,
+   80,
+   [
+    1.0,
+    1.07,
+    0.0,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   270,
+   73,
+   [
+    1.0,
+    1.063,
+    0.606,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   910
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   217,
+   89,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "What really holds a suction cup on?",
+   [
+    [
+     "WHAT REALLY HOLDS",
+     0
+    ],
+    [
+     "A SUCTION CUP ON?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.881,
+   "Lift the edge, just a tiny bit. Pop!",
+   [
+    [
+     "LIFT THE EDGE.",
+     0
+    ],
+    [
+     "JUST A TINY BIT.",
+     0
+    ],
+    [
+     "POP!",
+     1
+    ]
+   ]
+  ],
+  [
+   6.138,
+   "A new one. Push it flat, then let go.",
+   [
+    [
+     "A NEW ONE.",
+     0
+    ],
+    [
+     "PUSH IT FLAT,",
+     1
+    ],
+    [
+     "THEN LET GO.",
+     0
+    ]
+   ]
+  ],
+  [
+   9.377,
+   "A whole pound. No glue.",
+   [
+    [
+     "A WHOLE POUND.",
+     0
+    ],
+    [
+     "NO GLUE.",
+     1
+    ]
+   ]
+  ],
+  [
+   12.043,
+   "And nothing inside pulls.",
+   [
+    [
+     "NOTHING INSIDE PULLS.",
+     1
+    ]
+   ]
+  ],
+  [
+   14.383,
+   "Here's why. Pushing the cup flat squeezes most of the air out.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "PUSH IT FLAT:",
+     0
+    ],
+    [
+     "THE AIR GOES OUT.",
+     1
+    ]
+   ]
+  ],
+  [
+   18.943,
+   "Then the rubber springs back a little. The bit of air left inside has more room, and pushes less.",
+   [
+    [
+     "THE RUBBER",
+     0
+    ],
+    [
+     "SPRINGS BACK.",
+     0
+    ],
+    [
+     "AIR INSIDE",
+     1
+    ],
+    [
+     "PUSHES LESS.",
+     0
+    ]
+   ]
+  ],
+  [
+   25.075,
+   "But the air outside pushes as hard as ever. It presses the cup onto the glass.",
+   [
+    [
+     "AIR OUTSIDE PUSHES",
+     0
+    ],
+    [
+     "AS HARD AS EVER.",
+     1
+    ]
+   ]
+  ],
+  [
+   29.935,
+   "Fifteen pounds on every square inch! Air is that strong.",
+   [
+    [
+     "15 POUNDS",
+     0
+    ],
+    [
+     "ON EVERY",
+     1
+    ],
+    [
+     "SQUARE INCH!",
+     0
+    ]
+   ]
+  ],
+  [
+   33.935,
+   "Lift the edge, and air rushes in. Now both sides push the same, and it falls.",
+   [
+    [
+     "LIFT THE EDGE:",
+     0
+    ],
+    [
+     "AIR RUSHES IN.",
+     0
+    ],
+    [
+     "BOTH SIDES EQUAL.",
+     1
+    ]
+   ]
+  ],
+  [
+   40.075,
+   "So on the Moon, with no air around, a suction cup wouldn't stick at all.",
+   [
+    [
+     "ON THE MOON?",
+     0
+    ],
+    [
+     "IT WOULDN'T STICK.",
+     1
+    ]
+   ]
+  ],
+  [
+   44.939,
+   "Why does it hold better when it's wet?",
+   [
+    [
+     "WHY DOES IT",
+     0
+    ],
+    [
+     "HOLD BETTER",
+     0
+    ],
+    [
+     "WHEN IT'S WET?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "pop",
+   0.633,
+   {
+    "f": 260,
+    "g": 0.4
+   }
+  ],
+  [
+   "thud",
+   1.133,
+   {
+    "g": 0.4
+   }
+  ],
+  [
+   "whoosh",
+   2.633,
+   {}
+  ],
+  [
+   "pop",
+   5.367,
+   {
+    "f": 260,
+    "g": 0.45
+   }
+  ],
+  [
+   "whoosh",
+   5.9,
+   {}
+  ],
+  [
+   "rustle",
+   6.5,
+   {
+    "g": 0.25
+   }
+  ],
+  [
+   "whoosh",
+   9.133,
+   {}
+  ],
+  [
+   "whoosh",
+   11.8,
+   {}
+  ],
+  [
+   "whoosh",
+   14.233,
+   {}
+  ],
+  [
+   "whoosh",
+   18.793,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   24.925,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   29.785,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   33.785,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   39.925,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   44.567,
+   {}
+  ]
+ ],
+ "capy": {}
+}

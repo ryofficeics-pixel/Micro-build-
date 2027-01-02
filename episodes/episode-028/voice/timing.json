@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "Why do race cars sit low?",
+  "raw": "Why do race cars sit low?",
+  "at": 0.15,
+  "dur": 1.532,
+  "end": 1.682,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "A tall, boxy shape tips on a tilt.",
+   "raw": "A tall, boxy shape tips on a tilt.",
+   "at": 0.4,
+   "dur": 2.194,
+   "end": 2.594,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "A tall shape tips easily.",
+   "raw": "A tall shape tips easily.",
+   "at": 5.3,
+   "dur": 1.74,
+   "end": 7.04,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Max builds a low, flat one.",
+   "raw": "Max builds a low, flat one.",
+   "at": 10.7,
+   "dur": 1.928,
+   "end": 12.628,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "Low shapes tip much later.",
+   "raw": "Low shapes tip much later.",
+   "at": 15.5,
+   "dur": 1.575,
+   "end": 17.075,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Same width, two heights.",
+   "raw": "Same width, two heights.",
+   "at": 20.5,
+   "dur": 1.604,
+   "end": 22.104,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "The tall block falls; the low one holds.",
+   "raw": "The tall block falls; the low one holds.",
+   "at": 25.5,
+   "dur": 2.798,
+   "end": 28.298,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "That's why race cars sit low.",
+   "raw": "That's why race cars sit low.",
+   "at": 32.5,
+   "dur": 1.736,
+   "end": 34.236,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Stay low, stay safe.",
+   "raw": "Stay low, stay safe.",
+   "at": 36.8,
+   "dur": 1.416,
+   "end": 38.216,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}

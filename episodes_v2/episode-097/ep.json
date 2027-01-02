@@ -1,0 +1,433 @@
+{
+ "dur": 44.333,
+ "out": "MICRO_BUILD_EP097.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   150,
+   97,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   12,
+   113,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   118,
+   45,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   186,
+   95,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   210,
+   89,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   814
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   150,
+   77,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Upside down. Why doesn't the water fall out?",
+   [
+    [
+     "UPSIDE DOWN!",
+     0
+    ],
+    [
+     "WHY DOESN'T",
+     1
+    ],
+    [
+     "IT FALL OUT?",
+     0
+    ]
+   ]
+  ],
+  [
+   3.423,
+   "Watch it from the start. A push. A bigger push.",
+   [
+    [
+     "FROM THE START.",
+     0
+    ],
+    [
+     "A PUSH.",
+     0
+    ],
+    [
+     "A BIGGER PUSH.",
+     1
+    ]
+   ]
+  ],
+  [
+   7.239,
+   "And over the top!",
+   [
+    [
+     "OVER THE TOP!",
+     1
+    ]
+   ]
+  ],
+  [
+   8.68,
+   "Look at the water. It stays flat against the cup.",
+   [
+    [
+     "LOOK AT THE WATER.",
+     0
+    ],
+    [
+     "FLAT AGAINST",
+     1
+    ],
+    [
+     "THE CUP.",
+     0
+    ]
+   ]
+  ],
+  [
+   11.849,
+   "Not one drop. As long as it's fast enough.",
+   [
+    [
+     "NOT ONE DROP.",
+     1
+    ],
+    [
+     "IF IT'S FAST ENOUGH.",
+     0
+    ]
+   ]
+  ],
+  [
+   14.783,
+   "Here's why. Moving water wants to go straight on.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "WATER WANTS TO",
+     0
+    ],
+    [
+     "GO STRAIGHT ON.",
+     1
+    ]
+   ]
+  ],
+  [
+   17.943,
+   "But the cup turns the corner. Its floor keeps pushing the water inward.",
+   [
+    [
+     "THE CUP TURNS.",
+     0
+    ],
+    [
+     "ITS FLOOR PUSHES",
+     1
+    ],
+    [
+     "THE WATER INWARD.",
+     0
+    ]
+   ]
+  ],
+  [
+   22.283,
+   "At the top, gravity does pull the water down. And it really is falling!",
+   [
+    [
+     "AT THE TOP",
+     0
+    ],
+    [
+     "THE WATER IS",
+     1
+    ],
+    [
+     "FALLING!",
+     0
+    ]
+   ]
+  ],
+  [
+   27.408,
+   "But the cup curves down even faster than the water can fall. So it never gets out.",
+   [
+    [
+     "THE CUP CURVES DOWN",
+     0
+    ],
+    [
+     "FASTER THAN",
+     1
+    ],
+    [
+     "WATER CAN FALL.",
+     0
+    ]
+   ]
+  ],
+  [
+   32.555,
+   "Too slow, and the water falls faster than the cup. Then you get wet.",
+   [
+    [
+     "TOO SLOW?",
+     0
+    ],
+    [
+     "YOU GET WET.",
+     1
+    ]
+   ]
+  ],
+  [
+   37.22,
+   "For a bucket on your arm, one swing around must take less than two seconds.",
+   [
+    [
+     "BUCKET ON YOUR ARM?",
+     0
+    ],
+    [
+     "ONE TURN IN UNDER",
+     1
+    ],
+    [
+     "2 SECONDS.",
+     0
+    ]
+   ]
+  ],
+  [
+   42.075,
+   "Would you dare to try it over your head?",
+   [
+    [
+     "WOULD YOU DARE",
+     0
+    ],
+    [
+     "TO TRY IT?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   0.2,
+   {
+    "d": 1.4,
+    "g": 0.22,
+    "f": 420
+   }
+  ],
+  [
+   "whoosh",
+   3.233,
+   {}
+  ],
+  [
+   "whoosh",
+   4.333,
+   {
+    "d": 1.0,
+    "g": 0.14,
+    "f": 360
+   }
+  ],
+  [
+   "whoosh",
+   5.833,
+   {
+    "d": 1.2,
+    "g": 0.2,
+    "f": 400
+   }
+  ],
+  [
+   "whoosh",
+   7.0,
+   {}
+  ],
+  [
+   "whoosh",
+   7.4,
+   {
+    "d": 1.6,
+    "g": 0.25,
+    "f": 440
+   }
+  ],
+  [
+   "whoosh",
+   8.5,
+   {}
+  ],
+  [
+   "whoosh",
+   11.667,
+   {}
+  ],
+  [
+   "whoosh",
+   11.967,
+   {
+    "d": 1.6,
+    "g": 0.2,
+    "f": 420
+   }
+  ],
+  [
+   "whoosh",
+   14.633,
+   {}
+  ],
+  [
+   "whoosh",
+   17.793,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   22.133,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   27.258,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   32.405,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   37.07,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   41.767,
+   {}
+  ]
+ ]
+}

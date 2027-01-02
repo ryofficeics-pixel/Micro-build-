@@ -1,0 +1,17 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const BL='#2f6fd0',BR='#d9a033';
+const mi=(x,y,s)=>{s=s||1;disc(x,y,19*s,'#9cc3f5',INK,5);line([[x-9*s,y],[x+9*s,y]],INK,5)};
+const man=(x,y)=>{disc(x,y-330,62,'#f1c8a0',INK,10);line([[x,y-262],[x,y-120]],INK,92);line([[x,y-262],[x,y-120]],'#6fa06a',70);for(const s of[-1,1])line([[x+s*20,y-90],[x+s*34,y-6]],INK,38)};
+const zig=(a,b,y,seed,w,c)=>{let P=[[a,y]];for(let i=1;i<9;i++)P.push([a+(b-a)*i/9,y+(((i*7+seed*5)%9)-4)*13]);P.push([b,y]);line(P,INK,w+12);line(P,c||'#ffe14d',w)};
+const knob=()=>{rect(80,560,120,660,'#8a5a34',10,INK,11);rect(196,850,70,60,BR,6,INK,10);disc(330,880,96,BR,INK,12)};
+const ball=(x,n)=>{disc(x,880,96,'#e9edf0',INK,12);for(let i=0;i<n;i++){let a=i*2.4,q=20+i*7;mi(x+Math.min(66,q)*Math.cos(a),880+Math.min(66,q)*Math.sin(a),.8)}};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('SHOES RUB THEM OFF',S(0,.3,R));rect(80,1130,920,90,'#b5524a',10,INK,11);for(let i=0;i<30;i++)line([[95+i*31,1130],[88+i*31,1104]],'#b5524a',9);let u=k(.05,.85),x=230+560*u;man(x,1108+8*Math.abs(Math.sin(r*7)));for(let i=0;i<9;i++){let q=Math.max(0,Math.min(1,(u*10-i-.4)*1.2));al(q,()=>mi(x+[-26,26,0,-26,26,0,-28,28,0][i],1108-110-[0,0,28,56,56,84,112,112,140][i]*1.05))}},
+ (r,d,k)=>{head('PILED UP = VOLTAGE',S(0,.4,r));let u=k(.05,.7);disc(540,880,220,'#e9edf0',INK,13);for(let i=0;i<14;i++)al(Math.max(0,Math.min(1,u*14-i)),()=>{let a=i*2.4,q=60*Math.sqrt(i+.3)*.88;mi(540+q*Math.cos(a)+4*Math.sin(r*9+i),880+q*Math.sin(a)+4*Math.cos(r*8+i))});for(let i=0;i<8;i++){let a=i*.785+.39;arrow(540+250*Math.cos(a),880+250*Math.sin(a),540+345*Math.cos(a),880+345*Math.sin(a),RED,20,k(.65,.8))}},
+ (r,d,k)=>{head('AIR IN THE WAY',S(0,.4,r));knob();ball(860,8);for(let j=0;j<4;j++)for(let i=0;i<4;i++)disc(480+i*80+5*Math.sin(r*4+i+j*2),760+j*80+5*Math.cos(r*5+i*2+j),20,'#fff',INK,6);txt('air',600,1120,60,INK)},
+ (r,d,k)=>{head('3,000 V PER MM',S(0,.4,r));knob();ball(860-210*k(.05,.5),8);let g=k(.05,.5);line([[430,1040],[762-210*g,1040]],INK,9);line([[430,1015],[430,1065]],INK,9);line([[762-210*g,1015],[762-210*g,1065]],INK,9);txt(Math.round(13-8*g)+' mm',596-105*g,1130,60,INK);if(r/d>.6)zig(426,554,880,Math.floor(r*2),15);al(k(.55,.62),()=>txt('15,000 V',760,700,72,RED))},
+ (r,d,k)=>{head('THE AIR GLOWS',S(0,.4,r));for(const s of[90,55]){X.save();X.globalAlpha=.25;zigG(s);X.restore()}zig(130,950,880,Math.floor(r*2),30);txt('hot!',540,1130,90,RED)},
+ (r,d,k)=>{let v=k(.55,.6);head(v<.5?'LIGHTNING':'USE A KEY',S(0,.4,r));al(1-v,()=>{for(const[x,y,s]of[[400,560,110],[540,520,140],[690,565,115]])disc(x,y,s,'#7d8791',INK,11);poly([[330,560],[760,560],[770,640],[320,640]],'#7d8791');line([[330,668],[760,668]],INK,11);let P=[[560,670],[500,790],[590,800],[520,940],[600,950],[545,1100]];al(k(.08,.12),()=>{line(P,INK,34);line(P,'#ffe14d',20)});rect(120,1105,840,30,'#8dbb7a',6,INK,9)});al(k(.6,.66),()=>{knob();let x=880-150*k(.66,.8);line([[x-120,880],[x+40,880]],INK,38);line([[x-120,880],[x+40,880]],BR,20);line([[x-90,880],[x-90,924]],INK,22);line([[x-50,880],[x-50,918]],INK,22);disc(x+90,880,62,BR,INK,11);disc(x+90,880,24,'#f6f1e6',INK,8);if(k(.8,.82)>=1)zig(428,x-142,880,3,13)})}
+])}
+const zigG=w=>{line([[130,880],[950,880]],'#ffd34d',w*2)};
+</script>

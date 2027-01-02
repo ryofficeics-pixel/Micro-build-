@@ -1,0 +1,16 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const AI='#6a93ad',BR='#d9a540';
+const bell=(x,y,s,a=0)=>at(x,y,()=>{X.rotate(a);X.scale(s,s);X.beginPath();X.moveTo(-14,-96);X.quadraticCurveTo(-62,-92,-66,-20);X.quadraticCurveTo(-68,40,-98,66);X.lineTo(98,66);X.quadraticCurveTo(68,40,66,-20);X.quadraticCurveTo(62,-92,14,-96);X.closePath();X.fillStyle=BR;X.fill();X.strokeStyle=INK;X.lineWidth=10;X.stroke();disc(0,80,20,'#8a6a2a',INK,8);disc(0,-108,14,BR,INK,8)});
+const ear=(x,y,s)=>at(x,y,()=>{X.scale(s,s);X.beginPath();X.moveTo(-20,96);X.quadraticCurveTo(-46,60,-40,10);X.quadraticCurveTo(-74,-90,14,-104);X.quadraticCurveTo(84,-92,66,-10);X.quadraticCurveTo(56,30,34,50);X.quadraticCurveTo(20,104,-20,96);X.closePath();X.fillStyle='#e9b48e';X.fill();X.strokeStyle=INK;X.lineWidth=10;X.stroke();X.beginPath();X.arc(8,-34,38,2.6,6.6);X.stroke()});
+// balls in a row, the push runs from left to right
+const dots=(x0,x1,y0,ny,r,n,on=1)=>{for(let j=0;j<ny;j++)for(let i=0;i<n;i++){let x=x0+(x1-x0)*i/(n-1),a=on*S(0,.25,r*650/900-(x-x0)/900);disc(x+22*a*Math.sin(8*r-(x-x0)/58)+3*Math.sin(3*r+i*7+j*5),y0+j*66+3*Math.cos(4*r+i*5+j*3),15,AI,INK,4)}};
+const jar=(x,y,w,h)=>{X.beginPath();X.moveTo(x-w/2,y);X.lineTo(x-w/2,y-h+w/2);X.arc(x,y-h+w/2,w/2,Math.PI,0);X.lineTo(x+w/2,y);X.closePath();X.fillStyle='rgba(190,220,235,.35)';X.fill();X.strokeStyle=INK;X.lineWidth=10;X.stroke();rect(x-w/2-50,y,w+100,40,BR,8,INK,9)};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('THE BELL SHAKES',S(0,.3,R));let v=8*Math.sin(16*r);bell(300,820,1.7,.02*Math.sin(16*r));dots(520,960,590,8,r,8)},
+ (r,d,k)=>{head('BUMP, BUMP, BUMP',S(0,.4,r));let n=9,u=(r*1.5)%1.6*n/1.0;line([[120,868],[960,868]],INK,9);for(let i=0;i<n;i++){let b=Math.exp(-(((u-i)/.8)**2));disc(170+i*92+34*b,820,40,b>.4?YEL:AI,INK,8)}arrow(300,1010,780,1010,RED,16)},
+ (r,d,k)=>{head('TO YOUR EAR',S(0,.4,r));bell(190,830,1.15,.02*Math.sin(16*r));dots(340,800,700,5,r+1.2,10);ear(910,830,1.25)},
+ (r,d,k)=>{head('NOTHING TO BUMP',S(0,.4,r));jar(540,1150,620,680);let u=k(.05,.5);for(let i=0;i<34;i++){let x=270+540*((i*.618)%1),y=700+410*((i*.755)%1),q=cl(u*34-i);if(q<1&&Math.hypot(x-540,y-890)>170)al(1-q,()=>disc(x+4*Math.sin(4*r+i),y-40*q,15,AI,INK,4))}bell(540,890,1.25,.03*Math.sin(16*r))},
+ (r,d,k)=>{head('LIGHT GETS THROUGH',S(0,.4,r));jar(330,1090,440,560);bell(330,880,1.05,.03*Math.sin(16*r));for(let i=0;i<3;i++){let y=800+i*60,P=[],x1=470+320*k(.05+.05*i,.4+.05*i);for(let x=470;x<=x1;x+=4)P.push([x,y+15*Math.sin(x/15-12*r)]);if(P.length>1)line(P,YEL,10)}at(890,860,()=>{X.beginPath();X.ellipse(0,0,92,52,0,0,7);X.fillStyle='#fff';X.fill();X.strokeStyle=INK;X.lineWidth=9;X.stroke();disc(-24,0,34,BLUE,INK,6);disc(-28,0,14,INK)})},
+ (r,d,k)=>{head('SILENT SPACE',S(0,.4,r));rect(110,520,860,700,'#141c33',30,INK,10);for(let i=0;i<30;i++)disc(140+800*((i*.618034)%1),550+640*((i*.754878)%1),3+1.5*Math.sin(3*r+i),'#fff');let u=S(0,1,(r%2.4)/1.6);for(let i=0;i<16;i++){let a=i*.3927,q=60+230*u*(i%2?.7:1);al(1-.75*u,()=>line([[540+q*.55*Math.cos(a),830+q*.55*Math.sin(a)],[540+q*Math.cos(a),830+q*Math.sin(a)]],i%2?YEL:RED,16))}disc(540,830,60*(1-u*.6),'#fff3c0',YEL,10);al(k(.35,.5),()=>txt('...',540,1150,110,'#cfd8e6'))}
+])}
+</script>

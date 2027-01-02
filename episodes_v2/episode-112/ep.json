@@ -1,0 +1,467 @@
+{
+ "dur": 42.033,
+ "out": "MICRO_BUILD_EP112.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   96,
+   68,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   103,
+   [
+    1.0,
+    1.07,
+    0.312,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   108,
+   86,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   122,
+   89,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   202,
+   90,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   745
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   142,
+   80,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Which bottle is empty first?",
+   [
+    [
+     "WHICH BOTTLE",
+     1
+    ],
+    [
+     "IS EMPTY FIRST?",
+     0
+    ]
+   ]
+  ],
+  [
+   2.53,
+   "Same water. The right one gets a swirl.",
+   [
+    [
+     "SAME WATER.",
+     0
+    ],
+    [
+     "THE RIGHT ONE",
+     1
+    ],
+    [
+     "GETS A SWIRL.",
+     0
+    ]
+   ]
+  ],
+  [
+   5.99,
+   "Left: glug, glug, glug.",
+   [
+    [
+     "LEFT:",
+     0
+    ],
+    [
+     "GLUG, GLUG,",
+     1
+    ],
+    [
+     "GLUG.",
+     0
+    ]
+   ]
+  ],
+  [
+   8.85,
+   "Right: a whirlpool, all the way down!",
+   [
+    [
+     "RIGHT:",
+     0
+    ],
+    [
+     "A WHIRLPOOL!",
+     1
+    ]
+   ]
+  ],
+  [
+   11.814,
+   "The whirlpool wins, by far.",
+   [
+    [
+     "THE WHIRLPOOL WINS,",
+     1
+    ],
+    [
+     "BY FAR.",
+     0
+    ]
+   ]
+  ],
+  [
+   14.683,
+   "Here's why. Water can only get out if air gets in to take its place.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "WATER OUT?",
+     0
+    ],
+    [
+     "AIR MUST COME IN.",
+     1
+    ]
+   ]
+  ],
+  [
+   19.143,
+   "In the first bottle, both squeeze through the same small hole. So they take turns.",
+   [
+    [
+     "ONE SMALL HOLE.",
+     0
+    ],
+    [
+     "THEY TAKE TURNS.",
+     1
+    ]
+   ]
+  ],
+  [
+   24.037,
+   "Swirl the water, and it swings outward, against the wall.",
+   [
+    [
+     "SWIRL IT:",
+     0
+    ],
+    [
+     "IT SWINGS OUT",
+     1
+    ],
+    [
+     "TO THE WALL.",
+     0
+    ]
+   ]
+  ],
+  [
+   28.103,
+   "That opens a tunnel, right down the middle.",
+   [
+    [
+     "A TUNNEL OPENS",
+     1
+    ],
+    [
+     "IN THE MIDDLE.",
+     0
+    ]
+   ]
+  ],
+  [
+   30.655,
+   "Now air goes up the middle, while water runs down around it. No more waiting!",
+   [
+    [
+     "AIR UP THE MIDDLE.",
+     0
+    ],
+    [
+     "WATER DOWN AROUND.",
+     0
+    ],
+    [
+     "NO WAITING!",
+     1
+    ]
+   ]
+  ],
+  [
+   35.602,
+   "Look for the same little whirlpool when you let the water out of your bathtub.",
+   [
+    [
+     "LOOK FOR IT",
+     0
+    ],
+    [
+     "IN YOUR BATHTUB.",
+     1
+    ]
+   ]
+  ],
+  [
+   39.78,
+   "Can you beat it with a straw?",
+   [
+    [
+     "CAN YOU BEAT IT",
+     0
+    ],
+    [
+     "WITH A STRAW?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "splash",
+   0.1,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   2.267,
+   {}
+  ],
+  [
+   "pop",
+   5.233,
+   {
+    "f": 300,
+    "g": 0.35
+   }
+  ],
+  [
+   "splash",
+   5.5,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   5.7,
+   {}
+  ],
+  [
+   "pop",
+   5.9,
+   {
+    "f": 170,
+    "g": 0.35
+   }
+  ],
+  [
+   "pop",
+   6.27,
+   {
+    "f": 180,
+    "g": 0.35
+   }
+  ],
+  [
+   "pop",
+   6.64,
+   {
+    "f": 165,
+    "g": 0.35
+   }
+  ],
+  [
+   "pop",
+   7.0,
+   {
+    "f": 175,
+    "g": 0.35
+   }
+  ],
+  [
+   "pop",
+   7.37,
+   {
+    "f": 170,
+    "g": 0.35
+   }
+  ],
+  [
+   "pop",
+   7.74,
+   {
+    "f": 180,
+    "g": 0.35
+   }
+  ],
+  [
+   "whoosh",
+   8.567,
+   {}
+  ],
+  [
+   "whoosh",
+   8.767,
+   {
+    "d": 2.6,
+    "g": 0.2,
+    "f": 380
+   }
+  ],
+  [
+   "whoosh",
+   11.533,
+   {}
+  ],
+  [
+   "splash",
+   11.733,
+   {
+    "g": 0.2
+   }
+  ],
+  [
+   "whoosh",
+   14.533,
+   {}
+  ],
+  [
+   "whoosh",
+   18.993,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   23.887,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   27.953,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   30.505,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   35.452,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   39.367,
+   {}
+  ]
+ ],
+ "capy": {}
+}

@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "Why do train rails have gaps?",
+  "raw": "Why do train rails have gaps?",
+  "at": 0.15,
+  "dur": 1.758,
+  "end": 1.908,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "A hot afternoon, and the rails glow.",
+   "raw": "A hot afternoon, and the rails glow.",
+   "at": 0.4,
+   "dur": 2.288,
+   "end": 2.688,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "Hot metal stretches longer.",
+   "raw": "Hot metal stretches longer.",
+   "at": 5.3,
+   "dur": 1.554,
+   "end": 6.854,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Max sets the next rails with a gap.",
+   "raw": "Max sets the next rails with a gap.",
+   "at": 10.7,
+   "dur": 2.237,
+   "end": 12.937,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "The gap soaks up the growth.",
+   "raw": "The gap soaks up the growth.",
+   "at": 15.5,
+   "dur": 1.384,
+   "end": 16.884,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Same heat on both tracks.",
+   "raw": "Same heat on both tracks.",
+   "at": 20.5,
+   "dur": 1.71,
+   "end": 22.21,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "The tight rails bow upward; the gapped ones stay flat.",
+   "raw": "The tight rails bow upward; the gapped ones stay flat.",
+   "at": 25.5,
+   "dur": 3.26,
+   "end": 28.76,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "That's why rails have gaps.",
+   "raw": "That's why rails have gaps.",
+   "at": 32.5,
+   "dur": 1.571,
+   "end": 34.071,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Room to expand.",
+   "raw": "Room to expand.",
+   "at": 36.8,
+   "dur": 1.079,
+   "end": 37.879,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}

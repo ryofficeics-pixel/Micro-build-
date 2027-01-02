@@ -1,0 +1,408 @@
+{
+ "dur": 43.7,
+ "out": "MICRO_BUILD_EP139.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "X",
+   156,
+   61,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   84,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   102,
+   106,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   238,
+   99,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   222,
+   90,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   795
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   330,
+   76,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "What makes a whip crack?",
+   [
+    [
+     "WHAT MAKES",
+     0
+    ],
+    [
+     "A WHIP CRACK?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.298,
+   "Thick at one end, thin at the other.",
+   [
+    [
+     "THICK AT ONE END,",
+     0
+    ],
+    [
+     "THIN AT THE OTHER.",
+     1
+    ]
+   ]
+  ],
+  [
+   5.102,
+   "The arm snaps over, and a loop runs down the whip.",
+   [
+    [
+     "THE ARM SNAPS OVER.",
+     0
+    ],
+    [
+     "A LOOP RUNS",
+     1
+    ],
+    [
+     "DOWN THE WHIP.",
+     1
+    ]
+   ]
+  ],
+  [
+   8.632,
+   "Crack! The tip breaks the sound barrier.",
+   [
+    [
+     "CRACK!",
+     0
+    ],
+    [
+     "THE TIP BREAKS",
+     0
+    ],
+    [
+     "THE SOUND BARRIER.",
+     1
+    ]
+   ]
+  ],
+  [
+   11.934,
+   "That bang is a tiny sonic boom!",
+   [
+    [
+     "THAT BANG IS",
+     0
+    ],
+    [
+     "A TINY SONIC BOOM!",
+     1
+    ]
+   ]
+  ],
+  [
+   14.817,
+   "Here's why. The arm gives the whip one big push of energy.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "ONE BIG PUSH",
+     1
+    ],
+    [
+     "OF ENERGY.",
+     1
+    ]
+   ]
+  ],
+  [
+   19.311,
+   "The energy runs down the whip in a loop. Behind it, the whip lies still.",
+   [
+    [
+     "THE LOOP CARRIES",
+     0
+    ],
+    [
+     "THE ENERGY.",
+     1
+    ]
+   ]
+  ],
+  [
+   24.079,
+   "But the whip gets thinner. Less and less leather has to carry it all.",
+   [
+    [
+     "THINNER, LIGHTER...",
+     0
+    ],
+    [
+     "SAME ENERGY.",
+     1
+    ]
+   ]
+  ],
+  [
+   28.096,
+   "So it has to go faster, and faster, and faster!",
+   [
+    [
+     "FASTER...",
+     0
+    ],
+    [
+     "AND FASTER!",
+     1
+    ]
+   ]
+  ],
+  [
+   31.516,
+   "At the tip it beats sound: more than 340 meters every second.",
+   [
+    [
+     "AT THE TIP:",
+     0
+    ],
+    [
+     "FASTER THAN SOUND.",
+     1
+    ]
+   ]
+  ],
+  [
+   36.409,
+   "The air can't get out of the way in time. It piles up, and bang!",
+   [
+    [
+     "THE AIR CAN'T MOVE",
+     0
+    ],
+    [
+     "OUT OF THE WAY.",
+     0
+    ],
+    [
+     "IT PILES UP. BANG!",
+     1
+    ]
+   ]
+  ],
+  [
+   41.558,
+   "Have you ever heard a real one?",
+   [
+    [
+     "HAVE YOU EVER",
+     0
+    ],
+    [
+     "HEARD A REAL ONE?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   2.033,
+   {}
+  ],
+  [
+   "whoosh",
+   4.833,
+   {}
+  ],
+  [
+   "whoosh",
+   5.5,
+   {
+    "g": 0.5,
+    "d": 1.6
+   }
+  ],
+  [
+   "whoosh",
+   8.367,
+   {}
+  ],
+  [
+   "pop",
+   8.633,
+   {
+    "f": 300,
+    "g": 0.7
+   }
+  ],
+  [
+   "thud",
+   8.633,
+   {
+    "g": 0.5
+   }
+  ],
+  [
+   "whoosh",
+   11.667,
+   {}
+  ],
+  [
+   "pop",
+   12.467,
+   {
+    "f": 300,
+    "g": 0.5
+   }
+  ],
+  [
+   "whoosh",
+   14.667,
+   {}
+  ],
+  [
+   "whoosh",
+   19.161,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   23.929,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   27.946,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   31.366,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   36.259,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   41.167,
+   {}
+  ]
+ ],
+ "capy": {}
+}

@@ -1,0 +1,427 @@
+{
+ "dur": 45.567,
+ "out": "MICRO_BUILD_EP074.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   100,
+   66,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   137,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   136,
+   76,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   210,
+   85,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   270,
+   73,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   851
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   240,
+   79,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Why does heat open a stuck jar?",
+   [
+    [
+     "WHY DOES HEAT",
+     0
+    ],
+    [
+     "OPEN A STUCK JAR?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.402,
+   "This lid is stuck. The weight pulls and pulls. Nothing.",
+   [
+    [
+     "THE LID IS STUCK.",
+     0
+    ],
+    [
+     "THE WEIGHT PULLS.",
+     0
+    ],
+    [
+     "NOTHING.",
+     1
+    ]
+   ]
+  ],
+  [
+   6.961,
+   "Now warm air. Only on the lid.",
+   [
+    [
+     "NOW WARM AIR.",
+     0
+    ],
+    [
+     "ONLY ON THE LID.",
+     1
+    ]
+   ]
+  ],
+  [
+   9.493,
+   "There. It's slipping. And turning.",
+   [
+    [
+     "IT'S SLIPPING.",
+     0
+    ],
+    [
+     "AND TURNING.",
+     1
+    ]
+   ]
+  ],
+  [
+   12.329,
+   "Open. Same weight as before.",
+   [
+    [
+     "OPEN.",
+     1
+    ],
+    [
+     "SAME WEIGHT.",
+     0
+    ]
+   ]
+  ],
+  [
+   14.717,
+   "Here's why. Almost everything grows a little when it gets warm.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "WARM THINGS",
+     0
+    ],
+    [
+     "GROW A LITTLE.",
+     1
+    ]
+   ]
+  ],
+  [
+   18.719,
+   "The steel lid is thin, so it warms up fast. The glass is thick, and stays cool.",
+   [
+    [
+     "THIN STEEL",
+     0
+    ],
+    [
+     "WARMS UP FAST.",
+     0
+    ],
+    [
+     "THICK GLASS",
+     1
+    ],
+    [
+     "STAYS COOL.",
+     0
+    ]
+   ]
+  ],
+  [
+   24.357,
+   "So the lid gets wider. Only by about two hundredths of a millimeter.",
+   [
+    [
+     "THE LID GETS WIDER.",
+     0
+    ],
+    [
+     "0.02 MILLIMETERS.",
+     1
+    ]
+   ]
+  ],
+  [
+   28.515,
+   "That sounds like nothing. But it takes away a third of the grip.",
+   [
+    [
+     "SOUNDS LIKE",
+     0
+    ],
+    [
+     "NOTHING?",
+     0
+    ],
+    [
+     "A THIRD OF",
+     1
+    ],
+    [
+     "THE GRIP IS GONE.",
+     0
+    ]
+   ]
+  ],
+  [
+   32.608,
+   "Less grip means less friction. Now the same pull can turn it.",
+   [
+    [
+     "LESS GRIP,",
+     0
+    ],
+    [
+     "LESS FRICTION.",
+     0
+    ],
+    [
+     "THE SAME PULL",
+     1
+    ],
+    [
+     "TURNS IT.",
+     0
+    ]
+   ]
+  ],
+  [
+   36.809,
+   "Try it. Hold a stuck lid under warm water for half a minute. Then dry it, and twist.",
+   [
+    [
+     "TRY IT.",
+     1
+    ],
+    [
+     "WARM WATER,",
+     0
+    ],
+    [
+     "30 SECONDS.",
+     0
+    ],
+    [
+     "DRY, AND TWIST.",
+     1
+    ]
+   ]
+  ],
+  [
+   43.25,
+   "What if you warm the glass instead?",
+   [
+    [
+     "WARM THE GLASS",
+     0
+    ],
+    [
+     "INSTEAD?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   1.6,
+   {
+    "d": 3.0,
+    "g": 0.3,
+    "f": 500
+   }
+  ],
+  [
+   "whoosh",
+   2.2,
+   {}
+  ],
+  [
+   "whoosh",
+   6.767,
+   {}
+  ],
+  [
+   "whoosh",
+   8.767,
+   {
+    "d": 4.0,
+    "g": 0.35,
+    "f": 500
+   }
+  ],
+  [
+   "whoosh",
+   9.3,
+   {}
+  ],
+  [
+   "whoosh",
+   10.9,
+   {
+    "d": 3.6,
+    "g": 0.25,
+    "f": 500
+   }
+  ],
+  [
+   "whoosh",
+   12.133,
+   {}
+  ],
+  [
+   "whoosh",
+   14.567,
+   {}
+  ],
+  [
+   "whoosh",
+   18.569,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   24.207,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   28.365,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   32.458,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   36.659,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   42.933,
+   {}
+  ]
+ ]
+}

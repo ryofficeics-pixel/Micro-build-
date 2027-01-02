@@ -1,0 +1,527 @@
+{
+ "dur": 47.567,
+ "out": "MICRO_BUILD_EP046.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "X",
+   14,
+   103,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "B",
+   24,
+   140,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "G",
+   14,
+   163,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "M",
+   105,
+   96,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   864
+  ],
+  [
+   "r",
+   "fn",
+   "L",
+   24,
+   61,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   48,
+   52,
+   55,
+   60
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Luna hears church bells. But where are they?",
+   [
+    [
+     "LUNA HEARS",
+     0
+    ],
+    [
+     "CHURCH BELLS.",
+     0
+    ],
+    [
+     "BUT WHERE?",
+     1
+    ]
+   ]
+  ],
+  [
+   3.62,
+   "Bob only hears a tiny clink. Bells? What bells?",
+   [
+    [
+     "BOB ONLY HEARS",
+     0
+    ],
+    [
+     "A TINY CLINK.",
+     0
+    ],
+    [
+     "WHAT BELLS?",
+     1
+    ]
+   ]
+  ],
+  [
+   8.284,
+   "So they swap. The ends of the string go on his ears. Luna pokes the spoon.",
+   [
+    [
+     "SO THEY SWAP.",
+     0
+    ],
+    [
+     "THE STRING GOES",
+     1
+    ],
+    [
+     "ON HIS EARS.",
+     0
+    ]
+   ]
+  ],
+  [
+   13.716,
+   "Whoa! Now Bob hears the bells!",
+   [
+    [
+     "WHOA!",
+     0
+    ],
+    [
+     "NOW HE HEARS",
+     1
+    ],
+    [
+     "THE BELLS!",
+     0
+    ]
+   ]
+  ],
+  [
+   16.883,
+   "So where are the bells? It's the spoon! One poke, and it shakes for a long time.",
+   [
+    [
+     "IT'S THE SPOON!",
+     0
+    ],
+    [
+     "ONE POKE:",
+     0
+    ],
+    [
+     "IT KEEPS SHAKING.",
+     1
+    ]
+   ]
+  ],
+  [
+   22.815,
+   "But it's thin. It slips through the air, and hardly pushes it. So you hear just a clink.",
+   [
+    [
+     "BUT IT'S THIN.",
+     0
+    ],
+    [
+     "IT HARDLY PUSHES AIR.",
+     0
+    ],
+    [
+     "JUST A CLINK.",
+     1
+    ]
+   ]
+  ],
+  [
+   29.199,
+   "The string is different. It carries the shaking straight to your ears. Deep notes too.",
+   [
+    [
+     "THE STRING CARRIES IT",
+     0
+    ],
+    [
+     "STRAIGHT TO YOUR EARS.",
+     0
+    ],
+    [
+     "DEEP NOTES TOO.",
+     1
+    ]
+   ]
+  ],
+  [
+   34.614,
+   "And it's fast. From the spoon to your ears in less than one thousandth of a second.",
+   [
+    [
+     "SPOON TO EAR:",
+     0
+    ],
+    [
+     "UNDER 1/1000",
+     1
+    ],
+    [
+     "OF A SECOND.",
+     0
+    ]
+   ]
+  ],
+  [
+   39.972,
+   "Try it. Tie a spoon to a string, hold the ends on your ears, and tap it.",
+   [
+    [
+     "TRY IT:",
+     0
+    ],
+    [
+     "SPOON ON A STRING,",
+     0
+    ],
+    [
+     "ENDS ON YOUR EARS.",
+     0
+    ],
+    [
+     "TAP IT.",
+     1
+    ]
+   ]
+  ],
+  [
+   45.846,
+   "What else could you ring?",
+   [
+    [
+     "WHAT ELSE",
+     0
+    ],
+    [
+     "COULD YOU RING?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "chime",
+   0.733,
+   {
+    "f": 196,
+    "g": 0.75,
+    "d": 2.8
+   }
+  ],
+  [
+   "chime",
+   0.743,
+   {
+    "f": 311,
+    "g": 0.45,
+    "d": 2.4
+   }
+  ],
+  [
+   "chime",
+   0.753,
+   {
+    "f": 147,
+    "g": 0.5,
+    "d": 3.0
+   }
+  ],
+  [
+   "chime",
+   3.267,
+   {
+    "f": 196,
+    "g": 0.75,
+    "d": 2.8
+   }
+  ],
+  [
+   "chime",
+   3.277,
+   {
+    "f": 311,
+    "g": 0.45,
+    "d": 2.4
+   }
+  ],
+  [
+   "chime",
+   3.287,
+   {
+    "f": 147,
+    "g": 0.5,
+    "d": 3.0
+   }
+  ],
+  [
+   "whoosh",
+   3.433,
+   {}
+  ],
+  [
+   "chime",
+   3.833,
+   {
+    "f": 620,
+    "g": 0.28,
+    "d": 0.5
+   }
+  ],
+  [
+   "chime",
+   6.367,
+   {
+    "f": 620,
+    "g": 0.28,
+    "d": 0.5
+   }
+  ],
+  [
+   "whoosh",
+   8.1,
+   {}
+  ],
+  [
+   "chime",
+   9.167,
+   {
+    "f": 196,
+    "g": 0.75,
+    "d": 2.8
+   }
+  ],
+  [
+   "chime",
+   9.177,
+   {
+    "f": 311,
+    "g": 0.45,
+    "d": 2.4
+   }
+  ],
+  [
+   "chime",
+   9.187,
+   {
+    "f": 147,
+    "g": 0.5,
+    "d": 3.0
+   }
+  ],
+  [
+   "chime",
+   11.7,
+   {
+    "f": 196,
+    "g": 0.75,
+    "d": 2.8
+   }
+  ],
+  [
+   "chime",
+   11.71,
+   {
+    "f": 311,
+    "g": 0.45,
+    "d": 2.4
+   }
+  ],
+  [
+   "chime",
+   11.72,
+   {
+    "f": 147,
+    "g": 0.5,
+    "d": 3.0
+   }
+  ],
+  [
+   "whoosh",
+   13.533,
+   {}
+  ],
+  [
+   "chime",
+   14.1,
+   {
+    "f": 196,
+    "g": 0.75,
+    "d": 2.8
+   }
+  ],
+  [
+   "chime",
+   14.11,
+   {
+    "f": 311,
+    "g": 0.45,
+    "d": 2.4
+   }
+  ],
+  [
+   "chime",
+   14.12,
+   {
+    "f": 147,
+    "g": 0.5,
+    "d": 3.0
+   }
+  ],
+  [
+   "whoosh",
+   16.733,
+   {}
+  ],
+  [
+   "whoosh",
+   22.665,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   29.049,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   34.464,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   39.822,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   45.533,
+   {}
+  ],
+  [
+   "chime",
+   45.933,
+   {
+    "f": 196,
+    "g": 0.75,
+    "d": 2.8
+   }
+  ],
+  [
+   "chime",
+   45.943,
+   {
+    "f": 311,
+    "g": 0.45,
+    "d": 2.4
+   }
+  ],
+  [
+   "chime",
+   45.953,
+   {
+    "f": 147,
+    "g": 0.5,
+    "d": 3.0
+   }
+  ]
+ ],
+ "capy": {}
+}

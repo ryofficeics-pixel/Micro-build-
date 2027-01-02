@@ -1,0 +1,430 @@
+{
+ "dur": 49.567,
+ "out": "MICRO_BUILD_EP072.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   60,
+   68,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   79,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   30,
+   114,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   126,
+   100,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   176,
+   56,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   971
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   146,
+   99,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Why doesn't this balloon pop?",
+   [
+    [
+     "WHY DOESN'T",
+     0
+    ],
+    [
+     "THIS BALLOON",
+     0
+    ],
+    [
+     "POP?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.507,
+   "Red has air. Blue has water.",
+   [
+    [
+     "RED: AIR.",
+     0
+    ],
+    [
+     "BLUE: WATER.",
+     1
+    ]
+   ]
+  ],
+  [
+   5.142,
+   "Down onto the candles. Bang. There goes the air one.",
+   [
+    [
+     "ONTO THE CANDLES.",
+     0
+    ],
+    [
+     "BANG.",
+     1
+    ]
+   ]
+  ],
+  [
+   8.947,
+   "And the water one? It just sits in the flame.",
+   [
+    [
+     "THE WATER ONE?",
+     0
+    ],
+    [
+     "IT SITS",
+     1
+    ],
+    [
+     "IN THE FLAME.",
+     0
+    ]
+   ]
+  ],
+  [
+   12.278,
+   "It only got a bit sooty.",
+   [
+    [
+     "ONLY A BIT SOOTY.",
+     1
+    ]
+   ]
+  ],
+  [
+   14.05,
+   "Here's why. A stretched balloon is very thin. When rubber gets hot, it gets weak.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "THIN RUBBER.",
+     0
+    ],
+    [
+     "HOT RUBBER",
+     1
+    ],
+    [
+     "IS WEAK.",
+     0
+    ]
+   ]
+  ],
+  [
+   19.066,
+   "Air is bad at taking heat away. So the rubber heats up in a fifth of a second. Pop.",
+   [
+    [
+     "AIR IS BAD AT",
+     0
+    ],
+    [
+     "TAKING HEAT AWAY.",
+     0
+    ],
+    [
+     "POP.",
+     1
+    ]
+   ]
+  ],
+  [
+   24.812,
+   "Water is very good at it. The heat goes straight through the rubber, into the water.",
+   [
+    [
+     "WATER IS GOOD AT IT.",
+     0
+    ],
+    [
+     "THE HEAT GOES",
+     1
+    ],
+    [
+     "INTO THE WATER.",
+     0
+    ]
+   ]
+  ],
+  [
+   29.441,
+   "The warm water rises. Cool water takes its place. So the rubber stays below a hundred degrees.",
+   [
+    [
+     "WARM WATER RISES,",
+     0
+    ],
+    [
+     "COOL WATER COMES.",
+     0
+    ],
+    [
+     "THE RUBBER STAYS",
+     1
+    ],
+    [
+     "BELOW 100°C.",
+     0
+    ]
+   ]
+  ],
+  [
+   35.078,
+   "Same reason a pot doesn't burn while there's water in it. Many car engines are cooled that way, too.",
+   [
+    [
+     "A POT WITH WATER",
+     0
+    ],
+    [
+     "DOESN'T BURN.",
+     0
+    ],
+    [
+     "SAME REASON.",
+     1
+    ]
+   ]
+  ],
+  [
+   40.676,
+   "Only try this with a grown-up. A bit of water in a balloon, over a sink, and one candle.",
+   [
+    [
+     "WITH A GROWN-UP:",
+     1
+    ],
+    [
+     "WATER IN A BALLOON,",
+     0
+    ],
+    [
+     "OVER A SINK,",
+     0
+    ],
+    [
+     "ONE CANDLE.",
+     0
+    ]
+   ]
+  ],
+  [
+   46.639,
+   "What if the flame touches above the water?",
+   [
+    [
+     "FLAME ABOVE",
+     0
+    ],
+    [
+     "THE WATER LINE?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "pop",
+   0.933,
+   {
+    "f": 210,
+    "g": 0.8
+   }
+  ],
+  [
+   "thud",
+   0.933,
+   {
+    "g": 0.45
+   }
+  ],
+  [
+   "whoosh",
+   2.267,
+   {}
+  ],
+  [
+   "whoosh",
+   4.9,
+   {}
+  ],
+  [
+   "pop",
+   6.833,
+   {
+    "f": 210,
+    "g": 0.9
+   }
+  ],
+  [
+   "thud",
+   6.833,
+   {
+    "g": 0.5
+   }
+  ],
+  [
+   "whoosh",
+   8.7,
+   {}
+  ],
+  [
+   "whoosh",
+   12.033,
+   {}
+  ],
+  [
+   "whoosh",
+   13.9,
+   {}
+  ],
+  [
+   "whoosh",
+   18.916,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   24.662,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   29.291,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   34.928,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   40.526,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   46.267,
+   {}
+  ]
+ ]
+}

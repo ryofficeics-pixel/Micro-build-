@@ -1,0 +1,15 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+// A: Bob hanging, C: Luna hanging (cut out of this episode's own scenes)
+const who=(k,i,x,y,H)=>{let L=IMG[k],m=L[i%L.length],w=m.width*H/m.height;X.drawImage(m,x-w/2,y,w,H)};
+const beam=(x,w,y)=>{line([[x-w,y-10],[x+w,y-10]],INK,30);line([[x-w,y-10],[x+w,y-10]],'#c9935a',18)};
+// swing: ring at x,y; rope to the bar L px, person H px high below it; q angle
+const sw=(k,x,y,L,q,H=250)=>{X.save();X.translate(x,y);X.rotate(-q);line([[-44,0],[-44,L]],INK,7);line([[44,0],[44,L]],INK,7);who(k,0,0,L-H*.045,H);line([[-62,L],[62,L]],INK,15);X.restore()};
+const wgt=(x,y,w,h,col,t)=>{poly([[x-w*.38,y-h],[x+w*.38,y-h],[x+w*.5,y],[x-w*.5,y]],col,INK,8);X.strokeStyle=INK;X.lineWidth=14;X.beginPath();X.arc(x,y-h-18,26,Math.PI,0);X.stroke();txt(t,x,y-h*.45,46,'#fff')};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('GRAVITY PULLS HEAVY BOB HARDER',S(0,.3,R));who('A',1,330,440,420);who('C',1,750,470,370);al(k(.45,.58),()=>{arrow(330,880,330,1180,RED,40)});al(k(.55,.68),()=>arrow(750,880,750,1060,RED,24));al(k(.62,.72),()=>{txt('big pull',520,1140,54,RED);txt('small pull',880,1110,50,RED)})},
+ (r,d,k)=>{head('...BUT HE IS HARDER TO MOVE',S(0,.4,r));let u=k(.18,.62)**2;[[640,240,190,'#5d6f80','heavy',40,210],[960,150,120,'#8fa3b5','light',22,105]].forEach(([y,w,h,c,t,lw,L])=>{let x=300+440*u;line([[110,y+6],[980,y+6]],INK,9);wgt(x,y,w,h,c,t);al(k(.04,.14)*(1-k(.6,.66)),()=>arrow(x-w*.5-L-14,y-60,x-w*.5-14,y-60,RED,lw))});al(k(.68,.8),()=>{dash([[740,420],[740,980]],GRN,8);txt('same speed!',540,1100,80,GRN)})},
+ (r,d,k)=>{head('ONLY THE ROPE COUNTS',S(0,.4,r));beam(540,330,470);let q=.42*Math.cos(r*2.5);sw('A',360,470,330,q);sw('C',720,470,330,q,235);let P=s=>Array.from({length:21},(_,i)=>{let a=-.42+.042*i;return[s+500*Math.sin(a),470+500*Math.cos(a)+90]});al(k(.55,.68),()=>{line(P(360),BLUE,9);line(P(720),BLUE,9);txt('long rope: long way',540,1150,60,BLUE)})},
+ (r,d,k)=>{head('4 TIMES SHORTER = 2 TIMES FASTER',S(0,.4,r));beam(540,330,440);let T=1.5,n=Math.max(0,r-.1*d)/T;sw('A',340,440,390,.40*Math.cos(n*2*Math.PI),250);sw('C',740,440,30,.40*Math.cos(n*4*Math.PI),235);txt(''+Math.floor(n),340,1180,120,BLUE);txt(''+Math.floor(2*n),740,1180,120,RED);txt('swings',540,1180,50,INK)},
+ (r,d,k)=>{head('TRY IT AT HOME',S(0,.4,r));let L=430-300*k(.58,.76),w=(r<.66*d?2.9*r:2.9*.66*d+5.3*(r-.66*d)),q=.42*Math.cos(w),x=540+L*Math.sin(q),y=500+L*Math.cos(q);rect(430,420,220,84,'#e8b48c',40,INK,8);line([[540,500],[x,y]],RED,9);at(x,y,()=>{disc(0,36,42,'#d9b04a',INK,7);disc(0,30,16,'#f3eadb',INK,6);rect(-12,76,24,130,'#d9b04a',4,INK,7);rect(12,146,38,20,'#d9b04a',2,INK,6);rect(12,180,28,20,'#d9b04a',2,INK,6)},1,-q);al(1-k(.5,.58),()=>txt('long: slow',540,1210,64,BLUE));al(k(.7,.8),()=>txt('short: fast!',540,1210,64,RED))}
+])}
+</script>

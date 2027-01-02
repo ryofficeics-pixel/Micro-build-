@@ -1,0 +1,412 @@
+{
+ "dur": 47.167,
+ "out": "MICRO_BUILD_EP032.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "X",
+   6,
+   74,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "B",
+   8,
+   77,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "R",
+   4,
+   166,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "F",
+   40,
+   67,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "T",
+   4,
+   71,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "L",
+   60,
+   86,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   780
+  ],
+  [
+   "r",
+   "fn",
+   "T",
+   130,
+   94,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Who swings faster, Bob or Luna?",
+   [
+    [
+     "WHO SWINGS FASTER:",
+     0
+    ],
+    [
+     "BOB OR LUNA?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.649,
+   "Bob is heavier, so he's sure he'll win.",
+   [
+    [
+     "BOB IS HEAVIER.",
+     0
+    ],
+    [
+     "HE'S SURE HE'LL WIN!",
+     1
+    ]
+   ]
+  ],
+  [
+   5.216,
+   "They start together. And look! They stay together, swing after swing.",
+   [
+    [
+     "THEY START TOGETHER...",
+     0
+    ],
+    [
+     "AND STAY TOGETHER!",
+     1
+    ]
+   ]
+  ],
+  [
+   10.752,
+   "It's a tie! Bob can't believe it.",
+   [
+    [
+     "IT'S A TIE!",
+     0
+    ],
+    [
+     "BOB CAN'T BELIEVE IT.",
+     1
+    ]
+   ]
+  ],
+  [
+   12.985,
+   "So Luna tries a much shorter rope.",
+   [
+    [
+     "LUNA'S TRICK:",
+     0
+    ],
+    [
+     "A SHORTER ROPE.",
+     1
+    ]
+   ]
+  ],
+  [
+   15.348,
+   "Wow! Now she's twice as fast!",
+   [
+    [
+     "WOW!",
+     0
+    ],
+    [
+     "TWICE AS FAST!",
+     1
+    ]
+   ]
+  ],
+  [
+   18.183,
+   "So why was it a tie? Bob is heavier, so gravity pulls him harder.",
+   [
+    [
+     "WHY A TIE?",
+     0
+    ],
+    [
+     "HEAVY BOB:",
+     0
+    ],
+    [
+     "GRAVITY PULLS HARDER.",
+     1
+    ]
+   ]
+  ],
+  [
+   23.693,
+   "But a heavy body is also harder to get moving. The two cancel out.",
+   [
+    [
+     "BUT HEAVY IS ALSO",
+     0
+    ],
+    [
+     "HARDER TO MOVE.",
+     0
+    ],
+    [
+     "THEY CANCEL OUT.",
+     1
+    ]
+   ]
+  ],
+  [
+   28.367,
+   "So only the rope counts. A long rope means a long, slow path.",
+   [
+    [
+     "ONLY THE ROPE COUNTS.",
+     0
+    ],
+    [
+     "LONG ROPE = SLOW.",
+     1
+    ]
+   ]
+  ],
+  [
+   33.552,
+   "Make the rope four times shorter, and every swing takes half the time.",
+   [
+    [
+     "4 TIMES SHORTER:",
+     0
+    ],
+    [
+     "HALF THE TIME.",
+     1
+    ]
+   ]
+  ],
+  [
+   38.497,
+   "Try it. Hang your keys on a string, and swing them. Then make the string short.",
+   [
+    [
+     "TRY IT:",
+     0
+    ],
+    [
+     "KEYS ON A STRING.",
+     0
+    ],
+    [
+     "THEN MAKE IT SHORT.",
+     1
+    ]
+   ]
+  ],
+  [
+   44.341,
+   "Heavy or light? The rope decides!",
+   [
+    [
+     "HEAVY OR LIGHT?",
+     0
+    ],
+    [
+     "THE ROPE DECIDES!",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   0.9,
+   {
+    "g": 0.1
+   }
+  ],
+  [
+   "whoosh",
+   2.467,
+   {}
+  ],
+  [
+   "whoosh",
+   5.033,
+   {}
+  ],
+  [
+   "whoosh",
+   6.233,
+   {
+    "g": 0.1
+   }
+  ],
+  [
+   "whoosh",
+   10.567,
+   {}
+  ],
+  [
+   "whoosh",
+   12.8,
+   {}
+  ],
+  [
+   "whoosh",
+   13.8,
+   {
+    "g": 0.12
+   }
+  ],
+  [
+   "whoosh",
+   15.167,
+   {}
+  ],
+  [
+   "chime",
+   16.367,
+   {
+    "f": 520,
+    "g": 0.2
+   }
+  ],
+  [
+   "whoosh",
+   18.033,
+   {}
+  ],
+  [
+   "whoosh",
+   23.543,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   28.217,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   33.402,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   38.347,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   44.033,
+   {}
+  ]
+ ],
+ "capy": {}
+}

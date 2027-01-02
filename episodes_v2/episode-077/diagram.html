@@ -1,0 +1,15 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const BL='#2f6fd0',fr=(i,a)=>(i*a)%1;
+const mag=(x,y,L,h)=>{rect(x-L/2,y-h/2,L/2,h,BL,8,INK,11);rect(x,y-h/2,L/2,h,RED,8,INK,11);txt('S',x-L/4,y+h*.17,h*.5,'#fff');txt('N',x+L/4,y+h*.17,h*.5,'#fff')};
+const bit=(x,y,a,L,w,plain)=>{X.save();X.translate(x,y);X.rotate(a);if(plain>=1)rect(-L/2,-w/2,L,w,'#8a949d',4,INK,6);else{rect(-L/2,-w/2,L/2,w,BL,4,INK,6);rect(0,-w/2,L/2,w,RED,4,INK,6);if(plain>0)al(plain,()=>rect(-L/2,-w/2,L,w,'#8a949d',4,INK,6))}X.restore()};
+const fl=(x,y,c,h)=>{const F=(q,px)=>{let a=x-px,b=y-c,r=Math.hypot(a,b,40)**3;return[q*a/r,q*b/r]};let A=F(1,540+h),B=F(-1,540-h);return Math.atan2(A[1]+B[1],A[0]+B[0])};
+const curves=(cy,h,ks,c,w)=>{for(const s of[-1,1])for(const k of ks){let P=[];for(let j=0;j<=40;j++){let t=j/40*Math.PI;P.push([540+(h+k*.45*Math.sin(t))*Math.cos(t),cy+s*(28+k*Math.sin(t))])}line(P,c,w)}};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('SPACE WITH DIRECTION',S(0,.3,R));mag(540,880,360,120);let n=0;for(let j=0;j<7;j++)for(let i=0;i<8;i++){let x=120+i*120,y=520+j*120;if(Math.abs(x-540)<230&&Math.abs(y-880)<90)continue;let a=fl(x,y,880,150),q=k(.1+.5*Math.hypot(x-540,y-880)/700,.25+.5*Math.hypot(x-540,y-880)/700);al(q,()=>arrow(x-34*Math.cos(a),y-34*Math.sin(a),x+34*Math.cos(a),y+34*Math.sin(a),'#5f6b76',9))}},
+ (r,d,k)=>{head('IRON TURNS MAGNETIC',S(0,.4,r));mag(300,880,360,150);bit(780-0*r,880,0,300,90,1-k(.25,.6));al(k(.55,.7),()=>{txt('S',705,900,60,'#fff');txt('N',855,900,60,'#fff')});txt('iron',780,1040,60,INK)},
+ (r,d,k)=>{head('IT TURNS',S(0,.4,r));mag(540,980,360,120);const T=[[180,700],[350,620],[540,590],[730,620],[900,700]];T.forEach(([x,y],i)=>{let a=fl(x,y,980,150),q=k(.1+i*.05,.5+i*.05),b=a+(1.9-i*.5)*(1-q)+.35*Math.exp(-5*q)*Math.sin(q*16);bit(x,y,b,140,34,0)})},
+ (r,d,k)=>{head('END TO END',S(0,.4,r));let u=k(.15,.6);for(let i=0;i<5;i++)bit(540+(i-2)*(172+28*(1-u)),880+(i%2?40:-40)*(1-u),(i%2?.3:-.3)*(1-u),160,64,0)},
+ (r,d,k)=>{head('LINES KEEP APART',S(0,.4,r));let u=k(.2,.7);for(let j=0;j<3;j++)for(let i=0;i<5;i++)bit(540+(i-2)*172,880+(j-1)*(74+130*u),0,160,60,0);for(const s of[-1,1])arrow(540,880+s*(40+10*u),540,880+s*(40+95*u),INK,16,u)},
+ (r,d,k)=>{head('EARTH’S SHIELD',S(0,.4,r));disc(620,880,130,'#8fc3ea',INK,11);X.save();X.beginPath();X.arc(620,880,125,0,7);X.clip();disc(580,830,52,'#8dbb7a');disc(670,930,44,'#8dbb7a');X.restore();for(const s of[-1,1])for(const w of[330,470]){let P=[];for(let j=6;j<=54;j++){let t=j/60*Math.PI,q=w*Math.sin(t)**2;if(q>138)P.push([620+s*q*Math.sin(t)*(s<0?.62:.8),880-q*Math.cos(t)])}line(P,'#5f6b76',8)}for(let i=0;i<9;i++){let q=(r*.32+fr(i,.618))%1,y0=(i-4)*74,x=60+960*q,b=Math.exp(-(((x-560)/300)**2)),y=880+y0+Math.sign(y0||1)*b*Math.max(0,360-Math.abs(y0));disc(x,y,13,'#f2a233',INK,5)}txt('from the Sun',230,480,54,'#c27a1c')}
+])}
+</script>

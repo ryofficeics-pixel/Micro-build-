@@ -1,0 +1,401 @@
+{
+ "dur": 45.433,
+ "out": "MICRO_BUILD_EP045.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "X",
+   8,
+   103,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "L",
+   8,
+   106,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "M",
+   20,
+   125,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   76,
+   124,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   834
+  ],
+  [
+   "r",
+   "fn",
+   "Z",
+   124,
+   71,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   61
+  ],
+  [
+   38,
+   45,
+   54,
+   57
+  ],
+  [
+   40,
+   47,
+   52,
+   56
+  ],
+  [
+   45,
+   52,
+   57,
+   61
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Bob blows and blows. Why won't his bottle sing?",
+   [
+    [
+     "BOB BLOWS AND BLOWS.",
+     0
+    ],
+    [
+     "WHY WON'T",
+     1
+    ],
+    [
+     "HIS BOTTLE SING?",
+     0
+    ]
+   ]
+  ],
+  [
+   3.618,
+   "Luna doesn't blow into it. She blows across the top.",
+   [
+    [
+     "NOT INTO IT.",
+     0
+    ],
+    [
+     "ACROSS THE TOP.",
+     1
+    ]
+   ]
+  ],
+  [
+   7.153,
+   "Look inside, very slowly. The air in the neck jumps up and down.",
+   [
+    [
+     "INSIDE, VERY SLOWLY:",
+     0
+    ],
+    [
+     "THE AIR JUMPS",
+     1
+    ],
+    [
+     "UP AND DOWN.",
+     0
+    ]
+   ]
+  ],
+  [
+   11.317,
+   "Now Bob tries it too. Yes! And his note is lower.",
+   [
+    [
+     "BOB TRIES IT TOO.",
+     0
+    ],
+    [
+     "YES! A LOWER NOTE.",
+     1
+    ]
+   ]
+  ],
+  [
+   15.417,
+   "So what happened? The air in the neck is a little plug, and it has weight.",
+   [
+    [
+     "AIR IN THE NECK",
+     0
+    ],
+    [
+     "IS A PLUG.",
+     0
+    ],
+    [
+     "IT HAS WEIGHT.",
+     1
+    ]
+   ]
+  ],
+  [
+   19.983,
+   "The air below it is a spring. Push it in, and it pushes back. So the plug bounces.",
+   [
+    [
+     "AIR BELOW: A SPRING.",
+     0
+    ],
+    [
+     "IT PUSHES BACK.",
+     0
+    ],
+    [
+     "THE PLUG BOUNCES.",
+     1
+    ]
+   ]
+  ],
+  [
+   25.749,
+   "In Bob's bottle, almost five hundred times a second. That's the note you hear.",
+   [
+    [
+     "ALMOST 500 TIMES",
+     0
+    ],
+    [
+     "A SECOND.",
+     0
+    ],
+    [
+     "THAT'S THE NOTE.",
+     1
+    ]
+   ]
+  ],
+  [
+   31.198,
+   "Luna's bottle has water in it, so less air. A short spring is stiffer. Higher note.",
+   [
+    [
+     "WATER IN IT: LESS AIR.",
+     0
+    ],
+    [
+     "A STIFFER SPRING.",
+     0
+    ],
+    [
+     "A HIGHER NOTE.",
+     1
+    ]
+   ]
+  ],
+  [
+   37.911,
+   "Try it. Blow softly across the top of a bottle. Then add some water.",
+   [
+    [
+     "TRY IT:",
+     0
+    ],
+    [
+     "BLOW SOFTLY",
+     0
+    ],
+    [
+     "ACROSS THE TOP.",
+     0
+    ],
+    [
+     "THEN ADD WATER.",
+     1
+    ]
+   ]
+  ],
+  [
+   43.381,
+   "Now they can sing together!",
+   [
+    [
+     "NOW THEY CAN",
+     0
+    ],
+    [
+     "SING TOGETHER!",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "rustle",
+   0.1,
+   {
+    "d": 2.6,
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   3.433,
+   {}
+  ],
+  [
+   "hum",
+   4.033,
+   {
+    "f": 598,
+    "d": 2.7,
+    "g": 0.5
+   }
+  ],
+  [
+   "whoosh",
+   6.967,
+   {}
+  ],
+  [
+   "hum",
+   7.167,
+   {
+    "f": 598,
+    "d": 4.2,
+    "g": 0.35
+   }
+  ],
+  [
+   "whoosh",
+   11.133,
+   {}
+  ],
+  [
+   "hum",
+   11.233,
+   {
+    "f": 598,
+    "d": 4.5,
+    "g": 0.25
+   }
+  ],
+  [
+   "hum",
+   12.533,
+   {
+    "f": 481,
+    "d": 3.2,
+    "g": 0.5
+   }
+  ],
+  [
+   "whoosh",
+   15.267,
+   {}
+  ],
+  [
+   "whoosh",
+   19.833,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   25.599,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   31.048,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   37.761,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   43.067,
+   {}
+  ],
+  [
+   "hum",
+   43.167,
+   {
+    "f": 481,
+    "d": 2.8,
+    "g": 0.45
+   }
+  ],
+  [
+   "hum",
+   43.167,
+   {
+    "f": 598,
+    "d": 2.8,
+    "g": 0.25
+   }
+  ]
+ ],
+ "capy": {}
+}

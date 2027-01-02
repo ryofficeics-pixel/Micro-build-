@@ -1,0 +1,14 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const N=15,BL='#2f6fd0';
+// heights of the turns: hanging, or u of the way through the collapse
+const turns=(top,len,u)=>{let y=[];for(let i=0;i<N;i++){let s=i/(N-1);y.push(top+len*(1-(1-s)*(1-s))*.94+s*len*.06)}if(u>0){let j=Math.min(N-1,u*(N-1)),yj=y[Math.floor(j)]+(j%1)*((y[Math.ceil(j)]??y[N-1])-y[Math.floor(j)]);for(let i=0;i<N;i++)if(i<=j)y[i]=yj-(j-i)*13}return y};
+const coil=(x,y,w=110,c='#8d959d')=>{for(let i=0;i<N;i++){X.beginPath();X.ellipse(x,y[i],w,20,0,0,7);X.strokeStyle=INK;X.lineWidth=13;X.stroke();X.strokeStyle=c;X.lineWidth=6;X.stroke()}};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('A PERFECT TIE',S(0,.3,R));let y=turns(470,560,0);coil(540,y);let b=y[N-1];arrow(760,b,760,b-190,GRN,26,k(.45,.6));arrow(320,b,320,b+190,RED,26,k(.3,.45));txt('spring',915,b-110,54,GRN,'center',k(.5,.6));txt('gravity',165,b+110,54,RED,'center',k(.35,.45))},
+ (r,d,k)=>{head('THE TOP DROPS FIRST',S(0,.4,r));let u=k(.12,.9)*.6,y=turns(470,640,u);coil(540,y);arrow(760,y[0]-60,760,y[0]+110,RED,26,k(.1,.2));dash([[340,y[N-1]],[740,y[N-1]]],GRN,8);txt('still stretched',540,y[N-1]+110,56,GRN,'center',k(.45,.55))},
+ (r,d,k)=>{head('SAME PULL AS BEFORE',S(0,.4,r));for(let i=0;i<4;i++){X.beginPath();X.ellipse(540,520+i*165,250,46,0,0,7);X.strokeStyle=INK;X.lineWidth=26;X.stroke();X.strokeStyle='#8d959d';X.lineWidth=13;X.stroke()}arrow(850,1015,850,800,GRN,30,k(.1,.25));arrow(230,1015,230,1230,RED,30,k(.2,.35));al(k(.5,.65),()=>txt('= 0',540,1200,90,INK))},
+ (r,d,k)=>{head('A WAVE RUNS DOWN',S(0,.4,r));let u=k(.1,.85),y=turns(470,640,u*.97);coil(540,y);let j=Math.floor(u*.97*(N-1));al(k(.1,.2),()=>{arrow(250,y[j],395,y[j],RED,24);txt('the wave',210,y[j]-60,54,RED)});dash([[700,y[N-1]],[880,y[N-1]]],GRN,8)},
+ (r,d,k)=>{head('THE MIDDLE FALLS FREELY',S(0,.4,r));let u=k(.12,.85),y=turns(470,640,u*.9),m=y.reduce((a,b)=>a+b)/N;coil(400,y);disc(400,m,24,RED,INK,6);let y0=turns(470,640,0).reduce((a,b)=>a+b)/N;dash([[430,m],[760,m]],RED,8);disc(800,m,52,'#e08a3c',INK,9);txt('ball',800,m+120,54,INK);txt('middle',400,1240,56,RED,'center',k(.2,.3))},
+ (r,d,k)=>{head('TRY IT AT HOME',S(0,.4,r));let u=k(.45,.9)*.75,y=turns(560,560,u);coil(380,y,95,'#e0733a');X.save();X.translate(380,480-60*k(.42,.5));rect(-60,-70,120,70,'#e8b58e',26,INK,8);X.restore();rect(700,600,210,390,'#26303a',26,INK,9);rect(722,640,166,310,'#dfeaf0',8);coil(805,y.map(q=>660+(q-470)*.40),30,'#e0733a');disc(805,970,11,'#dfe5ea');txt('film it',805,1080,56,RED,'center',k(.2,.3))}
+])}
+</script>

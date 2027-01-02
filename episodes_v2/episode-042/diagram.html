@@ -1,0 +1,16 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const OR='#ef7f1a',BL='#2f6fd0';
+// little worker, feet at y, height h (negative: upside down)
+const man=(x,y,h,a=1)=>{let m=IMG.A[0],H=Math.abs(h),w=m.width*H/m.height;X.save();X.globalAlpha*=a;X.translate(x,y);if(h<0)X.scale(1,-1);X.drawImage(m,-w/2,-H,w,H);X.restore()};
+const seg=(P,u,c,w)=>{let a=P[0],b=P[1];if(u>0)line([a,[a[0]+(b[0]-a[0])*u,a[1]+(b[1]-a[1])*u]],c,w)};
+const wall=()=>{rect(520,560,26,290-10,INK,2);rect(520,870,26,290,INK,2)};
+const HAT=[250,790],FT=[250,1060],HL=[533,860];const on=(p,x)=>[x,p[1]+(HL[1]-p[1])*(x-p[0])/(HL[0]-p[0])];
+const who=(k,i,x,y,H)=>{let L=IMG[k],m=L[i%L.length],w=m.width*H/m.height;X.drawImage(m,x-w/2,y-H,w,H)};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('PAPER ALONE: A BLUR',S(0,.3,R));man(250,1080,340);rect(850,560,34,600,'#fff',4,INK,8);for(let i=0;i<5;i++){seg([[250,760],[850,600+i*125]],k(.1+.03*i,.3+.03*i),OR,7);seg([[250,1070],[850,600+i*125]],k(.25+.03*i,.45+.03*i),BL,7)}txt('all mixed',830,1230,56,INK,'center',k(.5,.6))},
+ (r,d,k)=>{head('ONE RAY PER SPOT',S(0,.4,r));man(250,1080,340);wall();rect(850,560,34,600,'#fff',4,INK,8);[640,760,980,1100].forEach((y,i)=>seg([HAT,[520,y]],k(.1+.03*i,.25+.03*i),'#f3c08a',7));seg([HAT,on(HAT,850)],k(.35,.65),OR,14);txt('hole',600,800,52,RED,'left',k(.2,.3))},
+ (r,d,k)=>{head('THE LINES CROSS',S(0,.4,r));man(250,1080,340);wall();rect(850,560,34,600,'#fff',4,INK,8);seg([HAT,on(HAT,850)],k(.08,.35),OR,13);seg([FT,on(FT,850)],k(.2,.5),BL,13);let t=on(HAT,850)[1],b=on(FT,850)[1];al(k(.5,.65),()=>{X.save();X.translate(948,0);man(0,b-8,-(t-b+24)*1.05);X.restore()})},
+ (r,d,k)=>{head('TWICE AS FAR, TWICE AS BIG',S(0,.4,r));let y0=860,hx=470,M=300,bx=170,f=1+k(.35,.7),px=hx+190*f,h=M*190*f/(hx-bx);man(bx,y0+M/2,M);rect(hx-12,600,24,y0-608,INK,2);rect(hx-12,y0+8,24,252,INK,2);rect(px,560,30,600,'#fff',4,INK,8);line([[bx,y0-M/2],[px,y0+h/2]],OR,11);line([[bx,y0+M/2],[px,y0-h/2]],BL,11);X.save();X.translate(px+110,0);man(0,y0-h/2,-h);X.restore();line([[hx,1210],[px,1210]],INK,8);txt(f>1.97?'2x as far':f<1.03?'1x':'',(hx+px)/2,1260,54,INK);al(k(.72,.8),()=>txt('2x as big!',800,500,70,RED))},
+ (r,d,k)=>{head('TRY IT AT HOME',S(0,.4,r));rect(100,620,230,420,'#dff0fb',6,INK,10);line([[215,620],[215,1040]],INK,8);line([[100,830],[330,830]],INK,8);rect(520,720,300,240,'#b98a52',6,INK,10);rect(806,730,16,220,'#fff',2,INK,5);disc(520,840,10,'#fff',INK,5);seg([[330,650],[800,939]],k(.2,.45),OR,10);seg([[330,1010],[800,725]],k(.25,.5),BL,10);txt('window',215,1110,52,INK);who('C',0,860,1290,300);txt('pinhole',520,1030,52,INK,'center',k(.2,.3));txt('baking paper',850,680,48,INK,'center',k(.35,.45))}
+])}
+</script>

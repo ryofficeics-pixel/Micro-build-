@@ -1,0 +1,18 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const GREEN='#2e8b57',BR='#d9a441';
+const ell=(a,b,t0=0,t1=6.2832,n=60)=>Array.from({length:n+1},(_,i)=>[a*Math.cos(t0+(t1-t0)*i/n),b*Math.sin(t0+(t1-t0)*i/n)]);
+// from above, turned by t
+const boat=(x,y,t,s=1)=>at(x,y,()=>{X.save();X.rotate(t);poly(ell(330,96),RED,INK,8);X.save();X.beginPath();ell(330,96).forEach((p,i)=>i?X.lineTo(...p):X.moveTo(...p));X.clip();rect(-340,-110,125,220,'#fff');rect(215,-110,125,220,'#fff');X.restore();line(ell(330,96),INK,8);disc(-160,42,24,BR,INK,6);disc(160,-42,24,BR,INK,6);X.restore()},s);
+// from the side, rocked by t
+const side=(x,y,t,s=1)=>at(x,y,()=>{X.save();X.rotate(t);poly([...ell(330,110,0,Math.PI,40)],RED,INK,8);line([[-330,0],[330,0]],INK,8);X.restore()},s);
+const turnA=(x,y,R,a0,a1,c)=>{let P=ell(R,R,a0,a1,30).map(p=>[x+p[0],y+p[1]]);line(P,c,20);let e=P[30],d=P[29],l=Math.hypot(e[0]-d[0],e[1]-d[1]),u=[(e[0]-d[0])/l,(e[1]-d[1])/l];poly([[e[0]+u[0]*44,e[1]+u[1]*44],[e[0]-u[1]*34,e[1]+u[0]*34],[e[0]+u[1]*34,e[1]-u[0]*34]],c,null)};
+const barr=(y,l,v,c)=>{txt(l,215,y+42,54,INK);rect(360,y,600,64,'#fff',14,INK,6);if(v>.01)rect(366,y+6,588*v,52,c,10)};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('A CURVED BOTTOM',S(0,.3,R));let t=.10*Math.sin(3.2*r);side(540,930-20*Math.abs(t),t);line([[110,1046],[970,1046]],INK,10);al(k(.4,.55),()=>{txt('it can rock',540,1170,60,INK);let q=8*Math.sin(4*r);arrow(170,760-q,170,830+q,GREEN,18);arrow(910,830+q,910,760-q,GREEN,18)})},
+ (r,d,k)=>{head('TWISTED WEIGHT',S(0,.4,r));let t=.04*Math.sin(2*r);boat(540,800,t);let u=S(.15,.4,r/d);X.save();X.translate(540,800);X.rotate(t);dash([[-400*u,0],[400*u,0]],INK,7);X.rotate(-.257);let v=S(.4,.65,r/d);line([[-400*v,0],[400*v,0]],BR,10);X.restore();al(k(.2,.35),()=>txt('curve',880,940,54,INK));al(k(.5,.65),()=>txt('weight',800,610,54,'#a87416'))},
+ (r,d,k)=>{head('IT STARTS TO ROCK',S(0,.4,r));let u=S(.05,.9,r/d),A=.02+.20*u,t=A*Math.sin(6*r);side(540,1010-60*Math.abs(t),t);line([[110,1126],[970,1126]],INK,10);turnA(540,640,130,-.54,-3.34,RED);let P=[];for(let i=0;i<=80;i++){let q=r-(80-i)*.022,B=.02+.20*S(.05,.9,Math.max(0,q)/d);P.push([200+i*8.5,1255-230*B*Math.sin(6*q)])}line(P,BLUE,9)},
+ (r,d,k)=>{head('WHERE THE ENERGY GOES',S(0,.4,r));let u=S(.1,.8,r/d),w=.012*Math.sin(6*r);barr(520,'spin',Math.max(.02,1-u)+w*(1-u),RED);barr(650,'rock',Math.max(.02,u*.9)+w*u,BLUE);let t=(.02+.17*u)*Math.sin(6*r);side(540,980-50*Math.abs(t),t,.8);line([[190,1073],[890,1073]],INK,10);al(k(.8,.9),()=>txt('spin: gone',540,1210,60,RED))},
+ (r,d,k)=>{head('PUSHED BACK AROUND',S(0,.4,r));let a=.55*r*S(0,.6,r/d)+.1;boat(540,810,a+.05*Math.sin(7*r),.92);turnA(540,810,400,-2.64,-1.39,GREEN);turnA(540,810,400,.5,1.75,GREEN)},
+ (r,d,k)=>{head('THE GOOD WAY',S(0,.4,r));boat(540,740,1.5*r,.72);turnA(540,740,300,-2.74,-1.54,GREEN);turnA(540,740,300,.4,1.6,GREEN);let P=[];for(let i=0;i<=80;i++){let q=r-(80-i)*.03,B=.22*Math.exp(-.75*Math.max(0,q));P.push([200+i*8.5,1190-230*B*Math.sin(7*q)])}line(P,BLUE,9);txt('rocking',540,1290,52,BLUE)}
+])}
+</script>

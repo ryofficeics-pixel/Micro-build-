@@ -1,0 +1,405 @@
+{
+ "dur": 43.533,
+ "out": "MICRO_BUILD_EP131.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "C",
+   415,
+   71,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   127,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   147,
+   89,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   300,
+   101,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   415,
+   100,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   742
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   425,
+   76,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Why does this chain leap out of the glass?",
+   [
+    [
+     "WHY DOES THIS CHAIN",
+     0
+    ],
+    [
+     "LEAP OUT?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.55,
+   "A bead chain in a glass bowl. One end hangs over the edge.",
+   [
+    [
+     "A BEAD CHAIN",
+     0
+    ],
+    [
+     "IN A BOWL.",
+     0
+    ],
+    [
+     "ONE END HANGS OUT.",
+     1
+    ]
+   ]
+  ],
+  [
+   6.786,
+   "Let go, and it runs out all by itself.",
+   [
+    [
+     "LET GO.",
+     0
+    ],
+    [
+     "IT RUNS OUT BY ITSELF.",
+     1
+    ]
+   ]
+  ],
+  [
+   9.751,
+   "But look! It doesn't slide over. It jumps up!",
+   [
+    [
+     "BUT LOOK!",
+     0
+    ],
+    [
+     "IT DOESN'T SLIDE OVER.",
+     0
+    ],
+    [
+     "IT JUMPS UP!",
+     1
+    ]
+   ]
+  ],
+  [
+   13.117,
+   "A fountain of chain. And nobody pulls it up.",
+   [
+    [
+     "A CHAIN FOUNTAIN.",
+     0
+    ],
+    [
+     "NOBODY PULLS IT UP.",
+     1
+    ]
+   ]
+  ],
+  [
+   16.417,
+   "Here's why. The long side is heavier. So it falls, and pulls the rest along.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "THE LONG SIDE FALLS",
+     0
+    ],
+    [
+     "AND PULLS THE REST.",
+     1
+    ]
+   ]
+  ],
+  [
+   21.404,
+   "Every piece in the pile gets yanked from rest to full speed.",
+   [
+    [
+     "EVERY PIECE",
+     0
+    ],
+    [
+     "GETS YANKED UP.",
+     1
+    ]
+   ]
+  ],
+  [
+   25.179,
+   "But a chain is a little stiff. Yank one end up, and the other end kicks down.",
+   [
+    [
+     "ONE END GOES UP,",
+     0
+    ],
+    [
+     "THE OTHER KICKS DOWN.",
+     1
+    ]
+   ]
+  ],
+  [
+   30.437,
+   "It kicks against the pile. And the pile pushes back!",
+   [
+    [
+     "IT KICKS THE PILE.",
+     0
+    ],
+    [
+     "THE PILE PUSHES BACK!",
+     1
+    ]
+   ]
+  ],
+  [
+   33.633,
+   "That extra push throws the chain up, higher than the rim.",
+   [
+    [
+     "THAT EXTRA PUSH",
+     0
+    ],
+    [
+     "THROWS IT UP.",
+     1
+    ]
+   ]
+  ],
+  [
+   36.931,
+   "The farther it falls, the faster it runs. And the higher it leaps.",
+   [
+    [
+     "A LONGER FALL:",
+     0
+    ],
+    [
+     "A HIGHER LEAP.",
+     1
+    ]
+   ]
+  ],
+  [
+   41.31,
+   "How high would it jump from your roof?",
+   [
+    [
+     "HOW HIGH",
+     0
+    ],
+    [
+     "FROM YOUR ROOF?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "rustle",
+   0.1,
+   {
+    "d": 2.8,
+    "g": 0.16
+   }
+  ],
+  [
+   "whoosh",
+   2.367,
+   {}
+  ],
+  [
+   "whoosh",
+   6.6,
+   {}
+  ],
+  [
+   "rustle",
+   7.0,
+   {
+    "d": 2.8,
+    "g": 0.14
+   }
+  ],
+  [
+   "whoosh",
+   9.567,
+   {}
+  ],
+  [
+   "rustle",
+   9.667,
+   {
+    "d": 3.8,
+    "g": 0.18
+   }
+  ],
+  [
+   "whoosh",
+   12.933,
+   {}
+  ],
+  [
+   "rustle",
+   13.033,
+   {
+    "d": 3.4,
+    "g": 0.18
+   }
+  ],
+  [
+   "whoosh",
+   16.267,
+   {}
+  ],
+  [
+   "whoosh",
+   21.254,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   25.029,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   30.287,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   33.483,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   36.781,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   41.0,
+   {}
+  ]
+ ],
+ "capy": {}
+}

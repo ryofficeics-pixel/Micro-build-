@@ -1,0 +1,415 @@
+{
+ "dur": 44.733,
+ "out": "MICRO_BUILD_EP089.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   30,
+   74,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   36,
+   77,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   100,
+   111,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   150,
+   130,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   210,
+   66,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   810
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   110,
+   74,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Can one wheel turn another without touching it?",
+   [
+    [
+     "CAN ONE WHEEL TURN",
+     0
+    ],
+    [
+     "ANOTHER WITHOUT",
+     0
+    ],
+    [
+     "TOUCHING IT?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.651,
+   "Easy. Put a belt around both of them.",
+   [
+    [
+     "EASY.",
+     0
+    ],
+    [
+     "USE A BELT.",
+     1
+    ]
+   ]
+  ],
+  [
+   5.22,
+   "The small wheel goes twice as fast. Watch the red marks.",
+   [
+    [
+     "SMALL WHEEL:",
+     0
+    ],
+    [
+     "TWICE AS FAST.",
+     0
+    ],
+    [
+     "WATCH THE MARKS.",
+     1
+    ]
+   ]
+  ],
+  [
+   8.917,
+   "And here? The belt is crossed. This wheel turns backward!",
+   [
+    [
+     "CROSSED BELT?",
+     0
+    ],
+    [
+     "IT TURNS BACKWARD!",
+     1
+    ]
+   ]
+  ],
+  [
+   13.248,
+   "One wheel drives them both.",
+   [
+    [
+     "ONE WHEEL",
+     1
+    ],
+    [
+     "DRIVES BOTH.",
+     0
+    ]
+   ]
+  ],
+  [
+   15.417,
+   "Here's why. The belt grips the wheel, and the wheel carries it along.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "THE BELT GRIPS.",
+     0
+    ],
+    [
+     "THE WHEEL CARRIES IT.",
+     1
+    ]
+   ]
+  ],
+  [
+   19.592,
+   "A belt can't stretch much. So every part of it moves at the same speed.",
+   [
+    [
+     "THE BELT MOVES",
+     0
+    ],
+    [
+     "AT ONE SPEED.",
+     0
+    ],
+    [
+     "EVERYWHERE.",
+     1
+    ]
+   ]
+  ],
+  [
+   24.211,
+   "One turn of the big wheel pulls this much belt.",
+   [
+    [
+     "ONE BIG TURN",
+     0
+    ],
+    [
+     "PULLS THIS MUCH BELT.",
+     1
+    ]
+   ]
+  ],
+  [
+   27.071,
+   "The small wheel is half as wide. That same belt takes it around twice.",
+   [
+    [
+     "HALF AS WIDE?",
+     0
+    ],
+    [
+     "TWICE AROUND.",
+     1
+    ]
+   ]
+  ],
+  [
+   31.202,
+   "Cross the belt, and it arrives from the other side. So the wheel turns backward.",
+   [
+    [
+     "CROSS IT,",
+     0
+    ],
+    [
+     "IT COMES FROM THE",
+     0
+    ],
+    [
+     "OTHER SIDE.",
+     1
+    ]
+   ]
+  ],
+  [
+   36.079,
+   "Fans, washing machines, car engines. They're all full of belts. No grip, no turning!",
+   [
+    [
+     "WASHING MACHINES.",
+     0
+    ],
+    [
+     "CAR ENGINES.",
+     0
+    ],
+    [
+     "NO GRIP,",
+     1
+    ],
+    [
+     "NO TURNING!",
+     0
+    ]
+   ]
+  ],
+  [
+   42.576,
+   "What happens if the belt gets wet?",
+   [
+    [
+     "WHAT IF THE BELT",
+     0
+    ],
+    [
+     "GETS WET?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   2.467,
+   {}
+  ],
+  [
+   "hum",
+   2.767,
+   {
+    "f": 130,
+    "d": 2.8,
+    "g": 0.45
+   }
+  ],
+  [
+   "whoosh",
+   5.033,
+   {}
+  ],
+  [
+   "hum",
+   5.133,
+   {
+    "f": 130,
+    "d": 3.4,
+    "g": 0.45
+   }
+  ],
+  [
+   "whoosh",
+   8.733,
+   {}
+  ],
+  [
+   "hum",
+   8.833,
+   {
+    "f": 130,
+    "d": 3.8,
+    "g": 0.4
+   }
+  ],
+  [
+   "whoosh",
+   13.067,
+   {}
+  ],
+  [
+   "whoosh",
+   15.267,
+   {}
+  ],
+  [
+   "whoosh",
+   19.442,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   24.061,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   26.921,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   31.052,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   35.929,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   42.267,
+   {}
+  ]
+ ]
+}

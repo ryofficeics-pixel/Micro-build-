@@ -1,0 +1,444 @@
+{
+ "dur": 42.033,
+ "out": "MICRO_BUILD_EP087.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   120,
+   86,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   123,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   84,
+   52,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   134,
+   84,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   150,
+   93,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   745
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   150,
+   78,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "How can thin steel split thick wood?",
+   [
+    [
+     "HOW CAN THIN STEEL",
+     0
+    ],
+    [
+     "SPLIT THICK WOOD?",
+     1
+    ]
+   ]
+  ],
+  [
+   3.07,
+   "A wedge on firewood. Now drop a weight on it.",
+   [
+    [
+     "A WEDGE",
+     0
+    ],
+    [
+     "ON FIREWOOD.",
+     0
+    ],
+    [
+     "DROP A WEIGHT.",
+     1
+    ]
+   ]
+  ],
+  [
+   7.165,
+   "Look. A crack!",
+   [
+    [
+     "LOOK. A CRACK!",
+     1
+    ]
+   ]
+  ],
+  [
+   8.898,
+   "One more. And it falls in two!",
+   [
+    [
+     "ONE MORE...",
+     0
+    ],
+    [
+     "IT FALLS IN TWO!",
+     1
+    ]
+   ]
+  ],
+  [
+   11.703,
+   "The steel never cut the wood. It pushed it apart.",
+   [
+    [
+     "IT NEVER CUT IT.",
+     0
+    ],
+    [
+     "IT PUSHED IT",
+     1
+    ],
+    [
+     "APART.",
+     0
+    ]
+   ]
+  ],
+  [
+   14.75,
+   "Here's why. A wedge is two ramps, back to back.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "A WEDGE IS",
+     0
+    ],
+    [
+     "TWO RAMPS.",
+     1
+    ]
+   ]
+  ],
+  [
+   18.732,
+   "You hit it downward. But its sides push outward.",
+   [
+    [
+     "YOU HIT IT DOWN.",
+     0
+    ],
+    [
+     "IT PUSHES",
+     1
+    ],
+    [
+     "SIDEWAYS.",
+     0
+    ]
+   ]
+  ],
+  [
+   21.752,
+   "This one sinks seven millimeters to open the wood by just one.",
+   [
+    [
+     "SINKS 7 MM,",
+     0
+    ],
+    [
+     "OPENS 1 MM.",
+     1
+    ]
+   ]
+  ],
+  [
+   25.519,
+   "Less distance means more force. Without friction, the push grows sevenfold.",
+   [
+    [
+     "LESS DISTANCE,",
+     0
+    ],
+    [
+     "MORE FORCE.",
+     0
+    ],
+    [
+     "UP TO 7 TIMES.",
+     1
+    ]
+   ]
+  ],
+  [
+   30.101,
+   "And the crack runs ahead of the steel. The two halves act like levers.",
+   [
+    [
+     "THE CRACK",
+     0
+    ],
+    [
+     "RUNS AHEAD.",
+     0
+    ],
+    [
+     "HALVES ACT LIKE",
+     1
+    ],
+    [
+     "LEVERS.",
+     0
+    ]
+   ]
+  ],
+  [
+   34.518,
+   "Along its fibers, wood comes apart easily. Across them, you'd need a saw.",
+   [
+    [
+     "ALONG THE FIBERS:",
+     0
+    ],
+    [
+     "EASY.",
+     0
+    ],
+    [
+     "ACROSS: GET A SAW.",
+     1
+    ]
+   ]
+  ],
+  [
+   39.758,
+   "What other wedges are in your kitchen?",
+   [
+    [
+     "WHAT WEDGES ARE",
+     0
+    ],
+    [
+     "IN YOUR KITCHEN?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "thud",
+   1.0,
+   {
+    "g": 0.9
+   }
+  ],
+  [
+   "thud",
+   1.933,
+   {
+    "g": 0.5
+   }
+  ],
+  [
+   "whoosh",
+   2.867,
+   {}
+  ],
+  [
+   "thud",
+   4.5,
+   {
+    "g": 0.9
+   }
+  ],
+  [
+   "thud",
+   6.167,
+   {
+    "g": 0.9
+   }
+  ],
+  [
+   "whoosh",
+   6.967,
+   {}
+  ],
+  [
+   "thud",
+   7.5,
+   {
+    "g": 0.9
+   }
+  ],
+  [
+   "whoosh",
+   8.7,
+   {}
+  ],
+  [
+   "thud",
+   9.233,
+   {
+    "g": 0.9
+   }
+  ],
+  [
+   "thud",
+   10.167,
+   {
+    "g": 0.5
+   }
+  ],
+  [
+   "whoosh",
+   11.5,
+   {}
+  ],
+  [
+   "thud",
+   12.433,
+   {
+    "g": 0.5
+   }
+  ],
+  [
+   "whoosh",
+   14.6,
+   {}
+  ],
+  [
+   "whoosh",
+   18.582,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   21.602,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   25.369,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   29.951,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   34.368,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   39.433,
+   {}
+  ]
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "narrator": "MB-VOICE-002",
+ "source": "audition candidate D (operator-approved 2026-12-10)",
+ "design_model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+ "instruct": "Female narrator, around 35 years old, medium-pitched feminine voice, smooth and soft with a slightly bright texture, clear articulation, natural conversational rhythm with gentle pauses, warm and patient like a caring teacher, genuinely happy to teach but never over-excited, not breathy, not childish, not an advertisement or news voice. Neutral international English accent with subtle East-Asian warmth. Slightly lower pitch, soothing and calming, relaxed pace, soft smile in the voice.",
+ "seed": 1234,
+ "language": "English",
+ "reference_audio": "reference.wav",
+ "reference_text_file": "reference.txt"
+}

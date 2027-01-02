@@ -1,0 +1,13 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const WAT='#bfe0f2',SO='#8fcf9f',rnd=i=>{let s=Math.sin(i*127.1+11.7)*43758.5;return s-Math.floor(s)};
+const dish=(R0=360)=>{disc(540,760,R0+34,'#fbf8f0',INK,7);disc(540,760,R0,WAT,'#3f7fa8',5)};
+const grains=(n,R0,q,cx=540,cy=760)=>{for(let i=0;i<n;i++){let a=rnd(i)*6.283,r=R0*Math.sqrt(rnd(i+99)),e=R0*(.90+.08*rnd(i+7));r=r+(e-r)*q;disc(cx+r*Math.cos(a),cy+r*Math.sin(a),5+3*rnd(i+3),'#3a2a1c')}};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('WATER HAS A SKIN',S(0,.3,R));dish();let q=k(.25,.45);for(let i=0;i<8;i++){let a=i*Math.PI/4;arrow(540+70*Math.cos(a),760+70*Math.sin(a),540+(70+190*q)*Math.cos(a),760+(70+190*q)*Math.sin(a),BLUE,15,q)}disc(540,760,34,'#fff',INK,6);txt('equal pull',540,1215,54,BLUE,'center',k(.45,.6))},
+ (r,d,k)=>{head('SOAP WEAKENS IT',S(0,.4,r));let q=k(.1,.3),p=k(.5,.75);rect(200,1060-520*q,220,520*q,'#5aa7d6',10,INK,6);rect(660,1060-520*q*(1-.65*p),220,520*q*(1-.65*p),p>.02?SO:'#5aa7d6',10,INK,6);table(1060);txt('water',310,1130,54,INK);txt('with soap',770,1130,54,INK);pop('⅓',770,770,120,RED,back(.68*d,.86*d,r))},
+ (r,d,k)=>{head('THE STRONG SIDE WINS',S(0,.4,r));dish();let q=k(.2,.85);disc(540,760,20+290*q,SO,'#4f9a63',5);for(let i=0;i<8;i++){let a=i*Math.PI/4+.39,r0=26+292*q;arrow(540+r0*Math.cos(a),760+r0*Math.sin(a),540+(r0+90*(1-q*.75))*Math.cos(a),760+(r0+90*(1-q*.75))*Math.sin(a),BLUE,17,k(.1,.2))}txt('weak',540,760,60,'#23623a','center',k(.3,.45));txt('strong skin pulls outward',540,1215,50,BLUE,'center',k(.35,.5))},
+ (r,d,k)=>{head('PEPPER JUST RIDES ALONG',S(0,.4,r));dish();let q=k(.3,.72);if(q>.01)disc(540,760,330*q,SO,'#4f9a63',5);grains(260,350,q)},
+ (r,d,k)=>{head('A BEETLE DOES IT TOO',S(0,.4,r));rect(50,470,980,560,WAT,30,'#3f7fa8',6);let q=k(.35,.8),x=300+480*q;if(q>.01){X.beginPath();X.ellipse(300-20+150*q,750,40+260*q,46+60*q,0,0,7);X.fillStyle=SO;X.fill()}at(x,750,()=>{for(let i=0;i<3;i++)for(let s of[-1,1]){let w=8*Math.sin(r*14+i*2)*(1-q);line([[-40+i*42,s*16],[-60+i*48+w,s*74]],INK,7)}X.beginPath();X.ellipse(-50,0,70,24,0,0,7);X.fillStyle='#2b2320';X.fill();X.beginPath();X.ellipse(36,0,36,26,0,0,7);X.fillStyle='#7a3b1c';X.fill();disc(84,0,22,'#2b2320');line([[98,-10],[132,-30]],INK,5);line([[98,10],[132,30]],INK,5)});arrow(x+160,750,x+160+90,750,BLUE,18,k(.3,.4)*(1-k(.8,.9)))},
+ (r,d,k)=>{head('TRY IT AT HOME',S(0,.4,r));dish(300);let t=k(.35,.5),q=k(.52,.8);if(q>.01)disc(540,760,280*q,SO,'#4f9a63',5);grains(200,290,q);at(540+330*(1-t),760-330*(1-t),()=>{at(0,0,()=>{rect(-34,-340,68,350,'#e9b893',34,INK,6);rect(-22,-22,44,34,SO,18)},1,.7)})}
+])}
+</script>

@@ -1,0 +1,35 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script>
+// Ep 1 explainer: 8.0 s. draw(t) is a pure function of time. Section sizes: sheet 0.1 mm thick, folds 8 mm deep -> 80x taller -> 80^2 = 6,400x (same sheet)
+const X=c.getContext('2d'),INK='#1d2b3a',RED='#d8432f',BLUE='#2f7fb7',GRN='#2f8a4a',YEL='#f0a010';let IMG={A:[],C:[]};
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),S=(a,b,t)=>{t=cl((t-a)/(b-a));return t*t*(3-2*t)},back=(a,b,t)=>{t=cl((t-a)/(b-a));let s=1.6;return 1+(s+1)*(t-1)**3+s*(t-1)**2};
+const F=(s,w=900)=>`${w} ${s}px "Inter Display", Inter, sans-serif`;
+function txt(s,x,y,size,col=INK,al='center',a=1,w=900){X.save();X.globalAlpha*=a;X.font=F(size,w);X.fillStyle=col;X.textAlign=al;X.textBaseline='middle';X.fillText(s,x,y);X.restore()}
+function pop(s,x,y,size,col,k,al='center'){if(k<=0)return;X.save();X.translate(x,y);X.scale(k,k);X.globalAlpha=cl(k*1.4);txt(s,0,0,size,col,al);X.restore()}
+function arrow(x0,y0,x1,y1,col,w=10,a=1){let d=Math.hypot(x1-x0,y1-y0);if(d<6)return;X.save();X.globalAlpha*=a;X.strokeStyle=X.fillStyle=col;X.lineWidth=w;X.lineCap='butt';let q=Math.atan2(y1-y0,x1-x0),h=Math.min(d,w*2.6);X.beginPath();X.moveTo(x0,y0);X.lineTo(x1-Math.cos(q)*h*.9,y1-Math.sin(q)*h*.9);X.stroke();X.translate(x1,y1);X.rotate(q);X.beginPath();X.moveTo(0,0);X.lineTo(-h,-h*.62);X.lineTo(-h,h*.62);X.fill();X.restore()}
+function bg(t){X.fillStyle='#f3ecdf';X.fillRect(0,0,1080,1920);X.lineWidth=1.5;for(let i=0;i<=1920/45;i++){X.strokeStyle=i%4?'rgba(47,127,183,.13)':'rgba(47,127,183,.27)';X.beginPath();X.moveTo(0,i*45+15);X.lineTo(1080,i*45+15);X.stroke();if(i<=24){X.beginPath();X.moveTo(i*45,0);X.lineTo(i*45,1920);X.stroke()}}
+ let g=X.createRadialGradient(540,800,500,540,900,1250);g.addColorStop(0,'rgba(120,80,30,0)');g.addColorStop(1,'rgba(120,80,30,.28)');X.fillStyle=g;X.fillRect(0,0,1080,1920)}
+function book(x,y,w,h,col){X.save();X.shadowColor='rgba(60,35,10,.35)';X.shadowBlur=24;X.shadowOffsetY=12;let n=3;for(let i=0;i<n;i++){let hh=h/n;X.fillStyle=col[i];X.beginPath();X.roundRect(x+(i%2?10:0)*(x<500?-1:1),y+i*hh,w,hh-5,8);X.fill();X.shadowColor='transparent';X.fillStyle='rgba(255,250,235,.88)';X.fillRect(x+(i%2?10:0)*(x<500?-1:1)+(x<500?w-34:6),y+i*hh+8,28,hh-21)}X.restore()}
+const books=y=>{book(-70,y,300,230,['#5b3f7a','#a33a34','#33526e']);book(850,y,300,230,['#22252b','#2f6a63','#8a5a2c'])};
+function img(k,i,x,y,s){let L=IMG[k],m=L[((i%L.length)+L.length)%L.length],w=m.width*s,h=m.height*s;X.drawImage(m,x-w/2,y-h*.955,w,h)}
+function head(s,k){X.save();X.globalAlpha=cl(k);txt(s,540,205+(1-k)*30,58,INK);X.restore()}
+function draw(t){bg(t);
+ // 1 flat: thin -> bends
+ let o1=1-S(2.35,2.6,t);if(o1>0){X.save();X.globalAlpha=o1;head('WHY FLAT PAPER FAILS',S(0,.25,t));let y=930;books(y);let sag=165*(back(.15,1.0,t))+7*Math.sin(t*9)*Math.exp(-Math.max(0,t-.8)*2.5);
+  let fx=u=>230+620*u,fy=u=>y-6+sag*Math.pow(Math.sin(Math.PI*u),1.0);X.strokeStyle='#fffdf6';X.lineWidth=15;X.shadowColor='rgba(60,35,10,.45)';X.shadowBlur=14;X.shadowOffsetY=10;X.beginPath();X.moveTo(120,y-6);for(let i=0;i<=60;i++)X.lineTo(fx(i/60),fy(i/60));X.lineTo(960,y-6);X.stroke();X.shadowColor='transparent';X.strokeStyle=INK;X.lineWidth=5;X.beginPath();X.moveTo(120,y+2);for(let i=0;i<=60;i++)X.lineTo(fx(i/60),fy(i/60)+8);X.lineTo(960,y+2);X.stroke();
+  img('A',Math.floor(t*15)%36<18?Math.floor(t*15)%18:17-Math.floor(t*15)%18,548,fy(.5)-2,.78);
+  let a=S(.55,.95,t);arrow(540,fy(.5)+45,540,fy(.5)+45+120*a,RED,16);if(a>.6)txt('BENDS',540,fy(.5)+215,60,RED,'center',S(.8,1,t));
+  let k=back(1.0,1.35,t);if(t>1){X.save();X.translate(800,520);X.scale(k,k);X.beginPath();X.arc(0,0,150,0,7);X.fillStyle='#fffaf0';X.shadowColor='rgba(60,35,10,.4)';X.shadowBlur=26;X.fill();X.shadowColor='transparent';X.lineWidth=11;X.strokeStyle=INK;X.stroke();X.fillStyle=INK;X.fillRect(-112,-4,224,8);txt('0.1 mm',0,-52,58,RED);txt('thick',0,48,42,INK);X.restore();X.strokeStyle=INK;X.lineWidth=5;X.globalAlpha=o1*S(1.2,1.4,t);X.beginPath();X.moveTo(790,672);X.lineTo(740,fy((740-230)/620)-16);X.stroke()}X.restore()}
+ // 2 end view: folding makes it tall
+ let o2=S(2.45,2.7,t)*(1-S(4.75,4.98,t));if(o2>0){X.save();X.globalAlpha=o2;head('FOLD IT: SAME PAPER, TALLER',S(2.5,2.8,t));let q=S(2.75,3.95,t),n=8,arc=113,H=q*101,p=Math.sqrt(arc*arc-H*H)*1,cy=800,vs=2.6,V=H*vs*1.0,pw=Math.min(p*1.0,113)*1.0,W=n*pw,x0=540-W/2-0;
+  txt('seen from the end',540,300,40,'#5b6673','center',1,700);X.lineJoin='round';let pts=[];for(let i=0;i<=n;i++)pts.push([x0+i*pw,cy+(i%2?-V/2:V/2)]);X.strokeStyle='#fffdf6';X.lineWidth=30;X.shadowColor='rgba(60,35,10,.4)';X.shadowBlur=18;X.shadowOffsetY=12;X.beginPath();pts.forEach((v,i)=>i?X.lineTo(...v):X.moveTo(...v));X.stroke();X.shadowColor='transparent';X.strokeStyle=INK;X.lineWidth=9;X.beginPath();pts.forEach((v,i)=>i?X.lineTo(...v):X.moveTo(...v));X.stroke();
+  if(q>.12){let x=Math.min(985,x0+W+62);X.strokeStyle=RED;X.lineWidth=8;for(let s of[-1,1]){X.beginPath();X.moveTo(x-24,cy+s*V/2);X.lineTo(x+24,cy+s*V/2);X.stroke()}arrow(x,cy,x,cy-V/2+4,RED,8);arrow(x,cy,x,cy+V/2-4,RED,8)}
+  let m=1+79*q;pop(Math.round(m)+'×',540,1135,190+30*q,RED,S(2.75,3,t));txt('TALLER',540,1268,64,INK,'center',S(3,3.3,t));let z=S(3.6,4,t);txt('0.1 mm  →  8 mm',540,1000+(1-z)*0,1,INK,'center',0);txt('0.1 mm → 8 mm',540,480,64,BLUE,'center',z);X.restore()}
+ // 3 stiffness = height squared
+ let o3=S(4.85,5.1,t);if(o3>0){X.save();X.globalAlpha=o3;head('STIFFNESS GROWS WITH HEIGHT²',S(4.9,5.2,t));let k1=back(5.15,5.45,t),k2=back(5.75,6.1,t);if(t>5.15)pop('80 × 80',540,350,150,INK,k1);if(t>5.75){let v=Math.round(6400*S(5.75,6.45,t)/50)*50;pop('≈ '+v.toLocaleString('en-US')+'×',540,520,176,RED,k2)}txt('stiffer, same sheet of paper',540,640,46,INK,'center',S(6.2,6.5,t),800);
+  let y=1075;books(y);X.save();X.shadowColor='rgba(60,35,10,.4)';X.shadowBlur=18;X.shadowOffsetY=12;X.fillStyle='#fffdf6';X.fillRect(110,y-44,860,44);X.restore();X.strokeStyle=INK;X.lineWidth=5;X.strokeRect(110,y-44,860,44);X.strokeStyle='rgba(47,127,183,.45)';X.lineWidth=3;for(let i=1;i<3;i++){X.beginPath();X.moveTo(112,y-44+i*15);X.lineTo(968,y-44+i*15);X.stroke()}
+  let u=(t-4.9)/3.1;img('C',Math.floor((t-4.9)*15),330+390*u,y-42,.70);
+  let a=S(6.3,6.7,t);for(let i of[-1,0,1]){arrow(540+i*150,y+150,540+i*150,y+150-105*a,GRN,14)}txt('HOLDS',540,y+195,60,GRN,'center',a);X.restore()}
+}
+const load=u=>new Promise((r,j)=>{let i=new Image;i.onload=()=>r(i);i.onerror=j;i.src=u});
+async function init(A,C){await document.fonts.load(F(60));IMG.A=await Promise.all(A.map(load));IMG.C=await Promise.all(C.map(load));return IMG.A.length+IMG.C.length}
+</script>

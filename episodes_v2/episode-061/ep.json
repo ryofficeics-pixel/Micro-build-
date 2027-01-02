@@ -1,0 +1,430 @@
+{
+ "dur": 45.0,
+ "out": "MICRO_BUILD_EP061.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   14,
+   64,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   1,
+   123,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   18,
+   81,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   96,
+   90,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   152,
+   67,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   834
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   150,
+   91,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Can you make a cloud at home?",
+   [
+    [
+     "CAN YOU MAKE",
+     0
+    ],
+    [
+     "A CLOUD AT HOME?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.439,
+   "A jar, a little water, and a rubber skin on top.",
+   [
+    [
+     "A JAR, WATER,",
+     0
+    ],
+    [
+     "A RUBBER SKIN.",
+     1
+    ]
+   ]
+  ],
+  [
+   6.541,
+   "Pull the skin up. And there it is.",
+   [
+    [
+     "PULL THE SKIN UP.",
+     0
+    ],
+    [
+     "THERE IT IS.",
+     1
+    ]
+   ]
+  ],
+  [
+   9.245,
+   "Let go, and the cloud is gone.",
+   [
+    [
+     "LET GO,",
+     0
+    ],
+    [
+     "AND IT'S GONE.",
+     1
+    ]
+   ]
+  ],
+  [
+   12.231,
+   "Pull again. It's back.",
+   [
+    [
+     "PULL AGAIN.",
+     0
+    ],
+    [
+     "IT'S BACK.",
+     1
+    ]
+   ]
+  ],
+  [
+   14.317,
+   "Here's why. The air in the jar is full of water you can't see.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "THE AIR HOLDS",
+     0
+    ],
+    [
+     "WATER YOU",
+     1
+    ],
+    [
+     "CAN'T SEE.",
+     0
+    ]
+   ]
+  ],
+  [
+   18.541,
+   "Pull the skin, and the air gets more room. It spreads out.",
+   [
+    [
+     "PULL THE SKIN.",
+     0
+    ],
+    [
+     "THE AIR",
+     1
+    ],
+    [
+     "SPREADS OUT.",
+     0
+    ]
+   ]
+  ],
+  [
+   21.899,
+   "Spreading takes energy. So the air gets colder, in an instant.",
+   [
+    [
+     "SPREADING TAKES",
+     0
+    ],
+    [
+     "ENERGY.",
+     0
+    ],
+    [
+     "THE AIR GETS",
+     1
+    ],
+    [
+     "COLDER.",
+     0
+    ]
+   ]
+  ],
+  [
+   26.823,
+   "Cold air can't hold all that water. It turns into tiny drops. That's a cloud.",
+   [
+    [
+     "COLD AIR HOLDS",
+     0
+    ],
+    [
+     "LESS WATER.",
+     0
+    ],
+    [
+     "TINY DROPS:",
+     1
+    ],
+    [
+     "A CLOUD.",
+     0
+    ]
+   ]
+  ],
+  [
+   31.915,
+   "The sky does the same. Warm air rises, spreads out, and cools.",
+   [
+    [
+     "THE SKY DOES IT.",
+     0
+    ],
+    [
+     "WARM AIR RISES,",
+     0
+    ],
+    [
+     "SPREADS, COOLS.",
+     1
+    ]
+   ]
+  ],
+  [
+   36.992,
+   "Try it with a grown-up. A little smoke from a match gives the drops something to grow on.",
+   [
+    [
+     "TRY IT WITH",
+     1
+    ],
+    [
+     "A GROWN-UP.",
+     0
+    ],
+    [
+     "A LITTLE SMOKE",
+     0
+    ],
+    [
+     "HELPS DROPS GROW.",
+     0
+    ]
+   ]
+  ],
+  [
+   42.395,
+   "What does your breath do in winter?",
+   [
+    [
+     "WHAT DOES YOUR",
+     0
+    ],
+    [
+     "BREATH DO",
+     1
+    ],
+    [
+     "IN WINTER?",
+     0
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   2.133,
+   {}
+  ],
+  [
+   "whoosh",
+   6.233,
+   {}
+  ],
+  [
+   "whoosh",
+   6.633,
+   {
+    "d": 0.9,
+    "f": 500,
+    "g": 0.5
+   }
+  ],
+  [
+   "whoosh",
+   8.933,
+   {}
+  ],
+  [
+   "pop",
+   9.8,
+   {
+    "f": 170,
+    "g": 0.35
+   }
+  ],
+  [
+   "whoosh",
+   11.933,
+   {}
+  ],
+  [
+   "whoosh",
+   12.433,
+   {
+    "d": 0.9,
+    "f": 500,
+    "g": 0.5
+   }
+  ],
+  [
+   "whoosh",
+   14.167,
+   {}
+  ],
+  [
+   "whoosh",
+   18.391,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   21.749,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   26.673,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   31.765,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   36.842,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   41.967,
+   {}
+  ]
+ ]
+}

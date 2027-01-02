@@ -1,0 +1,460 @@
+{
+ "dur": 49.0,
+ "out": "MICRO_BUILD_EP055.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "X",
+   26,
+   105,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "P",
+   18,
+   142,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "G",
+   34,
+   94,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   40,
+   80,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "L",
+   84,
+   56,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   915
+  ],
+  [
+   "r",
+   "fn",
+   "G",
+   60,
+   78,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   43,
+   50,
+   55,
+   62
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Bob only lets go. So what pushes this balloon?",
+   [
+    [
+     "BOB ONLY LETS GO.",
+     0
+    ],
+    [
+     "WHAT PUSHES",
+     1
+    ],
+    [
+     "THIS BALLOON?",
+     0
+    ]
+   ]
+  ],
+  [
+   3.683,
+   "With the end tied shut, Bob has to push. It creeps a bit, and stops.",
+   [
+    [
+     "END TIED SHUT:",
+     0
+    ],
+    [
+     "BOB HAS TO PUSH.",
+     0
+    ],
+    [
+     "IT CREEPS. IT STOPS.",
+     1
+    ]
+   ]
+  ],
+  [
+   8.421,
+   "End open? It shoots right across the desk!",
+   [
+    [
+     "END OPEN?",
+     0
+    ],
+    [
+     "IT SHOOTS ACROSS",
+     1
+    ],
+    [
+     "THE DESK!",
+     0
+    ]
+   ]
+  ],
+  [
+   11.553,
+   "And Bob gets all the wind in his face.",
+   [
+    [
+     "BOB GETS",
+     1
+    ],
+    [
+     "ALL THE WIND.",
+     0
+    ]
+   ]
+  ],
+  [
+   14.217,
+   "Got it! Nice catch, Luna.",
+   [
+    [
+     "GOT IT!",
+     0
+    ],
+    [
+     "NICE CATCH, LUNA.",
+     1
+    ]
+   ]
+  ],
+  [
+   16.05,
+   "So what happened? The stretched rubber squeezes the air. The air pushes on every wall. And all those pushes cancel.",
+   [
+    [
+     "RUBBER SQUEEZES",
+     0
+    ],
+    [
+     "THE AIR.",
+     0
+    ],
+    [
+     "PUSHES ON EVERY WALL",
+     1
+    ],
+    [
+     "CANCEL.",
+     0
+    ]
+   ]
+  ],
+  [
+   24.098,
+   "Open the end, and one push is missing. Nothing cancels the push on the front.",
+   [
+    [
+     "OPEN THE END:",
+     0
+    ],
+    [
+     "ONE PUSH",
+     1
+    ],
+    [
+     "IS MISSING.",
+     0
+    ]
+   ]
+  ],
+  [
+   29.428,
+   "So the air goes one way, and the balloon goes the other. The air leaves at two hundred kilometers an hour!",
+   [
+    [
+     "AIR GOES BACK.",
+     0
+    ],
+    [
+     "BALLOON GOES FORWARD.",
+     0
+    ],
+    [
+     "200 KM/H AIR!",
+     1
+    ]
+   ]
+  ],
+  [
+   36.022,
+   "It never needs air outside to push on. That's why rockets work in empty space.",
+   [
+    [
+     "NO AIR OUTSIDE",
+     0
+    ],
+    [
+     "NEEDED.",
+     0
+    ],
+    [
+     "ROCKETS WORK",
+     1
+    ],
+    [
+     "IN EMPTY SPACE.",
+     0
+    ]
+   ]
+  ],
+  [
+   41.127,
+   "Try it. String, straw, tape, balloon. Then let go.",
+   [
+    [
+     "TRY IT:",
+     0
+    ],
+    [
+     "STRING, STRAW,",
+     0
+    ],
+    [
+     "TAPE, BALLOON.",
+     0
+    ],
+    [
+     "LET GO!",
+     1
+    ]
+   ]
+  ],
+  [
+   46.71,
+   "How long a string could yours cross?",
+   [
+    [
+     "HOW LONG A STRING",
+     0
+    ],
+    [
+     "COULD YOURS CROSS?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   0.667,
+   {
+    "d": 2.2,
+    "g": 0.75,
+    "f": 700
+   }
+  ],
+  [
+   "whoosh",
+   3.5,
+   {}
+  ],
+  [
+   "rustle",
+   4.033,
+   {
+    "d": 0.7,
+    "g": 0.35
+   }
+  ],
+  [
+   "rustle",
+   4.833,
+   {
+    "d": 1.6,
+    "g": 0.18
+   }
+  ],
+  [
+   "whoosh",
+   8.233,
+   {}
+  ],
+  [
+   "whoosh",
+   8.633,
+   {
+    "d": 2.6,
+    "g": 0.75,
+    "f": 700
+   }
+  ],
+  [
+   "pop",
+   11.0,
+   {
+    "f": 170,
+    "g": 0.6
+   }
+  ],
+  [
+   "whoosh",
+   11.367,
+   {}
+  ],
+  [
+   "whoosh",
+   11.567,
+   {
+    "d": 2.6,
+    "g": 0.7,
+    "f": 620
+   }
+  ],
+  [
+   "whoosh",
+   14.033,
+   {}
+  ],
+  [
+   "whoosh",
+   14.083,
+   {
+    "d": 1.2,
+    "g": 0.5,
+    "f": 700
+   }
+  ],
+  [
+   "pop",
+   15.133,
+   {
+    "f": 170,
+    "g": 0.7
+   }
+  ],
+  [
+   "whoosh",
+   15.9,
+   {}
+  ],
+  [
+   "whoosh",
+   23.948,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   29.278,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   35.872,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   40.977,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   46.4,
+   {}
+  ],
+  [
+   "whoosh",
+   46.45,
+   {
+    "d": 1.8,
+    "g": 0.5,
+    "f": 700
+   }
+  ]
+ ],
+ "capy": {}
+}

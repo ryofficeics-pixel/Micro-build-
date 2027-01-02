@@ -1,0 +1,399 @@
+{
+ "dur": 37.767,
+ "out": "MICRO_BUILD_EP168.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "X",
+   298,
+   55,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   99,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   126,
+   88,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   252,
+   89,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   376,
+   117,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   617
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   504,
+   68,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Can still balls bounce?",
+   [
+    [
+     "CAN STILL BALLS",
+     0
+    ],
+    [
+     "BOUNCE?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.053,
+   "A ring of little balls, all stuck on sticks.",
+   [
+    [
+     "A RING OF LITTLE BALLS,",
+     0
+    ],
+    [
+     "ALL STUCK ON STICKS.",
+     1
+    ]
+   ]
+  ],
+  [
+   5.348,
+   "Spin them fast, and they turn into a blur.",
+   [
+    [
+     "SPIN THEM FAST,",
+     0
+    ],
+    [
+     "AND THEY TURN INTO A BLUR.",
+     1
+    ]
+   ]
+  ],
+  [
+   8.283,
+   "Add a blinking lamp... and they bounce!",
+   [
+    [
+     "ADD A BLINKING LAMP...",
+     0
+    ],
+    [
+     "AND THEY BOUNCE!",
+     1
+    ]
+   ]
+  ],
+  [
+   11.245,
+   "Lamp off, and slow... they never moved!",
+   [
+    [
+     "LAMP OFF, AND SLOW...",
+     0
+    ],
+    [
+     "THEY NEVER MOVED!",
+     1
+    ]
+   ]
+  ],
+  [
+   15.083,
+   "Here's why. Each ball is one step of a bounce.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "EACH BALL IS",
+     0
+    ],
+    [
+     "ONE STEP OF A BOUNCE.",
+     1
+    ]
+   ]
+  ],
+  [
+   18.635,
+   "The lamp blinks when the next ball is in the same place.",
+   [
+    [
+     "THE LAMP BLINKS",
+     0
+    ],
+    [
+     "WHEN THE NEXT BALL",
+     0
+    ],
+    [
+     "IS IN THE SAME PLACE.",
+     1
+    ]
+   ]
+  ],
+  [
+   21.879,
+   "So in one spot, you see step after step.",
+   [
+    [
+     "SO IN ONE SPOT,",
+     0
+    ],
+    [
+     "YOU SEE STEP AFTER STEP.",
+     1
+    ]
+   ]
+  ],
+  [
+   24.544,
+   "Your brain joins the steps into one smooth move.",
+   [
+    [
+     "YOUR BRAIN JOINS THE STEPS",
+     0
+    ],
+    [
+     "INTO ONE SMOOTH MOVE.",
+     1
+    ]
+   ]
+  ],
+  [
+   27.949,
+   "Too slow, and you see single pictures. It needs ten a second.",
+   [
+    [
+     "TOO SLOW? SINGLE PICTURES.",
+     0
+    ],
+    [
+     "IT NEEDS ABOUT TEN A SECOND.",
+     1
+    ]
+   ]
+  ],
+  [
+   32.671,
+   "Every film and cartoon works like this.",
+   [
+    [
+     "EVERY FILM AND CARTOON",
+     0
+    ],
+    [
+     "WORKS LIKE THIS.",
+     1
+    ]
+   ]
+  ],
+  [
+   35.833,
+   "What would you bring to life?",
+   [
+    [
+     "WHAT WOULD YOU",
+     0
+    ],
+    [
+     "BRING TO LIFE?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   1.833,
+   {}
+  ],
+  [
+   "whoosh",
+   5.133,
+   {}
+  ],
+  [
+   "whoosh",
+   5.4,
+   {
+    "d": 1.4,
+    "g": 0.6
+   }
+  ],
+  [
+   "whoosh",
+   8.067,
+   {}
+  ],
+  [
+   "step",
+   9.4,
+   {
+    "g": 0.35
+   }
+  ],
+  [
+   "chime",
+   9.6,
+   {
+    "f": 523,
+    "g": 0.2
+   }
+  ],
+  [
+   "whoosh",
+   11.033,
+   {}
+  ],
+  [
+   "step",
+   11.1,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   14.933,
+   {}
+  ],
+  [
+   "whoosh",
+   18.485,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   21.729,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   24.394,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   27.799,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   32.521,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   35.5,
+   {}
+  ]
+ ],
+ "capy": {}
+}

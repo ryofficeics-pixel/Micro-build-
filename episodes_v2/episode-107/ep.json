@@ -1,0 +1,428 @@
+{
+ "dur": 43.667,
+ "out": "MICRO_BUILD_EP107.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   1,
+   100,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   8,
+   62,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   62,
+   94,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   164,
+   69,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   172,
+   95,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   794
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   190,
+   96,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "One nail pops it. What do a hundred do?",
+   [
+    [
+     "ONE NAIL POPS IT.",
+     0
+    ],
+    [
+     "WHAT DO 100 DO?",
+     1
+    ]
+   ]
+  ],
+  [
+   3.619,
+   "One nail. Bang!",
+   [
+    [
+     "ONE NAIL.",
+     0
+    ],
+    [
+     "BANG!",
+     1
+    ]
+   ]
+  ],
+  [
+   5.677,
+   "A hundred nails. It just gets flat!",
+   [
+    [
+     "A HUNDRED NAILS:",
+     0
+    ],
+    [
+     "JUST FLAT!",
+     1
+    ]
+   ]
+  ],
+  [
+   8.807,
+   "Put a second weight on top.",
+   [
+    [
+     "ONE MORE WEIGHT",
+     0
+    ],
+    [
+     "ON TOP.",
+     1
+    ]
+   ]
+  ],
+  [
+   11.105,
+   "Two pounds on a bed of nails. Still fine!",
+   [
+    [
+     "TWO POUNDS",
+     0
+    ],
+    [
+     "ON NAILS.",
+     0
+    ],
+    [
+     "STILL FINE!",
+     1
+    ]
+   ]
+  ],
+  [
+   14.15,
+   "Here's why. A single nail has to hold up everything, on one tiny point.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "ONE NAIL HOLDS",
+     0
+    ],
+    [
+     "EVERYTHING.",
+     1
+    ]
+   ]
+  ],
+  [
+   19.439,
+   "All that push on such a small spot is too much. The rubber tears.",
+   [
+    [
+     "ALL THAT PUSH",
+     0
+    ],
+    [
+     "ON ONE SPOT:",
+     0
+    ],
+    [
+     "IT TEARS.",
+     1
+    ]
+   ]
+  ],
+  [
+   23.85,
+   "On the bed of nails, many points share the weight.",
+   [
+    [
+     "ON THE BED,",
+     0
+    ],
+    [
+     "MANY POINTS",
+     1
+    ],
+    [
+     "SHARE THE WEIGHT.",
+     0
+    ]
+   ]
+  ],
+  [
+   27.093,
+   "So each nail pushes only a little. Not enough to break through.",
+   [
+    [
+     "EACH NAIL PUSHES",
+     0
+    ],
+    [
+     "ONLY A LITTLE.",
+     1
+    ]
+   ]
+  ],
+  [
+   30.733,
+   "Push divided by area: that's called pressure. More area, less pressure.",
+   [
+    [
+     "PUSH ÷ AREA",
+     0
+    ],
+    [
+     "= PRESSURE.",
+     0
+    ],
+    [
+     "MORE AREA, LESS.",
+     1
+    ]
+   ]
+  ],
+  [
+   35.285,
+   "That's why a wide backpack strap feels fine, and a thin string cuts into your shoulder.",
+   [
+    [
+     "WIDE STRAP: FINE.",
+     0
+    ],
+    [
+     "THIN STRING: OUCH.",
+     1
+    ]
+   ]
+  ],
+  [
+   40.874,
+   "What if there were only ten nails?",
+   [
+    [
+     "WHAT IF THERE WERE",
+     0
+    ],
+    [
+     "ONLY TEN NAILS?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "thud",
+   1.533,
+   {
+    "g": 0.45
+   }
+  ],
+  [
+   "whoosh",
+   1.6,
+   {
+    "d": 0.6,
+    "g": 0.25,
+    "f": 480
+   }
+  ],
+  [
+   "whoosh",
+   3.333,
+   {}
+  ],
+  [
+   "thud",
+   4.6,
+   {
+    "g": 0.5
+   }
+  ],
+  [
+   "whoosh",
+   4.667,
+   {
+    "d": 0.7,
+    "g": 0.28,
+    "f": 480
+   }
+  ],
+  [
+   "whoosh",
+   5.4,
+   {}
+  ],
+  [
+   "rustle",
+   5.7,
+   {
+    "d": 1.0,
+    "g": 0.2
+   }
+  ],
+  [
+   "whoosh",
+   8.533,
+   {}
+  ],
+  [
+   "thud",
+   9.867,
+   {
+    "g": 0.4
+   }
+  ],
+  [
+   "whoosh",
+   10.833,
+   {}
+  ],
+  [
+   "whoosh",
+   14.0,
+   {}
+  ],
+  [
+   "whoosh",
+   19.289,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   23.7,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   26.943,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   30.583,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   35.135,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   40.467,
+   {}
+  ]
+ ],
+ "capy": {}
+}

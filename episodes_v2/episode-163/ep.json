@@ -1,0 +1,404 @@
+{
+ "dur": 39.833,
+ "out": "MICRO_BUILD_EP163.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "X",
+   236,
+   62,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   91,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   118,
+   103,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   236,
+   96,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   344,
+   88,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   679
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   446,
+   76,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "How deep is this mirror?",
+   [
+    [
+     "HOW DEEP",
+     0
+    ],
+    [
+     "IS THIS MIRROR?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.309,
+   "One ring of lamps, with a mirror behind.",
+   [
+    [
+     "ONE RING OF LAMPS,",
+     0
+    ],
+    [
+     "A MIRROR BEHIND.",
+     1
+    ]
+   ]
+  ],
+  [
+   5.341,
+   "Close the half-mirror in front... whoa!",
+   [
+    [
+     "CLOSE THE HALF-MIRROR",
+     0
+    ],
+    [
+     "IN FRONT...",
+     0
+    ],
+    [
+     "WHOA!",
+     1
+    ]
+   ]
+  ],
+  [
+   8.779,
+   "A tunnel! It seems to go on forever.",
+   [
+    [
+     "A TUNNEL!",
+     0
+    ],
+    [
+     "IT SEEMS TO GO ON FOREVER.",
+     1
+    ]
+   ]
+  ],
+  [
+   11.979,
+   "But look: the box is this thin!",
+   [
+    [
+     "BUT LOOK:",
+     0
+    ],
+    [
+     "THE BOX IS THIS THIN!",
+     1
+    ]
+   ]
+  ],
+  [
+   14.817,
+   "Here's why. Lamp light hits the back mirror and bounces off.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "LAMP LIGHT BOUNCES",
+     0
+    ],
+    [
+     "OFF THE BACK MIRROR.",
+     1
+    ]
+   ]
+  ],
+  [
+   18.844,
+   "The front is half a mirror. Some light gets out, most goes back in.",
+   [
+    [
+     "THE FRONT IS HALF A MIRROR.",
+     0
+    ],
+    [
+     "SOME LIGHT GETS OUT,",
+     0
+    ],
+    [
+     "MOST GOES BACK IN.",
+     1
+    ]
+   ]
+  ],
+  [
+   23.566,
+   "So the light goes back and forth, again and again.",
+   [
+    [
+     "BACK AND FORTH,",
+     0
+    ],
+    [
+     "AGAIN AND AGAIN.",
+     1
+    ]
+   ]
+  ],
+  [
+   26.614,
+   "Every extra trip makes the lamp look farther away.",
+   [
+    [
+     "EVERY EXTRA TRIP",
+     0
+    ],
+    [
+     "LOOKS FARTHER AWAY.",
+     1
+    ]
+   ]
+  ],
+  [
+   29.672,
+   "And each time some light is lost, so the rings get darker.",
+   [
+    [
+     "SOME LIGHT IS LOST,",
+     0
+    ],
+    [
+     "SO THE RINGS GET DARKER.",
+     1
+    ]
+   ]
+  ],
+  [
+   33.524,
+   "The tunnel looks deep. The box is thinner than your thumb!",
+   [
+    [
+     "THE TUNNEL LOOKS DEEP.",
+     0
+    ],
+    [
+     "THE BOX IS THUMB-THIN!",
+     1
+    ]
+   ]
+  ],
+  [
+   37.665,
+   "How many rings can you count?",
+   [
+    [
+     "HOW MANY RINGS",
+     0
+    ],
+    [
+     "CAN YOU COUNT?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   2.067,
+   {}
+  ],
+  [
+   "whoosh",
+   5.1,
+   {}
+  ],
+  [
+   "whoosh",
+   5.367,
+   {
+    "g": 0.25,
+    "d": 1.8
+   }
+  ],
+  [
+   "step",
+   7.233,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "chime",
+   7.5,
+   {
+    "f": 523,
+    "g": 0.25
+   }
+  ],
+  [
+   "whoosh",
+   8.533,
+   {}
+  ],
+  [
+   "chime",
+   8.667,
+   {
+    "f": 392,
+    "g": 0.2
+   }
+  ],
+  [
+   "whoosh",
+   11.733,
+   {}
+  ],
+  [
+   "whoosh",
+   14.667,
+   {}
+  ],
+  [
+   "whoosh",
+   18.694,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   23.416,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   26.464,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   29.522,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   33.374,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   37.3,
+   {}
+  ]
+ ],
+ "capy": {}
+}

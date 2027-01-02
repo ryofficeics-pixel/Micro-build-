@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "Why do forklifts carry loads low?",
+  "raw": "Why do forklifts carry loads low?",
+  "at": 0.15,
+  "dur": 2.23,
+  "end": 2.38,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "A tall block with a heavy top, on a tilting board.",
+   "raw": "A tall block with a heavy top, on a tilting board.",
+   "at": 0.4,
+   "dur": 3.26,
+   "end": 3.66,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "Tilt it, and it falls.",
+   "raw": "Tilt it, and it falls.",
+   "at": 5.3,
+   "dur": 1.376,
+   "end": 6.676,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Bob lowers the weight to the base.",
+   "raw": "Bob lowers the weight to the base.",
+   "at": 10.7,
+   "dur": 1.537,
+   "end": 12.237,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "Low weight, steady block.",
+   "raw": "Low weight, steady block.",
+   "at": 15.5,
+   "dur": 1.983,
+   "end": 17.483,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Same block, same tilt, different weight height.",
+   "raw": "Same block, same tilt, different weight height.",
+   "at": 20.5,
+   "dur": 2.88,
+   "end": 23.38,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "High weight tips early; low weight stays upright.",
+   "raw": "High weight tips early; low weight stays upright.",
+   "at": 25.5,
+   "dur": 2.876,
+   "end": 28.375,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "Carry loads low.",
+   "raw": "Carry loads low.",
+   "at": 32.5,
+   "dur": 1.152,
+   "end": 33.652,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Low load, safe ride.",
+   "raw": "Low load, safe ride.",
+   "at": 36.8,
+   "dur": 1.66,
+   "end": 38.46,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}

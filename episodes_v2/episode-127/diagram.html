@@ -1,0 +1,13 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const HU=i=>`hsl(${i*26},85%,46%)`,bar=(x=540,w=760)=>rect(x-w/2,470,w,34,'#8a5a36',8,INK,8);
+const pen=(x,L,a,c,R=44,y=500)=>{let q=[x+L*Math.sin(a),y+L*Math.cos(a)];line([[x,y],q],'#7b6a50',8);disc(...q,R,c,INK,9)};
+const row=(p,y0=860,A_=170)=>{line([[110,y0],[970,y0]],'#c9bda8',7);for(let i=0;i<12;i++)disc(145+i*72,y0+A_*Math.cos(2*Math.PI*(12+i)*p),30,HU(i),INK,7)};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('LENGTH SETS THE TIME',S(0,.3,R));bar();pen(400,560,.32*Math.cos(r*3.4),RED);pen(730,260,.45*Math.cos(r*5),BLUE);al(k(.3,.45),()=>{line([[230,505],[230,1060]],INK,8);line([[205,505],[255,505]],INK,8);line([[205,1060],[255,1060]],INK,8)})},
+ (r,d,k)=>{head('WEIGHT DOES NOT MATTER',S(0,.4,r));bar();let a=.36*Math.cos(r*3.6);pen(330,480,a,'#9aa4ae',34);pen(740,480,a,'#5b6570',78);al(k(.2,.35),()=>{txt('light',330,1130,58,INK);txt('heavy',740,1130,58,INK)});al(k(.5,.65),()=>txt('same time',540,1230,66,GRN))},
+ (r,d,k)=>{head('SHORT = FAST',S(0,.4,r));bar();[600,430,300,200].forEach((L,i)=>pen(270+i*180,L,.34*Math.cos(r*3.3*Math.sqrt(600/L)),HU(i*3),36))},
+ (r,d,k)=>{head('ONE MORE SWING EACH',S(0,.4,r));for(let i=0;i<4;i++){let y=560+i*170;al(k(.08+i*.12,.18+i*.12),()=>{disc(150,y,34,HU(i*2),INK,8);let n=12+i;for(let j=0;j<n;j++)rect(225+j*(560/n),y-32,560/n-9,64,HU(i*2),7);txt(n+'',900,y,76,INK)})}},
+ (r,d,k)=>{head('A LITTLE AHEAD',S(0,.4,r));row(.02+.11*r/d);al(k(.4,.55),()=>arrow(300,1180,780,1180,GRN,28))},
+ (r,d,k)=>{head('7 SECONDS LATER',S(0,.4,r));let u=r/d;row(1-.14*(1-Math.min(1,u*1.35)));al(k(.74,.84),()=>txt('together!',540,1200,84,GRN))}
+])}
+</script>

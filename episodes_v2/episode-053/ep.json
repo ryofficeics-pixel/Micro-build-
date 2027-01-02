@@ -1,0 +1,400 @@
+{
+ "dur": 48.367,
+ "out": "MICRO_BUILD_EP053.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "X",
+   16,
+   146,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "L",
+   10,
+   90,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   30,
+   66,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "F",
+   34,
+   126,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   935
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   44,
+   88,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   45,
+   52,
+   57,
+   64
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Bob throws it as hard as he can. Why won't a flat sheet fly?",
+   [
+    [
+     "BOB THROWS HARD.",
+     0
+    ],
+    [
+     "WHY WON'T A FLAT",
+     1
+    ],
+    [
+     "SHEET FLY?",
+     0
+    ]
+   ]
+  ],
+  [
+   5.095,
+   "Luna takes the same paper, and folds it.",
+   [
+    [
+     "SAME PAPER.",
+     0
+    ],
+    [
+     "BUT FOLDED.",
+     1
+    ]
+   ]
+  ],
+  [
+   8.312,
+   "Duck, Bob!",
+   [
+    [
+     "DUCK, BOB!",
+     1
+    ]
+   ]
+  ],
+  [
+   10.424,
+   "It flies right over him. All the way across the desk!",
+   [
+    [
+     "RIGHT OVER HIM!",
+     0
+    ],
+    [
+     "ALL THE WAY",
+     1
+    ],
+    [
+     "ACROSS THE DESK.",
+     0
+    ]
+   ]
+  ],
+  [
+   14.417,
+   "So why did Bob's sheet flop? Its weight is in the middle. But the air pushes near the front edge.",
+   [
+    [
+     "WEIGHT: IN THE MIDDLE.",
+     0
+    ],
+    [
+     "AIR PUSHES",
+     1
+    ],
+    [
+     "NEAR THE FRONT.",
+     0
+    ]
+   ]
+  ],
+  [
+   21.182,
+   "So the air tips it up. It stops, slides back, and drops.",
+   [
+    [
+     "THE AIR TIPS IT UP.",
+     0
+    ],
+    [
+     "IT STOPS,",
+     1
+    ],
+    [
+     "AND DROPS.",
+     0
+    ]
+   ]
+  ],
+  [
+   26.067,
+   "Folding puts many layers in the nose. Now the weight sits in front.",
+   [
+    [
+     "FOLDS PUT LAYERS",
+     0
+    ],
+    [
+     "IN THE NOSE.",
+     0
+    ],
+    [
+     "WEIGHT IN FRONT.",
+     1
+    ]
+   ]
+  ],
+  [
+   30.605,
+   "If the nose swings up, the air pushes the tail back in line. So it glides. Six meters along for every meter down.",
+   [
+    [
+     "THE TAIL KEEPS IT",
+     0
+    ],
+    [
+     "IN LINE.",
+     0
+    ],
+    [
+     "6 METERS ALONG,",
+     1
+    ],
+    [
+     "1 METER DOWN.",
+     0
+    ]
+   ]
+  ],
+  [
+   39.429,
+   "Try it. Throw a flat sheet, and a paper plane. Then add a paper clip to the nose.",
+   [
+    [
+     "TRY IT:",
+     0
+    ],
+    [
+     "FLAT SHEET VS PLANE.",
+     0
+    ],
+    [
+     "THEN ADD A",
+     1
+    ],
+    [
+     "PAPER CLIP.",
+     0
+    ]
+   ]
+  ],
+  [
+   45.922,
+   "How far does yours fly?",
+   [
+    [
+     "HOW FAR",
+     0
+    ],
+    [
+     "DOES YOURS FLY?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   0.567,
+   {
+    "d": 0.8,
+    "g": 0.5,
+    "f": 700
+   }
+  ],
+  [
+   "rustle",
+   1.467,
+   {
+    "d": 0.7,
+    "g": 0.35
+   }
+  ],
+  [
+   "rustle",
+   2.2,
+   {
+    "d": 0.35,
+    "g": 0.35
+   }
+  ],
+  [
+   "whoosh",
+   4.867,
+   {}
+  ],
+  [
+   "whoosh",
+   5.7,
+   {
+    "d": 0.9,
+    "g": 0.5,
+    "f": 700
+   }
+  ],
+  [
+   "whoosh",
+   7.867,
+   {}
+  ],
+  [
+   "whoosh",
+   8.067,
+   {
+    "d": 1.6,
+    "g": 0.55,
+    "f": 650
+   }
+  ],
+  [
+   "whoosh",
+   10.067,
+   {}
+  ],
+  [
+   "whoosh",
+   10.4,
+   {
+    "d": 1.8,
+    "g": 0.6,
+    "f": 600
+   }
+  ],
+  [
+   "whoosh",
+   14.267,
+   {}
+  ],
+  [
+   "whoosh",
+   21.032,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   25.917,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   30.455,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   39.279,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   45.433,
+   {}
+  ],
+  [
+   "whoosh",
+   45.533,
+   {
+    "d": 1.4,
+    "g": 0.35,
+    "f": 650
+   }
+  ]
+ ],
+ "capy": {}
+}

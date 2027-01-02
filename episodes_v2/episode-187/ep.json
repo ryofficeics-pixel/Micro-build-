@@ -1,0 +1,404 @@
+{
+ "dur": 37.767,
+ "out": "MICRO_BUILD_EP187.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "X",
+   262,
+   68,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   102,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   124,
+   64,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   236,
+   85,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   366,
+   110,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   617
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   484,
+   87,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Can heat switch a magnet off?",
+   [
+    [
+     "CAN HEAT",
+     0
+    ],
+    [
+     "SWITCH A MAGNET OFF?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.503,
+   "A magnet holds an iron ball on a wire.",
+   [
+    [
+     "A MAGNET HOLDS",
+     0
+    ],
+    [
+     "AN IRON BALL ON A WIRE.",
+     1
+    ]
+   ]
+  ],
+  [
+   5.899,
+   "Put a flame right under the ball.",
+   [
+    [
+     "PUT A FLAME",
+     0
+    ],
+    [
+     "RIGHT UNDER THE BALL.",
+     1
+    ]
+   ]
+  ],
+  [
+   8.037,
+   "Red hot... and the magnet lets it go!",
+   [
+    [
+     "RED HOT...",
+     0
+    ],
+    [
+     "AND THE MAGNET LETS GO!",
+     1
+    ]
+   ]
+  ],
+  [
+   10.87,
+   "It cools a little... snap! Caught again.",
+   [
+    [
+     "IT COOLS A LITTLE...",
+     0
+    ],
+    [
+     "SNAP! CAUGHT AGAIN.",
+     1
+    ]
+   ]
+  ],
+  [
+   14.45,
+   "Here's why. Iron is full of tiny magnets.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "IRON IS FULL OF",
+     0
+    ],
+    [
+     "TINY MAGNETS.",
+     1
+    ]
+   ]
+  ],
+  [
+   17.554,
+   "Near a big magnet, they line up, and pull together.",
+   [
+    [
+     "NEAR A BIG MAGNET",
+     0
+    ],
+    [
+     "THEY LINE UP,",
+     0
+    ],
+    [
+     "AND PULL TOGETHER.",
+     1
+    ]
+   ]
+  ],
+  [
+   21.606,
+   "Heat makes them shake. More heat, more shaking.",
+   [
+    [
+     "HEAT MAKES THEM SHAKE.",
+     0
+    ],
+    [
+     "MORE HEAT, MORE SHAKING.",
+     1
+    ]
+   ]
+  ],
+  [
+   25.466,
+   "At some point, they point every way. The pull is gone!",
+   [
+    [
+     "TOO HOT: THEY POINT",
+     0
+    ],
+    [
+     "EVERY WAY.",
+     0
+    ],
+    [
+     "THE PULL IS GONE!",
+     1
+    ]
+   ]
+  ],
+  [
+   29.227,
+   "For iron, that's at seven hundred seventy degrees.",
+   [
+    [
+     "FOR IRON, THAT'S AT",
+     0
+    ],
+    [
+     "770 DEGREES CELSIUS.",
+     1
+    ]
+   ]
+  ],
+  [
+   32.329,
+   "Let it cool, and they line up again.",
+   [
+    [
+     "LET IT COOL:",
+     0
+    ],
+    [
+     "THEY LINE UP AGAIN.",
+     1
+    ]
+   ]
+  ],
+  [
+   35.217,
+   "What happens if the flame stays on?",
+   [
+    [
+     "WHAT HAPPENS IF",
+     0
+    ],
+    [
+     "THE FLAME STAYS ON?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   2.267,
+   {}
+  ],
+  [
+   "whoosh",
+   5.667,
+   {}
+  ],
+  [
+   "whoosh",
+   6.533,
+   {
+    "d": 0.4,
+    "g": 0.4
+   }
+  ],
+  [
+   "whoosh",
+   7.8,
+   {}
+  ],
+  [
+   "whoosh",
+   9.867,
+   {
+    "d": 0.5,
+    "g": 0.5
+   }
+  ],
+  [
+   "whoosh",
+   10.633,
+   {}
+  ],
+  [
+   "step",
+   12.7,
+   {
+    "g": 0.7
+   }
+  ],
+  [
+   "whoosh",
+   14.3,
+   {}
+  ],
+  [
+   "whoosh",
+   17.404,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   21.456,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   25.316,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   29.077,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   32.179,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   34.867,
+   {}
+  ],
+  [
+   "whoosh",
+   36.2,
+   {
+    "d": 0.5,
+    "g": 0.4
+   }
+  ]
+ ],
+ "capy": {}
+}

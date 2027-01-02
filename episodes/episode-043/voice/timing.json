@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "Why do cars crumple on purpose?",
+  "raw": "Why do cars crumple on purpose?",
+  "at": 0.15,
+  "dur": 1.955,
+  "end": 2.105,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "A rigid stop, and the egg takes everything.",
+   "raw": "A rigid stop, and the egg takes everything.",
+   "at": 0.4,
+   "dur": 2.603,
+   "end": 3.003,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "Stiff stops send force straight in.",
+   "raw": "Stiff stops send force straight in.",
+   "at": 5.3,
+   "dur": 2.012,
+   "end": 7.312,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Bob adds a part that gives way.",
+   "raw": "Bob adds a part that gives way.",
+   "at": 10.7,
+   "dur": 1.613,
+   "end": 12.313,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "Crumpling takes time and takes energy.",
+   "raw": "Crumpling takes time and takes energy.",
+   "at": 15.5,
+   "dur": 2.275,
+   "end": 17.775,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Same hit, stiff stop versus soft stop.",
+   "raw": "Same hit, stiff stop versus soft stop.",
+   "at": 20.5,
+   "dur": 2.354,
+   "end": 22.854,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "The stiff stop cracks it; the soft stop protects it.",
+   "raw": "The stiff stop cracks it; the soft stop protects it.",
+   "at": 25.5,
+   "dur": 3.303,
+   "end": 28.803,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "That's why cars crumple on purpose.",
+   "raw": "That's why cars crumple on purpose.",
+   "at": 32.5,
+   "dur": 1.953,
+   "end": 34.453,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Give way to stay safe.",
+   "raw": "Give way to stay safe.",
+   "at": 36.8,
+   "dur": 1.235,
+   "end": 38.035,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}

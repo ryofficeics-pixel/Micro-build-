@@ -1,0 +1,414 @@
+{
+ "dur": 44.667,
+ "out": "MICRO_BUILD_EP144.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "X",
+   118,
+   68,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   4,
+   99,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   104,
+   104,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   122,
+   92,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   271,
+   78,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   824
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   391,
+   75,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Where does water push the least?",
+   [
+    [
+     "WHERE DOES WATER",
+     0
+    ],
+    [
+     "PUSH THE LEAST?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.527,
+   "Three open tubes. The water stands level.",
+   [
+    [
+     "THREE OPEN TUBES.",
+     0
+    ],
+    [
+     "THE WATER IS LEVEL.",
+     1
+    ]
+   ]
+  ],
+  [
+   5.83,
+   "Open the tap, and the water runs.",
+   [
+    [
+     "OPEN THE TAP.",
+     0
+    ],
+    [
+     "THE WATER RUNS.",
+     1
+    ]
+   ]
+  ],
+  [
+   9.296,
+   "Look! The middle one drops the most.",
+   [
+    [
+     "LOOK!",
+     0
+    ],
+    [
+     "THE MIDDLE ONE",
+     0
+    ],
+    [
+     "DROPS THE MOST.",
+     1
+    ]
+   ]
+  ],
+  [
+   12.356,
+   "Right where the pipe is narrow and fast.",
+   [
+    [
+     "RIGHT WHERE IT'S",
+     0
+    ],
+    [
+     "NARROW AND FAST.",
+     1
+    ]
+   ]
+  ],
+  [
+   14.85,
+   "Here's why. The same water has to pass through every part of the pipe.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "THE SAME WATER",
+     0
+    ],
+    [
+     "PASSES EVERY PART.",
+     1
+    ]
+   ]
+  ],
+  [
+   19.307,
+   "So where the pipe gets narrow, the water has to hurry.",
+   [
+    [
+     "NARROW PIPE:",
+     0
+    ],
+    [
+     "THE WATER HURRIES.",
+     1
+    ]
+   ]
+  ],
+  [
+   22.842,
+   "And what speeds it up? More push from behind than from the front.",
+   [
+    [
+     "WHAT SPEEDS IT UP?",
+     0
+    ],
+    [
+     "MORE PUSH BEHIND,",
+     0
+    ],
+    [
+     "LESS IN FRONT.",
+     1
+    ]
+   ]
+  ],
+  [
+   26.668,
+   "So in the narrow part the push must be small. Fast water, low push.",
+   [
+    [
+     "FAST WATER,",
+     0
+    ],
+    [
+     "LOW PUSH.",
+     1
+    ]
+   ]
+  ],
+  [
+   31.88,
+   "The tubes show it. A big push holds the water high, a small one can't.",
+   [
+    [
+     "BIG PUSH: HIGH.",
+     0
+    ],
+    [
+     "SMALL PUSH: LOW.",
+     1
+    ]
+   ]
+  ],
+  [
+   36.822,
+   "Perfume sprayers use the same trick: fast air on top pulls the liquid up.",
+   [
+    [
+     "PERFUME SPRAYERS:",
+     0
+    ],
+    [
+     "FAST AIR ON TOP",
+     0
+    ],
+    [
+     "PULLS LIQUID UP.",
+     1
+    ]
+   ]
+  ],
+  [
+   42.551,
+   "Did you guess the narrow part?",
+   [
+    [
+     "DID YOU GUESS",
+     0
+    ],
+    [
+     "THE NARROW PART?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "splash",
+   0.733,
+   {
+    "g": 0.22
+   }
+  ],
+  [
+   "whoosh",
+   2.267,
+   {}
+  ],
+  [
+   "whoosh",
+   5.567,
+   {}
+  ],
+  [
+   "pop",
+   6.033,
+   {
+    "f": 240,
+    "g": 0.4
+   }
+  ],
+  [
+   "splash",
+   6.767,
+   {
+    "g": 0.28
+   }
+  ],
+  [
+   "whoosh",
+   9.033,
+   {}
+  ],
+  [
+   "chime",
+   11.033,
+   {
+    "f": 523,
+    "g": 0.35
+   }
+  ],
+  [
+   "whoosh",
+   12.1,
+   {}
+  ],
+  [
+   "whoosh",
+   14.7,
+   {}
+  ],
+  [
+   "whoosh",
+   19.157,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   22.692,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   26.518,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   31.73,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   36.672,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   42.167,
+   {}
+  ],
+  [
+   "splash",
+   42.5,
+   {
+    "g": 0.18
+   }
+  ]
+ ],
+ "capy": {}
+}

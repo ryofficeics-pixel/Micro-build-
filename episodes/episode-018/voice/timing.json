@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "Why do most roofs slope?",
+  "raw": "Why do most roofs slope?",
+  "at": 0.15,
+  "dur": 1.466,
+  "end": 1.616,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "Rain on a flat roof, and the water just sits there.",
+   "raw": "Rain on a flat roof, and the water just sits there.",
+   "at": 0.4,
+   "dur": 3.14,
+   "end": 3.54,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "Puddles are heavy, and they can leak inside.",
+   "raw": "Puddles are heavy, and they can leak inside.",
+   "at": 5.3,
+   "dur": 2.586,
+   "end": 7.886,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Luna tilts the next roof, just a little.",
+   "raw": "Luna tilts the next roof, just a little.",
+   "at": 10.7,
+   "dur": 2.544,
+   "end": 13.244,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "Now gravity pulls the water downhill.",
+   "raw": "Now gravity pulls the water downhill.",
+   "at": 15.5,
+   "dur": 2.264,
+   "end": 17.764,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "It runs off the edge into a gutter.",
+   "raw": "It runs off the edge into a gutter.",
+   "at": 20.5,
+   "dur": 2.019,
+   "end": 22.519,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "Bob compares the roofs: one puddle, one top that drains.",
+   "raw": "Bob compares the roofs: one puddle, one top that drains.",
+   "at": 25.5,
+   "dur": 3.8,
+   "end": 29.3,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "A small slope keeps water moving.",
+   "raw": "A small slope keeps water moving.",
+   "at": 32.5,
+   "dur": 1.887,
+   "end": 34.387,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Let the water flow away.",
+   "raw": "Let the water flow away.",
+   "at": 36.8,
+   "dur": 1.482,
+   "end": 38.282,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}

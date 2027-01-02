@@ -1,0 +1,512 @@
+{
+ "dur": 42.967,
+ "out": "MICRO_BUILD_EP060.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   1,
+   77,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   20,
+   133,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   90,
+   70,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   140,
+   87,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   180,
+   74,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   773
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   150,
+   75,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   41,
+   48,
+   53,
+   60
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "What makes the blobs go round and round?",
+   [
+    [
+     "WHAT MAKES",
+     0
+    ],
+    [
+     "THE BLOBS GO",
+     0
+    ],
+    [
+     "ROUND AND ROUND?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.817,
+   "Red water below, oil on top. And one fizzy tablet.",
+   [
+    [
+     "RED WATER BELOW,",
+     0
+    ],
+    [
+     "OIL ON TOP.",
+     0
+    ],
+    [
+     "ONE FIZZY TABLET.",
+     1
+    ]
+   ]
+  ],
+  [
+   7.242,
+   "Blobs of water climb through the oil.",
+   [
+    [
+     "BLOBS OF WATER",
+     0
+    ],
+    [
+     "CLIMB THROUGH",
+     1
+    ],
+    [
+     "THE OIL.",
+     0
+    ]
+   ]
+  ],
+  [
+   9.575,
+   "They touch the top, and turn back.",
+   [
+    [
+     "THEY TOUCH THE TOP,",
+     0
+    ],
+    [
+     "AND TURN BACK.",
+     1
+    ]
+   ]
+  ],
+  [
+   12.476,
+   "No motor, no heat.",
+   [
+    [
+     "NO MOTOR.",
+     0
+    ],
+    [
+     "NO HEAT.",
+     1
+    ]
+   ]
+  ],
+  [
+   14.85,
+   "Here's why. Water is heavier than oil. So it lies below.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "WATER IS HEAVIER.",
+     0
+    ],
+    [
+     "IT LIES BELOW.",
+     1
+    ]
+   ]
+  ],
+  [
+   19.138,
+   "The tablet makes gas. A gas bubble grabs a blob of water.",
+   [
+    [
+     "THE TABLET",
+     0
+    ],
+    [
+     "MAKES GAS.",
+     0
+    ],
+    [
+     "A BUBBLE GRABS",
+     1
+    ],
+    [
+     "A BLOB.",
+     0
+    ]
+   ]
+  ],
+  [
+   23.542,
+   "Together they are lighter than oil. Up they go, like a balloon with a basket.",
+   [
+    [
+     "TOGETHER,",
+     0
+    ],
+    [
+     "LIGHTER THAN OIL.",
+     0
+    ],
+    [
+     "UP THEY GO.",
+     1
+    ]
+   ]
+  ],
+  [
+   28.191,
+   "At the top the bubble pops, and the gas flies away.",
+   [
+    [
+     "AT THE TOP,",
+     0
+    ],
+    [
+     "THE BUBBLE POPS.",
+     1
+    ]
+   ]
+  ],
+  [
+   31.396,
+   "Now the blob is just water again. Too heavy. Down it goes.",
+   [
+    [
+     "JUST WATER AGAIN.",
+     0
+    ],
+    [
+     "TOO HEAVY.",
+     0
+    ],
+    [
+     "DOWN IT GOES.",
+     1
+    ]
+   ]
+  ],
+  [
+   35.596,
+   "Try it. Oil, a little colored water, and half a fizzy tablet.",
+   [
+    [
+     "TRY IT.",
+     1
+    ],
+    [
+     "OIL, COLORED WATER,",
+     0
+    ],
+    [
+     "HALF A FIZZY",
+     1
+    ],
+    [
+     "TABLET.",
+     0
+    ]
+   ]
+  ],
+  [
+   40.835,
+   "Which blob would you ride?",
+   [
+    [
+     "WHICH BLOB",
+     0
+    ],
+    [
+     "WOULD YOU RIDE?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "pop",
+   0.5,
+   {
+    "f": 230,
+    "g": 0.16
+   }
+  ],
+  [
+   "pop",
+   1.6,
+   {
+    "f": 260,
+    "g": 0.16
+   }
+  ],
+  [
+   "whoosh",
+   2.567,
+   {}
+  ],
+  [
+   "pop",
+   2.967,
+   {
+    "f": 230,
+    "g": 0.16
+   }
+  ],
+  [
+   "pop",
+   3.867,
+   {
+    "f": 260,
+    "g": 0.16
+   }
+  ],
+  [
+   "pop",
+   4.967,
+   {
+    "f": 245,
+    "g": 0.16
+   }
+  ],
+  [
+   "pop",
+   5.867,
+   {
+    "f": 280,
+    "g": 0.16
+   }
+  ],
+  [
+   "whoosh",
+   7.0,
+   {}
+  ],
+  [
+   "pop",
+   7.8,
+   {
+    "f": 230,
+    "g": 0.16
+   }
+  ],
+  [
+   "pop",
+   9.1,
+   {
+    "f": 260,
+    "g": 0.16
+   }
+  ],
+  [
+   "whoosh",
+   9.333,
+   {}
+  ],
+  [
+   "pop",
+   9.733,
+   {
+    "f": 230,
+    "g": 0.16
+   }
+  ],
+  [
+   "pop",
+   10.433,
+   {
+    "f": 260,
+    "g": 0.16
+   }
+  ],
+  [
+   "pop",
+   11.233,
+   {
+    "f": 245,
+    "g": 0.16
+   }
+  ],
+  [
+   "pop",
+   12.133,
+   {
+    "f": 280,
+    "g": 0.16
+   }
+  ],
+  [
+   "whoosh",
+   12.233,
+   {}
+  ],
+  [
+   "whoosh",
+   14.7,
+   {}
+  ],
+  [
+   "whoosh",
+   18.988,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   23.392,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   28.041,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   31.246,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   35.446,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   40.467,
+   {}
+  ],
+  [
+   "pop",
+   40.567,
+   {
+    "f": 260,
+    "g": 0.128
+   }
+  ],
+  [
+   "pop",
+   41.467,
+   {
+    "f": 245,
+    "g": 0.128
+   }
+  ]
+ ]
+}

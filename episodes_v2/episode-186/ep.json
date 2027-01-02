@@ -1,0 +1,393 @@
+{
+ "dur": 38.333,
+ "out": "MICRO_BUILD_EP186.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "X",
+   258,
+   70,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   87,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   124,
+   93,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   238,
+   106,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   354,
+   81,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   634
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   474,
+   79,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Can a flame push electricity?",
+   [
+    [
+     "CAN A FLAME",
+     0
+    ],
+    [
+     "PUSH ELECTRICITY?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.536,
+   "A copper and a nickel wire, twisted.",
+   [
+    [
+     "COPPER AND NICKEL WIRE,",
+     0
+    ],
+    [
+     "TWISTED AT THE TIP.",
+     1
+    ]
+   ]
+  ],
+  [
+   5.433,
+   "Light a flame under it. The needle moves!",
+   [
+    [
+     "LIGHT A FLAME UNDER IT...",
+     0
+    ],
+    [
+     "THE NEEDLE MOVES!",
+     1
+    ]
+   ]
+  ],
+  [
+   8.527,
+   "No battery! Hotter tip, stronger push.",
+   [
+    [
+     "NO BATTERY!",
+     0
+    ],
+    [
+     "HOTTER TIP, STRONGER PUSH.",
+     1
+    ]
+   ]
+  ],
+  [
+   12.06,
+   "Blow it out... and the needle falls back.",
+   [
+    [
+     "BLOW IT OUT...",
+     0
+    ],
+    [
+     "AND THE NEEDLE FALLS BACK.",
+     1
+    ]
+   ]
+  ],
+  [
+   14.717,
+   "Here's why. In hot metal, electrons run faster.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "IN HOT METAL,",
+     0
+    ],
+    [
+     "ELECTRONS RUN FASTER.",
+     1
+    ]
+   ]
+  ],
+  [
+   18.665,
+   "So they spread out, and crowd at the cold end.",
+   [
+    [
+     "SO THEY SPREAD OUT,",
+     0
+    ],
+    [
+     "AND CROWD AT THE COLD END.",
+     1
+    ]
+   ]
+  ],
+  [
+   21.822,
+   "But one metal does it more than the other.",
+   [
+    [
+     "BUT ONE METAL",
+     0
+    ],
+    [
+     "DOES IT MORE.",
+     1
+    ]
+   ]
+  ],
+  [
+   24.092,
+   "Join the two, and the stronger one wins. A current flows!",
+   [
+    [
+     "JOIN THE TWO:",
+     0
+    ],
+    [
+     "THE STRONGER ONE WINS.",
+     0
+    ],
+    [
+     "A CURRENT FLOWS!",
+     1
+    ]
+   ]
+  ],
+  [
+   28.672,
+   "One pair is weak. A thousand pairs can run a machine.",
+   [
+    [
+     "ONE PAIR IS WEAK.",
+     0
+    ],
+    [
+     "A THOUSAND PAIRS ARE NOT.",
+     1
+    ]
+   ]
+  ],
+  [
+   32.228,
+   "Space probes run on heat this way, for decades.",
+   [
+    [
+     "SPACE PROBES RUN ON HEAT",
+     0
+    ],
+    [
+     "THIS WAY, FOR DECADES.",
+     1
+    ]
+   ]
+  ],
+  [
+   36.02,
+   "Where do you see heat going to waste?",
+   [
+    [
+     "WHERE DO YOU SEE",
+     0
+    ],
+    [
+     "HEAT GOING TO WASTE?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   2.333,
+   {}
+  ],
+  [
+   "whoosh",
+   5.233,
+   {}
+  ],
+  [
+   "whoosh",
+   5.9,
+   {
+    "d": 0.4,
+    "g": 0.4
+   }
+  ],
+  [
+   "chime",
+   7.3,
+   {
+    "f": 523,
+    "g": 0.2
+   }
+  ],
+  [
+   "whoosh",
+   8.333,
+   {}
+  ],
+  [
+   "whoosh",
+   11.867,
+   {}
+  ],
+  [
+   "whoosh",
+   12.4,
+   {
+    "d": 0.5,
+    "g": 0.6
+   }
+  ],
+  [
+   "whoosh",
+   14.567,
+   {}
+  ],
+  [
+   "whoosh",
+   18.515,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   21.672,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   23.942,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   28.522,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   32.078,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   35.7,
+   {}
+  ]
+ ],
+ "capy": {}
+}

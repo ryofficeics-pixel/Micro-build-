@@ -1,0 +1,396 @@
+{
+ "dur": 39.467,
+ "out": "MICRO_BUILD_EP179.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "X",
+   452,
+   72,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   82,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   122,
+   66,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   234,
+   93,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   352,
+   120,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   668
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   470,
+   83,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Can one stick lift a jar of rice?",
+   [
+    [
+     "CAN ONE STICK",
+     0
+    ],
+    [
+     "LIFT A JAR OF RICE?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.596,
+   "A jar full of rice, and a plain stick.",
+   [
+    [
+     "A JAR FULL OF RICE,",
+     0
+    ],
+    [
+     "AND A PLAIN STICK.",
+     1
+    ]
+   ]
+  ],
+  [
+   5.326,
+   "Push the stick deep into the rice.",
+   [
+    [
+     "PUSH THE STICK",
+     0
+    ],
+    [
+     "DEEP INTO THE RICE.",
+     1
+    ]
+   ]
+  ],
+  [
+   7.528,
+   "Then press the rice down, nice and tight.",
+   [
+    [
+     "THEN PRESS THE RICE DOWN,",
+     0
+    ],
+    [
+     "NICE AND TIGHT.",
+     1
+    ]
+   ]
+  ],
+  [
+   10.629,
+   "Now pull. Whoa! The jar comes too!",
+   [
+    [
+     "NOW PULL.",
+     0
+    ],
+    [
+     "WHOA! THE JAR COMES TOO!",
+     1
+    ]
+   ]
+  ],
+  [
+   14.583,
+   "Here's why. Loose grains have gaps between them.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "LOOSE GRAINS",
+     0
+    ],
+    [
+     "HAVE GAPS BETWEEN THEM.",
+     1
+    ]
+   ]
+  ],
+  [
+   18.28,
+   "So they roll aside, and a stick slides right out.",
+   [
+    [
+     "THEY ROLL ASIDE,",
+     0
+    ],
+    [
+     "AND THE STICK SLIDES OUT.",
+     1
+    ]
+   ]
+  ],
+  [
+   21.796,
+   "Press them, and the gaps close. Now nobody can move.",
+   [
+    [
+     "PRESS THEM: THE GAPS CLOSE.",
+     0
+    ],
+    [
+     "NOW NOBODY CAN MOVE.",
+     1
+    ]
+   ]
+  ],
+  [
+   25.863,
+   "Pull the stick, and the grains wedge even tighter.",
+   [
+    [
+     "PULL THE STICK:",
+     0
+    ],
+    [
+     "THE GRAINS WEDGE TIGHTER.",
+     1
+    ]
+   ]
+  ],
+  [
+   29.231,
+   "They push on the stick and on the glass. Friction holds on.",
+   [
+    [
+     "THEY PUSH ON STICK AND GLASS.",
+     0
+    ],
+    [
+     "FRICTION HOLDS ON.",
+     1
+    ]
+   ]
+  ],
+  [
+   33.011,
+   "So grains can flow like water, or lock like a rock.",
+   [
+    [
+     "GRAINS CAN FLOW LIKE WATER,",
+     0
+    ],
+    [
+     "OR LOCK LIKE A ROCK.",
+     1
+    ]
+   ]
+  ],
+  [
+   37.013,
+   "Would it work with sand or beans?",
+   [
+    [
+     "WOULD IT WORK",
+     0
+    ],
+    [
+     "WITH SAND OR BEANS?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   2.4,
+   {}
+  ],
+  [
+   "whoosh",
+   5.133,
+   {}
+  ],
+  [
+   "rustle",
+   5.733,
+   {
+    "d": 1.0,
+    "g": 0.55
+   }
+  ],
+  [
+   "whoosh",
+   7.333,
+   {}
+  ],
+  [
+   "rustle",
+   8.2,
+   {
+    "d": 0.8,
+    "g": 0.5
+   }
+  ],
+  [
+   "thud",
+   9.2,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   10.433,
+   {}
+  ],
+  [
+   "whoosh",
+   11.3,
+   {
+    "d": 0.8,
+    "g": 0.5
+   }
+  ],
+  [
+   "whoosh",
+   14.433,
+   {}
+  ],
+  [
+   "whoosh",
+   18.13,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   21.646,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   25.713,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   29.081,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   32.861,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   36.7,
+   {}
+  ]
+ ],
+ "capy": {}
+}

@@ -1,0 +1,442 @@
+{
+ "dur": 46.033,
+ "out": "MICRO_BUILD_EP115.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   14,
+   70,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   30,
+   87,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   100,
+   91,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   168,
+   99,
+   [
+    1.0,
+    1.07,
+    0.0,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   267,
+   67,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   865
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   44,
+   102,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Can quicksand swallow you whole?",
+   [
+    [
+     "CAN QUICKSAND",
+     0
+    ],
+    [
+     "SWALLOW YOU WHOLE?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.543,
+   "Down he goes... but only to the waist!",
+   [
+    [
+     "DOWN HE GOES...",
+     0
+    ],
+    [
+     "BUT ONLY",
+     1
+    ],
+    [
+     "TO THE WAIST!",
+     0
+    ]
+   ]
+  ],
+  [
+   5.432,
+   "Now pull. Hard! He won't move.",
+   [
+    [
+     "NOW PULL. HARD!",
+     0
+    ],
+    [
+     "HE WON'T MOVE.",
+     1
+    ]
+   ]
+  ],
+  [
+   8.465,
+   "So he leans back, and up come his legs.",
+   [
+    [
+     "SO HE LEANS BACK...",
+     0
+    ],
+    [
+     "UP COME",
+     1
+    ],
+    [
+     "HIS LEGS!",
+     0
+    ]
+   ]
+  ],
+  [
+   11.765,
+   "Now he floats, like a boat.",
+   [
+    [
+     "NOW HE FLOATS,",
+     1
+    ],
+    [
+     "LIKE A BOAT.",
+     0
+    ]
+   ]
+  ],
+  [
+   13.95,
+   "Here's why. In dry sand, the grains press on each other. So they carry you.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "GRAINS TOUCH.",
+     0
+    ],
+    [
+     "THEY CARRY YOU.",
+     1
+    ]
+   ]
+  ],
+  [
+   19.01,
+   "Now water pushes up from below. The grains drift apart, and the sand turns runny.",
+   [
+    [
+     "WATER PUSHES UP:",
+     0
+    ],
+    [
+     "THE GRAINS",
+     1
+    ],
+    [
+     "COME APART.",
+     0
+    ]
+   ]
+  ],
+  [
+   24.819,
+   "But wet sand is twice as heavy as you. So you float in it, halfway up.",
+   [
+    [
+     "WET SAND: HEAVY.",
+     0
+    ],
+    [
+     "YOU FLOAT.",
+     1
+    ]
+   ]
+  ],
+  [
+   29.623,
+   "Pull, and the grains lock tight around your legs. It grips like stone.",
+   [
+    [
+     "PULL HARD?",
+     0
+    ],
+    [
+     "THE GRAINS LOCK.",
+     1
+    ]
+   ]
+  ],
+  [
+   34.463,
+   "So lie back. Then more of you rests on the sand, and your legs drift up.",
+   [
+    [
+     "LIE BACK!",
+     0
+    ],
+    [
+     "YOUR LEGS",
+     1
+    ],
+    [
+     "DRIFT UP.",
+     0
+    ]
+   ]
+  ],
+  [
+   39.414,
+   "Then wiggle slowly to the edge. Slow is the trick.",
+   [
+    [
+     "WIGGLE TO THE EDGE.",
+     0
+    ],
+    [
+     "SLOW IS THE TRICK.",
+     1
+    ]
+   ]
+  ],
+  [
+   42.96,
+   "Next time a movie shows this, you'll know better!",
+   [
+    [
+     "NEXT TIME",
+     0
+    ],
+    [
+     "IN A MOVIE...",
+     0
+    ],
+    [
+     "YOU KNOW BETTER!",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "rustle",
+   0.6,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   2.333,
+   {}
+  ],
+  [
+   "hum",
+   2.433,
+   {
+    "f": 90,
+    "d": 2.4,
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   5.233,
+   {}
+  ],
+  [
+   "whoosh",
+   5.533,
+   {
+    "d": 1.4,
+    "g": 0.12,
+    "f": 300
+   }
+  ],
+  [
+   "whoosh",
+   8.267,
+   {}
+  ],
+  [
+   "pop",
+   8.4,
+   {
+    "f": 280,
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   8.867,
+   {
+    "d": 1.4,
+    "g": 0.12,
+    "f": 320
+   }
+  ],
+  [
+   "rustle",
+   9.567,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   11.567,
+   {}
+  ],
+  [
+   "chime",
+   11.967,
+   {
+    "f": 523,
+    "g": 0.25
+   }
+  ],
+  [
+   "whoosh",
+   13.8,
+   {}
+  ],
+  [
+   "whoosh",
+   18.86,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   24.669,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   29.473,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   34.313,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   39.264,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   42.633,
+   {}
+  ]
+ ],
+ "capy": {}
+}

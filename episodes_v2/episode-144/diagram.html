@@ -1,0 +1,18 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const W='#7cbce8',sm=(a,b,x)=>{let t=cl((x-a)/(b-a));return t*t*(3-2*t)},A=130,B=52;
+// pipe from x 60 to 1020 around height y: half width h(x)
+const h=x=>A-(A-B)*(sm(330,440,x)-sm(640,750,x));
+const pipe=(y,col=W)=>{let U=[],D=[];for(let x=60;x<=1020;x+=10){U.push([x,y-h(x)]);D.unshift([x,y+h(x)])}poly(U.concat(D),col,null);line(U,INK,9);line(D,INK,9)};
+// dots carried by the water; tab = time to reach x
+const tab=(()=>{let T=[0];for(let x=60;x<1020;x+=5)T.push(T[T.length-1]+5*(h(x)/A)**1);return T})(),TT=tab[tab.length-1];
+const xat=t=>{t=((t%TT)+TT)%TT;let i=tab.findIndex(v=>v>t)-1;return 60+5*(i+(t-tab[i])/(tab[i+1]-tab[i]))};
+const dots=(y,r,v=150,n=22,c='#fff')=>{for(let i=0;i<n;i++){let x=xat(r*v+i*TT/n),u=((i*7)%5-2)/2.7;X.save();X.beginPath();X.rect(64,y-A,952,2*A);X.clip();disc(x,y+u*h(x),13,c,INK,4);X.restore()}};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('THE SAME WATER EVERYWHERE',S(0,.3,R));pipe(760);dots(760,r);al(k(.35,.5),()=>{for(let[x,t]of[[200,'1 cup'],[540,'1 cup'],[880,'1 cup']])txt(t,x,1000,64,BLUE);txt('every second',540,1090,64,INK)})},
+ (r,d,k)=>{head('IT HAS TO HURRY',S(0,.4,r));pipe(760);dots(760,r);let z=8*Math.sin(5.5*r);al(k(.25,.4),()=>{arrow(130+z,560,250+z,560,INK,26);arrow(830+z,560,950+z,560,INK,26);txt('slow',190,490,60,INK);txt('slow',890,490,60,INK)});al(k(.35,.5),()=>{arrow(370+z*2,620,710+z*2,620,RED,34);txt('fast!',540,540,80,RED)})},
+ (r,d,k)=>{head('WHO PUSHES?',S(0,.4,r));pipe(760);let x=330+70*((r*.6)%1);rect(x-40,760-h(x)+12,90,2*h(x)-24,'#2f7fb7',10,INK,6);let z=10*Math.sin(5.5*r);al(k(.3,.42),()=>{arrow(90+z,760,270+z,760,RED,64);txt('big push',210,1000,66,RED)});al(k(.5,.62),()=>{arrow(620-z,760,480-z,760,BLUE,28);txt('small push',620,1000,66,BLUE)})},
+ (r,d,k)=>{head('FAST WATER, LOW PUSH',S(0,.4,r));pipe(760);dots(760,r,150,16);let z=6*Math.sin(5.5*r);for(let x of[130,230,850,950])for(let s of[-1,1])arrow(x,760+s*(A+8),x,760+s*(A+110+z),RED,30);for(let x of[490,590])for(let s of[-1,1])arrow(x,760+s*(B+8),x,760+s*(B+52+z*.6),BLUE,16);al(k(.45,.58),()=>{txt('low push',540,560,72,BLUE)})},
+ (r,d,k)=>{head('THE TUBES SHOW THE PUSH',S(0,.4,r));let q=k(.1,.3);for(let[x,H]of[[190,400-20*q],[540,470-330*q],[890,400-60*q]]){H+=7*Math.sin(4*r+x);let y0=960-h(x)+6;rect(x-34,y0-H,68,H,W,0);line([[x-34,400],[x-34,y0-4]],INK,8);line([[x+34,400],[x+34,y0-4]],INK,8);disc(x,y0-H-8,26,'#f08a2c',INK,5)}pipe(960);for(let x of[190,540,890])rect(x-29,960-h(x)-8,58,18,W,0);dots(960,r);al(k(.4,.52),()=>txt('high',330,520,68,RED));al(k(.6,.72),()=>txt('low',660,740,68,BLUE))},
+ (r,d,k)=>{head('PERFUME SPRAYERS',S(0,.4,r));rect(390,760,300,390,'#f7d6e4',40,INK,9);rect(399,900,282,241,'#e88ab4',30);line([[399,900+5*Math.sin(4*r)],[681,900-5*Math.sin(4*r)]],'#fff',7);rect(500,700,80,70,'#c79a43',8,INK,6);rect(522,600,36,500,'#f3ecdf',6,INK,6);let u=(r*1.1)%1;for(let i=0;i<5;i++){let v=(u+i)/5;disc(540,1080-450*v,12,'#d0407f')}rect(240,560,360,64,'#dfe7ec',10,INK,7);disc(170,592,92,'#b9486a',INK,8);for(let i=0;i<4;i++){let v=(r*1.6+i/4)%1;arrow(270+230*v,592,330+230*v,592,BLUE,14)}for(let i=0;i<26;i++){let v=(r*1.3+i*.137)%1,a=((i*47)%60-30)/75;disc(610+380*v*Math.cos(a),592+380*v*Math.sin(a),8,'#e27aa8')}al(k(.25,.38),()=>txt('fast air',430,490,64,BLUE));al(k(.5,.62),()=>{arrow(770,1000+10*Math.sin(5.5*r),770,800+10*Math.sin(5.5*r),RED,30);txt('up!',870,900,76,RED)})}
+])}
+</script>

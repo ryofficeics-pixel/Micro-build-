@@ -1,0 +1,18 @@
+{
+ "issues": [],
+ "checks": {
+  "heights": {
+   "Bob": 1.242,
+   "Max": 1.302
+  },
+  "frames_character_in_view": {
+   "Bob": "3/11",
+   "Max": "3/11"
+  },
+  "ground_contact_flagged": {},
+  "frame_range": [
+   0,
+   149
+  ]
+ }
+}

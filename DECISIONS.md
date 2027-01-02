@@ -1,0 +1,14 @@
+# Decisions
+- D-001 Duration 45 s/1350 f (master prompt) overrides bible's 20–30 s guidance.
+- D-002 Headless bpy wheel is the only render-path tool (see docs/tool-evaluation.md).
+- D-003 Cycles CPU+OIDN; Eevee unavailable without GPU/EGL. Mode A 540×960 @12 spp → Lanczos 1080×1920. Mode B full-res 128 spp needs GPU/cloud.
+- D-004 Characters procedural from `characters/*/spec.toml` (bible hex/proportions). Head/hat/neck height gap in bible resolved by keeping total height; flagged for art review.
+- D-005 TTS: Piper `en_US-amy-medium` (MIT-compatible usage). `hfc_female` rejected (CC BY-NC-SA). Voice does NOT meet "Asian female, mid-30s" → profile `approved=false`; alternatives: Azure en-SG-LunaNeural / en-HK-YanNeural, ElevenLabs library voice (need credentials + audition). Never silently swapped.
+- D-006 Rigid-skinned prototype rig; tagged `mb_status=PROTOTYPE-NOT-APPROVED`. Not production characters.
+- D-007 SFX/music procedural numpy (no licensing, deterministic).
+- D-008 One `characters/library_lineup.blend` (gitignored, regenerated) instead of per-character .blend.
+- D-009 Generated frames/video/models/.venv never committed.
+- D-010 Dir `pipeline/qc` (renamed from quality-control for import safety).
+- D-011 Blender MCP adopted per master prompt as interactive layer (.mcp.json, telemetry off, pinned 2.5.2); headless bpy stays authoritative.
+- D-012 Narrator = Qwen3-TTS 1.7B Base clone of operator-approved audition Candidate D (free, local, Apache-2.0). No speed control → narration never sped up; windows may extend to next line. Rollback: provider.active="piper". Episodes no longer pin a provider.
+- D-013 Hook question (2026-12): every export opens with a 3.0 s hook (`hook = "..."`, narrator voice, big caption, frame 0 held with slow push-in; no extra 3D render). Body keeps the 1350-frame/45 s contract (scene tiling and narration timings unchanged); final = 1440 f / 48.0 s (`pipeline.toml hook_s`). Music covers hook+body; narration/SFX are delayed by `hook_s` in the mix. Chosen by user over squeezing the hook into 45 s.

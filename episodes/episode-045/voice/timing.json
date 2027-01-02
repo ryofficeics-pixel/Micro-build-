@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "Why are sneaker soles soft?",
+  "raw": "Why are sneaker soles soft?",
+  "at": 0.15,
+  "dur": 2.016,
+  "end": 2.166,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "A hard sole, and every step lands hard.",
+   "raw": "A hard sole, and every step lands hard.",
+   "at": 0.4,
+   "dur": 2.517,
+   "end": 2.917,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "Hard landings shake your whole body.",
+   "raw": "Hard landings shake your whole body.",
+   "at": 5.3,
+   "dur": 2.1,
+   "end": 7.4,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Max builds a soft, springy sole.",
+   "raw": "Max builds a soft, springy sole.",
+   "at": 10.7,
+   "dur": 2.597,
+   "end": 13.297,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "Soft soles slow each landing.",
+   "raw": "Soft soles slow each landing.",
+   "at": 15.5,
+   "dur": 2.198,
+   "end": 17.698,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Same drop, hard sole versus springy sole.",
+   "raw": "Same drop, hard sole versus springy sole.",
+   "at": 20.5,
+   "dur": 2.64,
+   "end": 23.14,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "The hard sole cracks it; the springy one saves it.",
+   "raw": "The hard sole cracks it; the springy one saves it.",
+   "at": 25.5,
+   "dur": 2.866,
+   "end": 28.366,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "That's why sneakers are soft.",
+   "raw": "That's why sneakers are soft.",
+   "at": 32.5,
+   "dur": 1.428,
+   "end": 33.928,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Land soft, run far.",
+   "raw": "Land soft, run far.",
+   "at": 36.8,
+   "dur": 1.906,
+   "end": 38.706,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}

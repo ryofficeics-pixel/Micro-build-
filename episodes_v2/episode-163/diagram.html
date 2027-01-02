@@ -1,0 +1,18 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const RAY='#e08a1a',MI='#8fa3b3',HF='#bcd3df';
+// from the side: back mirror right, half mirror left, eye far left
+const mir=(x,c,l,y0=560,y1=1080)=>{rect(x,y0,34,y1-y0,c,6,INK,7);if(l)txt(l,x+17,y1+62,50,INK)};
+const eye=(x,y)=>{poly([[x-80,y],[x-40,y-38],[x,y-48],[x+42,y-34],[x+80,y],[x+42,y+34],[x,y+48],[x-40,y+38]],'#fff',INK,8);disc(x+18,y,28,'#5a3a22',INK,5);disc(x+26,y,12,INK)};
+const lamp=(x,y,q=1)=>{X.save();X.globalAlpha*=q;disc(x,y,62,'#ffe9a8');disc(x,y,32,YEL,INK,6);X.restore()};
+// a dot running along a polyline, u = 0..1, with the path drawn up to it
+const run=(P,u,w=9)=>{let L=[],T=0;for(let i=1;i<P.length;i++){let l=Math.hypot(P[i][0]-P[i-1][0],P[i][1]-P[i-1][1]);L.push(l);T+=l}let s=u*T,Q=[P[0]];for(let i=0;i<L.length;i++){if(s>=L[i]){Q.push(P[i+1]);s-=L[i]}else{let v=s/L[i];Q.push([P[i][0]+(P[i+1][0]-P[i][0])*v,P[i][1]+(P[i+1][1]-P[i][1])*v]);break}}line(Q,RAY,w);let e=Q[Q.length-1];disc(e[0],e[1],17,'#fff3c8',RAY,7)};
+const zig=(n,x0=560,x1=880,y=640,dy=44)=>{let P=[[720,y]],r=1;for(let i=0;i<n;i++){P.push([r?x1:x0,y+dy*(i+.5)]);r=!r}return P};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('BOUNCE ONE',S(0,.3,R));mir(880,MI,'mirror');lamp(600,700);run([[600,700],[880,820],[250,1090]],((r%2.2)/2.2));al(k(.4,.55),()=>txt('lamp',600,590,54,INK))},
+ (r,d,k)=>{head('HALF A MIRROR',S(0,.4,r));mir(880,MI,'mirror');mir(420,HF,'half-mirror');lamp(720,650);let u=(r%2.6)/2.6;run([[720,650],[880,740],[454,900]],Math.min(1,u*1.7));if(u>.59){let v=Math.min(1,(u-.59)/.38);X.save();X.globalAlpha*=.45;run([[420,912],[110,1028]],v,7);X.restore();run([[454,900],[880,1050]],v,9)}al(k(.45,.6),()=>{txt('some out',215,900,50,RED);txt('most back',670,870,50,RED)})},
+ (r,d,k)=>{head('BACK AND FORTH',S(0,.4,r));mir(880,MI);mir(526,HF);lamp(720,610);run(zig(10),S(.02,.92,(r%5.2)/5.2));for(let i=1;i<10;i+=2){let y=640+44*(i+.5),a=Math.max(0,1-i*.09),u=S(.02,.92,(r%5.2)/5.2)*10;if(u>i+.9)al(a*.8,()=>arrow(505,y+6,300,y+30,RAY,10))}eye(170,900+6*Math.sin(2*r))},
+ (r,d,k)=>{head('FARTHER AND FARTHER',S(0,.4,r));eye(130,800);rect(300,620,20,360,HF,4,INK,6);rect(390,620,20,360,MI,4,INK,6);for(let i=0;i<5;i++)al(k(.05+i*.12,.16+i*.12),()=>{let x=355+i*140;lamp(x,800+4*Math.sin(3*r+i),1-i*.16);if(i)dash([[x-108,800],[x-42,800]],INK,6);txt(String(i+1),x,920+80,50,INK)});let u=(r%1.8)/1.8;disc(915-690*u,800,13,'#fff3c8',RAY,6);txt('looks like this',600,1120,54,INK)},
+ (r,d,k)=>{head('DARKER EACH TIME',S(0,.4,r));for(let i=0;i<6;i++)al(k(.03+i*.09,.12+i*.09),()=>{let h=430*Math.pow(.72,i)*(.98+.02*Math.sin(4*r+i)),x=170+i*128;rect(x,1080-h,96,h,YEL,10,INK,7);txt(String(i+1),x+48,1145,50,INK)});line([[130,1080],[960,1080]],INK,9);txt('ring',540,1235,54,INK);txt('light',220,560,54,'#a87416')},
+ (r,d,k)=>{head('THIN BOX, DEEP TUNNEL',S(0,.4,r));for(let i=0;i<9;i++){let q=Math.pow(.80,i),x=330+16*i,y=800-10*i,c=[Math.round(255*q),Math.round(200*q),Math.round(80*q)];disc(x,y,240*q,i%2?'#20262e':'#2a323c',null);for(let j=0;j<12;j++){let a=j*.5236+.02*0;disc(x+212*q*Math.cos(a),y+212*q*Math.sin(a),17*q*(1+.15*Math.sin(5*r+j)),`rgb(${c})`)}}line(Array.from({length:61},(_,i)=>[330+240*Math.cos(i*.1048),800+240*Math.sin(i*.1048)]),INK,12);al(k(.35,.5),()=>{rect(800,560,62,480,'#a5713f',10,INK,8);let q=6*Math.sin(4*r);arrow(720-q,1110,792-q,1110,RED,16);arrow(942+q,1110,870+q,1110,RED,16);txt('1.6 cm',831,1200,56,RED)})}
+])}
+</script>

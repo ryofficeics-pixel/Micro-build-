@@ -1,0 +1,16 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const ion=(x,y,p,q=40)=>{disc(x,y,q,p?RED:BLUE,INK,7);txt(p?'+':'−',x,y+2,q*1.4,'#fff')};
+// hexagon cell: three plus and three minus in turn; s = squeeze from above
+const cell=(x,y,R,s,q)=>{let P=[];for(let i=0;i<6;i++){let a=Math.PI/2+i*Math.PI/3;let px=Math.cos(a)*R*(1+.22*s),py=-Math.sin(a)*R*(1-.42*s);P.push([x+px,y+py,i%2==0])}for(let i=0;i<6;i++)line([P[i].slice(0,2),P[(i+1)%6].slice(0,2)],INK,10);for(let p of P)ion(p[0],p[1],p[2],q);return P};
+const bolt=(x,y,w,r)=>{let P=[[x,y]];for(let i=1;i<7;i++)P.push([x+w*i/7,y+34*Math.sin(i*12.9+Math.floor(r*12)*7.7)]);P.push([x+w,y]);line(P,YEL,20);line(P,'#fff',7)};
+const plate=(x,y,w)=>rect(x-w/2,y-20,w,40,'#d9a540',8,INK,8);
+const press=(y,l)=>{for(let x of[400,540,680])arrow(x,y-l,x,y,INK,16)};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('A GRID OF CHARGES',S(0,.3,R));let u=k(0,.5);for(let j=0;j<6;j++)for(let i=0;i<7;i++){let n=j*7+i,s=cl(u*42-n);if(s>0){if(i<6)al(s,()=>line([[180+i*120,560+j*110],[300+i*120,560+j*110]],'#8a93a0',6));if(j<5)al(s,()=>line([[180+i*120,560+j*110],[180+i*120,670+j*110]],'#8a93a0',6))}}for(let j=0;j<6;j++)for(let i=0;i<7;i++){let n=j*7+i,s=cl(u*42-n);if(s>0)ion(180+i*120+3*Math.sin(4*r+n),560+j*110+3*Math.cos(5*r+n),(i+j)%2==0,34*s)}},
+ (r,d,k)=>{head('IN BALANCE',S(0,.4,r));cell(540,800+5*Math.sin(3*r),220,0,56);al(k(.3,.45),()=>{line([[340,1170],[740,1170]],INK,12);poly([[540,1176],[500,1240],[580,1240]],'#c9a06a',INK,8);ion(390,1118,true,44);ion(690,1118,false,44)})},
+ (r,d,k)=>{head('SQUEEZED',S(0,.4,r));let s=k(.15,.5)*(1+.05*Math.sin(6*r));plate(540,520+96*s,560);plate(540,1090-96*s,560);cell(540,805,220,s,56);press(490+96*s,60+60*s);},
+ (r,d,k)=>{head('PLUS HERE, MINUS THERE',S(0,.4,r));plate(540,616,560);plate(540,994,560);cell(540,805,220,1,50);press(580,100+10*Math.sin(5*r));for(let i=0;i<4;i++)al(k(.1+.07*i,.2+.07*i),()=>{ion(330+i*140,650,true,26);ion(330+i*140,960,false,26)});al(k(.45,.6),()=>{txt('+',900,640,130,RED);txt('−',900,970,130,BLUE)})},
+ (r,d,k)=>{head('THOUSANDS OF VOLTS',S(0,.4,r));rect(200,690,200,330,'#d6e8f2',10,INK,10);plate(300,670,280);plate(300,1040,280);let t=(r%1.5)/1.5,y=t<.25?470+178*(t/.25)**2:t<.9?648-178*S(.35,.9,t):470;rect(230,y-110,140,110,'#8b95a1',10,INK,10);line([[440,670],[640,670],[640,790]],RED,10);line([[440,1040],[640,1040],[640,940]],BLUE,10);line([[640,790],[720,790]],RED,10);line([[640,940],[930,940],[930,790]],BLUE,10);disc(720,790,38,'#d9a540',INK,8);disc(930,790,38,'#d9a540',INK,8);if(t>.25&&t<.5)bolt(758,790,134,r);else bolt(0,-500,10,r)},
+ (r,d,k)=>{head('IN A LIGHTER',S(0,.4,r));let u=S(.12,.3,(r%2)/2)*(1-S(.8,.95,(r%2)/2));at(470,860,()=>{rect(-130,-60,260,330,'#3f8fd0',26,INK,10);rect(-120,-150,150,96,'#b9c2ca',8,INK,9);rect(44,-126+44*u,90,84,RED,12,INK,9);if(u>.5){let w=8*Math.sin(11*r);X.beginPath();X.moveTo(-84,-150);X.quadraticCurveTo(-110,-230,-46+w,-330*(.6+.4*u));X.quadraticCurveTo(10,-230,-8,-150);X.closePath();X.fillStyle=YEL;X.fill();X.strokeStyle=RED;X.lineWidth=8;X.stroke()}});arrow(565,590,565,690+30*u,INK,16);al(k(.25,.4),()=>txt('click!',800,740,72,RED))}
+])}
+</script>

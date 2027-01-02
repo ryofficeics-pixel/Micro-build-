@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "Why do bridges have gaps?",
+  "raw": "Why do bridges have gaps?",
+  "at": 0.15,
+  "dur": 1.64,
+  "end": 1.79,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "A hot day, and steel grows longer.",
+   "raw": "A hot day, and steel grows longer.",
+   "at": 0.4,
+   "dur": 2.561,
+   "end": 2.961,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "With no gap, it has nowhere to go.",
+   "raw": "With no gap, it has nowhere to go.",
+   "at": 5.3,
+   "dur": 1.712,
+   "end": 7.012,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Luna leaves a small gap between pieces.",
+   "raw": "Luna leaves a small gap between pieces.",
+   "at": 10.7,
+   "dur": 2.197,
+   "end": 12.897,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "Metal grows into the gap.",
+   "raw": "Metal grows into the gap.",
+   "at": 15.5,
+   "dur": 1.634,
+   "end": 17.134,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Same heat on both pieces.",
+   "raw": "Same heat on both pieces.",
+   "at": 20.5,
+   "dur": 1.673,
+   "end": 22.173,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "No gap: it buckles up. Gap: it stays flat.",
+   "raw": "No gap: it buckles up. Gap: it stays flat.",
+   "at": 25.5,
+   "dur": 3.68,
+   "end": 29.18,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "Gaps give steel room to grow.",
+   "raw": "Gaps give steel room to grow.",
+   "at": 32.5,
+   "dur": 1.641,
+   "end": 34.141,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Leave room to grow.",
+   "raw": "Leave room to grow.",
+   "at": 36.8,
+   "dur": 1.164,
+   "end": 37.964,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}

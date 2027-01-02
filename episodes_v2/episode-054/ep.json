@@ -1,0 +1,440 @@
+{
+ "dur": 46.2,
+ "out": "MICRO_BUILD_EP054.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "S",
+   8,
+   100,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "U",
+   14,
+   87,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "O",
+   28,
+   141,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   62,
+   56,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "T",
+   92,
+   84,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   846
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   120,
+   72,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   60
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Yikes! How can Luna make this paper fall slowly?",
+   [
+    [
+     "YIKES!",
+     0
+    ],
+    [
+     "HOW CAN SHE MAKE",
+     1
+    ],
+    [
+     "THIS PAPER FALL SLOWLY?",
+     0
+    ]
+   ]
+  ],
+  [
+   3.518,
+   "It's just a strip of paper, with a paper clip.",
+   [
+    [
+     "JUST A STRIP OF PAPER,",
+     0
+    ],
+    [
+     "AND A PAPER CLIP.",
+     1
+    ]
+   ]
+  ],
+  [
+   6.416,
+   "Now she folds out two wings. And it spins, all by itself!",
+   [
+    [
+     "NOW WITH TWO WINGS.",
+     0
+    ],
+    [
+     "IT SPINS!",
+     1
+    ],
+    [
+     "ALL BY ITSELF.",
+     0
+    ]
+   ]
+  ],
+  [
+   11.116,
+   "Bob can't stop staring.",
+   [
+    [
+     "BOB CAN'T STOP",
+     1
+    ],
+    [
+     "STARING.",
+     0
+    ]
+   ]
+  ],
+  [
+   12.984,
+   "Three times slower. What a soft landing!",
+   [
+    [
+     "3 TIMES SLOWER.",
+     1
+    ],
+    [
+     "A SOFT LANDING!",
+     0
+    ]
+   ]
+  ],
+  [
+   15.75,
+   "So why does it spin? As it falls, air pushes up on both wings. And they lean opposite ways.",
+   [
+    [
+     "WHY DOES IT SPIN?",
+     0
+    ],
+    [
+     "THE WINGS LEAN",
+     1
+    ],
+    [
+     "OPPOSITE WAYS.",
+     0
+    ]
+   ]
+  ],
+  [
+   22.002,
+   "So the air pushes one wing forward, and the other one back. Round it goes!",
+   [
+    [
+     "ONE WING FORWARD,",
+     0
+    ],
+    [
+     "ONE WING BACK.",
+     0
+    ],
+    [
+     "ROUND IT GOES!",
+     1
+    ]
+   ]
+  ],
+  [
+   26.89,
+   "Spinning wings cut through fast air. And fast air pushes up much harder. So it falls slowly.",
+   [
+    [
+     "FAST WINGS MEET",
+     0
+    ],
+    [
+     "FAST AIR.",
+     0
+    ],
+    [
+     "THE PUSH UP GROWS.",
+     1
+    ]
+   ]
+  ],
+  [
+   33.264,
+   "This one turns about twelve times a second. Maple seeds do the same trick.",
+   [
+    [
+     "12 TURNS",
+     1
+    ],
+    [
+     "A SECOND.",
+     0
+    ],
+    [
+     "MAPLE SEEDS DO IT TOO.",
+     0
+    ]
+   ]
+  ],
+  [
+   38.602,
+   "Try it. Cut a strip, fold two wings, add a paper clip, and drop it.",
+   [
+    [
+     "TRY IT:",
+     0
+    ],
+    [
+     "CUT, FOLD TWO WINGS,",
+     0
+    ],
+    [
+     "ADD A CLIP.",
+     0
+    ],
+    [
+     "DROP IT.",
+     1
+    ]
+   ]
+  ],
+  [
+   44.11,
+   "Which way will yours spin?",
+   [
+    [
+     "WHICH WAY",
+     0
+    ],
+    [
+     "WILL YOURS SPIN?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   0.6,
+   {
+    "d": 1.1,
+    "g": 0.45,
+    "f": 650
+   }
+  ],
+  [
+   "pop",
+   1.667,
+   {
+    "f": 200,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   3.333,
+   {}
+  ],
+  [
+   "rustle",
+   4.6,
+   {
+    "d": 0.4,
+    "g": 0.4
+   }
+  ],
+  [
+   "whoosh",
+   4.733,
+   {
+    "d": 0.9,
+    "g": 0.4,
+    "f": 600
+   }
+  ],
+  [
+   "whoosh",
+   6.233,
+   {}
+  ],
+  [
+   "whoosh",
+   6.533,
+   {
+    "d": 3.2,
+    "g": 0.45,
+    "f": 620
+   }
+  ],
+  [
+   "whoosh",
+   10.933,
+   {}
+  ],
+  [
+   "whoosh",
+   11.033,
+   {
+    "d": 2.2,
+    "g": 0.4,
+    "f": 620
+   }
+  ],
+  [
+   "whoosh",
+   12.8,
+   {}
+  ],
+  [
+   "whoosh",
+   12.85,
+   {
+    "d": 0.9,
+    "g": 0.35,
+    "f": 620
+   }
+  ],
+  [
+   "pop",
+   13.8,
+   {
+    "f": 240,
+    "g": 0.35
+   }
+  ],
+  [
+   "whoosh",
+   15.6,
+   {}
+  ],
+  [
+   "whoosh",
+   21.852,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   26.74,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   33.114,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   38.452,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   43.8,
+   {}
+  ]
+ ],
+ "capy": {}
+}

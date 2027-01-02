@@ -1,0 +1,17 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const WAT='#a9d4ef';
+// water seen from the side: L = list of [x, height, width] bumps (minus = dent)
+const Y0=860,h=(x,L)=>L.reduce((s,q)=>s+q[1]*Math.exp(-Math.max(0,Math.abs(x-q[0])-56)/q[2]),0);
+const water=(L,r=0,a=70,b=1010)=>{let P=[];for(let x=a;x<=b;x+=10)P.push([x,Y0-h(x,L)+3*Math.sin(x/60+2*r)]);poly([...P,[b,1190],[a,1190]],WAT,null);line(P,BLUE,14);line([[a,1190],[b,1190]],INK,7);line([[a,P[0][1]],[a,1190]],INK,7);line([[b,P[P.length-1][1]],[b,1190]],INK,7)};
+// a cereal ring cut through: two round ends
+const cer=(x,y,c=RED,s=1)=>at(x,y,()=>{rect(-56,-24,112,48,c,24,INK,7);disc(-32,0,24,c,INK,7);disc(32,0,24,c,INK,7);disc(-38,-7,6,'#fff');disc(26,-7,6,'#fff')},s);
+const pin=(x,y)=>{disc(x,y,24,'#9aa3ad',INK,7);disc(x-7,y-7,6,'#fff')};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('A TINY HILL',S(0,.3,R));let u=.75+.25*S(.1,.7,r/d*1.4),L=[[540,120*u+6*Math.sin(2.4*r),130]];water(L,r);cer(540,Y0-h(540,L)-6,RED,1.25);al(k(.35,.5),()=>{let q=8*Math.sin(4*r);arrow(330,1010,400,870-q,RED,20);arrow(750,1010,680,870-q,RED,20);txt('water bends up',540,1085,58,INK)})},
+ (r,d,k)=>{head('LIGHT THINGS GO UP',S(0,.4,r));let L=[[800,190,230]];water(L,r);let u=(r%2.4)/2.4,x=230+470*S(.1,.85,u);cer(x,Y0-h(x,L)-10,RED);al(k(.15,.3),()=>txt('highest spot',780,560,58,BLUE));al(k(.15,.3),()=>arrow(800,600,800,646+6*Math.sin(4*r),BLUE,18))},
+ (r,d,k)=>{head('THEY MEET',S(0,.4,r));let u=(r%2.6)/2.6,g=430-370*S(.08,.72,u)**1.4,L=[[540-g,95,150],[540+g,95,150]];water(L,r);[-1,1].forEach((s,i)=>{let x=540+s*g;cer(x,Y0-h(x,L)-4,i?YEL:RED);if(g>150)arrow(x-s*20,Y0-h(x,L)-95,x-s*120,Y0-h(x,L)-95,INK,18)})},
+ (r,d,k)=>{head('THE WALL HAS A HILL',S(0,.4,r));let u=(r%2.6)/2.6,x=760-560*S(.08,.75,u),L=[[70,170,120],[x,60,110]];water(L,r);rect(34,560,40,634,'#f6f3ea',10,INK,7);cer(x,Y0-h(x,L)-4,RED);al(k(.1,.25),()=>txt('wall',165,520,58,INK))},
+ (r,d,k)=>{head('TWO PINS, ONE DENT',S(0,.4,r));let u=(r%2.6)/2.6,g=300-272*S(.08,.72,u)**1.4,L=[[540-g,-75,110],[540+g,-75,110]];water(L,r);[-1,1].forEach(s=>{let x=540+s*g;pin(x,Y0-h(x,L)-26);if(g>120)arrow(x-s*10,Y0-h(x,L)-110,x-s*100,Y0-h(x,L)-110,INK,18)})},
+ (r,d,k)=>{head('HILL AND DENT',S(0,.4,r));let u=(r%2.4)/2.4,g=120+210*S(.1,.85,u),L=[[540-g,110,95],[540+g,-85,95]];water(L,r);let a=540-g,b=540+g;cer(a,Y0-h(a,L)-4,RED);pin(b,Y0-h(b,L)-26);arrow(a-20,640,a-130,640,RED,22);arrow(b+20,640,b+130,640,RED,22);al(k(.35,.5),()=>txt('apart!',540,540,66,RED))}
+])}
+</script>

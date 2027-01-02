@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "Why do big wheels beat bumps?",
+  "raw": "Why do big wheels beat bumps?",
+  "at": 0.15,
+  "dur": 1.769,
+  "end": 1.919,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "A small wheel meets a step. Stuck.",
+   "raw": "A small wheel meets a step. Stuck.",
+   "at": 0.4,
+   "dur": 2.703,
+   "end": 3.103,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "Small wheels can't climb steps.",
+   "raw": "Small wheels can't climb steps.",
+   "at": 5.3,
+   "dur": 2.18,
+   "end": 7.48,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Luna brings a much bigger wheel.",
+   "raw": "Luna brings a much bigger wheel.",
+   "at": 10.7,
+   "dur": 1.797,
+   "end": 12.497,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "Big wheels meet steps gently.",
+   "raw": "Big wheels meet steps gently.",
+   "at": 15.5,
+   "dur": 1.76,
+   "end": 17.26,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Same step, two wheel sizes.",
+   "raw": "Same step, two wheel sizes.",
+   "at": 20.5,
+   "dur": 2.116,
+   "end": 22.616,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "The small wheel stops; the big wheel rolls over.",
+   "raw": "The small wheel stops; the big wheel rolls over.",
+   "at": 25.5,
+   "dur": 3.097,
+   "end": 28.597,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "Big wheels glide over bumps.",
+   "raw": "Big wheels glide over bumps.",
+   "at": 32.5,
+   "dur": 2.02,
+   "end": 34.52,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Go big, roll on.",
+   "raw": "Go big, roll on.",
+   "at": 36.8,
+   "dur": 1.35,
+   "end": 38.15,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}

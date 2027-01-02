@@ -1,0 +1,21 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const WA='#6db3e0',W0=84,wd=(y,a=.0042)=>W0/Math.pow(1+a*y*y/(.6*y+90)*2.6,.25);
+const tap=(x,y)=>{rect(x-240,y-150,200,86,'#d9a441',6,INK,9);poly([[x-60,y-150],[x+60,y-150],[x+100,y-100],[x+100,y],[x-100,y],[x-100,y-64],[x-60,y-64]],'#d9a441',INK,9);rect(x-150,y-190,30,42,'#d9a441',4,INK,8);rect(x-215,y-216,160,34,RED,16,INK,8)};
+// real shape: width goes with one over the square root of speed, 3.7 times faster 560 px down
+const sp=y=>Math.sqrt(1+12.84*y/560),half=y=>W0/Math.sqrt(sp(y));
+const stream=(x,y,L,cap)=>{let P=[],Q=[];for(let i=0;i<=40;i++){let d=L*i/40,h=half(d);if(cap&&d>cap.at)h=Math.min(h,cap.w);P.push([x-h,y+d]);Q.unshift([x+h,y+d])}poly([...P,...Q],WA,INK,8)};
+const NK=47;
+const bottle=(x,y,fill=0)=>{X.save();if(fill>0){X.save();X.beginPath();X.roundRect(x-150,y+150,300,300,40);X.clip();rect(x-150,y+450-300*fill,300,300*fill,WA,0);X.restore()}X.strokeStyle=INK;X.lineWidth=11;X.lineJoin='round';X.beginPath();X.moveTo(x-NK-6,y);X.lineTo(x-NK-6,y+90);X.quadraticCurveTo(x-150,y+120,x-150,y+190);X.lineTo(x-150,y+420);X.quadraticCurveTo(x-150,y+452,x-118,y+452);X.lineTo(x+118,y+452);X.quadraticCurveTo(x+150,y+452,x+150,y+420);X.lineTo(x+150,y+190);X.quadraticCurveTo(x+150,y+120,x+NK+6,y+90);X.lineTo(x+NK+6,y);X.stroke();X.restore()};
+const spray=(x,y,r,a=1)=>al(a,()=>{for(let i=0;i<14;i++){let t=((i*.37+r*.9)%1),s=i%2?1:-1,v=70+((i*53)%90);disc(x+s*(NK+18+v*t*1.7),y-90*t+330*t*t-12,13-5*t,WA,INK,5)}});
+const Z=f=>{X.save();X.translate(540,1400);X.scale(.88,.88);X.translate(-540,-1400);f();X.restore()};
+// a person H pixels high, feet at y (A: Bob, C: Luna; pictures from this episode's own scenes)
+const who=(k,i,x,y,H)=>{let L=IMG[k],m=L[i%L.length],w=m.width*H/m.height;X.drawImage(m,x-w/2,y-H,w,H)};
+const drop=(y0,t)=>y0+90*t+290*t*t;
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('NEAR THE TAP: TOO WIDE',S(0,.3,R));Z(()=>{tap(400,440);stream(400,445,230,{at:78,w:NK-6});bottle(400,540,.06);spray(400,540,r);who('A',0,820,1000,330);al(k(.42,.55),()=>{arrow(400-W0-150,480,400-W0-12,480,RED,20);arrow(400+W0+150,480,400+W0+12,480,RED,20);txt('wide',400+W0+235,480,60,RED)});al(k(.68,.8),()=>txt('neck: narrow',800,610,52,INK))})},
+ (r,d,k)=>{head('FALLING MAKES IT FASTER',S(0,.4,r));Z(()=>{tap(330,440);stream(330,445,640);[[500,'slow'],[690,'faster'],[930,'fast!']].forEach(([y,s],i)=>al(k(.12+i*.2,.26+i*.2),()=>{arrow(520,y-20,520,y+[50,110,190][i],RED,26);txt(s,700,y+[15,45,85][i],[54,62,72][i],RED)}));for(let i=0;i<5;i++){let t=((i/5+r*.42)%1)*1.32;let y=drop(0,t);if(y<620)disc(330,455+y,15,RED,INK,5)}})},
+ (r,d,k)=>{head('SAME AMOUNT, EVERY SECOND',S(0,.4,r));Z(()=>{tap(330,440);stream(330,445,640);let u=k(.05,.2),v=k(.45,.6);al(u,()=>{rect(330-W0-16,462,2*W0+32,62,null,6,RED,13);rect(640,430,2*W0,2*W0*.62,WA,6,INK,9);txt('slow: short and wide',724,600,46,INK)});al(v,()=>{let h=half(600);rect(330-h-16,860,2*h+32,190,null,6,RED,13);rect(724-h,700,2*h,2*W0*W0*1.24/(2*h),WA,6,INK,9);txt('fast: long and thin',724,1010,46,INK)});al(k(.78,.9),()=>txt('same water!',724,1100,60,BLUE))})},
+ (r,d,k)=>{head('NOW IT FITS',S(0,.4,r));Z(()=>{tap(330,440);stream(330,445,620+90,{at:560,w:NK-6});bottle(330,1005-60,.1+.5*S(0,1,r/d));al(k(.02,.12),()=>{line([[560,445],[560,945]],INK,8);line([[530,445],[590,445]],INK,8);line([[530,945],[590,945]],INK,8);txt('8 cm',680,695,68,INK)});al(k(.36,.48),()=>txt('4x faster',800,850,72,RED));al(k(.66,.78),()=>txt('half as wide',800,960,64,BLUE));who('A',1,730,1400,330);who('C',1,930,1400,315)})},
+ (r,d,k)=>{let u=S(.38,.8,r/d),y=530+400*u;head('TRY IT AT YOUR TAP',S(0,.4,r));Z(()=>{tap(430,440);stream(430,445,y-445+130,{at:y-445,w:NK-6});bottle(430,y,.08+.5*S(.7,1,r/d));spray(430,y,r,1-S(.55,.72,u));who('C',0,850,1400,340);al(u*(1-S(.95,1,r/d)),()=>{arrow(760,560,760,560+330*u,RED,28);txt('lower it',960,740,64,RED)});al(1-k(.3,.4),()=>txt('start close',820,620,60,INK))})}
+])}
+</script>

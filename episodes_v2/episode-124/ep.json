@@ -1,0 +1,412 @@
+{
+ "dur": 45.733,
+ "out": "MICRO_BUILD_EP124.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "X",
+   150,
+   69,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   147,
+   [
+    1.0,
+    1.06,
+    0.064,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   118,
+   99,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   196,
+   70,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   252,
+   85,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   799
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   243,
+   103,
+   [
+    1.0,
+    1.06,
+    0.064,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   43,
+   50,
+   55,
+   62
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Can you find the middle with your eyes closed?",
+   [
+    [
+     "CAN YOU FIND",
+     0
+    ],
+    [
+     "THE MIDDLE",
+     0
+    ],
+    [
+     "WITH EYES CLOSED?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.484,
+   "One ruler, two posts, not even centered. Now push.",
+   [
+    [
+     "ONE RULER.",
+     0
+    ],
+    [
+     "TWO POSTS.",
+     0
+    ],
+    [
+     "NOT EVEN CENTERED.",
+     0
+    ],
+    [
+     "NOW PUSH.",
+     1
+    ]
+   ]
+  ],
+  [
+   7.381,
+   "One slides. Then the other. In turns!",
+   [
+    [
+     "ONE SLIDES.",
+     0
+    ],
+    [
+     "THEN THE OTHER.",
+     0
+    ],
+    [
+     "IN TURNS!",
+     1
+    ]
+   ]
+  ],
+  [
+   10.682,
+   "And they stop right under the red mark.",
+   [
+    [
+     "THEY STOP",
+     0
+    ],
+    [
+     "UNDER THE RED MARK.",
+     1
+    ]
+   ]
+  ],
+  [
+   13.016,
+   "The exact middle. Nobody measured it.",
+   [
+    [
+     "THE EXACT MIDDLE.",
+     1
+    ]
+   ]
+  ],
+  [
+   15.817,
+   "Here's why. The post closer to the middle carries more of the ruler.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "CLOSER TO THE MIDDLE:",
+     0
+    ],
+    [
+     "MORE WEIGHT.",
+     1
+    ]
+   ]
+  ],
+  [
+   19.417,
+   "More weight means more rubbing. So that post holds on tight.",
+   [
+    [
+     "MORE WEIGHT,",
+     0
+    ],
+    [
+     "MORE RUBBING.",
+     1
+    ]
+   ]
+  ],
+  [
+   23.254,
+   "The other one carries less, so it slides in first.",
+   [
+    [
+     "LESS WEIGHT",
+     0
+    ],
+    [
+     "SLIDES FIRST.",
+     1
+    ]
+   ]
+  ],
+  [
+   26.573,
+   "But as it gets closer, it carries more. Now that one grips, and the other slides.",
+   [
+    [
+     "NOW IT GRIPS.",
+     0
+    ],
+    [
+     "THEY SWAP.",
+     1
+    ]
+   ]
+  ],
+  [
+   31.868,
+   "Post twice as far away? It carries half as much. That's how the ruler shares its weight.",
+   [
+    [
+     "TWICE AS FAR:",
+     0
+    ],
+    [
+     "HALF THE WEIGHT.",
+     1
+    ]
+   ]
+  ],
+  [
+   38.031,
+   "Try it with a broom on two fingers. Move them slowly, and it won't fall.",
+   [
+    [
+     "TRY A BROOM",
+     0
+    ],
+    [
+     "ON TWO FINGERS.",
+     1
+    ]
+   ]
+  ],
+  [
+   42.608,
+   "Clay on one end. Where will they meet now?",
+   [
+    [
+     "CLAY ON ONE END.",
+     0
+    ],
+    [
+     "WHERE WILL",
+     1
+    ],
+    [
+     "THEY MEET?",
+     0
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "rustle",
+   0.3,
+   {
+    "d": 1.6,
+    "g": 0.2
+   }
+  ],
+  [
+   "whoosh",
+   2.3,
+   {}
+  ],
+  [
+   "rustle",
+   6.033,
+   {
+    "d": 1.6,
+    "g": 0.22
+   }
+  ],
+  [
+   "whoosh",
+   7.2,
+   {}
+  ],
+  [
+   "rustle",
+   7.4,
+   {
+    "d": 2.6,
+    "g": 0.22
+   }
+  ],
+  [
+   "whoosh",
+   10.5,
+   {}
+  ],
+  [
+   "thud",
+   12.7,
+   {
+    "g": 0.25
+   }
+  ],
+  [
+   "whoosh",
+   12.833,
+   {}
+  ],
+  [
+   "whoosh",
+   15.667,
+   {}
+  ],
+  [
+   "whoosh",
+   19.267,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   23.104,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   26.423,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   31.718,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   37.881,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   42.3,
+   {}
+  ]
+ ],
+ "capy": {}
+}

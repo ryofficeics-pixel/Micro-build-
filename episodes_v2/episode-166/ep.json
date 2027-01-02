@@ -1,0 +1,384 @@
+{
+ "dur": 38.033,
+ "out": "MICRO_BUILD_EP166.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "X",
+   240,
+   75,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   82,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   116,
+   89,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   234,
+   100,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   362,
+   100,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   617
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   482,
+   78,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Where do these moving waves come from?",
+   [
+    [
+     "WHERE DO THESE",
+     0
+    ],
+    [
+     "MOVING WAVES COME FROM?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.683,
+   "Two sheets full of thin black lines.",
+   [
+    [
+     "TWO SHEETS",
+     0
+    ],
+    [
+     "FULL OF THIN BLACK LINES.",
+     1
+    ]
+   ]
+  ],
+  [
+   5.413,
+   "Slide one over the other... big waves!",
+   [
+    [
+     "SLIDE ONE OVER THE OTHER...",
+     0
+    ],
+    [
+     "BIG WAVES!",
+     1
+    ]
+   ]
+  ],
+  [
+   8.386,
+   "Move it a tiny bit, and the waves run far!",
+   [
+    [
+     "MOVE IT A TINY BIT,",
+     0
+    ],
+    [
+     "AND THE WAVES RUN FAR!",
+     1
+    ]
+   ]
+  ],
+  [
+   11.717,
+   "Tilt one sheet, and the waves lie down!",
+   [
+    [
+     "TILT ONE SHEET,",
+     0
+    ],
+    [
+     "AND THE WAVES LIE DOWN!",
+     1
+    ]
+   ]
+  ],
+  [
+   15.017,
+   "Here's why. The two sheets have slightly different gaps.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "THE GAPS ARE SLIGHTLY DIFFERENT.",
+     1
+    ]
+   ]
+  ],
+  [
+   18.215,
+   "Where lines sit on lines, you see white in between.",
+   [
+    [
+     "LINES ON LINES:",
+     0
+    ],
+    [
+     "YOU SEE WHITE IN BETWEEN.",
+     1
+    ]
+   ]
+  ],
+  [
+   21.958,
+   "Where lines fill the gaps, it all looks dark.",
+   [
+    [
+     "LINES FILL THE GAPS:",
+     0
+    ],
+    [
+     "IT LOOKS DARK.",
+     1
+    ]
+   ]
+  ],
+  [
+   25.289,
+   "Slide the sheet a little, and the matching spot jumps along.",
+   [
+    [
+     "SLIDE IT A LITTLE:",
+     0
+    ],
+    [
+     "THE MATCHING SPOT JUMPS ALONG.",
+     1
+    ]
+   ]
+  ],
+  [
+   28.64,
+   "Here, the waves run ten times as far as the sheet.",
+   [
+    [
+     "THE WAVES RUN",
+     0
+    ],
+    [
+     "TEN TIMES AS FAR.",
+     1
+    ]
+   ]
+  ],
+  [
+   31.675,
+   "Some machines use this to measure very tiny moves.",
+   [
+    [
+     "SOME MACHINES USE THIS",
+     0
+    ],
+    [
+     "TO MEASURE TINY MOVES.",
+     1
+    ]
+   ]
+  ],
+  [
+   35.749,
+   "Where have you seen waves like these?",
+   [
+    [
+     "WHERE HAVE YOU SEEN",
+     0
+    ],
+    [
+     "WAVES LIKE THESE?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   2.5,
+   {}
+  ],
+  [
+   "whoosh",
+   5.233,
+   {}
+  ],
+  [
+   "rustle",
+   5.7,
+   {
+    "d": 1.2,
+    "g": 0.5
+   }
+  ],
+  [
+   "step",
+   7.167,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   8.2,
+   {}
+  ],
+  [
+   "whoosh",
+   11.533,
+   {}
+  ],
+  [
+   "rustle",
+   12.0,
+   {
+    "d": 0.8,
+    "g": 0.4
+   }
+  ],
+  [
+   "whoosh",
+   14.867,
+   {}
+  ],
+  [
+   "whoosh",
+   18.065,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   21.808,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   25.139,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   28.49,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   31.525,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   35.433,
+   {}
+  ]
+ ],
+ "capy": {}
+}

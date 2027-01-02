@@ -1,0 +1,430 @@
+{
+ "dur": 46.833,
+ "out": "MICRO_BUILD_EP065.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   190,
+   77,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   8,
+   120,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   92,
+   97,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   176,
+   77,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   206,
+   64,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   889
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   200,
+   81,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   43,
+   50,
+   55,
+   62
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Can a string pick up an ice cube?",
+   [
+    [
+     "CAN A STRING",
+     0
+    ],
+    [
+     "PICK UP",
+     1
+    ],
+    [
+     "AN ICE CUBE?",
+     0
+    ]
+   ]
+  ],
+  [
+   2.897,
+   "No knots, no hooks. First try. Nothing.",
+   [
+    [
+     "NO KNOTS,",
+     0
+    ],
+    [
+     "NO HOOKS.",
+     0
+    ],
+    [
+     "FIRST TRY: NOTHING.",
+     1
+    ]
+   ]
+  ],
+  [
+   6.891,
+   "Now add salt. And wait one minute.",
+   [
+    [
+     "NOW ADD SALT.",
+     0
+    ],
+    [
+     "WAIT ONE MINUTE.",
+     1
+    ]
+   ]
+  ],
+  [
+   10.123,
+   "Pull. And up it comes.",
+   [
+    [
+     "PULL.",
+     0
+    ],
+    [
+     "AND UP IT COMES.",
+     1
+    ]
+   ]
+  ],
+  [
+   12.694,
+   "Frozen to the string.",
+   [
+    [
+     "FROZEN TO",
+     1
+    ],
+    [
+     "THE STRING.",
+     0
+    ]
+   ]
+  ],
+  [
+   14.65,
+   "Here's why. Pure water freezes at zero. Salty water needs it colder.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "PURE WATER: 0°C.",
+     0
+    ],
+    [
+     "SALTY WATER:",
+     1
+    ],
+    [
+     "COLDER.",
+     0
+    ]
+   ]
+  ],
+  [
+   19.577,
+   "So where the salt lands, the ice melts. The string sinks into a little puddle.",
+   [
+    [
+     "SALT LANDS,",
+     0
+    ],
+    [
+     "ICE MELTS.",
+     0
+    ],
+    [
+     "THE STRING SINKS IN.",
+     1
+    ]
+   ]
+  ],
+  [
+   24.75,
+   "Melting takes heat. It takes it from the ice next door, which gets colder still.",
+   [
+    [
+     "MELTING",
+     0
+    ],
+    [
+     "TAKES HEAT.",
+     0
+    ],
+    [
+     "THE ICE GETS",
+     1
+    ],
+    [
+     "COLDER STILL.",
+     0
+    ]
+   ]
+  ],
+  [
+   29.35,
+   "Then the salt spreads out and gets weak. The puddle freezes again, around the string.",
+   [
+    [
+     "THE SALT",
+     0
+    ],
+    [
+     "GETS WEAK.",
+     0
+    ],
+    [
+     "THE PUDDLE",
+     1
+    ],
+    [
+     "FREEZES AGAIN.",
+     0
+    ]
+   ]
+  ],
+  [
+   34.527,
+   "Same trick on winter roads. Salt melts the ice, until it's too cold even for salt.",
+   [
+    [
+     "SAME TRICK",
+     0
+    ],
+    [
+     "ON WINTER ROADS.",
+     0
+    ],
+    [
+     "SALT MELTS ICE.",
+     1
+    ]
+   ]
+  ],
+  [
+   39.807,
+   "Try it. Wet the string, a pinch of salt, and count to sixty.",
+   [
+    [
+     "TRY IT.",
+     1
+    ],
+    [
+     "WET STRING,",
+     0
+    ],
+    [
+     "PINCH OF SALT,",
+     0
+    ],
+    [
+     "COUNT TO 60.",
+     1
+    ]
+   ]
+  ],
+  [
+   44.574,
+   "Would sugar work too?",
+   [
+    [
+     "WOULD SUGAR",
+     0
+    ],
+    [
+     "WORK TOO?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "splash",
+   0.367,
+   {
+    "g": 0.4
+   }
+  ],
+  [
+   "whoosh",
+   2.567,
+   {}
+  ],
+  [
+   "whoosh",
+   6.567,
+   {}
+  ],
+  [
+   "rustle",
+   7.167,
+   {
+    "d": 0.9,
+    "g": 0.25
+   }
+  ],
+  [
+   "whoosh",
+   9.8,
+   {}
+  ],
+  [
+   "splash",
+   10.633,
+   {
+    "g": 0.5
+   }
+  ],
+  [
+   "whoosh",
+   12.367,
+   {}
+  ],
+  [
+   "whoosh",
+   14.5,
+   {}
+  ],
+  [
+   "whoosh",
+   19.427,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   24.6,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   29.2,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   34.377,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   39.657,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   44.133,
+   {}
+  ]
+ ]
+}

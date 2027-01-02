@@ -1,0 +1,16 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const BL='#2f6fd0',SL='#59636d',CX=540,CY=880,RR=330;
+const plate=(a)=>{disc(CX,CY,RR,SL,INK,13);for(let i=0;i<8;i++){const b=-a+i*Math.PI/4;line([[CX+(RR-46)*Math.cos(b),CY+(RR-46)*Math.sin(b)],[CX+(RR-14)*Math.cos(b),CY+(RR-14)*Math.sin(b)]],i?'#aab3bb':RED,12)}};
+const puck=(x,y)=>disc(x,y,34,'#fff',INK,10);
+// trail on a disc turning counterclockwise (screen: angle falls); the puck goes left to right through the middle
+const trail=(u,w)=>{let P=[];for(let i=0;i<=60;i++){const q=u*i/60,x=-RR*.93+2*RR*.93*q,b=-w*(u-q);P.push([CX+x*Math.cos(b),CY+x*Math.sin(b)])}line(P,'#f6f1e6',22)};
+const swirl=(x,y,s,q)=>{for(let j=0;j<3;j++){let P=[];for(let i=0;i<=40;i++){const t=i/40,a=s*(t*3.6)+j*2.094+q*s;P.push([x+(24+118*t)*Math.cos(a),y+(24+118*t)*Math.sin(a)])}line(P,INK,30);line(P,'#fff',17)}disc(x,y,20,'#cfe3ee',INK,8)};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('IT FLOATS ON GAS',S(0,.3,R));rect(130,1010,820,80,SL,8,INK,12);rect(340,800,400,170,'#fff',26,INK,13);txt('dry ice',540,905,64,INK);for(let i=0;i<7;i++){const x=370+i*57,q=(r*1.4+i*.31)%1;al(1-q,()=>disc(x+(i-3)*40*q,990-6*Math.sin(q*3),9+7*q,'#cfe3ee',INK,3))}for(const s of[-1,1])arrow(540+s*215,990,540+s*330,990,BL,12,k(.3,.45))},
+ (r,d,k)=>{head('FROM THE ROOM',S(0,.4,r));const u=k(.08,.8);plate(u*2.4);dash([[CX-RR,CY],[CX-RR+2*RR*u,CY]],'#fff',12);puck(CX-RR+2*RR*u,CY)},
+ (r,d,k)=>{head('THE DISC TURNS AWAY',S(0,.4,r));const u=Math.max(.02,k(.08,.8));plate(u*2.4);trail(u,2.4);puck(CX-RR*.93+2*RR*.93*u,CY)},
+ (r,d,k)=>{head('FROM THE DISC',S(0,.4,r));const w=2.4,u=Math.max(.02,k(.05,.7));plate(0);let P=[],x,y;for(let i=0;i<=60;i++){const q=u*i/60,b=w*q-1.2;x=CX+(-RR*.93+2*RR*.93*q)*Math.cos(b);y=CY+(-RR*.93+2*RR*.93*q)*Math.sin(b);P.push([x,y])}line(P,'#f6f1e6',22);const a=P[59],dx=x-a[0],dy=y-a[1],n=Math.hypot(dx,dy)||1;arrow(x,y,x-dy/n*130,y+dx/n*130,RED,20,k(.2,.3));puck(x,y);txt('?',930,560,130,RED,'center',k(.3,.4))},
+ (r,d,k)=>{head('THE EARTH TURNS, TOO',S(0,.4,r));disc(CX,CY,300,'#6db3e8',INK,13);X.save();X.beginPath();X.arc(CX,CY,294,0,7);X.clip();const s=(r*70)%700;for(const o of[-700,0]){for(const[a,b,w,h]of[[60,-120,120,90],[120,60,80,120],[330,-60,170,100],[420,80,90,80],[600,-150,90,60]]){X.beginPath();X.ellipse(CX-300+a+s+o,CY+b,w,h,.3,0,7);X.fillStyle='#8dbb7a';X.fill();X.strokeStyle=INK;X.lineWidth=7;X.stroke()}}X.restore();dash([[CX-300,CY],[CX+300,CY]],INK,6);arrow(CX-150,1250,CX+150,1250,BL,24)},
+ (r,d,k)=>{head('NORTH AND SOUTH',S(0,.4,r));swirl(330,830,1,-r*1.4*-1*-1);swirl(750,830,-1,-r*1.4);txt('north',330,1090,60,INK);txt('south',750,1090,60,INK)}
+])}
+</script>

@@ -1,0 +1,18 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const CU='#d9743a';
+const ell=(x,y,a,b,n=48,t0=0,t1=6.2832)=>Array.from({length:n+1},(_,i)=>[x+a*Math.cos(t0+(t1-t0)*i/n),y+b*Math.sin(t0+(t1-t0)*i/n)]);
+const coil=(x,y=800,s=1)=>{for(let i=-2;i<3;i++){line(ell(x+i*22*s,y,46*s,190*s),INK,17*s);line(ell(x+i*22*s,y,46*s,190*s),CU,9*s)}};
+// field lines of the coil at x, strength q (sign = direction)
+const field=(x,y,q,s=1)=>{let w=Math.abs(q);X.save();X.globalAlpha*=.15+.85*w;[[150,120],[250,205],[350,290]].forEach(([a,b],i)=>{[-1,1].forEach(v=>{let P=ell(x,y+v*(b*.5+190*.35)*s,a*s,b*.5*s,40,0,6.2832);line(P,BLUE,7);let d=q>0?1:-1;arrow(x-d*22,y+v*(b+190*.35)*s,x+d*24,y+v*(b+190*.35)*s,BLUE,9)})});X.restore()};
+const lamp=(x,y,q)=>{if(q>.02){X.save();X.globalAlpha*=q;disc(x,y,120,'#ffe9a8');X.restore();for(let i=0;i<10;i++){let a=i*.6283;line([[x+92*Math.cos(a),y+92*Math.sin(a)],[x+(98+42*q)*Math.cos(a),y+(98+42*q)*Math.sin(a)]],YEL,9)}}disc(x,y,66,q>.1?'#ffd95a':'#e8e4d8',INK,8);rect(x-30,y+60,60,46,'#9aa3ad',8,INK,7)};
+const wire=(x,xl)=>{line([[x,990],[x,1130],[xl,1130],[xl,910]],INK,9)};
+const cur=(x,y,q,c=RED)=>{let d=q>0?1:-1;X.save();X.globalAlpha*=.25+.75*Math.abs(q);arrow(x-95,y+d*70,x-95,y-d*70,c,20);X.restore()};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('A FIELD AROUND A COIL',S(0,.3,R));let q=S(.25,.6,r/d)*(.92+.08*Math.sin(4*r));al(1,()=>field(540,800,Math.max(.01,q)));coil(540);al(k(.1,.25),()=>cur(540,800,1));al(k(.1,.25),()=>txt('current',245,800,54,RED));al(k(.5,.65),()=>txt('field',540,1290,60,BLUE))},
+ (r,d,k)=>{head('IT KEEPS FLIPPING',S(0,.4,r));let q=Math.sin(3.4*r);field(540,800,q);coil(540);cur(540,800,q);let P=[];for(let i=0;i<=60;i++)P.push([200+i*11.3,1255-42*Math.sin(3.4*r-(60-i)*.16)]);line(P,RED,8);disc(878,1255-42*q,15,RED,INK,5)},
+ (r,d,k)=>{head('COIL TWO WAKES UP',S(0,.4,r));let q=Math.sin(3.4*r),u=S(.1,.45,r/d),x2=980-250*u;field(330,800,q,.92);coil(330,800,.92);coil(x2,800,.92);cur(330,800,q);X.save();X.globalAlpha*=u;cur(x2+190,800,Math.cos(3.4*r));X.restore();txt('1',330,1060,60,INK);txt('2',x2,1060,60,INK)},
+ (r,d,k)=>{head('THE LAMP LIGHTS',S(0,.4,r));let q=Math.sin(3.4*r),u=S(.08,.5,r/d);field(250,800,q,.62);wire(590,870);coil(250,800,.8);coil(590,800,.8);lamp(870,800,u*(.82+.18*Math.abs(q)));al(k(.55,.7),()=>txt('no wire here',420,500,52,INK));al(k(.55,.7),()=>arrow(420,540,420,650+6*Math.sin(4*r),INK,14))},
+ (r,d,k)=>{head('WOOD: FINE. FAR: DARK.',S(0,.4,r));let q=Math.sin(3.4*r),u=S(.45,.85,r/d),b=S(.05,.25,r/d),x=545+100*u;field(250,800,q,.70);wire(x,x+235);coil(250,800,.75);coil(x,800,.75);rect(372,400+(1-b)*-260+180,36,430,'#c79a63',6,INK,7);let g=((190*190+290*290)/(190*190+(x-210+u*330)**2))**2.2;lamp(x+235,800,Math.min(1,g)*(.85+.15*Math.abs(q)));al(k(.6,.75),()=>txt('farther = weaker',640,1240,58,RED))},
+ (r,d,k)=>{head('PHONE CHARGER',S(0,.4,r));let q=Math.sin(3.4*r),y=720-60*(1-S(.05,.35,r/d));rect(220,980,640,90,'#5b6670',30,INK,8);for(let i=0;i<4;i++)line([[330+i*32,1025],[330+i*32,1026]],CU,24),line([[654+i*32,1025],[654+i*32,1026]],CU,24);X.save();X.globalAlpha*=.3+.7*Math.abs(q);[-1,1].forEach(s=>{line(ell(540+s*150,y+190,75,120),BLUE,7)});X.restore();rect(240,y+90,600,80,'#222a33',26,INK,8);for(let i=0;i<4;i++)line([[330+i*32,y+130],[330+i*32,y+131]],CU,22),line([[654+i*32,y+130],[654+i*32,y+131]],CU,22);let c=(r%2)/2;rect(420,440,240,120,'#fff',20,INK,8);rect(660,475,22,50,INK,6);rect(434,454,212*Math.min(1,.15+c),92,'#5aa864',12);txt('phone',960,y+130,46,INK);txt('pad',935,1027,46,INK)}
+])}
+</script>

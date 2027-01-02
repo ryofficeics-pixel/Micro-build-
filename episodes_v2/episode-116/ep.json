@@ -1,0 +1,543 @@
+{
+ "dur": 41.633,
+ "out": "MICRO_BUILD_EP116.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   64,
+   79,
+   [
+    1.0,
+    1.054,
+    0.633,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   4,
+   88,
+   [
+    1.0,
+    1.053,
+    0.0,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   102,
+   103,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   226,
+   85,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   266,
+   65,
+   [
+    1.0,
+    1.054,
+    0.633,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   733
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   200,
+   96,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Which one goes to the top when you shake it?",
+   [
+    [
+     "SHAKE THE JAR.",
+     0
+    ],
+    [
+     "WHO GETS",
+     1
+    ],
+    [
+     "TO THE TOP?",
+     0
+    ]
+   ]
+  ],
+  [
+   2.855,
+   "One big ball under hundreds of beans.",
+   [
+    [
+     "ONE BIG BALL",
+     0
+    ],
+    [
+     "UNDER HUNDREDS",
+     1
+    ],
+    [
+     "OF BEANS.",
+     0
+    ]
+   ]
+  ],
+  [
+   5.787,
+   "Shake, shake, shake. Up it climbs!",
+   [
+    [
+     "SHAKE, SHAKE...",
+     0
+    ],
+    [
+     "UP IT CLIMBS!",
+     1
+    ]
+   ]
+  ],
+  [
+   9.218,
+   "There it is, looking out of the beans!",
+   [
+    [
+     "THERE IT IS!",
+     1
+    ]
+   ]
+  ],
+  [
+   12.04,
+   "The biggest one ends up on top.",
+   [
+    [
+     "THE BIGGEST ONE",
+     0
+    ],
+    [
+     "ENDS UP ON TOP.",
+     1
+    ]
+   ]
+  ],
+  [
+   14.15,
+   "Here's why. Every shake throws everything up a little.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "EVERY SHAKE",
+     1
+    ],
+    [
+     "THROWS THEM UP.",
+     0
+    ]
+   ]
+  ],
+  [
+   17.676,
+   "Now there's a gap under the big nut. And little beans roll in.",
+   [
+    [
+     "A GAP UNDERNEATH.",
+     0
+    ],
+    [
+     "BEANS ROLL IN.",
+     1
+    ]
+   ]
+  ],
+  [
+   21.836,
+   "So the nut can't fall all the way back. It has gone up one small step.",
+   [
+    [
+     "IT CAN'T GO BACK.",
+     0
+    ],
+    [
+     "ONE STEP UP.",
+     1
+    ]
+   ]
+  ],
+  [
+   26.149,
+   "But a gap for the big nut to drop into? That almost never opens.",
+   [
+    [
+     "A GAP BIG ENOUGH",
+     0
+    ],
+    [
+     "FOR THE NUT?",
+     0
+    ],
+    [
+     "ALMOST NEVER.",
+     1
+    ]
+   ]
+  ],
+  [
+   30.409,
+   "Step by step, the big one rides up on the little ones.",
+   [
+    [
+     "STEP BY STEP",
+     1
+    ],
+    [
+     "TO THE TOP.",
+     0
+    ]
+   ]
+  ],
+  [
+   33.762,
+   "Look in your cereal box: big pieces on top, crumbs at the bottom!",
+   [
+    [
+     "YOUR CEREAL BOX:",
+     0
+    ],
+    [
+     "BIG ON TOP,",
+     0
+    ],
+    [
+     "CRUMBS BELOW.",
+     1
+    ]
+   ]
+  ],
+  [
+   38.769,
+   "Try it with rice and a ping-pong ball!",
+   [
+    [
+     "TRY IT!",
+     0
+    ],
+    [
+     "RICE + A",
+     1
+    ],
+    [
+     "PING-PONG BALL",
+     0
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "rustle",
+   0.65,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "rustle",
+   1.02,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "rustle",
+   1.39,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "rustle",
+   1.76,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "rustle",
+   2.13,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "rustle",
+   2.5,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   2.633,
+   {}
+  ],
+  [
+   "rustle",
+   5.293,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   5.567,
+   {}
+  ],
+  [
+   "rustle",
+   5.667,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "rustle",
+   6.037,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "rustle",
+   6.407,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "rustle",
+   6.777,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "rustle",
+   7.147,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "rustle",
+   7.517,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "rustle",
+   7.887,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "rustle",
+   8.257,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   9.0,
+   {}
+  ],
+  [
+   "rustle",
+   9.1,
+   {
+    "g": 0.28
+   }
+  ],
+  [
+   "rustle",
+   9.47,
+   {
+    "g": 0.28
+   }
+  ],
+  [
+   "rustle",
+   9.84,
+   {
+    "g": 0.28
+   }
+  ],
+  [
+   "rustle",
+   10.21,
+   {
+    "g": 0.28
+   }
+  ],
+  [
+   "rustle",
+   10.58,
+   {
+    "g": 0.28
+   }
+  ],
+  [
+   "rustle",
+   10.95,
+   {
+    "g": 0.28
+   }
+  ],
+  [
+   "rustle",
+   11.32,
+   {
+    "g": 0.28
+   }
+  ],
+  [
+   "whoosh",
+   11.833,
+   {}
+  ],
+  [
+   "chime",
+   13.633,
+   {
+    "f": 523,
+    "g": 0.25
+   }
+  ],
+  [
+   "whoosh",
+   14.0,
+   {}
+  ],
+  [
+   "whoosh",
+   17.526,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   21.686,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   25.999,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   30.259,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   33.612,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   38.433,
+   {}
+  ]
+ ],
+ "capy": {}
+}

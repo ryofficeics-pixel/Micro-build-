@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "Why do lamps have heavy bases?",
+  "raw": "Why do lamps have heavy bases?",
+  "at": 0.15,
+  "dur": 1.765,
+  "end": 1.915,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "A tall lamp with the weight up high.",
+   "raw": "A tall lamp with the weight up high.",
+   "at": 0.4,
+   "dur": 2.048,
+   "end": 2.448,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "The red dot sits near the top.",
+   "raw": "The red dot sits near the top.",
+   "at": 5.3,
+   "dur": 1.494,
+   "end": 6.794,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Luna puts the weight in the base.",
+   "raw": "Luna puts the weight in the base.",
+   "at": 10.7,
+   "dur": 1.534,
+   "end": 12.234,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "Heavy base, low dot.",
+   "raw": "Heavy base, low dot.",
+   "at": 15.5,
+   "dur": 1.841,
+   "end": 17.341,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Same lamp, same tilt, different weight.",
+   "raw": "Same lamp, same tilt, different weight.",
+   "at": 20.5,
+   "dur": 2.925,
+   "end": 23.425,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "Top-heavy tips early; base-heavy stays standing.",
+   "raw": "Top-heavy tips early; base-heavy stays standing.",
+   "at": 25.5,
+   "dur": 2.842,
+   "end": 28.342,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "Weight goes down low.",
+   "raw": "Weight goes down low.",
+   "at": 32.5,
+   "dur": 1.181,
+   "end": 33.681,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Heavy base, steady lamp.",
+   "raw": "Heavy base, steady lamp.",
+   "at": 36.8,
+   "dur": 1.824,
+   "end": 38.624,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}

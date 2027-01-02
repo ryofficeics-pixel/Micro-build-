@@ -1,0 +1,18 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const YL='#f0b429',GY='#5b636d',FL=1130,WX=900;
+const man=(x,y,h)=>{let m=IMG.A[0],H=h*1.02,w=m.width*H/m.height;X.drawImage(m,x-w/2,y-H,w,H)};
+const lamp=(x,y)=>{rect(x-120,y-24,90,48,'#c23a34',10,INK,7);poly([[x-34,y-24],[x-4,y-42],[x-4,y+42],[x-34,y+24]],'#d9dce0',INK,7);disc(x,y,16,YL,INK,5)};
+const seg=(a,b,u,c,w)=>{if(u>0)line([a,[a[0]+(b[0]-a[0])*u,a[1]+(b[1]-a[1])*u]],c,w)};
+const LY=1010,BX=590,BH=250;const topY=lx=>LY+(FL-BH-LY)*(WX-lx)/(BX-lx);
+const room=()=>{line([[70,FL],[1000,FL]],INK,9);rect(WX,440,26,FL-440,'#fff',2,INK,7)};
+const fan=(lx,u)=>{for(let i=0;i<7;i++){let y=470+i*105;let hit=LY+(y-LY)*(BX-lx)/(WX-lx),bl=hit>FL-BH;let q=bl?[BX-20,hit]:[WX,y];if(q[1]<FL)seg([lx,LY],q,u,YL,7)}seg([lx,LY],[WX,topY(lx)],u,RED,9)};
+const shade=(lx,a)=>al(a,()=>rect(WX,topY(lx),26,FL-topY(lx),GY));
+const who=(k,i,x,y,H)=>{let L=IMG[k],m=L[i%L.length],w=m.width*H/m.height;X.drawImage(m,x-w/2,y-H,w,H)};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('LIGHT GOES STRAIGHT',S(0,.3,R));room();lamp(200,LY);fan(200,k(.12,.4));man(BX,FL,BH);shade(200,k(.55,.7));arrow(1000,topY(200),1000,FL,GY,18,k(.65,.8));},
+ (r,d,k)=>{head('LINES SPREAD OUT',S(0,.4,r));disc(120,860,22,YL,INK,7);let u=k(.05,.4);for(let i=-3;i<=3;i++)seg([120,860],[980,860+i*110],u,YL,8);[[350,.268],[620,.581],[890,.895]].forEach(([x,q],i)=>al(k(.35+.1*i,.45+.1*i),()=>{let h=330*q;line([[x,860-h],[x,860+h]],RED,10);line([[x-20,860-h],[x+20,860-h]],RED,10);line([[x-20,860+h],[x+20,860+h]],RED,10)}))},
+ (r,d,k)=>{head('LAMP CLOSE: GIANT',S(0,.4,r));room();let l=200+255*k(.2,.6);shade(l,1);lamp(l,LY);fan(l,1);man(BX,FL,BH)},
+ (r,d,k)=>{head('WALL 2x AS FAR = SHADOW 2x',S(0,.4,r));let x0=170,x1=555,x2=940,y=FL;line([[70,FL],[1000,FL]],INK,9);rect(x2,440,26,FL-440,'#fff',2,INK,7);lamp(x0,FL-26);man(x1,FL,BH);let u=k(.1,.3);seg([x0,FL-26],[x2,FL-26-(BH-26)*2],u,RED,9);al(k(.3,.4),()=>{rect(x2,FL-26-(BH-26)*2,26,(BH-26)*2+26,GY)});let t=k(.45,.6);al(t,()=>{line([[x0,1210],[x1,1210]],BLUE,12);txt('1',(x0+x1)/2,1260,60,BLUE);line([[x0,1310],[x2,1310]],RED,12);txt('2',(x0+x2)/2,1360,60,RED)});al(k(.68,.78),()=>txt('2x your size',640,520,66,RED))},
+ (r,d,k)=>{head('TRY IT IN THE DARK',S(0,.4,r));rect(60,440,960,760,'#2a323c',24);rect(700,480,290,680,'#d9c9a4',6);let g=1+.25*Math.sin(r*1.8);const hand=(x,y,s,c,o)=>{X.save();X.translate(x,y);X.scale(s,s);X.beginPath();X.ellipse(0,30,52,62,0,0,7);X.fillStyle=c;X.fill();for(let i=0;i<4;i++){X.save();X.translate(-39+i*26,-20);X.rotate((-1.5+i)*.10);X.beginPath();X.roundRect(-12,-95+(i==0||i==3?18:0),24,110,12);X.fill();X.restore()}X.save();X.translate(48,20);X.rotate(.9);X.beginPath();X.roundRect(-12,-70,24,80,12);X.fill();X.restore();X.restore()};hand(832,830,1.5*g,'#1c222a');rect(110,830,50,110,'#10161b',10,'#dfeaf0',6);disc(166,860,12,YL);poly([[172,860],[700,560],[700,1130]],'rgba(240,180,41,.16)');hand(330+60*Math.sin(r*1.8),850,.8,'#e8b58e');txt('phone',160,1010,48,'#fff')}
+])}
+</script>

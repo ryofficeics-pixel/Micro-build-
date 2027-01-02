@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "Can a rope make lifting easier?",
+  "raw": "Can a rope make lifting easier?",
+  "at": 0.15,
+  "dur": 1.749,
+  "end": 1.899,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "A bucket of bricks. A tall wall. Max can't lift it.",
+   "raw": "A bucket of bricks. A tall wall. Max can't lift it.",
+   "at": 0.4,
+   "dur": 3.183,
+   "end": 3.583,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "Luna's idea: a pulley, a wheel for a rope.",
+   "raw": "Luna's idea: a *pulley*, a wheel for a rope.",
+   "at": 5.3,
+   "dur": 3.229,
+   "end": 8.529,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Pull down on one side of the rope.",
+   "raw": "Pull *down* on one side of the rope.",
+   "at": 10.7,
+   "dur": 1.663,
+   "end": 12.363,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "The other side goes up, carrying the load.",
+   "raw": "The other side goes *up*, carrying the load.",
+   "at": 15.5,
+   "dur": 2.376,
+   "end": 17.876,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "So Bob hangs a pulley and pulls the rope.",
+   "raw": "So Bob hangs a pulley and pulls the rope.",
+   "at": 20.5,
+   "dur": 2.41,
+   "end": 22.91,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "The pulley turns your pull downward, so you can use your body weight.",
+   "raw": "The pulley turns your pull downward, so you can use your body *weight*.",
+   "at": 25.5,
+   "dur": 3.503,
+   "end": 29.003,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "Pull by pull, up it goes.",
+   "raw": "Pull by pull, up it goes.",
+   "at": 32.5,
+   "dur": 1.48,
+   "end": 33.98,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Pull down, lift up.",
+   "raw": "Pull down, lift *up*.",
+   "at": 36.8,
+   "dur": 1.746,
+   "end": 38.546,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}

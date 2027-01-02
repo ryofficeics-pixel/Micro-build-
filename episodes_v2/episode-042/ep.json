@@ -1,0 +1,384 @@
+{
+ "dur": 48.567,
+ "out": "MICRO_BUILD_EP042.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "X",
+   8,
+   66,
+   [
+    1.0,
+    1.06,
+    1,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   12,
+   149,
+   [
+    1.0,
+    1.05,
+    0.75,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "L",
+   30,
+   60,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "T",
+   26,
+   84,
+   [
+    1.0,
+    1.05,
+    0.9,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   100,
+   68,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   924
+  ],
+  [
+   "r",
+   "fn",
+   "T",
+   85,
+   106,
+   [
+    1.0,
+    1.05,
+    0.9,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Why is Bob upside down in here?",
+   [
+    [
+     "WHY IS BOB",
+     0
+    ],
+    [
+     "UPSIDE DOWN?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.382,
+   "This box is a camera. No lens, just a tiny hole. And Bob, waving.",
+   [
+    [
+     "A CAMERA",
+     0
+    ],
+    [
+     "WITH NO LENS.",
+     0
+    ],
+    [
+     "JUST A TINY HOLE.",
+     1
+    ]
+   ]
+  ],
+  [
+   7.351,
+   "Luna can't stop laughing.",
+   [
+    [
+     "LUNA CAN'T",
+     0
+    ],
+    [
+     "STOP LAUGHING.",
+     1
+    ]
+   ]
+  ],
+  [
+   9.354,
+   "She pulls the paper back. And Bob gets bigger!",
+   [
+    [
+     "PULL THE PAPER BACK:",
+     0
+    ],
+    [
+     "BOB GETS BIGGER!",
+     1
+    ]
+   ]
+  ],
+  [
+   12.151,
+   "He dances, and so does his picture!",
+   [
+    [
+     "HE DANCES.",
+     0
+    ],
+    [
+     "SO DOES HIS PICTURE!",
+     1
+    ]
+   ]
+  ],
+  [
+   14.383,
+   "So why is he upside down? Light leaves every spot of Bob, in every direction. On bare paper it all mixes, and you see nothing.",
+   [
+    [
+     "WHY UPSIDE DOWN?",
+     0
+    ],
+    [
+     "LIGHT GOES EVERYWHERE.",
+     0
+    ],
+    [
+     "ON BARE PAPER",
+     1
+    ],
+    [
+     "IT ALL MIXES.",
+     0
+    ]
+   ]
+  ],
+  [
+   24.073,
+   "The tiny hole lets just one thin ray through from each spot.",
+   [
+    [
+     "THE HOLE LETS",
+     0
+    ],
+    [
+     "ONE THIN RAY",
+     1
+    ],
+    [
+     "FROM EACH SPOT.",
+     0
+    ]
+   ]
+  ],
+  [
+   28.663,
+   "Those rays are straight, and they cross in the hole. His hat lands low, his boots land high.",
+   [
+    [
+     "RAYS CROSS",
+     0
+    ],
+    [
+     "IN THE HOLE.",
+     0
+    ],
+    [
+     "HAT LANDS LOW.",
+     0
+    ],
+    [
+     "BOOTS LAND HIGH.",
+     1
+    ]
+   ]
+  ],
+  [
+   34.692,
+   "Move the paper twice as far away, and the picture is twice as big.",
+   [
+    [
+     "TWICE AS FAR:",
+     0
+    ],
+    [
+     "TWICE AS BIG.",
+     1
+    ]
+   ]
+  ],
+  [
+   39.175,
+   "Try it. A box, a pinhole, and baking paper. Point it at a bright window.",
+   [
+    [
+     "TRY IT:",
+     0
+    ],
+    [
+     "A BOX, A PINHOLE,",
+     0
+    ],
+    [
+     "BAKING PAPER.",
+     0
+    ],
+    [
+     "FACE A WINDOW.",
+     1
+    ]
+   ]
+  ],
+  [
+   45.347,
+   "A camera with no lens. And it works!",
+   [
+    [
+     "NO LENS.",
+     0
+    ],
+    [
+     "AND IT WORKS!",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   2.2,
+   {}
+  ],
+  [
+   "pop",
+   2.767,
+   {}
+  ],
+  [
+   "whoosh",
+   7.167,
+   {}
+  ],
+  [
+   "whoosh",
+   9.167,
+   {}
+  ],
+  [
+   "rustle",
+   9.767,
+   {
+    "d": 1.8,
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   11.967,
+   {}
+  ],
+  [
+   "whoosh",
+   14.233,
+   {}
+  ],
+  [
+   "whoosh",
+   23.923,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   28.513,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   34.542,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   39.025,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   45.033,
+   {}
+  ]
+ ],
+ "capy": {}
+}

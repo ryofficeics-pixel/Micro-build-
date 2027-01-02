@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "Where does a beam sag most?",
+  "raw": "Where does a beam sag most?",
+  "at": 0.15,
+  "dur": 1.665,
+  "end": 1.815,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "A crate in the middle of the plank. Big sag.",
+   "raw": "A crate in the middle of the plank. Big sag.",
+   "at": 0.4,
+   "dur": 3.058,
+   "end": 3.458,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "The middle bends the most.",
+   "raw": "The middle bends the most.",
+   "at": 5.3,
+   "dur": 1.547,
+   "end": 6.847,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Max slides the crate toward a support.",
+   "raw": "Max slides the crate toward a support.",
+   "at": 10.7,
+   "dur": 1.973,
+   "end": 12.673,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "Near a support, it barely bends.",
+   "raw": "Near a support, it barely bends.",
+   "at": 15.5,
+   "dur": 2.089,
+   "end": 17.589,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Same crate, same plank, different spots.",
+   "raw": "Same crate, same plank, different spots.",
+   "at": 20.5,
+   "dur": 2.84,
+   "end": 23.34,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "Centre sags a lot; near the support, almost nothing.",
+   "raw": "Centre sags a lot; near the support, almost nothing.",
+   "at": 25.5,
+   "dur": 3.331,
+   "end": 28.831,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "Loads near supports are easier.",
+   "raw": "Loads near supports are easier.",
+   "at": 32.5,
+   "dur": 1.996,
+   "end": 34.496,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Place loads wisely.",
+   "raw": "Place loads wisely.",
+   "at": 36.8,
+   "dur": 1.426,
+   "end": 38.226,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}

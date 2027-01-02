@@ -1,0 +1,72 @@
+034 A/Bob S/Luna S/Bob T/Luna T/Bob
+035 H/Bob H/Luna T/Luna T/Bob
+036 A/Bob A/Luna T/Bob T/Luna
+039 P/Luna P/Bob H/Bob H/Luna Q/Bob Q/Luna U/Bob
+042 H/Bob H/Luna T/Bob T/Luna
+043 H/Luna H/Bob T/Luna T/Bob G/Luna G/Bob
+044 E/Bob E/Luna W/Bob W/Luna M/Bob M/Luna
+045 A/Bob T/Luna T/Bob
+046 H/Luna H/Bob G/Bob G/Luna
+048 U/Bob U/Luna T/Bob T/Luna
+050 S/Bob S/Luna G/Bob G/Luna
+053 S/Bob S/Luna P/Luna P/Bob
+054 U/Luna S/Bob O/Bob
+055 P/Bob P/Luna R/Bob R/Luna
+056 D/Bob D/Luna R/Luna R/Bob
+057 A/Bob A/Luna B/Bob B/Luna
+059 O/Bob O/Luna G/Luna G/Bob B/Bob B/Luna
+062 P/Bob P/Luna C/Luna C/Bob
+063 P/Bob P/Luna I/Luna I/Bob E/Bob E/Luna
+065 A/Bob A/Luna S/Luna S/Bob E/Bob E/Luna
+067 A/Bob A/Luna T/Luna T/Bob C/Bob C/Luna
+068 D/Bob D/Luna H/Bob H/Luna
+069 F/Bob F/Luna P/Luna P/Bob G/Bob G/Luna
+072 A/Bob A/Luna W/Bob W/Luna
+073 H/Bob H/Luna C/Bob C/Luna
+074 T/Bob T/Luna W/Bob W/Luna O/Bob O/Luna
+075 P/Bob P/Luna M/Bob M/Luna C/Bob C/Luna
+076 R/Bob R/Luna G/Bob G/Luna F/Bob F/Luna
+079 N/Bob N/Luna S/Bob S/Luna
+080 O/Bob O/Luna R/Bob R/Luna
+081 P/Bob P/Luna M/Bob M/Luna
+083 N/Bob N/Luna R/Bob R/Luna W/Bob W/Luna
+086 B/Bob B/Luna L/Bob L/Luna
+087 H/Bob H/Luna W/Bob W/Luna
+089 N/Bob N/Luna B/Bob B/Luna C/Bob C/Luna
+090 A/Bob A/Luna P/Bob P/Luna
+091 T/Bob T/Luna W/Bob W/Luna
+092 P/Bob P/Luna S/Bob S/Luna
+093 A/Bob A/Luna B/Bob B/Luna
+095 E/Bob E/Luna I/Bob I/Luna
+096 H/Bob H/Luna L/Bob L/Luna
+097 B/Bob B/Luna S/Bob S/Luna
+100 B/Bob B/Luna S/Bob S/Luna
+101 A/Bob A/Luna S/Bob S/Luna
+102 B/Bob B/Luna T/Bob T/Luna
+104 G/Bob G/Luna H/Bob H/Luna
+105 N/Bob N/Luna B/Bob B/Luna
+106 P/Bob P/Luna J/Bob J/Luna
+107 B/Bob B/Luna L/Bob L/Luna
+108 S/Bob S/Luna
+109 P/Bob P/Luna F/Bob F/Luna
+111 S/Bob S/Luna
+112 S/Bob S/Luna
+114 P/Bob P/Luna Q/Bob Q/Luna
+115 S/Bob S/Luna
+116 S/Bob S/Luna
+121 B/Bob B/Luna L/Bob L/Luna
+124 P/Bob P/Luna L/Bob L/Luna
+125 B/Bob B/Luna L/Bob L/Luna
+126 R/Bob R/Luna Q/Bob Q/Luna
+130 B/Bob B/Luna L/Bob L/Luna
+132 P/Bob P/Luna W/Bob W/Luna
+133 F/Bob F/Luna A/Bob A/Luna
+134 T/Bob T/Luna S/Bob S/Luna
+135 A/Bob A/Luna H/Bob H/Luna
+136 S/Bob S/Luna
+139 B/Bob B/Luna L/Bob L/Luna
+140 A/Bob A/Luna B/Bob B/Luna
+141 T/Bob T/Luna
+142 A/Bob A/Luna B/Bob B/Luna
+143 A/Bob A/Luna B/Bob B/Luna
+146 A/Bob A/Luna B/Bob B/Luna

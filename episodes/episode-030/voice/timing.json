@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "Why have pyramids lasted so long?",
+  "raw": "Why have pyramids lasted so long?",
+  "at": 0.15,
+  "dur": 1.923,
+  "end": 2.073,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "A narrow tower tips with a small tilt.",
+   "raw": "A narrow tower tips with a small tilt.",
+   "at": 0.4,
+   "dur": 2.08,
+   "end": 2.48,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "Pyramids do the opposite.",
+   "raw": "Pyramids do the opposite.",
+   "at": 5.3,
+   "dur": 1.335,
+   "end": 6.635,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Luna builds wide at the bottom.",
+   "raw": "Luna builds wide at the bottom.",
+   "at": 10.7,
+   "dur": 2.199,
+   "end": 12.899,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "A wide base keeps balance.",
+   "raw": "A wide base keeps balance.",
+   "at": 15.5,
+   "dur": 1.872,
+   "end": 17.372,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Both towers feel the same tilt.",
+   "raw": "Both towers feel the same tilt.",
+   "at": 20.5,
+   "dur": 2.074,
+   "end": 22.574,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "The narrow tower falls; the wide one stays.",
+   "raw": "The narrow tower falls; the wide one stays.",
+   "at": 25.5,
+   "dur": 3.237,
+   "end": 28.737,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "That's why pyramids last.",
+   "raw": "That's why pyramids last.",
+   "at": 32.5,
+   "dur": 1.639,
+   "end": 34.139,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Build wide, last long.",
+   "raw": "Build wide, last long.",
+   "at": 36.8,
+   "dur": 1.989,
+   "end": 38.789,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}

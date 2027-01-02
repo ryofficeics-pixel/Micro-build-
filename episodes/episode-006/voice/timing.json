@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "Why does rolling beat sliding?",
+  "raw": "Why does rolling beat sliding?",
+  "at": 0.15,
+  "dur": 2.004,
+  "end": 2.154,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "A heavy block. Max pushes, but it won't slide.",
+   "raw": "A heavy block. Max pushes, but it won't slide.",
+   "at": 0.4,
+   "dur": 2.651,
+   "end": 3.051,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "Luna's idea: put rollers underneath.",
+   "raw": "Luna's idea: put *rollers* underneath.",
+   "at": 5.3,
+   "dur": 2.34,
+   "end": 7.64,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Sliding rubs, and the friction holds it back.",
+   "raw": "Sliding rubs, and the *friction* holds it back.",
+   "at": 10.7,
+   "dur": 2.366,
+   "end": 13.066,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "Rolling rubs far less, so it glides.",
+   "raw": "Rolling rubs far less, so it glides.",
+   "at": 15.5,
+   "dur": 2.84,
+   "end": 18.34,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "So Bob moves the block on rollers.",
+   "raw": "So Bob moves the block on rollers.",
+   "at": 20.5,
+   "dur": 2.05,
+   "end": 22.55,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "As the rollers turn, the block moves, and the friction drops a lot.",
+   "raw": "As the rollers turn, the block moves, and the *friction* drops a lot.",
+   "at": 25.5,
+   "dur": 4.107,
+   "end": 29.607,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "Now Max can push it alone.",
+   "raw": "Now Max can push it alone.",
+   "at": 32.5,
+   "dur": 1.6,
+   "end": 34.1,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Rolling beats sliding.",
+   "raw": "Rolling beats *sliding*.",
+   "at": 36.8,
+   "dur": 1.967,
+   "end": 38.767,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}

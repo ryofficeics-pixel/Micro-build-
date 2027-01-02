@@ -1,0 +1,396 @@
+{
+ "dur": 39.367,
+ "out": "MICRO_BUILD_EP164.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "X",
+   212,
+   53,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   119,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   116,
+   86,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   232,
+   95,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   348,
+   89,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   665
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   440,
+   74,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Can a mirror cook an egg?",
+   [
+    [
+     "CAN A MIRROR",
+     0
+    ],
+    [
+     "COOK AN EGG?",
+     1
+    ]
+   ]
+  ],
+  [
+   1.998,
+   "One shiny bowl. One tiny pan of egg.",
+   [
+    [
+     "ONE SHINY BOWL.",
+     0
+    ],
+    [
+     "ONE TINY PAN OF EGG.",
+     1
+    ]
+   ]
+  ],
+  [
+   5.964,
+   "Turn the bowl to face the sun... there!",
+   [
+    [
+     "TURN THE BOWL",
+     0
+    ],
+    [
+     "TO FACE THE SUN...",
+     0
+    ],
+    [
+     "THERE!",
+     1
+    ]
+   ]
+  ],
+  [
+   8.83,
+   "The egg turns white! With no fire.",
+   [
+    [
+     "THE EGG TURNS WHITE!",
+     0
+    ],
+    [
+     "WITH NO FIRE.",
+     1
+    ]
+   ]
+  ],
+  [
+   12.0,
+   "All that sun lands on one little spot.",
+   [
+    [
+     "ALL THAT SUN LANDS",
+     0
+    ],
+    [
+     "ON ONE LITTLE SPOT.",
+     1
+    ]
+   ]
+  ],
+  [
+   14.883,
+   "Here's why. A flat mirror sends the light off side by side.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "A FLAT MIRROR SENDS LIGHT",
+     0
+    ],
+    [
+     "OFF SIDE BY SIDE.",
+     1
+    ]
+   ]
+  ],
+  [
+   19.615,
+   "Bend the mirror into a bowl, and every ray turns inward.",
+   [
+    [
+     "BEND IT INTO A BOWL:",
+     0
+    ],
+    [
+     "EVERY RAY TURNS INWARD.",
+     1
+    ]
+   ]
+  ],
+  [
+   23.823,
+   "They all cross at one point. It's called the focus.",
+   [
+    [
+     "THEY CROSS AT ONE POINT:",
+     0
+    ],
+    [
+     "THE FOCUS.",
+     1
+    ]
+   ]
+  ],
+  [
+   27.089,
+   "Light from the whole bowl now lands on one small pan.",
+   [
+    [
+     "THE WHOLE BOWL'S LIGHT",
+     0
+    ],
+    [
+     "ON ONE SMALL PAN.",
+     1
+    ]
+   ]
+  ],
+  [
+   30.458,
+   "So much light in a small place makes it hot.",
+   [
+    [
+     "LOTS OF LIGHT",
+     0
+    ],
+    [
+     "IN A SMALL PLACE",
+     0
+    ],
+    [
+     "MAKES IT HOT.",
+     1
+    ]
+   ]
+  ],
+  [
+   33.171,
+   "Real solar cookers work like this. Never look into one!",
+   [
+    [
+     "SOLAR COOKERS DO THIS.",
+     0
+    ],
+    [
+     "NEVER LOOK INTO ONE!",
+     1
+    ]
+   ]
+  ],
+  [
+   37.262,
+   "What would you cook with the sun?",
+   [
+    [
+     "WHAT WOULD YOU COOK",
+     0
+    ],
+    [
+     "WITH THE SUN?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   1.767,
+   {}
+  ],
+  [
+   "whoosh",
+   5.733,
+   {}
+  ],
+  [
+   "whoosh",
+   6.067,
+   {
+    "g": 0.25,
+    "d": 1.6
+   }
+  ],
+  [
+   "chime",
+   7.533,
+   {
+    "f": 523,
+    "g": 0.22
+   }
+  ],
+  [
+   "whoosh",
+   8.6,
+   {}
+  ],
+  [
+   "rustle",
+   8.7,
+   {
+    "g": 0.22
+   }
+  ],
+  [
+   "whoosh",
+   11.767,
+   {}
+  ],
+  [
+   "whoosh",
+   14.733,
+   {}
+  ],
+  [
+   "whoosh",
+   19.465,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   23.673,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   26.939,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   30.308,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   33.021,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   36.9,
+   {}
+  ]
+ ],
+ "capy": {}
+}

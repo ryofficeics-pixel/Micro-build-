@@ -1,0 +1,441 @@
+{
+ "dur": 44.1,
+ "out": "MICRO_BUILD_EP056.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   70,
+   66,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   62,
+   87,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   112,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   124,
+   100,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   138,
+   61,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   807
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   140,
+   90,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   43,
+   50,
+   55,
+   62
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "How can metal float?",
+   [
+    [
+     "HOW CAN",
+     0
+    ],
+    [
+     "METAL FLOAT?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.523,
+   "A steel ball goes straight down.",
+   [
+    [
+     "A STEEL BALL",
+     0
+    ],
+    [
+     "GOES STRAIGHT DOWN.",
+     1
+    ]
+   ]
+  ],
+  [
+   5.418,
+   "This boat is the same steel. And the same weight.",
+   [
+    [
+     "THIS BOAT:",
+     0
+    ],
+    [
+     "SAME STEEL.",
+     0
+    ],
+    [
+     "SAME WEIGHT.",
+     1
+    ]
+   ]
+  ],
+  [
+   9.148,
+   "It floats. It even carries the ball.",
+   [
+    [
+     "IT FLOATS.",
+     0
+    ],
+    [
+     "IT EVEN CARRIES",
+     1
+    ],
+    [
+     "THE BALL.",
+     0
+    ]
+   ]
+  ],
+  [
+   12.526,
+   "So what's different?",
+   [
+    [
+     "WHAT'S DIFFERENT?",
+     1
+    ]
+   ]
+  ],
+  [
+   14.35,
+   "Here's why. Anything in water pushes some water out of the way.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "THINGS IN WATER",
+     0
+    ],
+    [
+     "PUSH WATER AWAY.",
+     1
+    ]
+   ]
+  ],
+  [
+   18.15,
+   "And the water pushes back, with the weight of the water that moved.",
+   [
+    [
+     "WATER PUSHES BACK",
+     0
+    ],
+    [
+     "WITH THE WEIGHT OF",
+     1
+    ],
+    [
+     "THE WATER MOVED.",
+     0
+    ]
+   ]
+  ],
+  [
+   21.871,
+   "The ball is small. It moves only a little water. Too little to hold it up.",
+   [
+    [
+     "SMALL BALL,",
+     0
+    ],
+    [
+     "LITTLE WATER.",
+     0
+    ],
+    [
+     "TOO LITTLE.",
+     1
+    ]
+   ]
+  ],
+  [
+   26.789,
+   "The boat is wide and hollow. It can move over twenty times more.",
+   [
+    [
+     "THE BOAT IS HOLLOW.",
+     0
+    ],
+    [
+     "IT CAN MOVE OVER",
+     1
+    ],
+    [
+     "20 TIMES MORE.",
+     0
+    ]
+   ]
+  ],
+  [
+   31.57,
+   "It sinks just deep enough to move its own weight in water. Then it stops.",
+   [
+    [
+     "IT SINKS UNTIL IT",
+     0
+    ],
+    [
+     "MOVES ITS OWN WEIGHT.",
+     0
+    ],
+    [
+     "THEN IT FLOATS.",
+     1
+    ]
+   ]
+  ],
+  [
+   36.257,
+   "Try it. A ball of clay sinks. Now shape the same clay into a bowl.",
+   [
+    [
+     "TRY IT.",
+     1
+    ],
+    [
+     "A CLAY BALL SINKS.",
+     0
+    ],
+    [
+     "NOW SHAPE A BOWL.",
+     1
+    ]
+   ]
+  ],
+  [
+   41.548,
+   "How much could your boat carry?",
+   [
+    [
+     "HOW MUCH COULD",
+     0
+    ],
+    [
+     "YOUR BOAT CARRY?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "splash",
+   0.867,
+   {
+    "g": 0.6
+   }
+  ],
+  [
+   "whoosh",
+   2.2,
+   {}
+  ],
+  [
+   "splash",
+   3.333,
+   {
+    "g": 0.7
+   }
+  ],
+  [
+   "pop",
+   3.533,
+   {
+    "f": 230,
+    "g": 0.5
+   }
+  ],
+  [
+   "whoosh",
+   5.1,
+   {}
+  ],
+  [
+   "splash",
+   5.433,
+   {
+    "g": 0.35
+   }
+  ],
+  [
+   "whoosh",
+   8.833,
+   {}
+  ],
+  [
+   "pop",
+   10.0,
+   {
+    "f": 240,
+    "g": 0.6
+   }
+  ],
+  [
+   "whoosh",
+   12.167,
+   {}
+  ],
+  [
+   "pop",
+   12.867,
+   {
+    "f": 240,
+    "g": 0.5
+   }
+  ],
+  [
+   "whoosh",
+   14.2,
+   {}
+  ],
+  [
+   "whoosh",
+   18.0,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   21.721,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   26.639,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   31.42,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   36.107,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   41.1,
+   {}
+  ],
+  [
+   "pop",
+   41.733,
+   {
+    "f": 240,
+    "g": 0.48
+   }
+  ]
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "Can we build a whole gateway?",
+  "raw": "Can we build a whole gateway?",
+  "at": 0.15,
+  "dur": 1.247,
+  "end": 1.397,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "Our biggest build yet: a mini city gateway!",
+   "raw": "Our biggest build yet: a mini city gateway!",
+   "at": 0.4,
+   "dur": 2.806,
+   "end": 3.206,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "First, wide footings, then two strong piers.",
+   "raw": "First, wide footings, then two strong piers.",
+   "at": 5.3,
+   "dur": 3.14,
+   "end": 8.44,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Next, an arch, locked by its keystone.",
+   "raw": "Next, an arch, locked by its keystone.",
+   "at": 10.7,
+   "dur": 3.212,
+   "end": 13.912,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "The crane's counterweight keeps it steady.",
+   "raw": "The crane's counterweight keeps it steady.",
+   "at": 15.5,
+   "dur": 2.127,
+   "end": 17.627,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Heavy blocks go low, lighter ones high.",
+   "raw": "Heavy blocks go low, lighter ones high.",
+   "at": 20.5,
+   "dur": 2.502,
+   "end": 23.002,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "A plumb line checks that the tower stands straight.",
+   "raw": "A plumb line checks that the tower stands straight.",
+   "at": 25.5,
+   "dur": 2.763,
+   "end": 28.263,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "Every lesson, working together.",
+   "raw": "Every lesson, working together.",
+   "at": 32.5,
+   "dur": 1.76,
+   "end": 34.26,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Our team did it!",
+   "raw": "Our team did it!",
+   "at": 36.8,
+   "dur": 0.881,
+   "end": 37.681,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}

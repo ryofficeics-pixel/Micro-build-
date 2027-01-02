@@ -1,0 +1,451 @@
+{
+ "dur": 39.533,
+ "out": "MICRO_BUILD_EP007.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   1,
+   72,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "B",
+   1,
+   60
+  ],
+  [
+   "r",
+   "fn",
+   "Z",
+   1,
+   54,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   1,
+   72,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   55,
+   72,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   20,
+   96
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   676
+  ],
+  [
+   "r",
+   "fn",
+   "Y",
+   1,
+   84,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   43,
+   50,
+   55,
+   62
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   41,
+   48,
+   57,
+   60
+  ],
+  [
+   46,
+   53,
+   58,
+   62
+  ]
+ ],
+ "vo": [
+  [
+   0.2,
+   "How do you move a giant block?",
+   [
+    [
+     "HOW DO YOU MOVE",
+     0
+    ],
+    [
+     "A GIANT BLOCK?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.2,
+   "It weighs as much as thirty of him. He pushes, and nothing.",
+   [
+    [
+     "IT WEIGHS",
+     0
+    ],
+    [
+     "AS MUCH AS 30 OF HIM.",
+     1
+    ],
+    [
+     "HE PUSHES,",
+     0
+    ],
+    [
+     "AND NOTHING.",
+     1
+    ]
+   ]
+  ],
+  [
+   6.35,
+   "But slip some round pencils under it, and off it goes. With a passenger.",
+   [
+    [
+     "BUT SLIP SOME",
+     0
+    ],
+    [
+     "ROUND PENCILS UNDER IT,",
+     0
+    ],
+    [
+     "AND OFF IT GOES.",
+     1
+    ],
+    [
+     "WITH A PASSENGER.",
+     0
+    ]
+   ]
+  ],
+  [
+   11.2,
+   "Now one small push keeps it moving.",
+   [
+    [
+     "NOW ONE SMALL PUSH",
+     0
+    ],
+    [
+     "KEEPS IT MOVING.",
+     1
+    ]
+   ]
+  ],
+  [
+   14.3,
+   "Here's why. Even smooth wood is rough up close. Sliding drags all those bumps across each other. That's friction.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "EVEN SMOOTH WOOD",
+     0
+    ],
+    [
+     "IS ROUGH UP CLOSE.",
+     0
+    ],
+    [
+     "SLIDING DRAGS",
+     0
+    ],
+    [
+     "ALL THOSE BUMPS",
+     0
+    ],
+    [
+     "ACROSS EACH OTHER.",
+     0
+    ],
+    [
+     "THAT'S FRICTION.",
+     1
+    ]
+   ]
+  ],
+  [
+   21.6,
+   "A roller doesn't drag. It just sets down, then lifts away.",
+   [
+    [
+     "A ROLLER DOESN'T DRAG.",
+     0
+    ],
+    [
+     "IT JUST SETS DOWN,",
+     0
+    ],
+    [
+     "THEN LIFTS AWAY.",
+     1
+    ]
+   ]
+  ],
+  [
+   25.5,
+   "Sliding takes a push of ten Bobs' weight. Rolling takes less than one.",
+   [
+    [
+     "SLIDING TAKES",
+     0
+    ],
+    [
+     "A PUSH OF",
+     0
+    ],
+    [
+     "10 BOBS' WEIGHT.",
+     0
+    ],
+    [
+     "ROLLING TAKES",
+     0
+    ],
+    [
+     "LESS THAN ONE.",
+     1
+    ]
+   ]
+  ],
+  [
+   29.85,
+   "The pencil left behind goes back to the front, and on you roll.",
+   [
+    [
+     "THE PENCIL LEFT BEHIND",
+     0
+    ],
+    [
+     "GOES BACK TO THE FRONT,",
+     0
+    ],
+    [
+     "AND ON YOU ROLL.",
+     1
+    ]
+   ]
+  ],
+  [
+   33.35,
+   "Try it. Put two round pencils under a heavy book.",
+   [
+    [
+     "TRY IT.",
+     1
+    ],
+    [
+     "PUT TWO ROUND PENCILS",
+     0
+    ],
+    [
+     "UNDER A HEAVY BOOK.",
+     0
+    ]
+   ]
+  ],
+  [
+   38.133,
+   "What would you roll?",
+   [
+    [
+     "WHAT WOULD YOU ROLL?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   6.433,
+   0.42,
+   -0.15
+  ],
+  [
+   9.4,
+   0.42,
+   0.15
+  ],
+  [
+   9.6,
+   0.42,
+   0.15
+  ],
+  [
+   12.967,
+   0.4,
+   0.15
+  ],
+  [
+   13.167,
+   0.4,
+   0.15
+  ],
+  [
+   36.96633333333334,
+   0.42,
+   -0.15
+  ],
+  [
+   39.33333333333334,
+   0.42,
+   0.15
+  ]
+ ],
+ "fx": [
+  [
+   "whoosh",
+   2.4,
+   {}
+  ],
+  [
+   "whoosh",
+   4.4,
+   {}
+  ],
+  [
+   "whoosh",
+   6.2,
+   {}
+  ],
+  [
+   "whoosh",
+   8.6,
+   {}
+  ],
+  [
+   "whoosh",
+   11.0,
+   {}
+  ],
+  [
+   "whoosh",
+   14.2,
+   {}
+  ],
+  [
+   "pop",
+   20.15,
+   {
+    "f": 300
+   }
+  ],
+  [
+   "whoosh",
+   21.4,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   25.3,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "pop",
+   26.8,
+   {}
+  ],
+  [
+   "pop",
+   28.15,
+   {}
+  ],
+  [
+   "whoosh",
+   29.7,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "thud",
+   31.599999999999998,
+   {
+    "g": 0.6
+   }
+  ],
+  [
+   "whoosh",
+   33.25,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "pop",
+   34.85,
+   {}
+  ],
+  [
+   "whoosh",
+   36.733333333333334,
+   {}
+  ]
+ ]
+}

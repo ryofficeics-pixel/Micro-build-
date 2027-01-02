@@ -1,0 +1,433 @@
+{
+ "dur": 42.867,
+ "out": "MICRO_BUILD_EP063.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   60,
+   75,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   137,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   26,
+   82,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   84,
+   82,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   140,
+   65,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   770
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   96,
+   75,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   43,
+   50,
+   55,
+   62
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Who pushes the egg inside?",
+   [
+    [
+     "WHO PUSHES",
+     0
+    ],
+    [
+     "THE EGG INSIDE?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.814,
+   "The egg is too big. And the bottle was just full of hot water.",
+   [
+    [
+     "THE EGG IS TOO BIG.",
+     0
+    ],
+    [
+     "THE BOTTLE IS HOT.",
+     0
+    ],
+    [
+     "NOW ICE.",
+     1
+    ]
+   ]
+  ],
+  [
+   7.383,
+   "Look. It's moving on its own.",
+   [
+    [
+     "LOOK.",
+     0
+    ],
+    [
+     "IT'S MOVING",
+     1
+    ],
+    [
+     "ON ITS OWN.",
+     0
+    ]
+   ]
+  ],
+  [
+   10.121,
+   "In it goes. In one piece.",
+   [
+    [
+     "IN IT GOES.",
+     0
+    ],
+    [
+     "IN ONE PIECE.",
+     1
+    ]
+   ]
+  ],
+  [
+   12.855,
+   "And nobody touched it.",
+   [
+    [
+     "NOBODY TOUCHED IT.",
+     1
+    ]
+   ]
+  ],
+  [
+   14.85,
+   "Here's why. Hot air pushes hard, in every direction.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "HOT AIR",
+     1
+    ],
+    [
+     "PUSHES HARD.",
+     0
+    ]
+   ]
+  ],
+  [
+   18.913,
+   "The ice cools the bottle. The air inside gets cold, and pushes less.",
+   [
+    [
+     "ICE COOLS IT.",
+     0
+    ],
+    [
+     "COLD AIR",
+     0
+    ],
+    [
+     "PUSHES LESS.",
+     1
+    ]
+   ]
+  ],
+  [
+   23.365,
+   "But the air outside pushes as hard as ever. Down on the egg.",
+   [
+    [
+     "OUTSIDE,",
+     0
+    ],
+    [
+     "THE AIR PUSHES",
+     0
+    ],
+    [
+     "AS HARD AS EVER.",
+     1
+    ]
+   ]
+  ],
+  [
+   27.857,
+   "It isn't sucked in. It's pushed in.",
+   [
+    [
+     "NOT SUCKED IN.",
+     0
+    ],
+    [
+     "PUSHED IN.",
+     1
+    ]
+   ]
+  ],
+  [
+   30.124,
+   "An egg is soft. It gets thin and long, slips through, and is round again.",
+   [
+    [
+     "AN EGG IS SOFT.",
+     0
+    ],
+    [
+     "THIN AND LONG...",
+     0
+    ],
+    [
+     "ROUND AGAIN.",
+     1
+    ]
+   ]
+  ],
+  [
+   35.464,
+   "Try it with a grown-up. A peeled egg, a hot bottle, and a bowl of ice.",
+   [
+    [
+     "TRY IT WITH",
+     1
+    ],
+    [
+     "A GROWN-UP.",
+     0
+    ],
+    [
+     "PEELED EGG,",
+     0
+    ],
+    [
+     "HOT BOTTLE, ICE.",
+     0
+    ]
+   ]
+  ],
+  [
+   40.8,
+   "How would you get it out?",
+   [
+    [
+     "HOW WOULD YOU",
+     0
+    ],
+    [
+     "GET IT OUT?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "pop",
+   1.6,
+   {
+    "f": 190,
+    "g": 0.5
+   }
+  ],
+  [
+   "thud",
+   1.767,
+   {
+    "g": 0.4
+   }
+  ],
+  [
+   "whoosh",
+   2.5,
+   {}
+  ],
+  [
+   "whoosh",
+   7.067,
+   {}
+  ],
+  [
+   "whoosh",
+   9.8,
+   {}
+  ],
+  [
+   "pop",
+   10.6,
+   {
+    "f": 190,
+    "g": 0.6
+   }
+  ],
+  [
+   "thud",
+   10.767,
+   {
+    "g": 0.5
+   }
+  ],
+  [
+   "whoosh",
+   12.533,
+   {}
+  ],
+  [
+   "whoosh",
+   14.7,
+   {}
+  ],
+  [
+   "whoosh",
+   18.763,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   23.215,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   27.707,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   29.974,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   35.314,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   40.367,
+   {}
+  ],
+  [
+   "pop",
+   40.767,
+   {
+    "f": 190,
+    "g": 0.48
+   }
+  ],
+  [
+   "thud",
+   40.933,
+   {
+    "g": 0.4
+   }
+  ]
+ ]
+}

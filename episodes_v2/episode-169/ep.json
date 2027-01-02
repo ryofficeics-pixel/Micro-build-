@@ -1,0 +1,387 @@
+{
+ "dur": 40.633,
+ "out": "MICRO_BUILD_EP169.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "X",
+   262,
+   93,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   92,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   110,
+   92,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   240,
+   94,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   380,
+   87,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   686
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   508,
+   75,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Which glows brighter, hot or cold?",
+   [
+    [
+     "WHICH GLOWS BRIGHTER,",
+     0
+    ],
+    [
+     "HOT OR COLD?",
+     1
+    ]
+   ]
+  ],
+  [
+   3.283,
+   "Two glow sticks. Both just as bright.",
+   [
+    [
+     "TWO GLOW STICKS.",
+     0
+    ],
+    [
+     "BOTH JUST AS BRIGHT.",
+     1
+    ]
+   ]
+  ],
+  [
+   6.353,
+   "One goes in hot water. One goes in ice.",
+   [
+    [
+     "ONE GOES IN HOT WATER.",
+     0
+    ],
+    [
+     "ONE GOES IN ICE.",
+     1
+    ]
+   ]
+  ],
+  [
+   9.422,
+   "The hot one shines! The cold one fades.",
+   [
+    [
+     "THE HOT ONE SHINES!",
+     0
+    ],
+    [
+     "THE COLD ONE FADES.",
+     1
+    ]
+   ]
+  ],
+  [
+   12.554,
+   "Hours later... the bright one is worn out!",
+   [
+    [
+     "HOURS LATER...",
+     0
+    ],
+    [
+     "THE BRIGHT ONE IS WORN OUT!",
+     1
+    ]
+   ]
+  ],
+  [
+   15.417,
+   "Here's why. A glow stick holds two liquids that react.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "A GLOW STICK HOLDS",
+     0
+    ],
+    [
+     "TWO LIQUIDS THAT REACT.",
+     1
+    ]
+   ]
+  ],
+  [
+   19.415,
+   "When tiny bits of them hit hard, a flash comes out.",
+   [
+    [
+     "WHEN TINY BITS HIT HARD,",
+     0
+    ],
+    [
+     "A FLASH COMES OUT.",
+     1
+    ]
+   ]
+  ],
+  [
+   22.974,
+   "In hot water, the bits race. Lots of hard hits!",
+   [
+    [
+     "IN HOT WATER, THEY RACE.",
+     0
+    ],
+    [
+     "LOTS OF HARD HITS!",
+     1
+    ]
+   ]
+  ],
+  [
+   26.996,
+   "In ice, they crawl. Few hits, and little light.",
+   [
+    [
+     "IN ICE, THEY CRAWL.",
+     0
+    ],
+    [
+     "FEW HITS, LITTLE LIGHT.",
+     1
+    ]
+   ]
+  ],
+  [
+   30.501,
+   "But both hold the same fuel. The fast one runs out first.",
+   [
+    [
+     "BOTH HOLD THE SAME FUEL.",
+     0
+    ],
+    [
+     "THE FAST ONE RUNS OUT FIRST.",
+     1
+    ]
+   ]
+  ],
+  [
+   34.772,
+   "So keep one in the freezer, and it lasts for days.",
+   [
+    [
+     "KEEP ONE IN THE FREEZER:",
+     0
+    ],
+    [
+     "IT LASTS FOR DAYS.",
+     1
+    ]
+   ]
+  ],
+  [
+   38.442,
+   "Where would you hide a glow stick?",
+   [
+    [
+     "WHERE WOULD YOU",
+     0
+    ],
+    [
+     "HIDE A GLOW STICK?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   3.1,
+   {}
+  ],
+  [
+   "whoosh",
+   6.167,
+   {}
+  ],
+  [
+   "splash",
+   7.567,
+   {
+    "g": 0.4
+   }
+  ],
+  [
+   "splash",
+   7.767,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   9.233,
+   {}
+  ],
+  [
+   "chime",
+   9.7,
+   {
+    "f": 523,
+    "g": 0.2
+   }
+  ],
+  [
+   "whoosh",
+   12.367,
+   {}
+  ],
+  [
+   "whoosh",
+   15.267,
+   {}
+  ],
+  [
+   "whoosh",
+   19.265,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   22.824,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   26.846,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   30.351,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   34.622,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   38.133,
+   {}
+  ]
+ ],
+ "capy": {}
+}

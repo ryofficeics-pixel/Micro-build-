@@ -1,0 +1,419 @@
+{
+ "dur": 44.067,
+ "out": "MICRO_BUILD_EP121.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "X",
+   172,
+   64,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   14,
+   95,
+   [
+    1.0,
+    1.064,
+    0.0,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   100,
+   86,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   146,
+   87,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   168,
+   93,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   806
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   178,
+   91,
+   [
+    1.0,
+    1.064,
+    0.0,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "How does a yo-yo climb back up?",
+   [
+    [
+     "HOW DOES A YO-YO",
+     0
+    ],
+    [
+     "CLIMB BACK UP?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.331,
+   "The string winds round a thin axle. Go!",
+   [
+    [
+     "THE STRING WINDS",
+     0
+    ],
+    [
+     "ROUND A THIN AXLE.",
+     0
+    ],
+    [
+     "GO!",
+     1
+    ]
+   ]
+  ],
+  [
+   5.497,
+   "It falls slowly, but it spins fast.",
+   [
+    [
+     "IT FALLS SLOWLY,",
+     0
+    ],
+    [
+     "BUT IT SPINS FAST.",
+     1
+    ]
+   ]
+  ],
+  [
+   8.365,
+   "End of the string. But the spin goes on!",
+   [
+    [
+     "END OF THE STRING.",
+     0
+    ],
+    [
+     "THE SPIN GOES ON!",
+     1
+    ]
+   ]
+  ],
+  [
+   11.271,
+   "Up it goes. But not quite as high.",
+   [
+    [
+     "UP IT GOES.",
+     1
+    ],
+    [
+     "BUT NOT QUITE",
+     0
+    ],
+    [
+     "AS HIGH.",
+     0
+    ]
+   ]
+  ],
+  [
+   14.317,
+   "Here's why. The string has to unroll, so a yo-yo can't fall without spinning.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "NO FALL",
+     1
+    ],
+    [
+     "WITHOUT SPIN.",
+     0
+    ]
+   ]
+  ],
+  [
+   19.502,
+   "So the falling energy goes into the spin. About ninety-three percent of it!",
+   [
+    [
+     "93 % OF THE ENERGY",
+     1
+    ],
+    [
+     "IS SPIN.",
+     0
+    ]
+   ]
+  ],
+  [
+   24.169,
+   "Only a little is left for falling. That's why it comes down so slowly.",
+   [
+    [
+     "LITTLE LEFT",
+     0
+    ],
+    [
+     "FOR FALLING:",
+     0
+    ],
+    [
+     "SLOW!",
+     1
+    ]
+   ]
+  ],
+  [
+   28.477,
+   "At the bottom the string runs out. But a spinning wheel keeps on spinning.",
+   [
+    [
+     "STRING RUNS OUT.",
+     0
+    ],
+    [
+     "THE WHEEL",
+     1
+    ],
+    [
+     "KEEPS SPINNING.",
+     0
+    ]
+   ]
+  ],
+  [
+   32.69,
+   "So it rolls the string up on the other side, and climbs.",
+   [
+    [
+     "IT ROLLS",
+     1
+    ],
+    [
+     "THE STRING UP.",
+     0
+    ]
+   ]
+  ],
+  [
+   36.61,
+   "Every trip loses a little to rubbing. A small tug of your finger puts it back.",
+   [
+    [
+     "RUBBING TAKES A BIT.",
+     0
+    ],
+    [
+     "YOUR TUG",
+     1
+    ],
+    [
+     "PUTS IT BACK.",
+     0
+    ]
+   ]
+  ],
+  [
+   41.358,
+   "Would it still climb with a fat axle?",
+   [
+    [
+     "WOULD IT CLIMB",
+     0
+    ],
+    [
+     "WITH A FAT AXLE?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "hum",
+   0.2,
+   {
+    "f": 140,
+    "d": 2.2,
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   2.133,
+   {}
+  ],
+  [
+   "whoosh",
+   5.067,
+   {
+    "d": 0.6,
+    "g": 0.2,
+    "f": 360
+   }
+  ],
+  [
+   "whoosh",
+   5.3,
+   {}
+  ],
+  [
+   "hum",
+   5.5,
+   {
+    "f": 150,
+    "d": 2.6,
+    "g": 0.35
+   }
+  ],
+  [
+   "whoosh",
+   8.167,
+   {}
+  ],
+  [
+   "thud",
+   8.767,
+   {
+    "g": 0.25
+   }
+  ],
+  [
+   "whoosh",
+   11.067,
+   {}
+  ],
+  [
+   "whoosh",
+   14.167,
+   {}
+  ],
+  [
+   "whoosh",
+   19.352,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   24.019,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   28.327,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   32.54,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   36.46,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   41.033,
+   {}
+  ]
+ ],
+ "capy": {}
+}

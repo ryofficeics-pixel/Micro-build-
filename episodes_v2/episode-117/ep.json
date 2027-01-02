@@ -1,0 +1,432 @@
+{
+ "dur": 46.267,
+ "out": "MICRO_BUILD_EP117.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   40,
+   95,
+   [
+    1.0,
+    1.07,
+    0.495,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   76,
+   111,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   160,
+   88,
+   [
+    1.0,
+    1.07,
+    0.541,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   246,
+   61,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   236,
+   74,
+   [
+    1.0,
+    1.07,
+    0.495,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   872
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   130,
+   87,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Why do all sand piles have the same shape?",
+   [
+    [
+     "WHY DO ALL SAND PILES",
+     0
+    ],
+    [
+     "HAVE THE",
+     1
+    ],
+    [
+     "SAME SHAPE?",
+     0
+    ]
+   ]
+  ],
+  [
+   3.433,
+   "Pour a little, pour a lot. Look at the slopes!",
+   [
+    [
+     "POUR A LITTLE,",
+     0
+    ],
+    [
+     "POUR A LOT.",
+     0
+    ],
+    [
+     "LOOK AT THE SLOPES!",
+     1
+    ]
+   ]
+  ],
+  [
+   7.153,
+   "Now lift a tube off a tall column of sand.",
+   [
+    [
+     "A TALL COLUMN.",
+     0
+    ],
+    [
+     "LIFT THE TUBE...",
+     1
+    ]
+   ]
+  ],
+  [
+   10.082,
+   "The same slope again!",
+   [
+    [
+     "THE SAME SLOPE",
+     1
+    ],
+    [
+     "AGAIN!",
+     0
+    ]
+   ]
+  ],
+  [
+   12.11,
+   "Three sizes, one angle.",
+   [
+    [
+     "THREE SIZES,",
+     0
+    ],
+    [
+     "ONE ANGLE.",
+     1
+    ]
+   ]
+  ],
+  [
+   14.45,
+   "Here's why. Every grain wants to slide down. Rubbing holds it back.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "A GRAIN WANTS DOWN.",
+     0
+    ],
+    [
+     "RUBBING HOLDS IT.",
+     1
+    ]
+   ]
+  ],
+  [
+   19.124,
+   "On a gentle slope, the rubbing wins. The grain stays put.",
+   [
+    [
+     "GENTLE SLOPE:",
+     0
+    ],
+    [
+     "IT STAYS.",
+     1
+    ]
+   ]
+  ],
+  [
+   23.042,
+   "Too steep, and the grain slips. A little landslide!",
+   [
+    [
+     "TOO STEEP:",
+     0
+    ],
+    [
+     "IT SLIDES!",
+     1
+    ]
+   ]
+  ],
+  [
+   27.466,
+   "Sliding makes the slope gentler, until it just holds again. For dry sand, about thirty-four degrees.",
+   [
+    [
+     "IT STOPS AT ABOUT",
+     0
+    ],
+    [
+     "34 DEGREES.",
+     1
+    ]
+   ]
+  ],
+  [
+   33.626,
+   "The grains only feel their neighbors. They don't know how big the pile is.",
+   [
+    [
+     "EACH GRAIN FEELS",
+     0
+    ],
+    [
+     "ITS NEIGHBORS.",
+     0
+    ],
+    [
+     "NOT THE PILE.",
+     1
+    ]
+   ]
+  ],
+  [
+   38.291,
+   "Rough gravel holds a steeper slope. Smooth, round beads, a flatter one.",
+   [
+    [
+     "GRAVEL: STEEPER.",
+     0
+    ],
+    [
+     "BEADS: FLATTER.",
+     1
+    ]
+   ]
+  ],
+  [
+   43.774,
+   "What angle does your sugar make?",
+   [
+    [
+     "TRY SUGAR.",
+     0
+    ],
+    [
+     "WHAT ANGLE",
+     1
+    ],
+    [
+     "DOES IT MAKE?",
+     0
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "rustle",
+   0.1,
+   {
+    "g": 0.25
+   }
+  ],
+  [
+   "rustle",
+   1.4,
+   {
+    "g": 0.25
+   }
+  ],
+  [
+   "whoosh",
+   3.167,
+   {}
+  ],
+  [
+   "rustle",
+   3.367,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "rustle",
+   4.667,
+   {
+    "g": 0.25
+   }
+  ],
+  [
+   "whoosh",
+   6.867,
+   {}
+  ],
+  [
+   "rustle",
+   7.367,
+   {
+    "g": 0.35
+   }
+  ],
+  [
+   "rustle",
+   8.367,
+   {
+    "g": 0.35
+   }
+  ],
+  [
+   "whoosh",
+   9.8,
+   {}
+  ],
+  [
+   "whoosh",
+   11.833,
+   {}
+  ],
+  [
+   "whoosh",
+   11.933,
+   {
+    "d": 1.0,
+    "g": 0.1,
+    "f": 320
+   }
+  ],
+  [
+   "whoosh",
+   14.3,
+   {}
+  ],
+  [
+   "whoosh",
+   18.974,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   22.892,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   27.316,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   33.476,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   38.141,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   43.367,
+   {}
+  ]
+ ],
+ "capy": {}
+}

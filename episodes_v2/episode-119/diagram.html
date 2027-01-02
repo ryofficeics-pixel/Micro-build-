@@ -1,0 +1,17 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const BL='#2f6fd0',WO='#c99a55';
+// fence seen from the front, slats at angle a; g = highlight
+const fence=(x,y,s,a)=>{X.save();X.translate(x,y);X.beginPath();X.arc(0,0,s,0,7);X.fillStyle='#fff';X.fill();X.save();X.clip();X.rotate(a);for(let i=-3;i<=3;i++)rect(i*s*.32-s*.09,-s*1.1,s*.18,s*2.2,WO,0,INK,6);X.restore();X.beginPath();X.arc(0,0,s,0,7);X.strokeStyle=INK;X.lineWidth=14;X.stroke();X.restore()};
+// wiggle arrow through (x,y) with half length l at angle a (0 = upright)
+const wig=(x,y,l,a,c,w)=>{const dx=Math.sin(a)*l,dy=-Math.cos(a)*l;arrow(x,y,x+dx,y+dy,c,w);arrow(x,y,x-dx,y-dy,c,w)};
+const star=(x,y,l)=>{for(let i=0;i<4;i++)wig(x,y,l,i*Math.PI/4,'#e3a21a',12)};
+const ray=(x,y0,y1,u)=>{if(u>0)dash([[x,y0],[x,y0+(y1-y0)*u]],'#e3a21a',9)};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('EVERY WAY',S(0,.3,R));const l=190+26*Math.sin(r*6);for(let i=0;i<4;i++)wig(540,880,l,i*Math.PI/4,'#e3a21a',22);disc(540,880,44,'#f5cf45',INK,12);txt('light coming at you',540,1230,56,INK)},
+ (r,d,k)=>{head('LIKE A FENCE',S(0,.4,r));star(540,560,95);ray(540,680,760,k(.1,.2));fence(540,900,130,0);ray(540,1040,1110,k(.3,.4));if(k(.4,.55)>0)wig(540,1215,100*k(.4,.55),0,BL,20)},
+ (r,d,k)=>{head('ALL BLOCKED',S(0,.4,r));star(540,500,72);fence(540,700,100,0);if(k(.1,.2)>0)wig(540,880,66*k(.1,.2),0,BL,18);fence(540,1060,100,Math.PI/2);if(k(.4,.5)>0){disc(540,1255,62,INK);txt('dark',700,1275,60,INK)}},
+ (r,d,k)=>{head('IT TURNS THE WIGGLE',S(0,.4,r));fence(300,560,96,0);if(k(.08,.18)>0)wig(620,560,80,0,BL,18);fence(300,830,96,Math.PI/4);if(k(.3,.42)>0)wig(620,830,64,Math.PI/4,BL,18);fence(300,1100,96,Math.PI/2);if(k(.55,.68)>0)wig(620,1100,48,Math.PI/2,BL,18);txt('1',820,582,70,INK);txt('new',830,852,56,RED);txt('2',820,1122,70,INK)},
+ (r,d,k)=>{head('SOME GETS THROUGH',S(0,.4,r));const h=[1,.5,.25],L_=['sheet 1','slanted','sheet 2'];line([[130,1200],[950,1200]],INK,14);for(let i=0;i<3;i++){const H_=560*h[i]*k(.05+.2*i,.22+.2*i);rect(190+260*i,1200-H_,180,H_,'#f5cf45',6,INK,12);txt(L_[i],280+260*i,1275,46,INK)}if(k(.65,.75)>0)txt('not zero!',800,960,56,RED)},
+ (r,d,k)=>{head('LESS GLARE',S(0,.4,r));rect(110,1010,860,250,'#6fa9dc',0);line([[110,1010],[970,1010]],INK,10);disc(250,560,70,'#f5cf45',INK,12);const u=k(.05,.25);if(u>0)line([[300,620],[300+190*u,620+390*u]],'#e3a21a',18);const v=k(.25,.45);if(v>0)line([[490,1010],[490+170*v,1010-340*v]],'#e3a21a',18);const g=(x)=>{rect(x,570,150,96,'#33383d',34,INK,12)};g(620);g(806);line([[770,606],[806,606]],INK,14);if(k(.45,.55)>0){line([[640,720],[720,800]],RED,18);line([[720,720],[640,800]],RED,18)}txt('glare',700,930,54,'#b57b0c','center',k(.25,.45))}
+])}
+</script>

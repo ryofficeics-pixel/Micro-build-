@@ -1,0 +1,14 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const BL='#2f6fd0',ST='#4b86d8',FO='#e9b84a';
+const mi=(x,y)=>{disc(x,y,19,'#9cc3f5',INK,5);line([[x-9,y],[x+9,y]],INK,5)};
+const stick=(y,n,x0)=>{x0=x0||180;rect(x0,y-38,1000-x0,76,ST,34,INK,11);for(let i=0;i<8;i++)al(Math.max(0,Math.min(1,n*8-i)),()=>mi(x0+60+i*86,y))};
+const foil=(x,y,p,c,r)=>{let H=330-110*p,W=16+150*p;for(let i=-3;i<=3;i++){let P=[];for(let j=0;j<=16;j++){let u=j/16;P.push([x+i/3*W*Math.sin(Math.PI*u)**.75,y+(u-.5)*H])}line(P,INK,17);line(P,FO,9)}disc(x,y-H/2,13,INK);disc(x,y+H/2,13,INK);for(let i=0;i<4;i++)al(c,()=>mi(x+[-1,1,-1,1][i]*W*.95,y+[-45,-45,45,45][i]))};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('EXTRA ELECTRONS',S(0,.3,R));let m=Math.sin(r*5)*110*(1-k(.65,.75));stick(700,k(.1,.7),160);poly([[300+m,850],[360+m,755],[520+m,740],[700+m,755],[760+m,860],[700+m,960],[360+m,960]],'#e8dcc8',INK,12);txt('wool',530+m,880,60,INK)},
+ (r,d,k)=>{head('PULLED IN',S(0,.4,r));let u=k(.15,.8);stick(1130,1);foil(540,680+250*u*u,0,0,r);arrow(660,680+250*u*u,660,800+250*u*u,RED,24,1-k(.8,.9))},
+ (r,d,k)=>{head('ELECTRONS JUMP OVER',S(0,.4,r));stick(1130,1);let u=k(.15,.6);foil(540,928,0,k(.5,.7),r);for(let i=0;i<4;i++){let q=Math.max(0,Math.min(1,u*1.5-i*.16));al(Math.sin(q*3.14),()=>mi(470+i*46,1120-190*q))}},
+ (r,d,k)=>{head('SAME PUSHES SAME',S(0,.4,r));let u=k(.1,.5);stick(1200,1);foil(540,960-260*u,u,1,r);for(const s of[-1,1])arrow(540+s*195,960-260*u,540+s*320,960-260*u,BL,20,k(.5,.65))},
+ (r,d,k)=>{head('IT FLOATS',S(0,.4,r));let y=780+16*Math.sin(r*2.2);stick(1200,1);foil(440,y,1,1,r);arrow(720,y+10,720,y-190,BL,28);arrow(720,y+10,720,y+210,RED,28);txt('push',860,y-90,58,BL);txt('weight',880,y+130,58,RED)},
+ (r,d,k)=>{head('ALMOST NO WEIGHT',S(0,.4,r));let u=k(.35,.6);line([[540,1200],[540,800]],INK,22);rect(430,1200,220,40,INK,8);let a=.22*k(.05,.3)+0*u,dx=330*Math.cos(a),dy=330*Math.sin(a);line([[540-dx,800-dy],[540+dx,800+dy]],INK,20);for(const[s,e]of[[-1,-dy],[1,dy]])line([[540+s*dx-90,960+e],[540+s*dx+90,960+e]],INK,16),line([[540+s*dx,800+e],[540+s*dx-80,955+e]],INK,6),line([[540+s*dx,800+e],[540+s*dx+80,955+e]],INK,6);X.save();X.translate(540-dx,960-dy-72);X.scale(.42,.42);foil(0,0,.6,0,r);X.restore();disc(540+dx,960+dy-48,42,'#d9a033',INK,9);txt('foil',540-dx,1090-dy,54,INK);txt('coin',540+dx,1090+dy,54,INK)}
+])}
+</script>

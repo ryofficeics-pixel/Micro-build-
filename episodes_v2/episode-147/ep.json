@@ -1,0 +1,522 @@
+{
+ "dur": 50.433,
+ "out": "MICRO_BUILD_EP147.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "X",
+   28,
+   67,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "N",
+   20,
+   100,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "F",
+   26,
+   67,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "L",
+   6,
+   93,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   34,
+   83,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "D",
+   84,
+   101,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   8,
+   141,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   801
+  ],
+  [
+   "r",
+   "fn",
+   "P",
+   20,
+   60,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Why can't Bob fill this bottle?",
+   [
+    [
+     "WHY CAN'T BOB",
+     0
+    ],
+    [
+     "FILL THIS BOTTLE?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.417,
+   "The water hits the rim, and sprays everywhere.",
+   [
+    [
+     "IT HITS THE RIM",
+     0
+    ],
+    [
+     "AND SPRAYS!",
+     1
+    ]
+   ]
+  ],
+  [
+   5.752,
+   "Poor Bob. He's soaked!",
+   [
+    [
+     "POOR BOB.",
+     0
+    ],
+    [
+     "HE'S SOAKED!",
+     1
+    ]
+   ]
+  ],
+  [
+   7.986,
+   "Luna has an idea. Lower the bottle!",
+   [
+    [
+     "LUNA'S IDEA:",
+     0
+    ],
+    [
+     "LOWER THE BOTTLE!",
+     1
+    ]
+   ]
+  ],
+  [
+   11.081,
+   "So Bob lets out the rope, step by step.",
+   [
+    [
+     "BOB LETS OUT",
+     0
+    ],
+    [
+     "THE ROPE,",
+     0
+    ],
+    [
+     "STEP BY STEP.",
+     1
+    ]
+   ]
+  ],
+  [
+   13.853,
+   "Look! The spray gets smaller, and then it stops.",
+   [
+    [
+     "THE SPRAY SHRINKS",
+     0
+    ],
+    [
+     "AND STOPS!",
+     1
+    ]
+   ]
+  ],
+  [
+   17.218,
+   "Same tap. Same bottle. And now, every drop goes in!",
+   [
+    [
+     "SAME TAP.",
+     0
+    ],
+    [
+     "SAME BOTTLE.",
+     0
+    ],
+    [
+     "EVERY DROP GOES IN!",
+     1
+    ]
+   ]
+  ],
+  [
+   21.883,
+   "So what changed? Near the tap, the water is slow. And slow water is wide.",
+   [
+    [
+     "WHAT CHANGED?",
+     0
+    ],
+    [
+     "NEAR THE TAP:",
+     0
+    ],
+    [
+     "SLOW AND WIDE.",
+     1
+    ]
+   ]
+  ],
+  [
+   28.216,
+   "But falling things speed up. Water does, too.",
+   [
+    [
+     "FALLING THINGS",
+     0
+    ],
+    [
+     "SPEED UP.",
+     1
+    ]
+   ]
+  ],
+  [
+   31.61,
+   "The same amount goes past every second. So the faster it falls, the thinner it gets.",
+   [
+    [
+     "SAME AMOUNT",
+     0
+    ],
+    [
+     "EVERY SECOND:",
+     0
+    ],
+    [
+     "FASTER = THINNER.",
+     1
+    ]
+   ]
+  ],
+  [
+   37.48,
+   "Eight centimetres down, it's almost four times faster, and only half as wide.",
+   [
+    [
+     "8 CM DOWN:",
+     0
+    ],
+    [
+     "4 TIMES FASTER,",
+     0
+    ],
+    [
+     "HALF AS WIDE.",
+     1
+    ]
+   ]
+  ],
+  [
+   43.11,
+   "Try it at your tap. Hold a narrow bottle close, then slowly lower it.",
+   [
+    [
+     "TRY IT:",
+     0
+    ],
+    [
+     "START CLOSE,",
+     0
+    ],
+    [
+     "THEN LOWER IT.",
+     1
+    ]
+   ]
+  ],
+  [
+   48.768,
+   "Would you have guessed that?",
+   [
+    [
+     "WOULD YOU",
+     0
+    ],
+    [
+     "HAVE GUESSED?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "rustle",
+   0.0,
+   {
+    "d": 3.6,
+    "g": 0.16
+   }
+  ],
+  [
+   "splash",
+   0.55,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   2.233,
+   {}
+  ],
+  [
+   "rustle",
+   2.233,
+   {
+    "d": 3.8,
+    "g": 0.18
+   }
+  ],
+  [
+   "whoosh",
+   5.567,
+   {}
+  ],
+  [
+   "rustle",
+   5.567,
+   {
+    "d": 3.2,
+    "g": 0.1
+   }
+  ],
+  [
+   "whoosh",
+   7.8,
+   {}
+  ],
+  [
+   "rustle",
+   7.8,
+   {
+    "d": 3.8,
+    "g": 0.1
+   }
+  ],
+  [
+   "whoosh",
+   10.9,
+   {}
+  ],
+  [
+   "rustle",
+   10.9,
+   {
+    "d": 3.6,
+    "g": 0.12
+   }
+  ],
+  [
+   "step",
+   11.2,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "step",
+   12.0,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "step",
+   12.8,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   13.667,
+   {}
+  ],
+  [
+   "rustle",
+   13.667,
+   {
+    "d": 2.0,
+    "g": 0.14
+   }
+  ],
+  [
+   "whoosh",
+   17.033,
+   {}
+  ],
+  [
+   "rustle",
+   17.033,
+   {
+    "d": 4.0,
+    "g": 0.08
+   }
+  ],
+  [
+   "chime",
+   19.433,
+   {
+    "f": 520,
+    "g": 0.2
+   }
+  ],
+  [
+   "whoosh",
+   21.733,
+   {}
+  ],
+  [
+   "whoosh",
+   28.066,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   31.46,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   37.33,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   42.96,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   48.433,
+   {}
+  ]
+ ],
+ "capy": {
+  "X": 210,
+  "A": 210
+ }
+}

@@ -1,0 +1,407 @@
+{
+ "dur": 48.4,
+ "out": "MICRO_BUILD_EP090.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   102,
+   83,
+   [
+    1.0,
+    1.053,
+    1.0,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   22,
+   128,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   138,
+   107,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   192,
+   54,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   272,
+   84,
+   [
+    1.0,
+    1.053,
+    1.0,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   920
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   242,
+   76,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Can this little weight lift that big one?",
+   [
+    [
+     "CAN THE LITTLE ONE",
+     0
+    ],
+    [
+     "LIFT THE BIG ONE?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.948,
+   "A hundred grams of brass. Eight hundred of iron. Let go!",
+   [
+    [
+     "100 g OF BRASS.",
+     0
+    ],
+    [
+     "800 g OF IRON.",
+     0
+    ],
+    [
+     "LET GO!",
+     1
+    ]
+   ]
+  ],
+  [
+   7.217,
+   "It's going up! Slowly. Watch the red pointer.",
+   [
+    [
+     "IT'S GOING UP!",
+     0
+    ],
+    [
+     "WATCH THE POINTER.",
+     1
+    ]
+   ]
+  ],
+  [
+   10.784,
+   "There's only water between them.",
+   [
+    [
+     "ONLY WATER",
+     1
+    ],
+    [
+     "BETWEEN THEM.",
+     0
+    ]
+   ]
+  ],
+  [
+   12.58,
+   "Eight times heavier. And up it went.",
+   [
+    [
+     "8 TIMES HEAVIER.",
+     0
+    ],
+    [
+     "AND UP IT WENT.",
+     1
+    ]
+   ]
+  ],
+  [
+   15.35,
+   "Here's why. Push on trapped water, and it pushes back in every direction.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "WATER PUSHES",
+     1
+    ],
+    [
+     "EVERY WAY.",
+     0
+    ]
+   ]
+  ],
+  [
+   19.648,
+   "Just as hard on every square centimeter. That's pressure.",
+   [
+    [
+     "THE SAME ON EVERY",
+     0
+    ],
+    [
+     "SQUARE CENTIMETER.",
+     0
+    ],
+    [
+     "PRESSURE.",
+     1
+    ]
+   ]
+  ],
+  [
+   23.796,
+   "The big piston has nine times the area. So it gets nine times the push.",
+   [
+    [
+     "9 TIMES THE AREA,",
+     0
+    ],
+    [
+     "9 TIMES THE PUSH.",
+     1
+    ]
+   ]
+  ],
+  [
+   28.669,
+   "Is that free? No. The small piston sinks nine centimeters. The big one rises only one.",
+   [
+    [
+     "DOWN 9 cm.",
+     0
+    ],
+    [
+     "UP ONLY 1 cm.",
+     1
+    ]
+   ]
+  ],
+  [
+   35.151,
+   "Far with a little force, or a short way with a lot. The work is the same.",
+   [
+    [
+     "LONG WAY, SMALL FORCE.",
+     0
+    ],
+    [
+     "SHORT WAY, BIG FORCE.",
+     0
+    ],
+    [
+     "SAME WORK.",
+     1
+    ]
+   ]
+  ],
+  [
+   40.445,
+   "Car brakes, diggers, dump trucks. They all do this, with oil.",
+   [
+    [
+     "CAR BRAKES.",
+     0
+    ],
+    [
+     "DIGGERS.",
+     0
+    ],
+    [
+     "ALL WITH OIL.",
+     1
+    ]
+   ]
+  ],
+  [
+   46.178,
+   "Why use oil and not air?",
+   [
+    [
+     "WHY OIL,",
+     0
+    ],
+    [
+     "AND NOT AIR?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   2.767,
+   {}
+  ],
+  [
+   "pop",
+   6.567,
+   {
+    "f": 260,
+    "g": 0.3
+   }
+  ],
+  [
+   "hum",
+   6.733,
+   {
+    "f": 110,
+    "d": 0.8,
+    "g": 0.4
+   }
+  ],
+  [
+   "whoosh",
+   7.033,
+   {}
+  ],
+  [
+   "hum",
+   7.133,
+   {
+    "f": 110,
+    "d": 3.4,
+    "g": 0.4
+   }
+  ],
+  [
+   "whoosh",
+   10.6,
+   {}
+  ],
+  [
+   "whoosh",
+   12.4,
+   {}
+  ],
+  [
+   "whoosh",
+   15.2,
+   {}
+  ],
+  [
+   "whoosh",
+   19.498,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   23.646,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   28.519,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   35.001,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   40.295,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   45.867,
+   {}
+  ]
+ ],
+ "capy": {}
+}

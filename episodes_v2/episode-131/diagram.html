@@ -1,0 +1,15 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const bow=(x,y,s=1)=>at(x,y,()=>{poly([[-120,-130],[-105,0],[105,0],[120,-130]],'rgba(170,215,235,.45)',INK,10);for(let i=0;i<9;i++)for(let j=0;j<3-(i%2);j++)disc(-78+i*20,-18-j*26,12,'#9aa5ad',INK,4)},s);
+const arcP=(x0,y0,h,a,yb)=>{let P=[],top=y0-h,xa=x0+a*Math.acosh((h+a)/a),x1=xa+a*Math.acosh((yb-top+a)/a);for(let i=0;i<=160;i++){let q=Math.asinh(Math.sinh((x0-xa)/a)+(Math.sinh((x1-xa)/a)-Math.sinh((x0-xa)/a))*i/160);P.push([xa+a*q,top-a+a*Math.cosh(q)])}return P};
+const chain=(P,ph,sp=34,r=13,lim=1e9)=>{line(P,'#5f6b76',6);let d=0,n=sp-(((-ph)%sp)+sp)%sp;for(let i=1;i<P.length;i++){let l=Math.hypot(P[i][0]-P[i-1][0],P[i][1]-P[i-1][1]);while(n<=d+l){let u=(n-d)/l;disc(P[i-1][0]+(P[i][0]-P[i-1][0])*u,P[i-1][1]+(P[i][1]-P[i-1][1])*u,r,'#b7c0c7',INK,4);n+=sp}d+=l}};
+const stand=(x,y,yb)=>{rect(x-26,y+14,52,yb-y-14,'#c08a52',0,INK,8);rect(x-140,y,280,26,'#c08a52',6,INK,8)};
+const rod=(x,y,a,L,col)=>at(x,y,()=>{rect(-L/2,-17,L,34,col,17,INK,9)},1,a);
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('THE LONG SIDE WINS',S(0,.3,R));stand(400,650,1200);bow(400,650);let P=arcP(430,560,120,38,1200);chain(P,r*170);line([[80,1200],[1000,1200]],INK,9);al(k(.3,.45),()=>arrow(720,760,720,1080,RED,30));al(k(.5,.65),()=>txt('heavy side',830,700,54,RED))},
+ (r,d,k)=>{head('FROM REST TO FULL SPEED',S(0,.4,r));for(let i=0;i<9;i++)disc(250+i*72,1100+(i%2)*16,34,'#b7c0c7',INK,8);let u=(r*.75)%1;let y=1060-u*u*520;line([[540,1090],[540,480]],'#5f6b76',10);for(let i=0;i<4;i++)if(y-i*120>470)disc(540,y-i*120,34,'#b7c0c7',INK,8);arrow(660,900,660,560,RED,28);al(k(.4,.55),()=>txt('yank!',790,700,72,RED))},
+ (r,d,k)=>{head('A STIFF CHAIN',S(0,.4,r));let u=k(.2,.62),L=480,a=-.62*u;rect(170,1010,740,34,'#c9b48c',8,INK,8);let cx=540,cy=975-40*u;rod(cx,cy,a,L,'#b7c0c7');let e=[cx+L/2*Math.cos(a),cy+L/2*Math.sin(a)],f=[cx-L/2*Math.cos(a),cy-L/2*Math.sin(a)];al(k(.15,.3),()=>arrow(e[0]+10,e[1]-50,e[0]+10,e[1]-260,RED,28));al(k(.6,.72),()=>{arrow(f[0]-10,f[1]-210,f[0]-10,f[1]-60,BLUE,28);txt('kick',f[0]-10,f[1]-265,62,BLUE)});al(k(.2,.32),()=>txt('pull',e[0]+10,e[1]-320,62,RED))},
+ (r,d,k)=>{head('THE PILE PUSHES BACK',S(0,.4,r));for(let i=0;i<8;i++)disc(260+i*80,1100,38,'#d9d2c2',INK,8);let a=-.55;rod(540,900,a,460,'#b7c0c7');arrow(365,1030,365,1200,BLUE,26);al(k(.4,.52),()=>{let g=8*Math.sin(r*9);arrow(280,1060,280,800+g,GRN,34);txt('push!',270,740,74,GRN)});arrow(736,760,736,560,RED,28)},
+ (r,d,k)=>{head('UP, AND OVER',S(0,.4,r));let h=70+190*k(.15,.6);stand(400,760,1220);bow(400,760);chain(arcP(430,670,h,55,1220),r*260);line([[80,1220],[1000,1220]],INK,9);dash([[250,630],[700,630]],BLUE,7);arrow(350,640,350,440,GRN,28)},
+ (r,d,k)=>{head('LONGER FALL, HIGHER LEAP',S(0,.4,r));let go=(x,y,h,v)=>{stand(x,y,1240);bow(x,y,.8);chain(arcP(x+22,y-70,h,34,1240),r*v,30,11)};go(210,980,55,140);al(k(.25,.4),()=>go(640,640,190,300));line([[60,1240],[1020,1240]],INK,9)}
+])}
+</script>

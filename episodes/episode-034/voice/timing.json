@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "Why do scissors have long handles?",
+  "raw": "Why do scissors have long handles?",
+  "at": 0.15,
+  "dur": 1.852,
+  "end": 2.002,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "Thick card, and short scissor handles.",
+   "raw": "Thick card, and short scissor handles.",
+   "at": 0.4,
+   "dur": 2.371,
+   "end": 2.771,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "Short handles make cutting hard.",
+   "raw": "Short handles make cutting hard.",
+   "at": 5.3,
+   "dur": 2.378,
+   "end": 7.678,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Luna switches to long handles.",
+   "raw": "Luna switches to long handles.",
+   "at": 10.7,
+   "dur": 1.881,
+   "end": 12.581,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "More arm, more squeeze.",
+   "raw": "More arm, more squeeze.",
+   "at": 15.5,
+   "dur": 2.119,
+   "end": 17.619,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Same hand push, different handle length.",
+   "raw": "Same hand push, different handle length.",
+   "at": 20.5,
+   "dur": 2.52,
+   "end": 23.02,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "Short handles stall; long handles cut through.",
+   "raw": "Short handles stall; long handles cut through.",
+   "at": 25.5,
+   "dur": 2.982,
+   "end": 28.482,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "Long handles multiply your squeeze.",
+   "raw": "Long handles multiply your squeeze.",
+   "at": 32.5,
+   "dur": 2.233,
+   "end": 34.733,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Long arms, strong cuts.",
+   "raw": "Long arms, strong cuts.",
+   "at": 36.8,
+   "dur": 2.044,
+   "end": 38.844,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}

@@ -1,0 +1,425 @@
+{
+ "dur": 39.2,
+ "out": "MICRO_BUILD_EP008.mp4",
+ "shots": [
+  [
+   "r",
+   "fr",
+   "A",
+   1,
+   130
+  ],
+  [
+   "r",
+   "fr",
+   "B",
+   1,
+   54
+  ],
+  [
+   "r",
+   "fr",
+   "W",
+   20,
+   104
+  ],
+  [
+   "r",
+   "fr",
+   "X",
+   66,
+   65
+  ],
+  [
+   "r",
+   "fr",
+   "C",
+   20,
+   85
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   666
+  ],
+  [
+   "r",
+   "fr",
+   "Z",
+   33,
+   72
+  ]
+ ],
+ "chords": [
+  [
+   41,
+   48,
+   53,
+   60
+  ],
+  [
+   45,
+   52,
+   57,
+   64
+  ],
+  [
+   43,
+   50,
+   55,
+   62
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ]
+ ],
+ "vo": [
+  [
+   0.2,
+   "Could a tissue save you from a fall?",
+   [
+    [
+     "COULD A TISSUE",
+     0
+    ],
+    [
+     "SAVE YOU FROM A FALL?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.5,
+   "It's only paper. But look. He floats down at walking pace.",
+   [
+    [
+     "IT'S ONLY PAPER.",
+     0
+    ],
+    [
+     "BUT LOOK.",
+     0
+    ],
+    [
+     "HE FLOATS DOWN",
+     0
+    ],
+    [
+     "AT WALKING PACE.",
+     1
+    ]
+   ]
+  ],
+  [
+   6.9,
+   "Just four threads, and a lot of air.",
+   [
+    [
+     "JUST FOUR THREADS,",
+     0
+    ],
+    [
+     "AND A LOT OF AIR.",
+     1
+    ]
+   ]
+  ],
+  [
+   9.9,
+   "Feel that? The air is pushing back.",
+   [
+    [
+     "FEEL THAT?",
+     0
+    ],
+    [
+     "THE AIR IS PUSHING BACK.",
+     1
+    ]
+   ]
+  ],
+  [
+   13.1,
+   "And lands on his feet.",
+   [
+    [
+     "AND LANDS",
+     0
+    ],
+    [
+     "ON HIS FEET.",
+     1
+    ]
+   ]
+  ],
+  [
+   14.75,
+   "Here's why. As it drops, the tissue has to shove air aside. And the air pushes back. That's drag.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "AS IT DROPS,",
+     0
+    ],
+    [
+     "THE TISSUE HAS TO",
+     0
+    ],
+    [
+     "SHOVE AIR ASIDE.",
+     0
+    ],
+    [
+     "AND THE AIR PUSHES BACK.",
+     0
+    ],
+    [
+     "THAT'S DRAG.",
+     1
+    ]
+   ]
+  ],
+  [
+   21.85,
+   "Fall faster, and it pushes harder, until the push matches his weight. Then he stops speeding up.",
+   [
+    [
+     "FALL FASTER,",
+     0
+    ],
+    [
+     "AND IT PUSHES HARDER,",
+     0
+    ],
+    [
+     "UNTIL THE PUSH",
+     0
+    ],
+    [
+     "MATCHES HIS WEIGHT.",
+     0
+    ],
+    [
+     "THEN HE STOPS",
+     0
+    ],
+    [
+     "SPEEDING UP.",
+     1
+    ]
+   ]
+  ],
+  [
+   28.05,
+   "That's his terminal speed. With no tissue, it's four times faster.",
+   [
+    [
+     "THAT'S HIS",
+     0
+    ],
+    [
+     "TERMINAL SPEED.",
+     1
+    ],
+    [
+     "WITH NO TISSUE,",
+     0
+    ],
+    [
+     "IT'S 4 TIMES FASTER.",
+     1
+    ]
+   ]
+  ],
+  [
+   32.25,
+   "But you're thousands of times heavier. You'd need a tissue bigger than a tennis court.",
+   [
+    [
+     "BUT YOU'RE THOUSANDS",
+     0
+    ],
+    [
+     "OF TIMES HEAVIER.",
+     0
+    ],
+    [
+     "YOU'D NEED A TISSUE",
+     0
+    ],
+    [
+     "BIGGER THAN A TENNIS COURT.",
+     1
+    ]
+   ]
+  ],
+  [
+   37.1,
+   "What would you use as a parachute?",
+   [
+    [
+     "WHAT WOULD YOU USE",
+     0
+    ],
+    [
+     "AS A PARACHUTE?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   12.933,
+   0.42,
+   -0.15
+  ],
+  [
+   12.933,
+   0.42,
+   0.15
+  ],
+  [
+   37.533,
+   0.42,
+   -0.15
+  ],
+  [
+   37.533,
+   0.42,
+   0.15
+  ]
+ ],
+ "fx": [
+  [
+   "whoosh",
+   4.333,
+   {}
+  ],
+  [
+   "whoosh",
+   6.133,
+   {}
+  ],
+  [
+   "whoosh",
+   9.6,
+   {}
+  ],
+  [
+   "whoosh",
+   11.767,
+   {}
+  ],
+  [
+   "whoosh",
+   14.6,
+   {}
+  ],
+  [
+   "whoosh",
+   36.8,
+   {}
+  ],
+  [
+   "rustle",
+   0.1,
+   {
+    "d": 1.6,
+    "g": 0.7
+   }
+  ],
+  [
+   "rustle",
+   6.2,
+   {
+    "d": 1.8,
+    "g": 0.7
+   }
+  ],
+  [
+   "rustle",
+   9.7,
+   {
+    "d": 1.8,
+    "g": 0.8
+   }
+  ],
+  [
+   "thud",
+   12.45,
+   {
+    "g": 0.5
+   }
+  ],
+  [
+   "pop",
+   21.0,
+   {
+    "f": 300
+   }
+  ],
+  [
+   "whoosh",
+   21.7,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "pop",
+   25.2,
+   {}
+  ],
+  [
+   "whoosh",
+   27.9,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "pop",
+   28.55,
+   {}
+  ],
+  [
+   "pop",
+   30.45,
+   {
+    "f": 200
+   }
+  ],
+  [
+   "whoosh",
+   32.1,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "pop",
+   35.3,
+   {}
+  ],
+  [
+   "rustle",
+   37.2,
+   {
+    "d": 1.5,
+    "g": 0.9
+   }
+  ]
+ ]
+}

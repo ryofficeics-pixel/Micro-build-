@@ -1,0 +1,414 @@
+{
+ "dur": 45.6,
+ "out": "MICRO_BUILD_EP079.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   154,
+   61,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   131,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   110,
+   54,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   142,
+   102,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   224,
+   88,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   852
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   154,
+   80,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   43,
+   50,
+   55,
+   62
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Can a battery make a magnet?",
+   [
+    [
+     "CAN A BATTERY",
+     0
+    ],
+    [
+     "MAKE A MAGNET?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.276,
+   "Just a nail, with wire wrapped around it. Down it goes.",
+   [
+    [
+     "JUST A NAIL.",
+     0
+    ],
+    [
+     "WRAPPED IN WIRE.",
+     0
+    ],
+    [
+     "DOWN IT GOES.",
+     1
+    ]
+   ]
+  ],
+  [
+   6.643,
+   "Switch on. Click.",
+   [
+    [
+     "SWITCH ON.",
+     1
+    ]
+   ]
+  ],
+  [
+   8.437,
+   "Look at that. They stick! Even to each other.",
+   [
+    [
+     "THEY STICK!",
+     0
+    ],
+    [
+     "EVEN TO",
+     1
+    ],
+    [
+     "EACH OTHER.",
+     0
+    ]
+   ]
+  ],
+  [
+   11.838,
+   "Switch off. And they all let go.",
+   [
+    [
+     "SWITCH OFF.",
+     0
+    ],
+    [
+     "THEY ALL LET GO.",
+     1
+    ]
+   ]
+  ],
+  [
+   14.683,
+   "Here's why. Electricity running through a wire makes a little magnetism around it.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "ELECTRICITY MAKES",
+     0
+    ],
+    [
+     "MAGNETISM.",
+     1
+    ]
+   ]
+  ],
+  [
+   19.551,
+   "One wire is weak. But wind it round and round, and every loop adds up.",
+   [
+    [
+     "ONE WIRE IS WEAK.",
+     0
+    ],
+    [
+     "MANY LOOPS ADD UP.",
+     1
+    ]
+   ]
+  ],
+  [
+   24.706,
+   "Now the nail. Iron is full of tiny magnets, pointing every which way.",
+   [
+    [
+     "IRON IS FULL OF",
+     0
+    ],
+    [
+     "TINY MAGNETS.",
+     1
+    ]
+   ]
+  ],
+  [
+   29.615,
+   "The coil lines them up. That makes the magnetism hundreds of times stronger than the coil alone.",
+   [
+    [
+     "THE COIL",
+     0
+    ],
+    [
+     "LINES THEM UP.",
+     0
+    ],
+    [
+     "MUCH, MUCH",
+     1
+    ],
+    [
+     "STRONGER.",
+     0
+    ]
+   ]
+  ],
+  [
+   34.695,
+   "Switch off, and most of them fall out of line again. The pull is gone.",
+   [
+    [
+     "SWITCH OFF:",
+     0
+    ],
+    [
+     "OUT OF LINE.",
+     0
+    ],
+    [
+     "THE PULL IS GONE.",
+     1
+    ]
+   ]
+  ],
+  [
+   39.135,
+   "That's how a scrapyard crane picks up a whole car. And then drops it.",
+   [
+    [
+     "SCRAPYARD CRANES",
+     0
+    ],
+    [
+     "LIFT WHOLE CARS",
+     1
+    ],
+    [
+     "THIS WAY.",
+     0
+    ]
+   ]
+  ],
+  [
+   43.297,
+   "What if you add twice the loops?",
+   [
+    [
+     "WHAT IF YOU ADD",
+     0
+    ],
+    [
+     "TWICE THE LOOPS?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   2.033,
+   {}
+  ],
+  [
+   "whoosh",
+   6.4,
+   {}
+  ],
+  [
+   "pop",
+   7.133,
+   {
+    "f": 240,
+    "g": 0.45
+   }
+  ],
+  [
+   "rustle",
+   7.267,
+   {
+    "g": 0.25
+   }
+  ],
+  [
+   "whoosh",
+   8.2,
+   {}
+  ],
+  [
+   "whoosh",
+   11.6,
+   {}
+  ],
+  [
+   "pop",
+   12.4,
+   {
+    "f": 220,
+    "g": 0.4
+   }
+  ],
+  [
+   "rustle",
+   12.667,
+   {
+    "g": 0.4
+   }
+  ],
+  [
+   "whoosh",
+   14.533,
+   {}
+  ],
+  [
+   "whoosh",
+   19.401,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   24.556,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   29.465,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   34.545,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   38.985,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   42.933,
+   {}
+  ]
+ ]
+}

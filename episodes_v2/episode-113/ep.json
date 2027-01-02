@@ -1,0 +1,444 @@
+{
+ "dur": 45.2,
+ "out": "MICRO_BUILD_EP113.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   84,
+   78,
+   [
+    1.0,
+    1.07,
+    0.891,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   20,
+   70,
+   [
+    1.0,
+    1.033,
+    1.0,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   62,
+   69,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   172,
+   94,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   203,
+   107,
+   [
+    1.0,
+    1.07,
+    0.891,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   840
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   96,
+   98,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Why does tea run down the spout?",
+   [
+    [
+     "WHY DOES TEA RUN",
+     0
+    ],
+    [
+     "DOWN THE SPOUT?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.888,
+   "Tip the pot just a little.",
+   [
+    [
+     "TIP THE POT",
+     0
+    ],
+    [
+     "JUST A LITTLE.",
+     1
+    ]
+   ]
+  ],
+  [
+   5.228,
+   "It creeps along underneath!",
+   [
+    [
+     "IT CREEPS ALONG",
+     0
+    ],
+    [
+     "UNDERNEATH!",
+     1
+    ]
+   ]
+  ],
+  [
+   7.524,
+   "Now tip it more. A clean pour!",
+   [
+    [
+     "NOW TIP IT MORE.",
+     0
+    ],
+    [
+     "A CLEAN POUR!",
+     1
+    ]
+   ]
+  ],
+  [
+   10.63,
+   "Fast hits the glass. Slow hits the table.",
+   [
+    [
+     "FAST: THE GLASS.",
+     0
+    ],
+    [
+     "SLOW: THE TABLE.",
+     1
+    ]
+   ]
+  ],
+  [
+   14.083,
+   "Here's why. Tea likes to cling to the pot. You can see it: a drop hangs on.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "TEA CLINGS",
+     0
+    ],
+    [
+     "TO THE POT.",
+     1
+    ]
+   ]
+  ],
+  [
+   19.752,
+   "Slow tea just follows the spout around its edge, and keeps on holding.",
+   [
+    [
+     "SLOW TEA FOLLOWS",
+     0
+    ],
+    [
+     "THE EDGE AROUND.",
+     1
+    ]
+   ]
+  ],
+  [
+   23.98,
+   "The air outside helps, and presses the bending tea against the spout.",
+   [
+    [
+     "THE AIR HELPS:",
+     0
+    ],
+    [
+     "IT PRESSES",
+     1
+    ],
+    [
+     "THE TEA ON.",
+     0
+    ]
+   ]
+  ],
+  [
+   28.312,
+   "Fast tea has too much speed for that sharp turn. It flies straight on.",
+   [
+    [
+     "FAST TEA?",
+     0
+    ],
+    [
+     "TOO FAST FOR",
+     1
+    ],
+    [
+     "THE TURN.",
+     0
+    ]
+   ]
+  ],
+  [
+   32.768,
+   "A thin, sharp lip makes the turn harder still. Good teapots have one.",
+   [
+    [
+     "GOOD TEAPOTS:",
+     0
+    ],
+    [
+     "A THIN, SHARP LIP.",
+     1
+    ]
+   ]
+  ],
+  [
+   37.775,
+   "Or dab a little butter under the spout. Tea can't cling to that!",
+   [
+    [
+     "OR DAB ON",
+     0
+    ],
+    [
+     "SOME BUTTER.",
+     0
+    ],
+    [
+     "TEA CAN'T CLING!",
+     1
+    ]
+   ]
+  ],
+  [
+   42.281,
+   "Which pot in your kitchen drips the most?",
+   [
+    [
+     "WHICH POT",
+     0
+    ],
+    [
+     "IN YOUR KITCHEN",
+     0
+    ],
+    [
+     "DRIPS THE MOST?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "pop",
+   1.35,
+   {
+    "f": 300,
+    "g": 0.2
+   }
+  ],
+  [
+   "pop",
+   1.7,
+   {
+    "f": 320,
+    "g": 0.2
+   }
+  ],
+  [
+   "pop",
+   2.05,
+   {
+    "f": 290,
+    "g": 0.2
+   }
+  ],
+  [
+   "whoosh",
+   2.6,
+   {}
+  ],
+  [
+   "whoosh",
+   2.7,
+   {
+    "d": 1.2,
+    "g": 0.1,
+    "f": 320
+   }
+  ],
+  [
+   "whoosh",
+   4.933,
+   {}
+  ],
+  [
+   "whoosh",
+   7.233,
+   {}
+  ],
+  [
+   "whoosh",
+   7.433,
+   {
+    "d": 1.0,
+    "g": 0.12,
+    "f": 340
+   }
+  ],
+  [
+   "splash",
+   8.433,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   10.367,
+   {}
+  ],
+  [
+   "splash",
+   10.467,
+   {
+    "g": 0.25
+   }
+  ],
+  [
+   "splash",
+   11.867,
+   {
+    "g": 0.2
+   }
+  ],
+  [
+   "whoosh",
+   13.933,
+   {}
+  ],
+  [
+   "whoosh",
+   19.602,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   23.83,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   28.162,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   32.618,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   37.625,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   41.933,
+   {}
+  ]
+ ],
+ "capy": {}
+}

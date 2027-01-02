@@ -1,0 +1,43 @@
+# Source of truth: references/bible/MAX.md (v1.0, LOCKED). Do not edit without a bible version bump.
+id = "MB-CHAR-001"
+name = "Max"
+bible_version = "1.0"
+role = "Foreman"
+unit_px = 1000.0              # 1 Blender unit = 1000 design-canvas px
+
+[proportions_px]
+total_height = 1300
+head_height = 510
+head_width = 590
+torso_height = 350
+leg_height = 330
+shoulder_width = 440
+torso_width = 390
+hip_width = 300
+eye_diameter = 112
+eye_spacing = 150
+nose_width = 55
+mouth_width = 145
+hand_length = 115
+boot_length = 175
+
+[colors]
+hat = "#F5B82E"
+hat_shadow = "#C88717"
+vest = "#F07832"
+vest_highlight = "#FF9A50"
+vest_trim = "#B94E24"
+shirt = "#34414A"
+trousers = "#344B63"
+boots = "#49362D"
+skin = "#D99A70"
+hair = "#493027"
+eyes = "#56351F"
+device = "#303A40"
+
+[style]
+face = "rounded-square"
+hair = "short-wavy"
+build = 1.0                  # body width multiplier relative to bible torso_width
+vest_strips = "2v1h"
+prop = "walkie_talkie"

@@ -1,0 +1,417 @@
+{
+ "dur": 39.767,
+ "out": "MICRO_BUILD_EP145.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "X",
+   130,
+   58,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   124,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   116,
+   105,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   176,
+   79,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   138,
+   74,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   677
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   266,
+   76,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Can you throw a piece of air?",
+   [
+    [
+     "CAN YOU THROW",
+     0
+    ],
+    [
+     "A PIECE OF AIR?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.168,
+   "A drum of smoke. A hole. A rubber skin.",
+   [
+    [
+     "A DRUM OF SMOKE. A HOLE.",
+     0
+    ],
+    [
+     "A RUBBER SKIN.",
+     1
+    ]
+   ]
+  ],
+  [
+   6.301,
+   "Snap! A ring flies right across the table.",
+   [
+    [
+     "SNAP!",
+     0
+    ],
+    [
+     "A RING FLIES",
+     1
+    ],
+    [
+     "ACROSS THE TABLE.",
+     1
+    ]
+   ]
+  ],
+  [
+   9.803,
+   "Poof! It blows the candle out.",
+   [
+    [
+     "POOF!",
+     0
+    ],
+    [
+     "THE CANDLE IS OUT.",
+     1
+    ]
+   ]
+  ],
+  [
+   12.435,
+   "Look at it roll, all the way there!",
+   [
+    [
+     "LOOK AT IT ROLL,",
+     0
+    ],
+    [
+     "ALL THE WAY!",
+     1
+    ]
+   ]
+  ],
+  [
+   14.817,
+   "Here's why. The skin pushes a slug of air out of the hole.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "THE SKIN PUSHES",
+     0
+    ],
+    [
+     "A SLUG OF AIR.",
+     1
+    ]
+   ]
+  ],
+  [
+   18.237,
+   "The edge of the hole holds the outside of it back.",
+   [
+    [
+     "THE EDGE HOLDS",
+     0
+    ],
+    [
+     "THE OUTSIDE BACK.",
+     1
+    ]
+   ]
+  ],
+  [
+   21.16,
+   "So the air curls over, and rolls up into a ring.",
+   [
+    [
+     "THE AIR CURLS OVER",
+     0
+    ],
+    [
+     "AND ROLLS UP.",
+     1
+    ]
+   ]
+  ],
+  [
+   24.734,
+   "Cut the ring, and you see two spins. Each one carries the other forward.",
+   [
+    [
+     "TWO SPINS:",
+     0
+    ],
+    [
+     "EACH CARRIES",
+     0
+    ],
+    [
+     "THE OTHER FORWARD.",
+     1
+    ]
+   ]
+  ],
+  [
+   29.245,
+   "A spin in a loop has no ends, so it can't come undone.",
+   [
+    [
+     "A LOOP HAS NO ENDS.",
+     0
+    ],
+    [
+     "IT HOLDS TOGETHER.",
+     1
+    ]
+   ]
+  ],
+  [
+   32.925,
+   "The smoke is just paint. An empty drum shoots invisible rings!",
+   [
+    [
+     "THE SMOKE IS JUST PAINT.",
+     0
+    ],
+    [
+     "INVISIBLE RINGS",
+     1
+    ],
+    [
+     "WORK TOO!",
+     1
+    ]
+   ]
+  ],
+  [
+   37.595,
+   "What would you knock over with one?",
+   [
+    [
+     "WHAT WOULD YOU",
+     0
+    ],
+    [
+     "KNOCK OVER?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   0.133,
+   {
+    "g": 0.4,
+    "d": 1.6
+   }
+  ],
+  [
+   "whoosh",
+   1.933,
+   {}
+  ],
+  [
+   "whoosh",
+   6.067,
+   {}
+  ],
+  [
+   "pop",
+   6.467,
+   {
+    "f": 260,
+    "g": 0.6
+   }
+  ],
+  [
+   "whoosh",
+   6.6,
+   {
+    "g": 0.5,
+    "d": 2.0
+   }
+  ],
+  [
+   "whoosh",
+   9.567,
+   {}
+  ],
+  [
+   "whoosh",
+   10.5,
+   {
+    "g": 0.6,
+    "d": 0.5
+   }
+  ],
+  [
+   "whoosh",
+   12.2,
+   {}
+  ],
+  [
+   "whoosh",
+   12.333,
+   {
+    "g": 0.3,
+    "d": 2.4
+   }
+  ],
+  [
+   "whoosh",
+   14.667,
+   {}
+  ],
+  [
+   "whoosh",
+   18.087,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   21.01,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   24.584,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   29.095,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   32.775,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   37.233,
+   {}
+  ]
+ ],
+ "capy": {}
+}

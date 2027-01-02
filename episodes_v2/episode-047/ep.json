@@ -1,0 +1,433 @@
+{
+ "dur": 43.833,
+ "out": "MICRO_BUILD_EP047.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   86,
+   73,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   136,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   36,
+   78,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   126,
+   90,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   158,
+   62,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   799
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   150,
+   77,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   45,
+   52,
+   57,
+   64
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Can sound draw a picture?",
+   [
+    [
+     "CAN SOUND",
+     0
+    ],
+    [
+     "DRAW A PICTURE?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.727,
+   "A steel plate, and some sand. Now play one note.",
+   [
+    [
+     "A STEEL PLATE.",
+     0
+    ],
+    [
+     "SOME SAND.",
+     0
+    ],
+    [
+     "NOW PLAY A NOTE.",
+     1
+    ]
+   ]
+  ],
+  [
+   7.302,
+   "Every grain jumps.",
+   [
+    [
+     "EVERY GRAIN JUMPS.",
+     1
+    ]
+   ]
+  ],
+  [
+   9.896,
+   "A higher note, and a new picture.",
+   [
+    [
+     "A HIGHER NOTE.",
+     0
+    ],
+    [
+     "A NEW PICTURE.",
+     1
+    ]
+   ]
+  ],
+  [
+   12.898,
+   "Nobody drew this.",
+   [
+    [
+     "NOBODY DREW THIS.",
+     1
+    ]
+   ]
+  ],
+  [
+   14.783,
+   "Here's why. The note shakes the plate. But not everywhere.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "THE NOTE SHAKES",
+     0
+    ],
+    [
+     "THE PLATE.",
+     0
+    ],
+    [
+     "NOT EVERYWHERE.",
+     1
+    ]
+   ]
+  ],
+  [
+   19.501,
+   "Waves run to the edge, bounce back, and meet themselves.",
+   [
+    [
+     "WAVES RUN OUT,",
+     0
+    ],
+    [
+     "BOUNCE BACK,",
+     0
+    ],
+    [
+     "AND MEET.",
+     1
+    ]
+   ]
+  ],
+  [
+   23.585,
+   "Some places swing up and down. Others always cancel, and stay still.",
+   [
+    [
+     "SOME PLACES SWING.",
+     0
+    ],
+    [
+     "OTHERS STAY STILL.",
+     1
+    ]
+   ]
+  ],
+  [
+   28.09,
+   "Sand is thrown off the places that move. It stays where nothing moves.",
+   [
+    [
+     "SAND IS THROWN OFF",
+     0
+    ],
+    [
+     "WHERE IT MOVES.",
+     0
+    ],
+    [
+     "IT STAYS WHERE",
+     1
+    ],
+    [
+     "IT'S STILL.",
+     0
+    ]
+   ]
+  ],
+  [
+   32.35,
+   "A higher note has shorter waves. So there are more quiet lines.",
+   [
+    [
+     "HIGHER NOTE,",
+     0
+    ],
+    [
+     "SHORTER WAVES.",
+     0
+    ],
+    [
+     "MORE QUIET LINES.",
+     1
+    ]
+   ]
+  ],
+  [
+   36.19,
+   "Try it. Cling film over a bowl, some rice, and hum close to it.",
+   [
+    [
+     "TRY IT.",
+     1
+    ],
+    [
+     "CLING FILM ON A BOWL,",
+     0
+    ],
+    [
+     "SOME RICE.",
+     0
+    ],
+    [
+     "HUM CLOSE TO IT.",
+     1
+    ]
+   ]
+  ],
+  [
+   41.739,
+   "What would your voice draw?",
+   [
+    [
+     "WHAT WOULD",
+     0
+    ],
+    [
+     "YOUR VOICE DRAW?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "hum",
+   1.4,
+   {
+    "f": 330,
+    "d": 2.2,
+    "g": 0.6
+   }
+  ],
+  [
+   "whoosh",
+   2.433,
+   {}
+  ],
+  [
+   "hum",
+   3.233,
+   {
+    "f": 220,
+    "d": 3.2,
+    "g": 0.7
+   }
+  ],
+  [
+   "whoosh",
+   6.967,
+   {}
+  ],
+  [
+   "hum",
+   7.067,
+   {
+    "f": 220,
+    "d": 2.6,
+    "g": 0.7
+   }
+  ],
+  [
+   "whoosh",
+   9.567,
+   {}
+  ],
+  [
+   "hum",
+   9.667,
+   {
+    "f": 330,
+    "d": 3.6,
+    "g": 0.6
+   }
+  ],
+  [
+   "whoosh",
+   12.567,
+   {}
+  ],
+  [
+   "whoosh",
+   14.633,
+   {}
+  ],
+  [
+   "whoosh",
+   19.351,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   23.435,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   27.94,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   32.2,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   36.04,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   41.267,
+   {}
+  ],
+  [
+   "hum",
+   41.367,
+   {
+    "f": 330,
+    "d": 2.4,
+    "g": 0.5
+   }
+  ]
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "Why do helmets have foam?",
+  "raw": "Why do helmets have foam?",
+  "at": 0.15,
+  "dur": 1.438,
+  "end": 1.588,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "A hard hit stops in an instant.",
+   "raw": "A hard hit stops in an instant.",
+   "at": 0.4,
+   "dur": 1.999,
+   "end": 2.399,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "That sudden stop hurts the most.",
+   "raw": "That sudden stop hurts the most.",
+   "at": 5.3,
+   "dur": 2.199,
+   "end": 7.499,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Max adds a soft, springy layer.",
+   "raw": "Max adds a soft, springy layer.",
+   "at": 10.7,
+   "dur": 1.999,
+   "end": 12.699,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "Cushions stretch the stopping time.",
+   "raw": "Cushions stretch the stopping time.",
+   "at": 15.5,
+   "dur": 1.7,
+   "end": 17.2,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Same drop, hard pad versus cushion.",
+   "raw": "Same drop, hard pad versus cushion.",
+   "at": 20.5,
+   "dur": 2.14,
+   "end": 22.64,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "Hard pad: the egg cracks. Cushion: it survives.",
+   "raw": "Hard pad: the egg cracks. Cushion: it survives.",
+   "at": 25.5,
+   "dur": 4.071,
+   "end": 29.571,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "That's why helmets have foam.",
+   "raw": "That's why helmets have foam.",
+   "at": 32.5,
+   "dur": 1.636,
+   "end": 34.136,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Cushion every hit.",
+   "raw": "Cushion every hit.",
+   "at": 36.8,
+   "dur": 1.251,
+   "end": 38.051,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}

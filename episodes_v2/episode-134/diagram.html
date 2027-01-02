@@ -1,0 +1,16 @@
+<!doctype html><meta charset=utf8><body style="margin:0;background:#fff"><canvas id=c width=1080 height=1920></canvas><script src="secs.js"></script><script src="../../pipeline/v4/dlib.js"></script><script>
+const WD='#d9aa66',TH=24*Math.PI/180;
+// a woven bridge in side view: centre (x,y of the crown), stick thickness d; spread 0..1 lets it fall apart
+const bridge=(cx,cy,d,o={})=>{let R=2*d/(1-Math.cos(TH)),zc=cy+R,c=R*Math.sin(TH),n=o.n||2,g=o.fall||0;
+ for(let i=-n;i<=n;i++){let t=i*TH,x=cx+(R-d)*Math.sin(t),y=zc-(R-d)*Math.cos(t),a=o.k===undefined?1:cl(o.k*(2*n+1)-(i+n));al(a,()=>at(x+i*22*g,y+g*(150+60*Math.abs(i)),()=>rect(-c-d*.8,-d/2,2*c+d*1.6,d,WD,d/2,INK,d<30?4:6),1,t+g*(i%2?.5:-.45)))}
+ for(let i=-n-1;i<=n+1;i++)disc(cx+R*Math.sin(i*TH)+i*14*g,zc-R*Math.cos(i*TH)+g*(230+(i%2?50:0)),d/2+1,RED,INK,4);return{R,zc,c}};
+const banks=(y,x=170)=>{rect(-20,y,x+20,260,'#8a5a36',8,INK,8);rect(1080-x,y,x+20,260,'#8a5a36',8,INK,8)};
+const one=(x,y,d,L)=>{rect(x-L-60,y,2*L+120,d,WD,d/2,INK,8);disc(x,y-d/2,d/2,RED,INK,8);disc(x-L,y+d*1.5,d/2,RED,INK,8);disc(x+L,y+d*1.5,d/2,RED,INK,8)};
+function draw(R){bg(R);play(R,[
+ (r,d,k)=>{head('OVER, UNDER, OVER',S(0,.3,R));let y=760;one(540,y,84,350);al(k(.18,.28),()=>txt('over',190,y-66,72,BLUE));al(k(.42,.52),()=>txt('under',540,y-170,72,RED));al(k(.68,.78),()=>txt('over',890,y-66,72,BLUE))},
+ (r,d,k)=>{let z=k(0.45,0.5);al(1-z,()=>{head('PUSH ON THE TOP',S(0,.4,r));let q=8*k(.12,.25),b=bridge(540,600+q,20);banks(600+b.R*(1-Math.cos(3*TH))+10,120);al(k(.08,.18),()=>arrow(540,380,540,545+q,RED,34));for(let s of[-1,1])for(let i=1;i<3;i++)al(k(.25+i*.15,.37+i*.15),()=>{let a=s*(i+.1)*TH,e=s*(i+.75)*TH,q=b.R+62;arrow(540+q*Math.sin(a),b.zc-q*Math.cos(a),540+q*Math.sin(e),b.zc-q*Math.cos(e),BLUE,18)})});al(z,()=>{head('EVERY STICK IS PINCHED',S(0,.4,r));let y=760,u=k(.15,.35),p=k(.5,.9);one(540,y,84,350);al(u,()=>{let L=130+70*p,w=26+14*p;arrow(540,y-100-L,540,y-100,RED,w);for(let s of[-1,1])arrow(540+s*350,y+185+L,540+s*350,y+185,GRN,w)});al(k(.62,.74),()=>txt('more push, more grip',540,385,70,INK))})},
+ (r,d,k)=>{head('LIFT IT: IT FALLS APART',S(0,.4,r));let g=k(.42,.8);bridge(540,600-40*k(.2,.38)*(1-g),20,{fall:g});rect(-20,1160,1120,24,'#8a5a36',4);al(k(.12,.24)*(1-k(.5,.6)),()=>arrow(540,860,540,660,RED,34))},
+ (r,d,k)=>{head('LEONARDO DA VINCI, ABOUT 1487',S(0,.4,r));let b=bridge(540,600,20,{k:k(.05,.6)*1.02});let y=600+b.R*(1-Math.cos(3*TH))+10;rect(70,y+110,940,150,'#7fb6d6',0);for(let i=0;i<2;i++)line(Array.from({length:24},(_,j)=>[80+j*40,y+150+i*60+8*Math.sin(j*1.1+r*2+i)]),'#fff',6);banks(y,120)},
+ (r,d,k)=>{head('TRY IT',S(0,.4,r));let L=['ice cream sticks','no glue','flat floor'];for(let i=0;i<9;i++)al(k(.02+i*.05,.08+i*.05),()=>at(200+i*85,640,()=>{rect(-26,-190,52,380,WD,26,INK,7)},1,.06*Math.sin(i*2.1)));al(k(.55,.68),()=>txt('no glue',540,960,92,RED))}
+])}
+</script>

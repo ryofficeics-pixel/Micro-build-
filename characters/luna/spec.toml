@@ -1,0 +1,44 @@
+# Source of truth: references/bible/LUNA.md (v1.0, LOCKED).
+id = "MB-CHAR-002"
+name = "Luna"
+bible_version = "1.0"
+role = "Engineer"
+unit_px = 1000.0
+
+[proportions_px]
+total_height = 1270
+head_height = 495
+head_width = 565
+torso_height = 345
+leg_height = 325
+shoulder_width = 410
+torso_width = 365
+hip_width = 290
+eye_diameter = 108
+eye_spacing = 145
+nose_width = 48
+mouth_width = 130
+hand_length = 110
+boot_length = 165
+
+[colors]
+hat = "#F0F1ED"
+hat_shadow = "#BFC7CC"
+vest = "#347FB7"
+vest_highlight = "#62A8D7"
+vest_trim = "#20577F"
+shirt = "#D9E0E3"
+trousers = "#414B55"
+boots = "#39434B"
+skin = "#E8B18E"
+hair = "#51352D"
+eyes = "#70452E"
+blueprint = "#4A83B8"
+device = "#303A40"
+
+[style]
+face = "soft-oval"
+hair = "shoulder-ponytail"
+build = 1.0
+vest_strips = "2v1h"
+prop = "blueprint_tablet"

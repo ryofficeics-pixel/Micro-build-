@@ -1,0 +1,461 @@
+{
+ "dur": 46.5,
+ "out": "MICRO_BUILD_EP085.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   70,
+   69,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   80,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   74,
+   76,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   118,
+   101,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   190,
+   106,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   879
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   196,
+   84,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   43,
+   50,
+   55,
+   62
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Why does a doorknob bite you?",
+   [
+    [
+     "WHY DOES A",
+     0
+    ],
+    [
+     "DOORKNOB BITE?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.523,
+   "This ball is you, after a carpet walk.",
+   [
+    [
+     "THIS BALL IS YOU,",
+     0
+    ],
+    [
+     "AFTER A CARPET WALK.",
+     1
+    ]
+   ]
+  ],
+  [
+   5.19,
+   "Closer. Closer. Zap!",
+   [
+    [
+     "CLOSER...",
+     0
+    ],
+    [
+     "ZAP!",
+     1
+    ]
+   ]
+  ],
+  [
+   7.725,
+   "It didn't even touch. It jumped through the air.",
+   [
+    [
+     "IT NEVER TOUCHED.",
+     0
+    ],
+    [
+     "IT JUMPED THROUGH",
+     1
+    ],
+    [
+     "THE AIR.",
+     0
+    ]
+   ]
+  ],
+  [
+   11.095,
+   "Even closer? Smaller sparks, but more of them.",
+   [
+    [
+     "EVEN CLOSER?",
+     0
+    ],
+    [
+     "SMALLER, BUT MORE.",
+     1
+    ]
+   ]
+  ],
+  [
+   14.55,
+   "Here's why. Your shoes rub electrons off the carpet, and they pile up on you.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "SHOES RUB OFF",
+     0
+    ],
+    [
+     "ELECTRONS.",
+     1
+    ]
+   ]
+  ],
+  [
+   19.588,
+   "They push each other. They all want off. That push is called voltage.",
+   [
+    [
+     "THEY PUSH EACH OTHER.",
+     0
+    ],
+    [
+     "THAT'S VOLTAGE.",
+     1
+    ]
+   ]
+  ],
+  [
+   24.393,
+   "Air normally blocks them. But not at any price.",
+   [
+    [
+     "AIR BLOCKS THEM.",
+     0
+    ],
+    [
+     "USUALLY.",
+     1
+    ]
+   ]
+  ],
+  [
+   27.647,
+   "Three thousand volts for every millimeter. That's enough to tear air apart.",
+   [
+    [
+     "3,000 VOLTS",
+     0
+    ],
+    [
+     "PER MILLIMETER",
+     0
+    ],
+    [
+     "TEARS AIR APART.",
+     1
+    ]
+   ]
+  ],
+  [
+   32.202,
+   "Then the air itself conducts. It gets hotter than the surface of the Sun, and glows.",
+   [
+    [
+     "NOW AIR CONDUCTS.",
+     0
+    ],
+    [
+     "HOTTER THAN THE",
+     1
+    ],
+    [
+     "SUN'S SURFACE.",
+     0
+    ]
+   ]
+  ],
+  [
+   37.432,
+   "Lightning is the same thing, just much, much bigger. And for the doorknob? Touch it with a key first.",
+   [
+    [
+     "LIGHTNING:",
+     0
+    ],
+    [
+     "SAME, BUT HUGE.",
+     0
+    ],
+    [
+     "DOORKNOB TIP:",
+     1
+    ],
+    [
+     "TOUCH IT WITH",
+     0
+    ],
+    [
+     "A KEY FIRST.",
+     0
+    ]
+   ]
+  ],
+  [
+   44.044,
+   "Why does it zap more in winter?",
+   [
+    [
+     "WHY MORE ZAPS",
+     0
+    ],
+    [
+     "IN WINTER?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "pop",
+   0.533,
+   {
+    "f": 190,
+    "g": 0.35
+   }
+  ],
+  [
+   "whoosh",
+   2.3,
+   {}
+  ],
+  [
+   "whoosh",
+   4.967,
+   {}
+  ],
+  [
+   "pop",
+   5.367,
+   {
+    "f": 190,
+    "g": 0.5
+   }
+  ],
+  [
+   "pop",
+   6.933,
+   {
+    "f": 190,
+    "g": 0.5
+   }
+  ],
+  [
+   "whoosh",
+   7.5,
+   {}
+  ],
+  [
+   "pop",
+   8.0,
+   {
+    "f": 190,
+    "g": 0.35
+   }
+  ],
+  [
+   "pop",
+   9.567,
+   {
+    "f": 190,
+    "g": 0.35
+   }
+  ],
+  [
+   "whoosh",
+   10.867,
+   {}
+  ],
+  [
+   "pop",
+   11.6,
+   {
+    "f": 190,
+    "g": 0.35
+   }
+  ],
+  [
+   "pop",
+   12.467,
+   {
+    "f": 190,
+    "g": 0.35
+   }
+  ],
+  [
+   "pop",
+   13.367,
+   {
+    "f": 190,
+    "g": 0.35
+   }
+  ],
+  [
+   "pop",
+   14.267,
+   {
+    "f": 190,
+    "g": 0.35
+   }
+  ],
+  [
+   "whoosh",
+   14.4,
+   {}
+  ],
+  [
+   "whoosh",
+   19.438,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   24.243,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   27.497,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   32.052,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   37.282,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   43.7,
+   {}
+  ]
+ ],
+ "capy": {}
+}

@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "Why do wrenches have long handles?",
+  "raw": "Why do wrenches have long handles?",
+  "at": 0.15,
+  "dur": 2.124,
+  "end": 2.274,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "A tight bolt, and a short wrench. No luck.",
+   "raw": "A tight bolt, and a short wrench. No luck.",
+   "at": 0.4,
+   "dur": 3.466,
+   "end": 3.866,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "Short handles can't beat it.",
+   "raw": "Short handles can't beat it.",
+   "at": 5.3,
+   "dur": 1.424,
+   "end": 6.724,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Bob grips a much longer wrench.",
+   "raw": "Bob grips a much longer wrench.",
+   "at": 10.7,
+   "dur": 1.894,
+   "end": 12.594,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "Longer arm, more turning force.",
+   "raw": "Longer arm, more turning force.",
+   "at": 15.5,
+   "dur": 2.06,
+   "end": 17.56,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Same push, same bolt, two handles.",
+   "raw": "Same push, same bolt, two handles.",
+   "at": 20.5,
+   "dur": 2.617,
+   "end": 23.117,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "The short wrench stalls; the long wrench turns it.",
+   "raw": "The short wrench stalls; the long wrench turns it.",
+   "at": 25.5,
+   "dur": 3.076,
+   "end": 28.576,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "Long handles multiply force.",
+   "raw": "Long handles multiply force.",
+   "at": 32.5,
+   "dur": 2.106,
+   "end": 34.606,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Go long, turn easy.",
+   "raw": "Go long, turn easy.",
+   "at": 36.8,
+   "dur": 1.695,
+   "end": 38.495,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}

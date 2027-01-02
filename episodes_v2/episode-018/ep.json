@@ -1,0 +1,425 @@
+{
+ "dur": 43.067,
+ "out": "MICRO_BUILD_EP018.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   1,
+   73,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   1,
+   90,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   20,
+   91,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   105,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   30,
+   81,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   776
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   38,
+   76,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   56,
+   61
+  ],
+  [
+   40,
+   47,
+   56,
+   59
+  ],
+  [
+   43,
+   50,
+   57,
+   62
+  ],
+  [
+   45,
+   52,
+   57,
+   64
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Why is Bob upside down?",
+   [
+    [
+     "WHY IS BOB",
+     0
+    ],
+    [
+     "UPSIDE DOWN?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.726,
+   "He isn't. He's standing right there.",
+   [
+    [
+     "HE ISN'T.",
+     0
+    ],
+    [
+     "HE'S STANDING",
+     1
+    ],
+    [
+     "RIGHT THERE.",
+     0
+    ]
+   ]
+  ],
+  [
+   5.757,
+   "It's only a bulb, full of water.",
+   [
+    [
+     "IT'S ONLY A BULB,",
+     0
+    ],
+    [
+     "FULL OF WATER.",
+     1
+    ]
+   ]
+  ],
+  [
+   8.792,
+   "He walks right. In there, he walks left.",
+   [
+    [
+     "HE WALKS RIGHT.",
+     0
+    ],
+    [
+     "IN THERE,",
+     1
+    ],
+    [
+     "HE WALKS LEFT.",
+     0
+    ]
+   ]
+  ],
+  [
+   12.292,
+   "The water swaps everything.",
+   [
+    [
+     "THE WATER",
+     0
+    ],
+    [
+     "SWAPS EVERYTHING.",
+     1
+    ]
+   ]
+  ],
+  [
+   14.817,
+   "Here's why. Light slows down in water. So it bends where it enters, and where it leaves.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "LIGHT SLOWS DOWN",
+     0
+    ],
+    [
+     "IN WATER.",
+     0
+    ],
+    [
+     "SO IT BENDS",
+     0
+    ],
+    [
+     "WHERE IT ENTERS,",
+     0
+    ],
+    [
+     "AND WHERE IT LEAVES.",
+     1
+    ]
+   ]
+  ],
+  [
+   21.028,
+   "A round bulb bends all the rays inward, until they cross.",
+   [
+    [
+     "A ROUND BULB",
+     0
+    ],
+    [
+     "BENDS ALL THE RAYS INWARD,",
+     0
+    ],
+    [
+     "UNTIL THEY CROSS.",
+     1
+    ]
+   ]
+  ],
+  [
+   25.04,
+   "After the crossing, top is bottom, and left is right.",
+   [
+    [
+     "AFTER THE CROSSING,",
+     0
+    ],
+    [
+     "TOP IS BOTTOM,",
+     0
+    ],
+    [
+     "AND LEFT IS RIGHT.",
+     1
+    ]
+   ]
+  ],
+  [
+   29.114,
+   "For this bulb, that starts five centimetres from its middle.",
+   [
+    [
+     "FOR THIS BULB,",
+     0
+    ],
+    [
+     "THAT STARTS",
+     0
+    ],
+    [
+     "5 CM FROM ITS MIDDLE.",
+     1
+    ]
+   ]
+  ],
+  [
+   32.27,
+   "Your own eye does it too. Your brain turns the picture back.",
+   [
+    [
+     "YOUR OWN EYE DOES IT TOO.",
+     0
+    ],
+    [
+     "YOUR BRAIN TURNS",
+     1
+    ],
+    [
+     "THE PICTURE BACK.",
+     0
+    ]
+   ]
+  ],
+  [
+   36.03,
+   "Try it. Hold up a full round glass, and look at the window through it.",
+   [
+    [
+     "TRY IT.",
+     1
+    ],
+    [
+     "HOLD UP A FULL",
+     0
+    ],
+    [
+     "ROUND GLASS,",
+     0
+    ],
+    [
+     "AND LOOK AT THE WINDOW",
+     1
+    ],
+    [
+     "THROUGH IT.",
+     0
+    ]
+   ]
+  ],
+  [
+   41.062,
+   "What would you flip?",
+   [
+    [
+     "WHAT WOULD YOU FLIP?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "whoosh",
+   0.3,
+   {
+    "g": 0.25
+   }
+  ],
+  [
+   "whoosh",
+   2.433,
+   {}
+  ],
+  [
+   "whoosh",
+   5.433,
+   {}
+  ],
+  [
+   "whoosh",
+   8.467,
+   {}
+  ],
+  [
+   "whoosh",
+   11.967,
+   {}
+  ],
+  [
+   "whoosh",
+   14.667,
+   {}
+  ],
+  [
+   "whoosh",
+   20.878,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "pop",
+   23.278,
+   {}
+  ],
+  [
+   "whoosh",
+   24.89,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   28.964,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "pop",
+   30.964,
+   {}
+  ],
+  [
+   "whoosh",
+   32.12,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   35.88,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   40.533,
+   {}
+  ]
+ ]
+}

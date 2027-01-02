@@ -1,0 +1,115 @@
+{
+ "provider": "qwen3",
+ "voice_profile": "MB-VOICE-001",
+ "profile_version": "1.0",
+ "approved": true,
+ "hook": {
+  "text": "Why stagger plywood sheets?",
+  "raw": "Why stagger plywood sheets?",
+  "at": 0.15,
+  "dur": 1.63,
+  "end": 1.78,
+  "provider": "qwen3"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "text": "Two layers of sheets, seams lined up.",
+   "raw": "Two layers of sheets, seams lined up.",
+   "at": 0.4,
+   "dur": 2.288,
+   "end": 2.688,
+   "until": 5.0,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n2",
+   "text": "One crack could run the whole way.",
+   "raw": "One crack could run the whole way.",
+   "at": 5.3,
+   "dur": 1.717,
+   "end": 7.017,
+   "until": 10.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n3",
+   "text": "Bob staggers the sheets instead.",
+   "raw": "Bob staggers the sheets instead.",
+   "at": 10.7,
+   "dur": 1.996,
+   "end": 12.696,
+   "until": 15.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n4",
+   "text": "Seams never meet in a line.",
+   "raw": "Seams never meet in a line.",
+   "at": 15.5,
+   "dur": 1.656,
+   "end": 17.156,
+   "until": 20.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n5",
+   "text": "Same push, two layouts.",
+   "raw": "Same push, two layouts.",
+   "at": 20.5,
+   "dur": 1.7,
+   "end": 22.2,
+   "until": 25.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n6",
+   "text": "The lined-up wall splits; the staggered one holds.",
+   "raw": "The lined-up wall splits; the staggered one holds.",
+   "at": 25.5,
+   "dur": 3.327,
+   "end": 28.827,
+   "until": 32.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n7",
+   "text": "Stagger the seams.",
+   "raw": "Stagger the seams.",
+   "at": 32.5,
+   "dur": 1.08,
+   "end": 33.58,
+   "until": 36.5,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n8",
+   "text": "Break the pattern.",
+   "raw": "Break the pattern.",
+   "at": 36.8,
+   "dur": 0.896,
+   "end": 37.696,
+   "until": 40.2,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  },
+  {
+   "id": "n9",
+   "text": "Small shapes, big strength. That's MICRO BUILD.",
+   "raw": "Small shapes, *big strength*. That's MICRO BUILD.",
+   "at": 40.4,
+   "dur": 3.284,
+   "end": 43.684,
+   "until": 44.6,
+   "length_scale": 1.0,
+   "provider": "qwen3"
+  }
+ ]
+}

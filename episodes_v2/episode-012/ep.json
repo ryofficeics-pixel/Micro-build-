@@ -1,0 +1,458 @@
+{
+ "dur": 44.267,
+ "out": "MICRO_BUILD_EP012.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   1,
+   61,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   20,
+   103,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "B",
+   1,
+   55
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   1,
+   111,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   40,
+   106,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   812
+  ],
+  [
+   "r",
+   "fn",
+   "Y",
+   60,
+   80,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   41,
+   48,
+   57,
+   60
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Can he get this ball up there?",
+   [
+    [
+     "CAN HE GET",
+     0
+    ],
+    [
+     "THIS BALL UP THERE?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.288,
+   "Too steep. That takes more than his whole weight.",
+   [
+    [
+     "TOO STEEP.",
+     0
+    ],
+    [
+     "THAT TAKES",
+     0
+    ],
+    [
+     "MORE THAN HIS WHOLE WEIGHT.",
+     1
+    ]
+   ]
+  ],
+  [
+   5.717,
+   "But Luna knows a trick.",
+   [
+    [
+     "BUT LUNA KNOWS A TRICK.",
+     1
+    ]
+   ]
+  ],
+  [
+   7.553,
+   "Same ball. Same height. Just a longer ramp.",
+   [
+    [
+     "SAME BALL.",
+     0
+    ],
+    [
+     "SAME HEIGHT.",
+     0
+    ],
+    [
+     "JUST A LONGER RAMP.",
+     1
+    ]
+   ]
+  ],
+  [
+   11.248,
+   "And up it goes, one easy step at a time.",
+   [
+    [
+     "AND UP IT GOES,",
+     0
+    ],
+    [
+     "ONE EASY STEP AT A TIME.",
+     1
+    ]
+   ]
+  ],
+  [
+   14.683,
+   "Here's why. Lifting costs energy, and the price is fixed. Weight, times height.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "LIFTING COSTS ENERGY,",
+     0
+    ],
+    [
+     "AND THE PRICE IS FIXED.",
+     0
+    ],
+    [
+     "WEIGHT X HEIGHT.",
+     1
+    ]
+   ]
+  ],
+  [
+   20.071,
+   "But you choose how to pay. Push hard for a short way, or gently for a long one.",
+   [
+    [
+     "BUT YOU CHOOSE",
+     0
+    ],
+    [
+     "HOW TO PAY.",
+     0
+    ],
+    [
+     "PUSH HARD",
+     0
+    ],
+    [
+     "FOR A SHORT WAY,",
+     0
+    ],
+    [
+     "OR GENTLY FOR A LONG ONE.",
+     1
+    ]
+   ]
+  ],
+  [
+   24.829,
+   "This ramp is five times longer. So the push is five times smaller.",
+   [
+    [
+     "THIS RAMP IS",
+     0
+    ],
+    [
+     "5 TIMES LONGER.",
+     0
+    ],
+    [
+     "SO THE PUSH IS",
+     0
+    ],
+    [
+     "5 TIMES SMALLER.",
+     1
+    ]
+   ]
+  ],
+  [
+   29.741,
+   "Nothing is free. He just walks further.",
+   [
+    [
+     "NOTHING IS FREE.",
+     0
+    ],
+    [
+     "HE JUST WALKS FURTHER.",
+     1
+    ]
+   ]
+  ],
+  [
+   32.401,
+   "Mountain roads zigzag for the same reason.",
+   [
+    [
+     "MOUNTAIN ROADS ZIGZAG",
+     0
+    ],
+    [
+     "FOR THE SAME REASON.",
+     1
+    ]
+   ]
+  ],
+  [
+   35.256,
+   "Try it. Pull a toy car up a short board, then a long one, with a rubber band. Watch the stretch.",
+   [
+    [
+     "TRY IT.",
+     1
+    ],
+    [
+     "PULL A TOY CAR",
+     0
+    ],
+    [
+     "UP A SHORT BOARD,",
+     0
+    ],
+    [
+     "THEN A LONG ONE,",
+     0
+    ],
+    [
+     "WITH A RUBBER BAND.",
+     0
+    ],
+    [
+     "WATCH THE STRETCH.",
+     0
+    ]
+   ]
+  ],
+  [
+   41.978,
+   "What would you roll up yours?",
+   [
+    [
+     "WHAT WOULD YOU",
+     1
+    ],
+    [
+     "ROLL UP YOURS?",
+     0
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   7.533,
+   0.42,
+   -0.15
+  ],
+  [
+   9.9,
+   0.42,
+   0.15
+  ],
+  [
+   10.1,
+   0.42,
+   0.15
+  ],
+  [
+   12.3,
+   0.42,
+   0.15
+  ],
+  [
+   12.5,
+   0.42,
+   0.15
+  ],
+  [
+   13.933,
+   0.42,
+   -0.15
+  ]
+ ],
+ "fx": [
+  [
+   "rustle",
+   0.1,
+   {
+    "d": 1.6,
+    "g": 0.5
+   }
+  ],
+  [
+   "whoosh",
+   2.033,
+   {}
+  ],
+  [
+   "whoosh",
+   5.467,
+   {}
+  ],
+  [
+   "whoosh",
+   7.3,
+   {}
+  ],
+  [
+   "whoosh",
+   11.0,
+   {}
+  ],
+  [
+   "whoosh",
+   14.533,
+   {}
+  ],
+  [
+   "pop",
+   17.133,
+   {}
+  ],
+  [
+   "whoosh",
+   19.921,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   24.679,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "pop",
+   25.879,
+   {}
+  ],
+  [
+   "pop",
+   27.679,
+   {
+    "f": 300
+   }
+  ],
+  [
+   "whoosh",
+   29.591,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   32.251,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   35.106,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   41.6,
+   {}
+  ]
+ ]
+}

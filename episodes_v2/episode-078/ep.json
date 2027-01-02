@@ -1,0 +1,428 @@
+{
+ "dur": 46.233,
+ "out": "MICRO_BUILD_EP078.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   42,
+   78,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   1,
+   117,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   46,
+   109,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   52,
+   91,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   46,
+   81,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   832
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   46,
+   79,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   43,
+   50,
+   55,
+   62
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "Why does this magnet fall in slow motion?",
+   [
+    [
+     "WHY DOES IT FALL",
+     0
+    ],
+    [
+     "IN SLOW MOTION?",
+     1
+    ]
+   ]
+  ],
+  [
+   2.784,
+   "Two magnets, exactly the same. Drop them together.",
+   [
+    [
+     "TWO MAGNETS.",
+     0
+    ],
+    [
+     "EXACTLY THE SAME.",
+     0
+    ],
+    [
+     "DROP THEM TOGETHER.",
+     1
+    ]
+   ]
+  ],
+  [
+   6.686,
+   "This tube wears copper rings. And copper isn't magnetic!",
+   [
+    [
+     "COPPER RINGS.",
+     0
+    ],
+    [
+     "COPPER ISN'T",
+     1
+    ],
+    [
+     "MAGNETIC!",
+     0
+    ]
+   ]
+  ],
+  [
+   10.317,
+   "One's down already. The other one takes its time.",
+   [
+    [
+     "ONE IS DOWN.",
+     0
+    ],
+    [
+     "THE OTHER TAKES",
+     1
+    ],
+    [
+     "ITS TIME.",
+     0
+    ]
+   ]
+  ],
+  [
+   13.35,
+   "Nine times slower. And no camera trick.",
+   [
+    [
+     "9 TIMES SLOWER.",
+     1
+    ],
+    [
+     "NO CAMERA TRICK.",
+     0
+    ]
+   ]
+  ],
+  [
+   16.017,
+   "Here's why. A magnet that moves past metal pushes on the electrons inside it.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "A MOVING MAGNET",
+     0
+    ],
+    [
+     "PUSHES ELECTRONS.",
+     1
+    ]
+   ]
+  ],
+  [
+   20.891,
+   "So as it falls, electricity starts to run round and round in the copper.",
+   [
+    [
+     "ELECTRICITY RUNS",
+     0
+    ],
+    [
+     "ROUND AND ROUND.",
+     1
+    ]
+   ]
+  ],
+  [
+   25.484,
+   "And running electricity makes its own magnetism.",
+   [
+    [
+     "ELECTRICITY MAKES",
+     0
+    ],
+    [
+     "ITS OWN MAGNETISM.",
+     1
+    ]
+   ]
+  ],
+  [
+   28.344,
+   "Below the magnet, that pushes up. Above it, that pulls back. Always against the motion.",
+   [
+    [
+     "BELOW: PUSHES UP.",
+     0
+    ],
+    [
+     "ABOVE: PULLS BACK.",
+     0
+    ],
+    [
+     "ALWAYS AGAINST",
+     1
+    ],
+    [
+     "THE MOTION.",
+     0
+    ]
+   ]
+  ],
+  [
+   33.204,
+   "Faster fall, stronger brake. Soon they balance, and the magnet sinks at one steady speed.",
+   [
+    [
+     "FASTER FALL,",
+     0
+    ],
+    [
+     "STRONGER BRAKE.",
+     0
+    ],
+    [
+     "STEADY SPEED.",
+     1
+    ]
+   ]
+  ],
+  [
+   38.976,
+   "Some roller coasters stop this way. Magnets and metal, and nothing touches.",
+   [
+    [
+     "ROLLER COASTERS",
+     0
+    ],
+    [
+     "BRAKE LIKE THIS.",
+     1
+    ],
+    [
+     "NOTHING TOUCHES.",
+     0
+    ]
+   ]
+  ],
+  [
+   43.909,
+   "What if the rings were cut open?",
+   [
+    [
+     "WHAT IF YOU CUT",
+     0
+    ],
+    [
+     "THE RINGS OPEN?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "thud",
+   0.567,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   2.6,
+   {}
+  ],
+  [
+   "thud",
+   4.533,
+   {
+    "g": 0.4
+   }
+  ],
+  [
+   "whoosh",
+   6.5,
+   {}
+  ],
+  [
+   "whoosh",
+   10.133,
+   {}
+  ],
+  [
+   "thud",
+   10.367,
+   {
+    "g": 0.4
+   }
+  ],
+  [
+   "thud",
+   12.833,
+   {
+    "g": 0.35
+   }
+  ],
+  [
+   "whoosh",
+   13.167,
+   {}
+  ],
+  [
+   "thud",
+   13.6,
+   {
+    "g": 0.3
+   }
+  ],
+  [
+   "whoosh",
+   15.867,
+   {}
+  ],
+  [
+   "whoosh",
+   20.741,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   25.334,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   28.194,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   33.054,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   38.826,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   43.6,
+   {}
+  ]
+ ],
+ "capy": {}
+}

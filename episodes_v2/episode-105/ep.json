@@ -1,0 +1,456 @@
+{
+ "dur": 40.633,
+ "out": "MICRO_BUILD_EP105.mp4",
+ "shots": [
+  [
+   "r",
+   "fn",
+   "A",
+   74,
+   95,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "W",
+   18,
+   85,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   80,
+   68,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "C",
+   204,
+   61,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   199,
+   121,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "diagram",
+   "diag",
+   "D",
+   1,
+   703
+  ],
+  [
+   "r",
+   "fn",
+   "X",
+   207,
+   86,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ]
+ ],
+ "chords": [
+  [
+   45,
+   52,
+   57,
+   60
+  ],
+  [
+   43,
+   50,
+   55,
+   59
+  ],
+  [
+   41,
+   48,
+   53,
+   57
+  ],
+  [
+   48,
+   55,
+   60,
+   64
+  ]
+ ],
+ "vo": [
+  [
+   0.18,
+   "The car stops. Why doesn't the rider?",
+   [
+    [
+     "THE CAR STOPS.",
+     0
+    ],
+    [
+     "WHY DOESN'T",
+     1
+    ],
+    [
+     "THE RIDER?",
+     0
+    ]
+   ]
+  ],
+  [
+   3.407,
+   "Yellow wears a belt. Blue doesn't.",
+   [
+    [
+     "YELLOW: BELT ON.",
+     0
+    ],
+    [
+     "BLUE: NO BELT.",
+     1
+    ]
+   ]
+  ],
+  [
+   6.242,
+   "Bump! And off goes Blue.",
+   [
+    [
+     "BUMP!",
+     0
+    ],
+    [
+     "OFF GOES BLUE.",
+     1
+    ]
+   ]
+  ],
+  [
+   8.507,
+   "Now a belt for both.",
+   [
+    [
+     "NOW A BELT",
+     0
+    ],
+    [
+     "FOR BOTH.",
+     1
+    ]
+   ]
+  ],
+  [
+   10.537,
+   "Same speed, same bump. Everyone stays!",
+   [
+    [
+     "SAME SPEED.",
+     0
+    ],
+    [
+     "SAME BUMP.",
+     0
+    ],
+    [
+     "EVERYONE STAYS!",
+     1
+    ]
+   ]
+  ],
+  [
+   14.483,
+   "Here's why. Things that move keep on moving, until something stops them.",
+   [
+    [
+     "HERE'S WHY.",
+     0
+    ],
+    [
+     "MOVING THINGS",
+     0
+    ],
+    [
+     "KEEP MOVING.",
+     1
+    ]
+   ]
+  ],
+  [
+   18.933,
+   "The wall stops the car. But the wall never touches the rider.",
+   [
+    [
+     "THE WALL STOPS",
+     0
+    ],
+    [
+     "THE CAR.",
+     0
+    ],
+    [
+     "NOT THE RIDER.",
+     1
+    ]
+   ]
+  ],
+  [
+   22.676,
+   "So the rider goes on, just as fast as before.",
+   [
+    [
+     "THE RIDER GOES ON,",
+     0
+    ],
+    [
+     "JUST AS FAST.",
+     1
+    ]
+   ]
+  ],
+  [
+   25.613,
+   "A belt ties the rider to the car. So they stop together.",
+   [
+    [
+     "A BELT TIES YOU",
+     0
+    ],
+    [
+     "TO THE CAR.",
+     0
+    ],
+    [
+     "STOP TOGETHER.",
+     1
+    ]
+   ]
+  ],
+  [
+   29.413,
+   "It stretches a little, too. That makes the stop softer.",
+   [
+    [
+     "IT STRETCHES A BIT.",
+     0
+    ],
+    [
+     "A SOFTER STOP.",
+     1
+    ]
+   ]
+  ],
+  [
+   32.849,
+   "You can't hold on hard enough by yourself. Not even at bike speed. So click it!",
+   [
+    [
+     "YOU CAN'T HOLD ON",
+     0
+    ],
+    [
+     "HARD ENOUGH.",
+     0
+    ],
+    [
+     "SO CLICK IT!",
+     1
+    ]
+   ]
+  ],
+  [
+   38.125,
+   "Who's always buckled up in your car?",
+   [
+    [
+     "WHO'S ALWAYS",
+     0
+    ],
+    [
+     "BUCKLED UP?",
+     1
+    ]
+   ]
+  ]
+ ],
+ "steps": [],
+ "fx": [
+  [
+   "hum",
+   0.0,
+   {
+    "f": 110,
+    "d": 0.7,
+    "g": 0.3
+   }
+  ],
+  [
+   "thud",
+   0.667,
+   {
+    "g": 0.45
+   }
+  ],
+  [
+   "whoosh",
+   3.167,
+   {}
+  ],
+  [
+   "hum",
+   4.067,
+   {
+    "f": 110,
+    "d": 1.5,
+    "g": 0.3
+   }
+  ],
+  [
+   "thud",
+   5.7,
+   {
+    "g": 0.45
+   }
+  ],
+  [
+   "whoosh",
+   6.0,
+   {}
+  ],
+  [
+   "thud",
+   6.467,
+   {
+    "g": 0.45
+   }
+  ],
+  [
+   "whoosh",
+   6.6,
+   {
+    "d": 0.7,
+    "g": 0.2,
+    "f": 420
+   }
+  ],
+  [
+   "whoosh",
+   8.267,
+   {}
+  ],
+  [
+   "hum",
+   8.267,
+   {
+    "f": 110,
+    "d": 0.9,
+    "g": 0.3
+   }
+  ],
+  [
+   "thud",
+   9.133,
+   {
+    "g": 0.45
+   }
+  ],
+  [
+   "whoosh",
+   10.3,
+   {}
+  ],
+  [
+   "thud",
+   11.333,
+   {
+    "g": 0.45
+   }
+  ],
+  [
+   "whoosh",
+   14.333,
+   {}
+  ],
+  [
+   "whoosh",
+   18.783,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   22.526,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   25.463,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   29.263,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   32.699,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   37.767,
+   {}
+  ]
+ ],
+ "capy": {}
+}
