@@ -5,11 +5,11 @@ cd /d "%~dp0"
 set D=MicroBuild
 echo ==== MICRO BUILD ====
 where wsl >nul 2>nul
-if errorlevel 1 goto nowsl
+if not "%errorlevel%"=="0" goto nowsl
 wsl --version >nul 2>nul
-if errorlevel 1 goto nowsl
+if not "%errorlevel%"=="0" goto nowsl
 wsl -d %D% -u root -- true >nul 2>nul
-if errorlevel 1 goto distro
+if not "%errorlevel%"=="0" goto distro
 goto run
 
 :nowsl
@@ -24,8 +24,13 @@ exit /b
 :distro
 echo Menyiapkan Linux khusus Micro Build di "%~dp0wsl" (sekali saja)...
 wsl --install Ubuntu-24.04 --name %D% --location "%~dp0wsl" --no-launch
+if not "%errorlevel%"=="0" (
+ echo Memperbarui WSL dulu. Klik "Yes" pada jendela izin Windows.
+ powershell -NoProfile -Command "Start-Process wsl.exe -ArgumentList '--update' -Verb RunAs -Wait"
+ wsl --install Ubuntu-24.04 --name %D% --location "%~dp0wsl" --no-launch
+)
 wsl -d %D% -u root -- true
-if errorlevel 1 (
+if not "%errorlevel%"=="0" (
  echo Gagal. Jalankan "wsl --update" di PowerShell, restart PC, lalu coba lagi.
  pause
  exit /b
