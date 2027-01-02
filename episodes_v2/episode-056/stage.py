@@ -49,7 +49,7 @@ def drop(shot):
     return g
 def stick(f):
     """upper and lower hand on the match, in the boat's own frame"""
-    n,p=phase(f); a=sm(0,.5,p); b=sm(.5,1,p); x=.52*(1-a)+.52*b if n>=0 else .30; l=.30*math.sin(math.pi*b) if n>=0 else .30*0
+    n,p=phase(f); a=sm(0,.5,p); b=sm(.5,1,p); x=.52*(1-a)+.52*b if n>=0 else .52; l=.30*math.sin(math.pi*b) if n>=0 else .30*0
     if f>TS+2.6*PER-1: q=sm(TS+2.6*PER-1,TS+2.6*PER+20,f); x0=.52*(1-sm(0,.5,.6))+.52*sm(.5,1,.6); l0=.30*math.sin(math.pi*sm(.5,1,.6)); x=x0*(1-q)+.30*q; l=l0*(1-q)+.34*q
     return np.array([.27+.12*x,-.08,1.30+.35*l]),np.array([.12+.55*x,-.34,.94+.5*l])
 XL=-.22

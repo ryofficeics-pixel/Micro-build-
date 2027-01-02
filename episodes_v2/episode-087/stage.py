@@ -45,7 +45,7 @@ f0=lambda f,x,y:(0.,UP)
 yw=lambda K_,a:(lambda f:(K_(f)[0]+a,)+tuple(K_(f)[1:]))      # the clips look 35 degrees aside: turn the head back
 bump=lambda shot,f: sum(math.exp(-(f-h)/6.) for h in HITS[shot] if f>=h)
 up_=lambda shot,f: hammer(shot,f)[1]/math.radians(104) if hammer(shot,f)[1]>0 else 0.
-bob=lambda s,**q:dict(dict(clip='shrug2',start=lambda i:12+max(0,i)*.28,x=0,y=YB,stand=(0,YB),aim=-90,floor=f0,neck=.4,curl=(48,62,46),hold=swing(s)),**q)
+bob=lambda s,**q:dict(dict(clip='shrug2',start=lambda i:12+max(0,i)*.28,x=0,y=YB,stand=(0,YB),aim=-90,floor=f0,neck=.4,curl=(48,62,46),hold=swing(s),quick=1),**q)
 luna=lambda **q:dict(dict(clip='scare2',start=idle(.25),x=XL,y=.10,stand=(XL,.10),aim=184,floor=f0,neck=.4),**q)
 TAKES=dict(
  H=dict(N=NS['H'],cast=dict(Bob=bob('H',lift=lambda f:-15+13*up_('H',f)+9*sm(112,136,f),keys=lambda f:(0,-10+6*up_('H',f)+10*sm(112,130,f),0)),Luna=luna(keys=lambda f:(56*sm(85,145,f),-6+2*sm(110,130,f),0)))),
