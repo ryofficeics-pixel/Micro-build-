@@ -4,7 +4,7 @@ k=lambda s,n,cam,**q:dict(dict(tweak=soft,blend=f'v4/ep067/w{s}.blend',N=n,lock_
 SHOTS=dict(
  X=k('T',230,((.38,-6.1,2.1),(.04,0,1.25),44.5,(0,-.3,1.3),2.8)),                  # hook: the last of the ice, the wire falls out
  A=k('A',150,((-.6,-5.6,2.15),(0,0,1.32),47,(0,0,1.4),2.8)),                   # both pull
- T=k('T',230,((-1.5,-3.4,1.95),(.04,0,1.28),43,(0,-.3,1.3),2.8)),               # one hour: the wire walks down
+ T=k('T',230,((-1.5,-3.4,1.95),(.21,0,1.28),42.3,(0,-.3,1.3),2.8)),               # one hour: the wire walks down
  C=k('C',230,((.55,-3.7,2.25),(-.52,0,1.58),43,(-.6,-.1,1.7),2.3)),             # Bob feels for the cut
  B=k('C',230,((.15,-3.9,2.0),(-.72,0,1.66),40,(-1.0,0,1.9),2.0)))               # Bob pushes, gives up
 
