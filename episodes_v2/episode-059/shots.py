@@ -8,3 +8,6 @@ SHOTS=dict(
  S=k('G',240,((.9,-6.0,2.25),(-.28,0,1.50),50,(-.6,-.2,1.6),2.8)),              # Bob's steel ball
  D=k('G',240,((.1,-4.0,1.25),(0,0,.92),38,(0,-.6,.9),2.8)),                     # close on the layers
  B=k('B',150,((.45,-4.7,1.55),(-.84,0,1.24),48,(-1.0,-.1,1.45),2.3)))           # Bob's nose at the glass
+
+import sys; sys.path.insert(0,'pipeline/v4'); from framing import wide      # everybody whole in the picture (framing.py --fix)
+for n_,a_ in dict(X=(0.92, -0.07),O=(0.98, 0.03),S=(0.9, 0.08),D=(0.8, 0.0)).items(): SHOTS[n_]['cam']=wide(SHOTS[n_]['cam'],*a_)

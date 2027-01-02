@@ -7,3 +7,6 @@ SHOTS=dict(
  L=k('L',190,((-.60,-4.3,1.75),(-.10,0,1.16),47,(0,0,1.0),2.8)),             # higher
  C=k('L',190,((.35,-2.4,1.25),(.03,0,.98),44,(0,0,.95),1.7)),                # close: upside down
  D=k('H',190,((.45,-4.2,1.70),(.06,0,1.14),47,(0,0,1.0),2.8)))               # she points higher
+
+import sys; sys.path.insert(0,'pipeline/v4'); from framing import wide      # everybody whole in the picture (framing.py --fix)
+for n_,a_ in dict(X=(0.82, 0.0),H=(0.82, 0.01),D=(0.78, 0.0),L=(0.74, 0.02)).items(): SHOTS[n_]['cam']=wide(SHOTS[n_]['cam'],*a_)

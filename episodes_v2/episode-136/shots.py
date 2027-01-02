@@ -6,3 +6,6 @@ SHOTS=dict(
  A=k(300,((-.10,-3.5,1.46),(.0,0,1.12),46,(0,0,1.),2.3)),                    # the weight goes on
  R=k(300,((.28,-1.75,1.04),(.02,0,.88),45,(0,0,.88),.95)),                   # close: the red string, scissors
  D=k(300,((.10,-3.1,1.48),(.04,.05,1.18),46,(0,.1,1.1),2.0)))                # it comes down
+
+import sys; sys.path.insert(0,'pipeline/v4'); from framing import wide      # everybody whole in the picture (framing.py --fix)
+for n_,a_ in dict(R=(0.78, 0.08)).items(): SHOTS[n_]['cam']=wide(SHOTS[n_]['cam'],*a_)

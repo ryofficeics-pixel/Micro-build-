@@ -8,3 +8,6 @@ SHOTS=dict(
  I=k('I',150,((.10,-6.4,6.6),(.72,-.2,4.30),52,(1.2,.3,5.2),2.8)),              # Luna sweeps ice over the edge
  D=k('I',150,((2.6,-6.2,2.4),(.75,-.6,1.50),46,(1.2,-1.3,.9),2.8)),             # the ice lands in the bowl
  B=k('E',250,((.95,-3.9,5.85),(-.42,0,5.25),45,(-.7,0,5.5),2.3)))               # Bob's face
+
+import sys; sys.path.insert(0,'pipeline/v4'); from framing import wide      # everybody whole in the picture (framing.py --fix)
+for n_,a_ in dict(X=(0.98, 0.04)).items(): SHOTS[n_]['cam']=wide(SHOTS[n_]['cam'],*a_)

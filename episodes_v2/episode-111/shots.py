@@ -7,3 +7,6 @@ SHOTS=dict(
  C=k(300,((.50,-2.4,1.36),(.42,0,1.06),45,(.4,0,1.1),1.6)),                  # close: the two squirts
  D=k(300,((.62,-2.7,1.52),(.42,.05,1.14),45,(.4,.1,1.2),1.8)),               # the top one gives up
  L=k(300,((.95,-3.1,1.55),(.66,.1,1.20),46,(.7,.1,1.2),2.1)))                # her jug
+
+import sys; sys.path.insert(0,'pipeline/v4'); from framing import wide      # everybody whole in the picture (framing.py --fix)
+for n_,a_ in dict(C=(0.86, 0.1),D=(0.92, 0.07)).items(): SHOTS[n_]['cam']=wide(SHOTS[n_]['cam'],*a_)

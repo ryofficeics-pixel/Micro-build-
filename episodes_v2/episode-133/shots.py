@@ -7,3 +7,6 @@ SHOTS=dict(
  A=k('A',290,((-.10,-3.5,1.46),(-.06,0,1.10),46,(0,0,1.),2.3)),               # Luna's arch
  C=k('A',290,((.30,-1.9,1.20),(.0,0,.95),45,(0,0,.95),1.15)),                 # close: weight on top
  D=k('A',290,((.05,-3.0,1.50),(-.10,.1,1.20),46,(-.1,.1,1.2),2.0)))           # Bob pushes
+
+import sys; sys.path.insert(0,'pipeline/v4'); from framing import wide      # everybody whole in the picture (framing.py --fix)
+for n_,a_ in dict(X=(0.92, -0.07),C=(0.84, -0.1)).items(): SHOTS[n_]['cam']=wide(SHOTS[n_]['cam'],*a_)

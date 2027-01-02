@@ -7,3 +7,6 @@ SHOTS=dict(
  M=k('M',150,((-.5,-4.2,1.85),(-.10,.1,1.22),46,(0,.1,1.2),2.8)),              # Luna and the magnet
  C=k('C',255,((.10,-2.7,2.55),(0,-.22,.84),42,(0,-.2,.85),2.2)),               # from above: needle and compass
  B=k('C',255,((.45,-3.7,1.95),(-.42,0,1.40),44,(-.7,0,1.6),2.0)))              # Bob points north
+
+import sys; sys.path.insert(0,'pipeline/v4'); from framing import wide      # everybody whole in the picture (framing.py --fix)
+for n_,a_ in dict(X=(0.94, 0.0),P=(0.82, 0.11),M=(0.96, -0.05),C=(0.98, 0.2)).items(): SHOTS[n_]['cam']=wide(SHOTS[n_]['cam'],*a_)

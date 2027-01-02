@@ -8,3 +8,6 @@ SHOTS=dict(
  Q=k('Q',230,((.05,-3.5,1.54),(-.08,0,1.12),46,(-.1,0,1.05),2.35)),           # very steep
  C=k('Q',230,((.35,-2.0,1.34),(.06,0,.94),45,(.1,0,.9),1.25)),                # close race
  D=k('Q',230,((-.30,-2.7,1.54),(-.30,.1,1.26),46,(-.3,.1,1.3),1.8)))          # faces
+
+import sys; sys.path.insert(0,'pipeline/v4'); from framing import wide      # everybody whole in the picture (framing.py --fix)
+for n_,a_ in dict(X=(0.86, -0.09),B=(1.0, -0.02),C=(0.74, -0.16)).items(): SHOTS[n_]['cam']=wide(SHOTS[n_]['cam'],*a_)

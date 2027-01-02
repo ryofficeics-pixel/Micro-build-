@@ -7,3 +7,6 @@ SHOTS=dict(
  W=k('W',250,((.3,-5.2,1.95),(.05,0,1.28),48,(0,0,1.2),2.8)),                  # Luna's balloon; Bob covers his ears
  C=k('W',250,((.5,-2.6,1.05),(.02,0,.86),38,(0,-.3,.8),2.2)),                  # close: flame, water, soot
  B=k('W',250,((.45,-3.5,1.75),(-.72,0,1.38),42,(-1.0,0,1.6),2.0)))             # Bob leans in
+
+import sys; sys.path.insert(0,'pipeline/v4'); from framing import wide      # everybody whole in the picture (framing.py --fix)
+for n_,a_ in dict(X=(0.86, -0.01),A=(1.0, -0.01),W=(0.76, -0.03)).items(): SHOTS[n_]['cam']=wide(SHOTS[n_]['cam'],*a_)

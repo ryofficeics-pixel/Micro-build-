@@ -7,3 +7,6 @@ SHOTS=dict(
  C=k('P',190,((.35,-1.95,1.42),(.0,0,1.00),45,(0,0,.95),1.5)),               # close: down it goes
  S=k('Q',175,((.10,-3.1,1.58),(.16,0,1.18),46,(.1,0,1.2),2.2)),              # stuck
  D=k('Q',175,((-.35,-2.4,1.46),(.06,0,1.08),45,(0,0,1.),1.8)))               # slowly out
+
+import sys; sys.path.insert(0,'pipeline/v4'); from framing import wide      # everybody whole in the picture (framing.py --fix)
+for n_,a_ in dict(C=(0.72, 0.19),D=(0.9, 0.07)).items(): SHOTS[n_]['cam']=wide(SHOTS[n_]['cam'],*a_)

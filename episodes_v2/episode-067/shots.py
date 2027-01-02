@@ -7,3 +7,6 @@ SHOTS=dict(
  T=k('T',230,((-1.5,-3.4,1.95),(.04,0,1.28),43,(0,-.3,1.3),2.8)),               # one hour: the wire walks down
  C=k('C',230,((.55,-3.7,2.25),(-.52,0,1.58),43,(-.6,-.1,1.7),2.3)),             # Bob feels for the cut
  B=k('C',230,((.15,-3.9,2.0),(-.72,0,1.66),40,(-1.0,0,1.9),2.0)))               # Bob pushes, gives up
+
+import sys; sys.path.insert(0,'pipeline/v4'); from framing import wide      # everybody whole in the picture (framing.py --fix)
+for n_,a_ in dict(A=(0.98, -0.01),T=(0.92, 0.06)).items(): SHOTS[n_]['cam']=wide(SHOTS[n_]['cam'],*a_)

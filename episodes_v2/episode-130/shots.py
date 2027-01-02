@@ -8,3 +8,6 @@ SHOTS=dict(
  L=k('L',250,((-.10,-4.5,1.56),(-.08,0,1.30),46,(-.3,0,1.3),2.85)),           # Luna only lets go
  C=k('L',250,((-.62,-2.0,1.46),(-.68,0,1.38),48,(-.75,0,1.4),1.15)),          # close: just short of her nose
  D=k('L',250,((.10,-3.8,1.56),(-.14,.1,1.36),46,(-.2,.2,1.4),2.45)))          # both faces
+
+import sys; sys.path.insert(0,'pipeline/v4'); from framing import wide      # everybody whole in the picture (framing.py --fix)
+for n_,a_ in dict(X=(0.86, 0.1),A=(0.92, -0.06),L=(0.98, -0.03),D=(0.92, -0.04)).items(): SHOTS[n_]['cam']=wide(SHOTS[n_]['cam'],*a_)

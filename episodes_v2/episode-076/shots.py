@@ -7,3 +7,6 @@ SHOTS=dict(
  G=k('G',170,((.25,-5.0,2.0),(0,0,1.18),48,(0,0,1.1),2.8)),                   # magnet ping-pong
  F=k('F',250,((.35,-3.3,1.6),(-.20,0,1.18),43,(-.3,-.1,1.1),2.4)),            # he turns it over, clack
  B=k('F',250,((.55,-3.4,1.7),(-.48,0,1.38),43,(-.6,0,1.5),2.0)))              # caught
+
+import sys; sys.path.insert(0,'pipeline/v4'); from framing import wide      # everybody whole in the picture (framing.py --fix)
+for n_,a_ in dict(X=(0.8, 0.0),R=(1.0, -0.03),G=(0.9, -0.01),F=(0.92, -0.07)).items(): SHOTS[n_]['cam']=wide(SHOTS[n_]['cam'],*a_)

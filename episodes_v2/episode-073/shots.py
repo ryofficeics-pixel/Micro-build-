@@ -6,3 +6,6 @@ SHOTS=dict(
  L=k('C',285,((.55,-4.8,1.95),(-.30,0,1.25),48,(-.4,-.2,1.2),2.8)),            # Luna and the match
  C=k('C',285,((.55,-2.7,1.40),(.40,.2,1.26),42,(.5,0,1.15),2.2)),              # close: the gap closes, click
  B=k('C',285,((.55,-3.6,1.80),(1.02,0,1.46),42,(1.3,-.1,1.6),2.0)))            # Bob: it wasn't me
+
+import sys; sys.path.insert(0,'pipeline/v4'); from framing import wide      # everybody whole in the picture (framing.py --fix)
+for n_,a_ in dict(X=(0.84, 0.1),L=(0.9, -0.08),C=(1.0, -0.09)).items(): SHOTS[n_]['cam']=wide(SHOTS[n_]['cam'],*a_)

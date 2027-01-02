@@ -7,3 +7,6 @@ SHOTS=dict(
  W=k('W',150,((.35,-2.9,1.55),(.06,0,1.04),42,(0,-.2,1.0),2.3)),               # close: water over the lid
  O=k('O',225,((.5,-4.2,1.9),(-.15,0,1.24),47,(-.2,0,1.25),2.8)),               # it turns, it comes off
  B=k('O',225,((.5,-3.3,1.8),(-.28,0,1.44),42,(-.4,0,1.6),2.0)))                # Bob and his lid
+
+import sys; sys.path.insert(0,'pipeline/v4'); from framing import wide      # everybody whole in the picture (framing.py --fix)
+for n_,a_ in dict(X=(0.94, -0.05),T=(0.88, 0.09),W=(0.88, 0.09),O=(0.82, 0.11)).items(): SHOTS[n_]['cam']=wide(SHOTS[n_]['cam'],*a_)
