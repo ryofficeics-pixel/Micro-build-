@@ -128,7 +128,9 @@ def move(arm,boots,clip,start,N,x0=0,y0=0,heading=0.,speed=1.,floor=None,curl=(2
                 if w>.5: # toes stay on the ground while the heel rises
                     pass
                 for b in B[bl].children_recursive: P[b.name]=P[b.parent.name]@np.linalg.inv(mat(R0,T0,b.parent.name))@mat(R0,T0,b.name)
-            if hands: plant(P,hands(f),PALM,R0,T0,B,short)
+            hh=hands(f) if hands else {}
+            if hh: plant(P,hh,PALM,R0,T0,B,short)
+            clear(P,hh,R0,T0,B)
             out.append(P)
     if hands: print('  hands: farthest from their mark %.1f cm'%(max(short)*100))
     pit=[math.degrees(math.asin(np.clip((P['ball_'+s][:3,3]-P['foot_'+s][:3,3])@UP/np.linalg.norm(T0['ball_'+s]-T0['foot_'+s]),-1,1))-math.asin((T0['ball_'+s]-T0['foot_'+s])[2]/np.linalg.norm(T0['ball_'+s]-T0['foot_'+s]))) for f,P in enumerate(out) for s in 'lr' if flat[s][f]]; print('  planted sole pitch: median %.1f deg, 90%% within %.1f'%(np.median(pit),np.percentile(np.abs(pit),90)))
@@ -146,6 +148,30 @@ def plant(P,tgt,PALM,R0,T0,B,short):
         if L>Lm: d=d/L*Lm; L=Lm; tg=a+d
         e=d/L; pole=k-a; pole=pole-e*(pole@e); pole=nz(nz(pole)*min(1,np.linalg.norm(pole)/.04)+np.array([0,0,-.6])+nz(np.cross(e,UP))*(out if s=='r' else -out)); pole=nz(pole-e*(pole@e)); cs=(L1**2+L*L-L2**2)/(2*L1*L); kn=a+L1*(e*cs+pole*math.sqrt(max(0,1-cs*cs)))
         P[u][:3,:3]=r2(k-a,kn-a)@P[u][:3,:3]; new={l:(r2(w-k,tg-kn)@P[l][:3,:3],kn),h:(Rh@R0[h],tg)}
+        for n in sub:
+            if n in new: P[n]=np.eye(4); P[n][:3,:3],P[n][:3,3]=new[n]
+            else: P[n]=P[B[n].parent.name]@loc[n]
+CLEAR=True; HALF=(.20,.125,.13,.055)      # trunk + sleeve + half a forearm, for a 50 cm back: half width, half depth front and back, how far its middle lies before the spine
+def clear(P,tgt,R0,T0,B):
+    """arms that hold nothing stay outside the trunk: the captured person was slimmer and wore no vest. Elbows go sideways, hands forward; lengths are kept, hands keep their turn"""
+    if not CLEAR: return
+    sp=np.array([P[n][:3,3] for n in('pelvis','spine_01','spine_02','spine_03','neck_01')]); up=sp[-1]-sp[0]; H=np.linalg.norm(up); up=up/H; z_=(sp-sp[0])@up; lat=P['upperarm_l'][:3,3]-P['upperarm_r'][:3,3]; lat=nz(lat-up*(lat@up)); fw=np.cross(lat,up); k=H/.50; st=lambda a,b,x:(lambda t:t*t*(3-2*t))(min(1.,max(0.,(x-a)/(b-a))))
+    for s,sg in(('l',1.),('r',-1.)):
+        w=1.; 
+        if s in tgt: w=1-(tgt[s][3] if len(tgt[s])>3 else 1.)
+        if w<=.02: continue
+        u,l,h=('upperarm_'+s,'lowerarm_'+s,'hand_'+s); a=P[u][:3,3]; k0,w0=P[l][:3,3].copy(),P[h][:3,3].copy(); L1=np.linalg.norm(k0-a); L2=np.linalg.norm(w0-k0); e,q=k0.copy(),w0.copy(); tip=(P['middle_02_'+s][:3,3]-w0); moved=0.
+        for it in range(14):
+            de,dq=np.zeros(3),np.zeros(3); big=0.
+            for t in(0.,.25,.5,.75,1.,1.25):
+                p=e+(q-e)*t if t<=1 else q+tip*.8; r=p-sp[0]; z=r@up; c=np.array([np.interp(z,z_,(sp-sp[0])@v) for v in(lat,fw)]); x,y=(r@lat-c[0])/(HALF[0]*k),(r@fw-c[1]-HALF[3]*k); y=y/(HALF[1]*k if y>0 else HALF[2]*k); g=st(-.02,.12,z/H)*(1-st(.86,1.,z/H)); R=math.hypot(x,y)
+                if R>=1 or g<=0: continue
+                out_=(1-R)*g; fr=st(.1,.8,t); d=lat*sg*(1-fr)*HALF[0]*k+fw*fr*(HALF[1]*k) if y>-.5 or t<.5 else lat*sg*HALF[0]*k; d=d*out_; big=max(big,out_); te=max(0.,1-t); de+=d*te*.45; dq+=d*min(1.,t)*.45
+            if big<.01: break
+            e,q=e+de,q+dq; d=q-a; L=np.linalg.norm(d); Lm=(L1+L2)*.995; Li=abs(L1-L2)*1.05+.02; L_=min(Lm,max(Li,L)); q=a+d/L*L_; x_=(q-a)/L_; pole=e-a; pole=nz(pole-x_*(pole@x_)); cs=min(1.,max(-1.,(L1**2+L_**2-L2**2)/(2*L1*L_))); e=a+L1*(x_*cs+pole*math.sqrt(max(0.,1-cs*cs))); moved=1.
+        if not moved: continue
+        if w<1: e=k0+(e-k0)*w; e=a+nz(e-a)*L1; q=w0+(q-w0)*w; q=e+nz(q-e)*L2
+        sub=[b.name for b in B[u].children_recursive]; loc={n:np.linalg.inv(P[B[n].parent.name])@P[n] for n in sub}; Rh=P[h][:3,:3].copy(); P[u][:3,:3]=r2(k0-a,e-a)@P[u][:3,:3]; new={l:(r2(w0-k0,q-e)@P[l][:3,:3],e),h:(Rh,q)}
         for n in sub:
             if n in new: P[n]=np.eye(4); P[n][:3,:3],P[n][:3,3]=new[n]
             else: P[n]=P[B[n].parent.name]@loc[n]

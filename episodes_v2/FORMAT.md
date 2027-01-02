@@ -74,3 +74,5 @@ step, whoosh, pop, splash, thud, chime, hum (600 Hz at most, gain .3-.8), rustle
 
 ## Drawings (`diagram.html`)
 x 60-1020, y 420-1300, US spelling. Do not reuse names already declared in `dlib.js` (F X al at books chg cl dash disc line load play poly rect sec table arrow bg book head img init pop txt back IMG L S INK RED YEL GRN BLUE).
+
+- Arms: `pipeline/v3/mv.py clear()` keeps free arms outside the trunk; run `pipeline/v4/armcheck.py epNNN` after every solve (r below .7 on a visible arm = look at it). Something held in front of the body: stand beside it, not behind it, and give `hold` a 5th value (elbow out, 1.8-5).
