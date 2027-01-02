@@ -46,13 +46,13 @@ def set_(G):
     o=K.mesh('trail',fr[0],F(m),bm); K.anim(o,fr) if shot=='T' else None
     cu=K.mat('copper',(.85,.36,.16),rough=.20,metal=1); st=K.mat('steel',(.70,.70,.72),rough=.24,metal=1); Ld=LA if shot=='A' else .30
     c=[(-WX+.05*(1-math.cos(t)),0,-.05+.05*math.sin(t)) for t in np.linspace(0,math.pi/2,9)]; side=[(-WX,0,-Ld+u*(Ld-.06)) for u in np.linspace(0,1,10)]; half=side+c; pts=half+[(x,0,0) for x in np.linspace(-WX+.10,WX-.10,12)]+[(-x,0,z) for x,_,z in half[::-1]]; w=K.tube('wire',np.array(pts),RW,cu,12)
+    for f in TT: w.location=(0,0,t_(f)); w.keyframe_insert('location',frame=f)
     if shot=='A':      # wooden handles on both ends
         red=K.mat('red',(.70,.05,.03),rough=.35,coat=.4)
         for s in(-1,1):
             g=K.cyl(f'tog{s}',.036,.46,(0,0,0),red,(math.pi/2,0,0),.012,28)
             for f in TT: g.location=(s*(WX+.012),0,tog(f)); g.keyframe_insert('location',frame=f)
         return
-    for f in TT: w.location=(0,0,t_(f)); w.keyframe_insert('location',frame=f)
     # two hex nuts, 3 cm across, hang on the wire, flat beside the ice
     ro,ri,th=.40,.215,.24; n=12; V=[]; Fh=[]; an=np.linspace(0,2*np.pi,72,endpoint=False); hx=lambda a:ro*.866/np.cos((a+np.pi/6)%(np.pi/3)-np.pi/6)
     L=[(ri+.02,-th/2,0),(0,-th/2,-.045),(0,-th/2+.045,0),(0,th/2-.045,0),(0,th/2,-.045),(ri+.02,th/2,0),(ri,th/2-.02,0),(ri,-th/2+.02,0)]

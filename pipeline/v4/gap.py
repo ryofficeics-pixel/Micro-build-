@@ -1,6 +1,6 @@
 # gap.py EP T Who : smallest distance (cm of a 1.75 m person) from forearm/hand line to the body skin, chest-down; needs about 6 (arm 4 + vest 2)
 import sys,os,numpy as np,bpy; from scipy.spatial import cKDTree
-S=os.environ['MB_V2_WORK']+'/v4/'; sys.path[:0]=['pipeline/v4','pipeline/v3','pipeline/v2']
+S=os.environ['MB_V2_WORK']+'/v4/'; V=os.environ['MB_V2_WORK']+'/v3/'; sys.path[:0]=['pipeline/v4','pipeline/v3','pipeline/v2']
 e,t,w=sys.argv[1:4]; z=np.load(S+f'ep{e}/perf_{t}.npz',allow_pickle=True); N=[str(x) for x in z[w+'_names']]; low=[n.lower() for n in N]; I=low.index; M=z[w+'_pose'][int(z['PRE']):].astype(float)
 bpy.ops.wm.open_mainfile(filepath=V+f'{w}.d.blend'); a=bpy.data.objects[w]; R={b.name:np.array(a.matrix_world@b.matrix_local) for b in a.data.bones}
 body=bpy.data.objects[w+'.body']
