@@ -1,39 +1,13 @@
 {
- "dur": 43.2,
+ "dur": 47.567,
  "out": "MICRO_BUILD_EP046.mp4",
  "shots": [
   [
    "r",
    "fn",
-   "A",
-   1,
-   87,
-   [
-    1.0,
-    1.07,
-    0.5,
-    0.45
-   ]
-  ],
-  [
-   "r",
-   "fn",
-   "W",
-   100,
-   98,
-   [
-    1.0,
-    1.07,
-    0.5,
-    0.45
-   ]
-  ],
-  [
-   "r",
-   "fn",
    "X",
-   16,
-   130,
+   14,
+   103,
    [
     1.0,
     1.07,
@@ -44,9 +18,35 @@
   [
    "r",
    "fn",
-   "C",
-   60,
-   120,
+   "B",
+   24,
+   140,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "G",
+   14,
+   163,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "M",
+   105,
+   96,
    [
     1.0,
     1.07,
@@ -59,14 +59,14 @@
    "diag",
    "D",
    1,
-   780
+   864
   ],
   [
    "r",
    "fn",
-   "X",
-   100,
-   81,
+   "L",
+   24,
+   61,
    [
     1.0,
     1.07,
@@ -104,24 +104,104 @@
  "vo": [
   [
    0.18,
-   "Can you hear church bells in a spoon?",
+   "Luna hears church bells. But where are they?",
    [
     [
-     "CHURCH BELLS",
+     "LUNA HEARS",
      0
     ],
     [
-     "IN A SPOON?",
+     "CHURCH BELLS.",
+     0
+    ],
+    [
+     "BUT WHERE?",
      1
     ]
    ]
   ],
   [
-   3.259,
-   "Tap it. All you hear is a little clink.",
+   3.62,
+   "Bob only hears a tiny clink. Bells? What bells?",
    [
     [
-     "TAP IT.",
+     "BOB ONLY HEARS",
+     0
+    ],
+    [
+     "A TINY CLINK.",
+     0
+    ],
+    [
+     "WHAT BELLS?",
+     1
+    ]
+   ]
+  ],
+  [
+   8.284,
+   "So they swap. The ends of the string go on his ears. Luna pokes the spoon.",
+   [
+    [
+     "SO THEY SWAP.",
+     0
+    ],
+    [
+     "THE STRING GOES",
+     1
+    ],
+    [
+     "ON HIS EARS.",
+     0
+    ]
+   ]
+  ],
+  [
+   13.716,
+   "Whoa! Now Bob hears the bells!",
+   [
+    [
+     "WHOA!",
+     0
+    ],
+    [
+     "NOW HE HEARS",
+     1
+    ],
+    [
+     "THE BELLS!",
+     0
+    ]
+   ]
+  ],
+  [
+   16.883,
+   "So where are the bells? It's the spoon! One poke, and it shakes for a long time.",
+   [
+    [
+     "IT'S THE SPOON!",
+     0
+    ],
+    [
+     "ONE POKE:",
+     0
+    ],
+    [
+     "IT KEEPS SHAKING.",
+     1
+    ]
+   ]
+  ],
+  [
+   22.815,
+   "But it's thin. It slips through the air, and hardly pushes it. So you hear just a clink.",
+   [
+    [
+     "BUT IT'S THIN.",
+     0
+    ],
+    [
+     "IT HARDLY PUSHES AIR.",
      0
     ],
     [
@@ -131,163 +211,65 @@
    ]
   ],
   [
-   6.526,
-   "But watch the beads. The left cup is tied to the spoon.",
+   29.199,
+   "The string is different. It carries the shaking straight to your ears. Deep notes too.",
    [
     [
-     "WATCH THE BEADS.",
+     "THE STRING CARRIES IT",
      0
     ],
     [
-     "THE LEFT CUP IS",
-     1
-    ],
-    [
-     "TIED TO THE SPOON.",
-     0
-    ]
-   ]
-  ],
-  [
-   10.855,
-   "The other cup only has air. Nothing moves.",
-   [
-    [
-     "THE OTHER CUP",
+     "STRAIGHT TO YOUR EARS.",
      0
     ],
     [
-     "ONLY HAS AIR.",
-     0
-    ],
-    [
-     "NOTHING MOVES.",
+     "DEEP NOTES TOO.",
      1
     ]
    ]
   ],
   [
-   14.65,
-   "Here's why. A tapped spoon shakes for a long time.",
+   34.614,
+   "And it's fast. From the spoon to your ears in less than one thousandth of a second.",
    [
     [
-     "HERE'S WHY.",
+     "SPOON TO EAR:",
      0
     ],
     [
-     "A TAPPED SPOON",
-     0
-    ],
-    [
-     "KEEPS SHAKING.",
-     1
-    ]
-   ]
-  ],
-  [
-   18.284,
-   "But it's thin. It slips through the air, and hardly pushes it.",
-   [
-    [
-     "BUT IT'S THIN.",
-     0
-    ],
-    [
-     "IT HARDLY",
+     "UNDER 1/1000",
      1
     ],
     [
-     "PUSHES THE AIR.",
+     "OF A SECOND.",
      0
     ]
    ]
   ],
   [
-   21.858,
-   "In the air, the sound also spreads out in all directions.",
+   39.972,
+   "Try it. Tie a spoon to a string, hold the ends on your ears, and tap it.",
    [
     [
-     "IN THE AIR,",
+     "TRY IT:",
      0
-    ],
-    [
-     "SOUND SPREADS",
-     0
-    ],
-    [
-     "EVERYWHERE.",
-     1
-    ]
-   ]
-  ],
-  [
-   25.481,
-   "The string is pulled along by the spoon, and leads the shaking straight to the cup.",
-   [
-    [
-     "THE STRING IS",
-     0
-    ],
-    [
-     "PULLED ALONG.",
-     0
-    ],
-    [
-     "STRAIGHT TO",
-     1
-    ],
-    [
-     "THE CUP.",
-     0
-    ]
-   ]
-  ],
-  [
-   29.843,
-   "Now put that string to your ears. The deep notes arrive too. Like a bell.",
-   [
-    [
-     "STRING TO YOUR EARS:",
-     0
-    ],
-    [
-     "THE DEEP NOTES",
-     0
-    ],
-    [
-     "ARRIVE TOO.",
-     0
-    ],
-    [
-     "LIKE A BELL.",
-     1
-    ]
-   ]
-  ],
-  [
-   35.24,
-   "Try it. Tie a spoon to a string. Hold the ends against your ears, and tap.",
-   [
-    [
-     "TRY IT.",
-     1
     ],
     [
      "SPOON ON A STRING,",
      0
     ],
     [
-     "ENDS AT YOUR EARS.",
+     "ENDS ON YOUR EARS.",
      0
     ],
     [
-     "THEN TAP.",
+     "TAP IT.",
      1
     ]
    ]
   ],
   [
-   40.979,
+   45.846,
    "What else could you ring?",
    [
     [
@@ -305,67 +287,180 @@
  "fx": [
   [
    "chime",
-   1.167,
+   0.733,
    {
-    "f": 523,
-    "g": 0.5
-   }
-  ],
-  [
-   "whoosh",
-   2.9,
-   {}
-  ],
-  [
-   "chime",
-   3.767,
-   {
-    "f": 523,
-    "g": 0.6
-   }
-  ],
-  [
-   "whoosh",
-   6.167,
-   {}
-  ],
-  [
-   "chime",
-   6.833,
-   {
-    "f": 523,
-    "g": 0.6
+    "f": 196,
+    "g": 0.75,
+    "d": 2.8
    }
   ],
   [
    "chime",
-   9.833,
+   0.743,
    {
-    "f": 523,
-    "g": 0.6
+    "f": 311,
+    "g": 0.45,
+    "d": 2.4
+   }
+  ],
+  [
+   "chime",
+   0.753,
+   {
+    "f": 147,
+    "g": 0.5,
+    "d": 3.0
+   }
+  ],
+  [
+   "chime",
+   3.267,
+   {
+    "f": 196,
+    "g": 0.75,
+    "d": 2.8
+   }
+  ],
+  [
+   "chime",
+   3.277,
+   {
+    "f": 311,
+    "g": 0.45,
+    "d": 2.4
+   }
+  ],
+  [
+   "chime",
+   3.287,
+   {
+    "f": 147,
+    "g": 0.5,
+    "d": 3.0
    }
   ],
   [
    "whoosh",
-   10.5,
+   3.433,
    {}
   ],
   [
    "chime",
-   12.7,
+   3.833,
    {
-    "f": 523,
-    "g": 0.6
+    "f": 620,
+    "g": 0.28,
+    "d": 0.5
+   }
+  ],
+  [
+   "chime",
+   6.367,
+   {
+    "f": 620,
+    "g": 0.28,
+    "d": 0.5
    }
   ],
   [
    "whoosh",
-   14.5,
+   8.1,
+   {}
+  ],
+  [
+   "chime",
+   9.167,
+   {
+    "f": 196,
+    "g": 0.75,
+    "d": 2.8
+   }
+  ],
+  [
+   "chime",
+   9.177,
+   {
+    "f": 311,
+    "g": 0.45,
+    "d": 2.4
+   }
+  ],
+  [
+   "chime",
+   9.187,
+   {
+    "f": 147,
+    "g": 0.5,
+    "d": 3.0
+   }
+  ],
+  [
+   "chime",
+   11.7,
+   {
+    "f": 196,
+    "g": 0.75,
+    "d": 2.8
+   }
+  ],
+  [
+   "chime",
+   11.71,
+   {
+    "f": 311,
+    "g": 0.45,
+    "d": 2.4
+   }
+  ],
+  [
+   "chime",
+   11.72,
+   {
+    "f": 147,
+    "g": 0.5,
+    "d": 3.0
+   }
+  ],
+  [
+   "whoosh",
+   13.533,
+   {}
+  ],
+  [
+   "chime",
+   14.1,
+   {
+    "f": 196,
+    "g": 0.75,
+    "d": 2.8
+   }
+  ],
+  [
+   "chime",
+   14.11,
+   {
+    "f": 311,
+    "g": 0.45,
+    "d": 2.4
+   }
+  ],
+  [
+   "chime",
+   14.12,
+   {
+    "f": 147,
+    "g": 0.5,
+    "d": 3.0
+   }
+  ],
+  [
+   "whoosh",
+   16.733,
    {}
   ],
   [
    "whoosh",
-   18.134,
+   22.665,
    {
     "d": 0.6,
     "g": 0.8
@@ -373,7 +468,7 @@
   ],
   [
    "whoosh",
-   21.708,
+   29.049,
    {
     "d": 0.6,
     "g": 0.8
@@ -381,7 +476,7 @@
   ],
   [
    "whoosh",
-   25.331,
+   34.464,
    {
     "d": 0.6,
     "g": 0.8
@@ -389,7 +484,7 @@
   ],
   [
    "whoosh",
-   29.693,
+   39.822,
    {
     "d": 0.6,
     "g": 0.8
@@ -397,24 +492,36 @@
   ],
   [
    "whoosh",
-   35.09,
-   {
-    "d": 0.6,
-    "g": 0.8
-   }
-  ],
-  [
-   "whoosh",
-   40.5,
+   45.533,
    {}
   ],
   [
    "chime",
-   41.367,
+   45.933,
    {
-    "f": 523,
-    "g": 0.5
+    "f": 196,
+    "g": 0.75,
+    "d": 2.8
+   }
+  ],
+  [
+   "chime",
+   45.943,
+   {
+    "f": 311,
+    "g": 0.45,
+    "d": 2.4
+   }
+  ],
+  [
+   "chime",
+   45.953,
+   {
+    "f": 147,
+    "g": 0.5,
+    "d": 3.0
    }
   ]
- ]
+ ],
+ "capy": {}
 }

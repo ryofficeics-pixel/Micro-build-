@@ -17,7 +17,7 @@ Uploads: 2 a day; Ep 31 about 15 January 2027. Stay ahead of them.
 | 43 | Shadow size | A giant behind Bob: his own shadow. Luna walks the flashlight back and forth; Bob flexes | done 2027-01-02 |
 | 44 | Water glass xylophone | Bob can't play a song on four equal glasses; with water he and Luna are a band | done 2027-01-02 |
 | 45 | Bottle flute | Bob blows into his bottle: nothing. Luna blows across hers and it sings; then Bob's sings too, lower | done 2027-01-02 |
-| 46 | Spoon bell | Luna hears church bells through a string, Bob only a clink; they swap places | in work |
+| 46 | Spoon bell | Luna hears church bells through a string, Bob only a clink; they swap places | done 2027-01-02 |
 | 48 | Two metronomes | Bob conducts three metronomes, nobody follows; Luna puts their board on cans and they agree | in work |
 | 50 | Hover disc (was dry ice puck) | Bob shoves a jar lid with a bottle neck on it: it stops dead, every time. Luna puts a balloon on the neck; the air leaks out under the lid, it rides on a film of air, and the two of them pass it to and fro like an air hockey puck | in work |
 | 53 | Paper plane | Bob throws a sheet of paper as hard as he can: it flips, stalls and flops down in front of him. Luna folds the same sheet and throws it: it sails right across the desk, so low over Bob that he has to duck | in work |
