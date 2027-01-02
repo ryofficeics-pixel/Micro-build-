@@ -35,6 +35,7 @@ for T_ in TAKES.values():
     for c in T_['cast'].values(): c['keys']=yw(c['keys'],33)
 bn=((-1.2,-6.4,4.2),(0,-.2,1.5),300)
 SHOTS={s:dict(N=NS[s],who=['Bob','Luna'],bounce=bn) for s in TAKES}
+SHOTS['T']['cast']=dict(Bob=('ep067:T',(-1.068-.05,.008,0,0),0),Luna=('ep067:T',(1.047+.15,.068,0,0),0))      # both stand back: the nuts (out to x .815) pass free of hands and bellies
 def set_(G):
     K=Kit(G); shot=G['shot']; K.park(); TT=range(K.F0,K.F0+K.T); wd=K.wood('stand',(.45,.27,.13),(.70,.48,.27),axis=2,rough=.5); wx=K.wood('step',(.45,.27,.13),(.70,.48,.27),axis=0,rough=.5); t_=lambda f:top(shot,f)
     for d in(-1,1): K.box(f'post{d}',(2*HX-.16,HY-.16,Z0),(0,d*(HY/2+.10),Z0/2),wd,.03); K.box(f'step{d}',(.86,1.0,HP),(d*1.28,.03,HP/2),wx,.03)
