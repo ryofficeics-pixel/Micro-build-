@@ -59,7 +59,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 51 | Hair dryer ball | What keeps the ball floating in the air? | Fast air curves round a ball and holds it | done (44.4 s, 20.0 MB) |
 | 52 | Paper strip lift | Can blowing down make paper rise? | Moving air turned by a surface gives lift | done (44.1 s, 20.0 MB) |
 | 53 | Paper plane | Bob throws it as hard as he can. Why won't a flat sheet fly? | Centre of mass ahead of centre of lift | done (48.4 s, 9.6 MB) |
-| 54 | Paper helicopter | How does a leaf land softly? | Autorotation | done (46.0 s, 20.0 MB) |
+| 54 | Paper helicopter | Yikes! How can Luna make this paper fall slowly? | Autorotation | done (46.2 s, 9.5 MB) |
 | 55 | Balloon rocket | Can a balloon become a rocket? | Action and reaction | done (43.7 s, 20.0 MB) |
 | 56 | Steel boat | How can metal float? | Displaced water: shape beats material | done (44.1 s, 20.0 MB) |
 | 57 | Salt and egg | Can salt lift an egg? | Denser liquid, more buoyancy | done (45.4 s, 19.8 MB) |
