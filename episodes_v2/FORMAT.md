@@ -43,7 +43,7 @@ Episode list: `PLAN.md`.
 ## Making an episode (Eps 8-30 workflow)
 1. `episodes_v2/episode-NNN/`: `stage.py` (props, `SHOTS`, faces), `shots.py` (cameras), `edit_spec.py` (lines, shot order), `diagram.html` (one drawing per explainer line), `README.md` (what is calculated, what is only chosen).
 2. Reuse solved takes with `cast={'Bob':('ep005:K',(x,y,z,turn),0)}`. A 4th value `'grip'` pins his hands; `carry=` moves someone with an object. A take shorter than the scene eases back through itself.
-3. Prefer standing cameras: `lock=(first,last)` plus `lock_objs` renders one background plate and only the moving box. The slow push-in is added in `finish.py`.
+3. Prefer standing cameras: `lock=(first,last)` plus `lock_objs` renders one background plate and only the moving box. The slow push-in is added in `finish.py`. A locked shot ignores camera movement: it stands still at `cam(middle frame)`. Something that travels must fit into one still picture, so let it come towards the lens rather than cross the frame.
 4. Glass and water: put profiles through `props.tight()`. Without the extra edge points, smooth shading turns straight glass walls black. Set `visible_shadow=False` on clear glass.
 5. Narration: `pipeline/v4/vobatch.py` (TTS venv, 8-10 lines per pass, nothing else running), then `vo.py`. One line at a time beside a render takes minutes per line.
 6. `pipeline/v4/run/ready.sh NNN` lays out, draws and audio-checks; `need.py` lists lines too long for their shot. `master2.sh` then builds, renders, finishes and cleans up in episode order.
