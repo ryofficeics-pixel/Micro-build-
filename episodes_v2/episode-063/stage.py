@@ -54,7 +54,7 @@ rest=lambda f:(yb(f)+.70)/.86      # 1 = broom near her, 0 = pushed out
 def top_hand(f): h=head(f); y=.54+.02*rest(f); return np.array([XS,y,h[2]+math.sqrt((LG-.25*rest(f))**2-(y-h[1])**2)])      # the grip slides a little, always in front of her
 def stick(f): h=head(f); d=top_hand(f)-h; n=np.linalg.norm(d); return h,d/n,n
 def sweep(f,Sm):
-    h,v,n=stick(f); w=1.; return {'l':(h+v*(n-.13-.11*rest(f))+[0,.03,0],(-.8,-.1,.35),(.1,-.6,-.8),w),'r':(h+v*n+[0,.03,0],(.8,-.1,.35),(-.1,-.6,-.8),w)}
+    h,v,n=stick(f); w=1.; return {'l':(h+v*(n-.13-.11*rest(f))+[0,.03,0],(-.8,-.1,.35),(.1,-.6,-.8),w),'r':(h+v*n+[0,.03,0],(.8,-.1,.35),(-.1,-.6,-.8),1-sm(100,116,f))}      # after the last stroke one hand keeps the broom
 # the ice: size, x, y at the start, which stroke takes it
 SZ=.32; CU=[(.96,-.10,0),(1.33,-.16,0),(1.66,-.08,0),(1.10,-.14,1),(1.50,-.10,1)]; EDGE=-.74; rn=np.random.default_rng(7); RT=rn.uniform(-.5,.5,(5,3))
 def falls():
