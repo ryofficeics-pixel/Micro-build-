@@ -30,6 +30,39 @@ def look(base,keys,wide,neck=.4,lift=0,hips=0,chest=0):      # chest: opens a ro
         if n not in wt or not keys: return None
         y,p,r=[math.radians(q)*wt[n] for q in keys(f-SET)]; S_=np.cross(base,UP); return rv(UP,y)@rv(S_,p)@rv(base,r)
     return a
+def steady(hold,T,SET,SM,span=13):
+    """a hold that jumps from one gesture to the next within a frame is led over in half a second (the jump is kept as an offset that fades away)"""
+    res={}; at=lambda f:SM[min(max(0,f+SET-1),len(SM)-1)]
+    def arr(v): return np.concatenate([np.asarray(v[0],float),nz(np.asarray(v[1],float)),nz(np.asarray(v[2],float)),[float(v[3]) if len(v)>3 else 1.]])
+    def fill():
+        off={}; last={}; prev={}; jumps=[]
+        for f in range(1-SET-2,T-SET+3):
+            o={}; h=hold(f,at(f)) or {}
+            for s_ in 'lr':
+                v=h.get(s_); a_=arr(v) if v else np.concatenate([last[s_][:9],[0.]]) if s_ in last else None
+                if a_ is None: continue
+                if s_ in prev:
+                    d=a_-prev[s_]; w_=max(a_[9],prev[s_][9]); bad=(np.linalg.norm(d[:3])>.10 and w_>.25 and min(a_[9],prev[s_][9])>.02) or abs(d[9])>.25
+                    if bad: off[s_]=(last[s_]-a_,f); jumps.append((s_,f))
+                prev[s_]=a_; b_=a_.copy()
+                if s_ in off:
+                    D_,f_=off[s_]; t=(f-f_+1)/span
+                    if t<1: b_=a_+D_*(1-t*t*(3-2*t))
+                    else: del off[s_]
+                last[s_]=b_; e=tuple(v[4:]) if v else ()
+                if v or b_[9]>.001: o[s_]=(tuple(b_[:3]),tuple(b_[3:6]),tuple(b_[6:9]),float(np.clip(b_[9],0,1)))+e
+            res[f]=o
+        return jumps
+    J_=fill()
+    if not J_: return hold
+    print('  led over jumps of the hands at',J_)
+    def g(f,Sm):
+        base=hold(f,Sm) or {}; z=hold(f,at(f)) or {}; o=dict(base); r_=res.get(f,{})      # the mark may follow the shoulders: only the offset is added
+        for s_,v in r_.items():
+            if s_ in base: a_,z_=arr(base[s_]),arr(z[s_]); q=a_+np.concatenate([np.asarray(v[0])-z_[:3],np.asarray(v[1])-z_[3:6],np.asarray(v[2])-z_[6:9],[v[3]-z_[9]]]); o[s_]=(tuple(q[:3]),tuple(nz(q[3:6])),tuple(nz(q[6:9])),float(np.clip(q[9],0,1)))+tuple(base[s_][4:])
+            else: o[s_]=v
+        return o
+    return g
 def reach_sway(P,i,hold,again,kw,most=.11):
     """a hand that cannot reach its mark, or whose mark is right at the belly: the body shifts its weight that way, feet stay where they are (as people do)"""
     T_=len(P); S0=np.array(kw.get('sway',np.zeros((T_,3))),float); add=np.zeros((T_,3)); first=None
@@ -84,8 +117,8 @@ for nm,c in TK['cast'].items():
         fw_=np.cross(ac,UP)
         P,i=move(arm,bo,cl_,c['start'],T,floor=mk(c.get('floor')),hands=lambda f:{s:(Sm[f]+fw_[f]*a_+ac[f]*g_*k+UP*u_,UP*.9+fw_[f]*.25,fw_[f]) for s,k in(('l',1),('r',-1))},**kw)
     if c.get('hold'):      # hands on anything: hold(f, shoulders)->{'l':(palm point, finger direction, palm normal[, weight 0..1])}, f in take frames; 0 hands the arm back to the capture
-        Sm=gf(np.array([(Q['upperarm_l'][:3,3]+Q['upperarm_r'][:3,3])/2 for Q in P]),3,axis=0); P,i=move(arm,bo,cl_,c['start'],T,floor=mk(c.get('floor')),hands=lambda f:c['hold'](f-SET+1,Sm[f]),**kw)
-        if not c.get('sway_off'): P,i=reach_sway(P,i,lambda f:c['hold'](f-SET+1,Sm[f]),lambda: move(arm,bo,cl_,c['start'],T,floor=mk(c.get('floor')),hands=lambda f:c['hold'](f-SET+1,Sm[f]),**kw),kw)
+        Sm=gf(np.array([(Q['upperarm_l'][:3,3]+Q['upperarm_r'][:3,3])/2 for Q in P]),3,axis=0); c['hold']=steady(c['hold'],T,SET,Sm); P,i=move(arm,bo,cl_,c['start'],T,floor=mk(c.get('floor')),hands=lambda f:c['hold'](f-SET+1,Sm[f]),**kw)
+        if not c.get('sway_off'): P,i=reach_sway(P,i,lambda f:{s_:v for s_,v in (c['hold'](f-SET+1,Sm[f]) or {}).items() if np.linalg.norm(np.asarray(v[0])-np.asarray((c['hold'](f-SET+1,Sm[f]+[.1,0,0]) or {}).get(s_,v)[0]))<.02},lambda: move(arm,bo,cl_,c['start'],T,floor=mk(c.get('floor')),hands=lambda f:c['hold'](f-SET+1,Sm[f]),**kw),kw)
     if c.get('at'):      # hang the whole take on a point: mean pelvis position in the first second
         o_=np.mean([Q['pelvis'][:3,3] for Q in P[SET:SET+30]],0)
         for Q in P:

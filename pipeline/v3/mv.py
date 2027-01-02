@@ -132,9 +132,13 @@ def move(arm,boots,clip,start,N,x0=0,y0=0,heading=0.,speed=1.,floor=None,curl=(2
             if hh: plant(P,hh,PALM,R0,T0,B,short)
             clear(P,hh,R0,T0,B)
             out.append(P)
+    still_elbows(out,B)
     if hands: print('  hands: farthest from their mark %.1f cm'%(max(short)*100))
     pit=[math.degrees(math.asin(np.clip((P['ball_'+s][:3,3]-P['foot_'+s][:3,3])@UP/np.linalg.norm(T0['ball_'+s]-T0['foot_'+s]),-1,1))-math.asin((T0['ball_'+s]-T0['foot_'+s])[2]/np.linalg.norm(T0['ball_'+s]-T0['foot_'+s]))) for f,P in enumerate(out) for s in 'lr' if flat[s][f]]; print('  planted sole pitch: median %.1f deg, 90%% within %.1f'%(np.median(pit),np.percentile(np.abs(pit),90)))
     print('  correction to captured feet: median %.1f cm, max %.1f cm; hips lowered max %.1f cm'%(np.median(fix)*100,max(fix)*100,need.max()*100)); return out,dict(con=con,k=k,pel=pel)
+def around(P,s,p0,p1,w):
+    """the way of a hand to its mark (e.g. from the hip up to the ears) leads round the shoulder in front, not through it: right at the shoulder the elbow would have to snap over"""
+    a=P['upperarm_'+s][:3,3]; d=p1-p0; t=min(1.,max(0.,(a-p0)@d/(d@d+1e-9))); m=np.linalg.norm(p0+d*t-a); lat=nz((P['upperarm_l'][:3,3]-P['upperarm_r'][:3,3])*[1,1,0]); fw=np.cross(lat,UP); return p0+d*w+nz(fw*.85+lat*(.5 if s=='l' else -.5))*max(0.,.32-m)*4*w*(1-w)
 def plant(P,tgt,PALM,R0,T0,B,short):
     """two-bone arm solve: palm flat on a surface point, elbow stays on its captured side; fingers keep their curl"""
     for s,(pt,fin,nor,*wt) in tgt.items():      # 4th value 0..1: how firmly the palm is on its mark (0: the captured arm)
@@ -143,7 +147,7 @@ def plant(P,tgt,PALM,R0,T0,B,short):
         u,l,h=('upperarm_'+s,'lowerarm_'+s,'hand_'+s); sub=[b.name for b in B[u].children_recursive]; loc={n:np.linalg.inv(P[B[n].parent.name])@P[n] for n in sub}
         m0=nz(T0['middle_01_'+s]-T0[h]); pa=nz(T0['index_01_'+s]-T0['pinky_01_'+s]); n0=nz(np.cross(m0,pa)); th=T0['thumb_03_'+s]-T0['index_01_'+s]; n0=n0*np.sign(n0@th)       # palm side at rest
         Rh=frame(np.asarray(fin,float),np.asarray(nor,float))@frame(m0,n0).T; tg=np.asarray(pt,float)-Rh@m0*.55*np.linalg.norm(T0['middle_01_'+s]-T0[h])-nz(nor)*.022
-        if wt<1: c0=Ro.from_matrix(orth(P[h][:3,:3]@R0[h].T)); Rh=(c0*Ro.from_rotvec((c0.inv()*Ro.from_matrix(orth(Rh))).as_rotvec()*wt)).as_matrix(); tg=P[h][:3,3]*(1-wt)+tg*wt
+        if wt<1: c0=Ro.from_matrix(orth(P[h][:3,:3]@R0[h].T)); Rh=(c0*Ro.from_rotvec((c0.inv()*Ro.from_matrix(orth(Rh))).as_rotvec()*wt)).as_matrix(); tg=around(P,s,P[h][:3,3].copy(),tg,wt)
         a=P[u][:3,3]; k=P[l][:3,3].copy(); w=P[h][:3,3].copy(); L1=np.linalg.norm(T0[l]-T0[u]); L2=np.linalg.norm(T0[h]-T0[l]); d=tg-a; L=np.linalg.norm(d); Lm=(L1+L2)*.995; short.append(max(0,L-Lm)*(wt>.9))
         if L>Lm: d=d/L*Lm; L=Lm; tg=a+d
         e=d/L; pole=k-a; pole=pole-e*(pole@e); pole=nz(nz(pole)*min(1,np.linalg.norm(pole)/.04)+np.array([0,0,-.6])+nz(np.cross(e,UP))*(out if s=='r' else -out)); pole=nz(pole-e*(pole@e)); cs=(L1**2+L*L-L2**2)/(2*L1*L); kn=a+L1*(e*cs+pole*math.sqrt(max(0,1-cs*cs)))
@@ -173,5 +177,25 @@ def clear(P,tgt,R0,T0,B):
         for n in sub:
             if n in new: P[n]=np.eye(4); P[n][:3,:3],P[n][:3,3]=new[n]
             else: P[n]=P[B[n].parent.name]@loc[n]
+def still_elbows(Ps,B,lim=.05,sg=4.,span=14):
+    """an elbow that snaps over within a frame or two (the arm solve changed sides) swings over in about half a second instead; shoulders and hands stay exactly where they are"""
+    F=len(Ps)
+    if F<30: return
+    for s in 'lr':
+        u,l,h=('upperarm_'+s,'lowerarm_'+s,'hand_'+s); a,k,w=(np.array([P[n][:3,3] for P in Ps]) for n in(u,l,h))
+        for _ in range(3):
+            r=k-(a+w)/2; acc=np.zeros(F); acc[1:-1]=np.linalg.norm(r[2:]-2*r[1:-1]+r[:-2],axis=1); hot=acc>lim
+            if not hot.any(): break
+            m=np.zeros(F)
+            for j in np.flatnonzero(hot): m=np.maximum(m,np.clip(1.6-np.abs(np.arange(F)-j)/span*1.6,0,1))
+            m=m*m*(3-2*m); x=w-a; L=np.linalg.norm(x,axis=1)[:,None]; x=x/L; c=((k-a)*x).sum(1)[:,None]; pr=k-a-x*c; R=np.linalg.norm(pr,axis=1)[:,None]; q=gf(pr,sg,axis=0); q=q-x*(q*x).sum(1)[:,None]; n=np.linalg.norm(q,axis=1)[:,None]; q=pr/(R+1e-9)*(1-m[:,None])+q/(n+1e-9)*m[:,None]; q=q/(np.linalg.norm(q,axis=1)[:,None]+1e-9); k=a+x*c+q*R
+        sub=[b.name for b in B[u].children_recursive]
+        for P,k1 in zip(Ps,k):
+            k0=P[l][:3,3].copy()
+            if np.linalg.norm(k1-k0)<1e-4: continue
+            a0,w0=P[u][:3,3],P[h][:3,3].copy(); loc={n:np.linalg.inv(P[B[n].parent.name])@P[n] for n in sub}; Rh=P[h][:3,:3].copy(); P[u][:3,:3]=r2(k0-a0,k1-a0)@P[u][:3,:3]; new={l:(r2(w0-k0,w0-k1)@P[l][:3,:3],k1),h:(Rh,w0)}
+            for n in sub:
+                if n in new: P[n]=np.eye(4); P[n][:3,:3],P[n][:3,3]=new[n]
+                else: P[n]=P[B[n].parent.name]@loc[n]
 def mat(R0,T0,n): M=np.eye(4); M[:3,:3]=R0[n]; M[:3,3]=T0[n]; return M
 def J(poses): return lambda n:np.array([P[n][:3,3] for P in poses])
