@@ -1,13 +1,39 @@
 {
- "dur": 43.733,
+ "dur": 49.0,
  "out": "MICRO_BUILD_EP055.mp4",
  "shots": [
   [
    "r",
    "fn",
-   "A",
-   22,
-   61,
+   "X",
+   26,
+   105,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "P",
+   18,
+   142,
+   [
+    1.0,
+    1.07,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "G",
+   34,
+   94,
    [
     1.0,
     1.07,
@@ -19,8 +45,8 @@
    "r",
    "fn",
    "W",
-   1,
-   128,
+   40,
+   80,
    [
     1.0,
     1.07,
@@ -31,35 +57,9 @@
   [
    "r",
    "fn",
-   "C",
-   22,
-   87,
-   [
-    1.0,
-    1.07,
-    0.5,
-    0.45
-   ]
-  ],
-  [
-   "r",
-   "fn",
-   "X",
-   34,
-   99,
-   [
-    1.0,
-    1.07,
-    0.5,
-    0.45
-   ]
-  ],
-  [
-   "r",
-   "fn",
-   "A",
+   "L",
    84,
-   70,
+   56,
    [
     1.0,
     1.07,
@@ -72,14 +72,14 @@
    "diag",
    "D",
    1,
-   796
+   915
   ],
   [
    "r",
    "fn",
-   "W",
-   26,
-   71,
+   "G",
+   60,
+   78,
    [
     1.0,
     1.07,
@@ -117,124 +117,114 @@
  "vo": [
   [
    0.18,
-   "Can a balloon become a rocket?",
+   "Bob only lets go. So what pushes this balloon?",
    [
     [
-     "CAN A BALLOON",
+     "BOB ONLY LETS GO.",
      0
     ],
     [
-     "BECOME A ROCKET?",
-     1
-    ]
-   ]
-  ],
-  [
-   2.255,
-   "Two balloons on two strings. The blue one is tied shut.",
-   [
-    [
-     "TWO BALLOONS,",
-     0
-    ],
-    [
-     "TWO STRINGS.",
-     0
-    ],
-    [
-     "BLUE IS TIED SHUT.",
-     1
-    ]
-   ]
-  ],
-  [
-   6.521,
-   "The red one is open. Watch the beads.",
-   [
-    [
-     "RED IS OPEN.",
-     0
-    ],
-    [
-     "WATCH THE BEADS.",
-     1
-    ]
-   ]
-  ],
-  [
-   9.42,
-   "Air goes one way. The balloon goes the other.",
-   [
-    [
-     "AIR GOES ONE WAY.",
-     0
-    ],
-    [
-     "THE BALLOON GOES",
+     "WHAT PUSHES",
      1
     ],
     [
-     "THE OTHER.",
+     "THIS BALLOON?",
      0
     ]
    ]
   ],
   [
-   12.706,
-   "And the blue one? Still waiting.",
+   3.683,
+   "With the end tied shut, Bob has to push. It creeps a bit, and stops.",
    [
     [
-     "AND THE BLUE ONE?",
+     "END TIED SHUT:",
      0
     ],
     [
-     "STILL WAITING.",
+     "BOB HAS TO PUSH.",
+     0
+    ],
+    [
+     "IT CREEPS. IT STOPS.",
      1
     ]
    ]
   ],
   [
-   14.983,
-   "Here's why. The stretched rubber squeezes the air inside.",
+   8.421,
+   "End open? It shoots right across the desk!",
    [
     [
-     "HERE'S WHY.",
+     "END OPEN?",
      0
     ],
     [
-     "STRETCHED RUBBER",
+     "IT SHOOTS ACROSS",
+     1
+    ],
+    [
+     "THE DESK!",
+     0
+    ]
+   ]
+  ],
+  [
+   11.553,
+   "And Bob gets all the wind in his face.",
+   [
+    [
+     "BOB GETS",
+     1
+    ],
+    [
+     "ALL THE WIND.",
+     0
+    ]
+   ]
+  ],
+  [
+   14.217,
+   "Got it! Nice catch, Luna.",
+   [
+    [
+     "GOT IT!",
      0
     ],
     [
-     "SQUEEZES THE AIR.",
+     "NICE CATCH, LUNA.",
      1
     ]
    ]
   ],
   [
-   18.569,
-   "When it's shut, the air pushes on every wall. All the pushes cancel.",
+   16.05,
+   "So what happened? The stretched rubber squeezes the air. The air pushes on every wall. And all those pushes cancel.",
    [
     [
-     "SHUT: PUSHES",
+     "RUBBER SQUEEZES",
      0
     ],
     [
-     "ON EVERY WALL.",
+     "THE AIR.",
      0
     ],
     [
-     "THEY CANCEL.",
+     "PUSHES ON EVERY WALL",
      1
+    ],
+    [
+     "CANCEL.",
+     0
     ]
    ]
   ],
   [
-   23.323,
-   "Open the neck, and one push is missing. The front still gets pushed.",
+   24.098,
+   "Open the end, and one push is missing. Nothing cancels the push on the front.",
    [
     [
-     "OPEN THE NECK.",
+     "OPEN THE END:",
      0
     ],
     [
@@ -248,33 +238,33 @@
    ]
   ],
   [
-   28.283,
-   "So the balloon throws air back, and the air throws the balloon forward.",
+   29.428,
+   "So the air goes one way, and the balloon goes the other. The air leaves at two hundred kilometers an hour!",
    [
     [
      "AIR GOES BACK.",
      0
     ],
     [
-     "BALLOON GOES",
-     1
+     "BALLOON GOES FORWARD.",
+     0
     ],
     [
-     "FORWARD.",
-     0
+     "200 KM/H AIR!",
+     1
     ]
    ]
   ],
   [
-   32.259,
-   "It doesn't push on the air outside. That's why rockets work in empty space.",
+   36.022,
+   "It never needs air outside to push on. That's why rockets work in empty space.",
    [
     [
-     "IT DOESN'T NEED",
+     "NO AIR OUTSIDE",
      0
     ],
     [
-     "AIR OUTSIDE.",
+     "NEEDED.",
      0
     ],
     [
@@ -288,12 +278,12 @@
    ]
   ],
   [
-   37.039,
+   41.127,
    "Try it. String, straw, tape, balloon. Then let go.",
    [
     [
-     "TRY IT.",
-     1
+     "TRY IT:",
+     0
     ],
     [
      "STRING, STRAW,",
@@ -304,21 +294,21 @@
      0
     ],
     [
-     "THEN LET GO.",
+     "LET GO!",
      1
     ]
    ]
   ],
   [
-   41.706,
-   "How long a string could you cross?",
+   46.71,
+   "How long a string could yours cross?",
    [
     [
      "HOW LONG A STRING",
      0
     ],
     [
-     "COULD YOU CROSS?",
+     "COULD YOURS CROSS?",
      1
     ]
    ]
@@ -328,118 +318,143 @@
  "fx": [
   [
    "whoosh",
-   1.6,
-   {
-    "d": 2.4,
-    "g": 0.7,
-    "f": 700
-   }
-  ],
-  [
-   "whoosh",
-   2.033,
-   {}
-  ],
-  [
-   "whoosh",
-   4.233,
-   {
-    "d": 2.0,
-    "g": 0.7,
-    "f": 700
-   }
-  ],
-  [
-   "whoosh",
-   6.3,
-   {}
-  ],
-  [
-   "whoosh",
-   7.8,
+   0.667,
    {
     "d": 2.2,
-    "g": 0.8,
+    "g": 0.75,
     "f": 700
    }
   ],
   [
    "whoosh",
-   9.2,
+   3.5,
+   {}
+  ],
+  [
+   "rustle",
+   4.033,
+   {
+    "d": 0.7,
+    "g": 0.35
+   }
+  ],
+  [
+   "rustle",
+   4.833,
+   {
+    "d": 1.6,
+    "g": 0.18
+   }
+  ],
+  [
+   "whoosh",
+   8.233,
    {}
   ],
   [
    "whoosh",
-   10.4,
+   8.633,
    {
-    "d": 2.2,
+    "d": 2.6,
+    "g": 0.75,
+    "f": 700
+   }
+  ],
+  [
+   "pop",
+   11.0,
+   {
+    "f": 170,
+    "g": 0.6
+   }
+  ],
+  [
+   "whoosh",
+   11.367,
+   {}
+  ],
+  [
+   "whoosh",
+   11.567,
+   {
+    "d": 2.6,
     "g": 0.7,
+    "f": 620
+   }
+  ],
+  [
+   "whoosh",
+   14.033,
+   {}
+  ],
+  [
+   "whoosh",
+   14.083,
+   {
+    "d": 1.2,
+    "g": 0.5,
     "f": 700
    }
   ],
   [
+   "pop",
+   15.133,
+   {
+    "f": 170,
+    "g": 0.7
+   }
+  ],
+  [
    "whoosh",
-   12.5,
+   15.9,
    {}
   ],
   [
    "whoosh",
-   14.833,
+   23.948,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   29.278,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   35.872,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   40.977,
+   {
+    "d": 0.6,
+    "g": 0.8
+   }
+  ],
+  [
+   "whoosh",
+   46.4,
    {}
   ],
   [
    "whoosh",
-   18.419,
+   46.45,
    {
-    "d": 0.6,
-    "g": 0.8
-   }
-  ],
-  [
-   "whoosh",
-   23.173,
-   {
-    "d": 0.6,
-    "g": 0.8
-   }
-  ],
-  [
-   "whoosh",
-   28.133,
-   {
-    "d": 0.6,
-    "g": 0.8
-   }
-  ],
-  [
-   "whoosh",
-   32.109,
-   {
-    "d": 0.6,
-    "g": 0.8
-   }
-  ],
-  [
-   "whoosh",
-   36.889,
-   {
-    "d": 0.6,
-    "g": 0.8
-   }
-  ],
-  [
-   "whoosh",
-   41.367,
-   {}
-  ],
-  [
-   "whoosh",
-   42.733,
-   {
-    "d": 2.0,
-    "g": 0.56,
+    "d": 1.8,
+    "g": 0.5,
     "f": 700
    }
   ]
- ]
+ ],
+ "capy": {}
 }
