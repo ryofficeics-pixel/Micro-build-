@@ -3,7 +3,7 @@ Scenes: O (pouring the oil), G (the two balls), B (Bob at the glass). 4 times sl
 import sys,math,os,numpy as np; sys.path.insert(0,'pipeline/v4'); from props import Kit,idle,smooth as sm,glassware,layer,liquid
 BOOKS=[]; DESK_Z=0.; TOP=0.; UP=np.array([0,0,1.]); SLOW=4.; RG,HG=.92,1.80; FLR=.14; NS=dict(O=190,G=240,B=150); R=.13; G2=9.81/.04/(30*SLOW)**2
 LIQ=[('honey',1.42,80.,.36,(.96,.60,.12),1.49),('soap',1.06,4.,.36,(.10,.62,.22),1.38),('water',1.00,.01,.36,(.16,.50,.93),1.333),('oil',.92,.7,.32,(.98,.78,.16),1.47)]      # name, density, thickness (poise), depth in units, color, ior
-BALL=[('red',1.03,.50,(.78,.03,.05)),('steel',7.8,-.50,(.86,.86,.88))]; REL=[34,118]; ZB=2.05
+BALL=[('red',1.03,.50,(.78,.03,.05)),('steel',7.8,-.50,(.075,.08,.095))]; REL=[34,118]; ZB=2.05
 Z_=np.r_[0,np.cumsum([l[3] for l in LIQ])]+FLR; ZT=Z_[-1]
 cap=lambda h:np.clip(h,0,2)**2*(3-np.clip(h,0,2))/4      # share of a ball below a level, h = depth / radius
 def solve(n=NS['G']+8,sub=50):
@@ -66,7 +66,7 @@ def set_(G):
     if shot!='O':
         pr=[(R*math.cos(q),R*math.sin(q)) for q in np.linspace(-math.pi/2,math.pi/2,33)[1:-1]]
         for i,(n,_,x,c) in enumerate(BALL):
-            o=K.lathe('ball'+n,[(0,-R)]+pr+[(0,R)],K.mat('ball'+n,c,rough=.20 if i else .3,metal=i,coat=0 if i else .4),(0,0,0),64)
+            o=K.lathe('ball'+n,[(0,-R)]+pr+[(0,R)],K.mat('ball'+n,c,rough=.42 if i else .3,metal=.5*i,coat=0 if i else .4),(0,0,0),64)
             for f in TT: o.location=ball(shot,i,f); o.keyframe_insert('location',frame=f)
         return
     tin=K.mat('pail',(.03,.28,.55),rough=.3,coat=.5); p=K.lathe('pail',[(0,-HK/2),(RK-.05,-HK/2),(RK-.04,-HK/2+.01),(RK,HK/2-.02),(RK+.018,HK/2-.01),(RK+.010,HK/2),(RK-.016,HK/2-.01),(RK-.056,-HK/2+.03),(0,-HK/2+.03)],tin,(0,0,0),72); p.rotation_mode='XYZ'
