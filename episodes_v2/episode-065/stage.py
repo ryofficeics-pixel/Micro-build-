@@ -5,8 +5,8 @@ BOOKS=[]; DESK_Z=0.; TOP=0.; UP=np.array([0,0,1.]); NS=dict(A=150,S=140,E=250); 
 RG,HG=1.16,1.25; FLR=.14; LW=.94; WZ=FLR+LW; C=.86; RS=.032; LS=.095; NR=14      # bowl, water, cube, rope thickness, link, links
 HB,HL=.45,.45; XB,XL=-1.98,1.66; RL=1.85; LIFT=(34,92); LA=dict(A=(26,64),S=(900,901),E=LIFT)
 up=lambda shot,f:sm(*LA[shot],f)
-def hands(shot,f): return np.array([-1.60-.06*up(shot,f),0,HB+1.02+.42*up(shot,f)+.012*math.sin(f*.13)])      # the front fist on the rod
-def rod(shot,f): a=.34+.36*up(shot,f)+.010*math.sin(f*.11); return hands(shot,f),np.array([math.cos(a),0,math.sin(a)])
+def hands(shot,f): return np.array([-1.56-.04*up(shot,f),-.26,HB+1.02+.42*up(shot,f)+.012*math.sin(f*.13)])      # the front fist on the rod; the rod runs past his right side and its tip is over the glass
+def rod(shot,f): a=.34+.36*up(shot,f)+.010*math.sin(f*.11); c=.149; q=math.sqrt(1-c*c); return hands(shot,f),np.array([math.cos(a)*q,c,math.sin(a)*q])
 def tip(shot,f): h,d=rod(shot,f); b=.10*(up(shot,f) if shot=='E' else 0); return h+d*(RL-.1)+np.array([.3*b,0,-b])
 def solve(shot):
     n=NR; M=40.; sub=20; dt=1/30/sub; g=G1; X=np.zeros((n,3)); zc=WZ-.917*C+C/2; q=np.array([0.,0.,zc]); vq=np.zeros(3); top=q[2]+C/2; t0=tip(shot,-39)
@@ -46,7 +46,7 @@ def clap(f,Sm):
 def fish(shot):
     def g(f,Sm):
         h,d=rod(shot,f); n=np.array([d[2]*.87*-1*0,0,0]); R_={}
-        for s,k,o in(('l',1,0.),('r',-1,-.34)): R_[s]=(h+d*o+UP*.028,(.55,-k*.75,.35),(.15,-k*.45,-.88))
+        for s,k,o in(('l',1,0.),('r',-1,-.25)): R_[s]=(h+d*o+UP*.028,(.55,-k*.75,.35),(.15,-k*.45,-.88))
         return R_
     return g
 fb=lambda f,x,y:(HB,UP); fu=lambda f,x,y:(HL,UP)
@@ -78,7 +78,7 @@ def set_(G):
     # the rod: a bamboo skewer with a cork grip, bends under the load
     bm=K.mat('bamboo',(.66,.44,.18),rough=.45,coat=.3,noise=(9.,(.48,.28,.10),5.)); ck=K.mat('cork',(.55,.36,.20),rough=.9,noise=(40.,(.36,.21,.11),6.)); W=[];Y=[]
     for f in TT:
-        h,d=rod(shot,f); e=tip(shot,f); u=np.linspace(0,1,24)[:,None]; a=h-d*.50; W.append(a+(h+d*(RL-.1)-a)*u+(e-(h+d*(RL-.1)))*u**2.2); Y.append(a+d*np.linspace(0,.62,6)[:,None])
+        h,d=rod(shot,f); e=tip(shot,f); u=np.linspace(0,1,24)[:,None]; a=h-d*.40; W.append(a+(h+d*(RL-.1)-a)*u+(e-(h+d*(RL-.1)))*u**2.2); Y.append(a+d*np.linspace(0,.52,6)[:,None])
     K.tube('rod',np.array(W),.026,bm,12); K.tube('grip',np.array(Y),.040,ck,14); me=K.mat('steel',(.72,.72,.74),rough=.22,metal=1); rg=K.tube('ring',np.array([(.05*math.cos(t),0,.05*math.sin(t)) for t in np.linspace(0,2*math.pi,33)]),.012,me,8); K.key(rg,lambda f:(tip(shot,f)-[0,0,.0],None))
     if shot=='S':      # the salt
         B=np.array([(x,y,z) for x in(-1,1) for y in(-1,1) for z in(-1,1)])*.014; FB=[(0,1,3,2),(4,6,7,5),(0,4,5,1),(2,3,7,6),(0,2,6,4),(1,5,7,3)]; fr=[]; ph=rn.uniform(0,3,NG); g=G1/900; q0=s(TH+16)[1]; tg=np.c_[gr*np.cos(ga)+q0[0],gr*np.sin(ga),np.full(NG,q0[2]+C/2+.014)]; onc=(np.abs(tg[:,0]-q0[0])<C/2-.03)&(np.abs(tg[:,1])<C/2-.03); tg[~onc,2]=WZ-.05
