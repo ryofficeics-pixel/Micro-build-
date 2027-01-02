@@ -13,7 +13,7 @@ Uploads: 2 a day; Ep 31 about 15 January 2027. Stay ahead of them.
 | 35 | Siphon tube | The full glass is too heavy for Bob; Luna hangs a full tube over the rim and lets go | done 2027-01-01 |
 | 36 | Cartesian diver | Bob tries magic on a diver, fails, leans on the lid in a huff: it obeys | done 2027-01-02 |
 | 39 | Disappearing coin | Bob's gold coin is gone once water is in the glass; he blames Luna; he finds it from above | done 2027-01-02 |
-| 42 | Pinhole box | Luna's box camera: Bob waves and dances upside down; she pulls the paper back by hand | in work |
+| 42 | Pinhole box | Luna's box camera: Bob waves and dances upside down; she pulls the paper back by hand | done 2027-01-02 |
 | 43 | Shadow size | A giant behind Bob: his own shadow. Luna walks the flashlight back and forth; Bob flexes | done 2027-01-02 |
 | 44 | Water glass xylophone | Bob can't play a song on four equal glasses; with water he and Luna are a band | done 2027-01-02 |
 | 45 | Bottle flute | Bob blows into his bottle: nothing. Luna blows across hers and it sings; then Bob's sings too, lower | done 2027-01-02 |

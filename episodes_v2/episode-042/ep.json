@@ -1,26 +1,39 @@
 {
- "dur": 43.967,
+ "dur": 48.567,
  "out": "MICRO_BUILD_EP042.mp4",
  "shots": [
   [
    "r",
    "fn",
-   "A",
-   1,
-   63,
-   [
-    1.0,
-    1.07,
-    0.5,
-    0.45
-   ]
-  ],
-  [
-   "r",
-   "fn",
    "X",
-   1,
-   101,
+   8,
+   66,
+   [
+    1.0,
+    1.06,
+    1,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "A",
+   12,
+   149,
+   [
+    1.0,
+    1.05,
+    0.75,
+    0.45
+   ]
+  ],
+  [
+   "r",
+   "fn",
+   "L",
+   30,
+   60,
    [
     1.0,
     1.07,
@@ -31,13 +44,13 @@
   [
    "r",
    "fn",
-   "W",
-   1,
-   122,
+   "T",
+   26,
+   84,
    [
     1.0,
-    1.07,
-    0.5,
+    1.05,
+    0.9,
     0.45
    ]
   ],
@@ -45,21 +58,8 @@
    "r",
    "fn",
    "C",
-   36,
    100,
-   [
-    1.0,
-    1.07,
-    0.5,
-    0.45
-   ]
-  ],
-  [
-   "r",
-   "fn",
-   "X",
-   60,
-   53,
+   68,
    [
     1.0,
     1.07,
@@ -72,18 +72,18 @@
    "diag",
    "D",
    1,
-   803
+   924
   ],
   [
    "r",
    "fn",
-   "C",
-   30,
-   77,
+   "T",
+   85,
+   106,
    [
     1.0,
-    1.07,
-    0.5,
+    1.05,
+    0.9,
     0.45
    ]
   ]
@@ -117,121 +117,103 @@
  "vo": [
   [
    0.18,
-   "Can a tiny hole take a picture?",
+   "Why is Bob upside down in here?",
    [
     [
-     "CAN A TINY HOLE",
+     "WHY IS BOB",
      0
     ],
     [
-     "TAKE A PICTURE?",
+     "UPSIDE DOWN?",
      1
     ]
    ]
   ],
   [
-   2.352,
-   "No lens. And there is Bob, upside down.",
+   2.382,
+   "This box is a camera. No lens, just a tiny hole. And Bob, waving.",
    [
     [
-     "NO LENS.",
+     "A CAMERA",
      0
     ],
     [
-     "BOB, UPSIDE DOWN.",
+     "WITH NO LENS.",
+     0
+    ],
+    [
+     "JUST A TINY HOLE.",
      1
     ]
    ]
   ],
   [
-   5.714,
-   "Follow the light. His hat goes low, his boots go high.",
+   7.351,
+   "Luna can't stop laughing.",
    [
     [
-     "FOLLOW THE LIGHT.",
+     "LUNA CAN'T",
      0
     ],
     [
-     "HAT GOES LOW,",
-     0
-    ],
-    [
-     "BOOTS GO HIGH.",
+     "STOP LAUGHING.",
      1
     ]
    ]
   ],
   [
-   9.787,
-   "Pull the paper back. The picture grows.",
+   9.354,
+   "She pulls the paper back. And Bob gets bigger!",
    [
     [
-     "PULL THE PAPER BACK.",
+     "PULL THE PAPER BACK:",
      0
     ],
     [
-     "THE PICTURE",
-     1
-    ],
-    [
-     "GROWS.",
-     0
-    ]
-   ]
-  ],
-  [
-   13.17,
-   "And he moves!",
-   [
-    [
-     "AND HE MOVES!",
+     "BOB GETS BIGGER!",
      1
     ]
    ]
   ],
   [
-   14.783,
-   "Here's why. Light leaves every spot of Bob, in every direction.",
+   12.151,
+   "He dances, and so does his picture!",
    [
     [
-     "HERE'S WHY.",
+     "HE DANCES.",
      0
     ],
     [
-     "LIGHT LEAVES",
-     0
-    ],
-    [
-     "EVERY SPOT.",
-     0
-    ],
-    [
-     "IN EVERY DIRECTION.",
+     "SO DOES HIS PICTURE!",
      1
     ]
    ]
   ],
   [
-   19.436,
-   "On bare paper it all lands everywhere. So you just see a blur of light.",
+   14.383,
+   "So why is he upside down? Light leaves every spot of Bob, in every direction. On bare paper it all mixes, and you see nothing.",
    [
+    [
+     "WHY UPSIDE DOWN?",
+     0
+    ],
+    [
+     "LIGHT GOES EVERYWHERE.",
+     0
+    ],
     [
      "ON BARE PAPER",
-     0
+     1
     ],
     [
      "IT ALL MIXES.",
      0
-    ],
-    [
-     "NO PICTURE.",
-     1
     ]
    ]
   ],
   [
-   24.238,
-   "The tiny hole lets only one thin ray through from each spot.",
+   24.073,
+   "The tiny hole lets just one thin ray through from each spot.",
    [
     [
      "THE HOLE LETS",
@@ -248,85 +230,73 @@
    ]
   ],
   [
-   28.198,
-   "Straight lines cross in the hole. So top becomes bottom.",
+   28.663,
+   "Those rays are straight, and they cross in the hole. His hat lands low, his boots land high.",
    [
     [
-     "STRAIGHT LINES",
+     "RAYS CROSS",
      0
     ],
     [
-     "CROSS IN THE HOLE.",
+     "IN THE HOLE.",
      0
     ],
     [
-     "TOP BECOMES",
+     "HAT LANDS LOW.",
+     0
+    ],
+    [
+     "BOOTS LAND HIGH.",
      1
-    ],
-    [
-     "BOTTOM.",
-     0
     ]
    ]
   ],
   [
-   32.177,
-   "Your eye does this too. Your brain turns the picture back up.",
+   34.692,
+   "Move the paper twice as far away, and the picture is twice as big.",
    [
     [
-     "YOUR EYE",
+     "TWICE AS FAR:",
      0
     ],
     [
-     "DOES IT TOO.",
-     0
-    ],
-    [
-     "YOUR BRAIN",
+     "TWICE AS BIG.",
      1
-    ],
-    [
-     "TURNS IT BACK.",
-     0
     ]
    ]
   ],
   [
-   35.773,
+   39.175,
    "Try it. A box, a pinhole, and baking paper. Point it at a bright window.",
    [
     [
-     "TRY IT.",
-     1
+     "TRY IT:",
+     0
     ],
     [
      "A BOX, A PINHOLE,",
      0
     ],
     [
-     "AND BAKING PAPER.",
+     "BAKING PAPER.",
      0
     ],
     [
-     "FACE A BRIGHT",
+     "FACE A WINDOW.",
      1
-    ],
-    [
-     "WINDOW.",
-     0
     ]
    ]
   ],
   [
-   41.767,
-   "What if you make two holes?",
+   45.347,
+   "A camera with no lens. And it works!",
    [
     [
-     "WHAT IF YOU MAKE",
+     "NO LENS.",
      0
     ],
     [
-     "TWO HOLES?",
+     "AND IT WORKS!",
      1
     ]
    ]
@@ -336,53 +306,45 @@
  "fx": [
   [
    "whoosh",
-   2.1,
+   2.2,
+   {}
+  ],
+  [
+   "pop",
+   2.767,
    {}
   ],
   [
    "whoosh",
-   5.467,
+   7.167,
    {}
   ],
   [
    "whoosh",
-   9.533,
+   9.167,
    {}
   ],
   [
    "rustle",
-   9.633,
+   9.767,
    {
-    "d": 2.8,
-    "g": 0.35
+    "d": 1.8,
+    "g": 0.3
    }
   ],
   [
    "whoosh",
-   12.867,
+   11.967,
    {}
   ],
   [
    "whoosh",
-   14.633,
+   14.233,
    {}
   ],
   [
    "whoosh",
-   19.286,
-   {
-    "d": 0.6,
-    "g": 0.8
-   }
-  ],
-  [
-   "pop",
-   20.086,
-   {}
-  ],
-  [
-   "whoosh",
-   24.088,
+   23.923,
    {
     "d": 0.6,
     "g": 0.8
@@ -390,7 +352,7 @@
   ],
   [
    "whoosh",
-   28.048,
+   28.513,
    {
     "d": 0.6,
     "g": 0.8
@@ -398,7 +360,7 @@
   ],
   [
    "whoosh",
-   32.027,
+   34.542,
    {
     "d": 0.6,
     "g": 0.8
@@ -406,7 +368,7 @@
   ],
   [
    "whoosh",
-   35.623,
+   39.025,
    {
     "d": 0.6,
     "g": 0.8
@@ -414,8 +376,9 @@
   ],
   [
    "whoosh",
-   41.4,
+   45.033,
    {}
   ]
- ]
+ ],
+ "capy": {}
 }

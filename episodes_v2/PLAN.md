@@ -47,7 +47,7 @@ Luna and Bob only. One law each. The number shown on screen is calculated per ep
 | 39 | Disappearing coin | Where did Bob's gold coin go? | Total internal reflection | done (43.5 s, 9.4 MB) |
 | 40 | Laser in a stream | Can water carry light? | Light pipes | done (46.0 s, 19.8 MB) |
 | 41 | Soap film colours | Why do bubbles have rainbows? | Thin film interference | done (45.6 s, 20.0 MB) |
-| 42 | Pinhole box | Can a tiny hole take a picture? | Pinhole images are upside down | done (44.0 s, 20.0 MB) |
+| 42 | Pinhole box | Why is Bob upside down in here? | Pinhole images are upside down | done (48.6 s, 9.6 MB) |
 | 43 | Shadow size | Who is that giant behind Bob? | Shadow size and light distance | done (49.2 s, 9.6 MB) |
 | 44 | Water glass xylophone | Why can't Bob play a song on these glasses? | Resonance and mass | done (45.6 s, 9.4 MB) |
 | 45 | Bottle flute | Why won't Bob's bottle sing? | Helmholtz resonance | done (45.4 s, 9.5 MB) |
