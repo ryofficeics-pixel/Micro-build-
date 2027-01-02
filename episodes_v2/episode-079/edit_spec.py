@@ -1,7 +1,7 @@
 GAP=.85
 CAPY=dict()
 STORY=[('X',70,100,[("Can a battery turn a nail into a magnet?",["CAN A BATTERY TURN","A NAIL INTO","*A MAGNET?"])],None),
- ('N',8,142,[("Bob's nail has wire wrapped around it. He dips it in. Nothing sticks.",["BOB'S NAIL.","WRAPPED IN WIRE.","*NOTHING STICKS."])],None),
+ ('N',8,142,[("Bob dips in a nail wrapped in wire. Nothing sticks.",["BOB'S NAIL.","WRAPPED IN WIRE.","*NOTHING STICKS."])],None),
  ('C',22,80,[("Then Luna switches on the battery.",["LUNA SWITCHES ON","*THE BATTERY."])],None),
  ('S',74,116,[("Look at that. They stick! Even to each other.",["THEY STICK!","*EVEN TO","EACH OTHER."])],None),
  ('D',190,110,[("Switch off. And they all let go.",["SWITCH OFF.","*THEY ALL LET GO."])],None)]

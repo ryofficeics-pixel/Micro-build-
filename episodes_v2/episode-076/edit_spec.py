@@ -3,7 +3,7 @@ CAPY=dict()
 STORY=[('X',16,104,[("Why does this car run away from Bob's magnet?",["WHY DOES THE CAR","RUN AWAY FROM","*BOB'S MAGNET?"])],None),
  ('R',58,128,[("He follows. It rolls away again. He never even touched it.",["IT ROLLS AWAY","AGAIN.","*NO TOUCHING."])],None),
  ('G',18,152,[("Luna has a magnet too. Magnet ping-pong!",["LUNA'S MAGNET.","*MAGNET","PING-PONG!"])],None),
- ('F',56,100,[("Then Bob turns his magnet over. And now?",["BOB TURNS","HIS MAGNET OVER.","*AND NOW?"])],None),
+ ('F',56,110,[("Then Bob turns his magnet over. And now?",["BOB TURNS","HIS MAGNET OVER.","*AND NOW?"])],None),
  ('B',142,109,[("Got it!",["*GOT IT!"])],None)]
 EXPL=[("So why did it run? Every magnet has two ends. A north, and a south. Different ends pull together. Same ends push apart.",["EVERY MAGNET HAS","NORTH AND SOUTH.","DIFFERENT: PULL.","*SAME: PUSH."]),
  ("Around each magnet is an invisible field. That's what does the pushing.",["AN INVISIBLE FIELD","*DOES THE PUSHING."]),

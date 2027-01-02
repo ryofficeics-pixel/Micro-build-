@@ -1,6 +1,6 @@
 GAP=.85
 CAPY=dict()
-STORY=[('X',76,106,[("Nobody pushes this wire. So why does it spin?",["NOBODY PUSHES IT.","*WHY DOES","THE WIRE SPIN?"])],None),
+STORY=[('X',76,112,[("Nobody pushes this wire. So why does it spin?",["NOBODY PUSHES IT.","*WHY DOES","THE WIRE SPIN?"])],None),
  ('P',16,154,[("Bob balances a wire on a battery. He lets go. Nothing.",["A WIRE","ON A BATTERY.","*NOTHING."])],None),
  ('M',8,126,[("Luna puts a magnet under it. Now let go.",["PLUS A MAGNET.","*LET GO."])],None),
  ('C',118,70,[("It's a motor!",["*IT'S A MOTOR!"])],None),
