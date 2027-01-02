@@ -5,8 +5,8 @@ BOOKS=[]; DESK_Z=0.; TOP=0.; UP=np.array([0,0,1.]); NS=dict(A=150,S=140,E=250); 
 RG,HG=1.16,1.25; FLR=.14; LW=.94; WZ=FLR+LW; C=.86; RS=.032; LS=.095; NR=14      # bowl, water, cube, rope thickness, link, links
 HB,HL=.45,.45; XB,XL=-1.98,1.66; RL=1.85; LIFT=(34,92); LA=dict(A=(26,64),S=(900,901),E=LIFT)
 up=lambda shot,f:sm(*LA[shot],f)
-def hands(shot,f): return np.array([-1.56-.04*up(shot,f),-.26,HB+1.02+.42*up(shot,f)+.012*math.sin(f*.13)])      # the front fist on the rod; the rod runs past his right side and its tip is over the glass
-def rod(shot,f): a=.34+.36*up(shot,f)+.010*math.sin(f*.11); c=.149; q=math.sqrt(1-c*c); return hands(shot,f),np.array([math.cos(a)*q,c,math.sin(a)*q])
+def hands(shot,f): return np.array([-1.62-.04*up(shot,f),-.24,HB+1.02+.42*up(shot,f)+.012*math.sin(f*.13)])      # the front fist on the rod; the rod runs past his right side and its tip is over the glass
+def rod(shot,f): a=.34+.36*up(shot,f)+.010*math.sin(f*.11); c=.137; q=math.sqrt(1-c*c); return hands(shot,f),np.array([math.cos(a)*q,c,math.sin(a)*q])
 def tip(shot,f): h,d=rod(shot,f); b=.10*(up(shot,f) if shot=='E' else 0); return h+d*(RL-.1)+np.array([.3*b,0,-b])
 def solve(shot):
     n=NR; M=40.; sub=20; dt=1/30/sub; g=G1; X=np.zeros((n,3)); zc=WZ-.917*C+C/2; q=np.array([0.,0.,zc]); vq=np.zeros(3); top=q[2]+C/2; t0=tip(shot,-39)
