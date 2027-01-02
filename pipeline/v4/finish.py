@@ -2,7 +2,7 @@
 ep.json: dur, shots[[kind,dir,prefix,first,count]], vo[[t,text,[[caption,hot]..]]], steps[[t,gain,pan]], fx[[name,t,kwargs]], chords, out"""
 import sys,json,subprocess,os,re,glob,numpy as np; from pathlib import Path; from PIL import Image,ImageDraw,ImageFont,ImageFilter
 sys.path.insert(0,str(Path(__file__).parent)); from sound import *; from functools import lru_cache; from temporal import smooth
-E=Path(sys.argv[1]).resolve(); J=json.load(open(E/'ep.json')); D=J['dur']; NF=round(D*30); W,H=1080,1920; IX=json.load(open(E/'vo/index.json')); FR=[]
+E=Path(sys.argv[1]).resolve(); import fcntl; LOCK=open(E/'finish.lock','w'); fcntl.flock(LOCK,fcntl.LOCK_EX); J=json.load(open(E/'ep.json')); D=J['dur']; NF=round(D*30); W,H=1080,1920; IX=json.load(open(E/'vo/index.json')); FR=[]
 ZM={}      # shots with a standing camera: [.., [zoom from, zoom to, centre x, centre y]] = slow push-in with a slight hand drift
 for kind,d,p,a,n,*z in J['shots']:
     if z and z[0]: ZM.update({len(FR)+i:(i/(n-1),i,*z[0]) for i in range(n)})

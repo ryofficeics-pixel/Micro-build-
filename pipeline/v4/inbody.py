@@ -11,9 +11,14 @@ def depth(Q,I,H,w,k):
         if not 0<z<t[-1]: continue
         c=np.array([np.interp(z,t,ch[:,i]) for i in range(3)]); q=p-c; a,b=A[w]; d=max(d,1-np.hypot((q@l)/(a*H),(q@fw)/(b*H)))
     return d
+def used(e):      # the frames of every take that are in the film: {take: set}
+    d=f'episodes_v2/episode-{e}/'; E=runpy.run_path(d+'edit_spec.py'); SH=runpy.run_path(d+'shots.py')['SHOTS']; U={}
+    for x in list(E['STORY'])+[E['PAY']]:
+        t=os.path.basename(SH[x[0]]['blend'])[1:-6]; U.setdefault(t,set()).update(range(x[1],min(x[1]+x[2],SH[x[0]].get('N',9999)+1)))
+    return U
 if __name__=='__main__':
     for e in sys.argv[1:]:
-        m=runpy.run_path(f'episodes_v2/episode-{e}/stage.py'); out=[]
+        m=runpy.run_path(f'episodes_v2/episode-{e}/stage.py'); out=[]; US=used(e)
         for t,T in m['TAKES'].items():
             try: z=np.load(V+f'ep{e}/perf_{t}.npz',allow_pickle=True)
             except Exception: continue
@@ -21,6 +26,6 @@ if __name__=='__main__':
                 if w+'_pose' not in z.files: continue
                 N=[str(x).lower() for x in z[w+'_names']]; I=N.index; P=z[w+'_pose'][:,:,:3,3]; pre=int(z['PRE']); H=np.linalg.norm(P[pre][I('head')]-P[pre][I('foot_l')])
                 for k in 'lr':
-                    c=np.array([depth(P[min(len(P)-1,pre+f-1)],I,H,w,k) for f in range(1,T['N']+1,4)]); s=(c>LIM).mean()
-                    if s>.03: out.append(f'{t}/{w} {k} {s*100:.0f}% max {c.max():.2f} at f{1+4*int(c.argmax())}')
+                    F=[f for f in range(1,T['N']+1,3) if f in US.get(t,())]; c=np.array([depth(P[min(len(P)-1,pre+f-1)],I,H,w,k) for f in F] or [0.]); s=(c>LIM).mean()
+                    if s>.03: out.append(f'{t}/{w} {k} {s*100:.0f}% max {c.max():.2f} at f{(F or [0])[int(c.argmax())]}')
         print(e,'ok' if not out else ' ; '.join(out),flush=True)
